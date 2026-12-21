@@ -295,6 +295,34 @@ CHAPTERS = [
 | MMP antigens | BP2, BP1, epiligrin, beta-4 integrin `[p459]` | BP180, alpha6-beta4, laminin 5 and 6 `[p251]` | Complementary |
 | CCLE serology | Text ANA >95% `[p467]`; Table 26-1 usually negative `[p454]` | - | CCP internal difference |
 | Diagnostic flowchart | Figure 26-2 `[p453]` | Referred to but not printed `[p253]` | Noted |"""
+            },
+            {
+                "title": "11. Periodontal Disease, Ch 27 Periodontal Pocket: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Normal sulcus (ECP rule) | Up to **3 mm**; beyond = pocket | `[ECP p255]` |
+| PMNs in JE at detachment | About **60% or more** by volume | `[CCP p476]` |
+| JE projections | **2-3 cells** thick | `[CCP p476]` |
+| Plasma cells in pocket connective tissue | About **80%** | `[CCP p478; ECP p259]` |
+| JE length at pocket base | **50-100 um** (normal sulcus attachment zone over 500 um) | `[CCP p478, p484]` |
+| SEM activity areas | **50-200 um**, seven types | `[CCP p479-p480]` |
+| Bleeding on probing resolved | Within **7-10 days** of initial therapy with plaque control | `[CCP p480]` |
+| Viable bacteria in diseased roots | **87%** of noncarious teeth | `[CCP p482]` |
+| Hypermineralized cementum layer | **10-20 um**, up to **50 um** | `[CCP p483]` |
+| Root caries prevalence (age 20-64) | **42%** | `[CCP p484]` |
+| Attached plaque / unattached plaque | Attached **100-500 um** | `[CCP p484; ECP p260]` |
+| Calculus to alveolar crest | Mean **1.97 mm (+/- 33.16%)** | `[CCP p485]` |
+| Attached plaque to bone | **0.5 to 2.7 mm** | `[CCP p486; ECP p260]` |
+| Acute abscess antibiotics (ECP) | Amoxicillin **500 mg TID x 3 d**; clindamycin **600 mg load, 300 mg QID x 3 d**; azithromycin **500 mg QID x 3 d** (as printed) | `[ECP p264]` |
+| Periodontal cyst site | Mandibular canine-premolar area | `[CCP p489]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Pocket types | Gingival and periodontal; bone relation; surfaces `[p474-p475]` | Adds combined pocket, soft tissue wall and activity classes `[p255-p256]` | ECP broader |
+| Pocket depth threshold | No fixed number; borderline cases judged by gingival pathology `[p475]` | Sulcus up to 3 mm normal; beyond = pocket `[p255]` | Keep both |
+| Abscess formation | Five routes, incl. trauma or endodontic perforation `[p488]` | Adds systemic antibiotics with root planing and oral hygiene (foreign body) abscess `[p264]` | Complementary |
+| Abscess classification | By location `[p488-p489]` | Location, onset and course, number `[p263]` | ECP broader |
+| Abscess drugs | None given `[p488-p489]` | Amoxicillin, clindamycin, azithromycin `[p264]` | ECP only |"""
             }
         ],
         "comparisons": [],

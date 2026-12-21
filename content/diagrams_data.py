@@ -885,6 +885,194 @@ _SCHEMATICS = {
 <text x="439.7" y="201.5" font-size="9.5" fill="#1e293b">with or without C3</text>
 <text x="439.7" y="215.0" font-size="9.5" fill="#1e293b">EM: negative (CCP)</text>
 <text x="320" y="264" font-size="9" fill="#64748b" text-anchor="middle">Uninvolved mucosa mirrors perilesional findings except lichen planus and subacute lupus</text>
+</svg>""",
+    "perio_ch27_pocket_classification_clinical_features": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Types of Pockets by Tissue Destruction and Bone Relationship (CCP p474-p475; ECP Figs 23.1A-F)</text>
+<rect x="14" y="36" width="140" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
+<text x="84.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Normal sulcus</text>
+<rect x="32" y="64" width="30" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<path d="M34,108 L60,108 L54,204 L40,204 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<rect x="65" y="148" width="87" height="72" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+<rect x="65" y="118" width="87" height="30" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<line x1="64" y1="118" x2="64" y2="132" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="4 2"/>
+<circle cx="64" cy="132" r="3" fill="#b91c1c"/>
+<line x1="26" y1="108" x2="68" y2="108" stroke="#0369a1" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="103" y="162" font-size="8.5" fill="#475569" text-anchor="start">bone</text>
+<text x="103" y="130" font-size="8.5" fill="#9d174d" text-anchor="start">gingiva</text>
+<text x="26" y="105" font-size="7.5" fill="#0369a1" text-anchor="end">CEJ</text>
+<rect x="168" y="36" width="140" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
+<text x="238.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Gingival pocket</text>
+<rect x="186" y="64" width="30" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<path d="M188,108 L214,108 L208,204 L194,204 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<rect x="219" y="148" width="87" height="72" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+<rect x="219" y="102" width="87" height="46" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<line x1="218" y1="102" x2="218" y2="130" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="4 2"/>
+<circle cx="218" cy="130" r="3" fill="#b91c1c"/>
+<line x1="180" y1="108" x2="222" y2="108" stroke="#0369a1" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="257" y="162" font-size="8.5" fill="#475569" text-anchor="start">bone</text>
+<text x="257" y="114" font-size="8.5" fill="#9d174d" text-anchor="start">gingiva</text>
+<text x="180" y="105" font-size="7.5" fill="#0369a1" text-anchor="end">CEJ</text>
+<rect x="322" y="36" width="140" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
+<text x="392.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Suprabony pocket</text>
+<rect x="340" y="64" width="30" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<path d="M342,108 L368,108 L362,204 L348,204 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<rect x="373" y="174" width="87" height="46" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+<rect x="373" y="116" width="87" height="58" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<line x1="372" y1="116" x2="372" y2="162" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="4 2"/>
+<circle cx="372" cy="162" r="3" fill="#b91c1c"/>
+<line x1="334" y1="108" x2="376" y2="108" stroke="#0369a1" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="411" y="188" font-size="8.5" fill="#475569" text-anchor="start">bone</text>
+<text x="411" y="128" font-size="8.5" fill="#9d174d" text-anchor="start">gingiva</text>
+<text x="334" y="105" font-size="7.5" fill="#0369a1" text-anchor="end">CEJ</text>
+<rect x="476" y="36" width="140" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
+<text x="546.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Intrabony pocket</text>
+<rect x="494" y="64" width="30" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<path d="M496,108 L522,108 L516,204 L502,204 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<rect x="527" y="174" width="87" height="46" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2"/>
+<path d="M527,174 L527,196 L555,174 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+<rect x="527" y="116" width="87" height="58" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2"/>
+<line x1="526" y1="116" x2="526" y2="184" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="4 2"/>
+<circle cx="526" cy="184" r="3" fill="#b91c1c"/>
+<line x1="488" y1="108" x2="530" y2="108" stroke="#0369a1" stroke-width="0.8" stroke-dasharray="2 2"/>
+<text x="565" y="188" font-size="8.5" fill="#475569" text-anchor="start">bone</text>
+<text x="565" y="128" font-size="8.5" fill="#9d174d" text-anchor="start">gingiva</text>
+<text x="488" y="105" font-size="7.5" fill="#0369a1" text-anchor="end">CEJ</text>
+<text x="84" y="240" font-size="8.5" fill="#334155" text-anchor="middle">Margin near CEJ; no destruction</text>
+<text x="238" y="240" font-size="8.5" fill="#334155" text-anchor="middle">Margin moves coronally; bone intact</text>
+<text x="392" y="240" font-size="8.5" fill="#334155" text-anchor="middle">Base coronal to bone; horizontal loss</text>
+<text x="546" y="240" font-size="8.5" fill="#334155" text-anchor="middle">Base apical to bone; vertical loss</text>
+<text x="320" y="256" font-size="8.5" fill="#b91c1c" text-anchor="middle">Red dashed line = pocket wall from margin to base (dot = base of pocket)</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Simple, compound and complex (spiral) pockets describe the number of tooth surfaces involved</text>
+</svg>""",
+    "perio_ch27_pocket_pathogenesis_histopathology": """<svg viewBox="0 0 640 236" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="236" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Formation of the Periodontal Pocket (CCP p476-p478; ECP p258-p259)</text>
+<rect x="20.0" y="42" width="182.7" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="111.3" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Gram-positive lawn on</text>
+<text x="111.3" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">supragingival plaque extends</text>
+<text x="111.3" y="87.0" font-size="9.5" fill="#1e293b" text-anchor="middle">into the sulcus; shifts to gram-</text>
+<text x="111.3" y="100.5" font-size="9.5" fill="#1e293b" text-anchor="middle">negative anaerobes</text>
+<line x1="205.7" y1="76.0" x2="223.7" y2="76.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="223.7,72.5 223.7,79.5 228.7,76.0" fill="#64748b"/>
+<rect x="228.7" y="42" width="182.7" height="68" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Neutrophils stream through the</text>
+<text x="320.0" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">junctional epithelium to the</text>
+<text x="320.0" y="87.0" font-size="9.5" fill="#1e293b" text-anchor="middle">plaque surface; chemotactic</text>
+<text x="320.0" y="100.5" font-size="9.5" fill="#1e293b" text-anchor="middle">gradient intact</text>
+<line x1="414.3" y1="76.0" x2="432.3" y2="76.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="432.3,72.5 432.3,79.5 437.3,76.0" fill="#64748b"/>
+<rect x="437.3" y="42" width="182.7" height="68" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="528.7" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Collagen destroyed apical to the</text>
+<text x="528.7" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">JE: MMPs and fibroblast</text>
+<text x="528.7" y="87.0" font-size="9.5" fill="#1e293b" text-anchor="middle">phagocytosis</text>
+<line x1="528.7" y1="110" x2="528.7" y2="123" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="525.2,119 532.2,119 528.7,124" fill="#64748b"/>
+<rect x="20.0" y="130.0" width="182.7" height="68" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="111.3" y="148.0" font-size="9.5" fill="#1e293b" text-anchor="middle">JE proliferates apically as</text>
+<text x="111.3" y="161.5" font-size="9.5" fill="#1e293b" text-anchor="middle">fingerlike projections; coronal</text>
+<text x="111.3" y="175.0" font-size="9.5" fill="#1e293b" text-anchor="middle">part detaches (PMNs 60% or more)</text>
+<line x1="205.7" y1="164.0" x2="223.7" y2="164.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="223.7,160.5 223.7,167.5 228.7,164.0" fill="#64748b"/>
+<rect x="228.7" y="130.0" width="182.7" height="68" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="148.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Epithelial barrier breaks:</text>
+<text x="320.0" y="161.5" font-size="9.5" fill="#1e293b" text-anchor="middle">ulceration, gradient lost,</text>
+<text x="320.0" y="175.0" font-size="9.5" fill="#1e293b" text-anchor="middle">neutrophils act inside</text>
+<text x="320.0" y="188.5" font-size="9.5" fill="#1e293b" text-anchor="middle">connective tissue</text>
+<line x1="414.3" y1="164.0" x2="432.3" y2="164.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="432.3,160.5 432.3,167.5 437.3,164.0" fill="#64748b"/>
+<rect x="437.3" y="130.0" width="182.7" height="68" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="528.7" y="148.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Lysosomal enzymes, collagenases</text>
+<text x="528.7" y="161.5" font-size="9.5" fill="#1e293b" text-anchor="middle">and PGE2 destroy tissue; bone</text>
+<text x="528.7" y="175.0" font-size="9.5" fill="#1e293b" text-anchor="middle">resorbed; pocket established</text>
+<text x="320" y="230" font-size="9" fill="#64748b" text-anchor="middle">Destruction subsides only if the epithelial barrier is re-established (ECP p258)</text>
+</svg>""",
+    "perio_ch27_pocket_healing_contents_root_surface": """<svg viewBox="0 0 640 262" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="262" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Zones at the Bottom of a Periodontal Pocket (CCP p484 Figure 27-19; ECP Fig 23.3)</text>
+<rect x="40" y="48" width="70" height="150" fill="#fde68a" stroke="#b45309" stroke-width="1.4" rx="4"/>
+<text x="75" y="120" font-size="10" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
+<rect x="110" y="52" width="30" height="40" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+<text x="150" y="75.0" font-size="9.5" fill="#1e293b" text-anchor="start">1. Cementum covered by calculus (root changes)</text>
+<rect x="110" y="92" width="30" height="36" fill="#bfdbfe" stroke="#475569" stroke-width="1"/>
+<text x="150" y="113.0" font-size="9.5" fill="#1e293b" text-anchor="start">2. Attached plaque, 100-500 um</text>
+<rect x="110" y="128" width="30" height="30" fill="#bbf7d0" stroke="#475569" stroke-width="1"/>
+<text x="150" y="146.0" font-size="9.5" fill="#1e293b" text-anchor="start">3. Unattached plaque</text>
+<rect x="110" y="158" width="30" height="18" fill="#fbcfe8" stroke="#475569" stroke-width="1"/>
+<text x="150" y="170.0" font-size="9.5" fill="#1e293b" text-anchor="start">4. JE attachment: under 100 um in a pocket (over 500 um normal)</text>
+<rect x="110" y="176" width="30" height="22" fill="#fecaca" stroke="#475569" stroke-width="1"/>
+<text x="150" y="190.0" font-size="9.5" fill="#1e293b" text-anchor="start">5. Semidestroyed connective tissue fibers</text>
+<rect x="110" y="198" width="30" height="14" fill="#fecaca" stroke="#475569" stroke-width="1" opacity="0.5"/>
+<text x="150" y="208" font-size="9" fill="#475569" text-anchor="start">Intact connective tissue fibers apical to this</text>
+<text x="150" y="232" font-size="9" fill="#b91c1c" text-anchor="start">Zones 3, 4 and 5 form the plaque-free zone on extracted teeth (wider in molars, narrower in deep pockets)</text>
+
+<text x="320" y="254" font-size="9" fill="#64748b" text-anchor="middle">Most apical zone: predominantly gram-negative rods and cocci</text>
+</svg>""",
+    "perio_ch27_pocket_activity_bone_treatment": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Suprabony versus Intrabony Pocket in an Interdental Section (CCP p486-p488 Table 27-2)</text>
+<rect x="20" y="38" width="290" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="165" y="56" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Suprabony pocket</text>
+<path d="M40,68 L100,68 L92,170 L48,170 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M230,68 L290,68 L282,170 L238,170 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="100" y="150" width="130" height="72" fill="#e2e8f0" stroke="#64748b"/>
+<line x1="102" y1="140" x2="228" y2="140" stroke="#7c3aed" stroke-width="1.8"/>
+<line x1="102" y1="130" x2="228" y2="130" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="100" y="100" width="130" height="50" fill="#fbcfe8" stroke="#be185d" opacity="0.55"/>
+<text x="165" y="245" font-size="9.5" fill="#334155" text-anchor="middle">Transseptal fibers horizontal</text>
+<text x="165" y="258" font-size="9.5" fill="#334155" text-anchor="middle">Horizontal bone loss</text>
+<text x="165" y="215" font-size="9" fill="#475569" text-anchor="middle">alveolar bone</text>
+<text x="165" y="118" font-size="9" fill="#9d174d" text-anchor="middle">inflamed gingiva</text>
+<rect x="325" y="38" width="290" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="470" y="56" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Intrabony pocket</text>
+<path d="M345,68 L405,68 L397,170 L353,170 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M535,68 L595,68 L587,170 L543,170 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="405" y="150" width="130" height="72" fill="#e2e8f0" stroke="#64748b"/>
+<path d="M405,150 L405,182 L455,150 Z" fill="#f8fafc" stroke="#64748b"/>
+<path d="M407,180 Q455,150 537,150" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<path d="M407,166 Q453,140 535,140" fill="none" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="405" y="100" width="130" height="50" fill="#fbcfe8" stroke="#be185d" opacity="0.55"/>
+<text x="470" y="245" font-size="9.5" fill="#334155" text-anchor="middle">Transseptal fibers oblique over the crest</text>
+<text x="470" y="258" font-size="9.5" fill="#334155" text-anchor="middle">Vertical (angular) bone loss</text>
+<text x="470" y="215" font-size="9" fill="#475569" text-anchor="middle">alveolar bone</text>
+<text x="470" y="118" font-size="9" fill="#9d174d" text-anchor="middle">inflamed gingiva</text>
+<text x="320" y="275" font-size="9" fill="#64748b" text-anchor="middle">Base of pocket: coronal to bone (suprabony) versus apical to the crest (intrabony)</text>
+
+</svg>""",
+    "perio_ch27_periodontal_abscess_cyst": """<svg viewBox="0 0 640 244" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="244" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Routes of Periodontal Abscess Formation (CCP p488)</text>
+<rect x="20.0" y="40" width="189.3" height="72" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57" font-size="10.5" font-weight="bold" fill="#0369a1">1. Deep extension</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Infection spreads from a pocket</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">into the supporting tissues and</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">localizes along the lateral root</text>
+<rect x="225.3" y="40" width="189.3" height="72" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="233.3" y="57" font-size="10.5" font-weight="bold" fill="#15803d">2. Pocket-wall abscess</text>
+<text x="234.3" y="75.0" font-size="9.5" fill="#1e293b">Lateral extension into the wall;</text>
+<text x="234.3" y="88.5" font-size="9.5" fill="#1e293b">drainage into the pocket space</text>
+<text x="234.3" y="102.0" font-size="9.5" fill="#1e293b">impaired</text>
+<rect x="430.7" y="40" width="189.3" height="72" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="438.7" y="57" font-size="10.5" font-weight="bold" fill="#b45309">3. Tortuous pocket</text>
+<text x="439.7" y="75.0" font-size="9.5" fill="#1e293b">Cul-de-sac around the root; deep</text>
+<text x="439.7" y="88.5" font-size="9.5" fill="#1e293b">end shut off from the surface</text>
+<rect x="20.0" y="124.5" width="189.3" height="86" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="141.5" font-size="10.5" font-weight="bold" fill="#b91c1c">4. Sealed orifice</text>
+<text x="29.0" y="159.5" font-size="9.5" fill="#1e293b">Calculus left behind; gingival</text>
+<text x="29.0" y="173.0" font-size="9.5" fill="#1e293b">wall shrinks and occludes the</text>
+<text x="29.0" y="186.5" font-size="9.5" fill="#1e293b">pocket orifice</text>
+<rect x="225.3" y="124.5" width="189.3" height="86" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="233.3" y="141.5" font-size="10.5" font-weight="bold" fill="#7c3aed">5. Trauma or perforation</text>
+<text x="234.3" y="159.5" font-size="9.5" fill="#1e293b">Tooth trauma or endodontic</text>
+<text x="234.3" y="173.0" font-size="9.5" fill="#1e293b">perforation of the lateral root</text>
+<text x="234.3" y="186.5" font-size="9.5" fill="#1e293b">wall; abscess without</text>
+<text x="234.3" y="200.0" font-size="9.5" fill="#1e293b">periodontitis</text>
+<rect x="430.7" y="124.5" width="189.3" height="86" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="438.7" y="141.5" font-size="10.5" font-weight="bold" fill="#0e7490">ECP additions</text>
+<text x="439.7" y="159.5" font-size="9.5" fill="#1e293b">Systemic antibiotics with root</text>
+<text x="439.7" y="173.0" font-size="9.5" fill="#1e293b">planing in advanced cases; foreign</text>
+<text x="439.7" y="186.5" font-size="9.5" fill="#1e293b">body (oral hygiene abscess)</text>
+<text x="320" y="236" font-size="9" fill="#64748b" text-anchor="middle">Location: lateral root (sinus through bone) or soft tissue wall of a deep pocket (CCP p488-p489)</text>
 </svg>"""
 }
 
@@ -1929,6 +2117,236 @@ FLASHCARDS = {
         {
             "q": "Why may a lesional DH biopsy mislead?",
             "a": "It may lack IgA and C3, giving false-negative IF [CCP p466]."
+        }
+    ],
+    "perio_ch27_pocket_classification_clinical_features": [
+        {
+            "q": "Define a periodontal pocket.",
+            "a": "A pathologically deepened gingival sulcus [CCP p474]."
+        },
+        {
+            "q": "Two ways the sulcus deepens?",
+            "a": "Coronal movement of the margin and apical displacement of the attachment, or both [CCP p474]."
+        },
+        {
+            "q": "What is a pseudopocket?",
+            "a": "A gingival pocket from enlargement without destruction of supporting tissues [CCP p474]."
+        },
+        {
+            "q": "Suprabony versus intrabony base?",
+            "a": "Coronal to bone versus apical to the crest [CCP p475]."
+        },
+        {
+            "q": "Compound pocket?",
+            "a": "Involves two or more tooth surfaces [CCP p475; ECP p255]."
+        },
+        {
+            "q": "Where are spiral pockets most common?",
+            "a": "Furcation areas [CCP p475]."
+        },
+        {
+            "q": "Only reliable way to locate pockets?",
+            "a": "Careful probing along each tooth surface [CCP p475]."
+        },
+        {
+            "q": "Cause of bluish red pocket wall?",
+            "a": "Circulatory stagnation [CCP p476]."
+        },
+        {
+            "q": "Cause of pain on probing?",
+            "a": "Ulceration of the inner pocket wall [CCP p476]."
+        },
+        {
+            "q": "ECP: how to separate pseudo from true pocket?",
+            "a": "Measure attachment level from the CEJ [ECP p262]."
+        },
+        {
+            "q": "Which pocket resists lateral probing with hard tissue?",
+            "a": "Infrabony [ECP p262]."
+        }
+    ],
+    "perio_ch27_pocket_pathogenesis_histopathology": [
+        {
+            "q": "Two mechanisms of collagen loss in the pocket wall?",
+            "a": "Extracellular collagenases/MMPs and fibroblast phagocytosis of fibers [CCP p476]."
+        },
+        {
+            "q": "PMN volume at which JE detaches?",
+            "a": "About 60% or more [CCP p476]."
+        },
+        {
+            "q": "Plasma cell share of the pocket infiltrate?",
+            "a": "About 80% [CCP p478; ECP p259]."
+        },
+        {
+            "q": "JE length at the base of a pocket?",
+            "a": "50 to 100 um [CCP p478]."
+        },
+        {
+            "q": "Where is epithelial degeneration most severe?",
+            "a": "Lateral wall of the pocket [CCP p478]."
+        },
+        {
+            "q": "Is degeneration related to pocket depth?",
+            "a": "Not necessarily [CCP p478]."
+        },
+        {
+            "q": "Organisms reported in pocket tissues?",
+            "a": "P. gingivalis, P. intermedia, A. actinomycetemcomitans [CCP p479]."
+        },
+        {
+            "q": "Size of SEM activity areas?",
+            "a": "About 50 to 200 um [CCP p479]."
+        },
+        {
+            "q": "First line of defense against plaque?",
+            "a": "Neutrophils; the epithelial barrier is second [ECP p258]."
+        },
+        {
+            "q": "What do LPS and leukotoxin do?",
+            "a": "Inhibit neutrophil phagocytosis and killing [ECP p258]."
+        },
+        {
+            "q": "What indicates active breakdown on probing?",
+            "a": "Bleeding on probing [CCP p480]."
+        }
+    ],
+    "perio_ch27_pocket_healing_contents_root_surface": [
+        {
+            "q": "Why do pockets not heal completely?",
+            "a": "Bacterial attack persists and degrades new tissue [CCP p481]."
+        },
+        {
+            "q": "Edematous wall appearance?",
+            "a": "Bluish red, soft, spongy, friable, smooth, shiny [CCP p481]."
+        },
+        {
+            "q": "Fibrotic wall appearance?",
+            "a": "Firm and pink [CCP p481]."
+        },
+        {
+            "q": "Is pus an index of severity?",
+            "a": "No, a secondary sign [CCP p482]."
+        },
+        {
+            "q": "Diseased roots with viable bacteria?",
+            "a": "87% [CCP p482]."
+        },
+        {
+            "q": "Minerals increased on exposed cementum?",
+            "a": "Calcium, magnesium, phosphorus, fluoride [CCP p482]."
+        },
+        {
+            "q": "Thickness of hypermineralized layer?",
+            "a": "10-20 um, up to 50 um [CCP p483]."
+        },
+        {
+            "q": "Dominant root caries organism?",
+            "a": "Actinomyces viscosus [CCP p484]."
+        },
+        {
+            "q": "Root caries prevalence aged 20-64?",
+            "a": "42% [CCP p484]."
+        },
+        {
+            "q": "Width of attached plaque?",
+            "a": "Probably 100-500 um [CCP p484]."
+        },
+        {
+            "q": "JE attachment zone in a pocket?",
+            "a": "Less than 100 um [CCP p484]."
+        }
+    ],
+    "perio_ch27_pocket_activity_bone_treatment": [
+        {
+            "q": "Disease activity concept?",
+            "a": "Episodic bursts of exacerbation followed by remission [CCP p484-p485]."
+        },
+        {
+            "q": "Bacteria of exacerbation?",
+            "a": "Gram-negative, motile, anaerobic [CCP p485]."
+        },
+        {
+            "q": "Site specificity?",
+            "a": "Destruction on a few teeth or surfaces at a time [CCP p485]."
+        },
+        {
+            "q": "Route of infection to the pulp?",
+            "a": "Apical foramen or lateral canals via the PDL [CCP p485]."
+        },
+        {
+            "q": "Mean calculus-to-crest distance?",
+            "a": "1.97 mm [CCP p485]."
+        },
+        {
+            "q": "Plaque-to-bone distance range?",
+            "a": "0.5 to 2.7 mm [CCP p486]."
+        },
+        {
+            "q": "Suprabony bone loss pattern?",
+            "a": "Horizontal [CCP p488]."
+        },
+        {
+            "q": "Intrabony transseptal fibers?",
+            "a": "Oblique over the crest [CCP p488]."
+        },
+        {
+            "q": "Pockets suitable for regeneration (ECP)?",
+            "a": "Infrabony only [ECP p262]."
+        },
+        {
+            "q": "Three headings of pocket treatment (ECP)?",
+            "a": "New attachment, removal of pocket wall, removal of tooth side [ECP p263]."
+        },
+        {
+            "q": "Radiographic activity methods (ECP)?",
+            "a": "Digital subtraction radiography and CADIA [ECP p263]."
+        }
+    ],
+    "perio_ch27_periodontal_abscess_cyst": [
+        {
+            "q": "Synonyms of periodontal abscess?",
+            "a": "Lateral abscess, parietal abscess [CCP p486]."
+        },
+        {
+            "q": "Gingival abscess?",
+            "a": "Outer-surface injury, supporting structures not involved [CCP p486]."
+        },
+        {
+            "q": "Abscess without periodontitis?",
+            "a": "After tooth trauma or endodontic perforation of the lateral root [CCP p488]."
+        },
+        {
+            "q": "Oral hygiene abscess?",
+            "a": "From impacted toothbrush bristle or floss [ECP p264]."
+        },
+        {
+            "q": "ECP types by onset?",
+            "a": "Acute and chronic [ECP p263]."
+        },
+        {
+            "q": "Chronic abscess means?",
+            "a": "Pus drains through a fistula; infection unresolved [CCP p489]."
+        },
+        {
+            "q": "Abscess flora?",
+            "a": "Mainly gram-negative anaerobic rods [CCP p489]."
+        },
+        {
+            "q": "Amoxicillin regimen (ECP)?",
+            "a": "500 mg three times a day for 3 days [ECP p264]."
+        },
+        {
+            "q": "Clindamycin regimen (ECP)?",
+            "a": "600 mg loading then 300 mg four times a day for 3 days [ECP p264]."
+        },
+        {
+            "q": "Cyst site?",
+            "a": "Mandibular canine-premolar area [CCP p489]."
+        },
+        {
+            "q": "Cyst radiograph?",
+            "a": "Radiolucent with radiopaque border; same as abscess [CCP p489]."
         }
     ]
 }

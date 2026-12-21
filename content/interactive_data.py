@@ -90,6 +90,35 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Cellular intrinsic fiber cementum fills resorption lacunae; intermediate (Hopewell-Smith) cementum is about 10 micrometres with enamel-like proteins (CCP p116; ECP p56-p57)."
             }
         ]
+    },
+    "perio_ch27_pocket_classification_clinical_features": {
+            "title": "Pocket Classification Explorer: Four Bases of Classification",
+            "types": [
+                    {
+                            "name": "By tissue destruction",
+                            "badge": "CCP and ECP",
+                            "hemodynamics": "Gingival pocket versus periodontal pocket (ECP adds combined)",
+                            "summary": "Gingival pocket = enlargement without destruction; periodontal pocket = destruction of supporting tissues (CCP p474; ECP p255)."
+                    },
+                    {
+                            "name": "By bone relationship",
+                            "badge": "Suprabony or intrabony",
+                            "hemodynamics": "Base coronal or apical to the crest",
+                            "summary": "Suprabony = horizontal loss; intrabony = vertical angular loss (CCP p475)."
+                    },
+                    {
+                            "name": "By surfaces involved",
+                            "badge": "Simple, compound, complex",
+                            "hemodynamics": "One, two or more, or spiral",
+                            "summary": "Complex or spiral pockets twist around the tooth and are most common in furcations (CCP p475; ECP p255)."
+                    },
+                    {
+                            "name": "By wall and activity (ECP)",
+                            "badge": "Edematous, fibrotic; active, inactive",
+                            "hemodynamics": "Soft tissue wall and episodic activity",
+                            "summary": "Listed by ECP as soft tissue wall types and disease activity types (ECP p256)."
+                    }
+            ]
     }
 }
 
@@ -574,6 +603,121 @@ COMPARISON_PAIRS = [
                 "Gluten-free diet, dapsone"
             ]
         ]
+    },
+    {
+        "id": "comp_gingival_vs_periodontal_pocket",
+        "title": "Gingival Pocket (Pseudopocket) vs Periodontal Pocket (True)",
+        "table": [
+            [
+                "**Mechanism**",
+                "Increased gingival bulk; margin moves coronally",
+                "Apical migration of JE; attachment loss"
+            ],
+            [
+                "**Supporting tissues**",
+                "Not destroyed",
+                "Destroyed; loosening and exfoliation"
+            ],
+            [
+                "**ECP probing rule**",
+                "Probe does not pass the CEJ",
+                "Probe passes beyond the CEJ"
+            ]
+        ]
+    },
+    {
+        "id": "comp_suprabony_intrabony_pocket",
+        "title": "Suprabony vs Intrabony Pocket",
+        "table": [
+            [
+                "**Base**",
+                "Coronal to alveolar bone",
+                "Apical to the crest"
+            ],
+            [
+                "**Bone loss**",
+                "Horizontal",
+                "Vertical (angular)"
+            ],
+            [
+                "**Transseptal fibers**",
+                "Horizontal",
+                "Oblique over the crest"
+            ],
+            [
+                "**Facial and lingual PDL**",
+                "Normal horizontal-oblique",
+                "Follow the angular bone"
+            ],
+            [
+                "**Regeneration (ECP)**",
+                "Not suitable",
+                "Only these respond"
+            ]
+        ]
+    },
+    {
+        "id": "comp_edematous_fibrotic_pocket_wall",
+        "title": "Edematous vs Fibrotic Pocket Wall",
+        "table": [
+            [
+                "**Predominates**",
+                "Exudate and degeneration",
+                "New connective tissue cells and fibers"
+            ],
+            [
+                "**Clinical**",
+                "Bluish red, soft, spongy, friable, shiny",
+                "Firm, pink"
+            ],
+            [
+                "**Nature**",
+                "Extreme of the same process",
+                "Extreme of the same process"
+            ]
+        ]
+    },
+    {
+        "id": "comp_active_inactive_pocket",
+        "title": "Active vs Inactive Pocket",
+        "table": [
+            [
+                "**Clinical**",
+                "Bleeding, more exudate, pus",
+                "Reduced inflammatory response"
+            ],
+            [
+                "**Bone and attachment**",
+                "Lost as the pocket deepens",
+                "Little or none lost"
+            ],
+            [
+                "**Bacteria**",
+                "Gram-negative motile anaerobes, spirochetes",
+                "Gram-positive proliferate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periodontal_abscess_cyst",
+        "title": "Periodontal Abscess vs Periodontal Cyst",
+        "table": [
+            [
+                "**Nature**",
+                "Localized purulent inflammation",
+                "Uncommon lesion with epithelial lining"
+            ],
+            [
+                "**Site**",
+                "Lateral root; pocket wall",
+                "Lateral root, mandibular canine-premolar area"
+            ],
+            [
+                "**Radiograph**",
+                "Radiolucent area",
+                "Radiolucent with radiopaque border; same as abscess"
+            ]
+        ]
     }
 ]
 
@@ -710,6 +854,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Older woman with gingival erosions, thick-roofed oral bullae and conjunctival scarring.",
         "diagnosis": "Mucous membrane (cicatricial) pemphigoid.",
         "viva_pearl": "Refer to an ophthalmologist; systemic steroids when eyes are involved (CCP p460-p461)."
+    },
+    {
+        "id": "spot_perio_pocket_bone_probe",
+        "title": "Hard Resistance on Lateral Probing in a Deep Interproximal Site",
+        "clue": "Probe passes beyond the CEJ and meets hard tissue when pressed laterally; radiograph shows an angular defect.",
+        "diagnosis": "Intrabony (infrabony) pocket.",
+        "viva_pearl": "Base apical to the crest; vertical loss; oblique transseptal fibers; only infrabony pockets respond to regenerative procedures (CCP p486-p488; ECP p262)."
+    },
+    {
+        "id": "spot_perio_fibrotic_wall_ulcer",
+        "title": "Pink Firm Pocket Wall That Bleeds on Probing",
+        "clue": "Outer gingiva looks healthy and fibrotic, but probing is painful and bleeds.",
+        "diagnosis": "Fibrotic pocket wall with ulcerated, inflamed inner lining.",
+        "viva_pearl": "Fibrous tissue walls off the inner inflammation; severe degeneration lies next to the tooth (CCP p481)."
+    },
+    {
+        "id": "spot_perio_root_caries_pocket",
+        "title": "Toothache with No Coronal Decay in a Periodontitis Patient",
+        "clue": "Exposed root has a yellowish leathery area on probing; patient reports sensitivity to sweets.",
+        "diagnosis": "Active root caries of exposed cementum.",
+        "viva_pearl": "Actinomyces viscosus dominant; remove necrotic cementum by scaling and root planing until firm surface (CCP p484)."
+    },
+    {
+        "id": "spot_perio_lateral_abscess",
+        "title": "Tender Swelling Along a Root After Incomplete Calculus Removal",
+        "clue": "Pocket orifice has shrunk shut after scaling; localized pus and a sinus through bone.",
+        "diagnosis": "Periodontal (lateral or parietal) abscess.",
+        "viva_pearl": "Incomplete calculus removal seals the orifice; drains through a fistula to become chronic (CCP p488-p489)."
     }
 ]
 

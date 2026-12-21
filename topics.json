@@ -456,18 +456,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 21,
-    "readingTime": "21 min read",
+    "id": "periodontal-pocket-definition-classification-clinical-features",
+    "title": "Periodontal Pocket: Definition, Classification & Clinical Features",
+    "category": "Periodontal Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 25,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontal-pocket-definition-classification-clinical-features",
+    "order": 25,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "periodontal-pocket-definition-classification-clinical-features"
+    ]
+  },
+  {
+    "id": "pathogenesis-and-histopathology-of-the-periodontal-pocket-soft-tissue-wall-bacterial-invasion-microtopography",
+    "title": "Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)",
+    "category": "Periodontal Diseases",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 26,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/pathogenesis-and-histopathology-of-the-periodontal-pocket-soft-tissue-wall-bacterial-invasion-microtopography",
+    "order": 26,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "pathogenesis-and-histopathology-of-the-periodontal-pocket-soft-tissue-wall-bacterial-invasion-microtopography"
+    ]
+  },
+  {
+    "id": "pocket-as-a-healing-lesion-pocket-contents-pus-and-root-surface-wall-changes-cementum-root-caries-zones",
+    "title": "Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)",
+    "category": "Periodontal Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 27,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/pocket-as-a-healing-lesion-pocket-contents-pus-and-root-surface-wall-changes-cementum-root-caries-zones",
+    "order": 27,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "pocket-as-a-healing-lesion-pocket-contents-pus-and-root-surface-wall-changes-cementum-root-caries-zones"
+    ]
+  },
+  {
+    "id": "disease-activity-site-specificity-attachment-and-bone-loss-suprabony-versus-intrabony-pockets-and-treatment-of-the-pocket",
+    "title": "Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket",
+    "category": "Periodontal Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 28,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/disease-activity-site-specificity-attachment-and-bone-loss-suprabony-versus-intrabony-pockets-and-treatment-of-the-pocket",
+    "order": 28,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "disease-activity-site-specificity-attachment-and-bone-loss-suprabony-versus-intrabony-pockets-and-treatment-of-the-pocket"
+    ]
+  },
+  {
+    "id": "periodontal-abscess-and-periodontal-cyst-formation-classification-microscopy-treatment",
+    "title": "Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment",
+    "category": "Periodontal Diseases",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 29,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontal-abscess-and-periodontal-cyst-formation-classification-microscopy-treatment",
+    "order": 29,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "periodontal-abscess-and-periodontal-cyst-formation-classification-microscopy-treatment"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 24,
+    "readingTime": "24 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 30,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 25,
+    "order": 30,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
