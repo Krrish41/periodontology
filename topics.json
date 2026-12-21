@@ -1,1 +1,154 @@
-[]
+[
+  {
+    "id": "the-gingiva-definitions-classification-macroscopic-features-clinical-landmarks",
+    "title": "The Gingiva: Definitions, Classification, Macroscopic Features & Clinical Landmarks",
+    "category": "Normal Periodontium",
+    "readMinutes": 16,
+    "readingTime": "16 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 1,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/the-gingiva-definitions-classification-macroscopic-features-clinical-landmarks",
+    "order": 1,
+    "tags": [
+      "Normal Periodontium",
+      "perio",
+      "the-gingiva-definitions-classification-macroscopic-features-clinical-landmarks"
+    ]
+  },
+  {
+    "id": "gingival-epithelium-junctional-epithelium-gcf-gingival-connective-tissue-dentogingival-unit",
+    "title": "Gingival Epithelium, Junctional Epithelium, GCF & Gingival Connective Tissue (Dentogingival Unit)",
+    "category": "Normal Periodontium",
+    "readMinutes": 18,
+    "readingTime": "18 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 2,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingival-epithelium-junctional-epithelium-gcf-gingival-connective-tissue-dentogingival-unit",
+    "order": 2,
+    "tags": [
+      "Normal Periodontium",
+      "perio",
+      "gingival-epithelium-junctional-epithelium-gcf-gingival-connective-tissue-dentogingival-unit"
+    ]
+  },
+  {
+    "id": "periodontal-ligament-structure-principal-fibers-cells-functions-theories-of-tooth-support",
+    "title": "Periodontal Ligament: Structure, Principal Fibers, Cells, Functions & Theories of Tooth Support",
+    "category": "Normal Periodontium",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 3,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontal-ligament-structure-principal-fibers-cells-functions-theories-of-tooth-support",
+    "order": 3,
+    "tags": [
+      "Normal Periodontium",
+      "perio",
+      "periodontal-ligament-structure-principal-fibers-cells-functions-theories-of-tooth-support"
+    ]
+  },
+  {
+    "id": "cementum-types-classification-schroeder-schroeder-page-cej-resorption-hypercementosis",
+    "title": "Cementum: Types, Classification (Schroeder; Schroeder & Page), CEJ, Resorption & Hypercementosis",
+    "category": "Normal Periodontium",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 4,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/cementum-types-classification-schroeder-schroeder-page-cej-resorption-hypercementosis",
+    "order": 4,
+    "tags": [
+      "Normal Periodontium",
+      "perio",
+      "cementum-types-classification-schroeder-schroeder-page-cej-resorption-hypercementosis"
+    ]
+  },
+  {
+    "id": "the-alveolar-process-anatomy-histology-remodeling-osseous-defects-mesial-migration",
+    "title": "The Alveolar Process: Anatomy, Histology, Remodeling, Osseous Defects & Mesial Migration",
+    "category": "Normal Periodontium",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 5,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/the-alveolar-process-anatomy-histology-remodeling-osseous-defects-mesial-migration",
+    "order": 5,
+    "tags": [
+      "Normal Periodontium",
+      "perio",
+      "the-alveolar-process-anatomy-histology-remodeling-osseous-defects-mesial-migration"
+    ]
+  },
+  {
+    "id": "development-of-the-attachment-apparatus-hers-cementum-pdl-alveolar-bone-junctional-epithelium",
+    "title": "Development of the Attachment Apparatus: HERS, Cementum, PDL, Alveolar Bone & Junctional Epithelium",
+    "category": "Normal Periodontium",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 6,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/development-of-the-attachment-apparatus-hers-cementum-pdl-alveolar-bone-junctional-epithelium",
+    "order": 6,
+    "tags": [
+      "Normal Periodontium",
+      "perio",
+      "development-of-the-attachment-apparatus-hers-cementum-pdl-alveolar-bone-junctional-epithelium"
+    ]
+  },
+  {
+    "id": "blood-supply-lymphatic-drainage-nerve-supply-of-the-gingiva-pdl-alveolar-bone",
+    "title": "Blood Supply, Lymphatic Drainage & Nerve Supply of the Gingiva, PDL & Alveolar Bone",
+    "category": "Normal Periodontium",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 7,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/blood-supply-lymphatic-drainage-nerve-supply-of-the-gingiva-pdl-alveolar-bone",
+    "order": 7,
+    "tags": [
+      "Normal Periodontium",
+      "perio",
+      "blood-supply-lymphatic-drainage-nerve-supply-of-the-gingiva-pdl-alveolar-bone"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 8,
+    "type": "cheat-sheet",
+    "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "order": 8,
+    "tags": [
+      "Rapid Revision & Cheat Sheet",
+      "perio",
+      "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications"
+    ]
+  }
+]

@@ -1,7 +1,408 @@
 # -*- coding: utf-8 -*-
-"""Interactive classification presets, spotters, and rubrics for Periodontology Pro."""
+"""
+Interactive data presets, comparison pairs, spotters, and 15-mark exam rubric for Periodontology Pro.
+"""
 
-CLASSIFICATION_PRESETS = {}
-SPOTTER_HOTSPOTS = {}
-COMPARISON_PAIRS = []
-EXAM_RUBRIC_CRITERIA = []
+CLASSIFICATION_PRESETS = {
+    "norm_ch04_gingiva_macroscopic_features": {
+        "title": "Nordland and Tarnow (1988) Papillary Height Explorer",
+        "types": [
+            {
+                "name": "Normal",
+                "badge": "Full embrasure",
+                "hemodynamics": "Papilla fills the embrasure | apical to the contact point",
+                "summary": "The papilla tip occupies the entire embrasure space apical to the interdental contact point or area (ECP p37)."
+            },
+            {
+                "name": "Class I",
+                "badge": "Contact point to proximal CEJ",
+                "hemodynamics": "Tip between contact point and proximal CEJ",
+                "summary": "Tip of the interdental papilla lies between the interdental contact point and the level of the proximal CEJ (ECP p37)."
+            },
+            {
+                "name": "Class II",
+                "badge": "At or apical to proximal CEJ",
+                "hemodynamics": "Coronal to the midbuccal CEJ",
+                "summary": "Tip at or apical to the proximal CEJ, but coronal to the midbuccal CEJ (ECP p37)."
+            },
+            {
+                "name": "Class III",
+                "badge": "At or apical to midbuccal CEJ",
+                "hemodynamics": "Greatest loss of papillary height",
+                "summary": "Tip at or apical to the midbuccal CEJ (ECP p37)."
+            }
+        ]
+    },
+    "norm_ch05_periodontal_ligament": {
+        "title": "Principal Fiber Group Explorer: Six PDL Groups",
+        "types": [
+            {
+                "name": "Transseptal",
+                "badge": "Reconstructs after bone loss",
+                "hemodynamics": "Cementum to cementum | over the crest",
+                "summary": "Interproximal support; no bone attachment; reconstructs even after alveolar bone destruction (CCP p110)."
+            },
+            {
+                "name": "Alveolar crest",
+                "badge": "Prevents extrusion",
+                "hemodynamics": "Obliquely apical | cementum to crest",
+                "summary": "Prevents extrusion and resists lateral movement (CCP p110)."
+            },
+            {
+                "name": "Horizontal and oblique",
+                "badge": "Oblique = largest",
+                "hemodynamics": "Lateral force | vertical load",
+                "summary": "Horizontal fibers resist lateral forces; the oblique group is the largest and converts vertical masticatory load to tension on bone (CCP p110)."
+            },
+            {
+                "name": "Apical and interradicular",
+                "badge": "Tipping, rotation, torque",
+                "hemodynamics": "Apex | furcation",
+                "summary": "Apical fibers resist tipping and rotation (ECP p48); interradicular fibers resist torque and vertical forces in multirooted teeth (CCP p110)."
+            }
+        ]
+    },
+    "norm_ch05_cementum": {
+        "title": "Cementum Classification Explorer (Schroeder; Schroeder and Page)",
+        "types": [
+            {
+                "name": "AAC",
+                "badge": "1-15 micrometres",
+                "hemodynamics": "Acellular afibrillar | coronal, on enamel",
+                "summary": "Acellular afibrillar cementum is found on enamel near the CEJ (CCP p115-p116; ECP p56-p57)."
+            },
+            {
+                "name": "AEFC",
+                "badge": "30-230 micrometres",
+                "hemodynamics": "Acellular extrinsic fiber | Sharpey's fibers | cervical",
+                "summary": "Contains Sharpey's fibers; located in the cervical root (CCP p115; ECP p56)."
+            },
+            {
+                "name": "CMSC",
+                "badge": "100-1000 micrometres",
+                "hemodynamics": "Cellular mixed stratified | apical and furcation",
+                "summary": "Found in the apical third and furcations (CCP p115; ECP p56)."
+            },
+            {
+                "name": "CIFC and intermediate",
+                "badge": "Fills lacunae / about 10 micrometres",
+                "hemodynamics": "CIFC repairs resorption | intermediate near HERS",
+                "summary": "Cellular intrinsic fiber cementum fills resorption lacunae; intermediate (Hopewell-Smith) cementum is about 10 micrometres with enamel-like proteins (CCP p116; ECP p56-p57)."
+            }
+        ]
+    }
+}
+
+COMPARISON_PAIRS = [
+    {
+        "id": "comp_attached_gingiva_alveolar_mucosa",
+        "title": "Attached Gingiva vs Alveolar Mucosa",
+        "table": [
+            ["**Color**", "Coral pink", "Darker / more reddish"],
+            ["**Surface texture**", "Stippled, firm, immobile", "Smooth, shiny, loose, movable"],
+            [
+                "**Epithelium**",
+                "Thicker, keratinized/parakeratinized, **rete pegs present**",
+                "Thinner, nonkeratinized, **no rete pegs**"
+            ],
+            [
+                "**Connective tissue**",
+                "Densely packed collagen, moderate vessels, fewer elastic fibers",
+                "Loosely arranged, **more blood vessels**, **more elastic fibers**"
+            ]
+        ]
+    },
+    {
+        "id": "comp_oral_sulcular_junctional",
+        "title": "Oral vs Sulcular vs Junctional Epithelium",
+        "table": [
+            [
+                "**Keratinization**",
+                "Ortho- or parakeratinized",
+                "Nonkeratinized *(can keratinize)*",
+                "Nonkeratinized"
+            ],
+            [
+                "**Strata**",
+                "4 (basale, spinosum, granulosum, corneum)",
+                "2 (basale, spinosum) — no granulosum/corneum",
+                "2 (basale, suprabasal) — no granulosum/corneum"
+            ],
+            ["**Rete pegs**", "**Present**", "Absent *(form in inflammation)*", "Absent"],
+            ["**Cell size / IC space**", "Smaller / narrow", "Intermediate", "**Larger / wide IC spaces**"],
+            ["**Odland bodies / Acid Phos**", "Present / strong", "Absent / negative", "Absent / negative"],
+            [
+                "**Cytokeratins**",
+                "K1, K2, K10–12, K5/14, K6/16 *(±K19)*",
+                "K4/13, K19",
+                "**K5/14, K19** *(no K4/13, no K6/16)*"
+            ],
+            ["**Langerhans cells**", "Present", "Fewer", "Probably absent"],
+            [
+                "**Permeability / PMNs**",
+                "Low / rare",
+                "Semipermeable / low",
+                "**High / heavy PMN traffic**"
+            ],
+            ["**Turnover `[CCP p96]`**", "10–12 days", "Fast", "**1–6 days (fastest)**"]
+        ]
+    },
+    {
+        "id": "comp_fenestration_dehiscence",
+        "title": "Fenestration vs Dehiscence",
+        "table": [
+            [
+                "**Marginal bone**",
+                "**Intact** (bridge of bone coronally)",
+                "**Denuded** (defect extends through margin)"
+            ],
+            ["**Root covering**", "Periosteum + gingiva only", "Periosteum + gingiva only"],
+            ["**Shape**", "Window-like isolated defect", "Cleft/V-shaped extending from margin"],
+            [
+                "**Common site**",
+                "Facial, anterior, bilateral (~20% teeth combined)",
+                "Facial, anterior, bilateral (~20% teeth combined)"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pdl_fiber_groups",
+        "title": "Principal Fiber Groups of the Periodontal Ligament",
+        "table": [
+            [
+                "**PDL (6 groups)** `[CCP p110; ECP p48]`",
+                "**Transseptal** (*interdental ligament*)",
+                "Cementum to cementum interproximally",
+                "Interproximal support; **reconstructs after bone loss**"
+            ],
+            [
+                "",
+                "**Alveolar crest**",
+                "Obliquely apically: cementum → crest/periosteum",
+                "**Prevents extrusion**, resists lateral movement"
+            ],
+            ["", "**Horizontal**", "Right angles: cementum → alveolar bone", "Resists lateral forces"],
+            [
+                "",
+                "**Oblique** *(**LARGEST**)*",
+                "Obliquely coronally: cementum → bone",
+                "Bears **vertical masticatory load** (compression→tension)"
+            ],
+            [
+                "",
+                "**Apical**",
+                "Radiates at apex *(absent on incomplete roots)*",
+                "Resists tipping; **resists rotation** `[ECP p48]`"
+            ],
+            [
+                "",
+                "**Interradicular**",
+                "Furcation cementum → interradicular bone",
+                "Resists torque/vertical forces in multirooted teeth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ccp_ecp_conflict_log",
+        "title": "CCP Reference vs ECP Reference: Discrepancy Log",
+        "table": [
+            [
+                "**Free gingival groove prevalence**",
+                "**~50%** of cases `[p86]`",
+                "**30–40%** of adults `[p35]`",
+                "Retain both"
+            ],
+            [
+                "**Gingival sulcus relation to JE**",
+                "**Coronal** to JE attachment `[p96]`",
+                "Prints \"**apical** to JE\" `[p35]`",
+                "Likely ECP typo; anatomically coronal"
+            ],
+            [
+                "**Gingival margin position**",
+                "\"Just coronal to CEJ\" `[p86]`",
+                "\"**1 mm above CEJ**\" `[p38]`",
+                "Consistent clinically"
+            ],
+            [
+                "**Posterior interdental papilla**",
+                "Flattened buccolingually `[p102]`",
+                "Tent-shaped `[p38]` / flattened `[p37]`",
+                "Retain both"
+            ],
+            [
+                "**Basal lamina collagen**",
+                "Lamina densa = **type IV** `[p92]`",
+                "`[p43]` says **type II**; `[p48]` says **type IV**",
+                "Internal ECP discrepancy; type IV is standard"
+            ],
+            [
+                "**Anchoring fibrils size**",
+                "**750 nm length** `[p92]`",
+                "**20–40 nm diameter** `[p42]`",
+                "Different dimensions measured"
+            ],
+            [
+                "**JE layers (adult)**",
+                "**10–20 layers** (coronal 10–29 cells wide) `[p93]`",
+                "**15–20 layers** `[p41]`",
+                "Close overlap"
+            ],
+            [
+                "**Gingival epithelial turnover**",
+                "**10–12 days** (JE: **1–6 days**; palate/cheek/tongue: **5–6 days**) `[p96]`",
+                "**~1 month** transit time `[p40]`",
+                "Experimental animals vs human estimate"
+            ],
+            [
+                "**Gingival fiber classification**",
+                "**3 groups** + Page et al. (2) `[p97–p98]`",
+                "**5 principal** + \"6 sets\" secondary (**8 listed**) `[p43–p44]`",
+                "Keep both systems"
+            ],
+            [
+                "**Elastin in PDL**",
+                "**Absent** (oxytalan & elaunin only) `[p110]`",
+                "`[p44]` says **present**; `[p49]` says **absent**",
+                "Internal ECP conflict"
+            ],
+            [
+                "**Nonkeratinocytes list**",
+                "3 cell types (no % stated) `[p89]`",
+                "**~10%**; adds **inflammatory cells/lymphocytes** `[p42]`",
+                "Complementary"
+            ],
+            [
+                "**Average PDL width**",
+                "**~0.2 mm** `[p108]`",
+                "**0.25 mm ± 50%** (0.15–0.38 mm) `[p46]`",
+                "Retain both"
+            ],
+            [
+                "**Coolidge mid-age bracket**",
+                "**32–50 yrs** (avg 0.18 mm) `[p113]`",
+                "**32–52 yrs** (avg 0.18 mm) `[p46]`",
+                "Retain both"
+            ],
+            [
+                "**PDL apical fiber function**",
+                "Irregular radiating `[p110]`",
+                "Adds \"**resist rotation**\" `[p48]`",
+                "Complementary"
+            ],
+            [
+                "**Coiled nerve endings (midroot)**",
+                "**Meissner's mechanoreceptors** `[p114]`",
+                "`[p51]` unknown; `[p52]` Meissner's",
+                "Internal ECP discrepancy"
+            ],
+            [
+                "**CEJ-to-alveolar crest distance**",
+                "Young adults **0.75–1.49 mm (avg 1.08 mm)**; old **2.81 mm** `[p123]`",
+                "Usually **2 mm below CEJ** `[p53]`",
+                "Retain both"
+            ],
+            [
+                "**Alveolar bone composition**",
+                "**2/3 inorganic, 1/3 organic** `[p121]` *(65% on p116)*",
+                "**65% inorganic, 35% organic** `[p53]`",
+                "Effectively ~65/35"
+            ],
+            [
+                "**Missing cancellous septum rule**",
+                "Study % (15% mand, 20.8% max) `[p122–p123]`",
+                "Interdental space **<5 mm** (\"kissing roots\") `[p53]`",
+                "Complementary"
+            ],
+            [
+                "**Cementum inorganic %**",
+                "**45–50%** `[p116]`",
+                "`[p57]` **46%**; `[p59]` **45–50%**",
+                "Agree within range"
+            ],
+            [
+                "**Cementum classification author**",
+                "**Schroeder** `[p115]`",
+                "**Schroeder & Page** `[p56]`",
+                "Tag both attributions"
+            ],
+            [
+                "**Bone resorption acids/enzymes**",
+                "Proton pump; **acid phosphatase, cathepsin** `[p121–p122]`",
+                "Adds **citric/lactic acids**, **collagenase, cathepsin B** `[p55]`",
+                "Complementary"
+            ]
+        ]
+    }
+]
+
+SPOTTER_HOTSPOTS = [
+    {
+        "id": "spot_perio_col",
+        "title": "Interdental Col",
+        "clue": "Valley-like depression between the facial and lingual papillae beneath a broad posterior contact, covered by thin nonkeratinized epithelium.",
+        "diagnosis": "Gingival col.",
+        "viva_pearl": "Most frequent site of periodontal disease initiation; absent when there is a diastema (CCP p88; ECP p30)."
+    },
+    {
+        "id": "spot_perio_je",
+        "title": "Epithelium Lacking K4, K13, K6 and K16",
+        "clue": "Nonkeratinized epithelium with wide intercellular spaces, heavy PMN traffic and the fastest turnover.",
+        "diagnosis": "Junctional epithelium (expresses K5, K14, K19).",
+        "viva_pearl": "Internal basal lamina has laminin and no type IV collagen (CCP p94)."
+    },
+    {
+        "id": "spot_perio_ankylosis",
+        "title": "Metallic Percussion Note",
+        "clue": "Tooth with absent mobility, infraocclusion and an obliterated PDL space.",
+        "diagnosis": "Ankylosis (fusion of cementum and alveolar bone).",
+        "viva_pearl": "Signs are reliable when at least 20% of the root surface is involved; implants behave like ankylosed teeth (CCP p119)."
+    },
+    {
+        "id": "spot_perio_cej",
+        "title": "Cervical Sensitivity after Recession",
+        "clue": "Enamel and cementum fail to meet at the CEJ and dentin is exposed.",
+        "diagnosis": "CEJ gap configuration (5-10%).",
+        "viva_pearl": "Overlap 60-65% is the most common; butt joint 30% (CCP p116; ECP p59)."
+    },
+    {
+        "id": "spot_perio_fenestration",
+        "title": "Window in the Facial Bone",
+        "clue": "Isolated oval root exposure covered by periosteum and gingiva with intact crestal bone.",
+        "diagnosis": "Fenestration (a V-shaped loss through the crest would be a dehiscence).",
+        "viva_pearl": "About 20% of teeth, facial, anterior and often bilateral (CCP p124-p125)."
+    }
+]
+
+EXAM_RUBRIC_CRITERIA = [
+    {
+        "section": "1. Verbatim Definitions (Both Books)",
+        "weight": "2 Marks",
+        "criteria": "Exact CCP and ECP definitions with acronym and page; both quoted when they differ."
+    },
+    {
+        "section": "2. Classifications",
+        "weight": "3 Marks",
+        "criteria": "Nordland and Tarnow, Schroeder and Schroeder and Page, fiber classifications, Listgarten, with all classes."
+    },
+    {
+        "section": "3. Anatomy, Histology & Landmarks",
+        "weight": "4 Marks",
+        "criteria": "Structure, cells, fibers and numbers for gingiva, JE, PDL, cementum and alveolar bone; each landmark with its significance."
+    },
+    {
+        "section": "4. CCP versus ECP Conflicts & Numbers",
+        "weight": "2 Marks",
+        "criteria": "Free gingival groove 50% versus 30-40%, PDL width, JE turnover, CEJ-to-crest distance, quoted with the source acronym."
+    },
+    {
+        "section": "5. Comparisons & Viva Pearls",
+        "weight": "2 Marks",
+        "criteria": "Attached gingiva versus alveolar mucosa, oral versus sulcular versus junctional epithelium, fenestration versus dehiscence."
+    },
+    {
+        "section": "6. Must-Draw Labelled Schematics",
+        "weight": "2 Marks",
+        "criteria": "Gingival landmarks, six PDL fiber groups, CEJ configurations, fenestration and dehiscence."
+    }
+]

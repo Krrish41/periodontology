@@ -1,10 +1,595 @@
 # -*- coding: utf-8 -*-
-"""Original inline SVG schematics, analogies, and flashcards for Periodontology Pro."""
+"""
+Original inline SVG schematics, analogies, and active-recall flashcards for Periodontology Pro.
+Zero textbook images or Unicode emojis. Schematics are original and labelled.
+"""
+
+_SCHEMATICS = {
+    "norm_ch04_gingiva_macroscopic_features": """<div style="display:flex; flex-direction:column; gap:16px;">
+<svg viewBox="0 0 640 250" width="100%" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #cbd5e1;border-radius:6px;background:#fff;margin:8px 0;">
+  <text x="16" y="22" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. A: Anatomic Landmarks of Gingiva &amp; Dentogingival Junction</text>
+  <!-- Tooth -->
+  <path d="M120,40 L190,40 L190,115 C190,130 182,140 178,225 L132,225 C128,140 120,130 120,115 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <path d="M120,40 L190,40 L190,115 L120,115 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="137" y="82" font-family="sans-serif" font-size="11" fill="#334155">Enamel</text>
+  <text x="139" y="165" font-family="sans-serif" font-size="10" fill="#78350f">Dentin</text>
+  <line x1="190" y1="115" x2="120" y2="115" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="90" y="119" font-family="sans-serif" font-size="10" font-weight="bold" fill="#dc2626">CEJ</text>
+  <!-- Alveolar bone -->
+  <path d="M210,145 L265,145 L275,225 L200,225 Z" fill="#d6d3d1" stroke="#57534e" stroke-width="1.5"/>
+  <text x="215" y="192" font-family="sans-serif" font-size="10" fill="#44403c">Alveolar</text>
+  <text x="223" y="204" font-family="sans-serif" font-size="10" fill="#44403c">bone</text>
+  <!-- PDL -->
+  <rect x="190" y="145" width="14" height="80" fill="#fed7aa" stroke="#ea580c" stroke-width="1"/>
+  <!-- Gingiva -->
+  <path d="M190,115 C195,90 212,68 228,74 C244,80 262,102 272,118 L286,185 L286,225 L275,225 L265,145 L210,145 L190,145 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.5"/>
+  <!-- Alveolar mucosa -->
+  <rect x="286" y="185" width="18" height="40" fill="#f87171" stroke="#991b1b" stroke-width="1"/>
+  <!-- Free gingival groove -->
+  <path d="M250,94 Q256,100 261,103" fill="none" stroke="#881337" stroke-width="1.5"/>
+  <!-- Labels -->
+  <line x1="200" y1="88" x2="360" y2="54" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="57" font-family="sans-serif" font-size="10" fill="#0f172a">Gingival sulcus (0 mm ideal; 2-3 mm probing)</text>
+  <line x1="228" y1="74" x2="360" y2="78" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="81" font-family="sans-serif" font-size="10" fill="#0f172a">Marginal / free gingiva (~1 mm wide)</text>
+  <line x1="256" y1="99" x2="360" y2="103" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="106" font-family="sans-serif" font-size="10" fill="#0f172a">Free gingival groove (50% CCP; 30-40% ECP)</text>
+  <line x1="196" y1="128" x2="360" y2="128" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="131" font-family="sans-serif" font-size="10" fill="#0f172a">Junctional epithelium (0.25-1.35 mm; IBL + EBL)</text>
+  <line x1="274" y1="145" x2="360" y2="154" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="157" font-family="sans-serif" font-size="10" fill="#0f172a">Attached gingiva (stippled, keratinized)</text>
+  <line x1="286" y1="185" x2="360" y2="181" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="184" font-family="sans-serif" font-size="10" fill="#0f172a">Mucogingival junction (MGJ — stationary)</text>
+  <line x1="296" y1="208" x2="360" y2="207" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="210" font-family="sans-serif" font-size="10" fill="#0f172a">Alveolar mucosa (nonkeratinized, red, loose)</text>
+  <line x1="197" y1="220" x2="360" y2="231" stroke="#334155" stroke-width="1"/>
+  <text x="366" y="234" font-family="sans-serif" font-size="10" fill="#0f172a">PDL (~0.2 mm CCP; 0.25+/-50% ECP) &amp; bone crest</text>
+</svg>
+<svg viewBox="0 0 640 176" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="176" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Gottlieb and Orban: Four Stages of Passive Eruption (CCP Reference p104)</text>
+<rect x="20.0" y="40" width="138.0" height="100" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Stage 1</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Base of gingival sulcus</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">on enamel</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">Junctional epithelium</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">entirely on enamel</text>
+<line x1="160.0" y1="90.0" x2="172.0" y2="90.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,86.0 176.0,90.0 170.0,94.0" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="100" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Stage 2</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">Base of sulcus on</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">enamel</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">JE part on enamel, part</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">on cementum</text>
+<line x1="314.0" y1="90.0" x2="326.0" y2="90.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,86.0 330.0,90.0 324.0,94.0" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="100" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Stage 3</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Base of sulcus at the</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">CEJ</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">JE entirely on cementum</text>
+<line x1="468.0" y1="90.0" x2="480.0" y2="90.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,86.0 484.0,90.0 478.0,94.0" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="100" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">Stage 4</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">Base of sulcus on</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">cementum (exposed)</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">JE farther apically on</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">cementum</text>
+<text x="320" y="166" font-size="9" fill="#64748b" text-anchor="middle">JE-to-crest distance stays constant at 1.07 mm (Gargiulo, Wentz and Orban 1961)</text>
+</svg>
+</div>""",
+    "norm_ch04_gingival_epithelium_je_gcf_connective_tissue": """<svg viewBox="0 0 640 256" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="256" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Epithelium-Connective Tissue Interface (CCP p90-p92; ECP p40, p43)</text>
+<rect x="24" y="38" width="250" height="34" fill="#dbeafe" stroke="#0369a1" stroke-width="1.5" rx="4"/>
+<text x="34" y="59" font-size="10.5" font-weight="bold" fill="#0f172a">Desmosomes and hemidesmosomes</text>
+<text x="290" y="59" font-size="9.5" fill="#334155">Attachment plaques, tonofilaments, OL/IL</text>
+<line x1="274" y1="55.0" x2="286" y2="55.0" stroke="#94a3b8"/>
+<rect x="24" y="78" width="250" height="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5" rx="4"/>
+<text x="34" y="99" font-size="10.5" font-weight="bold" fill="#0f172a">Lamina lucida (about 400 A; laminin)</text>
+<text x="290" y="99" font-size="9.5" fill="#334155">Clear layer immediately beneath the basal cells</text>
+<line x1="274" y1="95.0" x2="286" y2="95.0" stroke="#94a3b8"/>
+<rect x="24" y="118" width="250" height="34" fill="#fef9c3" stroke="#b45309" stroke-width="1.5" rx="4"/>
+<text x="34" y="139" font-size="10.5" font-weight="bold" fill="#0f172a">Lamina densa (type IV collagen)</text>
+<text x="290" y="139" font-size="9.5" fill="#334155">Dense layer of the basal lamina</text>
+<line x1="274" y1="135.0" x2="286" y2="135.0" stroke="#94a3b8"/>
+<rect x="24" y="158" width="250" height="34" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" rx="4"/>
+<text x="34" y="179" font-size="10.5" font-weight="bold" fill="#0f172a">Anchoring fibrils</text>
+<text x="290" y="179" font-size="9.5" fill="#334155">750 nm length (CCP p92) versus 20-40 nm diameter (ECP p42)</text>
+<line x1="274" y1="175.0" x2="286" y2="175.0" stroke="#94a3b8"/>
+<rect x="24" y="198" width="250" height="34" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" rx="4"/>
+<text x="34" y="213" font-size="10.5" font-weight="bold" fill="#0f172a">Gingival connective tissue (lamina</text>
+<text x="34" y="225" font-size="10.5" font-weight="bold" fill="#0f172a">propria)</text>
+<text x="290" y="219" font-size="9.5" fill="#334155">Collagen bundles beneath the basement membrane</text>
+<line x1="274" y1="215.0" x2="286" y2="215.0" stroke="#94a3b8"/>
+</svg>""",
+    "norm_ch05_periodontal_ligament": """<svg viewBox="0 0 640 240" width="100%" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #cbd5e1;border-radius:6px;background:#fff;margin:8px 0;">
+  <text x="16" y="22" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. B: Six Principal Fiber Groups of the Periodontal Ligament</text>
+  <!-- Multirooted schematic on left -->
+  <path d="M90,38 L190,38 L190,82 L175,212 L152,212 L140,145 L128,212 L105,212 L90,82 Z" fill="#fef9c3" stroke="#713f12" stroke-width="1.5"/>
+  <!-- Bone socket -->
+  <path d="M62,92 L62,228 L218,228 L218,92 L198,92 L182,218 L148,218 L140,158 L132,218 L98,218 L82,92 Z" fill="#e7e5e4" stroke="#57534e" stroke-width="1.3"/>
+  <!-- Alveolar crest fibers -->
+  <line x1="90" y1="84" x2="72" y2="96" stroke="#dc2626" stroke-width="2"/>
+  <line x1="190" y1="84" x2="208" y2="96" stroke="#dc2626" stroke-width="2"/>
+  <!-- Horizontal -->
+  <line x1="94" y1="112" x2="74" y2="112" stroke="#2563eb" stroke-width="2"/>
+  <line x1="95" y1="120" x2="74" y2="120" stroke="#2563eb" stroke-width="2"/>
+  <line x1="186" y1="112" x2="206" y2="112" stroke="#2563eb" stroke-width="2"/>
+  <!-- Oblique -->
+  <line x1="98" y1="142" x2="76" y2="132" stroke="#16a34a" stroke-width="2"/>
+  <line x1="100" y1="158" x2="78" y2="148" stroke="#16a34a" stroke-width="2"/>
+  <line x1="102" y1="174" x2="80" y2="164" stroke="#16a34a" stroke-width="2"/>
+  <line x1="182" y1="142" x2="204" y2="132" stroke="#16a34a" stroke-width="2"/>
+  <line x1="180" y1="158" x2="202" y2="148" stroke="#16a34a" stroke-width="2"/>
+  <line x1="178" y1="174" x2="200" y2="164" stroke="#16a34a" stroke-width="2"/>
+  <!-- Apical -->
+  <line x1="116" y1="212" x2="110" y2="225" stroke="#9333ea" stroke-width="2"/>
+  <line x1="105" y1="208" x2="92" y2="220" stroke="#9333ea" stroke-width="2"/>
+  <line x1="164" y1="212" x2="170" y2="225" stroke="#9333ea" stroke-width="2"/>
+  <line x1="175" y1="208" x2="188" y2="220" stroke="#9333ea" stroke-width="2"/>
+  <!-- Interradicular -->
+  <line x1="140" y1="145" x2="140" y2="158" stroke="#ea580c" stroke-width="2"/>
+  <line x1="135" y1="148" x2="131" y2="160" stroke="#ea580c" stroke-width="2"/>
+  <line x1="145" y1="148" x2="149" y2="160" stroke="#ea580c" stroke-width="2"/>
+  <!-- Transseptal indicator -->
+  <line x1="35" y1="80" x2="90" y2="80" stroke="#0891b2" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="190" y1="80" x2="245" y2="80" stroke="#0891b2" stroke-width="2" stroke-dasharray="4,2"/>
+  <!-- Legend -->
+  <g font-family="sans-serif" font-size="11" fill="#0f172a">
+    <rect x="275" y="48" width="14" height="6" fill="#0891b2"/><text x="296" y="55">1. Transseptal (interdental; cementum to cementum)</text>
+    <rect x="275" y="76" width="14" height="6" fill="#dc2626"/><text x="296" y="83">2. Alveolar crest (prevent extrusion, lateral load)</text>
+    <rect x="275" y="104" width="14" height="6" fill="#2563eb"/><text x="296" y="111">3. Horizontal (right angles; resist lateral load)</text>
+    <rect x="275" y="132" width="14" height="6" fill="#16a34a"/><text x="296" y="139">4. Oblique (LARGEST; resist vertical load)</text>
+    <rect x="275" y="160" width="14" height="6" fill="#9333ea"/><text x="296" y="167">5. Apical (radiate at apex; resist rotation [ECP])</text>
+    <rect x="275" y="188" width="14" height="6" fill="#ea580c"/><text x="296" y="195">6. Interradicular (furcation of multirooted teeth)</text>
+    <text x="275" y="220" font-size="9.5" fill="#475569">Note: Transseptal has no osseous attachment; reconstructed after bone loss.</text>
+  </g>
+</svg>""",
+    "norm_ch05_cementum": """<svg viewBox="0 0 640 165" width="100%" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #cbd5e1;border-radius:6px;background:#fff;margin:8px 0;">
+  <text x="16" y="22" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. C: Three Configurations of the Cementoenamel Junction (CEJ)</text>
+  <!-- A: Gap -->
+  <g transform="translate(50,38)">
+    <rect x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
+    <path d="M0,0 L12,0 L12,35 Q8,42 0,40 Z" fill="#cbd5e1" stroke="#334155"/>
+    <rect x="0" y="52" width="10" height="38" fill="#fca5a5" stroke="#991b1b"/>
+    <text x="22" y="49" font-family="sans-serif" font-size="9.5" fill="#b91c1c">Dentin gap</text>
+    <text x="5" y="108" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">A. Gap: 5-10%</text>
+  </g>
+  <!-- B: Butt joint -->
+  <g transform="translate(260,38)">
+    <rect x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
+    <path d="M0,0 L12,0 L12,45 L0,45 Z" fill="#cbd5e1" stroke="#334155"/>
+    <rect x="0" y="45" width="10" height="45" fill="#fca5a5" stroke="#991b1b"/>
+    <text x="22" y="49" font-family="sans-serif" font-size="9.5" fill="#334155">Edge-to-edge</text>
+    <text x="2" y="108" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">B. Butt joint: 30%</text>
+  </g>
+  <!-- C: Overlap -->
+  <g transform="translate(470,38)">
+    <rect x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
+    <path d="M0,0 L12,0 L12,46 L0,46 Z" fill="#cbd5e1" stroke="#334155"/>
+    <path d="M-2,34 L2,34 L2,90 L-2,90 Z" fill="#fca5a5" stroke="#991b1b"/>
+    <text x="20" y="49" font-family="sans-serif" font-size="9.5" fill="#15803d">Overlap</text>
+    <text x="-8" y="108" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">C. Overlap: 60-65%</text>
+  </g>
+</svg>""",
+    "norm_ch05_alveolar_process": """<svg viewBox="0 0 640 165" width="100%" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #cbd5e1;border-radius:6px;background:#fff;margin:8px 0;">
+  <text x="16" y="22" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. D: Alveolar Bone Defects — Fenestration vs Dehiscence (~20% of teeth)</text>
+  <!-- Fenestration -->
+  <g transform="translate(80,35)">
+    <path d="M25,0 L85,0 L78,105 C78,118 32,118 32,105 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+    <path d="M12,35 L98,35 L92,112 L18,112 Z" fill="#d6d3d1" stroke="#57534e" stroke-width="1.3"/>
+    <ellipse cx="55" cy="72" rx="18" ry="20" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+    <text x="18" y="126" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">Fenestration (intact margin)</text>
+  </g>
+  <!-- Dehiscence -->
+  <g transform="translate(380,35)">
+    <path d="M25,0 L85,0 L78,105 C78,118 32,118 32,105 Z" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+    <path d="M12,35 L36,35 L42,88 Q55,100 68,88 L74,35 L98,35 L92,112 L18,112 Z" fill="#d6d3d1" stroke="#57534e" stroke-width="1.3"/>
+    <text x="55" y="56" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#92400e">Exposed</text>
+    <text x="55" y="66" font-family="sans-serif" font-size="7.5" text-anchor="middle" fill="#92400e">root</text>
+    <text x="14" y="126" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">Dehiscence (margin involved)</text>
+  </g>
+</svg>""",
+    "norm_ch05_development_of_attachment_apparatus": """<svg viewBox="0 0 640 244" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="244" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Hertwig's Epithelial Root Sheath (HERS): Sequence (CCP p125; ECP p30-p31)</text>
+<rect x="20.0" y="40" width="138.0" height="168" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">1. Crown complete</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Stratum intermedium and</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">stellate reticulum</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">disappear</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">Outer and inner enamel</text>
+<text x="29.0" y="129.0" font-size="9.5" fill="#1e293b">epithelia unite as two-</text>
+<text x="29.0" y="142.5" font-size="9.5" fill="#1e293b">layered HERS</text>
+<line x1="160.0" y1="124.0" x2="172.0" y2="124.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,120.0 176.0,124.0 170.0,128.0" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="168" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">2. Epithelial</text>
+<text x="182.0" y="71.0" font-size="10.5" font-weight="bold" fill="#15803d">diaphragm</text>
+<text x="183.0" y="89.0" font-size="9.5" fill="#1e293b">Bends horizontally at</text>
+<text x="183.0" y="102.5" font-size="9.5" fill="#1e293b">the future CEJ</text>
+<text x="183.0" y="116.0" font-size="9.5" fill="#1e293b">Separates dental</text>
+<text x="183.0" y="129.5" font-size="9.5" fill="#1e293b">follicle from dental</text>
+<text x="183.0" y="143.0" font-size="9.5" fill="#1e293b">papilla</text>
+<text x="183.0" y="156.5" font-size="9.5" fill="#1e293b">Multirooted: tonguelike</text>
+<text x="183.0" y="170.0" font-size="9.5" fill="#1e293b">extensions divide the</text>
+<text x="183.0" y="183.5" font-size="9.5" fill="#1e293b">roots</text>
+<line x1="314.0" y1="124.0" x2="326.0" y2="124.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,120.0 330.0,124.0 324.0,128.0" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="168" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">3. Root dentin forms</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">HERS fragments</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">Clusters and strands</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">remain as epithelial</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">cell rests of Malassez</text>
+<line x1="468.0" y1="124.0" x2="480.0" y2="124.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,120.0 484.0,124.0 478.0,128.0" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="168" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">4. Cementoblasts</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">Follicle cells contact</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">dentin and</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">differentiate into</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">cementoblasts</text>
+<text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">Cementoid, then</text>
+<text x="491.0" y="142.5" font-size="9.5" fill="#1e293b">mineralization</text>
+<text x="320" y="234" font-size="9" fill="#64748b" text-anchor="middle">HERS determines root shape; ECP p30 notes the 10 micrometre hyaline layer of Hopewell-Smith</text>
+</svg>""",
+    "norm_ch04_05_blood_supply_lymphatics_nerve_supply": """<svg viewBox="0 0 640 189" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="189" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Three Sources of Blood Supply (CCP p99-p101, p128; ECP p45, p49-p50)</text>
+<rect x="20.0" y="40" width="192.0" height="114" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Gingiva</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">1. Supraperiosteal arterioles</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">2. PDL vessels</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">3. Interdental septal crest</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">arterioles</text>
+<rect x="224.0" y="40" width="192.0" height="114" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="232.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Periodontal ligament</text>
+<text x="233.0" y="75.0" font-size="9.5" fill="#1e293b">1. Apical (dental) vessels</text>
+<text x="233.0" y="88.5" font-size="9.5" fill="#1e293b">2. Transalveolar / interradicular</text>
+<text x="233.0" y="102.0" font-size="9.5" fill="#1e293b">vessels</text>
+<text x="233.0" y="115.5" font-size="9.5" fill="#1e293b">3. Gingival / interdental vessels</text>
+<rect x="428.0" y="40" width="192.0" height="114" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="436.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Alveolar bone</text>
+<text x="437.0" y="75.0" font-size="9.5" fill="#1e293b">1. Inferior and superior alveolar</text>
+<text x="437.0" y="88.5" font-size="9.5" fill="#1e293b">arteries (nutrient canals)</text>
+<text x="437.0" y="102.0" font-size="9.5" fill="#1e293b">2. Dental arterioles through PDL</text>
+<text x="437.0" y="115.5" font-size="9.5" fill="#1e293b">and cribriform plate</text>
+<text x="437.0" y="129.0" font-size="9.5" fill="#1e293b">3. Periosteal / cortical vessels</text>
+<text x="320" y="179" font-size="9" fill="#64748b" text-anchor="middle">Lymph: mandibular incisors to submental; maxillary palatal to deep cervical; the rest to submandibular nodes</text>
+</svg>"""
+}
+
+
+def generate_svg_schematic(ch_id, title=""):
+    """Return an original inline SVG schematic by chapter ID, or an empty string if none exists."""
+    return _SCHEMATICS.get(ch_id, "")
+
 
 LAYMAN_ANALOGIES = {}
-FLASHCARDS = {}
 
-
-def generate_svg_schematic(diagram_id: str) -> str:
-    """Return an original inline SVG schematic by ID, or empty string if unknown."""
-    return ""
+FLASHCARDS = {
+    "norm_ch04_gingiva_macroscopic_features": [
+        {
+            "q": "Why is the interdental col the most frequent site of periodontal disease initiation?",
+            "a": "It is a valley-like depression beneath broad posterior contacts covered by thin, nonkeratinized stratified squamous epithelium (often with extensions into CT), making it vulnerable to plaque retention and microbial penetration [CCP p88; ECP p30, p37]."
+        },
+        {
+            "q": "What is the difference between attached gingiva width and keratinized gingiva width?",
+            "a": "Attached gingiva extends from the mucogingival junction (MGJ) to the projection of the bottom of the gingival sulcus/pocket. Keratinized gingiva equals attached gingiva plus marginal gingiva [CCP p87]."
+        },
+        {
+            "q": "Why is there no mucogingival junction on the palate?",
+            "a": "The palatal attached gingiva blends imperceptibly with the equally firm, resilient, keratinized palatal mucosa [CCP p87; ECP p35]."
+        },
+        {
+            "q": "Which tissue genetically determines whether gingival epithelium keratinizes?",
+            "a": "The underlying connective tissue (demonstrated by Karring et al.'s free gingival graft transplantation experiments) [CCP p103]."
+        },
+        {
+            "q": "Three zones of oral mucosa?",
+            "a": "Masticatory, specialized, lining. [CCP p86]"
+        },
+        {
+            "q": "Only clinically visible component of periodontium?",
+            "a": "Gingiva. [ECP p29]"
+        },
+        {
+            "q": "Most prevalent surface keratinization of human gingiva?",
+            "a": "Parakeratinized. [CCP p92]"
+        },
+        {
+            "q": "Order of keratinization (most to least)?",
+            "a": "Palate > gingiva > ventral tongue > cheek. [CCP p92]"
+        },
+        {
+            "q": "Narrowest attached gingiva (facial)?",
+            "a": "Mandibular first premolar (1.8 mm). [CCP p87]"
+        },
+        {
+            "q": "Widest attached gingiva (facial)?",
+            "a": "Maxillary incisors (3.5–4.5 mm). [CCP p87]"
+        }
+    ],
+    "norm_ch04_gingival_epithelium_je_gcf_connective_tissue": [
+        {
+            "q": "Which epithelial cytokeratin pattern uniquely identifies junctional epithelium?",
+            "a": "JE is the only stratified nonkeratinized oral epithelium that does not express K4 or K13, and despite rapid turnover it lacks K6 and K16; it expresses K5, K14, and K19 [CCP p94]."
+        },
+        {
+            "q": "Does the internal basal lamina of JE contain type IV collagen?",
+            "a": "No. Unlike the external basal lamina, the internal basal lamina contains laminin (produced by JE cells) and no type IV collagen [CCP p94]."
+        },
+        {
+            "q": "Why do clinicians differentiate histologic sulcus depth from clinical probing depth?",
+            "a": "Histologic depth averages 1.8 mm (0–6 mm; ideal germ-free = 0 mm), whereas normal clinical probing depth is 2–3 mm because the metallic probe tip penetrates slightly into tissue [CCP p86–p87]."
+        },
+        {
+            "q": "Principal cell of gingival epithelium?",
+            "a": "Keratinocyte (~90%). [ECP p38]"
+        },
+        {
+            "q": "Enzyme in Odland bodies (keratinosomes)?",
+            "a": "Acid phosphatase. [CCP p91]"
+        },
+        {
+            "q": "Enzyme in melanocytes?",
+            "a": "Tyrosinase (tyrosine → DOPA → melanin). [CCP p91]"
+        },
+        {
+            "q": "Granules inside Langerhans cells?",
+            "a": "Birbeck (g-specific) granules. [CCP p92]"
+        },
+        {
+            "q": "Are Langerhans cells present in normal JE?",
+            "a": "Probably absent. [CCP p92; ECP p61]"
+        },
+        {
+            "q": "What are Merkel cells?",
+            "a": "Tactile perceptors in deeper epithelial layers. [CCP p92]"
+        },
+        {
+            "q": "What does glycogen vary inversely with in gingiva?",
+            "a": "Keratinization and inflammation. [CCP p92]"
+        }
+    ],
+    "norm_ch05_periodontal_ligament": [
+        {
+            "q": "Which PDL principal fiber group is largest, and which resists extrusion?",
+            "a": "Oblique fibers are the largest group (convert vertical axial loads into tension on bone). Alveolar crest fibers prevent extrusion and resist lateral movement [CCP p110; ECP p48]."
+        },
+        {
+            "q": "Which fiber group reconstructs even after alveolar bone destruction?",
+            "a": "Transseptal fibers (run from cementum to cementum across the interdental crest without osseous attachment) [CCP p110; ECP p62]."
+        },
+        {
+            "q": "What happens in the viscoelastic theory of tooth support when a tooth is loaded?",
+            "a": "Extracellular fluid escapes into marrow spaces via cribriform plate foramina (most abundant cervically) → fibers tighten → blood vessel stenosis → arterial back pressure → vessel ballooning → ultrafiltrate replenishes fluid [CCP p112; ECP p52]."
+        },
+        {
+            "q": "Why do 'high' restorations require checking again after 2–5 minutes?",
+            "a": "Because of the viscoelastic rebound effect of the PDL following axial depression/intrusion under loading [CCP p114]."
+        },
+        {
+            "q": "Four historical synonyms of PDL?",
+            "a": "Desmodont, gomphosis, pericementum, alveolodental ligament (or periodontal membrane). [ECP p46]"
+        },
+        {
+            "q": "Shape of the PDL space?",
+            "a": "Hourglass (narrowest at midroot). [CCP p113]"
+        },
+        {
+            "q": "Axis of rotation in single-rooted vs multirooted teeth?",
+            "a": "Single: apical/middle third junction; Multi: interradicular bone/furcation. [CCP p113]"
+        },
+        {
+            "q": "Mesial vs distal PDL width?",
+            "a": "Thinner mesially (due to physiologic mesial migration). [CCP p113]"
+        },
+        {
+            "q": "Amino acid used to quantify collagen content?",
+            "a": "Hydroxyproline. [CCP p109]"
+        },
+        {
+            "q": "Collagen type unique to developing PDL alignment?",
+            "a": "Type XII. [CCP p109]"
+        }
+    ],
+    "norm_ch05_cementum": [
+        {
+            "q": "Which cementum type fills resorption lacunae, and which is found on enamel?",
+            "a": "Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115–p116; ECP p56–p57]."
+        },
+        {
+            "q": "How do you differentiate hypercementosis from periapical cemental dysplasia radiographically?",
+            "a": "In hypercementosis, the radiolucent PDL space and radiopaque lamina dura lie outside/envelop the lesion. Periapical cemental dysplasia, condensing osteitis, and osteopetrosis lie outside the PDL/lamina dura [CCP p117]."
+        },
+        {
+            "q": "What are the clinical diagnostic signs of ankylosis, and when are they reliable?",
+            "a": "Loss of physiologic mobility, metallic percussion sound, infraocclusion, loss of proprioception, and obliterated PDL space. Mobility and percussion are reliable only when >=20% of the root surface is affected [CCP p119]."
+        },
+        {
+            "q": "Why does a titanium dental implant never develop a true periodontal pocket?",
+            "a": "Bone contacts the implant directly (permanent \"ankylosis\"); apical proliferation of epithelium along the root — required for pocket formation — cannot occur [CCP p119]."
+        },
+        {
+            "q": "Color and vascularity of cementum?",
+            "a": "Light yellow, lacks luster, avascular. [CCP p115; ECP p59]"
+        },
+        {
+            "q": "Most common CEJ relationship?",
+            "a": "Cementum overlaps enamel (60–65%). [CCP p116]"
+        },
+        {
+            "q": "CEJ relationship causing sensitivity after recession?",
+            "a": "Gap — enamel & cementum fail to meet (5–10%). [CCP p116]"
+        },
+        {
+            "q": "Cementum type filling resorption lacunae?",
+            "a": "Cellular intrinsic fiber cementum (CIFC). [CCP p116]"
+        },
+        {
+            "q": "Only true neoplasm of cementum?",
+            "a": "Cementoblastoma (cementoma is fibro-osseous). [ECP p60]"
+        },
+        {
+            "q": "Condition with total absence of cementum?",
+            "a": "Hypophosphatasia. [ECP p60]"
+        }
+    ],
+    "norm_ch05_alveolar_process": [
+        {
+            "q": "What are the four synonyms of the inner socket wall?",
+            "a": "Alveolar bone proper, cribriform plate, bundle bone, and lamina dura [CCP p119, p122; ECP p53]."
+        },
+        {
+            "q": "What are the perforating canals of Zuckerkandl and Hirschfeld?",
+            "a": "Nutrient canals in the interdental and interradicular septa that transmit interdental/interradicular arteries, veins, lymphatics, and nerves [ECP p53]."
+        },
+        {
+            "q": "Cytokine from osteoblasts fusing monocytes into osteoclasts?",
+            "a": "Leukemia-inhibiting factor (LIF). [CCP p121; ECP p55]"
+        },
+        {
+            "q": "Bone defect with intact marginal bone vs denuded margin?",
+            "a": "Fenestration (intact) vs Dehiscence (denuded). [CCP p124–p125]"
+        },
+        {
+            "q": "State the verbatim definition of Alveolar Process.",
+            "a": "The alveolar process is the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli). [CCP p119; ECP p52]"
+        },
+        {
+            "q": "State the verbatim definition of Bundle Bone.",
+            "a": "Bundle bone is the term given to bone adjacent to the periodontal ligament that contains a great number of Sharpey's fibers. [CCP p122]"
+        },
+        {
+            "q": "State the verbatim definition of Fenestration & Dehiscence.",
+            "a": "Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence. [CCP p124–p125]"
+        },
+        {
+            "q": "State the verbatim definition of Coupling.",
+            "a": "This interdependency of osteoblasts and osteoclasts in remodeling is called coupling. [CCP p121]"
+        },
+        {
+            "q": "State the verbatim definition of Physiologic Mesial Migration.",
+            "a": "With time and wear, the proximal contact areas of the teeth are flattened, and the teeth tend to move mesially. This is referred to as physiologic mesial migration. [CCP p126]"
+        },
+        {
+            "q": "State the verbatim definition of Trauma from Occlusion.",
+            "a": "Forces that exceed the adaptive capacity of the periodontium produce injury called trauma from occlusion. [CCP p127]"
+        }
+    ],
+    "norm_ch05_development_of_attachment_apparatus": [
+        {
+            "q": "Where does ossification of mandibular vs maxillary basal bone begin?",
+            "a": "Mandibular: exit of the mental nerve at the mental foramen. Maxillary: exit of the infraorbital nerve at the infraorbital foramen [CCP p126]."
+        },
+        {
+            "q": "Origin of epithelial cell rests of Malassez?",
+            "a": "Fragmented Hertwig's epithelial root sheath (HERS). [CCP p111]"
+        },
+        {
+            "q": "Two lesions caused by proliferating rests of Malassez?",
+            "a": "Periapical cyst and lateral root cyst. [CCP p111]"
+        },
+        {
+            "q": "Does the intermediate plexus exist in adult human PDL?",
+            "a": "No — microscopic artifact / disappears after fusion. [CCP p126; ECP p49]"
+        },
+        {
+            "q": "REE → JE transformation time?",
+            "a": "1–2 years (Schroeder & Listgarten) [CCP p96]"
+        },
+        {
+            "q": "Key Eponyms / Authors?",
+            "a": "Gottlieb & Orban (continuous eruption), Waerhaug (epithelial cuff, 1952), Stern (hemidesmosomes, 1962), Listgarten (cuticles), Schroeder & Page (cementum), Nordland & Tarnow (papilla height, 1988), Hopewell-Smith (hyaline layer), Malassez (1884, rests), Hertwig (HERS), Sharpey (fibers), Howship (lacunae), Volkmann & Zuckerkandl–Hirschfeld (canals), Odland (keratinosomes), Birbeck (granules), Meissner / Krause / Ruffini (receptors), Karring (CT graft determinism), Dummett (pigmentation) Both texts"
+        },
+        {
+            "q": "What is Hertwig's epithelial root sheath (HERS) and what does it determine?",
+            "a": "After crown completion the stratum intermedium and stellate reticulum disappear and the outer and inner enamel epithelia unite as a two-layered HERS, which determines root shape [CCP p125; ECP p30-p31]."
+        },
+        {
+            "q": "What is the epithelial diaphragm?",
+            "a": "HERS bends horizontally at the future CEJ to form the epithelial diaphragm, separating dental follicle from dental papilla; in multirooted teeth tonguelike horizontal extensions divide the cervical opening into separate roots [CCP p125]."
+        },
+        {
+            "q": "What does HERS transiently secrete, and what does ECP add?",
+            "a": "BSP, osteopontin and amelin/amelogenin; ECP p30 notes it deposits the 10 micrometre hyaline layer of Hopewell-Smith (intermediate cementum) [CCP p125; ECP p30]."
+        },
+        {
+            "q": "What happens to HERS after root dentin forms?",
+            "a": "It fragments, and the remaining clusters and strands become the epithelial cell rests of Malassez [CCP p125]."
+        }
+    ],
+    "norm_ch04_05_blood_supply_lymphatics_nerve_supply": [
+        {
+            "q": "Blood supply (3 sources each): key subtypes or elements, and the high-yield fact?",
+            "a": "Gingiva: supraperiosteal + PDL + interdental crest. PDL: apical/dental + transalveolar/interradicular + gingival/interdental. Bone: alveolar nutrient canals + dental arterioles + periosteal/cortical. PDL plexus closer to bone; single-rooted: gingival > apical > middle; incisors → molars increases"
+        },
+        {
+            "q": "Lymphatics: key subtypes or elements, and the high-yield fact?",
+            "a": "Mand incisors → submental; max palatal → deep cervical; rest of gingiva, PDL & bone → submandibular (submaxillary). PDL passes via inferior dental / infraorbital canal"
+        },
+        {
+            "q": "PDL nerve endings: key subtypes or elements, and the high-yield fact?",
+            "a": "Free endings (pain, small); Ruffini-like (apex, mechanoreceptor); Coiled Meissner's (midroot); Spindle-like (apex, pressure/vibration, large). Trophic center in trigeminal (semilunar) ganglion"
+        },
+        {
+            "q": "What are the three sources of blood supply to the gingiva?",
+            "a": "Supraperiosteal arterioles (terminal branches of the sublingual, mental, facial, buccal, greater palatine, infraorbital and posterior superior alveolar arteries), PDL vessels, and interdental septal crest arterioles [CCP p99-p101; ECP p45]."
+        },
+        {
+            "q": "What are the three sources of blood supply to the PDL?",
+            "a": "Apical (dental) vessels, transalveolar/interradicular vessels perforating the cribriform plate, and gingival/interdental vessels entering coronally from the crest [CCP p128; ECP p49-p50]."
+        },
+        {
+            "q": "What are the three sources of blood supply to alveolar bone?",
+            "a": "Inferior and superior alveolar arteries through nutrient canals in the interdental septa, dental arterioles through the PDL and cribriform plate, and periosteal/cortical vessels [CCP p128; ECP p56]."
+        },
+        {
+            "q": "Describe the microvascular pattern of gingival connective tissue and sulcular epithelium.",
+            "a": "Outer papillary connective tissue shows terminal hairpin loops (flattened reserve vessels); sulcular epithelium has a flat anastomosing plexus; the col is mixed; inflamed gingiva is irregular, dilated and convoluted [CCP p99-p101]."
+        },
+        {
+            "q": "What are the vascular gradients of the PDL?",
+            "a": "The longitudinal netlike plexus lies closer to bone than cementum; supply increases from incisors to molars; single-rooted teeth: gingival > apical > middle; multirooted: gingival > (apical = middle); M/D > F/L; mandibular molars M > D; AV anastomoses are common apically and interradicularly [CCP p128]."
+        },
+        {
+            "q": "Name methods used to study periodontal vasculature.",
+            "a": "Immunohistochemistry (Factor VII, adhesion molecules), ALP and ATPase histoenzymology, India ink perfusion, peroxidase injection, PAS for basement membrane, 5-nucleotidase, SEM plastic corrosion casts, and noninvasive laser Doppler flowmetry [CCP p99-p100]."
+        },
+        {
+            "q": "Where does gingival lymph drain in general?",
+            "a": "Connective tissue papillae to a collecting network external to the periosteum, then to the submaxillary (submandibular) lymph nodes [CCP p101; ECP p50]."
+        }
+    ],
+    "chap_rapid_revision_cheat_sheet": [
+        {
+            "q": "Why is the interdental col the most frequent site of periodontal disease initiation?",
+            "a": "It is a valley-like depression beneath broad posterior contacts covered by thin, nonkeratinized stratified squamous epithelium (often with extensions into CT), making it vulnerable to plaque retention and microbial penetration [CCP p88; ECP p30, p37]."
+        },
+        {
+            "q": "Which epithelial cytokeratin pattern uniquely identifies junctional epithelium?",
+            "a": "JE is the only stratified nonkeratinized oral epithelium that does not express K4 or K13, and despite rapid turnover it lacks K6 and K16; it expresses K5, K14, and K19 [CCP p94]."
+        },
+        {
+            "q": "Which PDL principal fiber group is largest, and which resists extrusion?",
+            "a": "Oblique fibers are the largest group (convert vertical axial loads into tension on bone). Alveolar crest fibers prevent extrusion and resist lateral movement [CCP p110; ECP p48]."
+        },
+        {
+            "q": "Which cementum type fills resorption lacunae, and which is found on enamel?",
+            "a": "Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115–p116; ECP p56–p57]."
+        },
+        {
+            "q": "What are the four synonyms of the inner socket wall?",
+            "a": "Alveolar bone proper, cribriform plate, bundle bone, and lamina dura [CCP p119, p122; ECP p53]."
+        },
+        {
+            "q": "Key Eponyms / Authors?",
+            "a": "Gottlieb & Orban (continuous eruption), Waerhaug (epithelial cuff, 1952), Stern (hemidesmosomes, 1962), Listgarten (cuticles), Schroeder & Page (cementum), Nordland & Tarnow (papilla height, 1988), Hopewell-Smith (hyaline layer), Malassez (1884, rests), Hertwig (HERS), Sharpey (fibers), Howship (lacunae), Volkmann & Zuckerkandl–Hirschfeld (canals), Odland (keratinosomes), Birbeck (granules), Meissner / Krause / Ruffini (receptors), Karring (CT graft determinism), Dummett (pigmentation) Both texts"
+        }
+    ]
+}
