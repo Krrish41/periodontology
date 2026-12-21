@@ -37,12 +37,13 @@ ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 
 from content.norm_normal_periodontium import CHAPTERS as c1
 from content.ging_defense_mechanisms import CHAPTERS as c_ging20
+from content.ging_gingival_inflammation import CHAPTERS as c_ging21
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_ging20 + c_cheat
+ALL_CHAPTERS = c1 + c_ging20 + c_ging21 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

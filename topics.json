@@ -171,18 +171,37 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 10,
-    "readingTime": "10 min read",
+    "id": "gingival-inflammation-pathogenesis-and-the-four-stages-of-gingivitis-initial-early-established-advanced-lesion",
+    "title": "Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)",
+    "category": "Gingival Diseases",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 10,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingival-inflammation-pathogenesis-and-the-four-stages-of-gingivitis-initial-early-established-advanced-lesion",
+    "order": 10,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "gingival-inflammation-pathogenesis-and-the-four-stages-of-gingivitis-initial-early-established-advanced-lesion"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 11,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 10,
+    "order": 11,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

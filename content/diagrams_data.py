@@ -336,6 +336,54 @@ _SCHEMATICS = {
 <text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">T:B 1:3 in GCF</text>
 <text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">Phagocytose plaque</text>
 <text x="320" y="219" font-size="9" fill="#64748b" text-anchor="middle">Imbalance (open margins, overcontours, xerostomia) lets plaque overwhelm the host</text>
+</svg>""",
+    "ging_ch21_stages_of_gingivitis": """<svg viewBox="0 0 640 229" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="229" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Four Stages of Gingivitis (CCP p395 Table 21-1; ECP p199 Table 17.1)</text>
+<rect x="20.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">I. Initial lesion</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">2-4 days</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">Vascular dilation,</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">vasculitis</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">Cells: PMNs</text>
+<text x="29.0" y="129.0" font-size="9.5" fill="#1e293b">Perivascular collagen</text>
+<text x="29.0" y="142.5" font-size="9.5" fill="#1e293b">loss</text>
+<text x="29.0" y="156.0" font-size="9.5" fill="#1e293b">GCF flow; subclinical</text>
+<line x1="160.0" y1="116.5" x2="172.0" y2="116.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,112.5 176.0,116.5 170.0,120.5" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">II. Early lesion</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">4-7 days</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">Vascular proliferation</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">Cells: lymphocytes</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">(75%, mostly T)</text>
+<text x="183.0" y="129.0" font-size="9.5" fill="#1e293b">70% collagen lost</text>
+<text x="183.0" y="142.5" font-size="9.5" fill="#1e293b">around infiltrate</text>
+<text x="183.0" y="156.0" font-size="9.5" fill="#1e293b">Erythema, BOP</text>
+<line x1="314.0" y1="116.5" x2="326.0" y2="116.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,112.5 330.0,116.5 324.0,120.5" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">III. Established</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">14-21 days</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">Plus blood stasis</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">Cells: plasma cells</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">(IgG1, IgG3 B cells)</text>
+<text x="337.0" y="129.0" font-size="9.5" fill="#1e293b">Continued collagen</text>
+<text x="337.0" y="142.5" font-size="9.5" fill="#1e293b">loss</text>
+<text x="337.0" y="156.0" font-size="9.5" fill="#1e293b">Bluish hue; color,</text>
+<text x="337.0" y="169.5" font-size="9.5" fill="#1e293b">size, texture change</text>
+<line x1="468.0" y1="116.5" x2="480.0" y2="116.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,112.5 484.0,116.5 478.0,120.5" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">IV. Advanced</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">Extension into bone</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">Phase of periodontal</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">breakdown</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">Plasma cells in CT;</text>
+<text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">PMNs in JE, crevice</text>
+<text x="491.0" y="142.5" font-size="9.5" fill="#1e293b">Pocket formation</text>
+<text x="491.0" y="156.0" font-size="9.5" fill="#1e293b">Marrow to fibrous</text>
+<text x="320" y="219" font-size="9" fill="#64748b" text-anchor="middle">No clear-cut dividing lines; progression to periodontitis only in susceptible individuals (CCP p395, p400)</text>
 </svg>"""
 }
 
@@ -750,6 +798,48 @@ FLASHCARDS = {
         {
             "q": "Are sulcular leukocytes present in germ-free animals?",
             "a": "Yes; migration may be independent of increased vascular permeability [CCP p388]."
+        }
+    ],
+    "ging_ch21_stages_of_gingivitis": [
+        {
+            "q": "How does the AAP define gingivitis?",
+            "a": "An inflammation confined to the tissues of the marginal gingiva [ECP p198]."
+        },
+        {
+            "q": "What is pristine gingiva?",
+            "a": "A state of super health, free from significant accumulation of inflammatory cells [ECP p198]."
+        },
+        {
+            "q": "Which stage is subclinical gingivitis?",
+            "a": "Stage I, the initial lesion [CCP p396; ECP p199-p200]."
+        },
+        {
+            "q": "Duration of the initial, early and established lesions?",
+            "a": "2-4, 4-7 and 14-21 days [CCP p395]."
+        },
+        {
+            "q": "Earliest change in gingivitis?",
+            "a": "Vascular: dilated capillaries and increased blood flow [CCP p396]."
+        },
+        {
+            "q": "What is margination?",
+            "a": "Adherence of neutrophils to vessel walls, within 1 week and sometimes as early as 2 days [CCP p396]."
+        },
+        {
+            "q": "Predominant cell of the early lesion?",
+            "a": "Lymphocytes, 75%, mostly T cells [CCP p398]."
+        },
+        {
+            "q": "How much collagen is destroyed around the infiltrate in the early lesion?",
+            "a": "70% [CCP p398]."
+        },
+        {
+            "q": "Which gingival fiber groups are first affected?",
+            "a": "Circular and dentogingival [CCP p398]."
+        },
+        {
+            "q": "When do GCF flow and leukocyte migration peak?",
+            "a": "6-12 days after onset of clinical gingivitis [CCP p398]."
         }
     ]
 }

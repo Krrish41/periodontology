@@ -354,6 +354,32 @@ COMPARISON_PAIRS = [
                 "CCP p385; ECP p190"
             ]
         ]
+    },
+    {
+        "id": "comp_initial_early_established_lesion",
+        "title": "Initial vs Early vs Established Lesion of Gingivitis",
+        "table": [
+            [
+                "**Time**",
+                "Initial 2-4 days; early 4-7 days",
+                "Established 14-21 days (classic lesion may exceed 6 months)"
+            ],
+            [
+                "**Predominant cell**",
+                "Initial PMNs; early lymphocytes (75%, mostly T)",
+                "Plasma cells (B cells IgG1, IgG3)"
+            ],
+            [
+                "**Clinical**",
+                "Initial subclinical; early erythema and bleeding on probing",
+                "Bluish hue; color, size and texture changes"
+            ],
+            [
+                "**Source**",
+                "CCP p395-p398",
+                "CCP p395, p399-p400"
+            ]
+        ]
     }
 ]
 
@@ -399,6 +425,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "An electronic transducer gives a digital readout from the wetness of a blotter strip taken from the sulcus.",
         "diagnosis": "Periotron (Harco Electronics) measuring GCF volume.",
         "viva_pearl": "No significant difference from the ninhydrin method in vitro; readings 81-200 match gingival index 3 (CCP p385; ECP p191)."
+    },
+    {
+        "id": "spot_perio_established_lesion",
+        "title": "Bluish Hue on Reddened Gingiva",
+        "clue": "Gingivitis of 2-3 weeks with engorged vessels, impaired venous return and plasma cells crowding the connective tissue.",
+        "diagnosis": "Stage III, the established lesion of gingivitis.",
+        "viva_pearl": "Localized anoxemia causes the bluish hue; B cells are mainly IgG1 and IgG3 (CCP p399)."
     }
 ]
 

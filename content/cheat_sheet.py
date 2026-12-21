@@ -131,6 +131,27 @@ CHAPTERS = [
 | Extrasulcular strips | Loe and Holm-Pedersen, minimises irritation `[p385]` | "Has subsequently never been used" `[p190]` | Keep both |
 | Washings appliance | Acrylic plate with peristaltic pump; double-needle method `[p385]` | Tokamoli and Oppenheim; Skapski and Lehner `[p191-p192]` | Complementary names |
 | Total protein | Much less than serum `[p386]` | Organic composition similar to serum `[p190]` | Keep both |"""
+            },
+            {
+                "title": "5. Gingival Disease, Ch 21 Gingival Inflammation: Stages, Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Initial / early / established lesion | **2-4 / 4-7 / 14-21 days** | `[CCP p395; ECP p199]` |
+| Margination of neutrophils | Within **1 week**, as early as **2 days** | `[CCP p396]` |
+| Early lesion evolves | About **1 week** after plaque | `[CCP p398]` |
+| Lymphocytes in early infiltrate | **75%**, majority T cells | `[CCP p398]` |
+| Collagen destroyed around infiltrate | **70%** | `[CCP p398]` |
+| Peak GCF and leukocytes | **6-12 days** after clinical gingivitis | `[CCP p398]` |
+| Chronic gingivitis | **2-3 weeks** after plaque | `[CCP p399]` |
+| Established lesion B cells | **IgG1 and IgG3** | `[CCP p399]` |
+| Classic established lesion | May exceed **6 months** | `[CCP p400]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Atrophic areas | Early lesion `[p395 Table 21-1]` | Established lesion `[p199 Table 17.1]` | Keep both |
+| Rete pegs | Early lesion `[p395, p398]` | Early lesion `[p199]` | Agree |
+| Initial vascular changes | Table 2-4 days; text "within 1 week, as early as 2 days" `[p395-p396]` | 2-4 days `[p199]` | Keep both |
+| Health-to-disease scheme | Four stages, advanced = periodontitis `[p395]` | Flowchart pairs clinical with histologic stages, omits established `[p200]` | Complementary |"""
             }
         ],
         "comparisons": [],
