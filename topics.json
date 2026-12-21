@@ -399,22 +399,79 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 19,
-    "readingTime": "19 min read",
+    "id": "chronic-desquamative-gingivitis-definition-classification-systematic-diagnosis-management-drug-eruptions-mimics",
+    "title": "Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics",
+    "category": "Gingival Diseases",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 22,
-    "type": "cheat-sheet",
-    "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/chronic-desquamative-gingivitis-definition-classification-systematic-diagnosis-management-drug-eruptions-mimics",
     "order": 22,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "chronic-desquamative-gingivitis-definition-classification-systematic-diagnosis-management-drug-eruptions-mimics"
+    ]
+  },
+  {
+    "id": "lichen-planus-pemphigoid-bullous-and-mucous-membrane-pemphigus-vulgaris-presenting-as-desquamative-gingivitis",
+    "title": "Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis",
+    "category": "Gingival Diseases",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 23,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/lichen-planus-pemphigoid-bullous-and-mucous-membrane-pemphigus-vulgaris-presenting-as-desquamative-gingivitis",
+    "order": 23,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "lichen-planus-pemphigoid-bullous-and-mucous-membrane-pemphigus-vulgaris-presenting-as-desquamative-gingivitis"
+    ]
+  },
+  {
+    "id": "chronic-ulcerative-stomatitis-linear-iga-disease-dermatitis-herpetiformis-lupus-erythematosus-erythema-multiforme",
+    "title": "Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme",
+    "category": "Gingival Diseases",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 24,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/chronic-ulcerative-stomatitis-linear-iga-disease-dermatitis-herpetiformis-lupus-erythematosus-erythema-multiforme",
+    "order": 24,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "chronic-ulcerative-stomatitis-linear-iga-disease-dermatitis-herpetiformis-lupus-erythematosus-erythema-multiforme"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 21,
+    "readingTime": "21 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 25,
+    "type": "cheat-sheet",
+    "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "order": 25,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
-      "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications"
+      "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications"
     ]
   }
 ]

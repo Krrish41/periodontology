@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology Pro: Rapid Revision Master Cheat Sheet
-(Current coverage: Normal Periodontium pilot)
+(Current coverage: Normal Periodontium pilot; Gingival Disease, CCP Ch 20-26)
 """
 
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
+        "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
         "badge": "Rapid Revision Master Cheat Sheet",
         "category": "Rapid Revision & Cheat Sheet",
         "reading_time": "15 min read",
@@ -263,6 +263,38 @@ CHAPTERS = [
 | Lamina dura | Prominent `[p445]` | Thinner `[p241]` | Keep both |
 | Herpes age | Peak 1-3 y `[p448]` | Under 6 y `[p242]` | Complementary |
 | Herpes treatment in children | Hydration `[p449]` | Talbot's iodine, zinc chloride, dyclonine, chlortetracycline `[p243]`; acyclovir in Ch 20 `[p235]` | As printed |"""
+            },
+            {
+                "title": "10. Gingival Disease, Ch 26 Desquamative Gingivitis: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Term coined | **Prinz 1932** (first reported 1894); McCarthy 1960 | `[CCP p451]` |
+| Gingiva-only cases | **~50%** | `[CCP p451]` |
+| Dermatologic origin | **~75%**; pemphigoid + LP **>95%** of these | `[CCP p451]` |
+| Cause unknown | Up to **one third** | `[CCP p451]` |
+| Biopsy media | 10% formalin; Michel's buffer **pH 7.0**; **5 micrometre** sections | `[CCP p452]` |
+| Recall | **2-4 weeks**, then **3-6 months** | `[CCP p455]` |
+| Oral LP | **0.1-4%**; F:M **2:1**; gingiva-only up to **10%** (ECP 8-10%); cancer **0.4-5.6%** | `[CCP p456-p458; ECP p251]` |
+| LP severe | Triamcinolone **10-20 mg** intralesional; prednisone **40 mg x 5 d**, then **10-20 mg x 2 wk** | `[CCP p458]` |
+| Bullous pemphigoid | BP1 **230 kD**, BP2 **180 kD**; DIF **90-100%**, IIF **40-70%**; oral about **one third** (up to 40%) | `[CCP p459]` |
+| MMP eyes | **25%** (dental), **66%** (dermatology), **100%** (ophthalmic); skin **20%** | `[CCP p459-p460]` |
+| MMP bullae | Rupture in **2-3 days**; heal up to **3 weeks**; IIF **<25%** | `[CCP p460]` |
+| Pemphigus vulgaris | Mortality **10%**; **0.1-0.5/100,000/yr**; oral first in **~60%**; soft palate **80%**, buccal **46%**, tongue **20%**, lower lip **10%** | `[CCP p462]` |
+| Chronic ulcerative stomatitis | Reported **1990**; hydroxychloroquine **200-400 mg/day** | `[CCP p464-p465]` |
+| Linear IgA | Mucosa **50-100%**; prednisone **10-30 mg**; tetracycline **2 g** + nicotinamide **1.5 g** | `[CCP p465]` |
+| Dermatitis herpetiformis | **20-30 y**; **25%** of celiac patients; antiendomysial/gliadin **~80%** | `[CCP p465-p466]` |
+| SLE | F:M **10:1**; oral ulcers **36%**; LP-like plaques **4%**; ANA **>95%** | `[CCP p466]` |
+| CCLE / SCLE | Oral plaques **9%** / systemic features up to **50%**; Ro **80%**, La **25-30%** | `[CCP p466-p467]` |
+| Erythema multiforme | Minor **~4 weeks**; oral in **>70%** with skin lesions; whole mucosa **~20%** | `[CCP p468]` |
+| ECP steroids | Topical **3-4x/day**, nothing by mouth **1 h**; prednisolone **20-40 mg/day** | `[ECP p253]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Gingiva-only LP | Up to 10% `[p457]` | 8-10% `[p251]` | Agree in range |
+| EM immunofluorescence | Negative `[p468]` | Fibrin, C3, cytoid bodies at BMZ `[p252]` | Keep both |
+| MMP antigens | BP2, BP1, epiligrin, beta-4 integrin `[p459]` | BP180, alpha6-beta4, laminin 5 and 6 `[p251]` | Complementary |
+| CCLE serology | Text ANA >95% `[p467]`; Table 26-1 usually negative `[p454]` | - | CCP internal difference |
+| Diagnostic flowchart | Figure 26-2 `[p453]` | Referred to but not printed `[p253]` | Noted |"""
             }
         ],
         "comparisons": [],

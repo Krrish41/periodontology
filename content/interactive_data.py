@@ -532,6 +532,48 @@ COMPARISON_PAIRS = [
                 "In susceptible persons"
             ]
         ]
+    },
+    {
+        "id": "comp_pemphigus_pemphigoid",
+        "title": "Pemphigus Vulgaris vs Mucous Membrane Pemphigoid",
+        "table": [
+            [
+                "**Split**",
+                "Suprabasal, acantholysis, tombstone basal cells",
+                "Subepithelial, intact basal layer"
+            ],
+            [
+                "**DIF / IIF**",
+                "Intercellular IgG; IIF at least 90%",
+                "Linear IgG, C3 at BMZ; IIF under 25%"
+            ],
+            [
+                "**Risk**",
+                "10% mortality; dermatologist referral",
+                "Eyes: symblepharon, blindness; ophthalmologist"
+            ]
+        ]
+    },
+    {
+        "id": "comp_linear_iga_dermatitis_herpetiformis",
+        "title": "Linear IgA Disease vs Dermatitis Herpetiformis",
+        "table": [
+            [
+                "**IgA pattern**",
+                "Linear at BMZ",
+                "Granular in dermal papillae"
+            ],
+            [
+                "**Association**",
+                "ACE inhibitors",
+                "Celiac disease"
+            ],
+            [
+                "**Treatment**",
+                "Sulfones, dapsone, prednisone 10-30 mg",
+                "Gluten-free diet, dapsone"
+            ]
+        ]
     }
 ]
 
@@ -654,6 +696,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Child with palmoplantar hyperkeratosis and severe periodontal destruction, losing primary teeth early.",
         "diagnosis": "Papillon-Lefevre syndrome.",
         "viva_pearl": "Autosomal recessive; primary teeth lost by 5-6 years and permanent teeth within a few years (ECP p246)."
+    },
+    {
+        "id": "spot_perio_desquamative_gingivitis",
+        "title": "Fiery Red Peeling Attached Gingiva in a 45-Year-Old Woman",
+        "clue": "Band-like desquamation of buccal anterior attached gingiva, soreness with spicy food, positive Nikolsky's sign.",
+        "diagnosis": "Chronic desquamative gingivitis (likely mucous membrane pemphigoid or pemphigus; LP if white striae).",
+        "viva_pearl": "A clinical term, not a diagnosis: perilesional biopsy for H&E and DIF (CCP p452)."
+    },
+    {
+        "id": "spot_perio_symblepharon",
+        "title": "Eyelid Adherent to the Eyeball with Desquamative Gingivitis",
+        "clue": "Older woman with gingival erosions, thick-roofed oral bullae and conjunctival scarring.",
+        "diagnosis": "Mucous membrane (cicatricial) pemphigoid.",
+        "viva_pearl": "Refer to an ophthalmologist; systemic steroids when eyes are involved (CCP p460-p461)."
     }
 ]
 

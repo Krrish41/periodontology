@@ -782,6 +782,109 @@ _SCHEMATICS = {
 <text x="135" y="170" font-size="10" fill="#b91c1c" text-anchor="middle">Mirror image on the opposite side</text>
 </g>
 <text x="320" y="222" font-size="9" fill="#64748b" text-anchor="middle">LAP, 11-15 years: first molars and incisors, little inflammation despite deep pockets</text>
+</svg>""",
+    "ging_ch26_desquamative_gingivitis_diagnosis": """<svg viewBox="0 0 640 202" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="202" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Diagnostic Approach to Desquamative Gingivitis (CCP p452-p453 Fig 26-2)</text>
+<rect x="20.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">History</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Onset, course,</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">habits, symptoms,</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">previous therapy</text>
+<line x1="160.0" y1="103.0" x2="172.0" y2="103.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,99.0 176.0,103.0 170.0,107.0" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Examination</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">Focal or multifocal</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">Gingiva only or more</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">Nikolsky's sign</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">White striae?</text>
+<line x1="314.0" y1="103.0" x2="326.0" y2="103.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,99.0 330.0,103.0 324.0,107.0" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Perilesional biopsy</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Avoid ulcers; bisect</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">10% formalin: H&amp;E</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">Michel's buffer pH 7:</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">DIF (+ serum IIF)</text>
+<line x1="468.0" y1="103.0" x2="480.0" y2="103.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,99.0 484.0,103.0 478.0,107.0" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">Outcome</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">Positive DIF: LP,</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">pemphigoid, pemphigus</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">H&amp;E only: granuloma,</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">SCC, other</text>
+<text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">Inconclusive: plaque</text>
+<text x="491.0" y="142.5" font-size="9.5" fill="#1e293b">control or steroids</text>
+<text x="320" y="192" font-size="9" fill="#64748b" text-anchor="middle">Review 2-4 weeks after starting treatment, then every 3-6 months (CCP p455)</text>
+</svg>""",
+    "ging_ch26_lichen_planus_pemphigoid_pemphigus": """<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="215" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Level of Split and DIF Pattern (CCP p453, p457-p463)</text>
+<rect x="20.0" y="40" width="189.3" height="140" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Lichen planus</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Hyperkeratosis</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">Hydropic basal layer</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">Sawtooth rete pegs</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">Band of T cells</text>
+<text x="29.0" y="129.0" font-size="9.5" fill="#1e293b">Civatte bodies</text>
+<text x="29.0" y="142.5" font-size="9.5" fill="#1e293b">DIF: shaggy fibrin</text>
+<text x="29.0" y="156.0" font-size="9.5" fill="#1e293b">at BMZ; IIF negative</text>
+<rect x="225.3" y="40" width="189.3" height="140" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="233.3" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Pemphigoid</text>
+<text x="234.3" y="75.0" font-size="9.5" fill="#1e293b">Subepithelial split</text>
+<text x="234.3" y="88.5" font-size="9.5" fill="#1e293b">Basal layer intact</text>
+<text x="234.3" y="102.0" font-size="9.5" fill="#1e293b">on the epithelium</text>
+<text x="234.3" y="115.5" font-size="9.5" fill="#1e293b">No acantholysis</text>
+<text x="234.3" y="129.0" font-size="9.5" fill="#1e293b">DIF: linear IgG, C3</text>
+<text x="234.3" y="142.5" font-size="9.5" fill="#1e293b">at BMZ</text>
+<text x="234.3" y="156.0" font-size="9.5" fill="#1e293b">Salt-split: epidermal</text>
+<rect x="430.7" y="40" width="189.3" height="140" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="438.7" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Pemphigus vulgaris</text>
+<text x="439.7" y="75.0" font-size="9.5" fill="#1e293b">Suprabasal split</text>
+<text x="439.7" y="88.5" font-size="9.5" fill="#1e293b">Tombstone basal cells</text>
+<text x="439.7" y="102.0" font-size="9.5" fill="#1e293b">Acantholysis,</text>
+<text x="439.7" y="115.5" font-size="9.5" fill="#1e293b">Tzanck cells</text>
+<text x="439.7" y="129.0" font-size="9.5" fill="#1e293b">DIF: intercellular</text>
+<text x="439.7" y="142.5" font-size="9.5" fill="#1e293b">IgG; IIF titers</text>
+<text x="439.7" y="156.0" font-size="9.5" fill="#1e293b">track activity</text>
+<text x="320" y="205" font-size="9" fill="#64748b" text-anchor="middle">Desmoglein 3 (oral) and 1 (skin) in pemphigus; BP180 and BP230 in pemphigoid</text>
+</svg>""",
+    "ging_ch26_other_vesiculobullous_conditions": """<svg viewBox="0 0 640 274" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="274" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Immunofluorescence Patterns in Desquamative Gingivitis (CCP p453-p454 Table 26-1)</text>
+<rect x="20.0" y="40" width="189.3" height="99" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Intercellular</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Pemphigus:</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">IgG between</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">keratinocytes</text>
+<rect x="225.3" y="40" width="189.3" height="99" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="233.3" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Linear at BMZ</text>
+<text x="234.3" y="75.0" font-size="9.5" fill="#1e293b">Pemphigoid: IgG, C3</text>
+<text x="234.3" y="88.5" font-size="9.5" fill="#1e293b">Linear IgA disease:</text>
+<text x="234.3" y="102.0" font-size="9.5" fill="#1e293b">IgA</text>
+<text x="234.3" y="115.5" font-size="9.5" fill="#1e293b">EBA: IgG, C3</text>
+<rect x="430.7" y="40" width="189.3" height="99" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="438.7" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Shaggy fibrin at BMZ</text>
+<text x="439.7" y="75.0" font-size="9.5" fill="#1e293b">Lichen planus</text>
+<text x="439.7" y="88.5" font-size="9.5" fill="#1e293b">(lesional tissue only)</text>
+<rect x="20.0" y="153.0" width="189.3" height="86" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="170.0" font-size="10.5" font-weight="bold" fill="#b91c1c">Granular, papillae</text>
+<text x="29.0" y="188.0" font-size="9.5" fill="#1e293b">Dermatitis</text>
+<text x="29.0" y="201.5" font-size="9.5" fill="#1e293b">herpetiformis: IgA</text>
+<text x="29.0" y="215.0" font-size="9.5" fill="#1e293b">in dermal papillae</text>
+<rect x="225.3" y="153.0" width="189.3" height="86" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="233.3" y="170.0" font-size="10.5" font-weight="bold" fill="#7c3aed">Nuclear, basal</text>
+<text x="234.3" y="188.0" font-size="9.5" fill="#1e293b">Chronic ulcerative</text>
+<text x="234.3" y="201.5" font-size="9.5" fill="#1e293b">stomatitis: SES-ANA</text>
+<text x="234.3" y="215.0" font-size="9.5" fill="#1e293b">speckled IgG</text>
+<rect x="430.7" y="153.0" width="189.3" height="86" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="438.7" y="170.0" font-size="10.5" font-weight="bold" fill="#0e7490">Junction Ig and C3</text>
+<text x="439.7" y="188.0" font-size="9.5" fill="#1e293b">Lupus: IgG or IgM</text>
+<text x="439.7" y="201.5" font-size="9.5" fill="#1e293b">with or without C3</text>
+<text x="439.7" y="215.0" font-size="9.5" fill="#1e293b">EM: negative (CCP)</text>
+<text x="320" y="264" font-size="9" fill="#64748b" text-anchor="middle">Uninvolved mucosa mirrors perilesional findings except lichen planus and subacute lupus</text>
 </svg>"""
 }
 
@@ -1700,6 +1803,132 @@ FLASHCARDS = {
         {
             "q": "Leukotoxin effect?",
             "a": "Destroys PMNs and macrophages [ECP p245]."
+        }
+    ],
+    "ging_ch26_desquamative_gingivitis_diagnosis": [
+        {
+            "q": "Who coined chronic desquamative gingivitis and when?",
+            "a": "Prinz, 1932; first reported 1894 [CCP p451]."
+        },
+        {
+            "q": "Who said it is not a disease entity?",
+            "a": "McCarthy et al., 1960 [CCP p451]."
+        },
+        {
+            "q": "Earlier name of desquamative gingivitis (ECP)?",
+            "a": "Gingivosis [ECP p253]."
+        },
+        {
+            "q": "Share of cases with dermatologic origin?",
+            "a": "About 75%; cicatricial pemphigoid and lichen planus are over 95% of these [CCP p451]."
+        },
+        {
+            "q": "Fraction with no cause found?",
+            "a": "Up to one third [CCP p451]."
+        },
+        {
+            "q": "Fraction confined to the gingiva?",
+            "a": "About 50% [CCP p451]."
+        },
+        {
+            "q": "Commonest site (ECP)?",
+            "a": "Buccal aspect of anterior gingiva [ECP p249]."
+        },
+        {
+            "q": "What is Nikolsky's sign?",
+            "a": "Surface epithelium floats away under lateral pressure, suggesting a vesiculobullous disorder [ECP p250]."
+        },
+        {
+            "q": "Biopsy rule for desquamative gingivitis?",
+            "a": "Perilesional incisional biopsy avoiding ulcerated areas, bisected [CCP p452]."
+        },
+        {
+            "q": "Fixative and transport media?",
+            "a": "10% buffered formalin for H&E; Michel's ammonium sulfate buffer pH 7.0 for immunofluorescence [CCP p452]."
+        }
+    ],
+    "ging_ch26_lichen_planus_pemphigoid_pemphigus": [
+        {
+            "q": "Prevalence and sex ratio of oral lichen planus?",
+            "a": "0.1% to 4%; females 2:1 [CCP p456]."
+        },
+        {
+            "q": "Commonest forms of oral LP?",
+            "a": "Reticular and erosive [CCP p456]."
+        },
+        {
+            "q": "Share of oral LP confined to gingiva?",
+            "a": "Up to 10% (ECP 8-10%) [CCP p457; ECP p251]."
+        },
+        {
+            "q": "Four gingival patterns of LP?",
+            "a": "Keratotic, erosive or ulcerative, vesicular or bullous, atrophic [CCP p457]."
+        },
+        {
+            "q": "Three histologic features of LP?",
+            "a": "Hyperkeratosis or parakeratosis, hydropic basal degeneration, bandlike T-cell infiltrate [CCP p457]."
+        },
+        {
+            "q": "What are Civatte bodies?",
+            "a": "Colloid bodies at the epithelium-connective tissue interface in LP [CCP p457]."
+        },
+        {
+            "q": "DIF pattern of LP?",
+            "a": "Shaggy linear fibrillar fibrin at BMZ with IgM cytoid bodies; IIF negative [CCP p458]."
+        },
+        {
+            "q": "Malignant transformation rate quoted for oral LP?",
+            "a": "0.4% to 5.6% [CCP p458]."
+        },
+        {
+            "q": "Tray regimen for erosive LP?",
+            "a": "0.05% clobetasol with 100,000 IU/ml nystatin in Orabase, three 5-minute applications daily [CCP p458]."
+        },
+        {
+            "q": "Systemic steroid course for severe LP?",
+            "a": "Prednisone 40 mg daily for 5 days, then 10-20 mg daily for 2 weeks [CCP p458]."
+        }
+    ],
+    "ging_ch26_other_vesiculobullous_conditions": [
+        {
+            "q": "When was chronic ulcerative stomatitis first reported?",
+            "a": "1990 [CCP p464]."
+        },
+        {
+            "q": "Diagnostic IF marker of chronic ulcerative stomatitis?",
+            "a": "Stratified epithelium-specific ANA: speckled nuclear IgG in basal cells [CCP p464]."
+        },
+        {
+            "q": "Treatment of choice for chronic ulcerative stomatitis?",
+            "a": "Hydroxychloroquine sulfate 200-400 mg/day [CCP p465]."
+        },
+        {
+            "q": "Drug that can induce linear IgA disease?",
+            "a": "ACE inhibitors [CCP p465]."
+        },
+        {
+            "q": "Mucosal involvement in linear IgA disease?",
+            "a": "50% to 100% [CCP p465]."
+        },
+        {
+            "q": "How does linear IgA differ from dermatitis herpetiformis on IF?",
+            "a": "Linear IgA at BMZ versus granular IgA in dermal papillae [CCP p465]."
+        },
+        {
+            "q": "Dermatitis herpetiformis is the skin sign of?",
+            "a": "Celiac disease; about 25% of celiac patients [CCP p465]."
+        },
+        {
+            "q": "Main autoantigen in celiac disease?",
+            "a": "Tissue transglutaminase [CCP p465]."
+        },
+        {
+            "q": "Site of DH skin lesions?",
+            "a": "Extensor surfaces, symmetric; also sacrum and buttocks [CCP p466]."
+        },
+        {
+            "q": "Why may a lesional DH biopsy mislead?",
+            "a": "It may lack IgA and C3, giving false-negative IF [CCP p466]."
         }
     ]
 }
