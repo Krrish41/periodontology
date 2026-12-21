@@ -333,6 +333,27 @@ COMPARISON_PAIRS = [
                 "Complementary"
             ]
         ]
+    },
+    {
+        "id": "comp_gcf_intrasulcular_extrasulcular",
+        "title": "Intrasulcular vs Extrasulcular GCF Collection",
+        "table": [
+            [
+                "**Placement**",
+                "Into the pocket until resistance (Brill)",
+                "At or over the entrance (Loe and Holm-Pedersen)"
+            ],
+            [
+                "**Contact with sulcular epithelium**",
+                "Yes; irritation can trigger flow",
+                "No"
+            ],
+            [
+                "**Source**",
+                "CCP p385; ECP p190",
+                "CCP p385; ECP p190"
+            ]
+        ]
     }
 ]
 
@@ -371,6 +392,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Isolated oval root exposure covered by periosteum and gingiva with intact crestal bone.",
         "diagnosis": "Fenestration (a V-shaped loss through the crest would be a dehiscence).",
         "viva_pearl": "About 20% of teeth, facial, anterior and often bilateral (CCP p124-p125)."
+    },
+    {
+        "id": "spot_perio_periotron",
+        "title": "Digital Reading from a Wet Paper Strip",
+        "clue": "An electronic transducer gives a digital readout from the wetness of a blotter strip taken from the sulcus.",
+        "diagnosis": "Periotron (Harco Electronics) measuring GCF volume.",
+        "viva_pearl": "No significant difference from the ninhydrin method in vitro; readings 81-200 match gingival index 3 (CCP p385; ECP p191)."
     }
 ]
 

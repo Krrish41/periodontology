@@ -260,6 +260,82 @@ _SCHEMATICS = {
 <text x="437.0" y="115.5" font-size="9.5" fill="#1e293b">and cribriform plate</text>
 <text x="437.0" y="129.0" font-size="9.5" fill="#1e293b">3. Periosteal / cortical vessels</text>
 <text x="320" y="179" font-size="9" fill="#64748b" text-anchor="middle">Lymph: mandibular incisors to submental; maxillary palatal to deep cervical; the rest to submandibular nodes</text>
+</svg>""",
+    "ging_ch20_gingival_crevicular_fluid": """<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="250" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Placement of Filter Strips for GCF Collection (CCP p385; ECP p190)</text>
+<g transform="translate(40,36)">
+<path d="M20,10 Q45,-6 70,10 L70,150 Q45,170 20,150 Z" fill="#fefce8" stroke="#92400e" stroke-width="1.4"/>
+<path d="M20,10 Q45,-6 70,10 L70,60 L20,60 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<path d="M75,62 Q90,56 130,80 L130,170 L71,170 L71,112 L75,112 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/>
+<rect x="70.5" y="88" width="4" height="24" fill="#fda4af" stroke="none"/>
+<rect x="71.5" y="30" width="3" height="57" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+<line x1="72" y1="100" x2="108" y2="130" stroke="#64748b" stroke-width="0.8"/>
+<text x="86" y="142" font-size="8.5" fill="#be123c">JE</text>
+<line x1="74" y1="34" x2="100" y2="34" stroke="#64748b" stroke-width="0.8"/>
+<text x="102" y="37" font-size="8.5" fill="#1d4ed8">Strip to base</text>
+<text x="0" y="192" font-size="10.5" font-weight="bold" fill="#0f172a">A. Intrasulcular (Brill)</text>
+<text x="0" y="206" font-size="9" fill="#334155">Irritates sulcular epithelium</text>
+</g>
+<g transform="translate(250,36)">
+<path d="M20,10 Q45,-6 70,10 L70,150 Q45,170 20,150 Z" fill="#fefce8" stroke="#92400e" stroke-width="1.4"/>
+<path d="M20,10 Q45,-6 70,10 L70,60 L20,60 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<path d="M75,62 Q90,56 130,80 L130,170 L71,170 L71,112 L75,112 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/>
+<rect x="70.5" y="88" width="4" height="24" fill="#fda4af" stroke="none"/>
+<rect x="71.5" y="20" width="3" height="40" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+<line x1="74" y1="40" x2="100" y2="40" stroke="#64748b" stroke-width="0.8"/>
+<text x="102" y="43" font-size="8.5" fill="#1d4ed8">At entrance</text>
+<text x="0" y="192" font-size="10.5" font-weight="bold" fill="#0f172a">B. Extrasulcular</text>
+<text x="0" y="206" font-size="9" fill="#334155">Loe and Holm-Pedersen</text>
+</g>
+<g transform="translate(460,36)">
+<path d="M20,10 Q45,-6 70,10 L70,150 Q45,170 20,150 Z" fill="#fefce8" stroke="#92400e" stroke-width="1.4"/>
+<path d="M20,10 Q45,-6 70,10 L70,60 L20,60 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<path d="M75,62 Q90,56 130,80 L130,170 L71,170 L71,112 L75,112 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/>
+<rect x="70.5" y="88" width="4" height="24" fill="#fda4af" stroke="none"/>
+<rect x="62" y="50" width="34" height="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2" transform="rotate(20 79 52)"/>
+<line x1="92" y1="56" x2="108" y2="36" stroke="#64748b" stroke-width="0.8"/>
+<text x="96" y="32" font-size="8.5" fill="#1d4ed8">Over entrance</text>
+<text x="0" y="192" font-size="10.5" font-weight="bold" fill="#0f172a">C. Extrasulcular</text>
+<text x="0" y="206" font-size="9" fill="#334155">No contact with epithelium</text>
+</g>
+<text x="320" y="240" font-size="9" fill="#64748b" text-anchor="middle">Enamel (blue), root (cream), gingiva (pink), junctional epithelium (dark pink), filter strip (white, blue outline)</text>
+</svg>""",
+    "ging_ch20_defense_mechanisms_leukocytes_saliva": """<svg viewBox="0 0 640 229" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="229" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Layers of Gingival Defense (CCP p384-p390; ECP p187-p188)</text>
+<rect x="20.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">1. Saliva</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Flow: cleansing</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">sIgA, lysozyme</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">Lactoperoxidase-</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">thiocyanate</text>
+<text x="29.0" y="129.0" font-size="9.5" fill="#1e293b">Lactoferrin,</text>
+<text x="29.0" y="142.5" font-size="9.5" fill="#1e293b">myeloperoxidase</text>
+<text x="29.0" y="156.0" font-size="9.5" fill="#1e293b">Bicarbonate buffer</text>
+<text x="29.0" y="169.5" font-size="9.5" fill="#1e293b">Factors VIII, IX, X</text>
+<rect x="174.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">2. Epithelial barrier</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">Keratinization</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">JE turnover 50-100x</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">oral epithelium</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">Langerhans cells</text>
+<text x="183.0" y="129.0" font-size="9.5" fill="#1e293b">Odland bodies</text>
+<rect x="328.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">3. GCF</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Inflammatory exudate</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">IgG, complement</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">Flushing action</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">Carries tetracycline</text>
+<text x="337.0" y="129.0" font-size="9.5" fill="#1e293b">(5x serum, ECP)</text>
+<rect x="482.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">4. Leukocytes</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">PMNs 91.2-91.5%</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">Sulcus = main port</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">of entry to mouth</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">T:B 1:3 in GCF</text>
+<text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">Phagocytose plaque</text>
+<text x="320" y="219" font-size="9" fill="#64748b" text-anchor="middle">Imbalance (open margins, overcontours, xerostomia) lets plaque overwhelm the host</text>
 </svg>"""
 }
 
@@ -590,6 +666,90 @@ FLASHCARDS = {
         {
             "q": "Key Eponyms / Authors?",
             "a": "Gottlieb & Orban (continuous eruption), Waerhaug (epithelial cuff, 1952), Stern (hemidesmosomes, 1962), Listgarten (cuticles), Schroeder & Page (cementum), Nordland & Tarnow (papilla height, 1988), Hopewell-Smith (hyaline layer), Malassez (1884, rests), Hertwig (HERS), Sharpey (fibers), Howship (lacunae), Volkmann & Zuckerkandl–Hirschfeld (canals), Odland (keratinosomes), Birbeck (granules), Meissner / Krause / Ruffini (receptors), Karring (CT graft determinism), Dummett (pigmentation) Both texts"
+        }
+    ],
+    "ging_ch20_gingival_crevicular_fluid": [
+        {
+            "q": "Is GCF a transudate or an exudate?",
+            "a": "Brill considered it a transudate; others showed it is an inflammatory exudate, not a continuous transudate [CCP p384]. ECP's MCQ key says it can be either [ECP p197]."
+        },
+        {
+            "q": "Who introduced filter paper into dog sulci after fluorescein injection?",
+            "a": "Brill and Krasse; fluorescein appeared on the strips within 3 minutes [CCP p384]."
+        },
+        {
+            "q": "Why does a clinically normal sulcus yield some GCF?",
+            "a": "Clinically normal gingiva invariably shows inflammation microscopically [CCP p387]."
+        },
+        {
+            "q": "What is the Brill technique?",
+            "a": "Intrasulcular insertion of a filter strip until resistance is felt; it irritates the sulcular epithelium [CCP p385]."
+        },
+        {
+            "q": "Who described extrasulcular strip placement?",
+            "a": "Loe and Holm-Pedersen [CCP p385]."
+        },
+        {
+            "q": "Who used preweighed twisted threads?",
+            "a": "Weinstein et al. [CCP p385]."
+        },
+        {
+            "q": "Name the electronic device for GCF volume.",
+            "a": "Periotron, Harco Electronics, reading a wetted Periopaper strip [CCP p385; ECP p190]."
+        },
+        {
+            "q": "Periotron reading for severe inflammation?",
+            "a": "81-200, gingival index 3 [ECP p191 Table 16.2]."
+        },
+        {
+            "q": "Ninhydrin concentration used to stain strips?",
+            "a": "0.2% alcoholic ninhydrin, Egelberg and Attstrom [ECP p190]."
+        },
+        {
+            "q": "How much GCF does a 1.5 mm strip absorb in 3 minutes?",
+            "a": "About 0.1 mg, in slightly inflamed gingiva, Cimasoni [CCP p385]."
+        }
+    ],
+    "ging_ch20_defense_mechanisms_leukocytes_saliva": [
+        {
+            "q": "Two classes of defense mechanism?",
+            "a": "Nonspecific, and specific to antigens that stimulate the immune system [ECP p187]."
+        },
+        {
+            "q": "How much faster is JE turnover than oral epithelium?",
+            "a": "50-100 times [ECP p187]."
+        },
+        {
+            "q": "What is an Odland body?",
+            "a": "Keratinosome or membrane coating granule: a modified lysosome in the uppermost stratum spinosum, rich in acid phosphatase [ECP p188]."
+        },
+        {
+            "q": "Origin and role of Langerhans cells?",
+            "a": "Hematopoietic; present antigens to T cells locally or in lymph nodes [ECP p188]."
+        },
+        {
+            "q": "Which complement fragments are anaphylatoxins?",
+            "a": "C3a, C4a, C5a; C5a is also chemotactic for neutrophils and monocytes [ECP p188]."
+        },
+        {
+            "q": "Which phagocyte dominates acute versus chronic infection?",
+            "a": "PMNs in acute; monocytes/macrophages in long-term chronic infection [ECP p188]."
+        },
+        {
+            "q": "Three characteristics of the immune system?",
+            "a": "Distinguishes self from non-self, specific elements against each antigen, memory [ECP p188]."
+        },
+        {
+            "q": "Percentage of PMNs in healthy sulcular leukocytes?",
+            "a": "91.2-91.5% [CCP p388]."
+        },
+        {
+            "q": "Lymphocyte ratio in GCF?",
+            "a": "T:B about 1:3, reversed from about 3:1 in blood; 58% B, 24% T, 18% phagocytes [CCP p388]."
+        },
+        {
+            "q": "Are sulcular leukocytes present in germ-free animals?",
+            "a": "Yes; migration may be independent of increased vascular permeability [CCP p388]."
         }
     ]
 }

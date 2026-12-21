@@ -103,6 +103,34 @@ CHAPTERS = [
 - **Radiographic trabecular patterns of alveolar bone `[ECP p53]`:**
   - **Type I:** Regular, horizontal, ladder-like interdental/interradicular trabeculae (common in **mandible**).
   - **Type II:** Irregularly arranged, numerous trabeculae (common in **maxilla**)."""
+            },
+            {
+                "title": "4. Gingival Disease, Ch 20 Defense Mechanisms: Numbers & CCP vs ECP Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Fluorescein on sulcal strips (dogs) | **3 minutes** (Brill and Krasse) | `[CCP p384]` |
+| Sulcular epithelium permeability | Up to **1000 kD** | `[CCP p385]` |
+| Intercellular space volume | JE **18%**, outer sulcular epithelium **12%** | `[ECP p189]` |
+| GCF on a 1.5 mm strip, 1 mm deep | **~0.1 mg in 3 min** (Cimasoni) | `[CCP p385]` |
+| GCF volume, molar proximal space | **0.43-1.56 microlitres**; anterior **0.24-0.43**/tooth | `[CCP p386; ECP p192]` |
+| GCF per day | **0.5-2.4 microlitres/day** (ECP p191-p192) vs "mL/day" (ECP p189) | Internal ECP conflict |
+| GCF glucose | **3-4x serum** | `[CCP p386]` |
+| GCF pH | **7.54-7.89** | `[ECP p190]` |
+| Compounds analysed | **>40** | `[CCP p386]` |
+| Circadian | Rises **6 AM to 10 PM** | `[CCP p387]` |
+| Tetracycline in GCF | Concentrated over serum; **~5x** | `[CCP p387]` / `[ECP p195-p196]` |
+| Sulcular leukocytes | PMN **91.2-91.5%**; mononuclear **8.5-8.8%** (58% B, 24% T, 18% phagocytes) | `[CCP p388]` |
+| T:B lymphocyte ratio | Blood **3:1**, GCF **1:3** | `[CCP p388]` |
+| JE turnover | **50-100x** oral epithelium | `[ECP p187]` |
+| Complement proteins | **Nine** | `[ECP p188]` |
+| Periotron to GI | 0-20 GI 0; 21-40 GI 1; 41-80 GI 2; 81-200 GI 3 | `[ECP p191]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Nature of GCF | Inflammatory exudate `[p384, p387]` | Text: exudate `[p189]`; MCQ key: "can be either" `[p197]` | Keep both |
+| Extrasulcular strips | Loe and Holm-Pedersen, minimises irritation `[p385]` | "Has subsequently never been used" `[p190]` | Keep both |
+| Washings appliance | Acrylic plate with peristaltic pump; double-needle method `[p385]` | Tokamoli and Oppenheim; Skapski and Lehner `[p191-p192]` | Complementary names |
+| Total protein | Much less than serum `[p386]` | Organic composition similar to serum `[p190]` | Keep both |"""
             }
         ],
         "comparisons": [],

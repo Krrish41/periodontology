@@ -133,18 +133,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 8,
-    "readingTime": "8 min read",
+    "id": "gingival-crevicular-fluid-sulcular-fluid-nature-collection-permeability-amount-composition-clinical-significance",
+    "title": "Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance",
+    "category": "Gingival Diseases",
+    "readMinutes": 19,
+    "readingTime": "19 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 8,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingival-crevicular-fluid-sulcular-fluid-nature-collection-permeability-amount-composition-clinical-significance",
+    "order": 8,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "gingival-crevicular-fluid-sulcular-fluid-nature-collection-permeability-amount-composition-clinical-significance"
+    ]
+  },
+  {
+    "id": "defense-mechanisms-of-the-gingiva-nonspecific-and-specific-mechanisms-leukocytes-in-the-dentogingival-area-saliva",
+    "title": "Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva",
+    "category": "Gingival Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 9,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/defense-mechanisms-of-the-gingiva-nonspecific-and-specific-mechanisms-leukocytes-in-the-dentogingival-area-saliva",
+    "order": 9,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "defense-mechanisms-of-the-gingiva-nonspecific-and-specific-mechanisms-leukocytes-in-the-dentogingival-area-saliva"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 10,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 8,
+    "order": 10,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
