@@ -384,6 +384,73 @@ _SCHEMATICS = {
 <text x="491.0" y="142.5" font-size="9.5" fill="#1e293b">Pocket formation</text>
 <text x="491.0" y="156.0" font-size="9.5" fill="#1e293b">Marrow to fibrous</text>
 <text x="320" y="219" font-size="9" fill="#64748b" text-anchor="middle">No clear-cut dividing lines; progression to periodontitis only in susceptible individuals (CCP p395, p400)</text>
+</svg>""",
+    "ging_ch22_clinical_features_gingivitis": """<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="250" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Gingivitis by Distribution: Marginal, Papillary, Diffuse (CCP p402-p403; ECP p202)</text>
+<g transform="translate(40,40)">
+<path d="M0,55 Q40,90 70,45 Q100,90 140,55 L140,150 L0,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1"/>
+<rect x="0" y="125" width="140" height="25" fill="#fda4af"/>
+<line x1="0" y1="125" x2="140" y2="125" stroke="#64748b" stroke-dasharray="4 3"/>
+<rect x="12" y="0" width="52" height="72" rx="10" fill="#ffffff" stroke="#334155"/>
+<rect x="76" y="0" width="52" height="72" rx="10" fill="#ffffff" stroke="#334155"/>
+<path d="M0,55 Q40,90 70,45 Q100,90 140,55" fill="none" stroke="#dc2626" stroke-width="7" stroke-opacity="0.75"/>
+<text x="70" y="172" font-size="10.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Marginal</text>
+<text x="70" y="186" font-size="9" fill="#334155" text-anchor="middle">Gingival margin only</text>
+</g>
+<g transform="translate(250,40)">
+<path d="M0,55 Q40,90 70,45 Q100,90 140,55 L140,150 L0,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1"/>
+<rect x="0" y="125" width="140" height="25" fill="#fda4af"/>
+<line x1="0" y1="125" x2="140" y2="125" stroke="#64748b" stroke-dasharray="4 3"/>
+<rect x="12" y="0" width="52" height="72" rx="10" fill="#ffffff" stroke="#334155"/>
+<rect x="76" y="0" width="52" height="72" rx="10" fill="#ffffff" stroke="#334155"/>
+<path d="M56,58 L70,44 L84,58 L78,82 L62,82 Z" fill="#dc2626" fill-opacity="0.75"/>
+<text x="70" y="172" font-size="10.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Papillary</text>
+<text x="70" y="186" font-size="9" fill="#334155" text-anchor="middle">Interdental papilla (earliest)</text>
+</g>
+<g transform="translate(460,40)">
+<path d="M0,55 Q40,90 70,45 Q100,90 140,55 L140,150 L0,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1"/>
+<rect x="0" y="125" width="140" height="25" fill="#fda4af"/>
+<path d="M0,55 Q40,90 70,45 Q100,90 140,55 L140,128 L0,128 Z" fill="#dc2626" fill-opacity="0.6"/>
+<line x1="0" y1="125" x2="140" y2="125" stroke="#64748b" stroke-dasharray="4 3"/>
+<rect x="12" y="0" width="52" height="72" rx="10" fill="#ffffff" stroke="#334155"/>
+<rect x="76" y="0" width="52" height="72" rx="10" fill="#ffffff" stroke="#334155"/>
+<text x="70" y="172" font-size="10.5" font-weight="bold" fill="#0f172a" text-anchor="middle">Diffuse</text>
+<text x="70" y="186" font-size="9" fill="#334155" text-anchor="middle">Margin, papilla, attached gingiva</text>
+</g>
+<text x="320" y="244" font-size="9" fill="#64748b" text-anchor="middle">Dashed line = mucogingival junction (may be obliterated in generalized diffuse gingivitis); each type may be localized or generalized</text>
+</svg>""",
+    "ging_ch22_gingival_recession": """<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="280" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Actual vs Apparent Position of the Gingiva (CCP p409; ECP p207)</text>
+<path d="M250,40 Q280,28 310,40 L310,90 L250,90 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.3"/>
+<path d="M250,90 L310,90 L304,250 Q280,262 256,250 Z" fill="#fefce8" stroke="#92400e" stroke-width="1.3"/>
+<path d="M316,140 Q330,132 380,150 L380,262 L311,262 L311,190 L316,190 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.3"/>
+<path d="M311,190 L316,190 L316,215 L311,215 Z" fill="#fb7185"/>
+<path d="M330,215 L380,215 L380,262 L326,262 Z" fill="#e7e5e4" stroke="#57534e"/>
+<line x1="240" y1="90" x2="470" y2="90" stroke="#0369a1" stroke-dasharray="4 3"/>
+<text x="476" y="93" font-size="10" fill="#0369a1">CEJ</text>
+<line x1="318" y1="140" x2="470" y2="140" stroke="#be123c" stroke-dasharray="4 3"/>
+<text x="476" y="137" font-size="10" fill="#be123c">Apparent position</text>
+<text x="476" y="150" font-size="9" fill="#334155">(crest of gingival margin)</text>
+<line x1="318" y1="190" x2="470" y2="190" stroke="#15803d" stroke-dasharray="4 3"/>
+<text x="476" y="187" font-size="10" fill="#15803d">Actual position</text>
+<text x="476" y="200" font-size="9" fill="#334155">(epithelial attachment)</text>
+<text x="344" y="240" font-size="9" fill="#57534e">Bone</text>
+<line x1="212" y1="90" x2="212" y2="140" stroke="#b45309" stroke-width="2"/>
+<line x1="206" y1="90" x2="218" y2="90" stroke="#b45309" stroke-width="2"/>
+<line x1="206" y1="140" x2="218" y2="140" stroke="#b45309" stroke-width="2"/>
+<text x="200" y="112" font-size="10" fill="#b45309" text-anchor="end">Visible</text>
+<text x="200" y="125" font-size="10" fill="#b45309" text-anchor="end">recession</text>
+<line x1="212" y1="140" x2="212" y2="190" stroke="#7c3aed" stroke-width="2"/>
+<line x1="206" y1="190" x2="218" y2="190" stroke="#7c3aed" stroke-width="2"/>
+<text x="200" y="162" font-size="10" fill="#7c3aed" text-anchor="end">Hidden recession</text>
+<text x="200" y="175" font-size="9" fill="#334155" text-anchor="end">(under pocket wall)</text>
+<line x1="150" y1="90" x2="150" y2="190" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="145" y1="90" x2="155" y2="90" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="145" y1="190" x2="155" y2="190" stroke="#0f172a" stroke-width="1.5"/>
+<text x="150" y="215" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">Total = visible + hidden</text>
+<text x="320" y="274" font-size="9" fill="#64748b" text-anchor="middle">Severity is judged by the actual position, not the apparent position (CCP p409)</text>
 </svg>"""
 }
 
@@ -840,6 +907,90 @@ FLASHCARDS = {
         {
             "q": "When do GCF flow and leukocyte migration peak?",
             "a": "6-12 days after onset of clinical gingivitis [CCP p398]."
+        }
+    ],
+    "ging_ch22_clinical_features_gingivitis": [
+        {
+            "q": "Two earliest signs of gingival inflammation preceding established gingivitis?",
+            "a": "Increased GCF production and bleeding on gentle probing [CCP p404]."
+        },
+        {
+            "q": "Why is BOP preferred to color for early diagnosis?",
+            "a": "It appears earlier and is more objective, needing less subjective estimation [CCP p404]."
+        },
+        {
+            "q": "What is the predictive value of absence of BOP?",
+            "a": "An excellent negative predictor of future attachment loss [CCP p404]."
+        },
+        {
+            "q": "Effect of smoking on BOP?",
+            "a": "Strong, chronic, dose-dependent suppression (NHANES III); BOP increases after quitting [CCP p404]."
+        },
+        {
+            "q": "Most common cause of abnormal gingival bleeding?",
+            "a": "Chronic inflammation [CCP p404]."
+        },
+        {
+            "q": "Histologic basis of BOP?",
+            "a": "Dilated, engorged capillaries close to a thinned or ulcerated sulcular epithelium [CCP p404]."
+        },
+        {
+            "q": "Predominant infiltrate in sites that bleed?",
+            "a": "Lymphocytic, as in stage II early gingivitis [CCP p405]."
+        },
+        {
+            "q": "How long of plaque can start BOP, and how long to stop it?",
+            "a": "2 days to start; 7 days or more of plaque control to eliminate [CCP p405]."
+        },
+        {
+            "q": "Which drug can give false-positive BOP?",
+            "a": "Aspirin [CCP p405-p406]."
+        },
+        {
+            "q": "Systemic bleeding disorders listed in CCP?",
+            "a": "Vitamin C deficiency, allergy (Schonlein-Henoch purpura), thrombocytopenic purpura, vitamin K deficiency, hemophilia, leukemia, Christmas disease, PF3 deficiency from uremia, multiple myeloma, postrubella purpura [CCP p405]."
+        }
+    ],
+    "ging_ch22_gingival_recession": [
+        {
+            "q": "Define gingival recession.",
+            "a": "Exposure of the root surface by an apical shift in the position of the gingiva [CCP p409; ECP p207]."
+        },
+        {
+            "q": "Actual versus apparent position?",
+            "a": "Actual = level of epithelial attachment; apparent = crest of the gingival margin [CCP p409]."
+        },
+        {
+            "q": "Which position decides severity?",
+            "a": "The actual position [CCP p409]."
+        },
+        {
+            "q": "Total recession equals?",
+            "a": "Visible plus hidden recession [CCP p409]."
+        },
+        {
+            "q": "Does recession describe the condition of the gingiva?",
+            "a": "No, only its location; receded gingiva may be normal [CCP p409]."
+        },
+        {
+            "q": "Prevalence of recession by age?",
+            "a": "8% in children to 100% after 50 years; more in males [CCP p409]."
+        },
+        {
+            "q": "Is recession physiologic with age?",
+            "a": "No convincing evidence; cumulative minor pathology and trauma [CCP p409]."
+        },
+        {
+            "q": "Gingival abrasion versus gingival ablation?",
+            "a": "Abrasion from faulty toothbrushing; ablation from friction of soft tissues [CCP p409]."
+        },
+        {
+            "q": "Has trauma from occlusion been proven to cause recession?",
+            "a": "No; mechanism never demonstrated [CCP p409]. ECP lists primary TFO as reported [ECP p208]."
+        },
+        {
+            "q": "Why is brushing recession common in clean mouths?",
+            "a": "Faulty technique or hard bristles injure healthy facial marginal gingiva in patients with little plaque and good hygiene [CCP p409]."
         }
     ]
 }

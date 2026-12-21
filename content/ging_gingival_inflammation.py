@@ -5,6 +5,7 @@ Chapter 21 Gingival Inflammation (CCP Reference, PDF pages 395-401)
 merged with Chapter 17 Gingival Inflammation (ECP Reference, PDF pages 198-201)
 
 Essay topic:
+
 1. Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established, Advanced Lesion)
 """
 
@@ -32,15 +33,18 @@ CHAPTERS = [
                 "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. The long essay below is the review question printed in **ECP Reference** `[ECP p200]`; others are predicted.
 
 ### Long Essay (10-15 marks)
+
 1. Describe the development of gingivitis. `[ECP p200]`
 2. Describe the stages of gingivitis with their histopathologic features. (Predicted)
 
 ### Short Notes (5 marks)
+
 1. Initial lesion (subclinical gingivitis). (Predicted)
 2. Established lesion of gingivitis. (Predicted)
 3. Progression from health to periodontitis. (Predicted)
 
 ### Brief Answers (2-3 marks)
+
 1. Which stage is called subclinical gingivitis? `[ECP p200 MCQ]`
 2. Which cell differentiates the early from the established lesion? `[ECP p201 MCQ]`
 3. Who first reported experimental gingivitis? `[ECP p201 MCQ]`
@@ -106,6 +110,7 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
                 "content": """**Clinical:** not apparent (**subclinical gingivitis**) `[CCP p396; ECP p199]`.
 
 **Microscopic** `[CCP p396-p398; ECP p199]`
+
 - First manifestations are **vascular**: dilated capillaries and increased blood flow, from microbial activation of resident leukocytes and stimulation of endothelial cells.
 - Classic features of acute inflammation in the connective tissue beneath JE: widening of small capillaries or venules; **adherence of neutrophils to vessel walls (margination)** within 1 week, sometimes as early as **2 days**.
 - Leukocytes, mainly PMNs, leave capillaries through the walls (**diapedesis, emigration**) and increase in connective tissue, JE and sulcus.
@@ -126,6 +131,7 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
 - **GCF flow and transmigrating leukocytes reach their maximum between 6 and 12 days** after onset of clinical gingivitis `[CCP p398]`.
 
 **Microscopic** `[CCP p398-p399; ECP p199-p200]`
+
 - Leukocyte infiltration beneath JE, mainly **lymphocytes (75%, majority T cells)**, plus migrating neutrophils, macrophages, plasma cells and mast cells.
 - All initial-lesion changes intensify; JE and sulcus densely infiltrated with neutrophils; JE may begin to develop **rete pegs or ridges**.
 - Collagen destruction increases: **70% of the collagen is destroyed around the cellular infiltrate**; main fiber groups affected are the **circular and dentogingival** assemblies.
@@ -141,11 +147,13 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
 - **Chronic gingivitis** occurs **2 to 3 weeks** after plaque accumulation begins `[CCP p399]`.
 
 **Clinical** `[CCP p399; ECP p200]`
+
 - Vessels engorged and congested, venous return impaired, blood flow sluggish: **localized gingival anoxemia** gives a **bluish hue** on the reddened gingiva.
 - Extravasated erythrocytes and hemoglobin breakdown pigments deepen the color.
 - **Moderately to severely inflamed** gingiva.
 
 **Microscopic** `[CCP p399-p400; ECP p200]`
+
 - Intense chronic inflammation; the key differentiating feature is the **increased number of plasma cells**, which become preponderant, invading connective tissue below JE, deep around vessels and between collagen bundles.
 - JE: widened intercellular spaces with granular debris and **lysosomes** from disrupted neutrophils, lymphocytes and monocytes (acid hydrolases destroy tissue); **rete pegs** protrude into connective tissue; **basal lamina destroyed** in some areas.
 - ECP: **proliferation, apical migration and lateral extension of JE**; early pocket formation may or may not be present.
@@ -156,6 +164,7 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
 **Controversy** `[CCP p400]`: several human experimental gingivitis studies, including one of **6 months**, failed to show plasma cell predominance; plasma cells increased with long-standing gingivitis, so the classic "established lesion" may take **more than 6 months**.
 
 **Two types of established lesion** `[CCP p400]`
+
 1. **Stable:** do not progress for months or years.
 2. **Active:** convert to progressively destructive lesions.
 

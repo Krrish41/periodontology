@@ -152,6 +152,27 @@ CHAPTERS = [
 | Rete pegs | Early lesion `[p395, p398]` | Early lesion `[p199]` | Agree |
 | Initial vascular changes | Table 2-4 days; text "within 1 week, as early as 2 days" `[p395-p396]` | 2-4 days `[p199]` | Keep both |
 | Health-to-disease scheme | Four stages, advanced = periodontitis `[p395]` | Flowchart pairs clinical with histologic stages, omits established `[p200]` | Complementary |"""
+            },
+            {
+                "title": "6. Gingival Disease, Ch 22 Clinical Features & Recession: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| U.S. adolescents with gingivitis | **>82%** | `[CCP p402]` |
+| U.S. adults 30+ with bleeding | **53.2 million (50.3%)** | `[CCP p404]` |
+| Plaque time to start BOP / to stop it | **2 days / 7 days or more** | `[CCP p405]` |
+| JE basal-cell proliferation with brushing (dogs) | **2.5x** vs scaler | `[CCP p408]` |
+| Recession prevalence | **8%** children to **100%** after 50 | `[CCP p409]` |
+| Normal gingival position | **1 mm above CEJ** (Table) vs **at the CEJ** (text) | `[ECP p205]` / `[ECP p207]` |
+| Metal lines | Lead = Burtonian (bluish red / deep blue); silver = violet; bismuth, arsenic, mercury = black | `[ECP p207]` |
+| Miller prognosis | I, II good to excellent; III partial; IV poor | `[ECP p207]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Trauma from occlusion and recession | Mechanism never demonstrated `[p409]` | Primary TFO reported as iatrogenic cause `[p208]` | Keep both |
+| Main cause of recession | Several factors, brushing prominent in clean mouths `[p409]` | Text: plaque-induced inflammation primary `[p208]`; MCQ key: toothbrush trauma `[p210]` | ECP internal conflict |
+| Stillman's cleft | Narrow triangular recession `[p410]` | Apostrophe-shaped; simple or compound `[p209]` | Complementary |
+| McCall festoon cause | Inflammatory; occlusal link never proved `[p410]` | MCQ key: trauma from occlusion `[p210]` | Keep both |
+| Metal line color | Black or bluish line `[p406]` | Specific colors by metal `[p207]` | Complementary |"""
             }
         ],
         "comparisons": [],

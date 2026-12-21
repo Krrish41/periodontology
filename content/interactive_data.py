@@ -380,6 +380,48 @@ COMPARISON_PAIRS = [
                 "CCP p395, p399-p400"
             ]
         ]
+    },
+    {
+        "id": "comp_stillman_cleft_mccall_festoon",
+        "title": "Stillman's Cleft vs McCall Festoon",
+        "table": [
+            [
+                "**Shape**",
+                "Narrow triangular (CCP); apostrophe-shaped, simple or compound (ECP)",
+                "Rolled thickened band (CCP); life preserver-shaped (ECP)"
+            ],
+            [
+                "**Site**",
+                "Facial gingival margin",
+                "Facial of canines and premolars"
+            ],
+            [
+                "**Cause**",
+                "Inflammatory change; occlusal trauma never proved (CCP p410)",
+                "Inflammatory change; occlusal trauma never proved (CCP p410)"
+            ]
+        ]
+    },
+    {
+        "id": "comp_miller_recession_classes",
+        "title": "Miller Recession: Class I-II vs Class III-IV",
+        "table": [
+            [
+                "**Extent**",
+                "I short of MGJ; II to or beyond MGJ",
+                "Both to or beyond MGJ"
+            ],
+            [
+                "**Interdental bone / soft tissue**",
+                "No loss",
+                "III loss or malposition; IV severe loss or severe malposition"
+            ],
+            [
+                "**Root coverage**",
+                "Good to excellent",
+                "III partial; IV poor"
+            ]
+        ]
     }
 ]
 
@@ -432,6 +474,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Gingivitis of 2-3 weeks with engorged vessels, impaired venous return and plasma cells crowding the connective tissue.",
         "diagnosis": "Stage III, the established lesion of gingivitis.",
         "viva_pearl": "Localized anoxemia causes the bluish hue; B cells are mainly IgG1 and IgG3 (CCP p399)."
+    },
+    {
+        "id": "spot_perio_burtonian_line",
+        "title": "Bluish Red Line Along the Gingival Margin",
+        "clue": "Deep blue linear pigmentation following the margin of inflamed gingiva in a worker exposed to a heavy metal.",
+        "diagnosis": "Lead line (Burtonian line).",
+        "viva_pearl": "Perivascular precipitation of metallic sulfides only where inflammation increases vessel permeability; treat the inflammation (CCP p406; ECP p207)."
+    },
+    {
+        "id": "spot_perio_stillman_cleft",
+        "title": "Apostrophe-Shaped Indentation of the Margin",
+        "clue": "Narrow triangular recession on the facial surface that broadens apically toward the mucogingival junction.",
+        "diagnosis": "Stillman's cleft.",
+        "viva_pearl": "Simple or compound; once blamed on occlusal trauma, now considered inflammatory (CCP p410; ECP p209)."
     }
 ]
 
