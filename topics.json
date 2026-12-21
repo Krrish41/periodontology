@@ -361,18 +361,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 17,
-    "readingTime": "17 min read",
+    "id": "periodontium-of-the-child-gingival-diseases-in-childhood-eruption-changes-chronic-marginal-and-puberty-gingivitis-acute-infections-recession-trauma",
+    "title": "Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma",
+    "category": "Gingival Diseases",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 20,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontium-of-the-child-gingival-diseases-in-childhood-eruption-changes-chronic-marginal-and-puberty-gingivitis-acute-infections-recession-trauma",
+    "order": 20,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "periodontium-of-the-child-gingival-diseases-in-childhood-eruption-changes-chronic-marginal-and-puberty-gingivitis-acute-infections-recession-trauma"
+    ]
+  },
+  {
+    "id": "periodontitis-in-children-and-adolescents-classification-prepubertal-and-aggressive-periodontitis-associated-syndromes-papillon-lefevre-down-lad-and-others",
+    "title": "Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)",
+    "category": "Gingival Diseases",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 21,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontitis-in-children-and-adolescents-classification-prepubertal-and-aggressive-periodontitis-associated-syndromes-papillon-lefevre-down-lad-and-others",
+    "order": 21,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "periodontitis-in-children-and-adolescents-classification-prepubertal-and-aggressive-periodontitis-associated-syndromes-papillon-lefevre-down-lad-and-others"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 19,
+    "readingTime": "19 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 22,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 20,
+    "order": 22,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

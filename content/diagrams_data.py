@@ -730,6 +730,58 @@ _SCHEMATICS = {
 <text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">and distal tissue,</text>
 <text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">periodontal pack</text>
 <text x="320" y="178" font-size="9" fill="#64748b" text-anchor="middle">Complications: pericoronal abscess, peritonsillar abscess, cellulitis, Ludwig's angina</text>
+</svg>""",
+    "ging_ch25_gingival_diseases_childhood": """<svg viewBox="0 0 640 229" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="229" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Periodontium of the Child vs Adult (CCP p444-p445; ECP p240-p241)</text>
+<rect x="20.0" y="40" width="292.0" height="153" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Child (deciduous dentition)</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Gingiva: pale pink (CCP) / more reddish (ECP)</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">Stippling from about 3 years (35% at 5-15 y)</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">Sulcus 2.1 mm, shallower (CCP) / deeper (ECP)</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">Free collar easily retracted; flabbier</text>
+<text x="29.0" y="129.0" font-size="9.5" fill="#1e293b">PDL wider, more blood and lymph</text>
+<text x="29.0" y="142.5" font-size="9.5" fill="#1e293b">Lamina dura prominent (CCP) / thinner (ECP)</text>
+<text x="29.0" y="156.0" font-size="9.5" fill="#1e293b">Flat crests 1-2 mm from CEJ; big marrow</text>
+<text x="29.0" y="169.5" font-size="9.5" fill="#1e293b">Infiltrate: T cells, few plasma cells</text>
+<rect x="328.0" y="40" width="292.0" height="153" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Adult (permanent dentition)</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Gingiva paler, coral pink (CCP p444, p406)</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">Sulcus deeper than primary (CCP p444)</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">Clinical probing depth 2-3 mm (CCP p87)</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">PDL about 0.2 mm (CCP p108)</text>
+<text x="337.0" y="129.0" font-size="9.5" fill="#1e293b">Crest 0.75-1.49 mm from CEJ, young</text>
+<text x="337.0" y="142.5" font-size="9.5" fill="#1e293b">adults (CCP p123)</text>
+<text x="337.0" y="156.0" font-size="9.5" fill="#1e293b">Established lesion: plasma cells (CCP p399)</text>
+<text x="337.0" y="169.5" font-size="9.5" fill="#1e293b">More plasma cells than children (ECP p241)</text>
+<text x="320" y="219" font-size="9" fill="#64748b" text-anchor="middle">Book conflicts on sulcus depth and lamina dura are kept with their tags</text>
+</svg>""",
+    "ging_ch25_periodontitis_children_syndromes": """<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="230" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Localized Aggressive Periodontitis: Arc-Shaped, Mirror-Image Bone Loss (ECP p246)</text>
+<g transform="translate(30,40)">
+<rect x="0" y="80" width="270" height="70" fill="#e7e5e4" stroke="#57534e"/>
+<path d="M10,0 h50 v80 h-50 Z" fill="#ffffff" stroke="#334155"/>
+<path d="M90,0 h90 v80 h-90 Z" fill="#ffffff" stroke="#334155"/>
+<path d="M210,0 h55 v80 h-55 Z" fill="#ffffff" stroke="#334155"/>
+<path d="M60,80 Q135,150 210,80 Z" fill="#f8fafc" stroke="#b91c1c" stroke-width="2"/>
+<text x="35" y="45" font-size="9" fill="#334155" text-anchor="middle">2nd PM</text>
+<text x="135" y="45" font-size="9" fill="#334155" text-anchor="middle">1st molar</text>
+<text x="237" y="45" font-size="9" fill="#334155" text-anchor="middle">2nd molar</text>
+<text x="135" y="170" font-size="10" fill="#b91c1c" text-anchor="middle">Arc from distal 2nd PM to mesial 2nd molar</text>
+</g>
+<g transform="translate(340,40)">
+<rect x="0" y="80" width="270" height="70" fill="#e7e5e4" stroke="#57534e"/>
+<path d="M5,0 h55 v80 h-55 Z" fill="#ffffff" stroke="#334155"/>
+<path d="M90,0 h90 v80 h-90 Z" fill="#ffffff" stroke="#334155"/>
+<path d="M210,0 h50 v80 h-50 Z" fill="#ffffff" stroke="#334155"/>
+<path d="M60,80 Q135,150 210,80 Z" fill="#f8fafc" stroke="#b91c1c" stroke-width="2"/>
+<text x="32" y="45" font-size="9" fill="#334155" text-anchor="middle">2nd molar</text>
+<text x="135" y="45" font-size="9" fill="#334155" text-anchor="middle">1st molar</text>
+<text x="235" y="45" font-size="9" fill="#334155" text-anchor="middle">2nd PM</text>
+<text x="135" y="170" font-size="10" fill="#b91c1c" text-anchor="middle">Mirror image on the opposite side</text>
+</g>
+<text x="320" y="222" font-size="9" fill="#64748b" text-anchor="middle">LAP, 11-15 years: first molars and incisors, little inflammation despite deep pockets</text>
 </svg>"""
 }
 
@@ -1564,6 +1616,90 @@ FLASHCARDS = {
         {
             "q": "Home rinse for pericoronitis?",
             "a": "Hourly teaspoon of salt in a glass of warm water [ECP p237]."
+        }
+    ],
+    "ging_ch25_gingival_diseases_childhood": [
+        {
+            "q": "Why is the child's gingiva less pale than the adult's?",
+            "a": "The thin keratinized layer lets underlying vessels show [CCP p444]."
+        },
+        {
+            "q": "When does stippling appear in children?",
+            "a": "About 3 years; present in 35% of children aged 5-15 [CCP p444; ECP p240]."
+        },
+        {
+            "q": "Stippling prevalence found by Bimstein et al.?",
+            "a": "56.4% of children aged 1-10 [CCP p444]."
+        },
+        {
+            "q": "Mean sulcus depth in the primary dentition?",
+            "a": "2.1 mm (+/- 0.2) [CCP p444-p445]."
+        },
+        {
+            "q": "Pattern of attached gingiva width in children?",
+            "a": "Widest at incisors, narrower over cuspids, wider again over posterior molars; increases with age [CCP p445]."
+        },
+        {
+            "q": "Radiographic features of the primary dentition?",
+            "a": "Prominent lamina dura (ECP: thinner), wider PDL, larger marrow spaces, flat crests within 1-2 mm of the CEJ [CCP p445; ECP p241]."
+        },
+        {
+            "q": "What is an eruption cyst?",
+            "a": "Bluish, sometimes blood-filled, gingival enlargement over an erupting tooth, commonly lower incisors and first molars [CCP p445]."
+        },
+        {
+            "q": "Commonest gingival disease in childhood?",
+            "a": "Chronic marginal gingivitis [CCP p446]."
+        },
+        {
+            "q": "Why does gingivitis in children rarely progress to periodontitis?",
+            "a": "The lesion is dominated by T lymphocytes with few B cells and plasma cells, like the adult early lesion [CCP p446]."
+        },
+        {
+            "q": "Peak age of marginal gingivitis?",
+            "a": "11-13 years [CCP p446]."
+        }
+    ],
+    "ging_ch25_periodontitis_children_syndromes": [
+        {
+            "q": "Early-onset periodontitis subtypes in AAP 1989?",
+            "a": "Prepubertal and juvenile, each localized or generalized [ECP p242]."
+        },
+        {
+            "q": "What replaced localized juvenile periodontitis in 1999?",
+            "a": "Localized aggressive periodontitis [ECP p245]."
+        },
+        {
+            "q": "What replaced prepubertal periodontitis?",
+            "a": "Childhood periodontitis (Emery Bimstein) [ECP p245]."
+        },
+        {
+            "q": "Onset of localized prepubertal periodontitis?",
+            "a": "About 4 years, low plaque, rapid bone loss [ECP p244]."
+        },
+        {
+            "q": "Gingiva in generalized prepubertal periodontitis?",
+            "a": "Fiery red across the entire width of attached gingiva [ECP p245]."
+        },
+        {
+            "q": "Age of LAP?",
+            "a": "11-15 years [ECP p245]."
+        },
+        {
+            "q": "Most striking clinical feature of LAP?",
+            "a": "Lack of inflammation despite deep pockets [ECP p245]."
+        },
+        {
+            "q": "Classic migration in LAP?",
+            "a": "Distolabial migration of maxillary incisors with diastema [ECP p245]."
+        },
+        {
+            "q": "Radiographic pattern of LAP?",
+            "a": "Arc-shaped vertical loss from distal of second premolar to mesial of second molar, bilateral mirror image [ECP p246]."
+        },
+        {
+            "q": "Leukotoxin effect?",
+            "a": "Destroys PMNs and macrophages [ECP p245]."
         }
     ]
 }

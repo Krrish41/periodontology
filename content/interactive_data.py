@@ -511,6 +511,27 @@ COMPARISON_PAIRS = [
                 "Diphtheria minimal effect; syphilis excellent"
             ]
         ]
+    },
+    {
+        "id": "comp_gingivitis_children_adults",
+        "title": "Gingivitis in Children vs Adults",
+        "table": [
+            [
+                "**Infiltrate**",
+                "T cells dominate; 7 lymphocytes per plasma cell (ECP)",
+                "More plasma cells"
+            ],
+            [
+                "**Clinical**",
+                "Color change, swelling; less bleeding and pocketing",
+                "Bleeding and pockets commoner"
+            ],
+            [
+                "**Progression**",
+                "Rarely to periodontitis",
+                "In susceptible persons"
+            ]
+        ]
     }
 ]
 
@@ -619,6 +640,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Red, suppurating, tender operculum, pain to the ear, cheek swelling at the angle and fever.",
         "diagnosis": "Acute pericoronitis.",
         "viva_pearl": "Flush, reflect and clean; hourly warm salt rinses; decide retention at the next visit (CCP p441; ECP p237)."
+    },
+    {
+        "id": "spot_perio_eruption_cyst",
+        "title": "Bluish Swelling over an Erupting First Molar",
+        "clue": "Six-year-old with a soft, bluish, sometimes blood-filled gingival swelling where a permanent tooth is about to erupt.",
+        "diagnosis": "Eruption cyst.",
+        "viva_pearl": "Common over lower incisors and first molars; most resolve; marsupialize if painful or interfering with occlusion (CCP p445)."
+    },
+    {
+        "id": "spot_perio_papillon_lefevre",
+        "title": "Hyperkeratotic Palms and Loose Primary Teeth at Age Four",
+        "clue": "Child with palmoplantar hyperkeratosis and severe periodontal destruction, losing primary teeth early.",
+        "diagnosis": "Papillon-Lefevre syndrome.",
+        "viva_pearl": "Autosomal recessive; primary teeth lost by 5-6 years and permanent teeth within a few years (ECP p246)."
     }
 ]
 

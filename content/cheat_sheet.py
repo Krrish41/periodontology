@@ -236,6 +236,33 @@ CHAPTERS = [
 | Aphthae size and healing | Small 0.5-1 cm, 7-10 d; large 1-3 cm `[p440]` | Minor under 5 mm, 10-14 d; major over 1 cm, up to 6 wk `[p235-p236]` | Keep both |
 | HSV size | - | "160-200 µm" `[p233]` and "100-200 μm" `[p234]` | ECP internal conflict |
 | Vesicle sites | Soft palate `[p438]` | Hard palate `[p234]` | Keep both |"""
+            },
+            {
+                "title": "9. Gingival Disease, Ch 25 Childhood: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Stippling | From **~3 y**; **35%** at 5-15 y; **56.4%** at 1-10 y (Bimstein) | `[CCP p444; ECP p240]` |
+| Primary sulcus depth | **2.1 mm (+/- 0.2)** | `[CCP p445]` |
+| Bony crest to CEJ (primary) | **1-2 mm** | `[CCP p445]` |
+| Gingivitis peak | **11-13 y** | `[CCP p446]` |
+| Pathogens at 18-48 months | **71%** any; **68%** P. gingivalis; **20%** B. forsythus | `[CCP p447]` |
+| Pathogens at 2-18 y | **60%** P. gingivalis; **75%** A. a. | `[CCP p447]` |
+| Calculus | **9%** (4-6 y), **18%** (7-9 y), **33-43%** (10-15 y) | `[CCP p447]` |
+| Recession / mucogingival problems | **1-19%** | `[CCP p448]` |
+| Primary herpes | Peak **1-3 y**; **99%** subclinical | `[CCP p448-p449]` |
+| Lymphocytes : plasma cells | **7 : 1** in children | `[ECP p241]` |
+| LAP / GAP age | **11-15 y / 20-30 y** | `[ECP p245-p246]` |
+| LAP PMN defect | **~70%** | `[ECP p246]` |
+| LAP tetracycline | **250 mg qid**, at least **1 week** | `[ECP p246]` |
+| Papillon-Lefevre | Onset before **4 y**; primary teeth lost by **5-6 y** | `[ECP p246]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Child gingival color | Pale pink, less pale than adult `[p444]` | More reddish `[p240]` | Keep both |
+| Sulcus depth | Shallower, 2.1 mm `[p444-p445]` | Greater (easy retraction) `[p240]` | Keep both |
+| Lamina dura | Prominent `[p445]` | Thinner `[p241]` | Keep both |
+| Herpes age | Peak 1-3 y `[p448]` | Under 6 y `[p242]` | Complementary |
+| Herpes treatment in children | Hydration `[p449]` | Talbot's iodine, zinc chloride, dyclonine, chlortetracycline `[p243]`; acyclovir in Ch 20 `[p235]` | As printed |"""
             }
         ],
         "comparisons": [],
