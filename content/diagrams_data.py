@@ -596,6 +596,140 @@ _SCHEMATICS = {
 <text x="120" y="194" font-size="9" fill="#334155" text-anchor="middle">Normal gingiva over enlarged bone</text>
 </g>
 <text x="320" y="238" font-size="9" fill="#64748b" text-anchor="middle">Developmental enlargement: gingiva over the enamel bulge of erupting teeth; treat inflammation, do not resect</text>
+</svg>""",
+    "ging_ch24_necrotizing_ulcerative_gingivitis": """<svg viewBox="0 0 640 288" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="288" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">NUG: Etiology Flow and Listgarten's Zones (CCP p436-p437; ECP p231-p232)</text>
+<rect x="20.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Stress, smoking</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Raised cortisol</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">(HPA axis)</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">Nutrition, debility,</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">HIV, leukemia</text>
+<line x1="160.0" y1="89.5" x2="172.0" y2="89.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,85.5 176.0,89.5 170.0,93.5" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Immunosuppression</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">Depressed PMN</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">chemotaxis and</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">phagocytosis</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">(Cogen et al.)</text>
+<line x1="314.0" y1="89.5" x2="326.0" y2="89.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,85.5 330.0,89.5 324.0,93.5" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Bacteria</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Fusiforms,</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">spirochetes,</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">P. intermedia</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">Preexisting gingivitis</text>
+<line x1="468.0" y1="89.5" x2="480.0" y2="89.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,85.5 484.0,89.5 478.0,93.5" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">NUG</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">Punched-out papillae</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">Gray pseudomembrane</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">Linear erythema</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">Fetid odor, pain</text>
+<rect x="20.0" y="153.0" width="138.0" height="99" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="170.0" font-size="10.5" font-weight="bold" fill="#7c3aed">Zone I: Bacterial</text>
+<text x="29.0" y="188.0" font-size="9.5" fill="#1e293b">Most superficial</text>
+<text x="29.0" y="201.5" font-size="9.5" fill="#1e293b">Mixed bacteria, few</text>
+<text x="29.0" y="215.0" font-size="9.5" fill="#1e293b">spirochetes</text>
+<line x1="160.0" y1="202.5" x2="172.0" y2="202.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,198.5 176.0,202.5 170.0,206.5" fill="#334155"/>
+<rect x="174.0" y="153.0" width="138.0" height="99" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="170.0" font-size="10.5" font-weight="bold" fill="#0e7490">Zone II: Neutrophils</text>
+<text x="183.0" y="188.0" font-size="9.5" fill="#1e293b">Neutrophil-rich</text>
+<text x="183.0" y="201.5" font-size="9.5" fill="#1e293b">with bacteria and</text>
+<text x="183.0" y="215.0" font-size="9.5" fill="#1e293b">spirochetes</text>
+<line x1="314.0" y1="202.5" x2="326.0" y2="202.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,198.5 330.0,202.5 324.0,206.5" fill="#334155"/>
+<rect x="328.0" y="153.0" width="138.0" height="99" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="170.0" font-size="10.5" font-weight="bold" fill="#0369a1">Zone III: Necrotic</text>
+<text x="337.0" y="188.0" font-size="9.5" fill="#1e293b">Dead cells, CT</text>
+<text x="337.0" y="201.5" font-size="9.5" fill="#1e293b">fragments, many</text>
+<text x="337.0" y="215.0" font-size="9.5" fill="#1e293b">spirochetes</text>
+<line x1="468.0" y1="202.5" x2="480.0" y2="202.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,198.5 484.0,202.5 478.0,206.5" fill="#334155"/>
+<rect x="482.0" y="153.0" width="138.0" height="99" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="170.0" font-size="10.5" font-weight="bold" fill="#15803d">Zone IV: Spirochetal</text>
+<text x="491.0" y="188.0" font-size="9.5" fill="#1e293b">Living tissue with</text>
+<text x="491.0" y="201.5" font-size="9.5" fill="#1e293b">intermediate and</text>
+<text x="491.0" y="215.0" font-size="9.5" fill="#1e293b">large spirochetes</text>
+<text x="491.0" y="228.5" font-size="9.5" fill="#1e293b">(to 300 micrometres)</text>
+<text x="320" y="278" font-size="9" fill="#64748b" text-anchor="middle">Horning and Cohen: stage 1 NUG (93%) ... stage 7 noma (0%)</text>
+</svg>""",
+    "ging_ch24_herpetic_gingivostomatitis_aphthous": """<svg viewBox="0 0 640 175" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="175" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Course of Primary Herpetic Gingivostomatitis (CCP p438-p440; ECP p234-p235)</text>
+<rect x="20.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Prodrome</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">1-3 days (ECP)</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">Fever, anorexia,</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">myalgia</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">Child under 6</text>
+<line x1="160.0" y1="89.5" x2="172.0" y2="89.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,85.5 176.0,89.5 170.0,93.5" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Vesicles</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">Diffuse shiny</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">erythema</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">Spherical gray</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">vesicles</text>
+<line x1="314.0" y1="89.5" x2="326.0" y2="89.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,85.5 330.0,89.5 324.0,93.5" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Ulcers</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Rupture at ~24 h</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">Red halo, gray-</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">yellow center</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">Fever 101-105 F</text>
+<line x1="468.0" y1="89.5" x2="480.0" y2="89.5" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,85.5 484.0,89.5 478.0,93.5" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">Healing, latency</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">7-10 days,</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">no scarring</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">Latent in ganglion</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">Later herpes labialis</text>
+<text x="320" y="165" font-size="9" fill="#64748b" text-anchor="middle">Tzanck cells, Lipschutz bodies; acyclovir 15 mg/kg five times daily for 5-7 days (ECP p235)</text>
+</svg>""",
+    "ging_ch24_pericoronitis": """<svg viewBox="0 0 640 188" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pericoronitis: Mechanism and Treatment (CCP p440-p441; ECP p236-p237)</text>
+<rect x="20.0" y="40" width="138.0" height="112" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Operculum</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Flap over partly</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">erupted mandibular</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">third molar traps</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">food and bacteria</text>
+<line x1="160.0" y1="96.2" x2="172.0" y2="96.2" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,92.2 176.0,96.2 170.0,100.2" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="112" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Acute flare</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">Trauma, occlusion,</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">foreign body</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">Pain to ear, throat</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">Trismus, fever</text>
+<line x1="314.0" y1="96.2" x2="326.0" y2="96.2" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,92.2 330.0,96.2 324.0,100.2" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="112" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Visit 1</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Flush warm water</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">Reflect flap, clean</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">Hourly salt rinses</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">Drain fluctuant flap</text>
+<text x="337.0" y="129.0" font-size="9.5" fill="#1e293b">(No. 15 blade, wick)</text>
+<line x1="468.0" y1="96.2" x2="480.0" y2="96.2" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,92.2 484.0,96.2 478.0,100.2" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="112" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">Visit 2</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">Retain or extract?</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">If retained: wedge</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">excision of flap</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">and distal tissue,</text>
+<text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">periodontal pack</text>
+<text x="320" y="178" font-size="9" fill="#64748b" text-anchor="middle">Complications: pericoronal abscess, peritonsillar abscess, cellulitis, Ludwig's angina</text>
 </svg>"""
 }
 
@@ -1304,6 +1438,132 @@ FLASHCARDS = {
         {
             "q": "Malignant potential of leukoplakia?",
             "a": "80% benign, 20% malignant or premalignant, 3% of these invasive carcinoma [CCP p426]."
+        }
+    ],
+    "ging_ch24_necrotizing_ulcerative_gingivitis": [
+        {
+            "q": "Define NUG (CCP).",
+            "a": "A microbial disease of the gingiva in the context of an impaired host response, characterized by death and sloughing of gingival tissue [CCP p431]."
+        },
+        {
+            "q": "Synonyms of NUG?",
+            "a": "Vincent's infection, trench mouth, acute ulceromembranous gingivitis [ECP p230]."
+        },
+        {
+            "q": "When is NUG called NUP?",
+            "a": "When bone loss occurs [CCP p431]."
+        },
+        {
+            "q": "Characteristic lesion of NUG?",
+            "a": "Punched-out craterlike depressions at the papilla crests covered by gray pseudomembrane demarcated by linear erythema [CCP p431]."
+        },
+        {
+            "q": "Characteristic symptoms of NUG?",
+            "a": "Constant radiating gnawing pain, metallic foul taste, excess pasty saliva [CCP p432]."
+        },
+        {
+            "q": "Why does NUG cause recession rather than pockets?",
+            "a": "Necrosis involves the marginal gingiva [CCP p432]."
+        },
+        {
+            "q": "Two types of ulceration in NUG and their blood supply?",
+            "a": "Lateral (supraperiosteal vessels, less common) and deep with truncated papillae (intra-alveolar vessels, more common) [ECP p230]."
+        },
+        {
+            "q": "Horning and Cohen stage 1 and its frequency?",
+            "a": "Necrosis of the tip of the papilla, 93% [CCP p432]."
+        },
+        {
+            "q": "Horning and Cohen stage 7?",
+            "a": "Necrosis perforating the cheek skin = noma, 0% [CCP p432]."
+        },
+        {
+            "q": "What forms the clinical pseudomembrane histologically?",
+            "a": "Fibrin, necrotic epithelial cells, PMNs and microorganisms [CCP p433]."
+        }
+    ],
+    "ging_ch24_herpetic_gingivostomatitis_aphthous": [
+        {
+            "q": "Causative virus of primary herpetic gingivostomatitis?",
+            "a": "HSV-1 (ECP: HSV-I and HSV-II) [CCP p438; ECP p233]."
+        },
+        {
+            "q": "Usual age group?",
+            "a": "Infants and children under 6 years [CCP p438]."
+        },
+        {
+            "q": "Where does HSV remain latent?",
+            "a": "Neuronal ganglia innervating the site [CCP p438]."
+        },
+        {
+            "q": "Triggers of secondary herpes?",
+            "a": "Sunlight, trauma, fever, stress [CCP p438]."
+        },
+        {
+            "q": "When can herpetic stomatitis follow dental treatment?",
+            "a": "2 to 4 days later, as pain away from the treated site [CCP p438]."
+        },
+        {
+            "q": "When do herpetic vesicles rupture?",
+            "a": "After approximately 24 hours [CCP p438]."
+        },
+        {
+            "q": "Appearance of the herpetic ulcer?",
+            "a": "Red elevated halo-like margin with depressed yellowish or grayish white center [CCP p438]."
+        },
+        {
+            "q": "Duration of primary herpetic gingivostomatitis?",
+            "a": "7 to 10 days, without scarring [CCP p438-p439]."
+        },
+        {
+            "q": "Fever range?",
+            "a": "101-105 F (38.3-40.6 C) [CCP p439]."
+        },
+        {
+            "q": "What are Tzanck cells?",
+            "a": "Epithelial cells with ballooning degeneration: acantholysis, nuclear clearing, nuclear enlargement [CCP p439]."
+        }
+    ],
+    "ging_ch24_pericoronitis": [
+        {
+            "q": "Define pericoronitis.",
+            "a": "Inflammation of the gingiva in relation to the crown of an incompletely erupted tooth [CCP p440]."
+        },
+        {
+            "q": "Commonest site?",
+            "a": "Mandibular third molar [CCP p440]."
+        },
+        {
+            "q": "What is the operculum?",
+            "a": "The gingival flap overlying the crown [CCP p440]."
+        },
+        {
+            "q": "Types of pericoronitis?",
+            "a": "Acute, subacute, chronic [CCP p440]."
+        },
+        {
+            "q": "Foreign bodies that trigger acute pericoronitis?",
+            "a": "Popcorn husk, nut fragment [CCP p440]."
+        },
+        {
+            "q": "Why can't the patient close the jaws?",
+            "a": "The flap's bulk increases from exudate and is traumatized by the opposing jaw [CCP p441]."
+        },
+        {
+            "q": "Where does pericoronitis pain radiate?",
+            "a": "Ear, throat and floor of the mouth [CCP p441]."
+        },
+        {
+            "q": "Lymph nodes involved?",
+            "a": "Submaxillary, posterior cervical, deep cervical, retropharyngeal [CCP p441]."
+        },
+        {
+            "q": "Rare serious sequelae?",
+            "a": "Peritonsillar abscess, cellulitis, Ludwig's angina [CCP p441]."
+        },
+        {
+            "q": "Home rinse for pericoronitis?",
+            "a": "Hourly teaspoon of salt in a glass of warm water [ECP p237]."
         }
     ]
 }

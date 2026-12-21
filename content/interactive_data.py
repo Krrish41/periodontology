@@ -464,6 +464,53 @@ COMPARISON_PAIRS = [
                 "History"
             ]
         ]
+    },
+    {
+        "id": "comp_nug_herpetic_gingivostomatitis",
+        "title": "NUG vs Primary Herpetic Gingivostomatitis",
+        "table": [
+            [
+                "**Etiology**",
+                "Host-bacteria interaction, fusospirochetes",
+                "Herpes simplex virus"
+            ],
+            [
+                "**Lesion and site**",
+                "Punched-out marginal necrosis, pseudomembrane",
+                "Diffuse erythema, vesicles, round ulcers incl. lips and mucosa"
+            ],
+            [
+                "**Age, duration**",
+                "Uncommon in children; no definite duration",
+                "Children; 7-10 days"
+            ],
+            [
+                "**Contagion, immunity**",
+                "Not demonstrated; none",
+                "Contagious; some immunity"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nug_diphtheria_syphilis",
+        "title": "NUG vs Diphtheria vs Secondary Syphilis (Key Points)",
+        "table": [
+            [
+                "**Membrane**",
+                "NUG: removed easily",
+                "Diphtheria: removal difficult; syphilis: not detachable"
+            ],
+            [
+                "**Serology**",
+                "NUG and diphtheria normal",
+                "Syphilis abnormal (Wassermann, Kahn, VDRL)"
+            ],
+            [
+                "**Antibiotics**",
+                "NUG: relieve symptoms",
+                "Diphtheria minimal effect; syphilis excellent"
+            ]
+        ]
     }
 ]
 
@@ -551,6 +598,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Generalized enlargement that bleeds on slight irritation with necrotic ulceration at the tooth junction in a febrile patient.",
         "diagnosis": "Leukemic gingival enlargement (acute leukemia).",
         "viva_pearl": "Dense immature leukocyte infiltrate; extract hopeless teeth 10 days before chemotherapy (CCP p423; ECP p224)."
+    },
+    {
+        "id": "spot_perio_nug",
+        "title": "Punched-Out Papillae with Gray Slough and Fetid Breath",
+        "clue": "Student during examinations, smoker, with gnawing pain, metallic taste and spontaneous gingival bleeding.",
+        "diagnosis": "Necrotizing ulcerative gingivitis (NUG).",
+        "viva_pearl": "Horning and Cohen stage 1 in 93%; no subgingival scaling at the first visit (CCP p432; ECP p233)."
+    },
+    {
+        "id": "spot_perio_primary_herpes",
+        "title": "Febrile Child with Diffuse Red Gingiva and Gray Vesicles",
+        "clue": "Four-year-old refusing food, vesicles on gingiva, tongue and lips rupturing into haloed ulcers.",
+        "diagnosis": "Primary herpetic gingivostomatitis (HSV-1).",
+        "viva_pearl": "Course 7-10 days without scarring; contagious; Tzanck smear (CCP p438-p440)."
+    },
+    {
+        "id": "spot_perio_pericoronitis",
+        "title": "Swollen Flap over a Lower Third Molar with Trismus",
+        "clue": "Red, suppurating, tender operculum, pain to the ear, cheek swelling at the angle and fever.",
+        "diagnosis": "Acute pericoronitis.",
+        "viva_pearl": "Flush, reflect and clean; hourly warm salt rinses; decide retention at the next visit (CCP p441; ECP p237)."
     }
 ]
 

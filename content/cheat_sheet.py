@@ -205,6 +205,37 @@ CHAPTERS = [
 | Gingival cyst site | Mandibular canine-premolar, lingual `[p426]` | Mandibular bicuspid, cuspid, incisor `[p225]` | Keep both |
 | SCC metastasis | Usually above clavicle `[p426]` | "Metastasis is common" `[p226]` | Keep both |
 | Pregnancy organism | Prevotella intermedia `[p420]` | MCQ prints "Porphyromonas intermedius" `[p227]` | Old naming in ECP |"""
+            },
+            {
+                "title": "8. Gingival Disease, Ch 24 Acute Gingival Infections: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Horning and Cohen stages | 1: 93%; 2: 19%; 3: 21%; 4: 1%; 5: 6%; 6: 1%; 7: 0% | `[CCP p432; ECP p231]` |
+| Spirochete invasion depth | **300 micrometres** | `[CCP p433]` |
+| Intermediate spirochetes | Up to **90%** | `[ECP p231]` |
+| Plaut / Vincent | **1894 / 1896** | `[CCP p436]` |
+| NUG patients who smoked (Pindborg) | **98%** | `[CCP p436]` |
+| NUG peak age | **20-30** and **15-20** years | `[CCP p437]` |
+| Prague incidence | 0.08% (15-19 y), 0.05% (20-24 y), 0.02% (25-29 y) | `[CCP p437]` |
+| India children under 10 | **54%** and **58%** of patients | `[CCP p437]` |
+| Nigeria | **11.3%** (2-6 y school), **23%** (hospital, under 10) | `[CCP p437]` |
+| NUG antibiotics (ECP) | Amoxicillin 500 mg tid; azithromycin 500 mg od x 3 d; metronidazole 200/400 mg bd x 7 d | `[ECP p233]` |
+| H2O2 rinse | **3%**, every **2 hours** | `[ECP p233]` |
+| Primary herpes age | Under **6** years | `[CCP p438]` |
+| Vesicle rupture / course | **~24 h / 7-10 days** | `[CCP p438]` |
+| Herpes fever | **101-105 F (38.3-40.6 C)** | `[CCP p439]` |
+| Latent HSV reactivation | About **one third** of world population | `[CCP p438]` |
+| Acyclovir | **15 mg/kg five times daily, 5-7 days**; creams 5% acyclovir, 3% penciclovir | `[ECP p235]` |
+| Minor aphthae | About **80%** | `[ECP p235]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Virus | HSV-1 `[p438]` | HSV-I and HSV-II `[p233]` | Keep both |
+| Constant flora | Prevotella intermedia `[p436]` | Bacteroides intermedius `[p231]` | Older name in ECP |
+| Linear erythema zone | Hyperemic CT = linear erythema `[p433]` | Prints "surface pseudomembrane" `[p232]` | Likely ECP misprint |
+| Aphthae size and healing | Small 0.5-1 cm, 7-10 d; large 1-3 cm `[p440]` | Minor under 5 mm, 10-14 d; major over 1 cm, up to 6 wk `[p235-p236]` | Keep both |
+| HSV size | - | "160-200 µm" `[p233]` and "100-200 μm" `[p234]` | ECP internal conflict |
+| Vesicle sites | Soft palate `[p438]` | Hard palate `[p234]` | Keep both |"""
             }
         ],
         "comparisons": [],

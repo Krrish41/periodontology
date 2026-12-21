@@ -304,18 +304,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 15,
-    "readingTime": "15 min read",
+    "id": "necrotizing-ulcerative-gingivitis-nug-clinical-features-staging-histopathology-etiology-epidemiology-diagnosis-treatment",
+    "title": "Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment",
+    "category": "Gingival Diseases",
+    "readMinutes": 16,
+    "readingTime": "16 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 17,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/necrotizing-ulcerative-gingivitis-nug-clinical-features-staging-histopathology-etiology-epidemiology-diagnosis-treatment",
+    "order": 17,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "necrotizing-ulcerative-gingivitis-nug-clinical-features-staging-histopathology-etiology-epidemiology-diagnosis-treatment"
+    ]
+  },
+  {
+    "id": "primary-herpetic-gingivostomatitis-recurrent-aphthous-stomatitis-clinical-features-histopathology-diagnosis-differential-diagnosis-treatment",
+    "title": "Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment",
+    "category": "Gingival Diseases",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 18,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/primary-herpetic-gingivostomatitis-recurrent-aphthous-stomatitis-clinical-features-histopathology-diagnosis-differential-diagnosis-treatment",
+    "order": 18,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "primary-herpetic-gingivostomatitis-recurrent-aphthous-stomatitis-clinical-features-histopathology-diagnosis-differential-diagnosis-treatment"
+    ]
+  },
+  {
+    "id": "pericoronitis-definition-types-clinical-features-complications-treatment",
+    "title": "Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment",
+    "category": "Gingival Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 19,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/pericoronitis-definition-types-clinical-features-complications-treatment",
+    "order": 19,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "pericoronitis-definition-types-clinical-features-complications-treatment"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 17,
+    "readingTime": "17 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 20,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 17,
+    "order": 20,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
