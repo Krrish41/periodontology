@@ -119,6 +119,76 @@ CLASSIFICATION_PRESETS = {
                             "summary": "Listed by ECP as soft tissue wall types and disease activity types (ECP p256)."
                     }
             ]
+    },
+    "perio_ch28_furcation_involvement": {
+            "title": "Furcation Grades Explorer (CCP)",
+            "types": [
+                    {
+                            "name": "Grade I",
+                            "badge": "Incipient",
+                            "hemodynamics": "Early bone loss at the furcation entrance",
+                            "summary": "Incipient bone loss (CCP p503)."
+                    },
+                    {
+                            "name": "Grade II",
+                            "badge": "Cul-de-sac",
+                            "hemodynamics": "Partial bone loss",
+                            "summary": "Partial bone loss forming a cul-de-sac (CCP p503)."
+                    },
+                    {
+                            "name": "Grade III",
+                            "badge": "Through-and-through",
+                            "hemodynamics": "Total bone loss",
+                            "summary": "Total bone loss with through-and-through opening of the furcation (CCP p503)."
+                    },
+                    {
+                            "name": "Grade IV",
+                            "badge": "Exposed",
+                            "hemodynamics": "Grade III plus recession",
+                            "summary": "Like grade III, with gingival recession exposing the furcation to view (CCP p503)."
+                    }
+            ]
+    },
+    "perio_ch28_patterns_of_bone_destruction": {
+            "title": "Osseous Defect Explorer: Walls and Patterns",
+            "types": [
+                    {
+                            "name": "Horizontal",
+                            "badge": "Most common",
+                            "hemodynamics": "Margin perpendicular to the tooth",
+                            "summary": "Height reduced; interdental septa and plates affected unequally (CCP p499)."
+                    },
+                    {
+                            "name": "One-wall",
+                            "badge": "Hemiseptum",
+                            "hemodynamics": "One osseous wall",
+                            "summary": "Vertical defect with a single wall (CCP p502)."
+                    },
+                    {
+                            "name": "Two-wall",
+                            "badge": "Circumferential",
+                            "hemodynamics": "Two osseous walls",
+                            "summary": "For example distal to an upper premolar (CCP p501)."
+                    },
+                    {
+                            "name": "Three-wall",
+                            "badge": "Intrabony",
+                            "hemodynamics": "Three osseous walls",
+                            "summary": "Mesial aspects of molars; the original intrabony defect (CCP p502; ECP p274)."
+                    },
+                    {
+                            "name": "Combined",
+                            "badge": "More walls apically",
+                            "hemodynamics": "Apical walls exceed occlusal walls",
+                            "summary": "For example three walls apically and two occlusally (CCP p500, p502)."
+                    },
+                    {
+                            "name": "Crater",
+                            "badge": "Interdental concavity",
+                            "hemodynamics": "Between facial and lingual walls",
+                            "summary": "35.2% of all defects; 62% of mandibular defects (CCP p502)."
+                    }
+            ]
     }
 }
 
@@ -718,6 +788,111 @@ COMPARISON_PAIRS = [
                 "Radiolucent with radiopaque border; same as abscess"
             ]
         ]
+    },
+    {
+        "id": "comp_horizontal_vertical_bone_loss",
+        "title": "Horizontal vs Vertical (Angular) Bone Loss",
+        "table": [
+            [
+                "**Margin**",
+                "Roughly perpendicular to the tooth",
+                "Oblique trough beside the root"
+            ],
+            [
+                "**Pocket**",
+                "Suprabony",
+                "Intrabony (always an angular defect beneath)"
+            ],
+            [
+                "**Frequency**",
+                "Most common",
+                "Increases with age; about 60% single defect"
+            ]
+        ]
+    },
+    {
+        "id": "comp_one_two_three_wall_defect",
+        "title": "One-wall vs Two-wall vs Three-wall Defect",
+        "table": [
+            [
+                "**Walls**",
+                "One (hemiseptum)",
+                "Two",
+                "Three (intrabony)"
+            ],
+            [
+                "**Site**",
+                "-",
+                "Interdental",
+                "Mesial of molars"
+            ],
+            [
+                "**Source**",
+                "CCP p502",
+                "CCP p500-p502",
+                "CCP p502; ECP p274"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rapid_moderate_minimal_progression",
+        "title": "Rapid vs Moderate vs Minimal Progression (Loe et al.)",
+        "table": [
+            [
+                "**Share**",
+                "About 8%",
+                "About 81%",
+                "About 11%"
+            ],
+            [
+                "**Yearly loss**",
+                "0.1-1.0 mm",
+                "0.05-0.5 mm",
+                "0.05-0.09 mm"
+            ],
+            [
+                "**Plan**",
+                "Prompt surgical",
+                "Standard",
+                "Maintenance"
+            ]
+        ]
+    },
+    {
+        "id": "comp_stimulators_inhibitors_resorption",
+        "title": "Stimulators vs Inhibitors of Bone Resorption (ECP)",
+        "table": [
+            [
+                "**Examples**",
+                "IL-1, IL-6, PTH, PGE2, RANKL, vitamin D",
+                "OPG, calcitonin, estrogen, androgen"
+            ],
+            [
+                "**Effect**",
+                "More osteoclast activity",
+                "Block osteoclast formation or differentiation"
+            ]
+        ]
+    },
+    {
+        "id": "comp_furcation_grades",
+        "title": "Furcation Grades I-IV (CCP)",
+        "table": [
+            [
+                "**Bone loss**",
+                "I incipient",
+                "II partial (cul-de-sac)",
+                "III total, through-and-through",
+                "IV as III"
+            ],
+            [
+                "**Recession**",
+                "No",
+                "No",
+                "No",
+                "Yes"
+            ]
+        ]
     }
 ]
 
@@ -882,6 +1057,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Pocket orifice has shrunk shut after scaling; localized pus and a sinus through bone.",
         "diagnosis": "Periodontal (lateral or parietal) abscess.",
         "viva_pearl": "Incomplete calculus removal seals the orifice; drains through a fistula to become chronic (CCP p488-p489)."
+    },
+    {
+        "id": "spot_perio_silk_ligature",
+        "title": "Confined Gingivitis Turned Destructive by a Ligature",
+        "clue": "Silk ligature tied round the neck of the tooth: ulcerated sulcular epithelium, PMNs replace plasma cells, osteoclasts at the crest.",
+        "diagnosis": "Experimental progression of gingivitis to periodontitis (Heijl et al.).",
+        "viva_pearl": "Recurring acute episodes may explain progressive bone loss (CCP p493)."
+    },
+    {
+        "id": "spot_perio_hemiseptum",
+        "title": "One-Wall Vertical Defect Seen at Flap Surgery",
+        "clue": "Trough beside the root with a single remaining osseous wall.",
+        "diagnosis": "Hemiseptum (one-wall defect).",
+        "viva_pearl": "Surgical exposure is the only sure way to see defect form; walls predict repair (CCP p500; ECP p276-p277)."
+    },
+    {
+        "id": "spot_perio_crater",
+        "title": "Concavity in the Interdental Crest Between Lower Molars",
+        "clue": "Facial and lingual walls of equal height enclose a bowl-shaped defect.",
+        "diagnosis": "Osseous crater.",
+        "viva_pearl": "35.2% of all defects, 62% of mandibular, twice as common posteriorly (CCP p502)."
+    },
+    {
+        "id": "spot_perio_furcation_iii",
+        "title": "Probe Passes Through Between the Roots of a Lower Molar",
+        "clue": "Probe moves from buccal to lingual through the furcation, gingiva not receded.",
+        "diagnosis": "Grade III furcation involvement (grade IV if the furcation is exposed by recession).",
+        "viva_pearl": "No unique pathology: a phase of rootward pocket extension (CCP p503)."
     }
 ]
 

@@ -551,18 +551,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 24,
-    "readingTime": "24 min read",
+    "id": "bone-destruction-by-extension-of-gingival-inflammation-pathways-radius-of-action-rate-periods-of-destruction",
+    "title": "Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction",
+    "category": "Periodontal Diseases",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 30,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/bone-destruction-by-extension-of-gingival-inflammation-pathways-radius-of-action-rate-periods-of-destruction",
+    "order": 30,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "bone-destruction-by-extension-of-gingival-inflammation-pathways-radius-of-action-rate-periods-of-destruction"
+    ]
+  },
+  {
+    "id": "mechanisms-of-bone-resorption-and-bone-formation-in-periodontal-disease-cytokines-rank-rankl-opg-osteoclast-steps",
+    "title": "Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)",
+    "category": "Periodontal Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 31,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/mechanisms-of-bone-resorption-and-bone-formation-in-periodontal-disease-cytokines-rank-rankl-opg-osteoclast-steps",
+    "order": 31,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "mechanisms-of-bone-resorption-and-bone-formation-in-periodontal-disease-cytokines-rank-rankl-opg-osteoclast-steps"
+    ]
+  },
+  {
+    "id": "other-causes-of-bone-loss-trauma-from-occlusion-systemic-disorders-and-factors-determining-bone-morphology",
+    "title": "Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology",
+    "category": "Periodontal Diseases",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 32,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/other-causes-of-bone-loss-trauma-from-occlusion-systemic-disorders-and-factors-determining-bone-morphology",
+    "order": 32,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "other-causes-of-bone-loss-trauma-from-occlusion-systemic-disorders-and-factors-determining-bone-morphology"
+    ]
+  },
+  {
+    "id": "patterns-of-bone-destruction-horizontal-loss-vertical-angular-defects-craters-bulbous-contours-reversed-architecture-ledges-their-classifications",
+    "title": "Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications",
+    "category": "Periodontal Diseases",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 33,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/patterns-of-bone-destruction-horizontal-loss-vertical-angular-defects-craters-bulbous-contours-reversed-architecture-ledges-their-classifications",
+    "order": 33,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "patterns-of-bone-destruction-horizontal-loss-vertical-angular-defects-craters-bulbous-contours-reversed-architecture-ledges-their-classifications"
+    ]
+  },
+  {
+    "id": "furcation-involvement-grades-etiology-pathology-and-diagnosis",
+    "title": "Furcation Involvement: Grades, Etiology, Pathology and Diagnosis",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 34,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/furcation-involvement-grades-etiology-pathology-and-diagnosis",
+    "order": 34,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "furcation-involvement-grades-etiology-pathology-and-diagnosis"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 26,
+    "readingTime": "26 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 35,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 30,
+    "order": 35,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

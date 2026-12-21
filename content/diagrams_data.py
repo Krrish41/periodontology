@@ -1073,6 +1073,184 @@ _SCHEMATICS = {
 <text x="439.7" y="173.0" font-size="9.5" fill="#1e293b">planing in advanced cases; foreign</text>
 <text x="439.7" y="186.5" font-size="9.5" fill="#1e293b">body (oral hygiene abscess)</text>
 <text x="320" y="236" font-size="9" fill="#64748b" text-anchor="middle">Location: lateral root (sinus through bone) or soft tissue wall of a deep pocket (CCP p488-p489)</text>
+</svg>""",
+    "perio_ch28_bone_destruction_inflammation": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathways of Spread of Gingival Inflammation into the Supporting Tissues (CCP p493-p495 Figure 28-4; ECP p267)</text>
+<rect x="14" y="36" width="300" height="215" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Interproximal pathway</text>
+<rect x="30" y="64" width="270" height="34" fill="#fbcfe8" stroke="#be185d"/><text x="165" y="85" font-size="9" fill="#9d174d" text-anchor="middle">gingiva (interdental papilla, inflamed)</text>
+<path d="M34,98 L110,98 L104,206 L40,206 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M220,98 L296,98 L290,206 L226,206 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="112" y="128" width="106" height="100" fill="#e2e8f0" stroke="#64748b"/><text x="165" y="215" font-size="9" fill="#475569" text-anchor="middle">interdental septum</text>
+<rect x="108" y="128" width="4" height="78" fill="#bfdbfe"/><rect x="218" y="128" width="4" height="78" fill="#bfdbfe"/>
+<line x1="165" y1="100" x2="165" y2="150" stroke="#b91c1c" stroke-width="1.8"/><polygon points="165,150 162.0,143.7 168.0,143.7" fill="#b91c1c"/><text x="175" y="124" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
+<line x1="150" y1="160" x2="114" y2="176" stroke="#15803d" stroke-width="1.8"/><polygon points="114,176 118.5,170.7 121.0,176.2" fill="#15803d"/><text x="128" y="160" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">2</text>
+<line x1="126" y1="100" x2="110" y2="150" stroke="#7c3aed" stroke-width="1.8"/><polygon points="110,150 109.0,143.1 114.8,144.9" fill="#7c3aed"/><text x="98" y="128" font-size="10" fill="#7c3aed" text-anchor="middle" font-weight="bold">3</text>
+<text x="165" y="246" font-size="8.5" fill="#334155" text-anchor="middle">1 gingiva to bone; 2 bone to PDL; 3 gingiva to PDL (less common)</text>
+<rect x="326" y="36" width="300" height="215" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Facial and lingual pathway</text>
+<rect x="344" y="64" width="150" height="30" fill="#fbcfe8" stroke="#be185d"/><text x="419" y="83" font-size="9" fill="#9d174d" text-anchor="middle">gingiva</text>
+<path d="M344,94 L400,94 L394,206 L350,206 Z" fill="#fde68a" stroke="#b45309"/><text x="372" y="150" font-size="9" fill="#92400e" text-anchor="middle">tooth</text>
+<rect x="404" y="126" width="26" height="100" fill="#fef9c3" stroke="#a16207"/><text x="417" y="240" font-size="8" fill="#a16207" text-anchor="middle">PDL</text>
+<rect x="436" y="126" width="60" height="100" fill="#e2e8f0" stroke="#64748b"/><text x="466" y="180" font-size="9" fill="#475569" text-anchor="middle">bone</text>
+<line x1="500" y1="94" x2="500" y2="226" stroke="#0e7490" stroke-width="3"/><text x="560" y="180" font-size="9" fill="#0e7490" text-anchor="middle">outer periosteum</text>
+<line x1="512" y1="100" x2="512" y2="140" stroke="#b91c1c" stroke-width="1.8"/><polygon points="512,140 509.0,133.7 515.0,133.7" fill="#b91c1c"/><text x="526" y="124" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
+<line x1="498" y1="160" x2="470" y2="160" stroke="#15803d" stroke-width="1.8"/><polygon points="470,160 476.3,157.0 476.3,163.0" fill="#15803d"/><text x="484" y="152" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">2</text>
+<line x1="408" y1="100" x2="414" y2="140" stroke="#7c3aed" stroke-width="1.8"/><polygon points="414,140 410.1,134.2 416.1,133.3" fill="#7c3aed"/><text x="428" y="112" font-size="10" fill="#7c3aed" text-anchor="middle" font-weight="bold">3</text>
+<text x="476" y="246" font-size="8.5" fill="#334155" text-anchor="middle">1 along periosteum; 2 periosteum to bone; 3 gingiva to PDL</text>
+<text x="320" y="270" font-size="9" fill="#64748b" text-anchor="middle">Radius of action of plaque: 1.5-2.5 mm; rate about 0.2 mm/yr facial, 0.3 mm/yr proximal</text>
+
+</svg>""",
+    "perio_ch28_bone_resorption_mechanisms": """<svg viewBox="0 0 640 236" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="236" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Sequence of Osteoclastic Bone Resorption (ECP p269-p272 Flowchart 24.2; CCP p496-p497)</text>
+<rect x="20.0" y="42" width="182.7" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="111.3" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Local (PGs, leukotrienes,</text>
+<text x="111.3" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">cytokines) and systemic (PTH,</text>
+<text x="111.3" y="87.0" font-size="9.5" fill="#1e293b" text-anchor="middle">vitamin D3) factors act on</text>
+<text x="111.3" y="100.5" font-size="9.5" fill="#1e293b" text-anchor="middle">osteoblasts</text>
+<line x1="205.7" y1="76.0" x2="223.7" y2="76.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="223.7,72.5 223.7,79.5 228.7,76.0" fill="#64748b"/>
+<rect x="228.7" y="42" width="182.7" height="68" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Osteoblasts show RANKL;</text>
+<text x="320.0" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">preosteoclasts carry RANK; OPG</text>
+<text x="320.0" y="87.0" font-size="9.5" fill="#1e293b" text-anchor="middle">is the decoy inhibitor</text>
+<line x1="414.3" y1="76.0" x2="432.3" y2="76.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="432.3,72.5 432.3,79.5 437.3,76.0" fill="#64748b"/>
+<rect x="437.3" y="42" width="182.7" height="68" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="528.7" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Activation factor,</text>
+<text x="528.7" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">procollagenase, plasminogen</text>
+<text x="528.7" y="87.0" font-size="9.5" fill="#1e293b" text-anchor="middle">activator: plasmin removes non-</text>
+<text x="528.7" y="100.5" font-size="9.5" fill="#1e293b" text-anchor="middle">mineralized bone</text>
+<line x1="528.7" y1="110" x2="528.7" y2="123" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="525.2,119 532.2,119 528.7,124" fill="#64748b"/>
+<rect x="20.0" y="130.0" width="182.7" height="68" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="111.3" y="148.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Osteoclast attaches; ruffled</text>
+<text x="111.3" y="161.5" font-size="9.5" fill="#1e293b" text-anchor="middle">border seals an acidic space</text>
+<text x="111.3" y="175.0" font-size="9.5" fill="#1e293b" text-anchor="middle">(proton pump, carbonic</text>
+<text x="111.3" y="188.5" font-size="9.5" fill="#1e293b" text-anchor="middle">anhydrase)</text>
+<line x1="205.7" y1="164.0" x2="223.7" y2="164.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="223.7,160.5 223.7,167.5 228.7,164.0" fill="#64748b"/>
+<rect x="228.7" y="130.0" width="182.7" height="68" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="148.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Mineral dissolved; ROS and</text>
+<text x="320.0" y="161.5" font-size="9.5" fill="#1e293b" text-anchor="middle">cathepsins B, L, K degrade</text>
+<text x="320.0" y="175.0" font-size="9.5" fill="#1e293b" text-anchor="middle">collagen and proteoglycans</text>
+<line x1="414.3" y1="164.0" x2="432.3" y2="164.0" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="432.3,160.5 432.3,167.5 437.3,164.0" fill="#64748b"/>
+<rect x="437.3" y="130.0" width="182.7" height="68" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="528.7" y="148.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Metalloproteinases attack</text>
+<text x="528.7" y="161.5" font-size="9.5" fill="#1e293b" text-anchor="middle">remaining collagen; mineral ions</text>
+<text x="528.7" y="175.0" font-size="9.5" fill="#1e293b" text-anchor="middle">taken up by the osteoclast</text>
+<text x="320" y="230" font-size="9" fill="#64748b" text-anchor="middle">Bone loss = resorption predominating over formation; NSAIDs (flurbiprofen) slow loss, rebound at 6 months (CCP p497)</text>
+</svg>""",
+    "perio_ch28_other_causes_bone_morphology": """<svg viewBox="0 0 640 266" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="266" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Facial Plate Thickness and the Pattern of Bone Loss (CCP p498 Figure 28-10; p499 Figure 28-12)</text>
+<rect x="14" y="36" width="197" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="112.5" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Thin facial plate</text>
+<path d="M34,60 L76,60 L70,190 L40,190 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="80" y="92" width="14" height="120" fill="#e2e8f0" stroke="#64748b"/>
+<line x1="80" y1="92" x2="94" y2="92" stroke="#b91c1c" stroke-width="3"/>
+<text x="112" y="232" font-size="8.5" fill="#334155" text-anchor="middle">Whole crest lost: horizontal loss only</text>
+<rect x="221" y="36" width="197" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="319.5" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Thick facial plate</text>
+<path d="M241,60 L283,60 L277,190 L247,190 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="287" y="92" width="52" height="120" fill="#e2e8f0" stroke="#64748b"/>
+<path d="M287,92 L287,124 L313,92 Z" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="319" y="232" font-size="8.5" fill="#334155" text-anchor="middle">Vertical (angular) loss possible</text>
+<rect x="428" y="36" width="197" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="526.5" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Peripheral buttressing (lipping)</text>
+<path d="M448,60 L490,60 L484,190 L454,190 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="494" y="92" width="22" height="120" fill="#e2e8f0" stroke="#64748b"/>
+<path d="M516,96 Q540,118 516,160" fill="#cbd5e1" stroke="#64748b"/>
+<text x="526" y="232" font-size="8.5" fill="#334155" text-anchor="middle">Bulging contour of the plate</text>
+<text x="320" y="250" font-size="9" fill="#64748b" text-anchor="middle">Angular defects need cancellous bone between the cortical layers (CCP p498)</text>
+
+</svg>""",
+    "perio_ch28_patterns_of_bone_destruction": """<svg viewBox="0 0 640 362" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="362" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Patterns of Bone Destruction (CCP p499-p502 Figures 28-13 to 28-22; ECP Figs 24.7 to 24.10)</text>
+<rect x="14" y="36" width="197" height="142" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="112.5" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Horizontal loss</text>
+<path d="M28,66 L64,66 L60,154 L32,154 Z" fill="#fde68a" stroke="#b45309"/>
+<polygon points="66,120 199,120 199,156 66,156" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<text x="134" y="110" font-size="8.5" fill="#334155" text-anchor="middle">margin perpendicular to tooth</text>
+<rect x="221" y="36" width="197" height="142" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="319.5" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">One-wall (hemiseptum)</text>
+<path d="M235,66 L271,66 L267,154 L239,154 Z" fill="#fde68a" stroke="#b45309"/>
+<polygon points="273,140 331,98 406,98 406,156 273,156" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<text x="361" y="90" font-size="8.5" fill="#334155" text-anchor="middle">one wall only</text>
+<rect x="428" y="36" width="197" height="142" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="526.5" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Two-wall</text>
+<path d="M442,66 L478,66 L474,154 L446,154 Z" fill="#fde68a" stroke="#b45309"/>
+<polygon points="480,140 528,98 613,98 613,156 480,156" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<text x="568" y="90" font-size="8.5" fill="#334155" text-anchor="middle">two walls (tooth side open)</text>
+<rect x="14" y="188" width="197" height="142" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="112.5" y="204" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Three-wall (intrabony)</text>
+<path d="M28,218 L64,218 L60,306 L32,306 Z" fill="#fde68a" stroke="#b45309"/>
+<polygon points="66,292 92,292 114,250 199,250 199,308 66,308" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<text x="154" y="242" font-size="8.5" fill="#334155" text-anchor="middle">three walls around the trough</text>
+<rect x="221" y="188" width="197" height="142" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="319.5" y="204" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">Osseous crater</text>
+<polygon points="241,248 281,248 299,280 343,280 359,248 401,248 401,308 241,308" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<text x="321" y="300" font-size="8.5" fill="#334155" text-anchor="middle">facial and lingual walls enclose a concavity</text>
+<rect x="428" y="188" width="197" height="142" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="526.5" y="204" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Reversed architecture</text>
+<polygon points="448,248 476,248 498,284 558,284 578,248 608,248 608,308 448,308" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<text x="528" y="300" font-size="8.5" fill="#334155" text-anchor="middle">interdental bone lost; radicular bone kept</text>
+<text x="320" y="346" font-size="9" fill="#64748b" text-anchor="middle">Bulbous contours: exostoses, function, buttressing (more in maxilla); ledges: resorbed thick plates</text>
+
+</svg>""",
+    "perio_ch28_furcation_involvement": """<svg viewBox="0 0 640 276" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="276" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Grades of Furcation Involvement (CCP p503 Figures 28-24, 28-25; ECP Fig 24.12)</text>
+<rect x="14" y="36" width="144" height="206" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="86.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Grade I</text>
+<rect x="24" y="120" width="124" height="108" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="82,108 90,108 114,226 58,226" fill="#ffffff" stroke="none"/>
+<rect x="56" y="122" width="60" height="106" fill="#e2e8f0" stroke="none"/>
+<rect x="56" y="54" width="60" height="38" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<path d="M58,92 L114,92 L108,108 L90,108 L82,108 L64,108 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M60,100 L82,108 L56,226 L42,226 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M112,100 L90,108 L116,226 L130,226 Z" fill="#fde68a" stroke="#b45309"/>
+<line x1="24" y1="108" x2="148" y2="108" stroke="#be185d" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="86" y="238" font-size="8.5" fill="#334155" text-anchor="middle">Incipient bone loss</text>
+<rect x="168" y="36" width="144" height="206" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="240.0" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Grade II</text>
+<rect x="178" y="120" width="124" height="108" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="236,108 244,108 268,226 212,226" fill="#ffffff" stroke="none"/>
+<rect x="210" y="146" width="60" height="82" fill="#e2e8f0" stroke="none"/>
+<rect x="210" y="54" width="60" height="38" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<path d="M212,92 L268,92 L262,108 L244,108 L236,108 L218,108 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M214,100 L236,108 L210,226 L196,226 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M266,100 L244,108 L270,226 L284,226 Z" fill="#fde68a" stroke="#b45309"/>
+<line x1="178" y1="108" x2="302" y2="108" stroke="#be185d" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="240" y="238" font-size="8.5" fill="#334155" text-anchor="middle">Partial loss, cul-de-sac</text>
+<rect x="322" y="36" width="144" height="206" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="394.0" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Grade III</text>
+<rect x="332" y="120" width="124" height="108" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="390,108 398,108 422,226 366,226" fill="#ffffff" stroke="none"/>
+<rect x="364" y="190" width="60" height="38" fill="#e2e8f0" stroke="none"/>
+<rect x="364" y="54" width="60" height="38" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<path d="M366,92 L422,92 L416,108 L398,108 L390,108 L372,108 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M368,100 L390,108 L364,226 L350,226 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M420,100 L398,108 L424,226 L438,226 Z" fill="#fde68a" stroke="#b45309"/>
+<line x1="332" y1="108" x2="456" y2="108" stroke="#be185d" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="394" y="238" font-size="8.5" fill="#334155" text-anchor="middle">Through-and-through</text>
+<rect x="476" y="36" width="144" height="206" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="548.0" y="52" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Grade IV</text>
+<rect x="486" y="120" width="124" height="108" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="544,108 552,108 576,226 520,226" fill="#ffffff" stroke="none"/>
+<rect x="518" y="190" width="60" height="38" fill="#e2e8f0" stroke="none"/>
+<rect x="518" y="54" width="60" height="38" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<path d="M520,92 L576,92 L570,108 L552,108 L544,108 L526,108 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M522,100 L544,108 L518,226 L504,226 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M574,100 L552,108 L578,226 L592,226 Z" fill="#fde68a" stroke="#b45309"/>
+<line x1="486" y1="132" x2="610" y2="132" stroke="#be185d" stroke-width="2" stroke-dasharray="4 2"/><text x="548" y="150" font-size="8" fill="#9d174d" text-anchor="middle">gingiva receded</text>
+<text x="548" y="238" font-size="8.5" fill="#334155" text-anchor="middle">As III with recession</text>
+<text x="320" y="258" font-size="8.5" fill="#64748b" text-anchor="middle">Buccal view of a mandibular molar: bone fill between the roots falls from grade I to III; probe horizontally and vertically (CCP p503)</text>
+
 </svg>"""
 }
 
@@ -2347,6 +2525,236 @@ FLASHCARDS = {
         {
             "q": "Cyst radiograph?",
             "a": "Radiolucent with radiopaque border; same as abscess [CCP p489]."
+        }
+    ],
+    "perio_ch28_bone_destruction_inflammation": [
+        {
+            "q": "Most common cause of bone destruction?",
+            "a": "Extension of inflammation from the marginal gingiva [CCP p492]."
+        },
+        {
+            "q": "Interproximal pathway?",
+            "a": "Gingiva to bone through crestal vessel channels, then to PDL [CCP p493]."
+        },
+        {
+            "q": "Facial and lingual pathway?",
+            "a": "Along the outer periosteum into bone [CCP p493]."
+        },
+        {
+            "q": "Do transseptal fibers survive bone loss?",
+            "a": "They re-form farther along the root [CCP p494]."
+        },
+        {
+            "q": "Is bone destruction necrosis?",
+            "a": "No, living cells work on viable bone [CCP p494]."
+        },
+        {
+            "q": "Radius of action?",
+            "a": "1.5-2.5 mm [CCP p496]."
+        },
+        {
+            "q": "Average rate of bone loss?",
+            "a": "0.2 mm/yr facial, 0.3 mm/yr proximal [CCP p496]."
+        },
+        {
+            "q": "Rapid progressors share?",
+            "a": "About 8%, 0.1-1.0 mm/yr [CCP p496]."
+        },
+        {
+            "q": "Minimal progressors share?",
+            "a": "About 11%, 0.05-0.09 mm/yr [CCP p496]."
+        },
+        {
+            "q": "Attachment versus bone loss timing?",
+            "a": "Attachment loss precedes bone loss by 6-8 months [CCP p496]."
+        },
+        {
+            "q": "Who used a silk ligature to produce periodontitis?",
+            "a": "Heijl et al. [CCP p493]."
+        }
+    ],
+    "perio_ch28_bone_resorption_mechanisms": [
+        {
+            "q": "Host mediators of resorption in vitro?",
+            "a": "Prostaglandins, IL-1 alpha and beta, TNF-alpha [CCP p497]."
+        },
+        {
+            "q": "NSAIDs that slow bone loss?",
+            "a": "Flurbiprofen and ibuprofen; rebound at 6 months [CCP p497]."
+        },
+        {
+            "q": "What is buttressing bone formation?",
+            "a": "Reinforcing bone next to resorption [CCP p497]."
+        },
+        {
+            "q": "Where are RANK and RANKL?",
+            "a": "RANK on osteoclasts; RANKL on osteoblasts [ECP p270]."
+        },
+        {
+            "q": "What is OPG?",
+            "a": "Decoy receptor blocking osteoclast formation [ECP p270]."
+        },
+        {
+            "q": "Role of plasmin?",
+            "a": "Activates procollagenase to remove non-mineralized bone [ECP p270]."
+        },
+        {
+            "q": "What is the ruffled border?",
+            "a": "Infolded osteoclast membrane with podosomes [ECP p270]."
+        },
+        {
+            "q": "Which cathepsins?",
+            "a": "B, L and K [ECP p272]."
+        },
+        {
+            "q": "Inhibitors of resorption?",
+            "a": "OPG, calcitonin, estrogen, androgen [ECP p268]."
+        },
+        {
+            "q": "Bacterial factors in resorption?",
+            "a": "LPS, LTA, peptidoglycan, muramyl dipeptide, lipoprotein, capsular material [ECP p270]."
+        },
+        {
+            "q": "Role of complement?",
+            "a": "Enhances prostaglandin synthesis to induce resorption [ECP p272]."
+        }
+    ],
+    "perio_ch28_other_causes_bone_morphology": [
+        {
+            "q": "Trauma from occlusion alone: reversible?",
+            "a": "Yes, if forces are removed [CCP p498]."
+        },
+        {
+            "q": "Persistent trauma effect?",
+            "a": "Funnel-shaped widening of the crestal PDL [CCP p498]."
+        },
+        {
+            "q": "Trauma plus inflammation?",
+            "a": "Bizarre bone patterns [CCP p498]."
+        },
+        {
+            "q": "Bone factor concept?",
+            "a": "Glickman: a systemic component in all periodontal disease [CCP p498]."
+        },
+        {
+            "q": "Osteopenia link, who and when?",
+            "a": "Groen et al., 1968 [CCP p498]."
+        },
+        {
+            "q": "Palatal exostoses frequency?",
+            "a": "40% of skulls [CCP p498]."
+        },
+        {
+            "q": "Central vs peripheral buttressing?",
+            "a": "Within the jaw versus external surface [CCP p499]."
+        },
+        {
+            "q": "What is lipping?",
+            "a": "Bulging contour from peripheral buttressing [CCP p499]."
+        },
+        {
+            "q": "Why no angular defects in thin plates?",
+            "a": "Little cancellous bone; the crest is destroyed [CCP p498]."
+        },
+        {
+            "q": "Aggressive periodontitis bone pattern?",
+            "a": "Vertical around first molars [CCP p499]."
+        },
+        {
+            "q": "ECP MCQ: bone loss with trauma?",
+            "a": "Vertical [ECP p277]."
+        }
+    ],
+    "perio_ch28_patterns_of_bone_destruction": [
+        {
+            "q": "Most common pattern of loss?",
+            "a": "Horizontal [CCP p499]."
+        },
+        {
+            "q": "Define a vertical defect.",
+            "a": "Oblique trough alongside the root, base apical to surrounding bone [CCP p500]."
+        },
+        {
+            "q": "Hemiseptum?",
+            "a": "One-wall vertical defect [CCP p502]."
+        },
+        {
+            "q": "Combined defect?",
+            "a": "More walls apically than occlusally [CCP p500]."
+        },
+        {
+            "q": "Only sure way to see defects?",
+            "a": "Surgical exposure [CCP p500]."
+        },
+        {
+            "q": "Single defect frequency?",
+            "a": "About 60% of persons with angular defects [CCP p500]."
+        },
+        {
+            "q": "Craters as share of defects?",
+            "a": "35.2% overall; 62% of mandibular [CCP p502]."
+        },
+        {
+            "q": "Crater heights equal in?",
+            "a": "85% [CCP p502]."
+        },
+        {
+            "q": "Reversed architecture site?",
+            "a": "More common in the maxilla [CCP p502]."
+        },
+        {
+            "q": "Ledges?",
+            "a": "Plateaulike margins from resorbed thick plates [CCP p502]."
+        },
+        {
+            "q": "Goldman and Cohen (1958)?",
+            "a": "One-, two-, three-walled, combined [ECP p276]."
+        }
+    ],
+    "perio_ch28_furcation_involvement": [
+        {
+            "q": "Define furcation involvement.",
+            "a": "Invasion of bifurcation and trifurcation of multirooted teeth [CCP p502]."
+        },
+        {
+            "q": "Grade I?",
+            "a": "Incipient bone loss [CCP p503]."
+        },
+        {
+            "q": "Grade II?",
+            "a": "Partial loss, cul-de-sac [CCP p503]."
+        },
+        {
+            "q": "Grade III?",
+            "a": "Total through-and-through loss [CCP p503]."
+        },
+        {
+            "q": "Grade IV?",
+            "a": "As III with recession [CCP p503]."
+        },
+        {
+            "q": "Commonest tooth (ECP)?",
+            "a": "Mandibular first molar [ECP p275]."
+        },
+        {
+            "q": "Enamel projection frequency?",
+            "a": "About 13% of multirooted teeth [CCP p503]."
+        },
+        {
+            "q": "Furcation near CEJ?",
+            "a": "About 75% of cases [CCP p504]."
+        },
+        {
+            "q": "Accessory canals in maxillary first molar?",
+            "a": "36% [CCP p504]."
+        },
+        {
+            "q": "ECP probe?",
+            "a": "Nabers probe [ECP p275]."
+        },
+        {
+            "q": "Why miss on radiographs?",
+            "a": "Beam angulation and neighboring radiopacity [CCP p504]."
         }
     ]
 }

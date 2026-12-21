@@ -323,6 +323,35 @@ CHAPTERS = [
 | Abscess formation | Five routes, incl. trauma or endodontic perforation `[p488]` | Adds systemic antibiotics with root planing and oral hygiene (foreign body) abscess `[p264]` | Complementary |
 | Abscess classification | By location `[p488-p489]` | Location, onset and course, number `[p263]` | ECP broader |
 | Abscess drugs | None given `[p488-p489]` | Amoxicillin, clindamycin, azithromycin `[p264]` | ECP only |"""
+            },
+            {
+                "title": "12. Periodontal Disease, Ch 28 Bone Loss and Patterns: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Radius of action of plaque | **1.5-2.5 mm**; angular defects only in spaces over 2.5 mm | `[CCP p496; ECP p273]` |
+| Rate of bone loss (untreated) | **0.2 mm/yr** facial; **0.3 mm/yr** proximal | `[CCP p496; ECP p273]` |
+| Loe subgroups | **8%** rapid (0.1-1.0 mm/yr); **81%** moderate (0.05-0.5); **11%** minimal (0.05-0.09) | `[CCP p496]` |
+| Attachment versus bone loss | Attachment loss precedes bone loss by **6-8 months** | `[CCP p496]` |
+| NSAID effect | Flurbiprofen, ibuprofen slow loss; rebound **6 months** after stopping | `[CCP p497]` |
+| Normal alveolar crest to CEJ | **1-2 mm**, constant (ECP) | `[ECP p267]` |
+| Palatal exostoses | **40%** of skulls | `[CCP p498]` |
+| Angular defects | **60%** of persons with defects have a single defect | `[CCP p500]` |
+| Craters | **35.2%** of all defects; **62%** of mandibular; **2x** in posterior segments; equal crest heights **85%** | `[CCP p502]` |
+| Furcation: enamel projections / near CEJ | **13%** / **75%** | `[CCP p503-p504]` |
+| Accessory canals to furcation | Max 1st molar **36%**, max 2nd **12%**, mand 1st **32%**, mand 2nd **24%** | `[CCP p504]` |
+| Furcation grades | I incipient; II cul-de-sac; III through-and-through; IV with recession | `[CCP p503]` |
+| Defect classifications | Goldman and Cohen 1958; Glickman 1964; Prichard 1967 | `[ECP p276]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Cause of large defects beyond 2.5 mm | Bacteria in tissues in aggressive types `[p496]` | Localized juvenile periodontitis and Papillon-Lefevre syndrome `[p273]` | Complementary |
+| Theories of destructive periods | Four theories `[p496]` | Same three plus presence of antibodies `[p273]` | ECP adds one |
+| Flora of remission | Dense, nonmotile, gram-positive, tends to mineralize `[p496]` | Dense, unattached, nonmotile, gram-positive `[p273]` | Wording differs |
+| Furcation grades | Grades I to IV described `[p503]` | Grade II figure only; no grades in text `[p275-p276]` | CCP only |
+| Furcation probe | Blunt probe plus warm air blast `[p502]` | Nabers probe `[p275]` | Keep both |
+| Most common furcation site | Unclear; mandibular first molars in some reports, upper molars in others `[p502]` | Mandibular first molars; least maxillary premolars `[p275]` | CCP less definite |
+| Combined defect figure | Text cites Figure 23-20; figure is 28-20 `[p500, p502]` | Not applicable | Typo in CCP |
+| ECP Table 24.1 | -- | IFN-alpha row blank in the printed table `[p268]` | Noted |"""
             }
         ],
         "comparisons": [],
