@@ -228,18 +228,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 13,
-    "readingTime": "13 min read",
+    "id": "gingival-enlargement-terminology-classification-grading-inflammatory-chronic-and-acute-enlargement",
+    "title": "Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement",
+    "category": "Gingival Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 13,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingival-enlargement-terminology-classification-grading-inflammatory-chronic-and-acute-enlargement",
+    "order": 13,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "gingival-enlargement-terminology-classification-grading-inflammatory-chronic-and-acute-enlargement"
+    ]
+  },
+  {
+    "id": "drug-induced-gingival-enlargement-phenytoin-cyclosporine-calcium-channel-blockers-idiopathic-gingival-fibromatosis-combined-enlargement",
+    "title": "Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement",
+    "category": "Gingival Diseases",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 14,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/drug-induced-gingival-enlargement-phenytoin-cyclosporine-calcium-channel-blockers-idiopathic-gingival-fibromatosis-combined-enlargement",
+    "order": 14,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "drug-induced-gingival-enlargement-phenytoin-cyclosporine-calcium-channel-blockers-idiopathic-gingival-fibromatosis-combined-enlargement"
+    ]
+  },
+  {
+    "id": "conditioned-enlargement-pregnancy-puberty-vitamin-c-deficiency-plasma-cell-gingivitis-pyogenic-granuloma-systemic-diseases-leukemia-wegener-s-granulomatosis-sarcoidosis",
+    "title": "Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)",
+    "category": "Gingival Diseases",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 15,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/conditioned-enlargement-pregnancy-puberty-vitamin-c-deficiency-plasma-cell-gingivitis-pyogenic-granuloma-systemic-diseases-leukemia-wegener-s-granulomatosis-sarcoidosis",
+    "order": 15,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "conditioned-enlargement-pregnancy-puberty-vitamin-c-deficiency-plasma-cell-gingivitis-pyogenic-granuloma-systemic-diseases-leukemia-wegener-s-granulomatosis-sarcoidosis"
+    ]
+  },
+  {
+    "id": "neoplastic-enlargement-benign-and-malignant-gingival-tumors-false-enlargement",
+    "title": "Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement",
+    "category": "Gingival Diseases",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 16,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/neoplastic-enlargement-benign-and-malignant-gingival-tumors-false-enlargement",
+    "order": 16,
+    "tags": [
+      "Gingival Diseases",
+      "perio",
+      "neoplastic-enlargement-benign-and-malignant-gingival-tumors-false-enlargement"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 15,
+    "readingTime": "15 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 17,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 13,
+    "order": 17,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

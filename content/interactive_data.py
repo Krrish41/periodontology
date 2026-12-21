@@ -422,6 +422,48 @@ COMPARISON_PAIRS = [
                 "III partial; IV poor"
             ]
         ]
+    },
+    {
+        "id": "comp_drug_induced_idiopathic_enlargement",
+        "title": "Drug-Induced vs Idiopathic Gingival Enlargement",
+        "table": [
+            [
+                "**Extent**",
+                "Margin and papillae",
+                "Includes attached gingiva (diffuse)"
+            ],
+            [
+                "**Surface**",
+                "Minutely lobulated, mulberry-like; linear groove at margin",
+                "Minutely pebbled, leathery"
+            ],
+            [
+                "**Cause**",
+                "Phenytoin, cyclosporine, calcium channel blockers",
+                "Unknown; autosomal dominant or recessive in some"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pregnancy_tumor_pyogenic_granuloma",
+        "title": "Pregnancy Tumor vs Pyogenic Granuloma",
+        "table": [
+            [
+                "**Factor**",
+                "Pregnancy hormones; after 3rd month; 1.8-5%",
+                "Minor trauma; recurrence about 15%"
+            ],
+            [
+                "**Look**",
+                "Mushroomlike, dusky red, pinpoint markings",
+                "Pedunculated to keloidlike, bright red or purple, ulcerated"
+            ],
+            [
+                "**Diagnosis**",
+                "History",
+                "History"
+            ]
+        ]
     }
 ]
 
@@ -488,6 +530,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Narrow triangular recession on the facial surface that broadens apically toward the mucogingival junction.",
         "diagnosis": "Stillman's cleft.",
         "viva_pearl": "Simple or compound; once blamed on occlusal trauma, now considered inflammatory (CCP p410; ECP p209)."
+    },
+    {
+        "id": "spot_perio_phenytoin_overgrowth",
+        "title": "Mulberry-Shaped Pale Pink Gingiva in an Epileptic",
+        "clue": "Firm, minutely lobulated, non-bleeding enlargement projecting from beneath the margin with a linear groove, absent in edentulous spaces.",
+        "diagnosis": "Phenytoin-induced gingival enlargement.",
+        "viva_pearl": "About 50% of patients (3-84.5%); recurs after surgery while the drug continues (CCP p416-p417)."
+    },
+    {
+        "id": "spot_perio_pregnancy_tumor",
+        "title": "Mushroomlike Magenta Interdental Mass in the Fifth Month of Pregnancy",
+        "clue": "Flattened spherical mass with deep-red pinpoint markings, painless, sessile or pedunculated.",
+        "diagnosis": "Pregnancy tumor (angiogranuloma).",
+        "viva_pearl": "Not a neoplasm; 1.8-5%; excise postpartum if possible (CCP p420-p421; ECP p220)."
+    },
+    {
+        "id": "spot_perio_leukemic_enlargement",
+        "title": "Bluish Red Friable Gingiva with Spontaneous Bleeding",
+        "clue": "Generalized enlargement that bleeds on slight irritation with necrotic ulceration at the tooth junction in a febrile patient.",
+        "diagnosis": "Leukemic gingival enlargement (acute leukemia).",
+        "viva_pearl": "Dense immature leukocyte infiltrate; extract hopeless teeth 10 days before chemotherapy (CCP p423; ECP p224)."
     }
 ]
 

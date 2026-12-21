@@ -451,6 +451,151 @@ _SCHEMATICS = {
 <line x1="145" y1="190" x2="155" y2="190" stroke="#0f172a" stroke-width="1.5"/>
 <text x="150" y="215" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">Total = visible + hidden</text>
 <text x="320" y="274" font-size="9" fill="#64748b" text-anchor="middle">Severity is judged by the actual position, not the apparent position (CCP p409)</text>
+</svg>""",
+    "ging_ch23_classification_inflammatory_enlargement": """<svg viewBox="0 0 640 355" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="355" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Classification of Gingival Enlargement (CCP p413-p414; ECP p212)</text>
+<rect x="20.0" y="40" width="107.2" height="140" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">I. Inflammatory</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">A. Chronic</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">B. Acute</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">(gingival</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">abscess)</text>
+<rect x="143.2" y="40" width="107.2" height="140" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="151.2" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">II. Drug-induced</text>
+<text x="152.2" y="75.0" font-size="9.5" fill="#1e293b">Anticonvulsants</text>
+<text x="152.2" y="88.5" font-size="9.5" fill="#1e293b">Immuno-</text>
+<text x="152.2" y="102.0" font-size="9.5" fill="#1e293b">suppressants</text>
+<text x="152.2" y="115.5" font-size="9.5" fill="#1e293b">Ca channel</text>
+<text x="152.2" y="129.0" font-size="9.5" fill="#1e293b">blockers</text>
+<rect x="266.4" y="40" width="107.2" height="140" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="274.4" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">III. Systemic</text>
+<text x="275.4" y="75.0" font-size="9.5" fill="#1e293b">A. Conditioned:</text>
+<text x="275.4" y="88.5" font-size="9.5" fill="#1e293b">pregnancy,</text>
+<text x="275.4" y="102.0" font-size="9.5" fill="#1e293b">puberty, vit C,</text>
+<text x="275.4" y="115.5" font-size="9.5" fill="#1e293b">plasma cell,</text>
+<text x="275.4" y="129.0" font-size="9.5" fill="#1e293b">pyogenic gran.</text>
+<text x="275.4" y="142.5" font-size="9.5" fill="#1e293b">B. Leukemia,</text>
+<text x="275.4" y="156.0" font-size="9.5" fill="#1e293b">granulomatous</text>
+<rect x="389.6" y="40" width="107.2" height="140" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="397.6" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">IV. Neoplastic</text>
+<text x="398.6" y="75.0" font-size="9.5" fill="#1e293b">A. Benign</text>
+<text x="398.6" y="88.5" font-size="9.5" fill="#1e293b">B. Malignant</text>
+<rect x="512.8" y="40" width="107.2" height="140" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="520.8" y="57.0" font-size="10.5" font-weight="bold" fill="#7c3aed">V. False</text>
+<text x="521.8" y="75.0" font-size="9.5" fill="#1e293b">Osseous</text>
+<text x="521.8" y="88.5" font-size="9.5" fill="#1e293b">lesions</text>
+<text x="521.8" y="102.0" font-size="9.5" fill="#1e293b">Dental tissues</text>
+<text x="521.8" y="115.5" font-size="9.5" fill="#1e293b">(develop-</text>
+<text x="521.8" y="129.0" font-size="9.5" fill="#1e293b">mental)</text>
+<rect x="20.0" y="193.5" width="107.2" height="126" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="210.5" font-size="10.5" font-weight="bold" fill="#0e7490">Bokenkamp grades</text>
+<text x="29.0" y="228.5" font-size="9.5" fill="#1e293b">0: none</text>
+<text x="29.0" y="242.0" font-size="9.5" fill="#1e293b">I: papilla only</text>
+<text x="29.0" y="255.5" font-size="9.5" fill="#1e293b">II: papilla +</text>
+<text x="29.0" y="269.0" font-size="9.5" fill="#1e293b">margin</text>
+<text x="29.0" y="282.5" font-size="9.5" fill="#1e293b">III: 3/4 or more</text>
+<text x="29.0" y="296.0" font-size="9.5" fill="#1e293b">of crown</text>
+<rect x="143.2" y="193.5" width="107.2" height="126" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="151.2" y="210.5" font-size="10.5" font-weight="bold" fill="#0369a1">Distribution</text>
+<text x="152.2" y="228.5" font-size="9.5" fill="#1e293b">Localized,</text>
+<text x="152.2" y="242.0" font-size="9.5" fill="#1e293b">generalized</text>
+<text x="152.2" y="255.5" font-size="9.5" fill="#1e293b">Marginal,</text>
+<text x="152.2" y="269.0" font-size="9.5" fill="#1e293b">papillary,</text>
+<text x="152.2" y="282.5" font-size="9.5" fill="#1e293b">diffuse, discrete</text>
+<rect x="266.4" y="193.5" width="107.2" height="126" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="274.4" y="210.5" font-size="10.5" font-weight="bold" fill="#15803d">ECP adds</text>
+<text x="275.4" y="228.5" font-size="9.5" fill="#1e293b">Idiopathic</text>
+<text x="275.4" y="242.0" font-size="9.5" fill="#1e293b">fibromatosis as</text>
+<text x="275.4" y="255.5" font-size="9.5" fill="#1e293b">its own group;</text>
+<text x="275.4" y="269.0" font-size="9.5" fill="#1e293b">Ingle index</text>
+<text x="275.4" y="282.5" font-size="9.5" fill="#1e293b">Grades 0-IV</text>
+<text x="320" y="345" font-size="9" fill="#64748b" text-anchor="middle">Inflammation is often a secondary complication of other types (combined enlargement)</text>
+</svg>""",
+    "ging_ch23_drug_induced_idiopathic_enlargement": """<svg viewBox="0 0 640 202" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="202" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathogenesis of Drug-Induced Gingival Enlargement (CCP p416-p418; ECP p217-p218)</text>
+<rect x="20.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Drug or metabolite</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Phenytoin (5-p-HPPH),</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">cyclosporine,</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">nifedipine</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">Genetically</text>
+<text x="29.0" y="129.0" font-size="9.5" fill="#1e293b">susceptible fibroblast</text>
+<text x="29.0" y="142.5" font-size="9.5" fill="#1e293b">subpopulation</text>
+<line x1="160.0" y1="103.0" x2="172.0" y2="103.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="170.0,99.0 176.0,103.0 170.0,107.0" fill="#334155"/>
+<rect x="174.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="182.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">More synthesis</text>
+<text x="183.0" y="75.0" font-size="9.5" fill="#1e293b">High-activity</text>
+<text x="183.0" y="88.5" font-size="9.5" fill="#1e293b">fibroblasts</text>
+<text x="183.0" y="102.0" font-size="9.5" fill="#1e293b">TH2: IL-4, IL-13</text>
+<text x="183.0" y="115.5" font-size="9.5" fill="#1e293b">Macrophages: TGF-beta,</text>
+<text x="183.0" y="129.0" font-size="9.5" fill="#1e293b">CTGF, PDGF</text>
+<text x="183.0" y="142.5" font-size="9.5" fill="#1e293b">More collagen, matrix</text>
+<line x1="314.0" y1="103.0" x2="326.0" y2="103.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="324.0,99.0 330.0,103.0 324.0,107.0" fill="#334155"/>
+<rect x="328.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b45309">Less degradation</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Extracellular: low Ca</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">influx, low folate,</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">inactive collagenase,</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">TIMP up, MMP down</text>
+<text x="337.0" y="129.0" font-size="9.5" fill="#1e293b">Intracellular: less</text>
+<text x="337.0" y="142.5" font-size="9.5" fill="#1e293b">phagocytosis, apoptosis</text>
+<line x1="468.0" y1="103.0" x2="480.0" y2="103.0" stroke="#334155" stroke-width="1.8"/>
+<polygon points="478.0,99.0 484.0,103.0 478.0,107.0" fill="#334155"/>
+<rect x="482.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="490.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">Overgrowth</text>
+<text x="491.0" y="75.0" font-size="9.5" fill="#1e293b">Beadlike papilla to</text>
+<text x="491.0" y="88.5" font-size="9.5" fill="#1e293b">massive folds</text>
+<text x="491.0" y="102.0" font-size="9.5" fill="#1e293b">Plaque inflammation</text>
+<text x="491.0" y="115.5" font-size="9.5" fill="#1e293b">adds (combined)</text>
+<text x="491.0" y="129.0" font-size="9.5" fill="#1e293b">Recurs while drug</text>
+<text x="491.0" y="142.5" font-size="9.5" fill="#1e293b">continues</text>
+<text x="320" y="192" font-size="9" fill="#64748b" text-anchor="middle">Waxman et al. 1970: phenytoin lowers folic acid, impairing epithelial maturation</text>
+</svg>""",
+    "ging_ch23_conditioned_systemic_enlargement": """<svg viewBox="0 0 640 202" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="202" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Two Mechanisms of Systemic Enlargement (CCP p420; ECP p219)</text>
+<rect x="20.0" y="40" width="292.0" height="126" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">1. Conditioned: magnifies plaque inflammation</text>
+<text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Hormonal: pregnancy (estrogen 30x, progesterone 10x),</text>
+<text x="29.0" y="88.5" font-size="9.5" fill="#1e293b">puberty (Capnocytophaga)</text>
+<text x="29.0" y="102.0" font-size="9.5" fill="#1e293b">Nutritional: vitamin C deficiency</text>
+<text x="29.0" y="115.5" font-size="9.5" fill="#1e293b">Allergic: plasma cell gingivitis</text>
+<text x="29.0" y="129.0" font-size="9.5" fill="#1e293b">Nonspecific: pyogenic granuloma (minor trauma)</text>
+<text x="29.0" y="142.5" font-size="9.5" fill="#1e293b">Plaque needed to start; not sole determinant</text>
+<rect x="328.0" y="40" width="292.0" height="126" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="336.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">2. Independent of gingival inflammation</text>
+<text x="337.0" y="75.0" font-size="9.5" fill="#1e293b">Leukemia: bluish red, friable, hemorrhagic;</text>
+<text x="337.0" y="88.5" font-size="9.5" fill="#1e293b">acute more than chronic</text>
+<text x="337.0" y="102.0" font-size="9.5" fill="#1e293b">Granulomatous: Wegener's granulomatosis,</text>
+<text x="337.0" y="115.5" font-size="9.5" fill="#1e293b">sarcoidosis</text>
+<text x="337.0" y="129.0" font-size="9.5" fill="#1e293b">Neoplastic: benign and malignant tumors</text>
+<text x="320" y="192" font-size="9" fill="#64748b" text-anchor="middle">Pregnancy tumor and pyogenic granuloma look alike; history separates them (CCP p423)</text>
+</svg>""",
+    "ging_ch23_neoplastic_false_enlargement": """<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="250" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">True Gingival Tumor vs False Enlargement (CCP p424-p428)</text>
+<g transform="translate(40,50)">
+<rect x="0" y="110" width="240" height="50" fill="#e7e5e4" stroke="#57534e"/>
+<text x="120" y="142" font-size="10" fill="#57534e" text-anchor="middle">Alveolar bone (normal contour)</text>
+<path d="M0,110 L80,110 Q90,40 120,36 Q150,40 160,110 L240,110 L240,95 L0,95 Z" fill="#fecdd3" stroke="#be123c"/>
+<ellipse cx="120" cy="70" rx="30" ry="26" fill="#fb7185" fill-opacity="0.7" stroke="#9f1239"/>
+<text x="120" y="74" font-size="9.5" fill="#ffffff" text-anchor="middle">Mass in gingiva</text>
+<text x="120" y="180" font-size="10.5" font-weight="bold" fill="#0f172a" text-anchor="middle">True enlargement</text>
+<text x="120" y="194" font-size="9" fill="#334155" text-anchor="middle">Fibroma, papilloma, PGCG, carcinoma</text>
+</g>
+<g transform="translate(360,50)">
+<path d="M0,160 L0,110 L80,110 Q90,40 120,36 Q150,40 160,110 L240,110 L240,160 Z" fill="#e7e5e4" stroke="#57534e"/>
+<text x="120" y="95" font-size="9.5" fill="#57534e" text-anchor="middle">Torus /</text>
+<text x="120" y="107" font-size="9.5" fill="#57534e" text-anchor="middle">exostosis</text>
+<path d="M0,110 L80,110 Q90,40 120,36 Q150,40 160,110 L240,110 L240,98 L162,98 Q150,26 120,24 Q90,26 78,98 L0,98 Z" fill="#fecdd3" stroke="#be123c"/>
+<text x="120" y="180" font-size="10.5" font-weight="bold" fill="#0f172a" text-anchor="middle">False enlargement</text>
+<text x="120" y="194" font-size="9" fill="#334155" text-anchor="middle">Normal gingiva over enlarged bone</text>
+</g>
+<text x="320" y="238" font-size="9" fill="#64748b" text-anchor="middle">Developmental enlargement: gingiva over the enamel bulge of erupting teeth; treat inflammation, do not resect</text>
 </svg>"""
 }
 
@@ -991,6 +1136,174 @@ FLASHCARDS = {
         {
             "q": "Why is brushing recession common in clean mouths?",
             "a": "Faulty technique or hard bristles injure healthy facial marginal gingiva in patients with little plaque and good hygiene [CCP p409]."
+        }
+    ],
+    "ging_ch23_classification_inflammatory_enlargement": [
+        {
+            "q": "Why is \"gingival hyperplasia\" no longer used?",
+            "a": "Enlargement and overgrowth are strictly clinical descriptive terms that avoid the erroneous pathologic connotations of hypertrophic gingivitis and gingival hyperplasia [CCP p413]."
+        },
+        {
+            "q": "Five etiologic groups of gingival enlargement in CCP?",
+            "a": "Inflammatory, drug-induced, systemic diseases or conditions, neoplastic, false [CCP p413]."
+        },
+        {
+            "q": "Five conditioned enlargements?",
+            "a": "Pregnancy, puberty, vitamin C deficiency, plasma cell gingivitis, nonspecific conditioned enlargement (pyogenic granuloma) [CCP p413]."
+        },
+        {
+            "q": "What is a discrete enlargement?",
+            "a": "An isolated sessile or pedunculated tumorlike enlargement [CCP p413]."
+        },
+        {
+            "q": "Bokenkamp Grade II?",
+            "a": "Enlargement involves papilla and marginal gingiva [CCP p414]."
+        },
+        {
+            "q": "Who proposed a five-grade index for drug-induced overgrowth?",
+            "a": "Eva Ingle, 1999, Grades 0-IV [ECP p213]."
+        },
+        {
+            "q": "Ingle Grade III probing depth and buccolingual width?",
+            "a": "Over 6 mm and about 3 mm or more [ECP p213]."
+        },
+        {
+            "q": "Earliest form of chronic inflammatory enlargement?",
+            "a": "Slight ballooning of the papilla and margin forming a life preserver-shaped bulge [CCP p414]."
+        },
+        {
+            "q": "Clinical clue to a fibrotic chronic enlargement?",
+            "a": "Firm, resilient, pink tissue [CCP p414]."
+        },
+        {
+            "q": "Site and look of mouth-breathing gingivitis?",
+            "a": "Maxillary anterior; red, edematous, shiny, sharply demarcated from unexposed gingiva [CCP p414-p415]."
+        }
+    ],
+    "ging_ch23_drug_induced_idiopathic_enlargement": [
+        {
+            "q": "Three drug groups causing gingival enlargement?",
+            "a": "Anticonvulsants, immunosuppressants, calcium channel blockers [CCP p415]."
+        },
+        {
+            "q": "Earliest clinical sign of drug-induced enlargement?",
+            "a": "Painless beadlike enlargement of the interdental papilla [CCP p415]."
+        },
+        {
+            "q": "Surface and color of uncomplicated drug-induced enlargement?",
+            "a": "Mulberry shaped, firm, pale pink, resilient, minutely lobulated, no tendency to bleed [CCP p416]."
+        },
+        {
+            "q": "What separates the overgrowth from the gingival margin?",
+            "a": "A linear groove [CCP p416]."
+        },
+        {
+            "q": "Does drug-induced enlargement occur in edentulous spaces?",
+            "a": "No; it disappears where teeth are extracted; edentulous mucosal hyperplasia is rare [CCP p416]."
+        },
+        {
+            "q": "Does chlorhexidine prevent phenytoin overgrowth?",
+            "a": "It reduces inflammation but does not lessen or prevent the overgrowth [CCP p416]."
+        },
+        {
+            "q": "Who introduced phenytoin and when?",
+            "a": "Merritt and Putnam, 1938 [CCP p417]."
+        },
+        {
+            "q": "Incidence of phenytoin enlargement?",
+            "a": "About 50%; reported 3% to 84.5% [CCP p417]."
+        },
+        {
+            "q": "Animals in which phenytoin enlargement was induced?",
+            "a": "Cat, ferret and Macaca speciosa monkey [CCP p418]."
+        },
+        {
+            "q": "Hassell and Page hypothesis?",
+            "a": "Enlargement reflects the genetically determined ability or inability of the host to deal with prolonged phenytoin [CCP p418]."
+        }
+    ],
+    "ging_ch23_conditioned_systemic_enlargement": [
+        {
+            "q": "Define conditioned enlargement.",
+            "a": "Enlargement when the systemic condition exaggerates or distorts the usual gingival response to dental plaque [CCP p420]."
+        },
+        {
+            "q": "Is plaque necessary for conditioned enlargement?",
+            "a": "Yes for initiation, but it is not the sole determinant of the clinical features [CCP p420]."
+        },
+        {
+            "q": "Three types of conditioned enlargement?",
+            "a": "Hormonal, nutritional, allergic; plus nonspecific [CCP p420]."
+        },
+        {
+            "q": "Hormone levels by end of the third trimester?",
+            "a": "Progesterone 10 times and estrogen 30 times menstrual-cycle levels [CCP p420]."
+        },
+        {
+            "q": "Organism increased in pregnancy gingivitis?",
+            "a": "Prevotella intermedia [CCP p420]."
+        },
+        {
+            "q": "Incidence of pregnancy marginal enlargement and of pregnancy tumor?",
+            "a": "10% and 70%; tumor 1.8% to 5% [CCP p420]."
+        },
+        {
+            "q": "When does the pregnancy tumor appear?",
+            "a": "Usually after the third month, may be earlier [CCP p420]."
+        },
+        {
+            "q": "Histologic name of pregnancy enlargement?",
+            "a": "Angiogranuloma [CCP p421; ECP p220]."
+        },
+        {
+            "q": "Are pregnancy enlargement findings pathognomonic?",
+            "a": "No [CCP p421]."
+        },
+        {
+            "q": "Safest trimester for periodontal treatment?",
+            "a": "Second trimester [ECP p220]."
+        }
+    ],
+    "ging_ch23_neoplastic_false_enlargement": [
+        {
+            "q": "Define epulis.",
+            "a": "A generic clinical term for all discrete tumors and tumorlike masses of the gingiva; it locates but does not describe [CCP p424]."
+        },
+        {
+            "q": "Are most epulides neoplastic?",
+            "a": "No, most are inflammatory [CCP p424]."
+        },
+        {
+            "q": "Percentage of oral tumors on the gingiva?",
+            "a": "About 8% of 257 [CCP p424]."
+        },
+        {
+            "q": "Commonest tumor in the 868 gingival and palatal growths?",
+            "a": "Carcinoma 11.0% [CCP p424]."
+        },
+        {
+            "q": "Peripheral ossifying fibroma contains?",
+            "a": "Bone, cementum-like material or dystrophic calcifications [CCP p424]."
+        },
+        {
+            "q": "Virus types in oral papilloma?",
+            "a": "HPV-6 and HPV-11 [CCP p424]."
+        },
+        {
+            "q": "Why the name peripheral giant cell granuloma, not reparative giant cell tumor?",
+            "a": "It is a response to local injury, not a neoplasm, and its reparative nature is unproved; peripheral separates it from the central lesion [CCP p424]."
+        },
+        {
+            "q": "Histology of peripheral giant cell granuloma?",
+            "a": "Multinuclear giant cells and hemosiderin in connective tissue stroma [CCP p424]."
+        },
+        {
+            "q": "WHO definition of leukoplakia?",
+            "a": "A white patch or plaque that does not rub off and cannot be diagnosed as any other disease [CCP p425]."
+        },
+        {
+            "q": "Malignant potential of leukoplakia?",
+            "a": "80% benign, 20% malignant or premalignant, 3% of these invasive carcinoma [CCP p426]."
         }
     ]
 }

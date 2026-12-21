@@ -173,6 +173,38 @@ CHAPTERS = [
 | Stillman's cleft | Narrow triangular recession `[p410]` | Apostrophe-shaped; simple or compound `[p209]` | Complementary |
 | McCall festoon cause | Inflammatory; occlusal link never proved `[p410]` | MCQ key: trauma from occlusion `[p210]` | Keep both |
 | Metal line color | Black or bluish line `[p406]` | Specific colors by metal `[p207]` | Complementary |"""
+            },
+            {
+                "title": "7. Gingival Disease, Ch 23 Gingival Enlargement: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Gingival abscess to fluctuance | **24-48 hours** | `[CCP p415]` |
+| Phenytoin (Merritt and Putnam, 1938) | **~50%** (3-84.5%) | `[CCP p417]` |
+| Cyclosporine overgrowth | **25-70%** vs **30%**; dose **>500 mg/day** | `[CCP p418]` / `[ECP p218]` |
+| Nifedipine overgrowth | **~20%** | `[CCP p419; ECP p218]` |
+| Wait after drug substitution | **6-12 months** | `[ECP p218]` |
+| Pregnancy hormones (end of 3rd trimester) | Progesterone **10x**, estrogen **30x** | `[CCP p420]` |
+| Pregnancy marginal enlargement | **10%** and **70%** | `[CCP p420]` |
+| Pregnancy tumor | **1.8-5%**, after 3rd month | `[CCP p420]` |
+| Puberty study | **127** children, **11-17** y; Capnocytophaga at **11-14** y | `[CCP p421-p422]` |
+| Pyogenic granuloma recurrence | **~15%** | `[CCP p423]` |
+| Leukemic enlargement (ECP table) | Acute monocytic **66.7%**, acute myelocytic monocytic **18.7%** | `[ECP p221]` |
+| Wegener's remission | **>90%** with immunosuppressives | `[CCP p424]` |
+| Gingival share of oral tumors | **~8%** of 257 | `[CCP p424]` |
+| 868 gingival-palatal growths | 57% neoplastic; carcinoma **11.0%**, fibroma **9.3%**, giant cell **8.4%**, papilloma **7.3%** | `[CCP p424]` |
+| Leukoplakia | **80%** benign, **20%** pre/malignant, **3%** invasive | `[CCP p426]` |
+| Oral cancer | **<3%** of all cancers; 6th in males, 12th in females; gingiva **6%** | `[CCP p426]` |
+| Extract before chemotherapy | **10 days** | `[ECP p224]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Cyclosporine incidence | 25-70% `[p418]` | 30% `[p218]` | Keep both |
+| Idiopathic enlargement | Separate section, outside five groups `[p413, p419]` | Group 3 of classification `[p212]` | Keep both |
+| Diltiazem, verapamil | Induce enlargement `[p419]` | Substitutes for nifedipine `[p218]`; may cause fibrotic enlargement `[p215]` | Keep both |
+| Sarcoid giant cells | Foreign body-type `[p424]` | Langerhans giant cells `[p224]` | Keep both |
+| Gingival cyst site | Mandibular canine-premolar, lingual `[p426]` | Mandibular bicuspid, cuspid, incisor `[p225]` | Keep both |
+| SCC metastasis | Usually above clavicle `[p426]` | "Metastasis is common" `[p226]` | Keep both |
+| Pregnancy organism | Prevotella intermedia `[p420]` | MCQ prints "Porphyromonas intermedius" `[p227]` | Old naming in ECP |"""
             }
         ],
         "comparisons": [],
