@@ -446,10 +446,10 @@ _SCHEMATICS = {
 <line x1="206" y1="190" x2="218" y2="190" stroke="#7c3aed" stroke-width="2"/>
 <text x="200" y="162" font-size="10" fill="#7c3aed" text-anchor="end">Hidden recession</text>
 <text x="200" y="175" font-size="9" fill="#334155" text-anchor="end">(under pocket wall)</text>
-<line x1="150" y1="90" x2="150" y2="190" stroke="#0f172a" stroke-width="1.5"/>
-<line x1="145" y1="90" x2="155" y2="90" stroke="#0f172a" stroke-width="1.5"/>
-<line x1="145" y1="190" x2="155" y2="190" stroke="#0f172a" stroke-width="1.5"/>
-<text x="150" y="215" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">Total = visible + hidden</text>
+<line x1="95" y1="90" x2="95" y2="190" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="90" y1="90" x2="100" y2="90" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="90" y1="190" x2="100" y2="190" stroke="#0f172a" stroke-width="1.5"/>
+<text x="130" y="215" font-size="10" font-weight="bold" fill="#0f172a" text-anchor="middle">Total = visible + hidden</text>
 <text x="320" y="274" font-size="9" fill="#64748b" text-anchor="middle">Severity is judged by the actual position, not the apparent position (CCP p409)</text>
 </svg>""",
     "ging_ch23_classification_inflammatory_enlargement": """<svg viewBox="0 0 640 355" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
