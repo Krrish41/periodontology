@@ -2947,6 +2947,129 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Distolingual or distofacial (CCP p988-p989)."
             }
         ]
+    },
+    "surg_ch66_osseous_surgery_principles": {
+        "title": "Terms in Osseous Surgery",
+        "types": [
+            {
+                "name": "Osteoplasty",
+                "badge": "Shape",
+                "hemodynamics": "No support lost",
+                "summary": "Reshaping without removing tooth-supporting bone (CCP p992; ECP p418)."
+            },
+            {
+                "name": "Ostectomy",
+                "badge": "Support",
+                "hemodynamics": "Attachment lost",
+                "summary": "Removal of tooth-supporting bone (CCP p992; ECP p419)."
+            },
+            {
+                "name": "Positive architecture",
+                "badge": "Goal",
+                "hemodynamics": "Interdental higher",
+                "summary": "Radicular bone is apical to interdental bone (CCP p992; ECP p419)."
+            },
+            {
+                "name": "Negative architecture",
+                "badge": "Reversed",
+                "hemodynamics": "Interdental lower",
+                "summary": "Leaves widow's peaks; pockets can recur (CCP p992-p993)."
+            },
+            {
+                "name": "Definitive reshaping",
+                "badge": "Complete",
+                "hemodynamics": "No gain left",
+                "summary": "Further reshaping would not improve the result (CCP p993; ECP p419)."
+            },
+            {
+                "name": "Compromise reshaping",
+                "badge": "Limited",
+                "hemodynamics": "Bone spared",
+                "summary": "Improvement would need harmful bone removal (CCP p993; ECP p419)."
+            }
+        ]
+    },
+    "surg_ch66_case_selection_examination": {
+        "title": "Defect and Treatment Choice",
+        "types": [
+            {
+                "name": "One-wall angular",
+                "badge": "Resect",
+                "hemodynamics": "Hemiseptal",
+                "summary": "Usually recontoured surgically (CCP p990)."
+            },
+            {
+                "name": "Shallow crater",
+                "badge": "Resect",
+                "hemodynamics": "1-3 mm",
+                "summary": "Most common bony defect in periodontitis (CCP p993-p994)."
+            },
+            {
+                "name": "Two-wall angular",
+                "badge": "Either",
+                "hemodynamics": "By depth and width",
+                "summary": "Depends on configuration (CCP p990)."
+            },
+            {
+                "name": "Three-wall, deep and narrow",
+                "badge": "Regenerate",
+                "hemodynamics": "New attachment",
+                "summary": "Treated by reconstruction (CCP p990)."
+            },
+            {
+                "name": "Advanced attachment loss",
+                "badge": "Do not resect",
+                "hemodynamics": "Tooth survival at risk",
+                "summary": "Too much bone would be removed (CCP p993)."
+            },
+            {
+                "name": "Poor oral hygiene",
+                "badge": "Do not operate",
+                "hemodynamics": "Control first",
+                "summary": "Not a good candidate (CCP p994; ECP p420)."
+            }
+        ]
+    },
+    "surg_ch66_resection_technique": {
+        "title": "Steps and Special Situations",
+        "types": [
+            {
+                "name": "Vertical grooving",
+                "badge": "Step 1",
+                "hemodynamics": "Osteoplasty",
+                "summary": "Thins the alveolar housing (CCP p997; ECP p421)."
+            },
+            {
+                "name": "Radicular blending",
+                "badge": "Step 2",
+                "hemodynamics": "Osteoplasty",
+                "summary": "Smooth surface for flap adaptation (CCP p997; ECP p421)."
+            },
+            {
+                "name": "Flattening interproximal bone",
+                "badge": "Step 3",
+                "hemodynamics": "Ostectomy",
+                "summary": "For one-walled and hemiseptal defects (CCP p997; ECP p421)."
+            },
+            {
+                "name": "Gradualizing marginal bone",
+                "badge": "Step 4",
+                "hemodynamics": "Ostectomy",
+                "summary": "Removes widow's peaks (CCP p1000; ECP p421)."
+            },
+            {
+                "name": "Ramping",
+                "badge": "Special",
+                "hemodynamics": "Palatal or lingual",
+                "summary": "Protects the furcation (CCP p1002)."
+            },
+            {
+                "name": "Orthodontic extrusion",
+                "badge": "Special",
+                "hemodynamics": "One severe tooth",
+                "summary": "Spares bone on neighboring teeth (CCP p1002-p1003)."
+            }
+        ]
     }
 }
 
@@ -6487,6 +6610,221 @@ COMPARISON_PAIRS = [
                 "Harder"
             ]
         ]
+    },
+    {
+        "id": "comp_osteoplasty_vs_ostectomy",
+        "title": "Osteoplasty vs Ostectomy",
+        "table": [
+            [
+                "**Feature**",
+                "**Osteoplasty**",
+                "**Ostectomy**"
+            ],
+            [
+                "**Tooth-supporting bone**",
+                "Not removed",
+                "Removed"
+            ],
+            [
+                "**Steps**",
+                "Vertical grooving, radicular blending",
+                "Flattening interproximal bone, gradualizing marginal bone"
+            ],
+            [
+                "**Attachment**",
+                "Kept",
+                "Some is lost"
+            ],
+            [
+                "**Order**",
+                "Usually first",
+                "Usually second"
+            ],
+            [
+                "**Instruments**",
+                "Rotary instruments are useful",
+                "Hand instruments are most precise and safe"
+            ],
+            [
+                "**Examples**",
+                "Tori, exostoses, ledges, grade I furcation",
+                "Hemiseptal defects, widow's peaks, crown lengthening"
+            ]
+        ]
+    },
+    {
+        "id": "comp_additive_vs_subtractive_osseous_surgery",
+        "title": "Additive vs Subtractive Osseous Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Additive**",
+                "**Subtractive**"
+            ],
+            [
+                "**Aim**",
+                "Restore bone to its original level",
+                "Restore form at the present level or slightly apical"
+            ],
+            [
+                "**Attachment**",
+                "Regained more coronally",
+                "Healthy but more apical"
+            ],
+            [
+                "**Best defect**",
+                "Narrow, deep three-wall",
+                "One-wall; shallow craters"
+            ],
+            [
+                "**Predictability**",
+                "Used where feasible",
+                "Most predictable pocket reduction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_positive_vs_negative_vs_flat_architecture",
+        "title": "Positive vs Negative vs Flat Architecture",
+        "table": [
+            [
+                "**Feature**",
+                "**Positive**",
+                "**Negative**",
+                "**Flat**"
+            ],
+            [
+                "**Interdental bone**",
+                "Coronal to radicular bone",
+                "Apical to radicular bone",
+                "Same height"
+            ],
+            [
+                "**Widow's peaks**",
+                "Removed",
+                "Remain at line angles",
+                "Not described"
+            ],
+            [
+                "**Result**",
+                "Uniform, thin soft tissue; easy care",
+                "Tissue rebounds; pocket can recur",
+                "Not described"
+            ]
+        ]
+    },
+    {
+        "id": "comp_defects_suited_to_resection_vs_regeneration",
+        "title": "Defects Suited to Resection vs Regeneration",
+        "table": [
+            [
+                "**Feature**",
+                "**Resection**",
+                "**Regeneration**"
+            ],
+            [
+                "**Walls**",
+                "One wall, shallow two-wall craters",
+                "Three walls, deep multiwalled"
+            ],
+            [
+                "**Depth**",
+                "1-3 mm",
+                "Deep and narrow"
+            ],
+            [
+                "**Bone loss**",
+                "Early to moderate, 2-3 mm",
+                "Advanced intrabony"
+            ],
+            [
+                "**Root trunk**",
+                "Moderate to long",
+                "Not the deciding factor here"
+            ],
+            [
+                "**Result**",
+                "Shallow sulcus at an apical level",
+                "New attachment and bone"
+            ]
+        ]
+    },
+    {
+        "id": "comp_routine_probing_vs_transgingival_probing",
+        "title": "Routine Probing vs Transgingival Probing",
+        "table": [
+            [
+                "**Feature**",
+                "**Routine probing**",
+                "**Transgingival probing (sounding)**"
+            ],
+            [
+                "**Anesthesia**",
+                "Not stated",
+                "Local anesthesia needed"
+            ],
+            [
+                "**Path**",
+                "Within the pocket",
+                "Along the tissue-tooth interface and horizontally through tissue"
+            ],
+            [
+                "**Shows**",
+                "Depth, pocket base, walls, furcations",
+                "Thickness, height and shape of bone"
+            ],
+            [
+                "**When**",
+                "At examination",
+                "Just before flap reflection"
+            ],
+            [
+                "**Limit**",
+                "Can miss intrabony pockets",
+                "Still blind"
+            ]
+        ]
+    },
+    {
+        "id": "comp_the_four_steps_of_osseous_resection",
+        "title": "The Four Steps of Osseous Resection",
+        "table": [
+            [
+                "**Feature**",
+                "**Vertical grooving**",
+                "**Radicular blending**",
+                "**Flattening**",
+                "**Gradualizing**"
+            ],
+            [
+                "**Type**",
+                "Osteoplasty",
+                "Osteoplasty",
+                "Ostectomy",
+                "Ostectomy"
+            ],
+            [
+                "**Aim**",
+                "Thin the housing",
+                "Smooth the radicular bone",
+                "Level interproximal bone",
+                "Remove widow's peaks"
+            ],
+            [
+                "**Indication**",
+                "Thick margins, shallow craters",
+                "Thick radicular ledges",
+                "One-walled, hemiseptal defects",
+                "Line-angle discrepancies"
+            ],
+            [
+                "**Avoid when**",
+                "Close roots, thin housing",
+                "Bone thin or fenestrated",
+                "Large, advanced lesions",
+                "Take care if bone is thin"
+            ]
+        ]
     }
 ]
 
@@ -7239,6 +7577,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Incisions joined by a short transversal cut over the tuberosity.",
         "diagnosis": "Distal molar surgery.",
         "viva_pearl": "The deeper the pocket, the wider apart they are (CCP p986; ECP p414)."
+    },
+    {
+        "id": "spot_widows_peak",
+        "title": "Bony Spikes at the Line Angles After Crater Reduction",
+        "clue": "Interdental bone lies apical to facial bone, with sharp peaks beside the roots.",
+        "diagnosis": "Widow's peaks in a reversed (negative) architecture.",
+        "viva_pearl": "Remove them by gradualizing marginal bone, or the pocket can recur (CCP p993, p1000)."
+    },
+    {
+        "id": "spot_osseous_chisels_files",
+        "title": "Schluger and Sugarman Files Beside Ochsenbein Chisels",
+        "clue": "Hand instruments laid out for work on interproximal and marginal bone.",
+        "diagnosis": "Hand instruments for ostectomy.",
+        "viva_pearl": "More precise and safer than rotary instruments for supporting bone (CCP p996; ECP p420)."
     }
 ]
 

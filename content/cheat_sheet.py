@@ -1010,6 +1010,25 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Undisplaced flap suture | Continuous sling `[p982]` | Continuous sling or interrupted `[p412]` | Both kept |
 | Tuberosity blade | #12B `[p988]` | No. 12 `[p414]` | Both kept |
 | Third incision, modified Widman | Curette or interproximal knife `[p980]` | Orban knife `[p405]` | Both kept |"""
+            },
+            {
+                "title": "42. Surgical Therapy, Ch 66 Resective Osseous Surgery: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Bone loss suited to ostectomy | **2-3 mm** | `[CCP p993]` |
+| Mean attachment loss, positive form | **0.6 mm** at six probing sites | `[CCP p994]` |
+| Residual pocket suggesting surgery | **5 mm or more** with good plaque control | `[CCP p994]` |
+| Silk suture removal | **1 week**; newer synthetics up to **3 weeks** | `[CCP p1000]` |
+| Flap attaches to bone | **14-21 days** | `[CCP p1000]` |
+| Remodeling | Up to **6 months**; osteoblastic activity even after **1 year** | `[CCP p1000; ECP p421]` |
+| Restorations | At least **6 weeks** after healing | `[CCP p1000]` |
+| Prophylaxis in healing | Every **2 weeks** | `[CCP p1000]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Furcations treated by steps 1 and 2 | Class I and early class II `[p997]` | Grade I and grade II `[p421]` | Both kept |
+| Crater depth best for resection | 1-3 mm in the text `[p994]`; 1-2 mm in the Science Transfer box `[p1004]` | "Shallow crater formations" `[p420]` | Differs inside CCP |
+| Thick bony margins | Treated almost entirely by osteoplasty `[p997]` | Listed under ostectomy `[p419]` and under vertical grooving `[p421]` | Differs inside ECP |"""
             }
         ],
         "comparisons": [],

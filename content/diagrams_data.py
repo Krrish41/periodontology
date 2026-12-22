@@ -5730,6 +5730,128 @@ _SCHEMATICS = {
 <text x="525.0" y="281" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Closure</text>
 <text x="525.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Edges meet without overlap</text>
 <text x="320.0" y="340" font-size="9" fill="#64748b" text-anchor="middle">Schematic occlusal views; anchor suture closes the wedge (CCP p973)</text>
+</svg>""",
+    "surg_ch66_osseous_surgery_principles": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Types of Bony Architecture (after CCP p992; ECP p419)</text>
+<path d="M42.2,46 Q73.0,58 103.8,46 Q111,77.0 101.28,108 L44.72,108 Q35,77.0 42.2,46 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M44.72,108 L101.28,108 Q106,177.6 89.8,224 Q80.0,177.6 73.0,142 Q66.0,177.6 56.2,224 Q40,177.6 44.72,108 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M126.2,46 Q157.0,58 187.8,46 Q195,77.0 185.28,108 L128.72,108 Q119,77.0 126.2,46 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M128.72,108 L185.28,108 Q190,177.6 173.8,224 Q164.0,177.6 157.0,142 Q150.0,177.6 140.2,224 Q124,177.6 128.72,108 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M20,118 Q28,116 36,126 Q73,156 108,126 Q115,114 122,126 Q157,156 194,126 Q202,116 210,118 L210,232 L20,232 Z" fill="#d6d3d1" fill-opacity="0.72" stroke="#15803d" stroke-width="2.4"/>
+<rect x="20" y="240" width="190" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="255" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Positive</text>
+<text x="115.0" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Radicular bone is apical</text>
+<text x="115.0" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">to interdental bone</text>
+<path d="M248.2,46 Q279.0,58 309.8,46 Q317,77.0 307.28,108 L250.72,108 Q241,77.0 248.2,46 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M250.72,108 L307.28,108 Q312,177.6 295.8,224 Q286.0,177.6 279.0,142 Q272.0,177.6 262.2,224 Q246,177.6 250.72,108 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M332.2,46 Q363.0,58 393.8,46 Q401,77.0 391.28,108 L334.72,108 Q325,77.0 332.2,46 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M334.72,108 L391.28,108 Q396,177.6 379.8,224 Q370.0,177.6 363.0,142 Q356.0,177.6 346.2,224 Q330,177.6 334.72,108 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M226,138 L416,138 L416,232 L226,232 Z" fill="#d6d3d1" fill-opacity="0.72" stroke="#0369a1" stroke-width="2.4"/>
+<rect x="226" y="240" width="190" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="321.0" y="255" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Flat</text>
+<text x="321.0" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental and radicular</text>
+<text x="321.0" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">bone at the same height</text>
+<path d="M454.2,46 Q485.0,58 515.8,46 Q523,77.0 513.28,108 L456.72,108 Q447,77.0 454.2,46 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M456.72,108 L513.28,108 Q518,177.6 501.8,224 Q492.0,177.6 485.0,142 Q478.0,177.6 468.2,224 Q452,177.6 456.72,108 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M538.2,46 Q569.0,58 599.8,46 Q607,77.0 597.28,108 L540.72,108 Q531,77.0 538.2,46 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M540.72,108 L597.28,108 Q602,177.6 585.8,224 Q576.0,177.6 569.0,142 Q562.0,177.6 552.2,224 Q536,177.6 540.72,108 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M432,158 Q440,158 450,136 Q485,146 518,136 Q527,172 536,136 Q569,146 604,136 Q614,158 622,158 L622,232 L432,232 Z" fill="#d6d3d1" fill-opacity="0.72" stroke="#b91c1c" stroke-width="2.4"/>
+<rect x="432" y="240" width="190" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="527.0" y="255" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Negative (reversed)</text>
+<text x="527.0" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental bone is apical</text>
+<text x="527.0" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">to radicular bone</text>
+<line x1="536" y1="218" x2="520" y2="142" stroke="#64748b" stroke-width="0.9"/>
+<text x="536" y="215" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Widow&#x27;s peak</text>
+<text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">White: crown. Yellow: root. Gray: bone. Resection aims for the positive form</text>
+</svg>""",
+    "surg_ch66_case_selection_examination": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing Resective Osseous Surgery (after CCP p990-p995)</text>
+<rect x="170" y="38" width="300" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="53" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Phase I therapy, then reexamination</text>
+<text x="320.0" y="65.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Record depth, bleeding, suppuration, plaque control</text>
+<line x1="245" y1="79" x2="150.9" y2="96.9" stroke="#475569" stroke-width="1.6"/>
+<path d="M145,98 L151.5,100.3 L150.2,93.4 Z" fill="#475569"/>
+<line x1="395" y1="79" x2="489.1" y2="96.9" stroke="#475569" stroke-width="1.6"/>
+<path d="M495,98 L489.8,93.4 L488.5,100.3 Z" fill="#475569"/>
+<rect x="30" y="100" width="230" height="52" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="145.0" y="115" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Poor oral hygiene</text>
+<text x="145.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Not a good candidate for surgery</text>
+<text x="145.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Repeat hygiene and disease control</text>
+<rect x="380" y="100" width="230" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="115" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Good plaque control</text>
+<text x="495.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Residual pocket 5 mm or more:</text>
+<text x="495.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">may be a candidate</text>
+<line x1="495" y1="153" x2="495.0" y2="166.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M495,172 L498.5,166.0 L491.5,166.0 Z" fill="#475569"/>
+<rect x="150" y="174" width="460" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="380.0" y="189" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Palpation, radiographs, sounding under local anesthesia</text>
+<text x="380.0" y="201.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Number of walls, bone thickness, root trunk length, furcations</text>
+<line x1="200" y1="215" x2="120.8" y2="236.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M115,238 L121.7,239.8 L119.9,233.1 Z" fill="#475569"/>
+<line x1="320" y1="215" x2="320.0" y2="232.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M320,238 L323.5,232.0 L316.5,232.0 Z" fill="#475569"/>
+<line x1="480" y1="215" x2="519.7" y2="235.3" stroke="#475569" stroke-width="1.6"/>
+<path d="M525,238 L521.3,232.2 L518.1,238.4 Z" fill="#475569"/>
+<rect x="20" y="240" width="190" height="88" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="255" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">One wall / hemiseptal</text>
+<text x="115.0" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Recontour: flatten to the</text>
+<text x="115.0" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">most apical point</text>
+<text x="115.0" y="290.5" font-size="8.5" fill="#1e293b" text-anchor="middle">If the loss is too costly:</text>
+<text x="115.0" y="302.0" font-size="8.5" fill="#1e293b" text-anchor="middle">compromise architecture</text>
+<rect x="225" y="240" width="190" height="88" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="255" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Shallow two-wall crater</text>
+<text x="320.0" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">1-3 mm deep, moderate to</text>
+<text x="320.0" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">long root trunk</text>
+<text x="320.0" y="290.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoplasty and ostectomy</text>
+<text x="320.0" y="302.0" font-size="8.5" fill="#1e293b" text-anchor="middle">to a positive form</text>
+<rect x="430" y="240" width="190" height="88" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="255" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Deep, narrow three-wall</text>
+<text x="525.0" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Regeneration, not resection</text>
+<text x="525.0" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoplasty of ledges only,</text>
+<text x="525.0" y="290.5" font-size="8.5" fill="#1e293b" text-anchor="middle">to help flap closure</text>
+<text x="525.0" y="302.0" font-size="8.5" fill="#1e293b" text-anchor="middle">See Chapter 67</text>
+<text x="320.0" y="374" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Definitive bone form is seen only at surgical exposure (ECP p430)</text>
+<text x="320.0" y="390" font-size="9" fill="#64748b" text-anchor="middle">Bone loss of 2-3 mm suits ostectomy; mean attachment cost 0.6 mm</text>
+</svg>""",
+    "surg_ch66_resection_technique": """<svg viewBox="0 0 640 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="470" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Steps of Osseous Resection (after CCP p997; ECP p420-p421)</text>
+<path d="M70.28,42 Q109.0,54 147.72,42 Q156,68.0 144.552,94 L73.448,94 Q62,68.0 70.28,42 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M73.448,94 L144.552,94 Q151,150.4 130.12,188 Q117.8,150.4 109.0,148 Q100.2,150.4 87.88,188 Q67,150.4 73.448,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M176.28,42 Q215.0,54 253.72,42 Q262,68.0 250.552,94 L179.448,94 Q168,68.0 176.28,42 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M179.448,94 L250.552,94 Q257,150.4 236.12,188 Q223.8,150.4 215.0,148 Q206.2,150.4 193.88,188 Q173,150.4 179.448,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M34,132 Q48,134 62,112 Q108,116 154,112 Q163,144 172,112 Q216,116 260,112 Q276,134 290,132 L290,190 L34,190 Z" fill="#d6d3d1" fill-opacity="0.8" stroke="#475569" stroke-width="2.2"/>
+<path d="M40,156 Q108,142 163,158 Q216,142 284,156" fill="none" stroke="#78716c" stroke-width="3"/>
+<text x="163" y="176" font-size="8.5" fill="#1e293b" text-anchor="middle">Thick ledge</text>
+<text x="162" y="208" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Before: craters and thick ledges</text>
+<path d="M380.28,42 Q419.0,54 457.72,42 Q466,68.0 454.552,94 L383.448,94 Q372,68.0 380.28,42 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M383.448,94 L454.552,94 Q461,150.4 440.12,188 Q427.8,150.4 419.0,148 Q410.2,150.4 397.88,188 Q377,150.4 383.448,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M486.28,42 Q525.0,54 563.72,42 Q572,68.0 560.552,94 L489.448,94 Q478,68.0 486.28,42 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M489.448,94 L560.552,94 Q567,150.4 546.12,188 Q533.8,150.4 525.0,148 Q516.2,150.4 503.88,188 Q483,150.4 489.448,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M344,132 Q358,134 372,114 Q418,118 464,114 Q473,144 482,114 Q526,118 570,114 Q586,134 600,132 L600,190 L344,190 Z" fill="#d6d3d1" fill-opacity="0.8" stroke="#0369a1" stroke-width="2.2"/>
+<path d="M358,146 L358,180" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<path d="M473,146 L473,180" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<path d="M586,146 L586,180" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<text x="418" y="174" font-size="8.5" fill="#1e293b" text-anchor="middle">Grooves between roots</text>
+<text x="472" y="208" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Vertical grooving</text>
+<path d="M70.28,242 Q109.0,254 147.72,242 Q156,268.0 144.552,294 L73.448,294 Q62,268.0 70.28,242 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M73.448,294 L144.552,294 Q151,350.4 130.12,388 Q117.8,350.4 109.0,348 Q100.2,350.4 87.88,388 Q67,350.4 73.448,294 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M176.28,242 Q215.0,254 253.72,242 Q262,268.0 250.552,294 L179.448,294 Q168,268.0 176.28,242 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M179.448,294 L250.552,294 Q257,350.4 236.12,388 Q223.8,350.4 215.0,348 Q206.2,350.4 193.88,388 Q173,350.4 179.448,294 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M34,330 Q48,330 62,320 Q108,328 154,320 Q163,332 172,320 Q216,328 260,320 Q276,330 290,330 L290,390 L34,390 Z" fill="#d6d3d1" fill-opacity="0.8" stroke="#b45309" stroke-width="2.2"/>
+<text x="163" y="374" font-size="8.5" fill="#1e293b" text-anchor="middle">Smooth radicular surface; widow&#x27;s peaks remain</text>
+<text x="162" y="408" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">2 and 3. Blending and flattening</text>
+<path d="M380.28,242 Q419.0,254 457.72,242 Q466,268.0 454.552,294 L383.448,294 Q372,268.0 380.28,242 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M383.448,294 L454.552,294 Q461,350.4 440.12,388 Q427.8,350.4 419.0,348 Q410.2,350.4 397.88,388 Q377,350.4 383.448,294 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M486.28,242 Q525.0,254 563.72,242 Q572,268.0 560.552,294 L489.448,294 Q478,268.0 486.28,242 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M489.448,294 L560.552,294 Q567,350.4 546.12,388 Q533.8,350.4 525.0,348 Q516.2,350.4 503.88,388 Q483,350.4 489.448,294 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M344,330 Q358,326 374,334 Q418,346 462,334 Q473,324 484,334 Q526,346 568,334 Q586,326 600,330 L600,390 L344,390 Z" fill="#d6d3d1" fill-opacity="0.8" stroke="#15803d" stroke-width="2.2"/>
+<text x="473" y="374" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental bone highest; furcal bone kept</text>
+<text x="472" y="408" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">4. Gradualized margin</text>
+<text x="320.0" y="444" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Steps 1 and 2: osteoplasty. Steps 3 and 4: ostectomy</text>
+<text x="320.0" y="460" font-size="9" fill="#64748b" text-anchor="middle">Not every step is needed, but the order is always kept (CCP p996)</text>
 </svg>"""
 }
 
@@ -12334,6 +12456,268 @@ FLASHCARDS = {
         {
             "q": "Where is flap surgery most difficult?",
             "a": "Distal to the second molars [ECP p416]."
+        }
+    ],
+    "surg_ch66_osseous_surgery_principles": [
+        {
+            "q": "Define osseous surgery.",
+            "a": "The procedure by which changes in the alveolar bone can be accomplished to rid it of deformities induced by the periodontal disease process or other related factors, such as exostosis and tooth supraeruption [CCP p990; ECP p418]."
+        },
+        {
+            "q": "What is osteoplasty?",
+            "a": "Reshaping the bone without removing tooth-supporting bone [CCP p992; ECP p418]."
+        },
+        {
+            "q": "What is ostectomy?",
+            "a": "Removal of tooth-supporting bone [CCP p992; ECP p419]."
+        },
+        {
+            "q": "What is additive osseous surgery?",
+            "a": "Procedures that restore the alveolar bone to its original level [CCP p990; ECP p419]."
+        },
+        {
+            "q": "What is subtractive osseous surgery?",
+            "a": "It restores the form of preexisting bone at the level present at surgery or slightly more apical [CCP p990; ECP p419]."
+        },
+        {
+            "q": "Which is the ideal, additive or subtractive?",
+            "a": "Additive, because it implies regeneration of the lost bone and attachment [CCP p990]."
+        },
+        {
+            "q": "What is the rationale of resective osseous surgery?",
+            "a": "Discrepancies in level and shape of bone and gingiva predispose to recurrence of pocket depth [CCP p991; ECP p418]."
+        },
+        {
+            "q": "What is its goal?",
+            "a": "To make the marginal bone resemble that of an alveolar process undamaged by disease [CCP p991; ECP p418]."
+        },
+        {
+            "q": "Which flap is it combined with?",
+            "a": "The apically positioned flap [CCP p991; ECP p418]."
+        },
+        {
+            "q": "What is its main cost?",
+            "a": "Loss of bone and attachment level [CCP p991]."
+        },
+        {
+            "q": "Define positive architecture.",
+            "a": "The radicular bone is apical to the interdental bone [CCP p992; ECP p419]."
+        },
+        {
+            "q": "Define negative architecture.",
+            "a": "The interdental bone is more apical than the radicular bone [CCP p992; ECP p419]."
+        },
+        {
+            "q": "What is flat architecture?",
+            "a": "Interdental bone reduced to the same height as the radicular bone [CCP p992; ECP p419]."
+        },
+        {
+            "q": "When is osseous form ideal?",
+            "a": "When bone is consistently more coronal interproximally than facially and lingually [CCP p992; ECP p419]."
+        },
+        {
+            "q": "What is definitive osseous reshaping?",
+            "a": "Further reshaping would not improve the overall result [CCP p993; ECP p419]."
+        },
+        {
+            "q": "What is compromise osseous reshaping?",
+            "a": "A pattern that cannot be improved without bone removal that would harm the overall result [CCP p993; ECP p419]."
+        },
+        {
+            "q": "What are widow's peaks?",
+            "a": "Peaks of bone left at the facial and lingual or palatal line angles of the teeth [CCP p993]."
+        },
+        {
+            "q": "What does the normal bony margin follow?",
+            "a": "The contour of the cementoenamel junction [CCP p991]."
+        },
+        {
+            "q": "How does embrasure width affect interdental bone?",
+            "a": "The wider the embrasure, the flatter the bone [CCP p991]."
+        },
+        {
+            "q": "Where is scalloping least?",
+            "a": "In the molar region [CCP p992]."
+        },
+        {
+            "q": "What is spheroiding or parabolizing?",
+            "a": "Removal of supporting bone to produce a positive gingival and osseous architecture [ECP p419]."
+        },
+        {
+            "q": "What is scribing?",
+            "a": "Outlining the bone to be removed during ostectomy with rotary instruments [ECP p419]."
+        }
+    ],
+    "surg_ch66_case_selection_examination": [
+        {
+            "q": "What largely decides the treatment of an osseous defect?",
+            "a": "Its morphology [CCP p990]."
+        },
+        {
+            "q": "How are one-wall angular defects usually treated?",
+            "a": "By surgical recontouring [CCP p990]."
+        },
+        {
+            "q": "Which defect responds best to reconstruction?",
+            "a": "A narrow, deep three-wall defect [CCP p990]."
+        },
+        {
+            "q": "Which are the most common bony defects in periodontitis?",
+            "a": "Two-walled defects, or craters [CCP p993]."
+        },
+        {
+            "q": "What degree of bone loss suits ostectomy?",
+            "a": "Early to moderate, 2 to 3 mm [CCP p993]."
+        },
+        {
+            "q": "What is the mean attachment loss after resection to a positive form?",
+            "a": "0.6 mm at six probing sites [CCP p994]."
+        },
+        {
+            "q": "What interproximal lesion depth is best for resection?",
+            "a": "1 to 3 mm in the text and 1 to 2 mm in the Science Transfer box [CCP p994, p1004]."
+        },
+        {
+            "q": "What root trunk is favorable?",
+            "a": "A moderate to long one [CCP p994]."
+        },
+        {
+            "q": "What is sounding?",
+            "a": "Transgingival probing of the bone under local anesthesia [CCP p994; ECP p420]."
+        },
+        {
+            "q": "When is sounding most useful?",
+            "a": "Just before flap reflection [CCP p995]."
+        },
+        {
+            "q": "What four things does careful probing reveal?",
+            "a": "Pocket depth, position of the pocket base, number of bony walls and furcation defects [CCP p994]."
+        },
+        {
+            "q": "What can a radiograph not show?",
+            "a": "The number of bony walls and lesions on facial or lingual walls [CCP p994]."
+        },
+        {
+            "q": "What gives definitive information on bone architecture?",
+            "a": "Surgical exposure of the osseous defect [ECP p430]."
+        },
+        {
+            "q": "Which residual pocket depth suggests surgery if plaque control is good?",
+            "a": "5 mm or more [CCP p994]."
+        },
+        {
+            "q": "Is a patient with poor oral hygiene a candidate?",
+            "a": "No [CCP p994; ECP p420]."
+        },
+        {
+            "q": "Name four contraindications.",
+            "a": "Roots close to the antrum or ramus, high caries index, extreme root sensitivity and advanced periodontitis [ECP p420]."
+        },
+        {
+            "q": "Name three restorative uses of osseous resection.",
+            "a": "Exposing caries, crown lengthening and reshaping exostoses for prostheses [CCP p994]."
+        },
+        {
+            "q": "Where is attachment lost when a crater is resected?",
+            "a": "At the proximal line angles and on facial and lingual surfaces, not at the pocket base [CCP p994]."
+        }
+    ],
+    "surg_ch66_resection_technique": [
+        {
+            "q": "Name the four steps of resective osseous surgery in order.",
+            "a": "Vertical grooving, radicular blending, flattening interproximal bone and gradualizing marginal bone [CCP p996; ECP p420, p430]."
+        },
+        {
+            "q": "Are all four steps always needed?",
+            "a": "No, but the order must be kept [CCP p996]."
+        },
+        {
+            "q": "Which steps are osteoplasty?",
+            "a": "Vertical grooving and radicular blending [CCP p997; ECP p421, p430]."
+        },
+        {
+            "q": "Which steps are ostectomy?",
+            "a": "Flattening interproximal bone and gradualizing marginal bone [CCP p997-p1000; ECP p421]."
+        },
+        {
+            "q": "What does vertical grooving do?",
+            "a": "Reduces the thickness of the alveolar housing and gives the roots prominence [CCP p997]."
+        },
+        {
+            "q": "When is vertical grooving contraindicated?",
+            "a": "With close roots or thin alveolar housing [CCP p997; ECP p421]."
+        },
+        {
+            "q": "What does radicular blending provide?",
+            "a": "A smooth, blended surface for good flap adaptation [CCP p997; ECP p421]."
+        },
+        {
+            "q": "Which furcations are treated by the first two steps?",
+            "a": "Class I and early class II in CCP; grade I and grade II in ECP [CCP p997; ECP p421]."
+        },
+        {
+            "q": "When is flattening indicated?",
+            "a": "In one-walled interproximal or hemiseptal defects [CCP p997; ECP p421]."
+        },
+        {
+            "q": "What happens if gradualizing is omitted?",
+            "a": "Widow's peaks remain and pocket reduction is incomplete [CCP p1000; ECP p421]."
+        },
+        {
+            "q": "Name two rongeurs used in osseous surgery.",
+            "a": "Friedman and Blumenthal [CCP p996; ECP p420]."
+        },
+        {
+            "q": "Name two interproximal files.",
+            "a": "Schluger and Sugarman [CCP p996; ECP p420]."
+        },
+        {
+            "q": "Why are hand instruments preferred for ostectomy?",
+            "a": "They are the most precise and safe [CCP p996]."
+        },
+        {
+            "q": "What is Cohen's rule on high-speed instruments?",
+            "a": "Never adjacent to the teeth, and always with a generous spray [ECP p421]."
+        },
+        {
+            "q": "Which flap does Cohen's first rule require?",
+            "a": "A full thickness mucoperiosteal flap [ECP p421]."
+        },
+        {
+            "q": "To what level is a hemiseptal defect reduced?",
+            "a": "The most apical portion of the defect [CCP p1000]."
+        },
+        {
+            "q": "Who advocated ramping the bone palatally or lingually?",
+            "a": "Ochsenbein and Bohannan, and Tibbetts et al. [CCP p1002]."
+        },
+        {
+            "q": "Why is ramping done?",
+            "a": "To avoid involving the furcations [CCP p1002]."
+        },
+        {
+            "q": "Where should the flap finally lie?",
+            "a": "Covering the new bony margin [CCP p1000]."
+        },
+        {
+            "q": "When are silk sutures removed?",
+            "a": "After 1 week [CCP p1000]."
+        },
+        {
+            "q": "How long does flap attachment to bone take?",
+            "a": "14 to 21 days [CCP p1000]."
+        },
+        {
+            "q": "When may restorations begin?",
+            "a": "At least 6 weeks after healing of the last surgical area [CCP p1000]."
+        },
+        {
+            "q": "How often is prophylaxis given during healing?",
+            "a": "Every 2 weeks [CCP p1000]."
+        },
+        {
+            "q": "How long has osteoblastic activity been seen after surgery?",
+            "a": "Even after 1 year [ECP p421]."
         }
     ]
 }

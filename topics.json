@@ -2546,18 +2546,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 70,
-    "readingTime": "70 min read",
+    "id": "osseous-surgery-definition-rationale-normal-bone-form-terminology",
+    "title": "Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology",
+    "category": "Surgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 135,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/osseous-surgery-definition-rationale-normal-bone-form-terminology",
+    "order": 135,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "osseous-surgery-definition-rationale-normal-bone-form-terminology"
+    ]
+  },
+  {
+    "id": "resective-osseous-surgery-case-selection-examination-treatment-planning",
+    "title": "Resective Osseous Surgery: Case Selection, Examination & Treatment Planning",
+    "category": "Surgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 136,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/resective-osseous-surgery-case-selection-examination-treatment-planning",
+    "order": 136,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "resective-osseous-surgery-case-selection-examination-treatment-planning"
+    ]
+  },
+  {
+    "id": "osseous-resection-technique-four-steps-cohen-s-rules-healing-postoperative-care",
+    "title": "Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care",
+    "category": "Surgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 137,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/osseous-resection-technique-four-steps-cohen-s-rules-healing-postoperative-care",
+    "order": 137,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "osseous-resection-technique-four-steps-cohen-s-rules-healing-postoperative-care"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 71,
+    "readingTime": "71 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 138,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 135,
+    "order": 138,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
