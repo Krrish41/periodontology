@@ -264,6 +264,76 @@ CLASSIFICATION_PRESETS = {
                             "summary": "CCP 5 mm or more; ECP 7 mm or more with furcation up to grade III and excessive mobility (CCP p537; ECP p280)."
                     }
             ]
+    },
+    "perio_ch32_nup_features_treatment": {
+        "title": "Necrotizing Periodontal Diseases",
+        "types": [
+            {
+                "name": "NUG",
+                "badge": "Gingiva only",
+                "hemodynamics": "No bone loss classically",
+                "summary": "Punched-out ulcerated papilla, pain and bleeding (CCP p540)."
+            },
+            {
+                "name": "NUP, non-AIDS type",
+                "badge": "Attachment and bone loss",
+                "hemodynamics": "After repeated NUG (ECP)",
+                "summary": "Deep interdental craters without conventional pockets (ECP p292)."
+            },
+            {
+                "name": "NUP, AIDS-associated",
+                "badge": "Very rapid",
+                "hemodynamics": "CD4+ often below 200 cells/mm3",
+                "summary": "Large necrosis, bone exposure and sequestration (CCP p542; ECP p293)."
+            },
+            {
+                "name": "Necrotizing ulcerative stomatitis",
+                "badge": "Vestibule and palate",
+                "hemodynamics": "Extension of NUP",
+                "summary": "Severe progressive lesion beyond the periodontium (CCP p542)."
+            }
+        ]
+    },
+    "perio_ch32_systemic_disease_periodontitis": {
+        "title": "Systemic Conditions with Severe Periodontitis (ECP)",
+        "types": [
+            {
+                "name": "Papillon-Lefevre syndrome",
+                "badge": "Autosomal recessive",
+                "hemodynamics": "Palms, soles, dura",
+                "summary": "Primary teeth lost by 5 or 6 years (ECP p295)."
+            },
+            {
+                "name": "Chediak-Higashi syndrome",
+                "badge": "Hereditary",
+                "hemodynamics": "Neutrophils and monocytes",
+                "summary": "Oral ulceration and rapidly destructive periodontitis (ECP p295)."
+            },
+            {
+                "name": "Down syndrome",
+                "badge": "Trisomy 21",
+                "hemodynamics": "T cells, PMN chemotaxis",
+                "summary": "Worst in the lower anterior region (ECP p295)."
+            },
+            {
+                "name": "Hypophosphatasia",
+                "badge": "Familial skeletal",
+                "hemodynamics": "Low alkaline phosphatase",
+                "summary": "Incisors lost without gingival inflammation (ECP p295)."
+            },
+            {
+                "name": "Neutropenia",
+                "badge": "Inherent or acquired",
+                "hemodynamics": "Low neutrophil count",
+                "summary": "Destructive generalized lesions in children (ECP p296)."
+            },
+            {
+                "name": "Leukocyte adhesion deficiency",
+                "badge": "Rare",
+                "hemodynamics": "Neutrophils and monocytes",
+                "summary": "Acute proliferative gingiva at primary eruption (ECP p296)."
+            }
+        ]
     }
 }
 
@@ -1077,6 +1147,74 @@ COMPARISON_PAIRS = [
             ["**Moderate**", "3 to 4 mm", "3 to 4 mm; bone loss up to 40%"],
             ["**Severe**", "5 mm or more", "7 mm or more; bone loss over 40%"]
         ]
+    },
+    {
+        "id": "comp_nug_nup",
+        "title": "NUG vs NUP",
+        "table": [
+            [
+                "**Attachment and bone loss**",
+                "Classically absent",
+                "Present"
+            ],
+            [
+                "**Bone lesion**",
+                "None",
+                "Deep interdental craters"
+            ],
+            [
+                "**Pocket**",
+                "Not a feature",
+                "No conventional pocket; recession"
+            ],
+            [
+                "**Advanced result**",
+                "Confined to gingiva",
+                "Mobility and tooth loss"
+            ]
+        ]
+    },
+    {
+        "id": "comp_recurrent_refractory",
+        "title": "Recurrent vs Refractory Periodontitis",
+        "table": [
+            [
+                "**Response**",
+                "Treated, then returns",
+                "Does not respond"
+            ],
+            [
+                "**Phase at fault**",
+                "Maintenance",
+                "Active treatment or other factors"
+            ],
+            [
+                "**Immune system**",
+                "Immunocompetent",
+                "May not be immunocompetent"
+            ],
+            [
+                "**Antibiotics**",
+                "Not usually needed",
+                "Usually needed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nup_flora_murray_cobb",
+        "title": "Flora of HIV-Associated NUP: Murray vs Cobb",
+        "table": [
+            [
+                "**Spirochetes**",
+                "Low or variable",
+                "Dense in 87.5%"
+            ],
+            [
+                "**Resembles**",
+                "Chronic periodontitis",
+                "NUG"
+            ]
+        ]
     }
 ]
 
@@ -1339,6 +1477,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Good plaque control elsewhere; angular bone loss distal to one molar with a distobuccal furcation defect at surgery.",
         "diagnosis": "Localized chronic periodontitis with vertical bone loss.",
         "viva_pearl": "Localized means under 30% of sites; vertical loss goes with angular defects and intrabony pockets (CCP p536)."
+    },
+    {
+        "id": "spot_nup_craters",
+        "title": "Necrotic Papillae with Interdental Craters",
+        "clue": "Punched-out painful papillae with recession and deep craters, but shallow probing.",
+        "diagnosis": "Necrotizing ulcerative periodontitis.",
+        "viva_pearl": "Ascertain HIV status in every patient with NUP (CCP p543)."
+    },
+    {
+        "id": "spot_papillon_lefevre",
+        "title": "Child with Hyperkeratotic Palms and Early Tooth Loss",
+        "clue": "Hyperkeratosis of palms, soles, knees and elbows; primary teeth lost by 5 or 6 years.",
+        "diagnosis": "Papillon-Lefevre syndrome.",
+        "viva_pearl": "Autosomal recessive; triad with calcification of dura (ECP p295)."
     }
 ]
 

@@ -1724,6 +1724,172 @@ _SCHEMATICS = {
 <line x1="409" y1="216" x2="380" y2="150" stroke="#b45309" stroke-width="1.4"/>
 <line x1="560" y1="216" x2="430" y2="140" stroke="#b45309" stroke-width="1.4"/>
 <text x="320" y="296" font-size="9" fill="#64748b" text-anchor="middle">Modifying factors tilt the balance toward attachment and bone loss (CCP p538)</text>
+</svg>""",
+    "perio_ch32_nup_features_treatment": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Necrotizing Ulcerative Periodontitis: Crater and Four Zones (CCP p540-p541; ECP p292)</text>
+<rect x="14" y="36" width="300" height="236" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="164" y="54" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Clinical lesion</text>
+<path d="M24,160 L95,160 L118,162 L150,222 L178,222 L210,162 L234,160 L304,160 L304,262 L24,262 Z" fill="#e2e8f0" stroke="#64748b"/>
+<rect x="84" y="72" width="46" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="84,102 130,102 122,232 92,232" fill="#fde68a" stroke="#b45309"/>
+<rect x="198" y="72" width="46" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="198,102 244,102 236,232 206,232" fill="#fde68a" stroke="#b45309"/>
+<path d="M24,140 L84,140 L88,160 L24,160 Z" fill="#fca5a5" stroke="#b91c1c"/><path d="M244,140 L304,140 L304,160 L240,160 Z" fill="#fca5a5" stroke="#b91c1c"/>
+<path d="M127,190 Q164,216 201,190 L193,202 Q164,230 135,202 Z" fill="#fca5a5" stroke="#b91c1c"/>
+<path d="M130,186 Q164,211 198,186 L200,191 Q164,217 128,191 Z" fill="#fef9c3" stroke="#a16207"/>
+<text x="164" y="96" font-size="8" fill="#1e293b" text-anchor="middle">papilla</text>
+<text x="164" y="106" font-size="8" fill="#1e293b" text-anchor="middle">lost</text>
+<text x="164" y="172" font-size="8" fill="#b45309" text-anchor="middle">slough</text>
+<text x="164" y="243" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">deep interdental bone crater</text>
+<text x="164" y="256" font-size="8" fill="#1e293b" text-anchor="middle">no deep pocket: margin destroyed, recession</text>
+<rect x="328" y="36" width="298" height="236" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="477.0" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Microscopic zones, surface to depth</text>
+<rect x="340" y="62" width="274" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="477.0" y="78" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">1. Bacterial zone</text>
+<text x="477.0" y="92" font-size="8.5" fill="#1e293b" text-anchor="middle">mixed morphotypes, including spirochetes</text>
+<rect x="340" y="112" width="274" height="44" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="477.0" y="128" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">2. Neutrophil-rich zone</text>
+<text x="477.0" y="142" font-size="8.5" fill="#1e293b" text-anchor="middle">PMNs with spirochetes between cells</text>
+<rect x="340" y="162" width="274" height="44" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="477.0" y="178" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">3. Necrotic zone</text>
+<text x="477.0" y="192" font-size="8.5" fill="#1e293b" text-anchor="middle">dead cells, large and intermediate spirochetes</text>
+<rect x="340" y="212" width="274" height="50" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="477.0" y="228" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">4. Spirochetal infiltration zone</text>
+<text x="477.0" y="242" font-size="8" fill="#1e293b" text-anchor="middle">intact tissue, spirochetes only</text>
+<text x="477.0" y="252" font-size="8" fill="#1e293b" text-anchor="middle">(described in NUG; not sampled in NUP)</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">NUP differs from NUG by attachment and bone loss (CCP p541). Schematic, not to scale.</text>
+</svg>""",
+    "perio_ch32_nup_etiology": """<svg viewBox="0 0 640 306" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="306" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Etiologic Web of Necrotizing Ulcerative Periodontitis (CCP p542-p544)</text>
+<rect x="14" y="40" width="145" height="74" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="86.5" y="56" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Immunocompromise</text>
+<text x="86.5" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">HIV: T-cell defects</text>
+<text x="86.5" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">PMN killing defects</text>
+<text x="86.5" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">low immunoglobulin</text>
+<rect x="169" y="40" width="145" height="74" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="241.5" y="56" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Psychologic stress</text>
+<text x="241.5" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">raised cortisol</text>
+<text x="241.5" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">17-hydroxycortico-</text>
+<text x="241.5" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">steroid high in NUG</text>
+<rect x="324" y="40" width="145" height="74" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="396.5" y="56" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Malnutrition</text>
+<text x="396.5" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">phagocytosis, CMI,</text>
+<text x="396.5" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">complement, antibody,</text>
+<text x="396.5" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">cytokines impaired</text>
+<rect x="479" y="40" width="147" height="74" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="552.5" y="56" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Other factors</text>
+<text x="552.5" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">poor hygiene, smoking,</text>
+<text x="552.5" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">viral infection, prior</text>
+<text x="552.5" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">periodontal disease</text>
+<line x1="86" y1="114" x2="190" y2="144" stroke="#475569" stroke-width="1.6"/>
+<polygon points="190,144 184.8,139.3 183.1,145.2" fill="#475569"/>
+<line x1="241" y1="114" x2="241" y2="144" stroke="#475569" stroke-width="1.6"/>
+<polygon points="241,144 244.0,137.7 238.0,137.7" fill="#475569"/>
+<line x1="396" y1="114" x2="330" y2="144" stroke="#475569" stroke-width="1.6"/>
+<polygon points="330,144 337.0,144.2 334.5,138.6" fill="#475569"/>
+<line x1="552" y1="114" x2="400" y2="146" stroke="#475569" stroke-width="1.6"/>
+<polygon points="400,146 406.8,147.7 405.5,141.7" fill="#475569"/>
+<rect x="130" y="146" width="270" height="38" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="265.0" y="162" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Impaired host resistance</text>
+<text x="265.0" y="176" font-size="8.5" fill="#1e293b" text-anchor="middle">best example: the HIV-positive/AIDS patient</text>
+<rect x="440" y="146" width="186" height="50" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="533.0" y="162" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Fusiform-spirochete flora</text>
+<text x="533.0" y="176" font-size="8.5" fill="#1e293b" text-anchor="middle">key role, but not</text>
+<text x="533.0" y="188" font-size="8.5" fill="#1e293b" text-anchor="middle">solely responsible</text>
+<line x1="265" y1="184" x2="265" y2="212" stroke="#475569" stroke-width="1.6"/>
+<polygon points="265,212 268.0,205.7 262.0,205.7" fill="#475569"/>
+<line x1="533" y1="196" x2="392" y2="222" stroke="#475569" stroke-width="1.6"/>
+<polygon points="392,222 398.8,223.9 397.6,217.9" fill="#475569"/>
+<rect x="140" y="212" width="250" height="38" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="265.0" y="228" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Necrotizing ulceration</text>
+<text x="265.0" y="242" font-size="8.5" fill="#1e293b" text-anchor="middle">papilla and gingival margin</text>
+<line x1="265" y1="250" x2="210" y2="262" stroke="#475569" stroke-width="1.6"/>
+<polygon points="210,262 216.8,263.6 215.5,257.7" fill="#475569"/>
+<line x1="300" y1="250" x2="420" y2="262" stroke="#475569" stroke-width="1.6"/>
+<polygon points="420,262 414.0,258.3 413.4,264.4" fill="#475569"/>
+<rect x="100" y="262" width="200" height="24" fill="#ffffff" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="200.0" y="278" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">NUP: attachment, bone loss</text>
+<rect x="330" y="262" width="250" height="24" fill="#ffffff" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="455.0" y="278" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Malnourished child: noma</text>
+<text x="320" y="298" font-size="9" fill="#64748b" text-anchor="middle">The etiology is not determined; bacteria need a predisposed host (CCP p542)</text>
+</svg>""",
+    "perio_ch32_refractory_periodontitis": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Recurrent versus Refractory Periodontitis (ECP p293-p294)</text>
+<rect x="14" y="36" width="300" height="170" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="52" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Recurrent</text>
+<rect x="326" y="36" width="300" height="170" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Refractory</text>
+<path d="M40,70 L40,180 L300,180 M352,70 L352,180 L612,180" fill="none" stroke="#334155" stroke-width="1.4"/>
+<polyline points="42,90 90,126 120,104 215,104 296,160" fill="none" stroke="#15803d" stroke-width="3"/>
+<polyline points="354,90 410,112 420,110 480,132 490,130 550,152 560,150 608,170" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<text x="92" y="142" font-size="8" fill="#1e293b" text-anchor="middle">therapy</text>
+<text x="168" y="97" font-size="8" fill="#15803d" text-anchor="middle">remission</text>
+<text x="228" y="150" font-size="8" fill="#b45309" text-anchor="middle">maintenance fails</text>
+<text x="415" y="100" font-size="8" fill="#1e293b" text-anchor="middle">therapy</text>
+<text x="485" y="120" font-size="8" fill="#1e293b" text-anchor="middle">therapy</text>
+<text x="560" y="140" font-size="8" fill="#1e293b" text-anchor="middle">therapy</text>
+<text x="170" y="196" font-size="8" fill="#1e293b" text-anchor="middle">time (vertical axis: attachment level)</text>
+<text x="482" y="196" font-size="8" fill="#1e293b" text-anchor="middle">time (vertical axis: attachment level)</text>
+<rect x="14" y="214" width="300" height="60" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="230" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Reinfection; immunocompetent</text>
+<text x="164.0" y="244" font-size="8.5" fill="#1e293b" text-anchor="middle">fault in maintenance phase</text>
+<text x="164.0" y="256" font-size="8.5" fill="#1e293b" text-anchor="middle">antibiotics not usually needed</text>
+<rect x="326" y="214" width="300" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="230" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Invasive microbes or poor immunity</text>
+<text x="476.0" y="244" font-size="8.5" fill="#1e293b" text-anchor="middle">fault in active treatment or other factors</text>
+<text x="476.0" y="256" font-size="8.5" fill="#1e293b" text-anchor="middle">antibiotics usually needed</text>
+<text x="320" y="288" font-size="9" fill="#64748b" text-anchor="middle">AAP 1999: refractory is no longer a single entity; it can qualify any form (ECP p294)</text>
+</svg>""",
+    "perio_ch32_systemic_disease_periodontitis": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontitis as a Manifestation of Systemic Disease (ECP p294-p296)</text>
+<rect x="14" y="40" width="196" height="70" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="112.0" y="56" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Papillon-Lefevre</text>
+<text x="112.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">palms and soles hyperkeratosis,</text>
+<text x="112.0" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">dural calcification; primary</text>
+<text x="112.0" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">teeth lost by 5 or 6 years</text>
+<rect x="222" y="40" width="196" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Chediak-Higashi</text>
+<text x="320.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">neutrophils and monocytes;</text>
+<text x="320.0" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">photophobia, oral ulceration,</text>
+<text x="320.0" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">rapid destruction</text>
+<rect x="430" y="40" width="196" height="70" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="528.0" y="56" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Down syndrome</text>
+<text x="528.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">PMN chemotaxis, T cells,</text>
+<text x="528.0" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">circulation; lower anterior</text>
+<text x="528.0" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">region worst</text>
+<line x1="112" y1="110" x2="230" y2="138" stroke="#475569" stroke-width="1.6"/>
+<polygon points="230,138 224.6,133.6 223.2,139.5" fill="#475569"/>
+<line x1="320" y1="110" x2="320" y2="136" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,136 323.0,129.7 317.0,129.7" fill="#475569"/>
+<line x1="528" y1="110" x2="410" y2="138" stroke="#475569" stroke-width="1.6"/>
+<polygon points="410,138 416.8,139.5 415.4,133.6" fill="#475569"/>
+<rect x="170" y="138" width="300" height="42" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="154" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Defective neutrophil number or function</text>
+<text x="320.0" y="168" font-size="8.5" fill="#1e293b" text-anchor="middle">severe periodontitis</text>
+<line x1="112" y1="206" x2="230" y2="182" stroke="#475569" stroke-width="1.6"/>
+<polygon points="230,182 223.2,180.3 224.4,186.2" fill="#475569"/>
+<line x1="320" y1="206" x2="320" y2="182" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,182 317.0,188.3 323.0,188.3" fill="#475569"/>
+<line x1="528" y1="206" x2="410" y2="182" stroke="#475569" stroke-width="1.6"/>
+<polygon points="410,182 415.6,186.2 416.8,180.3" fill="#475569"/>
+<rect x="14" y="206" width="196" height="70" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="112.0" y="222" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Hypophosphatasia</text>
+<text x="112.0" y="236" font-size="8.5" fill="#1e293b" text-anchor="middle">low alkaline phosphatase,</text>
+<text x="112.0" y="248" font-size="8.5" fill="#1e293b" text-anchor="middle">reduced cementum; incisors lost</text>
+<text x="112.0" y="260" font-size="8.5" fill="#1e293b" text-anchor="middle">without inflammation</text>
+<rect x="222" y="206" width="196" height="70" fill="#ffffff" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="222" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Neutropenia</text>
+<text x="320.0" y="236" font-size="8.5" fill="#1e293b" text-anchor="middle">under 1,500/mL as printed;</text>
+<text x="320.0" y="248" font-size="8.5" fill="#1e293b" text-anchor="middle">inherent or acquired;</text>
+<text x="320.0" y="260" font-size="8.5" fill="#1e293b" text-anchor="middle">generalized lesions</text>
+<rect x="430" y="206" width="196" height="70" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="528.0" y="222" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">LAD</text>
+<text x="528.0" y="236" font-size="8.5" fill="#1e293b" text-anchor="middle">starts at primary eruption;</text>
+<text x="528.0" y="248" font-size="8.5" fill="#1e293b" text-anchor="middle">acute proliferative gingiva,</text>
+<text x="528.0" y="260" font-size="8.5" fill="#1e293b" text-anchor="middle">respiratory infections</text>
+<text x="320" y="288" font-size="9" fill="#64748b" text-anchor="middle">ECP groups all six under defective neutrophils (ECP p294)</text>
 </svg>"""
 }
 
@@ -3734,6 +3900,162 @@ FLASHCARDS = {
         {
             "q": "ECP therapy?",
             "a": "SRP, antimicrobials, plaque control; flap, pocket elimination, regeneration [ECP p282]."
+        }
+    ],
+    "perio_ch32_nup_features_treatment": [
+        {
+            "q": "NUP versus NUG?",
+            "a": "NUP has attachment and bone loss [CCP p541]."
+        },
+        {
+            "q": "Typical bone lesion?",
+            "a": "Deep interdental osseous craters [CCP p541; ECP p292]."
+        },
+        {
+            "q": "Why no deep pocket?",
+            "a": "Marginal tissue is destroyed, giving recession [CCP p541; ECP p292]."
+        },
+        {
+            "q": "1986 term?",
+            "a": "Necrotizing ulcerative gingivoperiodontitis [CCP p541]."
+        },
+        {
+            "q": "Four zones?",
+            "a": "Bacterial, neutrophil-rich, necrotic, spirochetal infiltration [CCP p540-p541]."
+        },
+        {
+            "q": "Types in ECP?",
+            "a": "Non-AIDS type and AIDS-associated [ECP p292]."
+        },
+        {
+            "q": "Speed in HIV?",
+            "a": "Over 90% attachment and 10 mm bone in 3 to 6 months [CCP p542]."
+        },
+        {
+            "q": "CD4+ link?",
+            "a": "20.8 times more likely to be below 200 cells/mm3 [CCP p542]."
+        },
+        {
+            "q": "Necrotizing ulcerative stomatitis?",
+            "a": "Extension to vestibule and palate [CCP p542]."
+        },
+        {
+            "q": "Treatment?",
+            "a": "Debridement, hygiene, irrigation, antimicrobials, systemic antibiotics, analgesics; check HIV status [CCP p543; ECP p293]."
+        }
+    ],
+    "perio_ch32_nup_etiology": [
+        {
+            "q": "Etiology of NUP?",
+            "a": "Undetermined; fusiform-spirochete flora with host factors [CCP p542]."
+        },
+        {
+            "q": "Murray et al.?",
+            "a": "Flora like chronic periodontitis, few spirochetes [CCP p543]."
+        },
+        {
+            "q": "Cobb et al.?",
+            "a": "Flora like NUG; spirochetes in 87.5% [CCP p543]."
+        },
+        {
+            "q": "HIV immune defect?",
+            "a": "Impaired T-cell function and altered ratios [CCP p543]."
+        },
+        {
+            "q": "Two brothers?",
+            "a": "Depressed PMN phagocytosis and killing [CCP p543]."
+        },
+        {
+            "q": "Stress mechanism?",
+            "a": "Cortisol suppresses immunity [CCP p544]."
+        },
+        {
+            "q": "Raised urinary steroid?",
+            "a": "17-hydroxycorticosteroid [CCP p544]."
+        },
+        {
+            "q": "Noma?",
+            "a": "Gangrenous stomatitis in malnourished children [CCP p544]."
+        },
+        {
+            "q": "Trench mouth?",
+            "a": "Soldiers under stress in the trenches [CCP p543]."
+        }
+    ],
+    "perio_ch32_refractory_periodontitis": [
+        {
+            "q": "Refractory periodontitis?",
+            "a": "No response to any treatment, whatever the thoroughness or frequency [ECP p293]."
+        },
+        {
+            "q": "Recurrent periodontitis?",
+            "a": "Returns after remission from inadequate plaque control [ECP p293]."
+        },
+        {
+            "q": "Phase at fault?",
+            "a": "Recurrent: maintenance; refractory: active treatment [ECP p293]."
+        },
+        {
+            "q": "1999 classification?",
+            "a": "Removed as a single entity [ECP p294]."
+        },
+        {
+            "q": "Haffajee complex 1?",
+            "a": "B. forsythus, F. nucleatum, C. rectus [ECP p294]."
+        },
+        {
+            "q": "Clinical clue?",
+            "a": "Persistent bleeding on probing at sites losing attachment [ECP p294]."
+        },
+        {
+            "q": "Clindamycin?",
+            "a": "150 mg qid for 1 week [ECP p294]."
+        },
+        {
+            "q": "Irrigants?",
+            "a": "10% povidone-iodine, chlorhexidine [ECP p294]."
+        },
+        {
+            "q": "Host modulation?",
+            "a": "Low-dose doxycycline or NSAIDs [ECP p294]."
+        }
+    ],
+    "perio_ch32_systemic_disease_periodontitis": [
+        {
+            "q": "Common defect?",
+            "a": "Neutrophil number or function [ECP p294]."
+        },
+        {
+            "q": "Papillon-Lefevre triad?",
+            "a": "Dural calcification, palmar-plantar hyperkeratosis, prepubertal bone destruction [ECP p295]."
+        },
+        {
+            "q": "Its inheritance?",
+            "a": "Autosomal recessive [ECP p295]."
+        },
+        {
+            "q": "Chediak-Higashi cells?",
+            "a": "Neutrophils and monocytes [ECP p295]."
+        },
+        {
+            "q": "Down syndrome region?",
+            "a": "Lower anterior [ECP p295]."
+        },
+        {
+            "q": "Hypophosphatasia laboratory sign?",
+            "a": "Low serum alkaline phosphatase [ECP p295]."
+        },
+        {
+            "q": "Hypophosphatasia gingiva?",
+            "a": "No clinical inflammation [ECP p295]."
+        },
+        {
+            "q": "Neutropenia as printed?",
+            "a": "Less than 1,500/mL [ECP p296]."
+        },
+        {
+            "q": "LAD onset?",
+            "a": "At eruption of the primary teeth [ECP p296]."
         }
     ]
 }

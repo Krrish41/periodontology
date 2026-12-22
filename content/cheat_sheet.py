@@ -435,6 +435,30 @@ CHAPTERS = [
 | Treatment | Principle only `[p538]` | Nonsurgical and surgical lists `[p282]` | ECP only |
 | MCQ 2 key | Not applicable | Printed key (d) loss of lamina dura, option (b) is loss of crestal bone `[p282-p283]` | Recorded |
 | ECP Flowcharts 25.1, 25.2 | -- | Figure text did not extract `[p282]` | Unsure |"""
+            },
+            {
+                "title": "16. Periodontal Disease, Ch 32 Necrotizing and Refractory Periodontitis: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Terms by year | **1986** necrotizing ulcerative gingivoperiodontitis; **1989** NUP; **1999** necrotizing ulcerative periodontal diseases | `[CCP p541]` |
+| NUG flora described | **Plaut 1894, Vincent 1896** | `[CCP p541]` |
+| Attachment level, NUG vs control | **2.2 +/- 0.9** vs **0.8 +/- 0.7 mm** | `[CCP p541]` |
+| HIV NUP rate | Over **90%** attachment, **10 mm** bone in **3 to 6 months** | `[CCP p542]` |
+| HIV NUP prevalence | **1%** (2 of 200); **6.3%** (700 patients) | `[CCP p542]` |
+| CD4+ below 200 | **20.8 times** more likely with NUP | `[CCP p542]` |
+| Undiagnosed HIV | **39 of 56 (69.6%)** with NUG or NUP | `[CCP p542]` |
+| Cobb specimens | Mixed flora **81.3%**, spirochetes **87.5%**, yeasts **65.6%**, herpeslike viruses **56.5%** | `[CCP p543]` |
+| Refractory drugs | Tetracycline **250 mg qid**; Augmentin **250 + 125 mg tds 2 weeks**; clindamycin **150 mg qid 1 week** | `[ECP p294]` |
+| Papillon-Lefevre | Before **4 years**; primary teeth lost by **5 or 6** | `[ECP p295]` |
+| Neutropenia | Less than **1,500/mL** (as printed) | `[ECP p296]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| NUG to NUP | May be extension; no evidence to date `[p540]` | Extension of NUG stated as fact `[p292]` | Conflict kept |
+| Types of NUP | Not subdivided `[p541]` | Non-AIDS and AIDS-associated `[p292]` | ECP only |
+| Flora in HIV NUP | Murray versus Cobb `[p543]` | Not discussed | Conflict inside CCP |
+| Refractory periodontitis | Not in this chapter | Full section `[p293-p294]` | ECP only |
+| Printed unit, organism | -- | Neutrophils "/mL" `[p296]`; "Staphylococcus intermedius" `[p294]` | Recorded as printed |"""
             }
         ],
         "comparisons": [],

@@ -855,18 +855,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 32,
-    "readingTime": "32 min read",
+    "id": "necrotizing-ulcerative-periodontitis-nup-relation-to-nug-classification-clinical-microscopic-features-hiv-aids-patients-treatment",
+    "title": "Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment",
+    "category": "Periodontal Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 46,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/necrotizing-ulcerative-periodontitis-nup-relation-to-nug-classification-clinical-microscopic-features-hiv-aids-patients-treatment",
+    "order": 46,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "necrotizing-ulcerative-periodontitis-nup-relation-to-nug-classification-clinical-microscopic-features-hiv-aids-patients-treatment"
+    ]
+  },
+  {
+    "id": "etiology-of-necrotizing-ulcerative-periodontitis-microbial-flora-immunocompromised-status-psychologic-stress-malnutrition",
+    "title": "Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 47,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/etiology-of-necrotizing-ulcerative-periodontitis-microbial-flora-immunocompromised-status-psychologic-stress-malnutrition",
+    "order": 47,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "etiology-of-necrotizing-ulcerative-periodontitis-microbial-flora-immunocompromised-status-psychologic-stress-malnutrition"
+    ]
+  },
+  {
+    "id": "refractory-periodontitis-definition-recurrent-vs-refractory-etiology-microbial-complexes-clinical-features-treatment",
+    "title": "Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 48,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/refractory-periodontitis-definition-recurrent-vs-refractory-etiology-microbial-complexes-clinical-features-treatment",
+    "order": 48,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "refractory-periodontitis-definition-recurrent-vs-refractory-etiology-microbial-complexes-clinical-features-treatment"
+    ]
+  },
+  {
+    "id": "periodontitis-as-a-manifestation-of-systemic-disease-papillon-lefevre-chediak-higashi-down-syndromes-hypophosphatasia-neutropenia-lad",
+    "title": "Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 49,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontitis-as-a-manifestation-of-systemic-disease-papillon-lefevre-chediak-higashi-down-syndromes-hypophosphatasia-neutropenia-lad",
+    "order": 49,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "periodontitis-as-a-manifestation-of-systemic-disease-papillon-lefevre-chediak-higashi-down-syndromes-hypophosphatasia-neutropenia-lad"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 34,
+    "readingTime": "34 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 50,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 46,
+    "order": 50,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
