@@ -5364,6 +5364,189 @@ _SCHEMATICS = {
 <text x="530.0" y="245.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Inadequate plaque</text>
 <text x="530.0" y="256.5" font-size="8.5" fill="#1e293b" text-anchor="middle">control by the patient</text>
 <text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Familial, hereditary and idiopathic types recur even when all irritants are removed</text>
+</svg>""",
+    "surg_ch64_flap_classification": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Full-Thickness and Partial-Thickness Flaps (after CCP p966-p967; ECP p402)</text>
+<text x="150" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Full thickness (mucoperiosteal)</text>
+<path d="M60,66 L108,66 Q120,90 114,112 L60,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M60,112 L114,112 L104,290 L60,290 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M112,182 Q128,166 144,186 L154,290 L106,290 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M156,290 Q164,200 214,130 Q226,122 232,136 Q196,210 188,290 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M156,290 Q164,200 214,130" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="233" y1="209" x2="178" y2="205" stroke="#64748b" stroke-width="0.9"/>
+<text x="236" y="212" font-size="9" fill="#1d4ed8" text-anchor="start">Periosteum lifted</text>
+<line x1="233" y1="237" x2="140" y2="236" stroke="#64748b" stroke-width="0.9"/>
+<text x="236" y="240" font-size="9" fill="#1e293b" text-anchor="start">Bare bone</text>
+<text x="150" y="312" font-size="9" fill="#1e293b" text-anchor="middle">Blunt dissection with a periosteal elevator</text>
+<text x="150" y="325" font-size="9" fill="#1e293b" text-anchor="middle">For resective osseous surgery</text>
+<text x="475" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Partial thickness (mucosal)</text>
+<path d="M380,66 L428,66 Q440,90 434,112 L380,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M380,112 L434,112 L424,290 L380,290 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M432,182 Q448,166 464,186 L474,290 L426,290 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M432,176 Q454,156 474,182 L486,290 L474,290 L464,186 Q448,166 432,182 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M433,182 Q449,166 465,186 L475,290" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+<path d="M496,290 Q504,200 548,130 Q558,122 563,134 Q524,210 514,290 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="549" y1="209" x2="522" y2="216" stroke="#64748b" stroke-width="0.9"/>
+<text x="552" y="212" font-size="9" fill="#1e293b" text-anchor="start">Thin flap</text>
+<line x1="549" y1="259" x2="475" y2="262" stroke="#64748b" stroke-width="0.9"/>
+<text x="552" y="262" font-size="9" fill="#1d4ed8" text-anchor="start">Periosteum</text>
+<text x="552" y="274" font-size="9" fill="#1d4ed8" text-anchor="start">stays on bone</text>
+<text x="475" y="312" font-size="9" fill="#1e293b" text-anchor="middle">Sharp dissection with a #11 or #15 blade</text>
+<text x="475" y="325" font-size="9" fill="#1e293b" text-anchor="middle">For apical placement, dehiscence, fenestration</text>
+<text x="320" y="350" font-size="9.5" fill="#0f766e" text-anchor="middle" font-weight="bold">Other bases: placement (nondisplaced or displaced) and papilla (split or preserved)</text>
+<text x="320.0" y="370" font-size="9" fill="#64748b" text-anchor="middle">Blue line: periosteum. Yellow: root. Gray: bone. Pink: soft tissue</text>
+</svg>""",
+    "surg_ch64_flap_incisions": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Flap Incisions (after CCP p968-p970; ECP p404)</text>
+<text x="160" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Three horizontal incisions</text>
+<path d="M60,66 L112,66 Q126,92 118,114 L60,114 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M60,114 L118,114 L106,316 L60,316 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M128,96 Q142,74 164,106 Q196,170 202,316 L106,316 L112,214 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M112,246 Q132,232 152,252 L166,316 L107,316 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M148,86 Q150,160 122,238" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="126" y1="230" x2="121" y2="241" stroke="#1d4ed8" stroke-width="2.2"/>
+<polygon points="121.0,241.0 126.3,236.4 121.0,234.0" fill="#1d4ed8"/>
+<line x1="114" y1="208" x2="111" y2="238" stroke="#b91c1c" stroke-width="2.8"/>
+<line x1="108" y1="240" x2="126" y2="240" stroke="#15803d" stroke-width="2.8"/>
+<line x1="211" y1="97" x2="150" y2="106" stroke="#64748b" stroke-width="0.9"/>
+<text x="214" y="100" font-size="9" fill="#1d4ed8" text-anchor="start">1. Internal bevel: margin area</text>
+<text x="214" y="112" font-size="9" fill="#1d4ed8" text-anchor="start">to the bone crest</text>
+<line x1="211" y1="193" x2="115" y2="220" stroke="#64748b" stroke-width="0.9"/>
+<text x="214" y="196" font-size="9" fill="#b91c1c" text-anchor="start">2. Crevicular: pocket base</text>
+<text x="214" y="208" font-size="9" fill="#b91c1c" text-anchor="start">to the bone crest</text>
+<line x1="211" y1="251" x2="128" y2="240" stroke="#64748b" stroke-width="0.9"/>
+<text x="214" y="254" font-size="9" fill="#15803d" text-anchor="start">3. Interdental: Orban knife</text>
+<text x="214" y="266" font-size="9" fill="#15803d" text-anchor="start">frees the collar</text>
+<text x="500" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Vertical incisions</text>
+<path d="M400,140 Q408,100 416,140 Q438,166 460,140 Q468,100 476,140 Q498,166 520,140 Q528,100 536,140 Q558,166 580,140 Q588,100 596,140 L596,250 L400,250 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M413,128 Q438,70 463,128 Q438,158 413,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M473,128 Q498,70 523,128 Q498,158 473,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M533,128 Q558,70 583,128 Q558,158 533,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<line x1="400" y1="212" x2="596" y2="212" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="513" y="226" font-size="8.5" fill="#475569" text-anchor="middle">Mucogingival line</text>
+<line x1="468" y1="118" x2="468" y2="240" stroke="#b91c1c" stroke-width="2.6"/>
+<line x1="558" y1="156" x2="558" y2="240" stroke="#b91c1c" stroke-width="2.6"/>
+<line x1="418" y1="142" x2="410" y2="240" stroke="#15803d" stroke-width="2.8"/>
+<text x="498" y="268" font-size="9" fill="#15803d" text-anchor="middle">Green: correct, at the line angle and past the line</text>
+<text x="498" y="282" font-size="9" fill="#b91c1c" text-anchor="middle">Red: wrong, through a papilla or over a root</text>
+<text x="498" y="304" font-size="9.5" fill="#0f766e" text-anchor="middle" font-weight="bold">No vertical incision: envelope flap</text>
+<text x="320" y="344" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Incisions 1 and 2 enclose a V-shaped wedge: pocket wall, junctional epithelium, connective tissue fibers</text>
+<text x="320.0" y="370" font-size="9" fill="#64748b" text-anchor="middle">Yellow: root. Gray: bone. Pink: gingiva</text>
+</svg>""",
+    "surg_ch64_suturing": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Sutures (after CCP p971-p975; ECP p380-p385)</text>
+<text x="95" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Direct loop</text>
+<path d="M72,190 Q95,136 118,190 L124,214 L66,214 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M78,96 Q86,92 88,104 Q70,160 62,214 L42,214 Q50,150 78,96 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M112,96 Q104,92 102,104 Q120,160 128,214 L148,214 Q140,150 112,96 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M44,150 Q95,118 146,150 Q150,84 95,78 Q42,84 44,150" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+<circle cx="44" cy="150" r="4" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="95" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">Through both flaps, back over</text>
+<text x="95" y="243" font-size="8.5" fill="#1e293b" text-anchor="middle">the top. For grafts</text>
+<text x="290" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Figure-eight</text>
+<path d="M267,190 Q290,136 313,190 L319,214 L261,214 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M273,96 Q281,92 283,104 Q265,160 257,214 L237,214 Q245,150 273,96 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M307,96 Q299,92 297,104 Q315,160 323,214 L343,214 Q335,150 307,96 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M239,150 Q290,110 316,82 Q344,92 341,150 Q290,112 264,82 Q238,92 239,150" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+<circle cx="239" cy="150" r="4" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="290" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">Thread crosses between flaps.</text>
+<text x="290" y="243" font-size="8.5" fill="#1e293b" text-anchor="middle">For flaps not in contact</text>
+<text x="510" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Periosteal</text>
+<path d="M440,100 Q452,84 464,104 L474,214 L436,214 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M440,96 Q452,78 468,102 L480,214 L474,214 L464,104 Q452,84 440,100 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M486,132 Q500,126 504,140 L512,214 L484,214 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M516,190 L478,190 Q470,176 478,166 L514,166" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+<path d="M510,144 L474,144 Q468,136 474,130 L496,126" fill="none" stroke="#b91c1c" stroke-width="2.2"/>
+<line x1="531" y1="145" x2="512" y2="144" stroke="#64748b" stroke-width="0.9"/>
+<text x="534" y="148" font-size="9" fill="#b91c1c" text-anchor="start">Closing: flap edge</text>
+<line x1="531" y1="179" x2="518" y2="178" stroke="#64748b" stroke-width="0.9"/>
+<text x="534" y="182" font-size="9" fill="#1d4ed8" text-anchor="start">Holding: base, first</text>
+<text x="510" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">Fixes a split flap to the</text>
+<text x="510" y="243" font-size="8.5" fill="#1e293b" text-anchor="middle">retained periosteum</text>
+<rect x="20" y="262" width="145" height="96" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="92.5" y="277" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Sling</text>
+<text x="92.5" y="289.0" font-size="8.5" fill="#1e293b" text-anchor="middle">One flap, two</text>
+<text x="92.5" y="300.5" font-size="8.5" fill="#1e293b" text-anchor="middle">interdental spaces;</text>
+<text x="92.5" y="312.0" font-size="8.5" fill="#1e293b" text-anchor="middle">thread goes round</text>
+<text x="92.5" y="323.5" font-size="8.5" fill="#1e293b" text-anchor="middle">the tooth</text>
+<rect x="172" y="262" width="145" height="96" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="244.5" y="277" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Horizontal mattress</text>
+<text x="244.5" y="289.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Diastema or wide</text>
+<text x="244.5" y="300.5" font-size="8.5" fill="#1e293b" text-anchor="middle">space. In 7-8 mm</text>
+<text x="244.5" y="312.0" font-size="8.5" fill="#1e293b" text-anchor="middle">apical, out 4-5 mm</text>
+<text x="244.5" y="323.5" font-size="8.5" fill="#1e293b" text-anchor="middle">across</text>
+<rect x="324" y="262" width="145" height="96" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="396.5" y="277" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Continuous sling</text>
+<text x="396.5" y="289.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Many teeth, both</text>
+<text x="396.5" y="300.5" font-size="8.5" fill="#1e293b" text-anchor="middle">flaps. Anchor on</text>
+<text x="396.5" y="312.0" font-size="8.5" fill="#1e293b" text-anchor="middle">first and last</text>
+<text x="396.5" y="323.5" font-size="8.5" fill="#1e293b" text-anchor="middle">tooth</text>
+<rect x="476" y="262" width="145" height="96" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="548.5" y="277" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Anchor</text>
+<text x="548.5" y="289.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Distal wedge or</text>
+<text x="548.5" y="300.5" font-size="8.5" fill="#1e293b" text-anchor="middle">lone tooth: line</text>
+<text x="548.5" y="312.0" font-size="8.5" fill="#1e293b" text-anchor="middle">angle, round tooth,</text>
+<text x="548.5" y="323.5" font-size="8.5" fill="#1e293b" text-anchor="middle">opposite flap</text>
+<text x="320.0" y="390" font-size="9" fill="#64748b" text-anchor="middle">Dots: knots. Gray: bone. Pink: flaps and retained tissue. Schematic, not to scale</text>
+</svg>""",
+    "surg_ch64_flap_healing": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing After Flap Surgery (after CCP p975-p976; ECP p414-p416)</text>
+<text x="320" y="46" font-size="10.5" fill="#be185d" text-anchor="middle" font-weight="bold">Soft tissue</text>
+<rect x="14" y="56" width="118" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="73.0" y="71" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">0-24 hours</text>
+<text x="73.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood clot joins</text>
+<text x="73.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">flap to tooth</text>
+<text x="73.0" y="106.0" font-size="8.5" fill="#1e293b" text-anchor="middle">and bone</text>
+<rect x="138" y="56" width="118" height="78" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="197.0" y="71" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">1-3 days</text>
+<text x="197.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Space thins</text>
+<text x="197.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Epithelium</text>
+<text x="197.0" y="106.0" font-size="8.5" fill="#1e293b" text-anchor="middle">migrates</text>
+<rect x="262" y="56" width="118" height="78" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="321.0" y="71" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">1 week</text>
+<text x="321.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Hemidesmosomes,</text>
+<text x="321.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">basal lamina,</text>
+<text x="321.0" y="106.0" font-size="8.5" fill="#1e293b" text-anchor="middle">granulation tissue</text>
+<rect x="386" y="56" width="118" height="78" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="445.0" y="71" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2 weeks</text>
+<text x="445.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Collagen parallel</text>
+<text x="445.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">to the tooth;</text>
+<text x="445.0" y="106.0" font-size="8.5" fill="#1e293b" text-anchor="middle">union weak</text>
+<rect x="510" y="56" width="118" height="78" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="569.0" y="71" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">1 month</text>
+<text x="569.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Crevice fully</text>
+<text x="569.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">epithelialized;</text>
+<text x="569.0" y="106.0" font-size="8.5" fill="#1e293b" text-anchor="middle">fibers functional</text>
+<line x1="30" y1="156" x2="598" y2="156" stroke="#475569" stroke-width="2.4"/>
+<line x1="590" y1="156" x2="612" y2="156" stroke="#475569" stroke-width="2.4"/>
+<polygon points="612.0,156.0 605.6,153.1 605.6,158.9" fill="#475569"/>
+<circle cx="73" cy="156" r="5" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1.2"/>
+<circle cx="197" cy="156" r="5" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1.2"/>
+<circle cx="321" cy="156" r="5" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1.2"/>
+<circle cx="445" cy="156" r="5" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1.2"/>
+<circle cx="569" cy="156" r="5" fill="#0b3a5b" stroke="#0b3a5b" stroke-width="1.2"/>
+<text x="320" y="186" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="bold">Bone, full-thickness flap</text>
+<rect x="40" y="198" width="170" height="66" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="125.0" y="213" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">1-3 days</text>
+<text x="125.0" y="225.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Superficial bone</text>
+<text x="125.0" y="236.5" font-size="8.5" fill="#1e293b" text-anchor="middle">necrosis</text>
+<rect x="235" y="198" width="170" height="66" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="213" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">4-6 days</text>
+<text x="320.0" y="225.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoclastic resorption</text>
+<text x="320.0" y="236.5" font-size="8.5" fill="#1e293b" text-anchor="middle">peaks; about 1 mm lost</text>
+<rect x="430" y="198" width="170" height="66" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="515.0" y="213" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">3-4 weeks</text>
+<text x="515.0" y="225.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone repair peaks</text>
+<line x1="210" y1="231" x2="233" y2="231" stroke="#475569" stroke-width="1.6"/>
+<polygon points="233.0,231.0 226.6,228.1 226.6,233.9" fill="#475569"/>
+<line x1="405" y1="231" x2="428" y2="231" stroke="#475569" stroke-width="1.6"/>
+<polygon points="428.0,231.0 421.6,228.1 421.6,233.9" fill="#475569"/>
+<text x="320" y="290" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Interdental cancellous bone is fully restored; thin radicular bone loses marginal height</text>
+<text x="320.0" y="330" font-size="9" fill="#64748b" text-anchor="middle">Boxes are in time order; spacing is not to scale</text>
 </svg>"""
 }
 
@@ -11458,6 +11641,238 @@ FLASHCARDS = {
         {
             "q": "What happens to it after pregnancy?",
             "a": "It shrinks but usually does not disappear [CCP p964]."
+        }
+    ],
+    "surg_ch64_flap_classification": [
+        {
+            "q": "Define a periodontal flap.",
+            "a": "A section of gingiva and/or mucosa surgically separated from the underlying tissues to provide visibility of and access to the bone and root surface [CCP p966; ECP p402]."
+        },
+        {
+            "q": "Name the three bases of flap classification.",
+            "a": "Bone exposure, placement after surgery and management of the papilla [CCP p966; ECP p402-p403]."
+        },
+        {
+            "q": "What does a full-thickness flap contain?",
+            "a": "All the soft tissue, including the periosteum [CCP p966; ECP p402]."
+        },
+        {
+            "q": "What does a partial-thickness flap contain?",
+            "a": "Epithelium and a layer of connective tissue only [CCP p966; ECP p402]."
+        },
+        {
+            "q": "When is a full-thickness flap indicated?",
+            "a": "When resective osseous surgery is planned [CCP p966; ECP p403]."
+        },
+        {
+            "q": "When is a partial-thickness flap necessary?",
+            "a": "With thin crestal bone, dehiscence or fenestration [CCP p966; ECP p403]."
+        },
+        {
+            "q": "What happens to marginal bone stripped of periosteum?",
+            "a": "Some marginal bone is lost [CCP p966]."
+        },
+        {
+            "q": "Why can palatal flaps not be displaced?",
+            "a": "There is no unattached gingiva in the palate [CCP p966; ECP p403]."
+        },
+        {
+            "q": "In which directions can a flap be displaced?",
+            "a": "Apically, coronally or laterally [CCP p966; ECP p403]."
+        },
+        {
+            "q": "What is the double benefit of the apically displaced flap?",
+            "a": "It eliminates the pocket and widens the attached gingiva [CCP p967]."
+        },
+        {
+            "q": "What is a conventional flap?",
+            "a": "One that splits the papilla into facial and lingual or palatal halves [CCP p967; ECP p403]."
+        },
+        {
+            "q": "When is a conventional flap used?",
+            "a": "When interdental spaces are too narrow, or the flap is to be displaced [CCP p967; ECP p403]."
+        },
+        {
+            "q": "When is a papilla preservation flap indicated?",
+            "a": "When esthetics matter or regeneration is attempted [ECP p403]."
+        },
+        {
+            "q": "Give the four objectives of flap surgery.",
+            "a": "Access, pocket reduction, reshaping of tissues and regeneration [ECP p402]."
+        }
+    ],
+    "surg_ch64_flap_incisions": [
+        {
+            "q": "Name the three horizontal incisions in order.",
+            "a": "Internal bevel, crevicular and interdental [CCP p968-p969; ECP p403]."
+        },
+        {
+            "q": "Give two other names for the internal bevel incision.",
+            "a": "First incision and reverse bevel incision [CCP p969; ECP p404]."
+        },
+        {
+            "q": "Why is it called reverse bevel?",
+            "a": "Its bevel is opposite to the gingivectomy incision [CCP p969]."
+        },
+        {
+            "q": "List the three objectives of the internal bevel incision.",
+            "a": "Removes the pocket lining, conserves the outer gingiva and gives a sharp, thin margin [CCP p968; ECP p404]."
+        },
+        {
+            "q": "How far from the margin does it start in the ECP text?",
+            "a": "1 to 2 mm [ECP p404]."
+        },
+        {
+            "q": "Where does the crevicular incision run?",
+            "a": "From the base of the pocket to the crest of the bone [CCP p969; ECP p404]."
+        },
+        {
+            "q": "What shape of tissue do the first two incisions form?",
+            "a": "A V-shaped wedge [CCP p969; ECP p404]."
+        },
+        {
+            "q": "What does the wedge contain?",
+            "a": "Inflamed pocket wall, junctional epithelium and connective tissue fibers [CCP p969; ECP p404]."
+        },
+        {
+            "q": "Which blade makes the crevicular incision?",
+            "a": "#12D in CCP, No. 12B in ECP [CCP p969; ECP p404]."
+        },
+        {
+            "q": "Which knife makes the interdental incision?",
+            "a": "The Orban knife [CCP p969; ECP p404]."
+        },
+        {
+            "q": "What is an envelope flap?",
+            "a": "A flap raised with no vertical incisions [CCP p970; ECP p404]."
+        },
+        {
+            "q": "Where are vertical incisions placed?",
+            "a": "At the line angles of the tooth [CCP p970; ECP p404]."
+        },
+        {
+            "q": "Where are vertical incisions avoided?",
+            "a": "Lingual and palatal areas, the center of the papilla and the radicular surface [CCP p970; ECP p404]."
+        },
+        {
+            "q": "Why avoid short flaps with long apical incisions?",
+            "a": "They endanger the blood supply [CCP p970; ECP p404]."
+        }
+    ],
+    "surg_ch64_suturing": [
+        {
+            "q": "What is the purpose of suturing?",
+            "a": "To maintain the flap in the desired position until sutures are no longer needed [CCP p971]."
+        },
+        {
+            "q": "Name four principles of suturing.",
+            "a": "Smallest needle and suture, adequate bite, keratinized tissue, minimum number of sutures [ECP p378]."
+        },
+        {
+            "q": "What sign shows a suture is too tight?",
+            "a": "Blanching of the tissue [ECP p379]."
+        },
+        {
+            "q": "What is the wicking effect?",
+            "a": "Braided sutures let oral bacteria be drawn into the deeper wound [CCP p971]."
+        },
+        {
+            "q": "How long does plain gut last?",
+            "a": "30 days [CCP p971]."
+        },
+        {
+            "q": "How long does chromic gut last?",
+            "a": "45 to 60 days [CCP p971]."
+        },
+        {
+            "q": "What do chromic salts do to gut?",
+            "a": "Make it resist enzymatic resorption [CCP p971]."
+        },
+        {
+            "q": "How far from the incision does the needle enter?",
+            "a": "No less than 2 to 3 mm [CCP p971]."
+        },
+        {
+            "q": "Where is the grasping area of a needle?",
+            "a": "The body, its widest point [ECP p378]."
+        },
+        {
+            "q": "What is a swaged needle?",
+            "a": "An eyeless needle whose metal is compressed around the suture [ECP p378]."
+        },
+        {
+            "q": "What are the three parts of a knot?",
+            "a": "Loop, knot and ears [ECP p378]."
+        },
+        {
+            "q": "How is a square knot tied?",
+            "a": "One throw clockwise, the second anticlockwise [ECP p378]."
+        },
+        {
+            "q": "Which suture is preferred over bone grafts?",
+            "a": "The direct loop suture [CCP p972]."
+        },
+        {
+            "q": "When is a figure-eight suture used?",
+            "a": "When the flaps are not in close apposition [CCP p972]."
+        }
+    ],
+    "surg_ch64_flap_healing": [
+        {
+            "q": "What joins the flap to the tooth in the first 24 hours?",
+            "a": "A blood clot [CCP p975; ECP p414]."
+        },
+        {
+            "q": "What is in the clot?",
+            "a": "Fibrin, polymorphonuclear leukocytes, erythrocytes and cell debris [CCP p975; ECP p414-p415]."
+        },
+        {
+            "q": "When do epithelial cells reach the tooth?",
+            "a": "1 to 3 days [CCP p975]."
+        },
+        {
+            "q": "What is the epithelial attachment at 1 week made of?",
+            "a": "Hemidesmosomes and a basal lamina [CCP p975; ECP p416]."
+        },
+        {
+            "q": "From where does the granulation tissue come?",
+            "a": "Gingival connective tissue, bone marrow and periodontal ligament [CCP p975; ECP p416]."
+        },
+        {
+            "q": "How do collagen fibers lie at 2 weeks?",
+            "a": "Parallel to the tooth surface [CCP p975; ECP p416]."
+        },
+        {
+            "q": "Why is union weak at 2 weeks?",
+            "a": "The collagen fibers are immature [CCP p975-p976; ECP p416]."
+        },
+        {
+            "q": "When is the crevice fully epithelialized?",
+            "a": "1 month [CCP p976; ECP p416]."
+        },
+        {
+            "q": "When does superficial bone necrosis occur?",
+            "a": "1 to 3 days [CCP p976; ECP p416]."
+        },
+        {
+            "q": "When does osteoclastic resorption peak?",
+            "a": "4 to 6 days [CCP p976; ECP p416]."
+        },
+        {
+            "q": "How much bone is lost after a full-thickness flap?",
+            "a": "About 1 mm [CCP p976; ECP p416]."
+        },
+        {
+            "q": "When does bone repair peak?",
+            "a": "3 to 4 weeks [CCP p976]."
+        },
+        {
+            "q": "Which bone recovers completely?",
+            "a": "Interdental cancellous bone [CCP p976]."
+        },
+        {
+            "q": "What has the greatest impact on flap success?",
+            "a": "Postoperative plaque control [ECP p417]."
         }
     ]
 }

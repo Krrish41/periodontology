@@ -2578,6 +2578,170 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Prevent secondary inflammation (CCP p965)."
             }
         ]
+    },
+    "surg_ch64_flap_classification": {
+        "title": "Classification of Periodontal Flaps",
+        "types": [
+            {
+                "name": "Full thickness",
+                "badge": "Bone exposure",
+                "hemodynamics": "Mucoperiosteal",
+                "summary": "Periosteum lifted; for resective osseous surgery (CCP p966)."
+            },
+            {
+                "name": "Partial thickness",
+                "badge": "Bone exposure",
+                "hemodynamics": "Mucosal",
+                "summary": "Periosteum left on bone; dehiscence, fenestration (CCP p966; ECP p403)."
+            },
+            {
+                "name": "Nondisplaced",
+                "badge": "Placement",
+                "hemodynamics": "Original position",
+                "summary": "Returned and sutured where it was (CCP p966; ECP p403)."
+            },
+            {
+                "name": "Displaced",
+                "badge": "Placement",
+                "hemodynamics": "Apical, coronal, lateral",
+                "summary": "Not possible with palatal flaps (CCP p966; ECP p403)."
+            },
+            {
+                "name": "Conventional",
+                "badge": "Papilla",
+                "hemodynamics": "Split",
+                "summary": "Narrow spaces or displaced flaps (CCP p967; ECP p403)."
+            },
+            {
+                "name": "Papilla preservation",
+                "badge": "Papilla",
+                "hemodynamics": "Intact",
+                "summary": "Esthetics and regeneration (ECP p403)."
+            }
+        ]
+    },
+    "surg_ch64_flap_incisions": {
+        "title": "Incisions in Flap Surgery",
+        "types": [
+            {
+                "name": "Internal bevel",
+                "badge": "First",
+                "hemodynamics": "Reverse bevel",
+                "summary": "Removes the lining and thins the margin (CCP p968; ECP p404)."
+            },
+            {
+                "name": "Crevicular",
+                "badge": "Second",
+                "hemodynamics": "Pocket base to crest",
+                "summary": "Completes the V-shaped wedge (CCP p969; ECP p404)."
+            },
+            {
+                "name": "Interdental",
+                "badge": "Third",
+                "hemodynamics": "Orban knife",
+                "summary": "Frees the collar around the tooth (CCP p969; ECP p404)."
+            },
+            {
+                "name": "Vertical",
+                "badge": "Releasing",
+                "hemodynamics": "Line angle",
+                "summary": "Past the mucogingival line (CCP p970; ECP p404)."
+            },
+            {
+                "name": "Thinning",
+                "badge": "Other",
+                "hemodynamics": "Palate, distal wedge",
+                "summary": "From the coronal gingiva to the flap base (ECP p404)."
+            },
+            {
+                "name": "Periosteal releasing",
+                "badge": "Other",
+                "hemodynamics": "Flap base",
+                "summary": "Severs the periosteum for displacement (ECP p404)."
+            }
+        ]
+    },
+    "surg_ch64_suturing": {
+        "title": "Suturing Techniques",
+        "types": [
+            {
+                "name": "Direct loop",
+                "badge": "Interrupted",
+                "hemodynamics": "Undersurface",
+                "summary": "Best closure; used with bone grafts (CCP p972)."
+            },
+            {
+                "name": "Figure-eight",
+                "badge": "Interrupted",
+                "hemodynamics": "Outer surface",
+                "summary": "Flaps not in close apposition (CCP p972)."
+            },
+            {
+                "name": "Horizontal mattress",
+                "badge": "Wide spaces",
+                "hemodynamics": "7-8 mm, 4-5 mm",
+                "summary": "Holds the papilla against bone (CCP p973; ECP p381)."
+            },
+            {
+                "name": "Vertical mattress",
+                "badge": "Interrupted",
+                "hemodynamics": "7 mm, 2-3 mm",
+                "summary": "In apical to the papilla tip, out near the tip (ECP p381)."
+            },
+            {
+                "name": "Continuous sling",
+                "badge": "Many teeth",
+                "hemodynamics": "Teeth as anchors",
+                "summary": "Flaps independent of each other (CCP p973)."
+            },
+            {
+                "name": "Periosteal",
+                "badge": "Split flaps",
+                "hemodynamics": "Holding, closing",
+                "summary": "Fixes apically displaced flaps (CCP p973)."
+            }
+        ]
+    },
+    "surg_ch64_flap_healing": {
+        "title": "Healing by Time",
+        "types": [
+            {
+                "name": "0 to 24 hours",
+                "badge": "Clot",
+                "hemodynamics": "Fibrin",
+                "summary": "Connects flap to tooth or bone (CCP p975)."
+            },
+            {
+                "name": "1 to 3 days",
+                "badge": "Migration",
+                "hemodynamics": "Bone necrosis",
+                "summary": "Epithelium crosses the flap border (CCP p975-p976)."
+            },
+            {
+                "name": "4 to 6 days",
+                "badge": "Resorption",
+                "hemodynamics": "Peak",
+                "summary": "Osteoclasts; about 1 mm lost in all (CCP p976)."
+            },
+            {
+                "name": "1 week",
+                "badge": "Attachment",
+                "hemodynamics": "Hemidesmosomes",
+                "summary": "Granulation tissue replaces clot (CCP p975)."
+            },
+            {
+                "name": "2 weeks",
+                "badge": "Collagen",
+                "hemodynamics": "Weak union",
+                "summary": "Fibers parallel to the tooth (CCP p975)."
+            },
+            {
+                "name": "1 month",
+                "badge": "Crevice complete",
+                "hemodynamics": "Functional fibers",
+                "summary": "Bone repair peaks at 3 to 4 weeks (CCP p976)."
+            }
+        ]
     }
 }
 
@@ -5740,6 +5904,203 @@ COMPARISON_PAIRS = [
                 "Shrinks after pregnancy, usually does not disappear"
             ]
         ]
+    },
+    {
+        "id": "comp_full_thickness_vs_partial_thickness_flap",
+        "title": "Full-Thickness vs Partial-Thickness Flap",
+        "table": [
+            [
+                "**Feature**",
+                "**Full thickness**",
+                "**Partial thickness**"
+            ],
+            [
+                "**Other name**",
+                "Mucoperiosteal",
+                "Mucosal, split-thickness"
+            ],
+            [
+                "**Periosteum**",
+                "Lifted with the flap",
+                "Left on the bone"
+            ],
+            [
+                "**Dissection**",
+                "Blunt, periosteal elevator",
+                "Sharp, scalpel"
+            ],
+            [
+                "**Main use**",
+                "Resective osseous surgery",
+                "Apical placement, dehiscence, fenestration"
+            ],
+            [
+                "**Blood supply to flap**",
+                "Significant",
+                "Decreased"
+            ]
+        ]
+    },
+    {
+        "id": "comp_conventional_vs_papilla_preservation_flap",
+        "title": "Conventional vs Papilla Preservation Flap",
+        "table": [
+            [
+                "**Feature**",
+                "**Conventional**",
+                "**Papilla preservation**"
+            ],
+            [
+                "**Papilla**",
+                "Split",
+                "Kept whole in one flap"
+            ],
+            [
+                "**Interdental space**",
+                "Narrow",
+                "Must be adequate"
+            ],
+            [
+                "**Displacement**",
+                "Suitable",
+                "Not the aim"
+            ],
+            [
+                "**Best for**",
+                "Pocket reduction, displaced flaps",
+                "Esthetics, regeneration"
+            ]
+        ]
+    },
+    {
+        "id": "comp_the_three_horizontal_incisions",
+        "title": "The Three Horizontal Incisions",
+        "table": [
+            [
+                "**Feature**",
+                "**Internal bevel**",
+                "**Crevicular**",
+                "**Interdental**"
+            ],
+            [
+                "**Order**",
+                "First",
+                "Second",
+                "Third"
+            ],
+            [
+                "**Start**",
+                "Distance from the margin",
+                "Base of the pocket",
+                "After the flap is raised"
+            ],
+            [
+                "**Ends at**",
+                "At or near the crest",
+                "Crest of the bone",
+                "Frees the collar between teeth"
+            ],
+            [
+                "**Blade (CCP)**",
+                "#11 or #15",
+                "#12D",
+                "Orban knife"
+            ],
+            [
+                "**Blade (ECP)**",
+                "No. 15 and No. 12",
+                "No. 12B",
+                "Orban knife"
+            ]
+        ]
+    },
+    {
+        "id": "comp_direct_loop_vs_figure_eight_suture",
+        "title": "Direct Loop vs Figure-Eight Suture",
+        "table": [
+            [
+                "**Feature**",
+                "**Direct loop**",
+                "**Figure-eight**"
+            ],
+            [
+                "**Opposite flap entered from**",
+                "Undersurface",
+                "Outer surface"
+            ],
+            [
+                "**Thread between the flap edges**",
+                "Not described",
+                "Yes"
+            ],
+            [
+                "**Papillary closure**",
+                "Better",
+                "Less close"
+            ],
+            [
+                "**Use**",
+                "Bone grafts, scalloped incisions",
+                "Apical position, nonscalloped incisions"
+            ],
+            [
+                "**Ease**",
+                "Less simple",
+                "Simpler"
+            ]
+        ]
+    },
+    {
+        "id": "comp_resorbable_vs_nonresorbable_sutures",
+        "title": "Resorbable vs Nonresorbable Sutures",
+        "table": [
+            [
+                "**Feature**",
+                "**Resorbable**",
+                "**Nonresorbable**"
+            ],
+            [
+                "**Examples**",
+                "Plain gut, chromic gut, polyglycolic",
+                "Silk, nylon, ePTFE, polyester"
+            ],
+            [
+                "**Removal visit**",
+                "Not needed",
+                "Needed"
+            ],
+            [
+                "**Most common**",
+                "Plain and chromic gut",
+                "Braided silk in the past; ePTFE widely used today"
+            ]
+        ]
+    },
+    {
+        "id": "comp_interdental_vs_radicular_bone_after_flap_surgery",
+        "title": "Interdental vs Radicular Bone After Flap Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Interdental bone**",
+                "**Radicular bone**"
+            ],
+            [
+                "**Structure**",
+                "Cancellous",
+                "Often thin, unsupported by cancellous bone"
+            ],
+            [
+                "**Initial loss**",
+                "Present",
+                "Present"
+            ],
+            [
+                "**Repair**",
+                "Total restitution",
+                "Marginal bone is lost"
+            ]
+        ]
     }
 ]
 
@@ -6443,6 +6804,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Granulomatous tissue some days after surgery.",
         "diagnosis": "Calculus fragment left on the root.",
         "viva_pearl": "Remove the tissue, then scale and plane (CCP p964)."
+    },
+    {
+        "id": "spot_envelope_flap",
+        "title": "Flap Raised with No Vertical Incisions",
+        "clue": "Only horizontal incisions along the margin.",
+        "diagnosis": "Envelope flap.",
+        "viva_pearl": "Enough when access is good and no displacement is planned (CCP p970; ECP p404)."
+    },
+    {
+        "id": "spot_vertical_incision_papilla",
+        "title": "Releasing Cut Through the Middle of a Papilla",
+        "clue": "Vertical incision splits the papilla.",
+        "diagnosis": "Incorrect vertical incision.",
+        "viva_pearl": "Place it at the line angle of the tooth (CCP p970; ECP p404)."
+    },
+    {
+        "id": "spot_blanched_suture",
+        "title": "White Tissue Around a Tight Suture",
+        "clue": "Blanching beside the knot just after suturing.",
+        "diagnosis": "Excessive suture tension.",
+        "viva_pearl": "Leads to necrosis and loss of the suture (ECP p379)."
+    },
+    {
+        "id": "spot_figure_eight_suture",
+        "title": "Thread Visible Between Two Flap Edges",
+        "clue": "Interdental suture with thread lying between buccal and lingual flaps.",
+        "diagnosis": "Figure-eight suture.",
+        "viva_pearl": "Used when flaps are not in close apposition (CCP p972)."
     }
 ]
 

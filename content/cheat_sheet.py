@@ -967,6 +967,27 @@ CHAPTERS = [
 | Pack after tumorlike excision | **1 week** | `[CCP p958]` |
 
 The **ECP Reference** has no matching chapter in this batch, so no conflict arises here."""
+            },
+            {
+                "title": "40. Surgical Therapy, Ch 64 The Periodontal Flap and Suturing: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Needle entry | At least **2-3 mm** from the incision, at right angles | `[CCP p971]` |
+| Gut | Plain **30 days**, chromic **45-60 days** | `[CCP p971]` |
+| Synthetic absorbable | Polyglycolic **16-20 days**, polyglecaprone **90-120 days** | `[CCP p971]` |
+| Horizontal mattress | In **7-8 mm** apical, out **4-5 mm** across | `[ECP p381]` |
+| Vertical mattress | In **7 mm** apical, out **2-3 mm** from the papilla tip | `[ECP p381]` |
+| Clot, attachment, full crevice | **24 hours, 1 week, 1 month** | `[CCP p975-p976; ECP p414-p416]` |
+| Bone necrosis, peak resorption | **1-3 days, 4-6 days**; about **1 mm** lost | `[CCP p976; ECP p416]` |
+| Peak bone repair | **3-4 weeks** | `[CCP p976]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Internal bevel blade | #11 or #15 `[p969]` | No. 15 and No. 12 `[p404]` | Both kept |
+| Crevicular blade | #12D `[p969]` | No. 12B `[p404]` | Both kept |
+| Full-thickness flap, mucogingival use | Can be displaced `[p966]` | "Impossible" in Table 41.1 `[p402]` | Conflict |
+| Epithelial healing | Attached 1 week, complete 1 month `[p975-p976]` | Same text; MCQ 8 key 4 weeks `[p417]` | Agrees with 1 month |
+| Suture knot | Flap without tension `[p971]` | Not too tight `[p378]`; MCQ 3 option (a) is also false `[p388]` | Key is (d) |"""
             }
         ],
         "comparisons": [],

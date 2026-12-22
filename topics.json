@@ -2375,18 +2375,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 67,
-    "readingTime": "67 min read",
+    "id": "the-periodontal-flap-definition-indications-classification-flap-design",
+    "title": "The Periodontal Flap: Definition, Indications, Classification & Flap Design",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 126,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/the-periodontal-flap-definition-indications-classification-flap-design",
+    "order": 126,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "the-periodontal-flap-definition-indications-classification-flap-design"
+    ]
+  },
+  {
+    "id": "incisions-in-periodontal-flap-surgery-elevation-of-the-flap",
+    "title": "Incisions in Periodontal Flap Surgery & Elevation of the Flap",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 127,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/incisions-in-periodontal-flap-surgery-elevation-of-the-flap",
+    "order": 127,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "incisions-in-periodontal-flap-surgery-elevation-of-the-flap"
+    ]
+  },
+  {
+    "id": "suturing-in-periodontal-surgery-principles-materials-needles-knots-techniques",
+    "title": "Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques",
+    "category": "Surgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 128,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/suturing-in-periodontal-surgery-principles-materials-needles-knots-techniques",
+    "order": 128,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "suturing-in-periodontal-surgery-principles-materials-needles-knots-techniques"
+    ]
+  },
+  {
+    "id": "healing-after-periodontal-flap-surgery",
+    "title": "Healing After Periodontal Flap Surgery",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 129,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/healing-after-periodontal-flap-surgery",
+    "order": 129,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "healing-after-periodontal-flap-surgery"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 69,
+    "readingTime": "69 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 130,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 126,
+    "order": 130,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
