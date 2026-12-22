@@ -5665,6 +5665,145 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Ptyalism (CCP p346)."
             }
         ]
+    },
+    "sys_ch18_periodontal_medicine_concept": {
+        "title": "Levels of Evidence",
+        "types": [
+            {
+                "name": "Case report",
+                "badge": "Weakest",
+                "hemodynamics": "Anecdotal",
+                "summary": "Suggests further study (CCP p354)."
+            },
+            {
+                "name": "Cross-sectional study",
+                "badge": "Stronger",
+                "hemodynamics": "One point in time",
+                "summary": "Cannot show cause (CCP p354, p356)."
+            },
+            {
+                "name": "Longitudinal study",
+                "badge": "Stronger still",
+                "hemodynamics": "Follows over time",
+                "summary": "Best with controls (CCP p354)."
+            },
+            {
+                "name": "Randomized intervention trial",
+                "badge": "Strongest",
+                "hemodynamics": "Changes the factor",
+                "summary": "Difficult and costly (CCP p354)."
+            }
+        ]
+    },
+    "sys_ch18_cardiovascular_stroke": {
+        "title": "Steps of Atherosclerosis",
+        "types": [
+            {
+                "name": "Adhesion",
+                "badge": "Step 1",
+                "hemodynamics": "ICAM-1, ELAM-1, VCAM-1",
+                "summary": "Raised by LPS (CCP p358)."
+            },
+            {
+                "name": "Foam cell",
+                "badge": "Step 2",
+                "hemodynamics": "Oxidized LDL taken up",
+                "summary": "Under the intima (CCP p358)."
+            },
+            {
+                "name": "Cytokines",
+                "badge": "Step 3",
+                "hemodynamics": "IL-1, TNF-alpha, PGE2",
+                "summary": "Propagate the lesion (CCP p358)."
+            },
+            {
+                "name": "Wall thickening",
+                "badge": "Step 4",
+                "hemodynamics": "Growth factors",
+                "summary": "Smooth muscle and collagen (CCP p358)."
+            },
+            {
+                "name": "Plaque rupture",
+                "badge": "Step 5",
+                "hemodynamics": "Platelets and fibrin",
+                "summary": "Thrombus, embolus (CCP p358)."
+            }
+        ]
+    },
+    "sys_ch18_glycemic_control": {
+        "title": "Therapy and Glycemic Control",
+        "types": [
+            {
+                "name": "Scaling with doxycycline",
+                "badge": "14 days",
+                "hemodynamics": "Better at 3 months",
+                "summary": "Baseline by 6 months (CCP p361)."
+            },
+            {
+                "name": "Mechanical therapy alone",
+                "badge": "No antibiotic",
+                "hemodynamics": "Usually no glycemic change",
+                "summary": "Periodontium improves (CCP p361)."
+            },
+            {
+                "name": "Doxycycline 20 mg",
+                "badge": "Host modulation",
+                "hemodynamics": "Lowers MMPs",
+                "summary": "No antibiotic effect (CCP p361)."
+            }
+        ]
+    },
+    "sys_ch18_pregnancy_outcome": {
+        "title": "Risk Figures in Pregnancy",
+        "types": [
+            {
+                "name": "Low birth weight",
+                "badge": "7.5-fold",
+                "hemodynamics": "Attachment loss over 3 mm",
+                "summary": "60% of sites (CCP p364)."
+            },
+            {
+                "name": "Birth before 35 weeks",
+                "badge": "5-fold",
+                "hemodynamics": "Generalized periodontitis",
+                "summary": "Over 1300 women (CCP p364)."
+            },
+            {
+                "name": "Birth before 32 weeks",
+                "badge": "7-fold",
+                "hemodynamics": "Generalized periodontitis",
+                "summary": "Same study (CCP p364)."
+            },
+            {
+                "name": "Preeclampsia",
+                "badge": "2 to 2.5-fold",
+                "hemodynamics": "Hypertensive disorder",
+                "summary": "5% to 10% of pregnancies (CCP p364)."
+            }
+        ]
+    },
+    "sys_ch18_respiratory_disease": {
+        "title": "Respiratory Links",
+        "types": [
+            {
+                "name": "COPD",
+                "badge": "Insufficient evidence",
+                "hemodynamics": "Smoking as modifier",
+                "summary": "Shared neutrophil damage (CCP p364-p365)."
+            },
+            {
+                "name": "Community pneumonia",
+                "badge": "No link",
+                "hemodynamics": "Aerosol or aspiration",
+                "summary": "S. pneumoniae, H. influenzae (CCP p365)."
+            },
+            {
+                "name": "Hospital pneumonia",
+                "badge": "Linked",
+                "hemodynamics": "Aspiration of PRPs",
+                "summary": "20% to 50% die (CCP p365)."
+            }
+        ]
     }
 }
 
@@ -12655,6 +12794,146 @@ COMPARISON_PAIRS = [
                 "Severe generalized periodontitis reported"
             ]
         ]
+    },
+    {
+        "id": "comp_focal_infection_theory_vs_periodontal_medicine",
+        "title": "Focal Infection Theory vs Periodontal Medicine",
+        "table": [
+            [
+                "**Feature**",
+                "**Focal infection theory**",
+                "**Periodontal medicine**"
+            ],
+            [
+                "**Period**",
+                "From 1900 to about 1950",
+                "Since the early 1990s"
+            ],
+            [
+                "**Evidence**",
+                "Case reports, anecdotes",
+                "Graded studies, plausible mechanisms"
+            ],
+            [
+                "**Claim**",
+                "Oral sepsis causes disease",
+                "Periodontal infection may be a risk factor"
+            ],
+            [
+                "**Treatment**",
+                "Extraction",
+                "Periodontal therapy and prevention"
+            ]
+        ]
+    },
+    {
+        "id": "comp_direct_vs_indirect_vascular_effects_of_periodontal_infection",
+        "title": "Direct vs Indirect Vascular Effects of Periodontal Infection",
+        "table": [
+            [
+                "**Feature**",
+                "**Direct**",
+                "**Indirect**"
+            ],
+            [
+                "**Agent**",
+                "Bacteria and LPS in blood",
+                "Acute-phase proteins, CRP and fibrinogen"
+            ],
+            [
+                "**Site**",
+                "Endothelium, platelets, arterial wall",
+                "Liver, then whole circulation"
+            ],
+            [
+                "**Result**",
+                "Atheroma formation",
+                "Raised coagulability and inflammation"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mechanical_therapy_with_and_without_doxycycline_in_diabetes",
+        "title": "Mechanical Therapy With and Without Doxycycline in Diabetes",
+        "table": [
+            [
+                "**Feature**",
+                "**With systemic doxycycline**",
+                "**Without**"
+            ],
+            [
+                "**Periodontal status**",
+                "Improved",
+                "Improved"
+            ],
+            [
+                "**P. gingivalis**",
+                "Greater, longer reduction",
+                "Less reduction"
+            ],
+            [
+                "**Glycemic control**",
+                "Better at 3 months, baseline by 6",
+                "Usually no change"
+            ],
+            [
+                "**Best candidate**",
+                "Poor control, severe periodontitis",
+                "Well-controlled patient"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ascending_vs_hematogenous_route_to_the_amniotic_fluid",
+        "title": "Ascending vs Hematogenous Route to the Amniotic Fluid",
+        "table": [
+            [
+                "**Feature**",
+                "**Ascending**",
+                "**Hematogenous**"
+            ],
+            [
+                "**Origin**",
+                "Vagina and endocervix",
+                "Oral cavity, periodontal pocket"
+            ],
+            [
+                "**Typical organisms**",
+                "Those of bacterial vaginosis",
+                "F. nucleatum, Capnocytophaga"
+            ],
+            [
+                "**Support**",
+                "Same species in vaginosis and amniotic fluid",
+                "Strains match subgingival plaque"
+            ]
+        ]
+    },
+    {
+        "id": "comp_copd_vs_periodontitis_shared_pathogenesis",
+        "title": "COPD vs Periodontitis: Shared Pathogenesis",
+        "table": [
+            [
+                "**Feature**",
+                "**COPD**",
+                "**Periodontitis**"
+            ],
+            [
+                "**Chronic challenge**",
+                "Cigarette smoke",
+                "Bacteria"
+            ],
+            [
+                "**Main cell**",
+                "Neutrophil",
+                "Neutrophil"
+            ],
+            [
+                "**Tissue damage**",
+                "Oxidative and hydrolytic enzymes",
+                "Oxidative and hydrolytic enzymes"
+            ]
+        ]
     }
 ]
 
@@ -13750,6 +14029,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "The patient notes a sweetish taste.",
         "diagnosis": "Burtonian line of lead.",
         "viva_pearl": "Needs marginal inflammation (CCP p346)."
+    },
+    {
+        "id": "spot_foam_cell",
+        "title": "Swollen Lipid-Filled Cell Under an Arterial Intima",
+        "clue": "It came from the blood as a monocyte.",
+        "diagnosis": "Foam cell of an atheroma.",
+        "viva_pearl": "Formed by uptake of oxidized LDL (CCP p358)."
+    },
+    {
+        "id": "spot_platelet_clump",
+        "title": "Platelets Clumped Around Streptococci",
+        "clue": "The strain comes from supragingival plaque.",
+        "diagnosis": "PAAP-positive Streptococcus sanguis.",
+        "viva_pearl": "P. gingivalis strains do the same (CCP p357)."
+    },
+    {
+        "id": "spot_palm_pocket",
+        "title": "An Adult Palm Beside a Periodontal Chart",
+        "clue": "The patient has generalized moderate periodontitis.",
+        "diagnosis": "Total surface of pocket epithelium facing bacteria.",
+        "viva_pearl": "Larger in advanced disease (CCP p355)."
+    },
+    {
+        "id": "spot_amniotic_fuso",
+        "title": "Amniotic Culture Growing Fusobacterium nucleatum",
+        "clue": "The woman is in preterm labor without genital infection.",
+        "diagnosis": "Probable blood-borne spread from the mouth.",
+        "viva_pearl": "Strains match subgingival plaque (CCP p362-p363)."
+    },
+    {
+        "id": "spot_ventilator_plaque",
+        "title": "Ventilated Patient With Heavy Plaque",
+        "clue": "A lung infection starts after some days.",
+        "diagnosis": "Hospital-acquired pneumonia from aspirated respiratory pathogens.",
+        "viva_pearl": "Brushing and rinses lower the risk (CCP p366)."
     }
 ]
 

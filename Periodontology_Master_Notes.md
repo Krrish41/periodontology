@@ -74,136 +74,141 @@
 69. [Stress & Psychosomatic Disorders in Periodontal Disease: Coping, Immunosuppression, Habits & Therapy Outcome](#sys_ch17_stress_psychosomatic) - *Periodontal Medicine*
 70. [Nutrition & the Periodontium: Vitamins A, B, C, D, E, Protein Deficiency & Consistency of Diet](#sys_ch17_nutrition) - *Periodontal Medicine*
 71. [Other Systemic Conditions: Corticosteroids, Parathyroid, Thyroid & Pituitary, Heart Disease, Hypophosphatasia & Metal Intoxication](#sys_ch17_other_systemic_conditions) - *Periodontal Medicine*
-72. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
-73. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
-74. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
-75. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
-76. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
-77. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
-78. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
-79. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
-80. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
-81. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
-82. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
-83. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
-84. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
-85. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
-86. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
-87. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
-88. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
-89. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
-90. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
-91. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
-92. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
-93. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
-94. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
-95. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
-96. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
-97. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
-98. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
-99. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
-100. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
-101. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
-102. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
-103. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
-104. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
-105. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
-106. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
-107. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
-108. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
-109. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
-110. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
-111. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
-112. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
-113. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
-114. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
-115. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
-116. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
-117. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
-118. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
-119. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
-120. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
-121. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
-122. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
-123. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
-124. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-125. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-126. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-127. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-128. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-129. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-130. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-131. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-132. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-133. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-134. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-135. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-136. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-137. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-138. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-139. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-140. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-141. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-142. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-143. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-144. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-145. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-146. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-147. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-148. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-149. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-150. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-151. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-152. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-153. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-154. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-155. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-156. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-157. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-158. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-159. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-160. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-161. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-162. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-163. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-164. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-165. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-166. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-167. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-168. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-169. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-170. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-171. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-172. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-173. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-174. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-175. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-176. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-177. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-178. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-179. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-180. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-181. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-182. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-183. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-184. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-185. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-186. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-187. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-188. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-189. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-190. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-191. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-192. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-193. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-194. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-195. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-196. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-197. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-198. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-199. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-200. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-201. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+72. [Periodontal Medicine: Definition, Focal Infection Theory, Levels of Evidence, Bacterial Reservoir & Clinical Practice](#sys_ch18_periodontal_medicine_concept) - *Periodontal Medicine*
+73. [Periodontal Disease, Coronary Heart Disease, Atherosclerosis & Stroke: Evidence, Mechanisms & Risk Figures](#sys_ch18_cardiovascular_stroke) - *Periodontal Medicine*
+74. [Periodontal Infection & Glycemic Control: Insulin Resistance, Diabetic Complications & Effect of Periodontal Therapy](#sys_ch18_glycemic_control) - *Periodontal Medicine*
+75. [Periodontal Infection & Pregnancy Outcome: Preterm Low Birth Weight, Bacterial Vaginosis, Preeclampsia & Treatment Trials](#sys_ch18_pregnancy_outcome) - *Periodontal Medicine*
+76. [Periodontal Infection & Respiratory Disease: COPD, Community & Hospital-Acquired Pneumonia](#sys_ch18_respiratory_disease) - *Periodontal Medicine*
+77. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
+78. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
+79. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
+80. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
+81. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
+82. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
+83. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
+84. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
+85. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
+86. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
+87. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
+88. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
+89. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
+90. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
+91. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
+92. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
+93. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
+94. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
+95. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
+96. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
+97. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
+98. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
+99. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
+100. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
+101. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
+102. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
+103. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
+104. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
+105. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
+106. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
+107. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
+108. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
+109. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
+110. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
+111. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
+112. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
+113. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
+114. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
+115. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
+116. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
+117. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
+118. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
+119. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
+120. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
+121. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
+122. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
+123. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
+124. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
+125. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
+126. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
+127. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
+128. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
+129. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+130. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+131. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+132. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+133. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+134. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+135. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+136. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+137. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+138. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+139. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+140. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+141. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+142. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+143. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+144. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+145. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+146. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+147. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+148. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+149. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+150. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+151. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+152. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+153. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+154. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+155. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+156. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+157. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+158. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+159. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+160. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+161. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+162. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+163. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+164. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+165. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+166. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+167. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+168. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+169. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+170. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+171. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+172. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+173. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+174. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+175. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+176. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+177. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+178. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+179. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+180. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+181. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+182. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+183. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+184. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+185. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+186. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+187. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+188. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+189. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+190. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+191. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+192. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+193. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+194. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+195. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+196. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+197. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+198. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+199. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+200. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+201. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+202. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+203. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+204. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+205. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+206. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -14668,6 +14673,867 @@ Draw two teeth in bone, one with normal lamina dura and trabeculae and one of hy
 - Does a metal line prove poisoning? (Answer: No, it only shows the metal in the bloodstream [CCP p346].)
 - Which chemicals cause necrosis of alveolar bone? (Answer: Phosphorus, arsenic and chromium [CCP p347; ECP p154].)
 - What does hypopituitarism cause? (Answer: Crowding and malposition of teeth [ECP p151].)
+
+
+---
+
+<a id='sys_ch18_periodontal_medicine_concept'></a>
+## Periodontal Medicine: Definition, Focal Infection Theory, Levels of Evidence, Bacterial Reservoir & Clinical Practice
+**Category:** Periodontal Medicine | **Standard:** 10-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Periodontal medicine studies the two-way link between periodontal and systemic disease (ECP Reference, p170).
+- William Hunter proposed oral sepsis as a cause of systemic disease in 1900 (CCP Reference, p353).
+- Focal infection theory fell in the 1940s and 1950s because extractions did not cure the diseases (CCP p353; ECP p169).
+- Evidence rises from case report to cross-sectional, longitudinal and randomized intervention trial (CCP p354).
+- The pocket epithelium exposed in generalized moderate periodontitis is about the size of an adult palm (CCP p355).
+- Three links: metastatic infection, metastatic injury, metastatic inflammation (ECP p170).
+- More than 21% bone loss meant a 70% higher risk of death; smoking 52% (CCP p355).
+- Periodontal infection is a modifiable risk factor, not a proven cause (CCP p367).
+
+> [!TIP]
+> **Clinical Pearl:** Tell the patient what the evidence allows: periodontitis may raise the risk of systemic disease and can be treated. Never say it causes a heart attack, just as cholesterol is not said to cause heart disease in everyone (CCP p366-p367).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. What is periodontal medicine? What is the impact of periodontal infection on systemic health? (ECP p174)
+
+### Short Essay (5 marks)
+
+1. Write in brief about periodontal medicine. (ECP p175)
+2. Focal infection theory. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Name three pathways linking oral infection to systemic effects. (Predicted)
+2. Which type of study gives the strongest evidence? (Predicted)
+
+### Printed Multiple Choice Questions (ECP p175)
+
+1. Dental and periodontal infection can pose a severe risk to patients under: **radiotherapy** (key b).
+2. PGE2 mediated bone resorption in periodontal disease is inhibited by: **NSAIDs** (key c).
+3. In a leukemic patient, gingival bleeding occurs during oral prophylaxis because of: **platelet disorder** (key c).
+
+
+#### 2. Definition and Scope
+
+**Periodontal medicine** `[ECP p170]`
+> "Periodontal medicine refers to that branch of periodontology concerned with the study of dynamic relationship between periodontal disease and systemic diseases, such as cardiovascular, endocrine, respiratory and reproductive systems."
+
+**Two questions it asks** `[CCP p352]`
+
+1. Can periodontitis have an effect **remote** from the oral cavity?
+2. Is periodontal infection a **risk factor** for systemic disease?
+
+**Conditions possibly influenced (Box 18-1)** `[CCP p353; ECP p169]`
+
+| System | Conditions |
+|---|---|
+| **Cardiovascular, cerebrovascular** | Atherosclerosis, coronary heart disease (CHD), angina, myocardial infarction (MI), stroke |
+| **Endocrine** | Diabetes mellitus |
+| **Reproductive** | Preterm low-birth-weight infants; preeclampsia (CCP box, ECP p172) |
+| **Respiratory** | COPD; acute bacterial pneumonia (ECP: acute respiratory infection) |
+
+
+#### 3. Host Susceptibility
+
+`[CCP p352-p353]`
+
+- Periodontitis is an **infectious disease** due to a small number of mainly **gram-negative** organisms in a subgingival **biofilm**, not to nonspecific plaque accumulation.
+- Bacteria are **necessary but not sufficient**: a **susceptible host** is needed. Onset, course and response to treatment therefore vary.
+- Analogy: respiratory pathogens may barely affect many people yet threaten the life of an elderly patient.
+- Disorders of neutrophil, monocyte/macrophage and lymphocyte function change host mediators and cause **earlier or faster** destruction.
+
+
+#### 4. History: Focal Infection
+
+**Focal infection** `[ECP p169]`
+> "'Focal infection' implied that there was a nidus of infection somewhere in the body, such as periodontitis, which via the bloodstream could affect distant sites and organs."
+
+| Time | Event |
+|---|---|
+| **7th century BC** | Assyrians proposed that oral health affects the body `[ECP p168]` |
+| **18th century** | Benjamin Rush, Pennsylvania: arthritis relieved after infected teeth were extracted `[ECP p168]` |
+| **1900** | **William Hunter**, British physician: oral organisms cause many systemic conditions `[CCP p353]` |
+| **Early 1900s** | **Willoughby D. Miller**, microbiologist of Philadelphia, and Hunter start the "**era of focal infection**" `[ECP p169]` |
+| **1920s, 1930s** | Teeth extracted to treat joints, heart, liver, kidneys, pancreas `[ECP p169]` |
+| **1940s, 1950s** | Theory falls into **disrepute** `[CCP p353; ECP p169]` |
+| **Late 20th century** | Reexamined with scientific levels of evidence `[ECP p169]` |
+
+**Hunter's beliefs** `[CCP p353; ECP p169]`
+
+1. **Restoring** carious teeth traps infection. Gingivitis, periodontitis, pulpal necrosis and periapical abscess are also foci: **extract**.
+2. Teeth are liable to sepsis because of their **structure** and **relation to alveolar bone**.
+3. The effect depends on the **virulence** of the infection and the **resistance** of the person.
+4. Organisms act specifically on different tissues, through **toxins**, giving low-grade "**subinfection**" over long periods.
+5. Removing the sepsis and seeing improvement would prove the link.
+
+**Why it failed** `[CCP p353-p355; ECP p169]`
+
+- Extraction often did **not** cure the disease; people with **healthy** mouths and people with **no teeth** also fell ill.
+- Almost **no evidence** (case reports, anecdotes) and no validated mechanism. **Millions** of teeth were lost.
+- It did encourage research in microbiology and immunology.
+
+
+#### 5. Levels of Evidence (Table 18-1)
+
+`[CCP p354]`
+
+| Study | Value |
+|---|---|
+| **Case report** | Weak, retrospective, anecdotal; may suggest further study |
+| **Cross-sectional** | Compares groups at **one point in time**; stronger than a case report; easy and cheap |
+| **Longitudinal** | Follows groups **over time**; stronger than cross-sectional; much stronger with controls; harder and costlier |
+| **Intervention trial** | Examines the effect of an intervention; **randomized controlled** trial is the **strongest**; difficult and expensive |
+
+- At every level ask for **biologic plausibility**: how does A affect B?
+- CCP's example is cholesterol and MI: case reports, then matched groups, then follow-up, then lowering cholesterol.
+- For oral infection ask what evidence is (1) available, (2) still needed, (3) able to validate the mechanism `[CCP p355]`.
+
+
+#### 6. The Subgingival Reservoir and the Three Pathways
+
+**Reservoir** `[CCP p355]`
+
+- A large, persistent **gram-negative** load. Organisms and **LPS** reach the tissues and circulation through an **ulcerated, discontinuous** sulcular epithelium.
+- Eradication is difficult; reemergence is often rapid.
+- Exposed pocket area in generalized **moderate** periodontitis: about the **palm of an adult hand**; larger in advanced disease.
+- **Bacteremia** is common after mechanical therapy and also in daily function and oral hygiene. The body answers with a major **vascular response**.
+
+**Three pathways** `[ECP p170]`
+
+| Pathway | Through |
+|---|---|
+| **Metastatic spread of infection** | Transient bacteremia |
+| **Metastatic injury** | Circulating microbial toxins |
+| **Metastatic inflammation** | Injury induced by oral microorganisms |
+
+
+#### 7. Periodontal Disease and Mortality
+
+`[CCP p355]`
+
+- **Normative Aging Study:** 2280 healthy men examined every 3 years for more than 30 years; a subset formed the **VA Dental Longitudinal Study**.
+- Of **804** dentate, healthy subjects, **166** died.
+- Mean bone loss over **21%**: risk of dying **70% higher**. Smoking: **52%** higher.
+- Independent of smoking, alcohol, cholesterol, blood pressure, family history, education, body mass.
+- This is **association, not causation**. Poor periodontal health may mark other behaviors.
+- **Shared risk factors** of periodontitis and heart disease: smoking, age, race, male gender, stress, perhaps genes.
+
+
+#### 8. Clinical Practice and Patient Education
+
+`[CCP p366; ECP p174]`
+
+- Periodontal disease is **not** a localized entity only. In most people systemic effects are slight; in the **susceptible** it may be an independent risk factor and may worsen existing disease.
+- An infection the size of a palm on a pregnant woman's leg, or on a diabetic foot, would be treated at once. See periodontitis the same way; it is a "**silent**" disease.
+- **Educate:** nature of the infection, increased risk, plausible role. Inform physicians too. Cholesterol awareness is the model.
+- **Dentist's duty:** diagnose, treat, prevent recurrence; stress hygiene and regular recall.
+- Systemic inflammation can be monitored with **C-reactive protein** or **fibrinogen** `[CCP p365]`.
+- **Conclusion:** one of many **potential** risk factors, but readily **modifiable**, unlike age, gender and genes. Longitudinal and intervention studies are still needed `[CCP p367]`.
+
+
+#### 9. Viva Pearls & Rapid Review
+
+- **Hunter, 1900** `[CCP p353]`.
+- **Palm** of the hand `[CCP p355]`.
+- **70%** against **52%** `[CCP p355]`.
+- Strongest study: **randomized controlled intervention trial** `[CCP p354]`.
+
+
+#### 10. Must-Draw Diagram: From Pocket to Organs
+
+Draw a tooth with an ulcerated pocket, three arrows (bacteria, toxins, inflammation) entering a blood vessel, and four targets: heart and brain, pancreas, uterus, lungs `[ECP p169-p170; CCP p353-p355]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Focal Infection Theory vs Periodontal Medicine
+
+| Feature | Focal infection theory | Periodontal medicine |
+| --- | --- | --- |
+| **Period** | From 1900 to about 1950 | Since the early 1990s |
+| **Evidence** | Case reports, anecdotes | Graded studies, plausible mechanisms |
+| **Claim** | Oral sepsis causes disease | Periodontal infection may be a risk factor |
+| **Treatment** | Extraction | Periodontal therapy and prevention |
+| **Source** | CCP p353-p355; ECP p169 | CCP p354-p355, p366-p367; ECP p168 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Ulcerated pocket, three pathways and four target systems.
+
+
+### High-Yield Viva Voce Pearls
+- Define periodontal medicine. (Answer: The branch of periodontology that studies the dynamic relationship between periodontal and systemic diseases [ECP p170].)
+- Who proposed the focal infection idea in 1900? (Answer: William Hunter, a British physician [CCP p353].)
+- Who else is linked with the era of focal infection? (Answer: Willoughby D. Miller [ECP p169].)
+- What is focal infection? (Answer: A nidus of infection that affects distant sites through the bloodstream [ECP p169].)
+- Why did the theory fail? (Answer: Extraction did not cure the systemic diseases and there was little scientific evidence [CCP p353; ECP p169].)
+- What was subinfection? (Answer: Hunter's low-grade effect of oral toxins over a long time [CCP p353; ECP p169].)
+- Name the three pathways. (Answer: Metastatic infection, metastatic injury and metastatic inflammation [ECP p170].)
+- Which study is the weakest evidence? (Answer: The case report [CCP p354].)
+- Which study is the strongest? (Answer: The randomized controlled intervention trial [CCP p354].)
+- How large is the exposed pocket epithelium? (Answer: About the palm of an adult hand in generalized moderate periodontitis [CCP p355].)
+- How do bacteria enter the circulation? (Answer: Through ulcerated sulcular epithelium [CCP p355].)
+- What did the VA study show? (Answer: More than 21% bone loss carried a 70% higher risk of death [CCP p355].)
+- Are bacteria enough to cause periodontitis? (Answer: No, a susceptible host is also needed [CCP p353].)
+- What is the practical advantage of periodontal infection as a risk factor? (Answer: It is readily modifiable [CCP p367].)
+- Name two serum markers of systemic inflammation. (Answer: C-reactive protein and fibrinogen [CCP p365].)
+
+
+---
+
+<a id='sys_ch18_cardiovascular_stroke'></a>
+## Periodontal Disease, Coronary Heart Disease, Atherosclerosis & Stroke: Evidence, Mechanisms & Risk Figures
+**Category:** Periodontal Medicine | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Periodontitis raised CHD risk by 25%, and by 70% in men aged 25 to 49 (CCP Reference, p356).
+- Probing depth over 3 mm on half the teeth: twofold risk; on all teeth: more than threefold (CCP p356).
+- Meta-analysis (Janket): 19% overall, 44% under age 65 (CCP p356).
+- Causality is unclear, and treatment has not been shown to lower heart risk (CCP p356).
+- Fibrinogen, white cells and von Willebrand factor raise blood viscosity (CCP p356-p357; ECP Reference, p171).
+- S. sanguis and P. gingivalis with PAAP clump platelets (CCP p357).
+- Foam cells are monocytes filled with oxidized LDL (CCP p358).
+- Stroke risk is about threefold in periodontitis (CCP p360).
+
+> [!TIP]
+> **Clinical Pearl:** After simple chewing, endotoxin in the blood is four times more likely in patients with periodontitis. Daily chewing and brushing expose the blood to bacteria far longer than dental procedures, so keep the mouth healthy every day (CCP p357).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the relationship between periodontal disease and coronary heart disease. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Mechanisms linking periodontitis with atherosclerosis. (Predicted)
+2. Periodontal infection and stroke. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. What is PAAP? (Predicted)
+2. What is the hyperinflammatory monocyte phenotype? (Predicted)
+3. What are foam cells? (Predicted)
+
+*Source: CCP Reference, Ch 18 (p355-p360); ECP Reference, Ch 13 (p170-p173).*
+
+
+#### 2. Why Infection Was Suspected
+
+`[CCP p355-p356; ECP p170]`
+
+- MI is associated with acute systemic bacterial and viral infection and may follow **influenza-like** symptoms.
+- **Classic factors** (smoking, dyslipidemia, hypertension, diabetes) do **not** explain coronary atherosclerosis in many patients.
+- **Localized infection with chronic inflammation** is a suggested mechanism.
+- Infections affect endothelial cells, coagulation, lipid metabolism and monocytes/macrophages.
+
+
+#### 3. Evidence for Coronary Heart Disease
+
+| Study | Finding |
+|---|---|
+| **Cross-sectional, acute MI or CHD** | Significantly worse dental health (periodontitis, periapical lesions, caries, pericoronitis), independent of age, cholesterol, hypertension, diabetes, smoking `[CCP p355-p356; ECP p170]` |
+| **Mattila**, angiography in men with CHD | Severity of dental disease correlated with coronary **atheromatosis**; dental infection the only nonclassic independent factor `[CCP p356; ECP p170]` |
+| **Mattila**, 7-year follow-up | Dental disease related to new fatal and nonfatal coronary events and to mortality `[CCP p356]` |
+| **Malthaner** | More disease with bone and attachment loss, but **not significant** after adjustment `[CCP p356]` |
+| **National sample, prospective** | Periodontitis: **25%** higher; men 25 to 49: **70%**; poor hygiene: **twofold** `[CCP p356]` |
+| **1147 men, 18 years** | 207 (18%) developed CHD; over **20%** bone loss: **50%** higher risk `[CCP p356]` |
+| **Same study, probing over 3 mm** | On half the teeth: **twofold**; on all teeth: more than **threefold** `[CCP p356]` |
+| **Janket**, meta-analysis | **19%** overall; **44%** under age 65 `[CCP p356]` |
+| **Scannapieco**, systematic review | **Moderate** evidence of association; causality unclear; **insufficient** evidence that treatment helps `[CCP p356]` |
+
+- Risk may rise with the **number of teeth** affected.
+- Some studies show little independent effect. **Smoking** is a strong confounder for both diseases.
+- Cross-sectional studies **cannot** show cause; dental disease may only indicate health habits, and lifestyle, smoking, diabetes and low socioeconomic status are shared.
+
+
+#### 4. Ischemic Heart Disease: Blood Viscosity and Bacteremia
+
+**Two pathways (Fig. 18-1)** `[CCP p356-p357]`
+
+- **Chronic:** atherosclerosis, narrowing of coronary arteries, myocardial ischemia.
+- **Acute:** thromboembolism, occlusion of coronary arteries, infarction.
+
+**Viscosity** `[CCP p356-p357; ECP p171]`
+
+- In health it depends on **plasma fibrinogen, lipoproteins (LDL/VLDL) and white cell count**.
+- **Fibrinogen**, precursor of fibrin, is probably the most important factor for a **hypercoagulable** state, and a recognized risk factor for cardiovascular events and **peripheral vascular disease**.
+- Systemic or periodontal infection raises **fibrinogen, white cell count and factor VIII/von Willebrand factor**, so viscosity and thrombosis risk rise.
+
+**Daily activity** `[CCP p357; ECP p171]`
+
+- Chewing and toothbrushing expose the blood to oral bacteria for much **longer** than dental procedures.
+- About **8%** of infective **endocarditis** is associated with periodontal or dental disease **without** a preceding procedure. The American Heart Association stresses the best possible oral health.
+- **Endotoxemia after chewing:** **4 times** more likely, and more than fourfold greater in concentration, in periodontitis `[CCP p357]`.
+
+
+#### 5. Thrombogenesis
+
+`[CCP p357-p358; ECP p171]`
+
+- Most acute MI is precipitated by **thromboembolism**.
+- Platelets selectively bind some strains of ***Streptococcus sanguis*** (supragingival plaque) and ***Porphyromonas gingivalis***.
+- **PAAP** (platelet aggregation-associated protein) on some strains clumps platelets.
+- **Animals:** PAAP-positive bacteria changed heart rate, blood pressure, contractility and ECG as in MI; platelets collected in the lungs with **tachypnea**. PAAP-negative strains did nothing `[CCP p358]`.
+
+
+#### 6. Atherosclerosis
+
+**Atherosclerosis** `[CCP p358]`
+> "Atherosclerosis is a focal thickening of the arterial intima, the innermost layer lining the vessel lumen, and the media, the thick layer under the intima consisting of smooth muscle, collagen, and elastic fibers"
+
+**Steps** `[CCP p358]`
+
+1. Monocytes adhere to endothelium through **ICAM-1, ELAM-1, VCAM-1**, which are raised by **LPS**, prostaglandins and cytokines.
+2. They pass under the intima and take up **oxidized LDL**: **foam cells**.
+3. In the media they become macrophages and release **IL-1, TNF-alpha, PGE2**.
+4. **Fibroblast** and **platelet-derived growth factors** make smooth muscle and collagen proliferate.
+5. The wall thickens, the lumen narrows.
+6. **Plaque rupture** exposes collagen and tissue factor: platelets, fibrin, **thrombus**. It may occlude or become an **embolus**: angina, MI or stroke.
+
+
+#### 7. How Periodontal Infection Contributes
+
+**Flowchart 13.1 and Fig. 18-5** `[ECP p170; CCP p359]`: periodontal infection, gram-negative bacteremia and LPS, endothelial damage with platelet aggregation and monocyte infiltration, cytokines and growth factors with thrombus formation, atheroma and wall thickening, thromboembolic events.
+
+**Flowchart 13.2** `[ECP p171]`: altered microbiota, increased pathogenicity and altered inflammation; bacterial translocation or systemic inflammation; endothelial and vascular response; with cytokines, acute-phase proteins, high-risk lipid profile and atherogenic diet, atherosclerotic change; coronary artery disease.
+
+**Supporting facts** `[CCP p358]`
+
+- Animals: gram-negative bacteria and LPS cause arterial infiltration, muscle proliferation and coagulation, as in natural atheromatosis.
+- Human atheromas from endarterectomy: **more than half** contained periodontal pathogens. Coronary walls are thicker in periodontitis.
+
+**Hyperinflammatory monocyte phenotype (MO+)** `[CCP p358-p359]`
+
+- Monocytes secrete far more **IL-1, TNF-alpha, PGE2** in response to LPS. Under **genetic and environmental** control.
+- Seen in **aggressive** and **refractory** periodontitis and **type 1 diabetes**.
+- High **LDL** makes monocytes more responsive: a **shared mechanism** for both diseases.
+
+**Acute-phase proteins** `[CCP p359]`: **CRP** and **fibrinogen** from the liver are often raised in periodontitis. CRP makes macrophages produce **tissue factor** (coagulation) and activates **complement**.
+
+- Effects are **direct** (atheroma) and **indirect** (systemic inflammation) `[CCP p359-p360]`.
+
+
+#### 8. Stroke
+
+`[CCP p360; ECP p172-p173]`
+
+- Stroke is often preceded by infection: patients were **5 times** more likely to have had one within **1 week** before, independent of hypertension, previous stroke, diabetes, smoking and CHD.
+- Infection before stroke: greater ischemia, more severe defect, slightly higher fibrinogen, much higher **CRP** (CCP).
+
+| Study | Finding |
+|---|---|
+| **Case-control, men** | More bleeding, suppuration, subgingival calculus, periodontal and periapical lesions; dental infection in **25%** against **2.5%** of controls. Supports a link in men **under 50** |
+| **Age 50 and older** | More severe periodontitis and more periapical lesions |
+| **18-year study** (CCP) | Bone loss over 20%: almost **3 times** the risk, greater than from smoking |
+| **Reviews** (CCP) | About **threefold** risk |
+
+- Most strokes are **thromboembolic**; others come from cerebrovascular atherosclerosis. Routes: arterial challenge, raised fibrinogen and CRP, **PAAP-positive** bacteremia.
+
+
+#### 9. Viva Pearls & Rapid Review
+
+- **19% and 44%**: Janket `[CCP p356]`.
+- **PAAP**: *S. sanguis*, *P. gingivalis* `[CCP p357]`.
+- **CRP** comes from the **liver** `[CCP p359]`.
+- Stroke **three times** `[CCP p360]`.
+
+
+#### 10. Must-Draw Diagram: Periodontitis to Atheroma
+
+Draw an artery in long section with a monocyte sticking, a foam cell in the intima, smooth muscle proliferation and a thrombus, fed on the left by gram-negative bacteria, LPS, cytokines, CRP and fibrinogen `[CCP p358-p359; ECP p170]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Direct vs Indirect Vascular Effects of Periodontal Infection
+
+| Feature | Direct | Indirect |
+| --- | --- | --- |
+| **Agent** | Bacteria and LPS in blood | Acute-phase proteins, CRP and fibrinogen |
+| **Site** | Endothelium, platelets, arterial wall | Liver, then whole circulation |
+| **Result** | Atheroma formation | Raised coagulability and inflammation |
+| **Source** | CCP p358-p360; ECP p170 | CCP p359-p360 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Artery with adhesion, foam cell, plaque and thrombus driven by periodontal infection.
+
+
+### High-Yield Viva Voce Pearls
+- By how much does periodontitis raise the risk of CHD? (Answer: 25% in a national sample and 19% in a meta-analysis [CCP p356].)
+- Which age group had the greatest increase? (Answer: Men aged 25 to 49 years, 70% [CCP p356].)
+- Has treating periodontitis been shown to prevent heart disease? (Answer: No, the evidence is insufficient [CCP p356].)
+- What did Mattila show? (Answer: Severity of dental disease correlates with coronary atheromatosis [CCP p356; ECP p170].)
+- Which plasma protein is the main cause of hypercoagulability? (Answer: Fibrinogen [CCP p356].)
+- Which clotting factor is raised with poor oral health? (Answer: Factor VIII/von Willebrand factor [CCP p357].)
+- What is PAAP? (Answer: Platelet aggregation-associated protein on some strains of S. sanguis and P. gingivalis [CCP p357].)
+- What are foam cells? (Answer: Monocytes engorged with oxidized LDL [CCP p358].)
+- Name the adhesion molecules. (Answer: ICAM-1, ELAM-1 and VCAM-1 [CCP p358].)
+- How much endocarditis is linked with dental disease without a procedure? (Answer: About 8% [CCP p357; ECP p171].)
+- How does chewing affect endotoxemia? (Answer: It is four times more likely in periodontitis [CCP p357].)
+- What is the hyperinflammatory phenotype? (Answer: Monocytes that release excess IL-1, TNF-alpha and PGE2 in response to LPS [CCP p358].)
+- What does CRP do to macrophages? (Answer: It makes them produce tissue factor, which stimulates coagulation [CCP p359].)
+- What proportion of atheromas contained periodontal pathogens? (Answer: More than half [CCP p358].)
+- How much is stroke risk increased? (Answer: About threefold [CCP p360].)
+- How soon before stroke was infection common? (Answer: Within 1 week, five times more likely [CCP p360; ECP p172-p173].)
+- Which confounder is hardest to control? (Answer: Smoking [CCP p356].)
+
+
+---
+
+<a id='sys_ch18_glycemic_control'></a>
+## Periodontal Infection & Glycemic Control: Insulin Resistance, Diabetic Complications & Effect of Periodontal Therapy
+**Category:** Periodontal Medicine | **Standard:** 10-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- The relationship between diabetes and periodontitis is bidirectional (ECP Reference, p171).
+- Severe periodontitis worsened glycemic control in type 2 diabetes over 2 to 4 years (CCP Reference, p360).
+- Cardiovascular complications: 82% with severe periodontitis, 21% without (CCP p361).
+- Infection raises insulin resistance, which may last weeks or months after recovery (CCP p362).
+- Scaling and root planing with doxycycline for 14 days improved control at 3 months; lost by 6 months (CCP p361).
+- Mechanical therapy alone often gives no change in glycemic control (CCP p361).
+- Tetracyclines also reduce glycation and matrix metalloproteinases (CCP p361).
+- Doxycycline 20 mg is host modulation, not an antibiotic (CCP p361; ECP p175).
+
+> [!TIP]
+> **Clinical Pearl:** The patient who gains most is the one with poor control and severe periodontitis. In well-controlled diabetes expect better gums, not a better HbA1c (CCP p361).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Influence of periodontal therapy on glycemic control. (Second half of the printed question in ECP p154; see Ch 17 for the first half)
+
+### Short Essay (5 marks)
+
+1. Two-way relationship between diabetes and periodontal disease. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. How does infection raise blood glucose? (Predicted)
+2. List six complications of diabetes. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p175)
+
+1. Use of doxycycline hyclate 20 mg for a period of time forms: **host modulation therapy** (key c).
+2. The sixth complication of diabetes mellitus is: **periodontitis** (key d).
+
+
+#### 2. The Bidirectional Relationship
+
+`[ECP p171]`
+
+1. Diabetes is associated with more **occurrence and progression** of periodontitis.
+2. Periodontal infection is associated with **poorer glycemic control**.
+
+**Six complications of diabetes (Box 18-2, Loe 1993)** `[CCP p360]`: 1. retinopathy, 2. nephropathy, 3. neuropathy, 4. macrovascular disease, 5. altered wound healing, 6. **periodontal disease**.
+
+- The American Diabetes Association recognizes that periodontal disease is common in diabetes; its Standards of Care include asking about **dental infections** `[CCP p360]`.
+
+
+#### 3. Mechanism: Infection and Insulin Resistance
+
+`[CCP p362; ECP p171-p172]`
+
+1. Acute bacterial and viral infection raises **insulin resistance**, with or without diabetes.
+2. Glucose cannot enter target cells; blood glucose rises; the pancreas must make more insulin.
+3. Resistance may last **weeks or months** after recovery (CCP).
+4. **Type 2:** already resistant, so control worsens considerably. **Type 1:** normal insulin doses may be inadequate (CCP).
+5. Chronic **gram-negative periodontal** infection may act the same way.
+6. Treatment that lowers bacteria and inflammation might **restore insulin sensitivity**.
+
+
+#### 4. Effect of Periodontitis on Diabetes
+
+`[CCP p360-p361]`
+
+- **Type 2, longitudinal:** severe periodontitis at baseline, more worsening of control over **2 to 4 years**.
+- **Complications:** severe periodontitis at baseline, more **kidney** and **macrovascular** disease over **1 to 11 years**, although glycemic control was similar.
+- One or more cardiovascular complications: **82%** against **21%**.
+- In both, periodontitis came **first**.
+
+
+#### 5. Effect of Periodontal Therapy
+
+`[CCP p361]`
+
+| Study | Result |
+|---|---|
+| **More than 40 years ago**, young adults with severe disease | Scaling and root planing, surgery, extractions and antibiotics: **less insulin needed** |
+| **Miller 1992**, type 1; scaling with doxycycline, 2 weeks | 5 patients improved in bleeding and **HbA1c**; 4 without periodontal improvement had no change |
+| **Placebo controlled**, poorly controlled type 2; scaling with doxycycline, 14 days | All improved periodontally. Doxycycline: fewer *P. gingivalis*, better control at **3 months**, back to baseline by **6 months**. Placebo: no change in control |
+| **Mechanical therapy alone**, moderately or well controlled | Better periodontium, usually **no** glycemic change |
+| **Low-dose doxycycline 20 mg** with scaling | Preliminary: better clinical results and short-term control |
+
+- Routine antibiotics in chronic periodontitis are **not justified**; poor control with severe periodontitis may be an exception. Antibiotics remain an **adjunct**.
+- **Why antibiotics may help** (mechanism unknown): residual bacteria removed; tetracyclines suppress **glycation** and **MMPs**.
+- 20 mg has no antibiotic effect and induces no resistance; see Ch 52.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- **82% against 21%** `[CCP p361]`.
+- Benefit at **3 months**, lost at **6** `[CCP p361]`.
+- **Insulin resistance** is the link `[CCP p362; ECP p171]`.
+- Some patients needed **less insulin** `[CCP p361, p365]`.
+
+
+#### 7. Must-Draw Diagram: Infection, Treatment and Glucose
+
+Draw two opposite paths after Figure 18-8: gram-negative periodontal infection, increased insulin resistance, worsened control; and periodontal treatment, decreased inflammation, improved insulin sensitivity, improved control `[CCP p362]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mechanical Therapy With and Without Doxycycline in Diabetes
+
+| Feature | With systemic doxycycline | Without |
+| --- | --- | --- |
+| **Periodontal status** | Improved | Improved |
+| **P. gingivalis** | Greater, longer reduction | Less reduction |
+| **Glycemic control** | Better at 3 months, baseline by 6 | Usually no change |
+| **Best candidate** | Poor control, severe periodontitis | Well-controlled patient |
+| **Source** | CCP p361 | CCP p361 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Opposite effects of periodontal infection and periodontal treatment on glycemia.
+
+
+### High-Yield Viva Voce Pearls
+- What is meant by a bidirectional relationship? (Answer: Diabetes worsens periodontitis and periodontal infection worsens glycemic control [ECP p171].)
+- How does infection raise blood glucose? (Answer: It increases tissue resistance to insulin [CCP p362; ECP p171].)
+- How long can infection-induced resistance last? (Answer: Weeks or even months after recovery [CCP p362].)
+- What happened to type 2 patients with severe periodontitis? (Answer: Glycemic control worsened over 2 to 4 years [CCP p360].)
+- How common were cardiovascular complications? (Answer: 82% with severe periodontitis against 21% without [CCP p361].)
+- Which drug improved control with scaling? (Answer: Systemic doxycycline for 14 days [CCP p361].)
+- How long did the improvement last? (Answer: It was present at 3 months and gone by 6 months [CCP p361].)
+- Does scaling alone improve HbA1c? (Answer: Usually not, especially in well-controlled patients [CCP p361].)
+- Why might tetracyclines help? (Answer: They suppress protein glycation and matrix metalloproteinases [CCP p361].)
+- What is doxycycline 20 mg? (Answer: Host modulation therapy without antibiotic effect [CCP p361; ECP p175].)
+- Name the six complications of diabetes. (Answer: Retinopathy, nephropathy, neuropathy, macrovascular disease, altered healing and periodontal disease [CCP p360].)
+- Are routine antibiotics justified in chronic periodontitis? (Answer: No, but poorly controlled diabetes with severe disease may be an exception [CCP p361].)
+- Why may a type 1 patient lose control in infection? (Answer: The usual insulin dose becomes inadequate [CCP p362].)
+
+
+---
+
+<a id='sys_ch18_pregnancy_outcome'></a>
+## Periodontal Infection & Pregnancy Outcome: Preterm Low Birth Weight, Bacterial Vaginosis, Preeclampsia & Treatment Trials
+**Category:** Periodontal Medicine | **Standard:** 10-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Low birth weight is under 2500 g; such infants are 40 times more likely to die in the neonatal period (CCP Reference, p362).
+- About one fourth of preterm low-birth-weight cases have none of the known risk factors (CCP p362).
+- Offenbacher: periodontitis gave a 7.5-fold risk of low birth weight (CCP p364; ECP Reference, p169).
+- Generalized periodontitis: 5-fold risk before 35 weeks, 7-fold before 32 weeks (CCP p364).
+- Fusobacterium nucleatum is the species most often isolated from amniotic fluid (CCP p362).
+- Final path: cytokines raise PGE2 and PGF2-alpha, which start labor (CCP p363).
+- Lopez: 1.8% low birth weight with treatment, 10.1% without (CCP p364).
+- Preeclampsia risk rises 2 to 2.5 times (CCP p364).
+
+> [!TIP]
+> **Clinical Pearl:** In the trial that cut low birth weight, scaling and root planing was completed before 28 weeks. Do not put off the pregnant patient with periodontitis until after delivery (CCP p364).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the role of periodontitis in adverse pregnancy outcome. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Periodontitis and preterm low birth weight. (Predicted)
+2. Bacterial vaginosis and preterm labor. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Define low birth weight. (Predicted)
+2. Role of prostaglandins in preterm labor. (Predicted)
+
+*Source: CCP Reference, Ch 18 (p362-p364); ECP Reference, Ch 13 (p169, p172-p173).*
+
+
+#### 2. The Problem
+
+`[CCP p362]`
+
+- **Low birth weight (LBW):** under **2500 g**. About **7%** of infants, but **two thirds** of neonatal deaths; **40 times** the neonatal death risk.
+- Survivors: congenital anomalies, respiratory disorders, neurodevelopmental disability.
+- **Primary cause:** preterm labor or **premature rupture of membranes (PROM)**.
+- **Known risk factors:** smoking, alcohol, drugs, poor prenatal care, race, low socioeconomic status, hypertension, high or low maternal age, diabetes, genitourinary infection. **Absent in about one fourth**.
+
+
+#### 3. Maternal Infection and Bacterial Vaginosis
+
+`[CCP p362-p363]`
+
+- Most maternal infections may be **subclinical**. **Bacteriuria** raises preterm delivery; antibiotics lower it.
+- **Group B streptococci** or *Bacteroides* in the vagina: more PROM, preterm delivery, LBW.
+- **Bacterial vaginosis:** the most common vaginal disorder of reproductive age. Lactobacilli are replaced by ***Gardnerella vaginalis***, *Prevotella*, *Bacteroides*, *Peptostreptococcus*, *Porphyromonas*, *Mobiluncus*. **Metronidazole** reduced preterm birth.
+- **Classic route:** **ascending** infection from vagina and endocervix.
+- Amniotic fluid is often **culture positive** without clinical infection; the commonest species is ***Fusobacterium nucleatum***.
+- *F. nucleatum* is uncommon in the vagina, common in periodontitis: suggests **hematogenous** spread. *Capnocytophaga* also points to the mouth. **Hill:** strains matched subgingival plaque more than the genital tract. **Oral-genital contact** is a third route.
+
+
+#### 4. Mechanism of Preterm Labor
+
+**Normal** `[CCP p362]`: amniotic **prostaglandins** rise steadily to a threshold that starts labor.
+
+**With infection** `[CCP p363]`
+
+1. Bacteria or LPS reach the amnion.
+2. Amnion and decidua produce **IL-1, TNF-alpha, IL-6**.
+3. **PGE2 and PGF2-alpha** rise early.
+4. **Preterm labor.**
+
+- **Chorioamnionitis** is strongly associated with PROM, yet many cases are **culture negative**: the host response, not only bacteria, matters.
+
+**Flowchart 13.3** `[ECP p172]`
+
+- Bacteria or mediators (TNF-alpha, IL-1 beta, PGE2) enter the circulation, alter amniotic tissue or fetus, and cause **inflammation**; **placental ischemia** adds to it.
+- **Arm 1:** complement, macrophages (also hemorrhage), TNF-alpha, **prostanoids**. **Arm 2:** IL-8, neutrophils, elastases, **corticotropin-releasing hormone** (also stress), prostanoids.
+- Prostanoids, with **oxytocin**, contract the uterus: **premature labor**. Proteases and elastases: **preterm rupture of membranes**.
+
+**Fig. 13.1** `[ECP p173]`: **direct** pathway (bacteria, byproducts) and **indirect** pathway (IL-1, IL-6, IL-8) meet in the bloodstream; acute-phase proteins; uterine contraction; rupture of membranes; preterm low birth weight.
+
+
+#### 5. Animal and Human Evidence
+
+**Animals** `[CCP p363-p364; ECP p172-p173]`
+
+- *P. gingivalis* in subcutaneous chambers: more **TNF-alpha, PGE2**, more fetal death, lower fetal weight, though the infection stayed local.
+- Intravenous *P. gingivalis* **LPS**: the same; **worse** if given before mating as well, so there is no immune protection.
+- Experimental periodontitis (hamster): lower fetal weight, more amniotic TNF-alpha and PGE2.
+- ECP prints the TNF-alpha and PGE2 paragraph under **stroke** (p173); it belongs to this animal model.
+
+**Humans** `[CCP p363-p364]`
+
+| Study | Finding |
+|---|---|
+| **Offenbacher**, 124 women (93 cases, 31 controls) | Attachment loss over 3 mm at 60% of sites or more: **7.5-fold** risk; more cases than from smoking or alcohol. ECP: "7.5 times" `[ECP p169]` |
+| **Over 1300 women**, prospective | Generalized periodontitis: **5-fold** before 35 weeks, **7-fold** before 32 weeks |
+| **Flora in LBW mothers** | More *A. actinomycetemcomitans*, *T. forsythia*, *P. gingivalis*, *T. denticola* |
+| **Crevicular fluid** | More PGE2 and IL-1; matches amniotic levels; suggested as a **less invasive** screen than amniocentesis |
+| **First births** | Higher fluid PGE2, **smaller** infant |
+
+**Preeclampsia** `[CCP p364]`: hypertensive disorder in **5% to 10%** of pregnancies, with placental vessel changes like atherosclerosis. Periodontitis raises risk **2 to 2.5 times**.
+
+
+#### 6. Treatment Trials
+
+`[CCP p364]`
+
+- **Lopez**, 351 women: scaling and root planing **before 28 weeks**, then prophylaxis every **2 weeks**: LBW **1.8%**. Treated only after delivery: **10.1%**.
+- **Jeffcoat:** fewer preterm births with mechanical therapy in pregnancy.
+- **Systematic review:** **moderate** evidence of association; a **causal** role is unclear.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- **2500 g**, **40 times** `[CCP p362]`.
+- **7.5-fold** `[CCP p364; ECP p169]`.
+- ***F. nucleatum*** in amniotic fluid `[CCP p362]`.
+- **1.8% against 10.1%** `[CCP p364]`.
+
+
+#### 8. Must-Draw Diagram: Periodontal Infection to Preterm Birth
+
+Draw the mouth and uterus joined by a blood vessel; label the direct path (bacteria, LPS) and the indirect path (IL-1, IL-6, IL-8, TNF-alpha), then prostaglandins, contraction, rupture of membranes and preterm low birth weight `[ECP p172-p173; CCP p363]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ascending vs Hematogenous Route to the Amniotic Fluid
+
+| Feature | Ascending | Hematogenous |
+| --- | --- | --- |
+| **Origin** | Vagina and endocervix | Oral cavity, periodontal pocket |
+| **Typical organisms** | Those of bacterial vaginosis | F. nucleatum, Capnocytophaga |
+| **Support** | Same species in vaginosis and amniotic fluid | Strains match subgingival plaque |
+| **Source** | CCP p362-p363 | CCP p363 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Direct and indirect paths from periodontal pocket to preterm birth.
+
+
+### High-Yield Viva Voce Pearls
+- Define low birth weight. (Answer: Under 2500 g at birth [CCP p362].)
+- What is the primary cause of low-birth-weight delivery? (Answer: Preterm labor or premature rupture of membranes [CCP p362].)
+- What did Offenbacher find? (Answer: A 7.5-fold increased risk with periodontitis [CCP p364; ECP p169].)
+- How was periodontitis defined in that study? (Answer: Attachment loss over 3 mm in at least 60% of sites [CCP p364].)
+- What is the risk before 32 weeks? (Answer: Sevenfold with generalized periodontitis [CCP p364].)
+- Which organism is most often found in amniotic fluid? (Answer: Fusobacterium nucleatum [CCP p362].)
+- What is bacterial vaginosis? (Answer: Replacement of vaginal lactobacilli by Gardnerella vaginalis and anaerobes [CCP p362].)
+- Which mediators start labor? (Answer: PGE2 and PGF2-alpha [CCP p363].)
+- What are the direct and indirect pathways? (Answer: Bacteria and byproducts, and proinflammatory cytokines, both through the bloodstream [ECP p173].)
+- What is chorioamnionitis? (Answer: Inflammation of the extraplacental membrane, strongly associated with PROM [CCP p363].)
+- What did Lopez show? (Answer: Low birth weight fell from 10.1% to 1.8% with treatment before 28 weeks [CCP p364].)
+- How does periodontitis affect preeclampsia? (Answer: It increases the risk 2 to 2.5 times [CCP p364].)
+- What noninvasive screen has been suggested? (Answer: IL-1 and PGE2 in gingival crevicular fluid [CCP p364].)
+- Is periodontitis a proven cause of preterm birth? (Answer: No, the association is moderate and causality is unclear [CCP p364].)
+
+
+---
+
+<a id='sys_ch18_respiratory_disease'></a>
+## Periodontal Infection & Respiratory Disease: COPD, Community & Hospital-Acquired Pneumonia
+**Category:** Periodontal Medicine | **Standard:** Short Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- COPD is airflow obstruction from chronic bronchitis or emphysema; smoking is the main risk factor (CCP Reference, p364).
+- COPD and periodontitis share neutrophil-driven tissue destruction (CCP p364; ECP Reference, p173-p174).
+- Severe periodontitis raised COPD risk only in current smokers in one large study (CCP p365).
+- Community-acquired pneumonia has no link with oral hygiene or periodontal disease (CCP p365; ECP p174).
+- Hospital-acquired pneumonia follows aspiration of oropharyngeal contents; 20% to 50% die (CCP p365).
+- Dental plaque is a reservoir of potential respiratory pathogens (CCP p366; ECP p174).
+- Oral hygiene measures can lower nosocomial pneumonia in high-risk patients: at least five trials (CCP p366).
+
+> [!TIP]
+> **Clinical Pearl:** In intensive care, plaque removal is lung care. Brushing and antimicrobial rinses reduce pneumonia in ventilated patients (CCP p366).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Short Essay (5 marks)
+
+1. Periodontal disease and respiratory infection. (Predicted)
+2. Periodontal disease and COPD. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. What are potential respiratory pathogens? (Predicted)
+2. What is selective decontamination? (Predicted)
+
+*Source: CCP Reference, Ch 18 (p364-p366); ECP Reference, Ch 13 (p173-p174).*
+
+
+#### 2. Chronic Obstructive Pulmonary Disease
+
+**COPD** `[CCP p364]`
+> "Chronic obstructive pulmonary disease (COPD) is characterized by airflow obstruction resulting from chronic bronchitis or emphysema."
+
+- Bronchial mucous glands enlarge; neutrophils and mononuclear cells gather in the lung `[CCP p364; ECP p173]`.
+- About **14 million** Americans; **tobacco smoking** is the primary risk factor `[CCP p364]`.
+
+**Shared mechanism** `[CCP p364; ECP p173-p174]`
+
+1. Chronic challenge: **bacteria** in periodontitis, **cigarette smoke** in COPD.
+2. **Neutrophils** release oxidative and hydrolytic enzymes.
+3. Tissue is destroyed; monocytes and macrophages add proinflammatory mediators (CCP).
+
+**Evidence**
+
+- Longitudinal: **more than 1100 men** `[CCP p364]` ("more than 100 men" in `[ECP p174]`). **23%** developed COPD in **25 years**; more baseline bone loss, more risk, independent of age and smoking `[CCP p364-p365]`.
+- Poor hygiene: more chronic bronchitis and emphysema `[CCP p365; ECP p174]`.
+- **Against:** a large epidemiologic study found no overall association; only **current smokers** with severe periodontitis had more COPD. Smoking may be an "**effect modifier**" `[CCP p365]`.
+- **Systematic review:** evidence **insufficient** `[CCP p365]`.
+
+
+#### 3. Pneumonia: Two Types
+
+**Pneumonia** `[CCP p365]`
+> "Pneumonia is an infection of the lungs caused by bacteria, viruses, fungi, or mycoplasma and is broadly categorized as either community-acquired or hospital-acquired pneumonia."
+
+- Lower airways are kept clean by host immune factors, **cough reflex**, **ciliary** transport and movement of secretions `[CCP p365]`.
+
+| Feature | Community acquired | Hospital acquired (nosocomial) |
+|---|---|---|
+| **Route** | Infectious aerosols, or aspiration | Aspiration of oropharyngeal contents |
+| **Organisms** | ***S. pneumoniae*, *H. influenzae***, also anaerobes | Gram-negative aerobes; many anaerobes of the pocket (CCP) |
+| **Outcome** | Antibiotics highly successful (CCP) | **20% to 50%** die (CCP) |
+| **At risk** | Community dwellers | Intensive care, ventilator: **more than half** after several days (CCP) |
+| **Link with periodontal disease** | **None** found | Yes, through plaque |
+
+`[CCP p365; ECP p174]`
+
+
+#### 4. Plaque as the Reservoir
+
+`[CCP p365-p366; ECP p174]`
+
+1. **Potential respiratory pathogens (PRPs)** live mainly in the **gastrointestinal tract** and may reach the oropharynx by **esophageal reflux**.
+2. Oropharyngeal colonization **increases with hospital stay**. Colonized patients have more nosocomial pneumonia (CCP).
+3. PRPs also colonize **supragingival plaque and buccal mucosa** in intensive care, where hygiene is poor; subgingival plaque may harbor them.
+4. **Aspiration** leads to pneumonia. Pocket **anaerobes** may start suppurative disease such as **pulmonary abscess**.
+
+
+#### 5. Prevention
+
+- **Selective decontamination:** systemic antibiotics with oral **nonabsorbable** antibiotics to eradicate PRPs from gut and oropharynx; mainly for **intubated, ventilated** patients; lowers pneumonia `[CCP p365]`.
+- Decontaminating the **oropharynx alone** works; the **gut alone** does not. So the oropharynx is the primary site `[CCP p365]`.
+- **Scannapieco**, systematic review: **toothbrushing and antimicrobial rinses** can reduce nosocomial pneumonia in intensive care and ventilated patients; at least **five** randomized trials `[CCP p366]`.
+- ECP is more cautious: **no published study** specifically shows more such infection in patients with periodontal disease `[ECP p174]`.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- **Community: no link. Hospital: link** `[CCP p365]`.
+- **PRPs** in plaque `[CCP p366; ECP p174]`.
+- **Oropharynx** is the key site `[CCP p365]`.
+- COPD evidence: **insufficient** `[CCP p365]`.
+
+
+#### 7. Must-Draw Diagram: Plaque to Lung
+
+Draw a head and chest outline: stomach reflux and dental plaque both feeding the oropharynx, then aspiration to the lung, with brushing and rinsing shown as the block `[CCP p365-p366; ECP p174]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### COPD vs Periodontitis: Shared Pathogenesis
+
+| Feature | COPD | Periodontitis |
+| --- | --- | --- |
+| **Chronic challenge** | Cigarette smoke | Bacteria |
+| **Main cell** | Neutrophil | Neutrophil |
+| **Tissue damage** | Oxidative and hydrolytic enzymes | Oxidative and hydrolytic enzymes |
+| **Source** | CCP p364; ECP p173-p174 | CCP p364; ECP p173-p174 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Plaque and reflux to oropharynx, aspiration to lung.
+
+
+### High-Yield Viva Voce Pearls
+- What is COPD? (Answer: Airflow obstruction from chronic bronchitis or emphysema [CCP p364; ECP p173].)
+- What is the main risk factor for COPD? (Answer: Tobacco smoking [CCP p364].)
+- What do COPD and periodontitis share? (Answer: Neutrophil influx with release of oxidative and hydrolytic enzymes [CCP p364; ECP p173-p174].)
+- What is an effect modifier here? (Answer: Smoking, which may be needed for periodontitis to raise COPD risk [CCP p365].)
+- Is community-acquired pneumonia linked with periodontal disease? (Answer: No association has been found [CCP p365; ECP p174].)
+- Name the common community organisms. (Answer: Streptococcus pneumoniae and Haemophilus influenzae [CCP p365; ECP p174].)
+- How does hospital-acquired pneumonia arise? (Answer: By aspiration of oropharyngeal contents [CCP p365; ECP p174].)
+- What is its mortality? (Answer: 20% to 50% [CCP p365].)
+- What are PRPs? (Answer: Potential respiratory pathogens that colonize the oropharynx and plaque [CCP p365-p366; ECP p174].)
+- Where do PRPs mostly live? (Answer: In the gastrointestinal tract [CCP p365; ECP p174].)
+- What is selective decontamination? (Answer: Systemic with nonabsorbable oral antibiotics to eradicate PRPs [CCP p365].)
+- Which site must be decontaminated? (Answer: The oropharynx; the gut alone does not help [CCP p365].)
+- Can oral hygiene prevent pneumonia? (Answer: Yes, in high-risk hospital patients, in at least five trials [CCP p366].)
 
 
 ---
@@ -44411,6 +45277,35 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Papillon-Lefevre neutrophils | No significant change `[p339]` | Not stated | CCP also lists it as secondary neutrophil impairment `[p337]` |
 | Chediak-Higashi | Aggressive periodontitis `[p338]` | Severe gingival inflammation `[p148]` | Both kept |
 | Sex hormones and teeth | Mobility unchanged in menstruation `[p328]` | Not stated | Raised in pregnancy |
+
+
+#### 56. Periodontal Medicine, Ch 18 Periodontal Infection & Systemic Health: Numbers & Conflicts
+
+| Parameter | Value | Source |
+|---|---|---|
+| Hunter's theory | **1900** | `[CCP p353]` |
+| Mortality, over 21% bone loss | **70%** higher; smoking **52%** | `[CCP p355]` |
+| CHD, periodontitis | **25%** higher; men 25 to 49 **70%** | `[CCP p356]` |
+| CHD, probing over 3 mm on all teeth | More than **3-fold** | `[CCP p356]` |
+| Meta-analysis (Janket) | **19%**; under 65 years **44%** | `[CCP p356]` |
+| Endocarditis without a procedure | **8%** | `[CCP p357; ECP p171]` |
+| Stroke | About **3-fold** | `[CCP p360]` |
+| Dental infection in stroke | **25%** against **2.5%** | `[CCP p360; ECP p173]` |
+| Diabetes, cardiovascular complications | **82%** against **21%** | `[CCP p361]` |
+| Low birth weight | Under **2500 g**; risk **7.5-fold** | `[CCP p362, p364; ECP p169]` |
+| Preterm birth | **5-fold** before 35 weeks, **7-fold** before 32 | `[CCP p364]` |
+| Treatment in pregnancy (Lopez) | **1.8%** against **10.1%** | `[CCP p364]` |
+| Preeclampsia | **2 to 2.5-fold** | `[CCP p364]` |
+| Nosocomial pneumonia, death | **20% to 50%** | `[CCP p365]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| COPD longitudinal study | More than **1100** men `[p364]` | More than **100** men `[p174]` | Both kept; ECP probably dropped a digit |
+| Nosocomial pneumonia | Oral hygiene lowers it, five trials `[p366]` | No published study shows more risk in periodontal disease `[p174]` | Different questions; both kept |
+| COPD | Evidence insufficient `[p365]` | To be confirmed by further research `[p174]` | Agree in effect |
+| Origin of the theory | William Hunter, 1900 `[p353]` | W. D. Miller and Hunter `[p169]` | Both kept |
+| TNF-alpha and PGE2 paragraph | Under pregnancy `[p363]` | Printed under stroke `[p173]` | ECP misplaced |
+| CHD causality | Unclear `[p356]` | Studies "support the concept" of a risk factor `[p170]` | CCP also prints this sentence |
 
 
 ### High-Yield Viva Voce Pearls

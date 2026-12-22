@@ -1360,6 +1360,34 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Papillon-Lefevre neutrophils | No significant change `[p339]` | Not stated | CCP also lists it as secondary neutrophil impairment `[p337]` |
 | Chediak-Higashi | Aggressive periodontitis `[p338]` | Severe gingival inflammation `[p148]` | Both kept |
 | Sex hormones and teeth | Mobility unchanged in menstruation `[p328]` | Not stated | Raised in pregnancy |"""
+            },
+            {
+                "title": "56. Periodontal Medicine, Ch 18 Periodontal Infection & Systemic Health: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Hunter's theory | **1900** | `[CCP p353]` |
+| Mortality, over 21% bone loss | **70%** higher; smoking **52%** | `[CCP p355]` |
+| CHD, periodontitis | **25%** higher; men 25 to 49 **70%** | `[CCP p356]` |
+| CHD, probing over 3 mm on all teeth | More than **3-fold** | `[CCP p356]` |
+| Meta-analysis (Janket) | **19%**; under 65 years **44%** | `[CCP p356]` |
+| Endocarditis without a procedure | **8%** | `[CCP p357; ECP p171]` |
+| Stroke | About **3-fold** | `[CCP p360]` |
+| Dental infection in stroke | **25%** against **2.5%** | `[CCP p360; ECP p173]` |
+| Diabetes, cardiovascular complications | **82%** against **21%** | `[CCP p361]` |
+| Low birth weight | Under **2500 g**; risk **7.5-fold** | `[CCP p362, p364; ECP p169]` |
+| Preterm birth | **5-fold** before 35 weeks, **7-fold** before 32 | `[CCP p364]` |
+| Treatment in pregnancy (Lopez) | **1.8%** against **10.1%** | `[CCP p364]` |
+| Preeclampsia | **2 to 2.5-fold** | `[CCP p364]` |
+| Nosocomial pneumonia, death | **20% to 50%** | `[CCP p365]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| COPD longitudinal study | More than **1100** men `[p364]` | More than **100** men `[p174]` | Both kept; ECP probably dropped a digit |
+| Nosocomial pneumonia | Oral hygiene lowers it, five trials `[p366]` | No published study shows more risk in periodontal disease `[p174]` | Different questions; both kept |
+| COPD | Evidence insufficient `[p365]` | To be confirmed by further research `[p174]` | Agree in effect |
+| Origin of the theory | William Hunter, 1900 `[p353]` | W. D. Miller and Hunter `[p169]` | Both kept |
+| TNF-alpha and PGE2 paragraph | Under pregnancy `[p363]` | Printed under stroke `[p173]` | ECP misplaced |
+| CHD causality | Unclear `[p356]` | Studies "support the concept" of a risk factor `[p170]` | CCP also prints this sentence |"""
             }
         ],
         "comparisons": [],

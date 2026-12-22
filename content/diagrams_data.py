@@ -9881,6 +9881,267 @@ _SCHEMATICS = {
 <text x="526.0" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Excess: hypercementosis</text>
 <text x="526.0" y="347.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Lack: crowding</text>
 <text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">Lamina dura is also lost in Paget disease, fibrous dysplasia and osteomalacia</text>
+</svg>""",
+    "sys_ch18_periodontal_medicine_concept": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Pocket to Distant Organs (after ECP p169-p170, CCP p353-p355)</text>
+<path d="M75.0,143.0 L46.0,143.0 L46.0,210.0 L84.0,210.0 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M74.0,141.0 L72.0,110.0 Q62.0,104.0 58.0,124.0 L46.0,132.0 L46.0,142.0 Z" fill="#f87171" stroke="#be123c" stroke-width="1.4"/>
+<path d="M109.0,143.0 L138.0,143.0 L138.0,210.0 L100.0,210.0 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M110.0,141.0 L112.0,110.0 Q122.0,104.0 126.0,124.0 L138.0,132.0 L138.0,142.0 Z" fill="#f87171" stroke="#be123c" stroke-width="1.4"/>
+<path d="M75.0,118.0 L82.0,194.0 Q92.0,210.0 102.0,194.0 L109.0,118.0 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M75.0,118.0 Q66.0,88.0 77.0,72.0 Q92.0,84.0 107.0,72.0 Q118.0,88.0 109.0,118.0 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<text x="92" y="262" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Ulcerated pocket lining</text>
+<text x="92" y="276" font-size="9" fill="#1e293b" text-anchor="middle">Total area: an adult palm</text>
+<rect x="196" y="60" width="60" height="220" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2" rx="26"/>
+<text x="226" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bloodstream</text>
+<rect x="272" y="60" width="162" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="353.0" y="88.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Metastatic infection</text>
+<text x="353.0" y="100.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Transient bacteremia</text>
+<rect x="272" y="140" width="162" height="60" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="353.0" y="168.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Metastatic injury</text>
+<text x="353.0" y="180.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Circulating toxins, LPS</text>
+<rect x="272" y="220" width="162" height="60" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="353.0" y="248.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Metastatic inflammation</text>
+<text x="353.0" y="260.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Injury from oral bacteria</text>
+<line x1="140" y1="120" x2="194" y2="120" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="194.0,120.0 187.6,117.1 187.6,122.9" fill="#b91c1c"/>
+<line x1="140" y1="165" x2="194" y2="165" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="194.0,165.0 187.6,162.1 187.6,167.9" fill="#b45309"/>
+<line x1="140" y1="210" x2="194" y2="210" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="194.0,210.0 187.6,207.1 187.6,212.9" fill="#6d28d9"/>
+<line x1="257" y1="90" x2="270" y2="90" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="270.0,90.0 263.6,87.1 263.6,92.9" fill="#b91c1c"/>
+<line x1="257" y1="170" x2="270" y2="170" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="270.0,170.0 263.6,167.1 263.6,172.9" fill="#b45309"/>
+<line x1="257" y1="250" x2="270" y2="250" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="270.0,250.0 263.6,247.1 263.6,252.9" fill="#6d28d9"/>
+<rect x="462" y="50" width="166" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="545.0" y="73.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Heart and brain</text>
+<text x="545.0" y="85.2" font-size="8.5" fill="#1e293b" text-anchor="middle">CHD, infarction, stroke</text>
+<rect x="462" y="110" width="166" height="50" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="545.0" y="133.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Pancreas</text>
+<text x="545.0" y="145.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Poor glycemic control</text>
+<rect x="462" y="170" width="166" height="50" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="545.0" y="193.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Uterus</text>
+<text x="545.0" y="205.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Preterm low birth weight</text>
+<rect x="462" y="230" width="166" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="545.0" y="253.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Lungs</text>
+<text x="545.0" y="265.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Hospital pneumonia, COPD</text>
+<line x1="436" y1="90" x2="447" y2="90" stroke="#334155" stroke-width="1.4"/>
+<line x1="436" y1="170" x2="447" y2="170" stroke="#334155" stroke-width="1.4"/>
+<line x1="436" y1="250" x2="447" y2="250" stroke="#334155" stroke-width="1.4"/>
+<line x1="447" y1="75" x2="447" y2="255" stroke="#334155" stroke-width="1.4"/>
+<line x1="447" y1="75" x2="460" y2="75" stroke="#475569" stroke-width="1.6"/>
+<polygon points="460.0,75.0 453.6,72.1 453.6,77.9" fill="#475569"/>
+<line x1="447" y1="135" x2="460" y2="135" stroke="#475569" stroke-width="1.6"/>
+<polygon points="460.0,135.0 453.6,132.1 453.6,137.9" fill="#475569"/>
+<line x1="447" y1="195" x2="460" y2="195" stroke="#475569" stroke-width="1.6"/>
+<polygon points="460.0,195.0 453.6,192.1 453.6,197.9" fill="#475569"/>
+<line x1="447" y1="255" x2="460" y2="255" stroke="#475569" stroke-width="1.6"/>
+<polygon points="460.0,255.0 453.6,252.1 453.6,257.9" fill="#475569"/>
+<rect x="16" y="300" width="300" height="56" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="320.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Evidence, weak to strong</text>
+<text x="166.0" y="332.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Case report, cross-sectional, longitudinal,</text>
+<text x="166.0" y="344.0" font-size="8.5" fill="#1e293b" text-anchor="middle">randomized intervention trial</text>
+<rect x="328" y="300" width="300" height="56" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="320.5" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Focal infection theory</text>
+<text x="478.0" y="332.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Hunter 1900: extract the teeth</text>
+<text x="478.0" y="344.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Rejected in the 1940s and 1950s</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">A modifiable risk factor, not a proven cause</text>
+</svg>""",
+    "sys_ch18_cardiovascular_stroke": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontitis and the Arterial Wall (after CCP p356-p360, ECP p170-p171)</text>
+<rect x="16" y="172" width="608" height="24" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="16" y="196" width="608" height="12" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="0"/>
+<rect x="16" y="208" width="608" height="56" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="0"/>
+<text x="22" y="188" font-size="9" fill="#1e293b" text-anchor="start" font-weight="bold">Endothelium</text>
+<text x="22" y="256" font-size="9" fill="#1e293b" text-anchor="start" font-weight="bold">Media: smooth muscle</text>
+<rect x="16" y="60" width="608" height="112" fill="#fff1f2" stroke="#fda4af" stroke-width="1.2" rx="0"/>
+<text x="22" y="74" font-size="9.5" fill="#b91c1c" text-anchor="start" font-weight="bold">Lumen</text>
+<circle cx="110" cy="128" r="12" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="150" cy="158" r="12" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<line x1="118" y1="138" x2="140" y2="150" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="140.0,150.0 135.8,144.4 133.0,149.4" fill="#4338ca"/>
+<text x="130" y="104" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">1. Monocyte sticks</text>
+<circle cx="262" cy="204" r="16" fill="#fef9c3" stroke="#a16207" stroke-width="1.2"/>
+<circle cx="257" cy="200" r="4" fill="#ffffff" stroke="#a16207" stroke-width="1.2"/>
+<circle cx="267" cy="207" r="4" fill="#ffffff" stroke="#a16207" stroke-width="1.2"/>
+<circle cx="262" cy="210" r="3" fill="#ffffff" stroke="#a16207" stroke-width="1.2"/>
+<text x="262" y="160" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2. Foam cell: oxidized LDL</text>
+<path d="M340,172 Q420,96 510,172 L510,210 L340,210 Z" fill="#fbbf24" stroke="#92400e" stroke-width="1.6"/>
+<text x="425" y="162" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">3. Plaque</text>
+<text x="425" y="178" font-size="9" fill="#1e293b" text-anchor="middle">IL-1, TNF, PGE2</text>
+<ellipse cx="360" cy="232" rx="13" ry="4" fill="#f87171" stroke="#991b1b" stroke-width="1.2"/>
+<ellipse cx="394" cy="232" rx="13" ry="4" fill="#f87171" stroke="#991b1b" stroke-width="1.2"/>
+<ellipse cx="428" cy="232" rx="13" ry="4" fill="#f87171" stroke="#991b1b" stroke-width="1.2"/>
+<ellipse cx="462" cy="232" rx="13" ry="4" fill="#f87171" stroke="#991b1b" stroke-width="1.2"/>
+<ellipse cx="496" cy="232" rx="13" ry="4" fill="#f87171" stroke="#991b1b" stroke-width="1.2"/>
+<text x="430" y="252" font-size="9" fill="#1e293b" text-anchor="middle">4. Growth factors: muscle multiplies</text>
+<path d="M446,133 Q456,100 492,106 Q524,118 504,160 Q478,140 446,133 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.4"/>
+<text x="556" y="92" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">5. Rupture, thrombus</text>
+<circle cx="596" cy="124" r="7" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<text x="594" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Embolus</text>
+<rect x="16" y="280" width="196" height="72" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="302.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal infection</text>
+<text x="114.0" y="314.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Gram-negative bacteremia, LPS</text>
+<text x="114.0" y="326.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Raises ICAM-1, VCAM-1, ELAM-1</text>
+<text x="114.0" y="337.8" font-size="8.5" fill="#1e293b" text-anchor="middle">S. sanguis, P. gingivalis: PAAP</text>
+<rect x="222" y="280" width="196" height="72" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="302.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Liver response</text>
+<text x="320.0" y="314.8" font-size="8.5" fill="#1e293b" text-anchor="middle">C-reactive protein, fibrinogen</text>
+<text x="320.0" y="326.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood more viscous</text>
+<text x="320.0" y="337.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Tissue factor, complement</text>
+<rect x="428" y="280" width="196" height="72" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="302.8" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Result</text>
+<text x="526.0" y="314.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Angina, infarction, stroke</text>
+<text x="526.0" y="326.2" font-size="8.5" fill="#1e293b" text-anchor="middle">CHD 19% higher (Janket)</text>
+<text x="526.0" y="337.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Stroke about 3 times</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Association is moderate; cause is not proved</text>
+</svg>""",
+    "sys_ch18_glycemic_control": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Infection, Treatment and Blood Glucose (after CCP p361-p362, ECP p171-p172)</text>
+<rect x="16" y="40" width="298" height="208" fill="#fff7f7" stroke="#b91c1c" stroke-width="1.2" rx="8"/>
+<rect x="326" y="40" width="298" height="208" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="8"/>
+<text x="165" y="58" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Untreated</text>
+<text x="475" y="58" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Treated</text>
+<rect x="40" y="68" width="250" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="86.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Gram-negative periodontal infection</text>
+<text x="165.0" y="98.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Persistent bacterial challenge</text>
+<line x1="165" y1="110" x2="165" y2="126" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="165.0,126.0 167.9,119.6 162.1,119.6" fill="#b91c1c"/>
+<rect x="40" y="128" width="250" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="146.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Insulin resistance rises</text>
+<text x="165.0" y="158.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Glucose cannot enter cells</text>
+<line x1="165" y1="170" x2="165" y2="186" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="165.0,186.0 167.9,179.6 162.1,179.6" fill="#b91c1c"/>
+<rect x="40" y="188" width="250" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="210.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Glycemic control worsens</text>
+<text x="165.0" y="222.2" font-size="8.5" fill="#1e293b" text-anchor="middle">2 to 4 years, severe periodontitis</text>
+<rect x="350" y="68" width="250" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="86.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Scaling, root planing, doxycycline</text>
+<text x="475.0" y="98.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Fewer bacteria, less inflammation</text>
+<line x1="475" y1="110" x2="475" y2="126" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="475.0,126.0 477.9,119.6 472.1,119.6" fill="#15803d"/>
+<rect x="350" y="128" width="250" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="146.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Insulin sensitivity improves</text>
+<text x="475.0" y="158.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Hypothesis supported by several trials</text>
+<line x1="475" y1="170" x2="475" y2="186" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="475.0,186.0 477.9,179.6 472.1,179.6" fill="#15803d"/>
+<rect x="350" y="188" width="250" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="210.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Glycemic control improves</text>
+<text x="475.0" y="222.2" font-size="8.5" fill="#1e293b" text-anchor="middle">3 months; baseline by 6 months</text>
+<rect x="16" y="258" width="298" height="46" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="279.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Cardiovascular complications</text>
+<text x="165.0" y="291.2" font-size="8.5" fill="#1e293b" text-anchor="middle">82% with severe periodontitis, 21% without</text>
+<rect x="326" y="258" width="298" height="46" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="279.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Scaling alone, good control</text>
+<text x="475.0" y="291.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Better gingiva, usually no glycemic change</text>
+<text x="320" y="320" font-size="9" fill="#64748b" text-anchor="middle">Greatest benefit: poor control with severe periodontitis</text>
+</svg>""",
+    "sys_ch18_pregnancy_outcome": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Infection to Preterm Birth (after ECP p172-p173, CCP p363)</text>
+<rect x="230" y="38" width="180" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="56.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontitis in pregnancy</text>
+<text x="320.0" y="68.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Remote gram-negative infection</text>
+<line x1="280" y1="80" x2="170" y2="96" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="170.0,96.0 176.7,97.9 175.9,92.3" fill="#b91c1c"/>
+<line x1="360" y1="80" x2="470" y2="96" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="470.0,96.0 464.1,92.3 463.3,97.9" fill="#b91c1c"/>
+<rect x="60" y="98" width="220" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="170.0" y="116.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Direct: bacteria, LPS</text>
+<text x="170.0" y="128.2" font-size="8.5" fill="#1e293b" text-anchor="middle">F. nucleatum in amniotic fluid</text>
+<rect x="360" y="98" width="220" height="40" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="470.0" y="116.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Indirect: cytokines</text>
+<text x="470.0" y="128.2" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1, IL-6, IL-8, TNF-alpha</text>
+<line x1="170" y1="140" x2="250" y2="158" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="250.0,158.0 244.4,153.8 243.1,159.4" fill="#b91c1c"/>
+<line x1="470" y1="140" x2="390" y2="158" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="390.0,158.0 396.9,159.4 395.6,153.8" fill="#6d28d9"/>
+<rect x="200" y="160" width="240" height="26" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2" rx="13"/>
+<text x="320" y="177" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bloodstream</text>
+<line x1="320" y1="188" x2="320" y2="202" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,202.0 322.9,195.6 317.1,195.6" fill="#475569"/>
+<rect x="200" y="204" width="240" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="222.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Amnion and decidua inflamed</text>
+<text x="320.0" y="234.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Acute-phase proteins, cytokines</text>
+<line x1="270" y1="246" x2="190" y2="262" stroke="#475569" stroke-width="1.6"/>
+<polygon points="190.0,262.0 196.8,263.5 195.7,257.9" fill="#475569"/>
+<line x1="370" y1="246" x2="450" y2="262" stroke="#475569" stroke-width="1.6"/>
+<polygon points="450.0,262.0 444.3,257.9 443.2,263.5" fill="#475569"/>
+<rect x="60" y="264" width="240" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="180.0" y="284.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">PGE2 and PGF2-alpha rise early</text>
+<text x="180.0" y="296.2" font-size="8.5" fill="#1e293b" text-anchor="middle">With oxytocin the uterus contracts</text>
+<rect x="340" y="264" width="240" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="460.0" y="284.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Elastases and proteases</text>
+<text x="460.0" y="296.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Membranes rupture early</text>
+<line x1="190" y1="310" x2="260" y2="326" stroke="#475569" stroke-width="1.6"/>
+<polygon points="260.0,326.0 254.4,321.8 253.1,327.4" fill="#475569"/>
+<line x1="450" y1="310" x2="380" y2="326" stroke="#475569" stroke-width="1.6"/>
+<polygon points="380.0,326.0 386.9,327.4 385.6,321.8" fill="#475569"/>
+<rect x="200" y="328" width="240" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="348.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Preterm low birth weight</text>
+<text x="320.0" y="360.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Under 2500 g; risk 7.5-fold</text>
+<rect x="14" y="326" width="170" height="48" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="99.0" y="348.2" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Also reach amnion</text>
+<text x="99.0" y="360.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Ascending vaginal infection</text>
+<rect x="456" y="326" width="170" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="541.0" y="348.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Lopez trial</text>
+<text x="541.0" y="360.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Treated 1.8%, untreated 10.1%</text>
+<text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">The trial that reduced low birth weight treated before 28 weeks</text>
+</svg>""",
+    "sys_ch18_respiratory_disease": """<svg viewBox="0 0 640 374" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="374" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Plaque, Oropharynx and Lung (after CCP p364-p366, ECP p173-p174)</text>
+<path d="M250,60 Q320,24 366,70 Q384,104 366,130 L380,146 L360,150 L356,170 L330,174 L332,204 L420,226 L436,340 L196,340 L210,226 L282,204 L282,170 Q236,130 250,60 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.6"/>
+<path d="M300,132 L360,140 L356,150 L300,148 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<rect x="326" y="128" width="7" height="11" fill="#ffffff" stroke="#64748b" stroke-width="1.2" rx="1"/>
+<rect x="336" y="129" width="7" height="11" fill="#ffffff" stroke="#64748b" stroke-width="1.2" rx="1"/>
+<rect x="346" y="130" width="7" height="11" fill="#ffffff" stroke="#64748b" stroke-width="1.2" rx="1"/>
+<circle cx="329" cy="140" r="3" fill="#65a30d" stroke="#3f6212" stroke-width="1.2"/>
+<circle cx="341" cy="141" r="3" fill="#65a30d" stroke="#3f6212" stroke-width="1.2"/>
+<path d="M296,150 L312,150 L312,240 L296,240 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<path d="M296,240 Q242,236 236,318 L292,318 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M312,240 Q366,236 372,318 L318,318 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<text x="264" y="296" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Lung</text>
+<text x="346" y="296" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Lung</text>
+<line x1="304" y1="160" x2="304" y2="236" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="304.0,236.0 306.9,229.6 301.1,229.6" fill="#b91c1c"/>
+<circle cx="262" cy="270" r="4" fill="#65a30d" stroke="#3f6212" stroke-width="1.2"/>
+<circle cx="344" cy="268" r="4" fill="#65a30d" stroke="#3f6212" stroke-width="1.2"/>
+<circle cx="280" cy="282" r="4" fill="#65a30d" stroke="#3f6212" stroke-width="1.2"/>
+<rect x="16" y="60" width="184" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="108.0" y="79.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Dental plaque</text>
+<text x="108.0" y="91.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Reservoir of respiratory</text>
+<text x="108.0" y="103.0" font-size="8.5" fill="#1e293b" text-anchor="middle">pathogens in intensive care</text>
+<line x1="202" y1="90" x2="324" y2="138" stroke="#15803d" stroke-width="1.4"/>
+<rect x="16" y="134" width="184" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="108.0" y="153.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Reflux from the gut</text>
+<text x="108.0" y="165.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Main home of the pathogens</text>
+<text x="108.0" y="177.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Reaches the oropharynx</text>
+<line x1="202" y1="160" x2="296" y2="160" stroke="#b45309" stroke-width="1.4"/>
+<rect x="16" y="226" width="170" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="101.0" y="245.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Aspiration</text>
+<text x="101.0" y="257.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Hospital pneumonia</text>
+<text x="101.0" y="269.0" font-size="8.5" fill="#1e293b" text-anchor="middle">20% to 50% die</text>
+<line x1="188" y1="252" x2="300" y2="210" stroke="#b91c1c" stroke-width="1.4"/>
+<rect x="448" y="60" width="178" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="537.0" y="79.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">The block</text>
+<text x="537.0" y="91.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Toothbrushing, rinses</text>
+<text x="537.0" y="103.0" font-size="8.5" fill="#1e293b" text-anchor="middle">At least five trials</text>
+<rect x="448" y="134" width="178" height="54" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="537.0" y="153.5" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Community pneumonia</text>
+<text x="537.0" y="165.5" font-size="8.5" fill="#1e293b" text-anchor="middle">No link with</text>
+<text x="537.0" y="177.0" font-size="8.5" fill="#1e293b" text-anchor="middle">periodontal disease</text>
+<rect x="448" y="226" width="178" height="66" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="537.0" y="245.8" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">COPD</text>
+<text x="537.0" y="257.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Smoke or bacteria:</text>
+<text x="537.0" y="269.2" font-size="8.5" fill="#1e293b" text-anchor="middle">neutrophil enzymes destroy</text>
+<text x="537.0" y="280.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Evidence insufficient</text>
+<text x="320" y="364" font-size="9" fill="#64748b" text-anchor="middle">Decontaminating the oropharynx works; the gut alone does not</text>
 </svg>"""
 }
 
@@ -20945,6 +21206,304 @@ FLASHCARDS = {
         {
             "q": "What does hypopituitarism cause?",
             "a": "Crowding and malposition of teeth [ECP p151]."
+        }
+    ],
+    "sys_ch18_periodontal_medicine_concept": [
+        {
+            "q": "Define periodontal medicine.",
+            "a": "The branch of periodontology that studies the dynamic relationship between periodontal and systemic diseases [ECP p170]."
+        },
+        {
+            "q": "Who proposed the focal infection idea in 1900?",
+            "a": "William Hunter, a British physician [CCP p353]."
+        },
+        {
+            "q": "Who else is linked with the era of focal infection?",
+            "a": "Willoughby D. Miller [ECP p169]."
+        },
+        {
+            "q": "What is focal infection?",
+            "a": "A nidus of infection that affects distant sites through the bloodstream [ECP p169]."
+        },
+        {
+            "q": "Why did the theory fail?",
+            "a": "Extraction did not cure the systemic diseases and there was little scientific evidence [CCP p353; ECP p169]."
+        },
+        {
+            "q": "What was subinfection?",
+            "a": "Hunter's low-grade effect of oral toxins over a long time [CCP p353; ECP p169]."
+        },
+        {
+            "q": "Name the three pathways.",
+            "a": "Metastatic infection, metastatic injury and metastatic inflammation [ECP p170]."
+        },
+        {
+            "q": "Which study is the weakest evidence?",
+            "a": "The case report [CCP p354]."
+        },
+        {
+            "q": "Which study is the strongest?",
+            "a": "The randomized controlled intervention trial [CCP p354]."
+        },
+        {
+            "q": "How large is the exposed pocket epithelium?",
+            "a": "About the palm of an adult hand in generalized moderate periodontitis [CCP p355]."
+        },
+        {
+            "q": "How do bacteria enter the circulation?",
+            "a": "Through ulcerated sulcular epithelium [CCP p355]."
+        },
+        {
+            "q": "What did the VA study show?",
+            "a": "More than 21% bone loss carried a 70% higher risk of death [CCP p355]."
+        },
+        {
+            "q": "Are bacteria enough to cause periodontitis?",
+            "a": "No, a susceptible host is also needed [CCP p353]."
+        },
+        {
+            "q": "What is the practical advantage of periodontal infection as a risk factor?",
+            "a": "It is readily modifiable [CCP p367]."
+        },
+        {
+            "q": "Name two serum markers of systemic inflammation.",
+            "a": "C-reactive protein and fibrinogen [CCP p365]."
+        }
+    ],
+    "sys_ch18_cardiovascular_stroke": [
+        {
+            "q": "By how much does periodontitis raise the risk of CHD?",
+            "a": "25% in a national sample and 19% in a meta-analysis [CCP p356]."
+        },
+        {
+            "q": "Which age group had the greatest increase?",
+            "a": "Men aged 25 to 49 years, 70% [CCP p356]."
+        },
+        {
+            "q": "Has treating periodontitis been shown to prevent heart disease?",
+            "a": "No, the evidence is insufficient [CCP p356]."
+        },
+        {
+            "q": "What did Mattila show?",
+            "a": "Severity of dental disease correlates with coronary atheromatosis [CCP p356; ECP p170]."
+        },
+        {
+            "q": "Which plasma protein is the main cause of hypercoagulability?",
+            "a": "Fibrinogen [CCP p356]."
+        },
+        {
+            "q": "Which clotting factor is raised with poor oral health?",
+            "a": "Factor VIII/von Willebrand factor [CCP p357]."
+        },
+        {
+            "q": "What is PAAP?",
+            "a": "Platelet aggregation-associated protein on some strains of S. sanguis and P. gingivalis [CCP p357]."
+        },
+        {
+            "q": "What are foam cells?",
+            "a": "Monocytes engorged with oxidized LDL [CCP p358]."
+        },
+        {
+            "q": "Name the adhesion molecules.",
+            "a": "ICAM-1, ELAM-1 and VCAM-1 [CCP p358]."
+        },
+        {
+            "q": "How much endocarditis is linked with dental disease without a procedure?",
+            "a": "About 8% [CCP p357; ECP p171]."
+        },
+        {
+            "q": "How does chewing affect endotoxemia?",
+            "a": "It is four times more likely in periodontitis [CCP p357]."
+        },
+        {
+            "q": "What is the hyperinflammatory phenotype?",
+            "a": "Monocytes that release excess IL-1, TNF-alpha and PGE2 in response to LPS [CCP p358]."
+        },
+        {
+            "q": "What does CRP do to macrophages?",
+            "a": "It makes them produce tissue factor, which stimulates coagulation [CCP p359]."
+        },
+        {
+            "q": "What proportion of atheromas contained periodontal pathogens?",
+            "a": "More than half [CCP p358]."
+        },
+        {
+            "q": "How much is stroke risk increased?",
+            "a": "About threefold [CCP p360]."
+        },
+        {
+            "q": "How soon before stroke was infection common?",
+            "a": "Within 1 week, five times more likely [CCP p360; ECP p172-p173]."
+        },
+        {
+            "q": "Which confounder is hardest to control?",
+            "a": "Smoking [CCP p356]."
+        }
+    ],
+    "sys_ch18_glycemic_control": [
+        {
+            "q": "What is meant by a bidirectional relationship?",
+            "a": "Diabetes worsens periodontitis and periodontal infection worsens glycemic control [ECP p171]."
+        },
+        {
+            "q": "How does infection raise blood glucose?",
+            "a": "It increases tissue resistance to insulin [CCP p362; ECP p171]."
+        },
+        {
+            "q": "How long can infection-induced resistance last?",
+            "a": "Weeks or even months after recovery [CCP p362]."
+        },
+        {
+            "q": "What happened to type 2 patients with severe periodontitis?",
+            "a": "Glycemic control worsened over 2 to 4 years [CCP p360]."
+        },
+        {
+            "q": "How common were cardiovascular complications?",
+            "a": "82% with severe periodontitis against 21% without [CCP p361]."
+        },
+        {
+            "q": "Which drug improved control with scaling?",
+            "a": "Systemic doxycycline for 14 days [CCP p361]."
+        },
+        {
+            "q": "How long did the improvement last?",
+            "a": "It was present at 3 months and gone by 6 months [CCP p361]."
+        },
+        {
+            "q": "Does scaling alone improve HbA1c?",
+            "a": "Usually not, especially in well-controlled patients [CCP p361]."
+        },
+        {
+            "q": "Why might tetracyclines help?",
+            "a": "They suppress protein glycation and matrix metalloproteinases [CCP p361]."
+        },
+        {
+            "q": "What is doxycycline 20 mg?",
+            "a": "Host modulation therapy without antibiotic effect [CCP p361; ECP p175]."
+        },
+        {
+            "q": "Name the six complications of diabetes.",
+            "a": "Retinopathy, nephropathy, neuropathy, macrovascular disease, altered healing and periodontal disease [CCP p360]."
+        },
+        {
+            "q": "Are routine antibiotics justified in chronic periodontitis?",
+            "a": "No, but poorly controlled diabetes with severe disease may be an exception [CCP p361]."
+        },
+        {
+            "q": "Why may a type 1 patient lose control in infection?",
+            "a": "The usual insulin dose becomes inadequate [CCP p362]."
+        }
+    ],
+    "sys_ch18_pregnancy_outcome": [
+        {
+            "q": "Define low birth weight.",
+            "a": "Under 2500 g at birth [CCP p362]."
+        },
+        {
+            "q": "What is the primary cause of low-birth-weight delivery?",
+            "a": "Preterm labor or premature rupture of membranes [CCP p362]."
+        },
+        {
+            "q": "What did Offenbacher find?",
+            "a": "A 7.5-fold increased risk with periodontitis [CCP p364; ECP p169]."
+        },
+        {
+            "q": "How was periodontitis defined in that study?",
+            "a": "Attachment loss over 3 mm in at least 60% of sites [CCP p364]."
+        },
+        {
+            "q": "What is the risk before 32 weeks?",
+            "a": "Sevenfold with generalized periodontitis [CCP p364]."
+        },
+        {
+            "q": "Which organism is most often found in amniotic fluid?",
+            "a": "Fusobacterium nucleatum [CCP p362]."
+        },
+        {
+            "q": "What is bacterial vaginosis?",
+            "a": "Replacement of vaginal lactobacilli by Gardnerella vaginalis and anaerobes [CCP p362]."
+        },
+        {
+            "q": "Which mediators start labor?",
+            "a": "PGE2 and PGF2-alpha [CCP p363]."
+        },
+        {
+            "q": "What are the direct and indirect pathways?",
+            "a": "Bacteria and byproducts, and proinflammatory cytokines, both through the bloodstream [ECP p173]."
+        },
+        {
+            "q": "What is chorioamnionitis?",
+            "a": "Inflammation of the extraplacental membrane, strongly associated with PROM [CCP p363]."
+        },
+        {
+            "q": "What did Lopez show?",
+            "a": "Low birth weight fell from 10.1% to 1.8% with treatment before 28 weeks [CCP p364]."
+        },
+        {
+            "q": "How does periodontitis affect preeclampsia?",
+            "a": "It increases the risk 2 to 2.5 times [CCP p364]."
+        },
+        {
+            "q": "What noninvasive screen has been suggested?",
+            "a": "IL-1 and PGE2 in gingival crevicular fluid [CCP p364]."
+        },
+        {
+            "q": "Is periodontitis a proven cause of preterm birth?",
+            "a": "No, the association is moderate and causality is unclear [CCP p364]."
+        }
+    ],
+    "sys_ch18_respiratory_disease": [
+        {
+            "q": "What is COPD?",
+            "a": "Airflow obstruction from chronic bronchitis or emphysema [CCP p364; ECP p173]."
+        },
+        {
+            "q": "What is the main risk factor for COPD?",
+            "a": "Tobacco smoking [CCP p364]."
+        },
+        {
+            "q": "What do COPD and periodontitis share?",
+            "a": "Neutrophil influx with release of oxidative and hydrolytic enzymes [CCP p364; ECP p173-p174]."
+        },
+        {
+            "q": "What is an effect modifier here?",
+            "a": "Smoking, which may be needed for periodontitis to raise COPD risk [CCP p365]."
+        },
+        {
+            "q": "Is community-acquired pneumonia linked with periodontal disease?",
+            "a": "No association has been found [CCP p365; ECP p174]."
+        },
+        {
+            "q": "Name the common community organisms.",
+            "a": "Streptococcus pneumoniae and Haemophilus influenzae [CCP p365; ECP p174]."
+        },
+        {
+            "q": "How does hospital-acquired pneumonia arise?",
+            "a": "By aspiration of oropharyngeal contents [CCP p365; ECP p174]."
+        },
+        {
+            "q": "What is its mortality?",
+            "a": "20% to 50% [CCP p365]."
+        },
+        {
+            "q": "What are PRPs?",
+            "a": "Potential respiratory pathogens that colonize the oropharynx and plaque [CCP p365-p366; ECP p174]."
+        },
+        {
+            "q": "Where do PRPs mostly live?",
+            "a": "In the gastrointestinal tract [CCP p365; ECP p174]."
+        },
+        {
+            "q": "What is selective decontamination?",
+            "a": "Systemic with nonabsorbable oral antibiotics to eradicate PRPs [CCP p365]."
+        },
+        {
+            "q": "Which site must be decontaminated?",
+            "a": "The oropharynx; the gut alone does not help [CCP p365]."
+        },
+        {
+            "q": "Can oral hygiene prevent pneumonia?",
+            "a": "Yes, in high-risk hospital patients, in at least five trials [CCP p366]."
         }
     ]
 }
