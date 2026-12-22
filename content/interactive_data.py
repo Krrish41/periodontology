@@ -4089,6 +4089,282 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Rough and smooth types (CCP p202; ECP p104)."
             }
         ]
+    },
+    "etio_ch10_dental_calculus": {
+        "title": "Calculus Crystals and Forms",
+        "types": [
+            {
+                "name": "Hydroxyapatite",
+                "badge": "58%",
+                "hemodynamics": "Main crystal",
+                "summary": "With octacalcium phosphate in 97-100% of supragingival calculus (CCP p212)."
+            },
+            {
+                "name": "Magnesium whitlockite",
+                "badge": "21%",
+                "hemodynamics": "Posterior",
+                "summary": "More in subgingival calculus (CCP p212)."
+            },
+            {
+                "name": "Octacalcium phosphate",
+                "badge": "12%",
+                "hemodynamics": "Bulk of specimen",
+                "summary": "Less in subgingival calculus (CCP p212)."
+            },
+            {
+                "name": "Brushite",
+                "badge": "9%",
+                "hemodynamics": "Mandibular anterior",
+                "summary": "Less in subgingival calculus (CCP p212)."
+            },
+            {
+                "name": "Spicules",
+                "badge": "Subgingival form",
+                "hemodynamics": "Interdental, line angles",
+                "summary": "Small isolated pieces (ECP p108)."
+            },
+            {
+                "name": "Ledges",
+                "badge": "Subgingival form",
+                "hemodynamics": "Parallel to CEJ",
+                "summary": "Larger deposits (ECP p108)."
+            },
+            {
+                "name": "Ring",
+                "badge": "Subgingival form",
+                "hemodynamics": "Encircles tooth",
+                "summary": "Ring-like calculus (ECP p108)."
+            }
+        ]
+    },
+    "etio_ch10_calculus_formation": {
+        "title": "Theories and Anticalculus Agents",
+        "types": [
+            {
+                "name": "Booster mechanism",
+                "badge": "Theory",
+                "hemodynamics": "Salivary pH rises",
+                "summary": "Loss of carbon dioxide, ammonia formed (ECP p111)."
+            },
+            {
+                "name": "Colloid settling",
+                "badge": "Theory",
+                "hemodynamics": "Stagnant saliva",
+                "summary": "Supersaturation is lost (CCP p215)."
+            },
+            {
+                "name": "Phosphatase",
+                "badge": "Theory",
+                "hemodynamics": "Free phosphate rises",
+                "summary": "Hydrolyzes organic phosphates (CCP p215)."
+            },
+            {
+                "name": "Epitactic concept",
+                "badge": "Theory",
+                "hemodynamics": "Seeding agents",
+                "summary": "Heterogeneous nucleation (CCP p215; ECP p111)."
+            },
+            {
+                "name": "Inhibition theory",
+                "badge": "Theory",
+                "hemodynamics": "Pyrophosphate",
+                "summary": "ECP only (ECP p111)."
+            },
+            {
+                "name": "First generation agents",
+                "badge": "Four groups",
+                "hemodynamics": "Dissolution to matrix disruption",
+                "summary": "Acids, silicones, niddamycin, mucinase (ECP p111)."
+            },
+            {
+                "name": "Second generation agents",
+                "badge": "Crystal growth",
+                "hemodynamics": "Pyrophosphate, zinc salts",
+                "summary": "Inhibitors of crystal growth (ECP p111)."
+            }
+        ]
+    },
+    "etio_ch10_iatrogenic_food_impaction": {
+        "title": "Iatrogenic Factors",
+        "types": [
+            {
+                "name": "Overhang",
+                "badge": "16.5-75%",
+                "hemodynamics": "Gram-negative shift",
+                "summary": "Removal reduces inflammation (CCP p217)."
+            },
+            {
+                "name": "Subgingival margin",
+                "badge": "20-40 micrometer gap",
+                "hemodynamics": "More plaque",
+                "summary": "Even with high quality work (CCP p217-p218)."
+            },
+            {
+                "name": "Supragingival margin",
+                "badge": "Best",
+                "hemodynamics": "Like nonrestored teeth",
+                "summary": "Healthiest position (CCP p217)."
+            },
+            {
+                "name": "Overcontoured crown",
+                "badge": "Plaque",
+                "hemodynamics": "Self-cleaning blocked",
+                "summary": "Keep flat, not fat (CCP p218; ECP p112)."
+            },
+            {
+                "name": "Removable denture",
+                "badge": "Abutment mobility",
+                "hemodynamics": "Spirochetes emerge",
+                "summary": "Worse if worn at night (CCP p219)."
+            },
+            {
+                "name": "Retraction cord",
+                "badge": "Forceful packing",
+                "hemodynamics": "Debris",
+                "summary": "Foreign body reaction (CCP p220)."
+            },
+            {
+                "name": "Plunger cusp",
+                "badge": "Food impaction",
+                "hemodynamics": "Open contact",
+                "summary": "Seen after unreplaced loss (CCP p218, p220)."
+            }
+        ]
+    },
+    "etio_ch10_malocclusion_ortho_habits": {
+        "title": "Habits and Injuries",
+        "types": [
+            {
+                "name": "Tongue thrusting",
+                "badge": "Neurosis",
+                "hemodynamics": "Lateral pressure",
+                "summary": "Open bite and migration (CCP p220; ECP p115)."
+            },
+            {
+                "name": "Mouth breathing",
+                "badge": "Miscellaneous",
+                "hemodynamics": "Shiny gingiva",
+                "summary": "Evidence conflicts (CCP p221; ECP p115)."
+            },
+            {
+                "name": "Holding nails",
+                "badge": "Occupational",
+                "hemodynamics": "Carpenters, cobblers",
+                "summary": "Sorren's second group (ECP p115)."
+            },
+            {
+                "name": "Bruxism",
+                "badge": "Nocturnal or diurnal",
+                "hemodynamics": "Facets",
+                "summary": "Stabilization appliance (ECP p117)."
+            },
+            {
+                "name": "Clenching",
+                "badge": "Vertical pressure",
+                "hemodynamics": "Jaws closed",
+                "summary": "Appliance less ideal for it (ECP p117)."
+            },
+            {
+                "name": "Tongue barbell",
+                "badge": "2 or more years",
+                "hemodynamics": "50% lingual recession",
+                "summary": "Chipped teeth in 47% at 4 years (CCP p223)."
+            },
+            {
+                "name": "Toothbrush trauma",
+                "badge": "Acute or chronic",
+                "hemodynamics": "Ulcer or recession",
+                "summary": "Buccal and lingual loss (CCP p224)."
+            }
+        ]
+    },
+    "etio_ch10_tobacco_radiation": {
+        "title": "Tobacco and Radiation",
+        "types": [
+            {
+                "name": "Moderate smoker",
+                "badge": "15-30 pack-years",
+                "hemodynamics": "Odds 2.77",
+                "summary": "Compared with a nonsmoker (CCP p225)."
+            },
+            {
+                "name": "Heavy smoker",
+                "badge": "30 or more pack-years",
+                "hemodynamics": "4.75 times",
+                "summary": "Compared with a nonsmoker (CCP p225)."
+            },
+            {
+                "name": "Former smoker",
+                "badge": "Past damage stays",
+                "hemodynamics": "Responds like nonsmoker",
+                "summary": "Whatever the years since stopping (CCP p226)."
+            },
+            {
+                "name": "Cigar smoker",
+                "badge": "Intermediate",
+                "hemodynamics": "Closer to nonsmoker",
+                "summary": "Feldman (CCP p226)."
+            },
+            {
+                "name": "Smokeless tobacco",
+                "badge": "White lesions 50-60%",
+                "hemodynamics": "Recession 25-30%",
+                "summary": "Lower anterior facial surfaces (CCP p226)."
+            },
+            {
+                "name": "Head and neck radiation",
+                "badge": "5000-8000 cGy",
+                "hemodynamics": "Endarteritis",
+                "summary": "Saliva lost at 6000 cGy or more (CCP p226-p227)."
+            }
+        ]
+    },
+    "etio_ch10_materia_alba_stains": {
+        "title": "Stains and Their Causes",
+        "types": [
+            {
+                "name": "Brown",
+                "badge": "Extrinsic",
+                "hemodynamics": "Tannin",
+                "summary": "Upper molar buccal, lower anterior lingual (ECP p118)."
+            },
+            {
+                "name": "Tobacco",
+                "badge": "Extrinsic",
+                "hemodynamics": "Coal tar products",
+                "summary": "Lingual surfaces (ECP p118)."
+            },
+            {
+                "name": "Black",
+                "badge": "Extrinsic",
+                "hemodynamics": "Actinomyces, P. melaninogenica",
+                "summary": "Women, children, good hygiene (ECP p118)."
+            },
+            {
+                "name": "Green",
+                "badge": "Extrinsic",
+                "hemodynamics": "Fluorescent bacteria, fungi",
+                "summary": "Children, maxillary anteriors (ECP p118)."
+            },
+            {
+                "name": "Orange",
+                "badge": "Extrinsic",
+                "hemodynamics": "Serratia, Flavobacterium",
+                "summary": "Anterior teeth (ECP p118)."
+            },
+            {
+                "name": "Chlorhexidine",
+                "badge": "Extrinsic",
+                "hemodynamics": "Four mechanisms",
+                "summary": "Teeth and tongue turn brown (ECP p118)."
+            },
+            {
+                "name": "Tetracycline",
+                "badge": "Intrinsic",
+                "hemodynamics": "During development",
+                "summary": "Endogenous (ECP p119)."
+            }
+        ]
     }
 }
 
@@ -9171,6 +9447,295 @@ COMPARISON_PAIRS = [
                 "Localized aggressive periodontitis"
             ]
         ]
+    },
+    {
+        "id": "comp_supragingival_vs_subgingival_calculus",
+        "title": "Supragingival vs Subgingival Calculus",
+        "table": [
+            [
+                "**Feature**",
+                "**Supragingival calculus**",
+                "**Subgingival calculus**"
+            ],
+            [
+                "**Synonym**",
+                "Salivary calculus",
+                "Serumal calculus"
+            ],
+            [
+                "**Color**",
+                "White or whitish yellow",
+                "Dark brown or greenish black"
+            ],
+            [
+                "**Consistency**",
+                "Hard, claylike",
+                "Hard, dense, flint like"
+            ],
+            [
+                "**Attachment**",
+                "Easily detached",
+                "Firmly attached"
+            ],
+            [
+                "**Minerals from**",
+                "Saliva",
+                "Gingival crevicular fluid"
+            ],
+            [
+                "**Crystals**",
+                "More brushite and octacalcium phosphate",
+                "More magnesium whitlockite"
+            ],
+            [
+                "**Salivary proteins**",
+                "Present",
+                "Absent"
+            ]
+        ]
+    },
+    {
+        "id": "comp_booster_mechanism_vs_epitactic_concept",
+        "title": "Booster Mechanism vs Epitactic Concept",
+        "table": [
+            [
+                "**Feature**",
+                "**Mineral precipitation (booster)**",
+                "**Epitactic concept**"
+            ],
+            [
+                "**Idea**",
+                "Local rise in saturation of calcium and phosphate",
+                "Seeding agents start small foci"
+            ],
+            [
+                "**Trigger**",
+                "pH rise, settling colloids, phosphatase, esterase",
+                "Matrix, carbohydrate-protein complexes"
+            ],
+            [
+                "**Other name**",
+                "Booster mechanism for the pH effect",
+                "Heterogeneous nucleation"
+            ]
+        ]
+    },
+    {
+        "id": "comp_subgingival_vs_supragingival_restoration_margins",
+        "title": "Subgingival vs Supragingival Restoration Margins",
+        "table": [
+            [
+                "**Feature**",
+                "**Subgingival margin**",
+                "**Supragingival margin**"
+            ],
+            [
+                "**Plaque**",
+                "Large amounts",
+                "Like nonrestored surfaces"
+            ],
+            [
+                "**Gingiva**",
+                "More severe gingivitis, more fluid",
+                "Near health"
+            ],
+            [
+                "**Pockets**",
+                "Deeper",
+                "Like nonrestored surfaces"
+            ],
+            [
+                "**Access**",
+                "Inaccessible to scaling instruments",
+                "Not discussed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_occlusal_vs_lateral_food_impaction",
+        "title": "Occlusal vs Lateral Food Impaction",
+        "table": [
+            [
+                "**Feature**",
+                "**Occlusal**",
+                "**Lateral**"
+            ],
+            [
+                "**Force**",
+                "Occlusal force, plunger cusp",
+                "Lips, cheeks and tongue"
+            ],
+            [
+                "**Defect**",
+                "Open or light contact, uneven wear",
+                "Enlarged gingival embrasure"
+            ],
+            [
+                "**Common cause**",
+                "Missing tooth, caries, poor restoration",
+                "Periodontitis or recession"
+            ]
+        ]
+    },
+    {
+        "id": "comp_acute_vs_chronic_toothbrush_trauma",
+        "title": "Acute vs Chronic Toothbrush Trauma",
+        "table": [
+            [
+                "**Feature**",
+                "**Acute**",
+                "**Chronic**"
+            ],
+            [
+                "**Surface**",
+                "Scuffed, denuded, ulcerated",
+                "Recession with bare root"
+            ],
+            [
+                "**Symptoms**",
+                "Painful ulcer or vesicles",
+                "Not described"
+            ],
+            [
+                "**Margin**",
+                "Erythema, puncture lesions",
+                "May look piled up"
+            ],
+            [
+                "**When**",
+                "Often on first use of a new brush",
+                "Not described"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bruxism_vs_clenching",
+        "title": "Bruxism vs Clenching",
+        "table": [
+            [
+                "**Feature**",
+                "**Bruxism**",
+                "**Clenching**"
+            ],
+            [
+                "**Definition**",
+                "Clenching or grinding when not chewing or swallowing",
+                "Closure of the jaws under vertical pressure"
+            ],
+            [
+                "**Types**",
+                "Nocturnal (non-stress), diurnal (stress)",
+                "Daytime habit"
+            ],
+            [
+                "**Sign**",
+                "Facet patterns",
+                "Not described"
+            ],
+            [
+                "**Appliance**",
+                "Works best for nocturnal bruxism",
+                "Less ideal for daytime clenching"
+            ]
+        ]
+    },
+    {
+        "id": "comp_cigarette_smoking_vs_smokeless_tobacco",
+        "title": "Cigarette Smoking vs Smokeless Tobacco",
+        "table": [
+            [
+                "**Feature**",
+                "**Cigarette smoking**",
+                "**Smokeless tobacco**"
+            ],
+            [
+                "**Pattern**",
+                "More deep pockets, attachment loss and bone loss",
+                "Localized facial recession, lower anteriors"
+            ],
+            [
+                "**Mucosa**",
+                "Smoker's palate, leukoplakia",
+                "White lesions in 50-60%"
+            ],
+            [
+                "**Healing**",
+                "Impaired",
+                "97.5% of lesions resolve in 6 weeks after stopping"
+            ],
+            [
+                "**Special name**",
+                "Nicotinic stomatitis",
+                "Gingivitis toxica (chewing)"
+            ]
+        ]
+    },
+    {
+        "id": "comp_extrinsic_vs_intrinsic_stains",
+        "title": "Extrinsic vs Intrinsic Stains",
+        "table": [
+            [
+                "**Feature**",
+                "**Extrinsic**",
+                "**Intrinsic**"
+            ],
+            [
+                "**Site**",
+                "External surface",
+                "Within tooth substance"
+            ],
+            [
+                "**Removal**",
+                "Brushing, scaling, polishing",
+                "Not removable by scaling and polishing"
+            ],
+            [
+                "**Examples**",
+                "Black, green, tobacco, chlorhexidine",
+                "Tetracycline, fluorosis, amalgam, nonvital tooth"
+            ],
+            [
+                "**Reference page**",
+                "ECP p117-p118",
+                "ECP p117-p119"
+            ]
+        ]
+    },
+    {
+        "id": "comp_black_stain_vs_green_stain",
+        "title": "Black Stain vs Green Stain",
+        "table": [
+            [
+                "**Feature**",
+                "**Black stain**",
+                "**Green stain**"
+            ],
+            [
+                "**Who**",
+                "Women, children, excellent hygiene",
+                "Children, slightly more boys"
+            ],
+            [
+                "**Where**",
+                "Thin line near the gingival margin",
+                "Gingival half of maxillary anteriors"
+            ],
+            [
+                "**Cause**",
+                "Actinomyces, P. melaninogenica",
+                "Fluorescent bacteria, Penicillium, Aspergillus"
+            ],
+            [
+                "**Attachment**",
+                "Firm, recurs",
+                "In remnants of enamel cuticle"
+            ],
+            [
+                "**Reference page**",
+                "ECP p118",
+                "ECP p118"
+            ]
+        ]
     }
 ]
 
@@ -10056,6 +10621,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "The rough half carries thicker plaque after 3 days.",
         "diagnosis": "Effect of surface roughness on plaque.",
         "viva_pearl": "Threshold average roughness is about 0.2 micrometers (CCP p185-p186)."
+    },
+    {
+        "id": "spot_interproximal_spur",
+        "title": "Bite-Wing With Pointed Radiopaque Projections",
+        "clue": "Spurs project into the interdental space.",
+        "diagnosis": "Calcified interproximal calculus.",
+        "viva_pearl": "It does not mark the base of the pocket (CCP p212)."
+    },
+    {
+        "id": "spot_elastic_diastema",
+        "title": "Deep Pockets on Two Central Incisors After a Diastema Was Closed",
+        "clue": "Inflamed gingiva; an elastic is found under the flap.",
+        "diagnosis": "Apically migrated elastic ligature.",
+        "viva_pearl": "Severe attachment loss with possible tooth loss (CCP p221-p222)."
+    },
+    {
+        "id": "spot_cobblestone_palate",
+        "title": "Wrinkled Palate With Red Gland Openings",
+        "clue": "The patient smokes.",
+        "diagnosis": "Smoker's palate (nicotinic stomatitis).",
+        "viva_pearl": "Prominent mucous glands with inflamed orifices (ECP p116)."
+    },
+    {
+        "id": "spot_black_line_stain",
+        "title": "Thin Black Line Along the Gingival Margin in a Child",
+        "clue": "Oral hygiene is excellent; the line recurs.",
+        "diagnosis": "Black stain.",
+        "viva_pearl": "Chromogenic Actinomyces and P. melaninogenica (ECP p118)."
     }
 ]
 

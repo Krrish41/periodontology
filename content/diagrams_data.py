@@ -7446,6 +7446,354 @@ _SCHEMATICS = {
 <text x="549" y="331" font-size="8.5" fill="#1e293b" text-anchor="middle">Cell wall: cytokines</text>
 <text x="320" y="374" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Motile: C. rectus and spirochetes. The other key pathogens are nonmotile</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Gram positive: P. micros and Eubacterium. All others shown are gram negative</text>
+</svg>""",
+    "etio_ch10_dental_calculus": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Calculus on a Tooth and Its Four Modes of Attachment (after CCP p210-p214; ECP p108-p110)</text>
+<path d="M80,60 Q110,44 140,60 L142,150 L126,330 L94,330 L78,150 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="110" y="100" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Enamel</text>
+<text x="110" y="230" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Root</text>
+<path d="M200,150 Q172,140 164,170 L150,286 L134,292 L131,318 L250,318 L250,150 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<text x="212" y="200" font-size="9.5" fill="#831843" text-anchor="middle" font-weight="bold">Gingiva</text>
+<rect x="128" y="318" width="122" height="26" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<text x="190" y="335" font-size="9" fill="#57534e" text-anchor="middle" font-weight="bold">Bone</text>
+<path d="M142,108 q20,8 18,36 L142,150 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.4"/>
+<path d="M142,160 L154,172 L148,206 L152,232 L142,250 L134,256 Z" fill="#3f3f46" stroke="#18181b" stroke-width="1.4"/>
+<path d="M144,104 q24,8 20,42" fill="none" stroke="#15803d" stroke-width="3"/>
+<path d="M156,172 L151,206 L155,234 L144,258" fill="none" stroke="#15803d" stroke-width="3"/>
+<line x1="262" y1="92" x2="162" y2="120" stroke="#a16207" stroke-width="1.2"/>
+<polygon points="162.0,120.0 168.9,121.0 167.4,115.5" fill="#a16207"/>
+<text x="266" y="86" font-size="9" fill="#1e293b" text-anchor="start">Supragingival:</text>
+<text x="266" y="98" font-size="9" fill="#1e293b" text-anchor="start">yellow, claylike</text>
+<line x1="262" y1="240" x2="156" y2="216" stroke="#18181b" stroke-width="1.2"/>
+<polygon points="156.0,216.0 161.6,220.2 162.9,214.6" fill="#18181b"/>
+<text x="266" y="238" font-size="9" fill="#1e293b" text-anchor="start">Subgingival:</text>
+<text x="266" y="250" font-size="9" fill="#1e293b" text-anchor="start">dark, dense</text>
+<line x1="262" y1="284" x2="146" y2="276" stroke="#be185d" stroke-width="1.2"/>
+<polygon points="146.0,276.0 152.2,279.3 152.6,273.6" fill="#be185d"/>
+<text x="266" y="282" font-size="9" fill="#1e293b" text-anchor="start">Gap above the</text>
+<text x="266" y="294" font-size="9" fill="#1e293b" text-anchor="start">junctional epithelium</text>
+<text x="20" y="366" font-size="9.5" fill="#15803d" text-anchor="start" font-weight="bold">Green line: living plaque always covers calculus</text>
+<rect x="372" y="46" width="254" height="72" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<rect x="382" y="58" width="40" height="48" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="0"/>
+<rect x="422" y="58" width="6" height="48" fill="#99f6e4" stroke="#0f766e" stroke-width="1.2" rx="0"/>
+<rect x="428" y="58" width="32" height="48" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="0"/>
+<text x="472" y="76" font-size="9" fill="#1e293b" text-anchor="start" font-weight="bold">1. Organic pellicle</text>
+<text x="472" y="92" font-size="9" fill="#1e293b" text-anchor="start">Easily removed</text>
+<rect x="372" y="124" width="254" height="72" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M382,136 L424,136 L424,150 Q404,160 424,172 L424,184 L382,184 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M424,136 L460,136 L460,184 L424,184 L424,172 Q404,160 424,150 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.4"/>
+<text x="472" y="154" font-size="9" fill="#1e293b" text-anchor="start" font-weight="bold">2. Mechanical locking</text>
+<text x="472" y="170" font-size="9" fill="#1e293b" text-anchor="start">Resorption lacunae, caries</text>
+<rect x="372" y="202" width="254" height="72" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M382,214 L420,214 q12,8 0,16 q12,8 0,16 q12,8 0,16 L382,262 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M422,214 L460,214 L460,262 L422,262 q12,-8 0,-16 q12,-8 0,-16 q12,-8 0,-16 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.4"/>
+<text x="472" y="232" font-size="9" fill="#1e293b" text-anchor="start" font-weight="bold">3. Close adaptation</text>
+<text x="472" y="248" font-size="9" fill="#1e293b" text-anchor="start">To cementum mounds</text>
+<rect x="372" y="280" width="254" height="72" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<rect x="382" y="292" width="40" height="48" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="0"/>
+<rect x="422" y="292" width="38" height="48" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="0"/>
+<circle cx="400" cy="304" r="3" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<circle cx="410" cy="314" r="3" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<circle cx="396" cy="322" r="3" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<circle cx="412" cy="330" r="3" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<circle cx="432" cy="306" r="3" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<circle cx="438" cy="324" r="3" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<text x="472" y="310" font-size="9" fill="#1e293b" text-anchor="start" font-weight="bold">4. Bacterial penetration</text>
+<text x="472" y="326" font-size="9" fill="#1e293b" text-anchor="start">Of cementum; not accepted by all</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Crystals: hydroxyapatite 58%, whitlockite 21%, octacalcium phosphate 12%, brushite 9%</text>
+</svg>""",
+    "etio_ch10_calculus_formation": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Plaque Becomes Calculus (after CCP p214-p216; ECP p110-p111)</text>
+<text x="150" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Time line</text>
+<line x1="24" y1="96" x2="290" y2="96" stroke="#475569" stroke-width="1.6"/>
+<polygon points="290.0,96.0 283.6,93.1 283.6,98.9" fill="#475569"/>
+<circle cx="44" cy="96" r="5" fill="#0369a1" stroke="#0c4a6e" stroke-width="1.2"/>
+<circle cx="110" cy="96" r="5" fill="#0369a1" stroke="#0c4a6e" stroke-width="1.2"/>
+<circle cx="176" cy="96" r="5" fill="#0369a1" stroke="#0c4a6e" stroke-width="1.2"/>
+<circle cx="244" cy="96" r="5" fill="#0369a1" stroke="#0c4a6e" stroke-width="1.2"/>
+<text x="44" y="80" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">4-8 h</text>
+<text x="44" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">Earliest</text>
+<text x="110" y="80" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">2 days</text>
+<text x="110" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">50%</text>
+<text x="176" y="80" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">12 days</text>
+<text x="176" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">60-90%</text>
+<text x="244" y="80" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">10 wk-6 mo</text>
+<text x="244" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">Maximum</text>
+<text x="150" y="134" font-size="9" fill="#1e293b" text-anchor="middle">Then the reversal phenomenon</text>
+<rect x="24" y="150" width="36" height="130" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="0"/>
+<text x="42" y="218" font-size="9" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
+<rect x="60" y="150" width="120" height="130" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="0"/>
+<circle cx="74" cy="170" r="9" fill="#a16207" stroke="#713f12" stroke-width="1.2"/>
+<circle cx="72" cy="192" r="12" fill="#a16207" stroke="#713f12" stroke-width="1.2"/>
+<circle cx="76" cy="216" r="14" fill="#a16207" stroke="#713f12" stroke-width="1.2"/>
+<circle cx="73" cy="242" r="12" fill="#a16207" stroke="#713f12" stroke-width="1.2"/>
+<circle cx="76" cy="264" r="9" fill="#a16207" stroke="#713f12" stroke-width="1.2"/>
+<circle cx="100" cy="204" r="6" fill="#a16207" stroke="#713f12" stroke-width="1.2"/>
+<circle cx="98" cy="244" r="5" fill="#a16207" stroke="#713f12" stroke-width="1.2"/>
+<line x1="196" y1="196" x2="96" y2="204" stroke="#713f12" stroke-width="1.2"/>
+<polygon points="96.0,204.0 102.6,206.3 102.1,200.6" fill="#713f12"/>
+<text x="200" y="192" font-size="9" fill="#1e293b" text-anchor="start">Foci on the inner</text>
+<text x="200" y="204" font-size="9" fill="#1e293b" text-anchor="start">surface coalesce</text>
+<text x="200" y="240" font-size="9" fill="#15803d" text-anchor="start">Plaque holds calcium</text>
+<text x="200" y="252" font-size="9" fill="#15803d" text-anchor="start">at 2-20 times saliva</text>
+<rect x="330" y="42" width="296" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="57" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Mineral precipitation (booster)</text>
+<text x="478.0" y="69" font-size="8.5" fill="#1e293b" text-anchor="middle">pH rises: carbon dioxide lost, ammonia made</text>
+<text x="478.0" y="80.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Colloids settle; phosphatase; esterase</text>
+<rect x="330" y="112" width="296" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="127" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">2. Epitactic concept</text>
+<text x="478.0" y="139" font-size="8.5" fill="#1e293b" text-anchor="middle">Seeding agents: matrix, carbohydrate-protein</text>
+<rect x="330" y="170" width="296" height="50" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="185" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. Inhibition theory (ECP)</text>
+<text x="478.0" y="197" font-size="8.5" fill="#1e293b" text-anchor="middle">Pyrophosphate altered or removed</text>
+<text x="478" y="246" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Calculus as product of the pocket</text>
+<rect x="330" y="256" width="130" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="395.0" y="271" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Plaque</text>
+<line x1="462" y1="273" x2="492" y2="273" stroke="#475569" stroke-width="1.6"/>
+<polygon points="492.0,273.0 485.6,270.1 485.6,275.9" fill="#475569"/>
+<rect x="496" y="256" width="130" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="561.0" y="271" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Inflammation</text>
+<line x1="561" y1="292" x2="561" y2="316" stroke="#475569" stroke-width="1.6"/>
+<polygon points="561.0,316.0 563.9,309.6 558.1,309.6" fill="#475569"/>
+<rect x="496" y="320" width="130" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="561.0" y="335" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pocket, more fluid</text>
+<line x1="494" y1="337" x2="464" y2="337" stroke="#475569" stroke-width="1.6"/>
+<polygon points="464.0,337.0 470.4,339.9 470.4,334.1" fill="#475569"/>
+<rect x="330" y="320" width="130" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="395.0" y="335" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Subgingival calculus</text>
+<line x1="395" y1="318" x2="395" y2="294" stroke="#475569" stroke-width="1.6"/>
+<polygon points="395.0,294.0 392.1,300.4 397.9,300.4" fill="#475569"/>
+<rect x="20" y="300" width="290" height="54" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="315" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Role of bacteria</text>
+<text x="165.0" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">Mostly passive; calculus forms in</text>
+<text x="165.0" y="338.5" font-size="8.5" fill="#1e293b" text-anchor="middle">germ-free animals</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">The plaque on the surface is the principal irritant; calculus is a fixed nidus</text>
+</svg>""",
+    "etio_ch10_iatrogenic_food_impaction": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Missing First Molar, Plunger Cusp and Overhang (after CCP p217-p220; ECP p113-p114)</text>
+<text x="180" y="50" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Lower first molar not replaced</text>
+<path d="M60,70 L118,70 L122,150 Q90,164 58,150 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="90" y="96" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">5</text>
+<path d="M130,70 L196,70 L200,172 Q180,184 164,172 Q146,184 128,172 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="164" y="96" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">6</text>
+<line x1="164" y1="120" x2="164" y2="156" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="164.0,156.0 166.9,149.6 161.1,149.6" fill="#b91c1c"/>
+<path d="M222,70 L288,70 L292,150 Q274,162 256,150 Q238,162 220,150 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="256" y="96" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="210" cy="148" r="8" fill="#fdba74" stroke="#c2410c" stroke-width="1.2"/>
+<path d="M178,206 L236,160 Q246,190 272,198 L296,290 L232,296 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="238" y="240" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">7</text>
+<line x1="196" y1="250" x2="160" y2="250" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="160.0,250.0 166.4,252.9 166.4,247.1" fill="#b91c1c"/>
+<path d="M56,196 L116,196 L112,290 L62,290 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="86" y="240" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">5</text>
+<text x="144" y="224" font-size="9" fill="#64748b" text-anchor="middle">Space</text>
+<text x="20" y="316" font-size="9" fill="#1e293b" text-anchor="start">6 extrudes, lower 7 tilts mesially</text>
+<text x="20" y="330" font-size="9" fill="#1e293b" text-anchor="start">Its distal cusp is the plunger: contact 6-7 opens</text>
+<text x="20" y="344" font-size="9" fill="#1e293b" text-anchor="start">Food (orange) impacts, then bone is lost</text>
+<text x="486" y="50" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Overhanging restoration</text>
+<path d="M356,70 L436,70 L434,150 L420,236 L372,236 L358,150 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M404,70 L436,70 L450,150 L434,152 L404,120 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.4"/>
+<path d="M450,152 q8,18 -20,34 L432,154 Z" fill="#86efac" stroke="#15803d" stroke-width="1.4"/>
+<path d="M424,214 L470,196 L470,236 L420,236 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<line x1="500" y1="140" x2="454" y2="148" stroke="#334155" stroke-width="1.2"/>
+<polygon points="454.0,148.0 460.8,149.7 459.8,144.1" fill="#334155"/>
+<text x="504" y="143" font-size="9" fill="#1e293b" text-anchor="start">Overhang</text>
+<line x1="500" y1="170" x2="446" y2="170" stroke="#15803d" stroke-width="1.2"/>
+<polygon points="446.0,170.0 452.4,172.9 452.4,167.1" fill="#15803d"/>
+<text x="504" y="173" font-size="9" fill="#1e293b" text-anchor="start">Trapped plaque</text>
+<line x1="500" y1="214" x2="462" y2="210" stroke="#57534e" stroke-width="1.2"/>
+<polygon points="462.0,210.0 468.1,213.5 468.7,207.8" fill="#57534e"/>
+<text x="504" y="217" font-size="9" fill="#1e293b" text-anchor="start">Reduced bone</text>
+<rect x="340" y="256" width="286" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="483.0" y="271" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Best margin: supragingival</text>
+<text x="483.0" y="283" font-size="8.5" fill="#1e293b" text-anchor="middle">Subgingival gap is 20-40 micrometers</text>
+<rect x="340" y="310" width="286" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="483.0" y="325" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Biologic width 2.04 mm</text>
+<text x="483.0" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Crown contour: flat, not fat</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Lost contact, food impaction, gingival inflammation, pocket, then bone loss and mobility</text>
+</svg>""",
+    "etio_ch10_malocclusion_ortho_habits": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Local Predisposing Factors Around One Tooth (after CCP p220-p225; ECP p113-p117)</text>
+<line x1="188" y1="68" x2="262" y2="132" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="262.0,132.0 259.0,125.7 255.3,130.0" fill="#64748b"/>
+<line x1="188" y1="130" x2="262" y2="160" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="262.0,160.0 257.1,155.0 255.0,160.2" fill="#64748b"/>
+<line x1="188" y1="192" x2="262" y2="188" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="262.0,188.0 255.5,185.5 255.8,191.2" fill="#64748b"/>
+<line x1="188" y1="254" x2="262" y2="216" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="262.0,216.0 255.0,216.4 257.6,221.5" fill="#64748b"/>
+<line x1="188" y1="316" x2="262" y2="244" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="262.0,244.0 255.4,246.4 259.4,250.5" fill="#64748b"/>
+<line x1="452" y1="68" x2="378" y2="132" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="378.0,132.0 384.7,130.0 381.0,125.7" fill="#64748b"/>
+<line x1="452" y1="130" x2="378" y2="160" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="378.0,160.0 385.0,160.2 382.9,155.0" fill="#64748b"/>
+<line x1="452" y1="192" x2="378" y2="188" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="378.0,188.0 384.2,191.2 384.5,185.5" fill="#64748b"/>
+<line x1="452" y1="254" x2="378" y2="216" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="378.0,216.0 382.4,221.5 385.0,216.4" fill="#64748b"/>
+<line x1="452" y1="316" x2="378" y2="244" stroke="#64748b" stroke-width="1.2"/>
+<polygon points="378.0,244.0 380.6,250.5 384.6,246.4" fill="#64748b"/>
+<rect x="16" y="46" width="170" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="101.0" y="61" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Crowding</text>
+<text x="101.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque control is hard</text>
+<rect x="16" y="108" width="170" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="101.0" y="123" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Prominent root</text>
+<text x="101.0" y="135" font-size="8.5" fill="#1e293b" text-anchor="middle">Recession</text>
+<rect x="16" y="170" width="170" height="44" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="101.0" y="185" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Tongue thrust</text>
+<text x="101.0" y="197" font-size="8.5" fill="#1e293b" text-anchor="middle">Open bite, migration</text>
+<rect x="16" y="232" width="170" height="44" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="101.0" y="247" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Mouth breathing</text>
+<text x="101.0" y="259" font-size="8.5" fill="#1e293b" text-anchor="middle">Shiny red upper anteriors</text>
+<rect x="16" y="294" width="170" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="101.0" y="309" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Orthodontic band</text>
+<text x="101.0" y="321" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque; Aa in 85%</text>
+<rect x="454" y="46" width="170" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="539.0" y="61" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Elastic on diastema</text>
+<text x="539.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Slides apically</text>
+<rect x="454" y="108" width="170" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="539.0" y="123" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Third molar removal</text>
+<text x="539.0" y="135" font-size="8.5" fill="#1e293b" text-anchor="middle">Defect distal to 7</text>
+<rect x="454" y="170" width="170" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="539.0" y="185" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Toothbrush</text>
+<text x="539.0" y="197" font-size="8.5" fill="#1e293b" text-anchor="middle">Ulcer or recession</text>
+<rect x="454" y="232" width="170" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="539.0" y="247" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Tongue barbell</text>
+<text x="539.0" y="259" font-size="8.5" fill="#1e293b" text-anchor="middle">Lingual recession, 50%</text>
+<rect x="454" y="294" width="170" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="539.0" y="309" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Chemical burn</text>
+<text x="539.0" y="321" font-size="8.5" fill="#1e293b" text-anchor="middle">Aspirin, cocaine</text>
+<path d="M268,186 Q284,166 296,184 L304,280 L336,280 L346,184 Q358,166 372,186 L372,310 L268,310 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M294,110 q26,-14 52,0 L348,166 L330,280 q-10,12 -20,0 L292,166 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="320" y="336" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Buccal or lingual loss: brush</text>
+<text x="320" y="350" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Interproximal loss: bacteria</text>
+<text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">Bruxism wears the teeth but shows no association with periodontitis (ECP p117)</text>
+</svg>""",
+    "etio_ch10_tobacco_radiation": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Smoking and Radiation Harm the Periodontium (after CCP p225-p227; ECP p115-p117)</text>
+<rect x="110" y="42" width="130" height="26" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="175.0" y="57" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Smoking</text>
+<line x1="175" y1="69" x2="92" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="92.0,88.0 98.9,89.4 97.6,83.8" fill="#475569"/>
+<line x1="175" y1="69" x2="258" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="258.0,88.0 252.4,83.8 251.1,89.4" fill="#475569"/>
+<rect x="20" y="90" width="146" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="93.0" y="105" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Blood flow falls</text>
+<text x="93.0" y="117" font-size="8.5" fill="#1e293b" text-anchor="middle">Nicotine; poor</text>
+<text x="93.0" y="128.5" font-size="8.5" fill="#1e293b" text-anchor="middle">revascularization</text>
+<rect x="184" y="90" width="146" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="257.0" y="105" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">T helper cells fall</text>
+<text x="257.0" y="117" font-size="8.5" fill="#1e293b" text-anchor="middle">Lower IgG and</text>
+<text x="257.0" y="128.5" font-size="8.5" fill="#1e293b" text-anchor="middle">IgG2</text>
+<rect x="20" y="156" width="146" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="93.0" y="171" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Neutrophils</text>
+<text x="93.0" y="183" font-size="8.5" fill="#1e293b" text-anchor="middle">Chemotaxis and</text>
+<text x="93.0" y="194.5" font-size="8.5" fill="#1e293b" text-anchor="middle">phagocytosis impaired</text>
+<rect x="184" y="156" width="146" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="257.0" y="171" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Flora</text>
+<text x="257.0" y="183" font-size="8.5" fill="#1e293b" text-anchor="middle">Harder to suppress</text>
+<text x="257.0" y="194.5" font-size="8.5" fill="#1e293b" text-anchor="middle">(evidence divided)</text>
+<line x1="93" y1="209" x2="130" y2="228" stroke="#475569" stroke-width="1.6"/>
+<polygon points="130.0,228.0 125.6,222.5 123.0,227.6" fill="#475569"/>
+<line x1="257" y1="209" x2="220" y2="228" stroke="#475569" stroke-width="1.6"/>
+<polygon points="220.0,228.0 227.0,227.6 224.4,222.5" fill="#475569"/>
+<rect x="40" y="230" width="270" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="175.0" y="245" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">More attachment and bone loss</text>
+<text x="175.0" y="257" font-size="8.5" fill="#1e293b" text-anchor="middle">Inflammation may be masked</text>
+<line x1="175" y1="271" x2="175" y2="288" stroke="#475569" stroke-width="1.6"/>
+<polygon points="175.0,288.0 177.9,281.6 172.1,281.6" fill="#475569"/>
+<rect x="40" y="290" width="270" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="175.0" y="305" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Weaker response to treatment</text>
+<text x="175.0" y="317" font-size="8.5" fill="#1e293b" text-anchor="middle">Odds: 2.77 moderate, 4.75 heavy</text>
+<text x="175.0" y="328.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Former smokers respond like nonsmokers</text>
+<rect x="420" y="42" width="140" height="26" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="490.0" y="57" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Radiation</text>
+<line x1="460" y1="69" x2="420" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="420.0,88.0 427.0,87.8 424.5,82.7" fill="#475569"/>
+<line x1="520" y1="69" x2="560" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="560.0,88.0 555.5,82.7 553.0,87.8" fill="#475569"/>
+<rect x="350" y="90" width="132" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="416.0" y="105" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Endarteritis</text>
+<text x="416.0" y="117" font-size="8.5" fill="#1e293b" text-anchor="middle">Obliterative; tissue</text>
+<text x="416.0" y="128.5" font-size="8.5" fill="#1e293b" text-anchor="middle">ischemia, fibrosis</text>
+<rect x="494" y="90" width="132" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="560.0" y="105" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Salivary glands</text>
+<text x="560.0" y="117" font-size="8.5" fill="#1e293b" text-anchor="middle">6000 cGy or more:</text>
+<text x="560.0" y="128.5" font-size="8.5" fill="#1e293b" text-anchor="middle">permanent loss</text>
+<line x1="416" y1="143" x2="416" y2="166" stroke="#475569" stroke-width="1.6"/>
+<polygon points="416.0,166.0 418.9,159.6 413.1,159.6" fill="#475569"/>
+<line x1="560" y1="143" x2="560" y2="166" stroke="#475569" stroke-width="1.6"/>
+<polygon points="560.0,166.0 562.9,159.6 557.1,159.6" fill="#475569"/>
+<rect x="350" y="168" width="132" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="416.0" y="183" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="416.0" y="195" font-size="8.5" fill="#1e293b" text-anchor="middle">Hypovascular,</text>
+<text x="416.0" y="206.5" font-size="8.5" fill="#1e293b" text-anchor="middle">hypoxic</text>
+<rect x="494" y="168" width="132" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="560.0" y="183" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Xerostomia</text>
+<text x="560.0" y="195" font-size="8.5" fill="#1e293b" text-anchor="middle">More plaque, less</text>
+<text x="560.0" y="206.5" font-size="8.5" fill="#1e293b" text-anchor="middle">buffering, caries</text>
+<line x1="416" y1="221" x2="416" y2="244" stroke="#475569" stroke-width="1.6"/>
+<polygon points="416.0,244.0 418.9,237.6 413.1,237.6" fill="#475569"/>
+<line x1="560" y1="221" x2="560" y2="244" stroke="#475569" stroke-width="1.6"/>
+<polygon points="560.0,244.0 562.9,237.6 557.1,237.6" fill="#475569"/>
+<rect x="350" y="246" width="132" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="416.0" y="261" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Osteoradionecrosis</text>
+<text x="416.0" y="273" font-size="8.5" fill="#1e293b" text-anchor="middle">Risk at surgery</text>
+<rect x="494" y="246" width="132" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="560.0" y="261" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Fluoride</text>
+<text x="560.0" y="273" font-size="8.5" fill="#1e293b" text-anchor="middle">In custom trays</text>
+<rect x="350" y="300" width="276" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="488.0" y="315" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Before surgery</text>
+<text x="488.0" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">Antibiotics, atraumatic, hyperbaric oxygen need</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Stop smoking 1 week before and 8 weeks after implant surgery</text>
+</svg>""",
+    "etio_ch10_materia_alba_stains": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dental Stains by Site and Cause (after ECP p117-p119)</text>
+<rect x="14" y="40" width="196" height="148" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M86,54 L138,54 Q144,90 132,124 Q112,132 92,124 Q80,90 86,54 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<path d="M89,90 L135,90 L131,122 Q112,130 93,122 Z" fill="#a16207" stroke="#475569" stroke-width="0.8"/>
+<text x="112" y="148" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Brown</text>
+<text x="112" y="163" font-size="8.5" fill="#1e293b" text-anchor="middle">Tannin in pellicle</text>
+<text x="112" y="177" font-size="8.5" fill="#1e293b" text-anchor="middle">Upper molar buccal, lower lingual</text>
+<rect x="222" y="40" width="196" height="148" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M294,54 L346,54 Q352,90 340,124 Q320,132 300,124 Q288,90 294,54 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<path d="M297,84 L343,84 L339,122 Q320,130 301,122 Z" fill="#451a03" stroke="#475569" stroke-width="0.8"/>
+<text x="320" y="148" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tobacco</text>
+<text x="320" y="163" font-size="8.5" fill="#1e293b" text-anchor="middle">Coal tar products</text>
+<text x="320" y="177" font-size="8.5" fill="#1e293b" text-anchor="middle">Lingual surfaces</text>
+<rect x="430" y="40" width="196" height="148" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M502,54 L554,54 Q560,90 548,124 Q528,132 508,124 Q496,90 502,54 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<path d="M508,118 Q528,128 548,118" fill="none" stroke="#000000" stroke-width="4"/>
+<text x="528" y="148" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Black</text>
+<text x="528" y="163" font-size="8.5" fill="#1e293b" text-anchor="middle">Actinomyces, P. melaninogenica</text>
+<text x="528" y="177" font-size="8.5" fill="#1e293b" text-anchor="middle">Thin line; good hygiene</text>
+<rect x="14" y="200" width="196" height="148" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M86,214 L138,214 Q144,250 132,284 Q112,292 92,284 Q80,250 86,214 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<path d="M89,244 L135,244 L131,282 Q112,290 93,282 Z" fill="#4d7c0f" stroke="#475569" stroke-width="0.8"/>
+<text x="112" y="308" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Green</text>
+<text x="112" y="323" font-size="8.5" fill="#1e293b" text-anchor="middle">Cuticle remnants, bacteria, fungi</text>
+<text x="112" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Children, upper anteriors</text>
+<rect x="222" y="200" width="196" height="148" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M294,214 L346,214 Q352,250 340,284 Q320,292 300,284 Q288,250 294,214 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<path d="M297,258 L343,258 L339,282 Q320,290 301,282 Z" fill="#ea580c" stroke="#475569" stroke-width="0.8"/>
+<text x="320" y="308" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Orange</text>
+<text x="320" y="323" font-size="8.5" fill="#1e293b" text-anchor="middle">Serratia, Flavobacterium</text>
+<text x="320" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Anterior teeth, both surfaces</text>
+<rect x="430" y="200" width="196" height="148" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M502,214 L554,214 Q560,250 548,284 Q528,292 508,284 Q496,250 502,214 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<path d="M508,222 L548,222 L548,262 Q540,276 528,276 Q514,276 508,262 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.8"/>
+<text x="528" y="308" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Intrinsic</text>
+<text x="528" y="323" font-size="8.5" fill="#1e293b" text-anchor="middle">Tetracycline, fluorosis, amalgam</text>
+<text x="528" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Not removed by scaling</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Teeth are drawn with the gingival margin below. Endogenous stains are always intrinsic</text>
 </svg>"""
 }
 
@@ -16186,6 +16534,354 @@ FLASHCARDS = {
         {
             "q": "What are the dimensions of oral spirochetes?",
             "a": "5-15 micrometers long and 0.5 micrometers in diameter [CCP p203; ECP p102]."
+        }
+    ],
+    "etio_ch10_dental_calculus": [
+        {
+            "q": "Define calculus.",
+            "a": "Mineralized bacterial plaque that forms on the surfaces of natural teeth and dental prostheses [CCP p210]."
+        },
+        {
+            "q": "Why is supragingival calculus called salivary calculus?",
+            "a": "Because it forms from the saliva [ECP p108]."
+        },
+        {
+            "q": "Why is subgingival calculus called serumal calculus?",
+            "a": "It is believed to form from gingival exudate [ECP p108]."
+        },
+        {
+            "q": "Where is supragingival calculus most common?",
+            "a": "Buccal surfaces of maxillary molars and lingual surfaces of mandibular anterior teeth [CCP p210; ECP p109]."
+        },
+        {
+            "q": "Which ducts open near the lower incisors?",
+            "a": "Wharton's and Bartholin's ducts [CCP p210; ECP p109]."
+        },
+        {
+            "q": "How far does subgingival calculus extend?",
+            "a": "Nearly to the base of the pocket but not to the junctional epithelium [CCP p211]."
+        },
+        {
+            "q": "What is the inorganic content of calculus?",
+            "a": "70% to 90% [CCP p212; ECP p110]."
+        },
+        {
+            "q": "Name the four crystal forms with percentages.",
+            "a": "Hydroxyapatite 58%, magnesium whitlockite 21%, octacalcium phosphate 12%, brushite 9% [CCP p212; ECP p110]."
+        },
+        {
+            "q": "Which crystal is common in the mandibular anterior region?",
+            "a": "Brushite [CCP p212]."
+        },
+        {
+            "q": "How does subgingival calculus differ in composition?",
+            "a": "More magnesium whitlockite, less brushite and octacalcium phosphate, and no salivary proteins [CCP p212; ECP p110]."
+        },
+        {
+            "q": "Which carbohydrates in calculus are not in salivary glycoprotein?",
+            "a": "Arabinose and rhamnose [CCP p212]."
+        },
+        {
+            "q": "List the modes of attachment.",
+            "a": "Organic pellicle, mechanical locking, close adaptation to cementum mounds, and bacterial penetration of cementum [CCP p213; ECP p110]."
+        },
+        {
+            "q": "What is calculocementum?",
+            "a": "Calculus embedded deeply in cementum that looks like cementum [CCP p213; ECP p110]."
+        },
+        {
+            "q": "What did NHANES III show about calculus?",
+            "a": "91.8% of adults had calculus and 55.1% had subgingival calculus [CCP p212]."
+        }
+    ],
+    "etio_ch10_calculus_formation": [
+        {
+            "q": "When does calcification of plaque start?",
+            "a": "Usually between days 1 and 14, but as early as 4 to 8 hours [CCP p214]."
+        },
+        {
+            "q": "How mineralized is plaque after 2 and 12 days?",
+            "a": "50% at 2 days and 60% to 90% at 12 days [CCP p214; ECP p110]."
+        },
+        {
+            "q": "Where does calcification begin?",
+            "a": "Along the inner surface of supragingival plaque and in attached subgingival plaque [CCP p214]."
+        },
+        {
+            "q": "What is the booster mechanism?",
+            "a": "A rise in salivary pH from loss of carbon dioxide and production of ammonia precipitates calcium phosphate [ECP p111]."
+        },
+        {
+            "q": "What is the epitactic concept?",
+            "a": "Seeding agents induce foci of calcification that enlarge and coalesce; also called heterogeneous nucleation [CCP p215; ECP p111]."
+        },
+        {
+            "q": "What is the inhibition theory?",
+            "a": "Calcification occurs only where an inhibitor such as pyrophosphate is altered or removed [ECP p111]."
+        },
+        {
+            "q": "How does phosphatase help?",
+            "a": "It hydrolyzes organic phosphates and raises free phosphate ions [CCP p215; ECP p111]."
+        },
+        {
+            "q": "How does esterase help?",
+            "a": "It frees fatty acids that form calcium and magnesium soaps, later converted to calcium phosphate [CCP p215]."
+        },
+        {
+            "q": "Are bacteria essential for calculus?",
+            "a": "No, calculus forms readily in germ-free rodents [CCP p214]."
+        },
+        {
+            "q": "Which organisms form intracellular apatite?",
+            "a": "Filamentous organisms, diphtheroids, Bacterionema and Veillonella [CCP p215]."
+        },
+        {
+            "q": "What is the reversal phenomenon?",
+            "a": "Decline from maximal calculus due to mechanical wear by food, cheeks, lips and tongue [CCP p215; ECP p110]."
+        },
+        {
+            "q": "What is the principal irritant in calculus?",
+            "a": "The nonmineralized plaque on its surface [CCP p216]."
+        },
+        {
+            "q": "How can calculus be the product of a pocket?",
+            "a": "Inflammation raises gingival fluid, which mineralizes plaque sheltered in the pocket [CCP p216]."
+        },
+        {
+            "q": "Name two second generation anticalculus agents.",
+            "a": "Pyrophosphate and zinc salts [ECP p111]."
+        }
+    ],
+    "etio_ch10_iatrogenic_food_impaction": [
+        {
+            "q": "Define iatrogenic factors.",
+            "a": "Inadequate dental procedures that contribute to the deterioration of the periodontal tissues [CCP p216]."
+        },
+        {
+            "q": "How do overhangs harm the periodontium?",
+            "a": "They shift the flora to gram-negative anaerobes and block plaque removal [CCP p217]."
+        },
+        {
+            "q": "How common are overhanging margins?",
+            "a": "16.5% to 75% of proximal restorations in different studies [CCP p217]."
+        },
+        {
+            "q": "Which margin position is healthiest?",
+            "a": "Supragingival, with health like nonrestored surfaces [CCP p217]."
+        },
+        {
+            "q": "What gap is typical at a subgingival margin?",
+            "a": "20 to 40 micrometers [CCP p218]."
+        },
+        {
+            "q": "What is the biologic width?",
+            "a": "The soft tissue attached to the tooth coronal to the alveolar crest, commonly 2.04 mm [ECP p112]."
+        },
+        {
+            "q": "How should a crown be contoured?",
+            "a": "Flat, not fat; usually under 0.5 mm wider than the CEJ [ECP p112]."
+        },
+        {
+            "q": "Which restorative material may itself be injurious?",
+            "a": "Self-curing acrylic [CCP p219]."
+        },
+        {
+            "q": "Why is glass ionomer kind to the gingiva?",
+            "a": "Leaking fluoride prevents bacterial attachment and interferes with bacterial metabolism [ECP p113]."
+        },
+        {
+            "q": "Define food impaction.",
+            "a": "The forceful wedging of food into the periodontium by occlusal forces [CCP p218; ECP p113]."
+        },
+        {
+            "q": "What is a plunger cusp?",
+            "a": "A cusp that tends to wedge food forcibly into an interproximal embrasure [CCP p218; ECP p113]."
+        },
+        {
+            "q": "List Hirschfeld's factors.",
+            "a": "Uneven occlusal wear, loss of proximal contact, congenital morphologic abnormalities and improper restorations [CCP p219; ECP p113]."
+        },
+        {
+            "q": "What causes lateral food impaction?",
+            "a": "Pressure of lips, cheeks and tongue into an enlarged gingival embrasure [ECP p113]."
+        },
+        {
+            "q": "What happens when a lower first molar is not replaced?",
+            "a": "Second and third molars tilt mesially, the upper first molar extrudes and food impaction follows [CCP p220]."
+        }
+    ],
+    "etio_ch10_malocclusion_ortho_habits": [
+        {
+            "q": "How does orthodontic treatment harm the periodontium?",
+            "a": "Plaque retention, direct injury by overextended bands, and excessive or unfavorable forces [CCP p221; ECP p113]."
+        },
+        {
+            "q": "How often is A. actinomycetemcomitans found with appliances?",
+            "a": "In 85% of children with appliances and 15% of controls [CCP p221]."
+        },
+        {
+            "q": "How common is severe root resorption in adolescents?",
+            "a": "3% [CCP p221]."
+        },
+        {
+            "q": "Why are elastics dangerous in closing a diastema?",
+            "a": "They migrate apically along the root and cause severe attachment loss [CCP p221]."
+        },
+        {
+            "q": "Why sever gingival fibers after rotating a tooth?",
+            "a": "To reduce relapse, because the stretched dentoalveolar gingival fibers pull back [CCP p223]."
+        },
+        {
+            "q": "What defect may follow third molar extraction?",
+            "a": "A vertical defect distal to the second molar, more often after age 25 [CCP p223; ECP p114]."
+        },
+        {
+            "q": "Classify habits after Sorren.",
+            "a": "Neurosis, occupational and miscellaneous habits [ECP p115]."
+        },
+        {
+            "q": "Define tongue thrusting.",
+            "a": "The persistent, forceful wedging of the tongue against the teeth [ECP p115]."
+        },
+        {
+            "q": "What does mouth breathing do to the gingiva?",
+            "a": "Erythema, edema, enlargement and a diffuse shiny appearance [ECP p115]."
+        },
+        {
+            "q": "Define bruxism.",
+            "a": "Clenching or grinding of the teeth when the individual is not chewing or swallowing [ECP p117]."
+        },
+        {
+            "q": "Does bruxism cause periodontitis?",
+            "a": "No association has been shown [ECP p117]."
+        },
+        {
+            "q": "How is bruxism treated?",
+            "a": "With a maxillary stabilization appliance; occlusal adjustment is contraindicated [ECP p117]."
+        },
+        {
+            "q": "What does a tongue barbell do after 2 years?",
+            "a": "Lingual recession with pockets and bone loss in 50% [CCP p223]."
+        },
+        {
+            "q": "What are the acute effects of toothbrush trauma?",
+            "a": "Epithelial scuffing, painful ulcers, puncture lesions and diffuse erythema [CCP p224; ECP p116]."
+        }
+    ],
+    "etio_ch10_tobacco_radiation": [
+        {
+            "q": "Define pack-years.",
+            "a": "Packs of cigarettes smoked per day multiplied by the number of years smoked [CCP p225]."
+        },
+        {
+            "q": "How much does smoking raise the risk of periodontal disease?",
+            "a": "2.6 to 6 times [CCP p225]."
+        },
+        {
+            "q": "What is the odds ratio for a heavy smoker?",
+            "a": "4.75 for 30 or more pack-years [CCP p225]."
+        },
+        {
+            "q": "Why may a smoker's gingiva look healthy?",
+            "a": "Smokers tend to show decreased inflammation despite deeper pockets [CCP p225]."
+        },
+        {
+            "q": "How does smoking affect antibodies?",
+            "a": "Fewer helper T cells give lower serum IgG, including IgG2 [CCP p225-p226]."
+        },
+        {
+            "q": "How does nicotine affect healing?",
+            "a": "It decreases gingival blood flow and impairs revascularization [CCP p226]."
+        },
+        {
+            "q": "How do former smokers respond to treatment?",
+            "a": "Like nonsmokers, but past damage is not reversed [CCP p226]."
+        },
+        {
+            "q": "When should a patient stop smoking for implants?",
+            "a": "One week before and for 8 weeks after surgery [CCP p226]."
+        },
+        {
+            "q": "What are the signs of smokeless tobacco use?",
+            "a": "White mucosal lesions in 50-60% and recession in 25-30% of users [CCP p226]."
+        },
+        {
+            "q": "What is gingivitis toxica?",
+            "a": "Destruction of gingiva and alveolar bone attributed to chewing tobacco [ECP p116]."
+        },
+        {
+            "q": "Describe smoker's palate.",
+            "a": "Prominent mucous glands with inflamed orifices and erythema or a cobblestone surface [ECP p116]."
+        },
+        {
+            "q": "What is the usual radiation dose for head and neck tumors?",
+            "a": "5000 to 8000 cGy [CCP p226]."
+        },
+        {
+            "q": "What vascular change does radiation cause?",
+            "a": "Obliterative endarteritis with ischemia and fibrosis [CCP p226]."
+        },
+        {
+            "q": "At what dose is saliva permanently impaired?",
+            "a": "6000 cGy or more [CCP p227]."
+        }
+    ],
+    "etio_ch10_materia_alba_stains": [
+        {
+            "q": "What is materia alba?",
+            "a": "A soft, sticky concentration of microorganisms, epithelial cells, leukocytes, salivary proteins and lipids without the pattern of plaque [CCP p216]."
+        },
+        {
+            "q": "What color is materia alba?",
+            "a": "Yellow or grayish white [CCP p216]."
+        },
+        {
+            "q": "How fast are liquids and sticky foods cleared?",
+            "a": "Within 15 minutes for solutions and more than 1 hour for sticky foods [CCP p216]."
+        },
+        {
+            "q": "Is plaque derived from food debris?",
+            "a": "No [CCP p216]."
+        },
+        {
+            "q": "Define stains.",
+            "a": "Pigmented deposits on the tooth surface [ECP p117]."
+        },
+        {
+            "q": "Classify stains.",
+            "a": "Extrinsic and intrinsic by location; exogenous and endogenous by source [ECP p117-p118]."
+        },
+        {
+            "q": "Which source is always intrinsic?",
+            "a": "Endogenous [ECP p118]."
+        },
+        {
+            "q": "What gives brown stain its color?",
+            "a": "Tannin [ECP p118]."
+        },
+        {
+            "q": "Who gets black stain?",
+            "a": "Women, children and people with excellent oral hygiene [ECP p118]."
+        },
+        {
+            "q": "Which bacteria cause black stain?",
+            "a": "Actinomyces species and Prevotella melaninogenica [ECP p118]."
+        },
+        {
+            "q": "Where is green stain seen?",
+            "a": "Gingival half of maxillary anterior teeth in children [ECP p118]."
+        },
+        {
+            "q": "What causes orange stain?",
+            "a": "Serratia marcescens and Flavobacterium [ECP p118]."
+        },
+        {
+            "q": "Which metal gives a green stain?",
+            "a": "Copper, and also nickel [ECP p118]."
+        },
+        {
+            "q": "Name two mechanisms of chlorhexidine staining.",
+            "a": "Formation of parachloraniline and precipitation of anionic dietary chromogens [ECP p118]."
         }
     ]
 }

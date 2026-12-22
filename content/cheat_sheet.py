@@ -1152,6 +1152,34 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | *P. micros* | Coccus, obligate anaerobe `[p202]` | Oval to rod, microaerophilic `[p104]` | Both kept |
 | *S. mutans* transfer study | On a dental inlay `[p191]` | "Dental implant" `[p101]` | Probable ECP slip |
 | Counts in sulci | 10^3 and 10^8 `[p177]` | Exponents lost in print `[p98]` | Use CCP |"""
+            },
+            {
+                "title": "48. Etiology, Ch 10 Calculus and Predisposing Factors: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Inorganic content of calculus | **70-90%** | `[CCP p212; ECP p110]` |
+| Crystals | **58, 21, 12, 9%** | `[CCP p212; ECP p110]` |
+| Mineralization | **50%** in 2 days, **60-90%** in 12 days | `[CCP p214; ECP p110]` |
+| NHANES III | **91.8%** any, **55.1%** subgingival | `[CCP p212]` |
+| Overhangs | **16.5-75%** of proximal restorations | `[CCP p217]` |
+| Subgingival marginal gap | **20-40 micrometers** | `[CCP p218]` |
+| Biologic width | **2.04 mm** | `[ECP p112]` |
+| Aa with appliances | **85%** against 15% | `[CCP p221]` |
+| Adult incisor root resorption | **2%** before, **24.5%** after treatment | `[CCP p221]` |
+| Smoking odds | **2.77** moderate, **4.75** heavy | `[CCP p225]` |
+| Smokeless tobacco | White lesions **50-60%**, recession **25-30%** | `[CCP p226]` |
+| Radiation dose; saliva lost | **5000-8000 cGy**; **6000 cGy** or more | `[CCP p226-p227]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Calcium; phosphorus | 39%; 19% `[p212]` | 27-29%; 16-18% `[p110]` | Both kept |
+| Subgingival hydroxyapatite | Same as supragingival `[p212]` | Less `[p119, key]` | Conflict kept |
+| Theories | Two `[p215]` | Three, with inhibition `[p111]` | Both kept |
+| Restoration factors | Seven `[p216-p217]` | Six `[p112]` | Both kept |
+| Inflammation in smokers | Tends to decrease `[p225]` | More severe gingivitis `[p116]` | Conflict kept |
+| Oral hygiene and calculus | Plaque removal impossible `[p216]` | "Enable" proper hygiene `[p111]` | Probable ECP misprint |
+| Calculus inhibitors | Not listed | Diphosphonate listed `[p111]`; key excludes di-phosphates `[p119]` | Triclosan is not in the list |
+| Green stain | Not discussed | Boys 65%, girls 63% `[p118]` | As printed |"""
             }
         ],
         "comparisons": [],
