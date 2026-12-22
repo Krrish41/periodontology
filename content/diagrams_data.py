@@ -2606,6 +2606,97 @@ _SCHEMATICS = {
 <text x="320.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">regardless of follow-up time or compliance</text>
 <text x="320.0" y="258" font-size="8.5" fill="#1e293b" text-anchor="middle">5. imputation tests the effect of missing information</text>
 <text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">An unauditable process such as a coin toss is unacceptable</text>
+</svg>""",
+    "class_ch03_clinical_decisions_uncertainty_barriers": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Linear versus Evidence-Based Decision Making (CCP p77, p81)</text>
+<rect x="14" y="38" width="612" height="76" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Traditional (linear) model</text>
+<rect x="50" y="62" width="130" height="36" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="115.0" y="78" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Condition</text>
+<rect x="255" y="62" width="130" height="36" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="78" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Treatment</text>
+<rect x="460" y="62" width="130" height="36" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="78" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Outcome</text>
+<line x1="180" y1="80" x2="255" y2="80" stroke="#475569" stroke-width="1.6"/>
+<polygon points="255,80 248.7,77.0 248.7,83.0" fill="#475569"/>
+<line x1="385" y1="80" x2="460" y2="80" stroke="#475569" stroke-width="1.6"/>
+<polygon points="460,80 453.7,77.0 453.7,83.0" fill="#475569"/>
+<rect x="14" y="124" width="612" height="140" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="140" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Evidence-based model</text>
+<rect x="230" y="148" width="180" height="36" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="164" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Clinical expertise</text>
+<rect x="50" y="214" width="180" height="36" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="140.0" y="230" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Research evidence</text>
+<rect x="410" y="214" width="180" height="36" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="500.0" y="230" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Patient values</text>
+<line x1="230" y1="176" x2="140" y2="214" stroke="#475569" stroke-width="1.6"/>
+<polygon points="140,214 147.0,214.3 144.7,208.8" fill="#475569"/>
+<line x1="140" y1="214" x2="230" y2="176" stroke="#475569" stroke-width="1.6"/>
+<polygon points="230,176 223.0,175.7 225.3,181.2" fill="#475569"/>
+<line x1="410" y1="176" x2="500" y2="214" stroke="#475569" stroke-width="1.6"/>
+<polygon points="500,214 495.3,208.8 493.0,214.3" fill="#475569"/>
+<line x1="500" y1="214" x2="410" y2="176" stroke="#475569" stroke-width="1.6"/>
+<polygon points="410,176 414.7,181.2 417.0,175.7" fill="#475569"/>
+<line x1="230" y1="232" x2="410" y2="232" stroke="#475569" stroke-width="1.6"/>
+<polygon points="410,232 403.7,229.0 403.7,235.0" fill="#475569"/>
+<line x1="410" y1="232" x2="230" y2="232" stroke="#475569" stroke-width="1.6"/>
+<polygon points="230,232 236.3,235.0 236.3,229.0" fill="#475569"/>
+<text x="320" y="206" font-size="9" fill="#1e293b" text-anchor="middle">decision for the</text>
+<text x="320" y="218" font-size="9" fill="#1e293b" text-anchor="middle">individual patient</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">The linear model skips the diagnosis and raises the question of overtreatment</text>
+</svg>""",
+    "class_ch03_outcomes_diagnosis_implementation": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four-Step Decision to Intervene (CCP p82, Figure 3-4)</text>
+<text x="74" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Step 1</text>
+<text x="226" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Step 2</text>
+<text x="388" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Step 3</text>
+<text x="556" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Step 4</text>
+<rect x="14" y="132" width="120" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="74.0" y="148" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Condition</text>
+<rect x="166" y="82" width="120" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="226.0" y="98" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Diagnosis</text>
+<rect x="166" y="186" width="120" height="40" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="226.0" y="202" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">No diagnosis</text>
+<line x1="134" y1="142" x2="166" y2="106" stroke="#475569" stroke-width="1.6"/>
+<polygon points="166,106 159.6,108.8 164.0,112.7" fill="#475569"/>
+<line x1="134" y1="162" x2="166" y2="202" stroke="#475569" stroke-width="1.6"/>
+<polygon points="166,202 164.4,195.2 159.7,198.9" fill="#475569"/>
+<rect x="328" y="60" width="120" height="34" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="388.0" y="76" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Treatment</text>
+<rect x="328" y="108" width="120" height="34" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="388.0" y="124" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">No treatment</text>
+<rect x="328" y="166" width="120" height="34" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="388.0" y="182" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">No treatment</text>
+<rect x="328" y="214" width="120" height="34" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="388.0" y="230" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Treatment</text>
+<rect x="486" y="60" width="140" height="34" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="556.0" y="76" font-size="8.5" fill="#1e293b" text-anchor="middle">Outcome with treatment</text>
+<rect x="486" y="108" width="140" height="34" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="556.0" y="124" font-size="8.5" fill="#1e293b" text-anchor="middle">Outcome without treatment</text>
+<rect x="486" y="166" width="140" height="34" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="556.0" y="182" font-size="8.5" fill="#1e293b" text-anchor="middle">Outcome without treatment</text>
+<rect x="486" y="214" width="140" height="34" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="556.0" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">Outcome with treatment</text>
+<line x1="286" y1="96" x2="328" y2="77" stroke="#475569" stroke-width="1.6"/>
+<polygon points="328,77 321.0,76.9 323.5,82.3" fill="#475569"/>
+<line x1="286" y1="108" x2="328" y2="125" stroke="#475569" stroke-width="1.6"/>
+<polygon points="328,125 323.2,119.9 321.0,125.4" fill="#475569"/>
+<line x1="286" y1="200" x2="328" y2="183" stroke="#475569" stroke-width="1.6"/>
+<polygon points="328,183 321.0,182.6 323.2,188.1" fill="#475569"/>
+<line x1="286" y1="212" x2="328" y2="231" stroke="#475569" stroke-width="1.6"/>
+<polygon points="328,231 323.5,225.7 321.0,231.1" fill="#475569"/>
+<line x1="448" y1="77" x2="486" y2="77" stroke="#475569" stroke-width="1.6"/>
+<polygon points="486,77 479.7,74.0 479.7,80.0" fill="#475569"/>
+<line x1="448" y1="125" x2="486" y2="125" stroke="#475569" stroke-width="1.6"/>
+<polygon points="486,125 479.7,122.0 479.7,128.0" fill="#475569"/>
+<line x1="448" y1="183" x2="486" y2="183" stroke="#475569" stroke-width="1.6"/>
+<polygon points="486,183 479.7,180.0 479.7,186.0" fill="#475569"/>
+<line x1="448" y1="231" x2="486" y2="231" stroke="#475569" stroke-width="1.6"/>
+<polygon points="486,231 479.7,228.0 479.7,234.0" fill="#475569"/>
+<text x="388" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">treated by patient preference: missing teeth, cosmetic bonding</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">The decision to intervene is the third step; no treatment is always an option to weigh</text>
 </svg>"""
 }
 
@@ -5410,6 +5501,106 @@ FLASHCARDS = {
         {
             "q": "How strong can the placebo effect be?",
             "a": "Good to excellent responses in 45% to 90% of patients given ineffective treatments [CCP p71]."
+        }
+    ],
+    "class_ch03_clinical_decisions_uncertainty_barriers": [
+        {
+            "q": "Define evidence-based practice.",
+            "a": "Improving treatment outcomes by using research evidence, along with clinical experience and patient preferences, in making decisions about individual patients [CCP p76]."
+        },
+        {
+            "q": "Why do clinical decisions vary among dentists?",
+            "a": "Discrepancies in diagnosis, need for and types of treatment, and outcomes [CCP p76]."
+        },
+        {
+            "q": "What is the linear method of decision making?",
+            "a": "Condition, treatment, outcome, without establishing a diagnosis [CCP p77]."
+        },
+        {
+            "q": "Main danger of the linear approach?",
+            "a": "Overtreatment [CCP p77]."
+        },
+        {
+            "q": "Give two traditional 'clinic rules'.",
+            "a": "Always replace missing teeth; never use cantilevers [CCP p77]."
+        },
+        {
+            "q": "What is the androgical theory?",
+            "a": "Adults learn best by internal motivation and an urgency to solve problems using existing knowledge [CCP p77]."
+        },
+        {
+            "q": "What is science transfer?",
+            "a": "Incorporation of published research advances into clinical practice [CCP p77]."
+        },
+        {
+            "q": "What is critical appraisal?",
+            "a": "The ability to assess a study for clarity, validity and generalizability [CCP p78]."
+        },
+        {
+            "q": "Three questions when reading a study?",
+            "a": "What are the results, are they valid, are they relevant to my patient population [CCP p78]."
+        },
+        {
+            "q": "Which teaching methods fail to change behavior?",
+            "a": "Passive diffusion of information and continuing education lectures [CCP p78]."
+        },
+        {
+            "q": "Which methods succeed?",
+            "a": "Small interactive group work, problem-based learning and practice-specific interventions [CCP p78]."
+        },
+        {
+            "q": "Why is clinical success a barrier?",
+            "a": "Short-term results are good and failures are not immediately experienced [CCP p78]."
+        }
+    ],
+    "class_ch03_outcomes_diagnosis_implementation": [
+        {
+            "q": "What are the two traditional outcomes of dental care?",
+            "a": "Eliminating pathology and restoring arches to an ideal occlusion [CCP p78]."
+        },
+        {
+            "q": "Name outcomes that matter to patients.",
+            "a": "Elimination of pain, mastication, quality of life, morbidity [CCP p78]."
+        },
+        {
+            "q": "On what is prognosis based?",
+            "a": "Susceptibility to disease [CCP p79]."
+        },
+        {
+            "q": "Effect of overestimating disease risk?",
+            "a": "Overtreatment [CCP p79]."
+        },
+        {
+            "q": "Risk factors for periodontal disease in adults?",
+            "a": "Smoking, previous attachment loss, medical conditions such as diabetes and AIDS, certain pathogenic bacteria, genetic risks [CCP p79]."
+        },
+        {
+            "q": "When are adults most susceptible to periodontal disease?",
+            "a": "Fourth and fifth decades [CCP p79]."
+        },
+        {
+            "q": "Risk factor for root surface caries?",
+            "a": "Reduced quantity of saliva, xerostomia [CCP p79]."
+        },
+        {
+            "q": "Who overdiagnoses periodontal disease?",
+            "a": "Novice practitioners; experienced ones underdiagnose it [CCP p79]."
+        },
+        {
+            "q": "How should a patient in pain without a diagnosis be managed?",
+            "a": "Medical management and referral; avoid irreversible intervention [CCP p80]."
+        },
+        {
+            "q": "Two forms of bias in rendering treatment?",
+            "a": "Comfort or familiarity bias and financial bias [CCP p80]."
+        },
+        {
+            "q": "Three key elements of evidence-based practice?",
+            "a": "Clinical experience, research evidence and patient preferences [CCP p81]."
+        },
+        {
+            "q": "Is partial edentulism a disease?",
+            "a": "No, it is not a pathologic entity; replacement is elective [CCP p81]."
         }
     ]
 }

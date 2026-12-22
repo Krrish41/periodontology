@@ -550,6 +550,22 @@ CHAPTERS = [
 |---|---|---|---|
 | Whole chapter | Chapter 2 | No matching chapter | CCP only |
 | Case reports and opinion as a level | Level 4 and level 5 in Ch 1 `[p56]` | -- | In Ch 2 level 5 is given to deductive inference `[p63]`; both kept |"""
+            },
+            {
+                "title": "21. Evidence-Based Practice, Ch 3 Implementing Evidence-Based Decisions: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Linear model | Condition, treatment, outcome (**3** parts) | `[CCP p77]` |
+| Critical appraisal | **3** questions | `[CCP p78]` |
+| Periodontal disease, susceptible age | **Fourth and fifth decades** | `[CCP p79]` |
+| Root surface caries, susceptible age | **Sixth and seventh decades** | `[CCP p79]` |
+| Decision to intervene | **Third of four** steps | `[CCP p81-p82]` |
+| Challenges in implementation | **3**; factors for lasting change **4** | `[CCP p82]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Whole chapter | Chapter 3 | No matching chapter | CCP only |
+| Best evidence for diagnosis | SR of controlled trials in Ch 1 `[p57]`; cross-sectional studies in Ch 3 `[p82]` | -- | Difference inside CCP |"""
             }
         ],
         "comparisons": [],

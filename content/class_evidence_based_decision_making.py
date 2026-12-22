@@ -189,7 +189,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 - **Key terms:** infective or bacterial endocarditis (the **MeSH** term, medical subject heading), penicillin allergy, clindamycin, erythromycin, antibiotic prophylaxis `[CCP p55]`.
 - **Search** with the Boolean operators **OR** and **AND**, then **Limits** `[CCP p56-p58]`:
 
-| Search (Figure 1-3) `[CCP p57]` | Result |
+| Search (Figure 1-3) [CCP p57] | Result |
 |---|---|
 | 1: Bacterial Endocarditis OR Infective Endocarditis | 15070 |
 | 2: search 1 AND Antibiotic Prophylaxis | 568 |

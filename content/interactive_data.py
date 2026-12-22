@@ -525,6 +525,35 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Lowest level of evidence (CCP p63)."
             }
         ]
+    },
+    "class_ch03_outcomes_diagnosis_implementation": {
+        "title": "Risk Factors for Caries and Periodontal Disease in Adults (CCP Table 3-1)",
+        "types": [
+            {
+                "name": "Pit and fissure caries",
+                "badge": "6-15 years",
+                "hemodynamics": "Anatomy of teeth",
+                "summary": "Susceptible when teeth first erupt (CCP p79)."
+            },
+            {
+                "name": "Smooth surface caries",
+                "badge": "15 into adulthood",
+                "hemodynamics": "Quality of saliva",
+                "summary": "Buffering capacity, antibacterial potential and Streptococcus mutans levels (CCP p79)."
+            },
+            {
+                "name": "Root surface caries",
+                "badge": "Sixth and seventh decades",
+                "hemodynamics": "Quantity of saliva",
+                "summary": "Xerostomia; depends on medications and history of radiation (CCP p79)."
+            },
+            {
+                "name": "Periodontal disease",
+                "badge": "Fourth and fifth decades",
+                "hemodynamics": "Smoking, attachment loss, systemic, bacterial, genetic",
+                "summary": "Smoking, previous attachment loss, diabetes or AIDS, pathogenic bacteria and genetic risks (CCP p79)."
+            }
+        ]
     }
 }
 
@@ -1663,6 +1692,27 @@ COMPARISON_PAIRS = [
                 "10% or 20%"
             ]
         ]
+    },
+    {
+        "id": "comp_linear_four_step",
+        "title": "Linear vs Four-Step Decision Process",
+        "table": [
+            [
+                "**Sequence**",
+                "Condition, treatment, outcome",
+                "Condition, diagnosis, decision, outcome"
+            ],
+            [
+                "**Diagnosis**",
+                "Skipped",
+                "Attempted first"
+            ],
+            [
+                "**Risk**",
+                "Overtreatment",
+                "Long-term outcomes weighed"
+            ]
+        ]
     }
 ]
 
@@ -1995,6 +2045,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "The third variable is associated with the exposure and causally linked to the endpoint.",
         "diagnosis": "Confounding.",
         "viva_pearl": "Smoking is the classic example (CCP p69)."
+    },
+    {
+        "id": "spot_isolated_pocket_fracture",
+        "title": "Isolated Deep Pocket on One Tooth",
+        "clue": "Mobile lower second bicuspid with a 5 to 6 mm pocket and vertical defect; all other sites 3 mm or less.",
+        "diagnosis": "Root fracture (working diagnosis), not periodontal disease.",
+        "viva_pearl": "Weigh evidence and experience against patient preference before extraction (CCP p81)."
     }
 ]
 

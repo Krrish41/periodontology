@@ -546,7 +546,7 @@ It was introduced for **agriculture**, and reached medicine around the end of Wo
                 "title": "5. Tool 11: Placebo Effects, Real or Sham?",
                 "content": """**Sham or mock surgery** has been used for fetal tissue implantation in Parkinson's disease, lavage and debridement of arthritic knees, mammary artery ligation, and **alveolar trephination for the pain of acute apical periodontitis** `[CCP p71]`. Without it, placebo effects of the procedure cannot be separated from the active ingredient of the surgery.
 
-| Study | Finding `[CCP p71]` |
+| Study | Finding [CCP p71] |
 |---|---|
 | Controlled study in **11 patients** | Placebo effects can change brain function |
 | Responses to **five ineffective, abandoned treatments** | Good to excellent responses in **45% to 90%** of patients |
