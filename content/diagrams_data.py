@@ -7794,6 +7794,202 @@ _SCHEMATICS = {
 <text x="528" y="323" font-size="8.5" fill="#1e293b" text-anchor="middle">Tetracycline, fluorosis, amalgam</text>
 <text x="528" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Not removed by scaling</text>
 <text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Teeth are drawn with the gingival margin below. Endogenous stains are always intrinsic</text>
+</svg>""",
+    "etio_ch11_genetic_study_designs": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Genetic Study Designs (after CCP p235-p236)</text>
+<rect x="16" y="42" width="298" height="160" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="165" y="60" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Segregation: families</text>
+<rect x="101" y="79" width="18" height="18" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="0"/>
+<circle cx="200" cy="88" r="9" fill="#fca5a5" stroke="#334155" stroke-width="1.2"/>
+<line x1="119" y1="88" x2="191" y2="88" stroke="#334155" stroke-width="1.4"/>
+<line x1="155" y1="88" x2="155" y2="112" stroke="#334155" stroke-width="1.4"/>
+<line x1="80" y1="112" x2="230" y2="112" stroke="#334155" stroke-width="1.4"/>
+<line x1="80" y1="112" x2="80" y2="124" stroke="#334155" stroke-width="1.4"/>
+<line x1="130" y1="112" x2="130" y2="124" stroke="#334155" stroke-width="1.4"/>
+<line x1="180" y1="112" x2="180" y2="124" stroke="#334155" stroke-width="1.4"/>
+<line x1="230" y1="112" x2="230" y2="124" stroke="#334155" stroke-width="1.4"/>
+<rect x="71" y="124" width="18" height="18" fill="#fca5a5" stroke="#334155" stroke-width="1.2" rx="0"/>
+<circle cx="130" cy="133" r="9" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<circle cx="180" cy="133" r="9" fill="#fca5a5" stroke="#334155" stroke-width="1.2"/>
+<rect x="221" y="124" width="18" height="18" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="0"/>
+<text x="165" y="170" font-size="9" fill="#1e293b" text-anchor="middle">Observed pattern against expected models</text>
+<text x="165" y="186" font-size="9" fill="#b91c1c" text-anchor="middle">Cannot exclude shared environment</text>
+<rect x="326" y="42" width="298" height="160" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="475" y="60" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Twins</text>
+<circle cx="376" cy="96" r="15" fill="#fca5a5" stroke="#334155" stroke-width="1.2"/>
+<circle cx="408" cy="96" r="15" fill="#fca5a5" stroke="#334155" stroke-width="1.2"/>
+<text x="392" y="130" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Monozygotic: identical</text>
+<circle cx="542" cy="96" r="15" fill="#fca5a5" stroke="#334155" stroke-width="1.2"/>
+<circle cx="574" cy="96" r="15" fill="#bfdbfe" stroke="#334155" stroke-width="1.2"/>
+<text x="558" y="130" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Dizygotic: 50%</text>
+<text x="475" y="170" font-size="9" fill="#1e293b" text-anchor="middle">Greater concordance in monozygotic</text>
+<text x="475" y="186" font-size="9" fill="#1e293b" text-anchor="middle">pairs means a genetic effect</text>
+<rect x="16" y="212" width="298" height="160" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="165" y="230" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Linkage: families</text>
+<rect x="40" y="262" width="250" height="16" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2" rx="8"/>
+<rect x="120" y="260" width="8" height="20" fill="#0369a1" stroke="#0c4a6e" stroke-width="1.2" rx="0"/>
+<rect x="160" y="260" width="8" height="20" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="108" y="252" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Marker</text>
+<text x="190" y="252" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Disease allele</text>
+<text x="165" y="302" font-size="9" fill="#1e293b" text-anchor="middle">Within 20-30 centimorgans</text>
+<text x="165" y="334" font-size="9" fill="#1e293b" text-anchor="middle">LOD score: linked against not linked</text>
+<text x="165" y="350" font-size="9" fill="#1e293b" text-anchor="middle">Close alleles travel together</text>
+<rect x="326" y="212" width="298" height="160" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="475" y="230" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Association: cases and controls</text>
+<rect x="390" y="250" width="50" height="70" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="510" y="295" width="50" height="25" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<line x1="370" y1="320" x2="580" y2="320" stroke="#334155" stroke-width="1.4"/>
+<text x="415" y="245" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">70%</text>
+<text x="535" y="290" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">25%</text>
+<text x="415" y="334" font-size="9" fill="#1e293b" text-anchor="middle">Disease</text>
+<text x="535" y="334" font-size="9" fill="#1e293b" text-anchor="middle">Normal</text>
+<text x="475" y="356" font-size="9" fill="#1e293b" text-anchor="middle">Linkage disequilibrium of a haplotype</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Squares: males. Circles: females. Red: affected</text>
+</svg>""",
+    "etio_ch11_aggressive_inherited_disorders": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where Each Inherited Defect Acts (after CCP p237)</text>
+<rect x="16" y="60" width="130" height="250" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2" rx="8"/>
+<text x="81" y="80" font-size="10" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Blood vessel</text>
+<rect x="146" y="60" width="10" height="250" fill="#f87171" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<circle cx="82" cy="150" r="24" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="76" cy="146" r="8" fill="#a5b4fc" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="90" cy="154" r="7" fill="#a5b4fc" stroke="#4338ca" stroke-width="1.2"/>
+<text x="81" y="192" font-size="9" fill="#312e81" text-anchor="middle" font-weight="bold">Neutrophil</text>
+<line x1="108" y1="150" x2="142" y2="150" stroke="#4338ca" stroke-width="1.8"/>
+<polygon points="142.0,150.0 135.6,147.1 135.6,152.9" fill="#4338ca"/>
+<circle cx="212" cy="150" r="24" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="206" cy="146" r="8" fill="#a5b4fc" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="220" cy="154" r="7" fill="#a5b4fc" stroke="#4338ca" stroke-width="1.2"/>
+<line x1="158" y1="150" x2="184" y2="150" stroke="#4338ca" stroke-width="1.8"/>
+<polygon points="184.0,150.0 177.6,147.1 177.6,152.9" fill="#4338ca"/>
+<line x1="238" y1="150" x2="276" y2="150" stroke="#4338ca" stroke-width="1.8"/>
+<polygon points="276.0,150.0 269.6,147.1 269.6,152.9" fill="#4338ca"/>
+<text x="212" y="192" font-size="9" fill="#312e81" text-anchor="middle" font-weight="bold">In the tissue</text>
+<circle cx="296" cy="140" r="6" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="304" cy="156" r="6" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="290" cy="162" r="6" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="298" y="192" font-size="9" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Bacteria</text>
+<text x="82" y="226" font-size="9" fill="#1e293b" text-anchor="middle">Too few cells:</text>
+<text x="82" y="239" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">neutropenias</text>
+<text x="82" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Cannot adhere:</text>
+<text x="82" y="275" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">LAD I (CD18)</text>
+<text x="82" y="288" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">LAD II (CD15)</text>
+<text x="240" y="226" font-size="9" fill="#1e293b" text-anchor="middle">Lysosome traffic:</text>
+<text x="240" y="239" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Chediak-Higashi</text>
+<text x="240" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Enzymes:</text>
+<text x="240" y="275" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">cathepsin C, catalase</text>
+<rect x="346" y="60" width="280" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="486.0" y="75" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Papillon-Lefevre syndrome</text>
+<text x="486.0" y="87" font-size="8.5" fill="#1e293b" text-anchor="middle">Cathepsin C, 11q14-q21; palms and soles</text>
+<rect x="346" y="114" width="280" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="486.0" y="129" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Prepubertal periodontitis</text>
+<text x="486.0" y="141" font-size="8.5" fill="#1e293b" text-anchor="middle">Cathepsin C in a nonsyndromic family</text>
+<rect x="346" y="168" width="280" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="486.0" y="183" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Ehlers-Danlos types IV and VIII</text>
+<text x="486.0" y="195" font-size="8.5" fill="#1e293b" text-anchor="middle">Type III collagen in type IV</text>
+<rect x="346" y="222" width="280" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="486.0" y="237" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Hypophosphatasia</text>
+<text x="486.0" y="249" font-size="8.5" fill="#1e293b" text-anchor="middle">Alkaline phosphatase; cementum hypoplasia</text>
+<rect x="346" y="276" width="280" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="486.0" y="291" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Kindler syndrome</text>
+<text x="486.0" y="303" font-size="8.5" fill="#1e293b" text-anchor="middle">KIND-1; actin to matrix link</text>
+<text x="320" y="352" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Eliminating A. actinomycetemcomitans can arrest Papillon-Lefevre destruction</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Trisomy 21: multiple defects. Neutropenias: defect unknown</text>
+</svg>""",
+    "etio_ch11_hla_il1_polymorphisms": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Gene Variant to Bone Loss (after CCP p240, p243, p245)</text>
+<rect x="40" y="50" width="22" height="84" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.2" rx="10"/>
+<rect x="40" y="138" width="22" height="130" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.2" rx="10"/>
+<rect x="40" y="180" width="22" height="14" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="51" y="288" font-size="9.5" fill="#1e3a8a" text-anchor="middle" font-weight="bold">Chromosome 2</text>
+<text x="70" y="190" font-size="9.5" fill="#b91c1c" text-anchor="start" font-weight="bold">IL-1 cluster</text>
+<line x1="140" y1="186" x2="166" y2="186" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="166.0,186.0 159.6,183.1 159.6,188.9" fill="#b91c1c"/>
+<circle cx="206" cy="186" r="32" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<path d="M190,180 q16,-18 32,0 q-4,20 -16,8 q-14,10 -16,-8 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.4"/>
+<text x="206" y="234" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Monocyte</text>
+<text x="206" y="248" font-size="9" fill="#1e293b" text-anchor="middle">IL-1B variant: 4 times more</text>
+<line x1="240" y1="170" x2="276" y2="100" stroke="#475569" stroke-width="1.6"/>
+<polygon points="276.0,100.0 270.5,104.4 275.6,107.0" fill="#475569"/>
+<line x1="240" y1="180" x2="276" y2="152" stroke="#475569" stroke-width="1.6"/>
+<polygon points="276.0,152.0 269.2,153.7 272.7,158.2" fill="#475569"/>
+<line x1="240" y1="192" x2="276" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="276.0,206.0 271.1,201.0 269.0,206.3" fill="#475569"/>
+<line x1="240" y1="202" x2="276" y2="256" stroke="#475569" stroke-width="1.6"/>
+<polygon points="276.0,256.0 274.8,249.1 270.1,252.3" fill="#475569"/>
+<rect x="280" y="78" width="136" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="348.0" y="93" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bone resorption</text>
+<rect x="280" y="132" width="136" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="348.0" y="147" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Less collagen</text>
+<rect x="280" y="186" width="136" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="348.0" y="201" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Metalloproteinase up</text>
+<rect x="280" y="240" width="136" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="348.0" y="255" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Prostaglandin up</text>
+<rect x="448" y="60" width="18" height="60" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2" rx="9"/>
+<rect x="448" y="124" width="18" height="100" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2" rx="9"/>
+<rect x="448" y="88" width="18" height="12" fill="#15803d" stroke="#14532d" stroke-width="1.2" rx="0"/>
+<text x="457" y="242" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Chromosome 6</text>
+<rect x="484" y="60" width="142" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="555.0" y="75" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">HLA-A9, B15</text>
+<text x="555.0" y="87" font-size="8.5" fill="#1e293b" text-anchor="middle">Risk 1.5-3.5 times</text>
+<rect x="484" y="116" width="142" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="555.0" y="131" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">HLA-A2</text>
+<text x="555.0" y="143" font-size="8.5" fill="#1e293b" text-anchor="middle">Perhaps protective</text>
+<rect x="484" y="172" width="142" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="555.0" y="187" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">HLA-DR4</text>
+<text x="555.0" y="199" font-size="8.5" fill="#1e293b" text-anchor="middle">Type 1 diabetes link</text>
+<rect x="20" y="308" width="296" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="323" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Composite IL-1 genotype</text>
+<text x="168.0" y="335" font-size="8.5" fill="#1e293b" text-anchor="middle">Severe chronic disease: 6.8 times in nonsmokers</text>
+<text x="168.0" y="346.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Not a risk for aggressive periodontitis</text>
+<rect x="328" y="308" width="298" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="477.0" y="323" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Fc-gamma RIIIb-NA2</text>
+<text x="477.0" y="335" font-size="8.5" fill="#1e293b" text-anchor="middle">Neutrophil IgG receptor; recurrent disease</text>
+<text x="477.0" y="346.5" font-size="8.5" fill="#1e293b" text-anchor="middle">in a Japanese population</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">PST test: cheek cells tested for IL-1 gene polymorphism (ECP p330)</text>
+</svg>""",
+    "etio_ch11_chronic_twin_clinical": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Twin Evidence, Genotype and Smoking (after CCP p243-p246)</text>
+<text x="160" y="54" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Concordance for periodontitis</text>
+<line x1="50" y1="210" x2="280" y2="210" stroke="#334155" stroke-width="1.4"/>
+<rect x="84" y="72" width="60" height="138" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<rect x="190" y="162" width="60" height="48" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<text x="114" y="68" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">23%</text>
+<text x="220" y="157" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">8%</text>
+<text x="114" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle">Monozygotic</text>
+<text x="220" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle">Dizygotic</text>
+<text x="478" y="54" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Tooth loss in maintenance patients</text>
+<line x1="350" y1="210" x2="612" y2="210" stroke="#334155" stroke-width="1.4"/>
+<rect x="366" y="193" width="56" height="17" fill="#e2e8f0" stroke="#64748b" stroke-width="1.2" rx="0"/>
+<rect x="452" y="164" width="56" height="46" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="538" y="74" width="56" height="136" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="394" y="188" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">1</text>
+<text x="480" y="159" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">2.7 times</text>
+<text x="566" y="68" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Nearly 8 times</text>
+<text x="394" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle">Neither</text>
+<text x="480" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle">IL-1 positive</text>
+<text x="566" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle">Plus heavy smoking</text>
+<rect x="20" y="250" width="180" height="50" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="110.0" y="265" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Genes</text>
+<text x="110.0" y="277" font-size="8.5" fill="#1e293b" text-anchor="middle">About 50% of the variance</text>
+<rect x="230" y="250" width="180" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="265" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontitis</text>
+<text x="320.0" y="277" font-size="8.5" fill="#1e293b" text-anchor="middle">Multifactorial</text>
+<rect x="440" y="250" width="180" height="50" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="530.0" y="265" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Environment</text>
+<text x="530.0" y="277" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque bacteria, smoking</text>
+<line x1="202" y1="275" x2="228" y2="275" stroke="#475569" stroke-width="1.6"/>
+<polygon points="228.0,275.0 221.6,272.1 221.6,277.9" fill="#475569"/>
+<line x1="438" y1="275" x2="412" y2="275" stroke="#475569" stroke-width="1.6"/>
+<polygon points="412.0,275.0 418.4,277.9 418.4,272.1" fill="#475569"/>
+<rect x="20" y="314" width="600" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="329" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Clinical use</text>
+<text x="320.0" y="341" font-size="8.5" fill="#1e293b" text-anchor="middle">Find risk, counsel, target prevention, and always control tobacco use first</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Reared-apart identical twins were as alike as reared-together twins</text>
 </svg>"""
 }
 
@@ -16882,6 +17078,238 @@ FLASHCARDS = {
         {
             "q": "Name two mechanisms of chlorhexidine staining.",
             "a": "Formation of parachloraniline and precipitation of anionic dietary chromogens [ECP p118]."
+        }
+    ],
+    "etio_ch11_genetic_study_designs": [
+        {
+            "q": "Is periodontitis a genetic disease?",
+            "a": "It is multifactorial, with both genetic and environmental factors [CCP p234, p246]."
+        },
+        {
+            "q": "Define genotype and phenotype.",
+            "a": "Genotype is the genetic composition; phenotype is the collection of traits [CCP p234]."
+        },
+        {
+            "q": "What is an allele?",
+            "a": "A variation in the nucleotide sequence at a locus [CCP p234]."
+        },
+        {
+            "q": "What does 11q23 mean?",
+            "a": "Chromosome 11, long arm, second region, third band [CCP p234]."
+        },
+        {
+            "q": "What is penetrance?",
+            "a": "The probability that a particular phenotype will result from a genotype [CCP p235]."
+        },
+        {
+            "q": "What is segregation analysis?",
+            "a": "Comparison of the family pattern of disease with patterns expected under models of inheritance [CCP p235; ECP p593]."
+        },
+        {
+            "q": "What is its chief weakness?",
+            "a": "It cannot separate genetic effects from unmeasured environmental causes [CCP p235]."
+        },
+        {
+            "q": "How many genes do dizygotic twins share?",
+            "a": "On average 50% by descent [CCP p235]."
+        },
+        {
+            "q": "Define heritability.",
+            "a": "The proportion of phenotypic variation attributed to genetic variation [CCP p235]."
+        },
+        {
+            "q": "What is the concordance rate?",
+            "a": "The percentage of twin pairs in which both twins are affected [CCP p235]."
+        },
+        {
+            "q": "What does the LOD score measure?",
+            "a": "The likelihood that marker and disease alleles are linked versus not linked [CCP p235]."
+        },
+        {
+            "q": "How long is one centimorgan?",
+            "a": "About 1 million nucleotide bases in humans [CCP p235]."
+        },
+        {
+            "q": "What is linkage disequilibrium?",
+            "a": "Allelic association, when the same marker allele is linked to disease in multiple families [CCP p235]."
+        },
+        {
+            "q": "Why may an association be false?",
+            "a": "Environment, ethnic difference between cases and controls, or chance [CCP p236]."
+        }
+    ],
+    "etio_ch11_aggressive_inherited_disorders": [
+        {
+            "q": "Which gene is mutated in Papillon-Lefevre syndrome?",
+            "a": "Cathepsin C on chromosome 11 [CCP p237]."
+        },
+        {
+            "q": "How is Papillon-Lefevre syndrome inherited?",
+            "a": "Autosomal recessive [CCP p237]."
+        },
+        {
+            "q": "What are its two main features?",
+            "a": "Palmoplantar hyperkeratosis and aggressive periodontitis [CCP p237]."
+        },
+        {
+            "q": "Which organism is linked with periodontitis in this syndrome?",
+            "a": "A. actinomycetemcomitans; eliminating it can arrest destruction [CCP p237]."
+        },
+        {
+            "q": "What is defective in leukocyte adhesion deficiency type I?",
+            "a": "CD18, the beta-2 integrin chain [CCP p237]."
+        },
+        {
+            "q": "What is defective in type II?",
+            "a": "CD15, the neutrophil ligand for E and P selectins [CCP p237]."
+        },
+        {
+            "q": "What is the defect in Chediak-Higashi syndrome?",
+            "a": "Abnormal transport of vesicles to and from neutrophil lysosomes [CCP p237]."
+        },
+        {
+            "q": "Which enzyme is lacking in acatalasia?",
+            "a": "Catalase [CCP p237]."
+        },
+        {
+            "q": "Which collagen is affected in Ehlers-Danlos type IV?",
+            "a": "Type III collagen [CCP p237]."
+        },
+        {
+            "q": "Why are teeth lost early in hypophosphatasia?",
+            "a": "Deficient alkaline phosphatase causes cementum hypoplasia and abnormal mineralization [CCP p237]."
+        },
+        {
+            "q": "Which gene is affected in Kindler syndrome?",
+            "a": "KIND-1 [CCP p237]."
+        },
+        {
+            "q": "Does family clustering prove a genetic cause?",
+            "a": "No, families also share environment [CCP p238]."
+        },
+        {
+            "q": "Which mode of inheritance was favored in Finland?",
+            "a": "Autosomal recessive [CCP p239]."
+        },
+        {
+            "q": "Which mode was favored in the largest United States study?",
+            "a": "Autosomal dominant [CCP p239]."
+        }
+    ],
+    "etio_ch11_hla_il1_polymorphisms": [
+        {
+            "q": "On which chromosome are the HLA genes?",
+            "a": "Chromosome 6 [CCP p240]."
+        },
+        {
+            "q": "Which HLA antigens are associated with aggressive periodontitis?",
+            "a": "HLA-A9 and B15 [CCP p240]."
+        },
+        {
+            "q": "How much do they raise the risk?",
+            "a": "About 1.5 to 3.5 times [CCP p240]."
+        },
+        {
+            "q": "Which HLA antigen may be protective?",
+            "a": "HLA-A2 [CCP p240]."
+        },
+        {
+            "q": "Why is DR4 of interest?",
+            "a": "It is associated with type 1 diabetes and its complications, including periodontitis [CCP p240]."
+        },
+        {
+            "q": "Why do HLA studies give chance findings?",
+            "a": "Testing 150 antigens at 5% gives about 7 false associations [CCP p240]."
+        },
+        {
+            "q": "On which chromosome are the IL-1 genes?",
+            "a": "The long arm of chromosome 2 [CCP p243]."
+        },
+        {
+            "q": "What does IL-1 do to the periodontium?",
+            "a": "It resorbs bone, inhibits collagen synthesis and raises metalloproteinase and prostaglandin [CCP p243]."
+        },
+        {
+            "q": "What is the composite IL-1 genotype?",
+            "a": "At least one copy of the rarer allele at both an IL-1A and an IL-1B locus [CCP p245]."
+        },
+        {
+            "q": "What risk did it carry in nonsmokers?",
+            "a": "6.8 times for severe disease [CCP p245]."
+        },
+        {
+            "q": "Does it raise the risk of aggressive periodontitis?",
+            "a": "It does not appear to [CCP p243]."
+        },
+        {
+            "q": "Why is the test of little use in Asians?",
+            "a": "The genotype occurs too infrequently [CCP p245]."
+        },
+        {
+            "q": "What sample does the PST test use?",
+            "a": "Cheek cells [ECP p330]."
+        },
+        {
+            "q": "What is a functional polymorphism?",
+            "a": "A variation that affects the structure or production of the final protein [CCP p245]."
+        }
+    ],
+    "etio_ch11_chronic_twin_clinical": [
+        {
+            "q": "What did Noack observe in 1940?",
+            "a": "The periodontal conditions of identical twins were often similar [CCP p243]."
+        },
+        {
+            "q": "How much of the variance was genetic in the Minnesota twins?",
+            "a": "38% to 82% [CCP p243]."
+        },
+        {
+            "q": "What were the concordance rates?",
+            "a": "23% in MZ and 8% in DZ twins [CCP p243]."
+        },
+        {
+            "q": "What is the heritability of clinical attachment loss?",
+            "a": "48%, with a 90% confidence interval of 21% to 71% [CCP p243]."
+        },
+        {
+            "q": "Why are reared-apart twins informative?",
+            "a": "They share genes but not a family environment [CCP p235]."
+        },
+        {
+            "q": "Do genes act through oral hygiene behavior?",
+            "a": "No, the heritable part was not associated with smoking, dental care or hygiene habits [CCP p243]."
+        },
+        {
+            "q": "Do genes control the adult subgingival flora?",
+            "a": "No significant influence was found in adults [CCP p244]."
+        },
+        {
+            "q": "How much did the IL-1 genotype raise tooth loss?",
+            "a": "2.7 times [CCP p246]."
+        },
+        {
+            "q": "What was the combined effect with heavy smoking?",
+            "a": "Nearly eightfold tooth loss risk [CCP p246]."
+        },
+        {
+            "q": "Which matters more, smoking or genotype?",
+            "a": "Smoking appears to override genetic susceptibility or resistance [CCP p246]."
+        },
+        {
+            "q": "What is a single-nucleotide polymorphism?",
+            "a": "A single base-pair substitution, found about every 1000 base pairs [CCP p246]."
+        },
+        {
+            "q": "When may a variant be called a risk marker?",
+            "a": "When its gene has a plausible role and the association is confirmed in independent populations [CCP p246]."
+        },
+        {
+            "q": "What must accompany a genetic test?",
+            "a": "Full information, action on the result, and advice and support before and after [CCP p245]."
+        },
+        {
+            "q": "Which parent's measures correlated more with the child in Beaty's study?",
+            "a": "The mother's [CCP p243]."
         }
     ]
 }

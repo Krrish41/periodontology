@@ -1180,6 +1180,30 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Oral hygiene and calculus | Plaque removal impossible `[p216]` | "Enable" proper hygiene `[p111]` | Probable ECP misprint |
 | Calculus inhibitors | Not listed | Diphosphonate listed `[p111]`; key excludes di-phosphates `[p119]` | Triclosan is not in the list |
 | Green stain | Not discussed | Boys 65%, girls 63% `[p118]` | As printed |"""
+            },
+            {
+                "title": "49. Etiology, Ch 11 Genetic Factors: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Genes in the human genome | **25,000-35,000** | `[CCP p234]` |
+| Shared genes | MZ all; DZ **50%** on average | `[CCP p235]` |
+| Linkage range | **20-30 centimorgans** | `[CCP p235]` |
+| Papillon-Lefevre gene | Cathepsin C, **11q14-q21** | `[CCP p237]` |
+| Localized aggressive periodontitis linkage | **1q25**, LOD **3.48** | `[CCP p240]` |
+| HLA-A9 or B15 | Risk **1.5-3.5 times** | `[CCP p240]` |
+| IL-1B variant | **4 times** the production | `[CCP p243]` |
+| Composite IL-1 genotype | **6.8 times** severe disease in nonsmokers | `[CCP p245]` |
+| Twin variance | **38-82%** genetic | `[CCP p243]` |
+| Concordance | MZ **23%**, DZ **8%** | `[CCP p243]` |
+| Tooth loss | **2.7 times**; nearly **8 times** with heavy smoking | `[CCP p246]` |
+
+| Topic | One view | Other view | Note |
+|---|---|---|---|
+| Inheritance of aggressive periodontitis | Recessive: Finland `[CCP p239]` | Dominant: largest United States study `[CCP p239]` | Unsettled |
+| IL-1 genotype and smoking | Risk only in nonsmokers (Kornman) `[CCP p245]` | Risk only in smokers `[CCP p245]` | Unsettled |
+| Family likeness | Shared environment (Hawaii) `[CCP p243]` | Shared genes (twins) `[CCP p243]` | Both kept |
+| Segregation analysis | Separate from twin studies `[CCP p235]` | Twin study under the same entry `[ECP p593]` | CCP and ECP differ |
+| HLA-DR4 | More prevalent (Katz) `[CCP p240]` | No association `[CCP p240]` | Unsettled |"""
             }
         ],
         "comparisons": [],

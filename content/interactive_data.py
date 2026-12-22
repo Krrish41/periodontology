@@ -4365,6 +4365,182 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Endogenous (ECP p119)."
             }
         ]
+    },
+    "etio_ch11_genetic_study_designs": {
+        "title": "Study Designs in Genetics",
+        "types": [
+            {
+                "name": "Segregation analysis",
+                "badge": "Families",
+                "hemodynamics": "Best-fitting model",
+                "summary": "Cannot exclude shared environment (CCP p235)."
+            },
+            {
+                "name": "Classic twin study",
+                "badge": "Twins reared together",
+                "hemodynamics": "MZ against DZ",
+                "summary": "Gives heritability (CCP p235)."
+            },
+            {
+                "name": "Reared-apart twins",
+                "badge": "MZ twins",
+                "hemodynamics": "No shared home",
+                "summary": "Powerful but scarce (CCP p235)."
+            },
+            {
+                "name": "Linkage study",
+                "badge": "Pedigrees",
+                "hemodynamics": "LOD score",
+                "summary": "Within 20-30 centimorgans (CCP p235)."
+            },
+            {
+                "name": "Association study",
+                "badge": "Cases and controls",
+                "hemodynamics": "Allele frequency",
+                "summary": "Chance and ethnicity mislead (CCP p236)."
+            }
+        ]
+    },
+    "etio_ch11_aggressive_inherited_disorders": {
+        "title": "Inherited Disorders and Their Defects",
+        "types": [
+            {
+                "name": "Papillon-Lefevre",
+                "badge": "Autosomal recessive",
+                "hemodynamics": "Cathepsin C",
+                "summary": "Palmoplantar hyperkeratosis (CCP p237)."
+            },
+            {
+                "name": "LAD type I",
+                "badge": "Leukocyte adhesion",
+                "hemodynamics": "CD18",
+                "summary": "Recurrent infections (CCP p237-p239)."
+            },
+            {
+                "name": "LAD type II",
+                "badge": "Leukocyte adhesion",
+                "hemodynamics": "CD15",
+                "summary": "Fucose metabolism (CCP p237)."
+            },
+            {
+                "name": "Chediak-Higashi",
+                "badge": "Phagocyte",
+                "hemodynamics": "Lysosome traffic",
+                "summary": "Trafficking regulator gene (CCP p237)."
+            },
+            {
+                "name": "Acatalasia",
+                "badge": "Phagocyte defense",
+                "hemodynamics": "Catalase",
+                "summary": "Enzyme missing (CCP p237)."
+            },
+            {
+                "name": "Ehlers-Danlos IV",
+                "badge": "Connective tissue",
+                "hemodynamics": "Type III collagen",
+                "summary": "Type VIII defect unknown (CCP p237)."
+            },
+            {
+                "name": "Hypophosphatasia",
+                "badge": "Cementum",
+                "hemodynamics": "Alkaline phosphatase",
+                "summary": "Early loss of primary teeth (CCP p237)."
+            },
+            {
+                "name": "Kindler",
+                "badge": "Actin to matrix",
+                "hemodynamics": "KIND-1",
+                "summary": "Loss of function mutation (CCP p237)."
+            }
+        ]
+    },
+    "etio_ch11_hla_il1_polymorphisms": {
+        "title": "Genetic Markers",
+        "types": [
+            {
+                "name": "HLA-A9 and B15",
+                "badge": "Aggressive",
+                "hemodynamics": "1.5-3.5 times",
+                "summary": "Most consistent antigens (CCP p240)."
+            },
+            {
+                "name": "HLA-A2",
+                "badge": "Aggressive",
+                "hemodynamics": "Less prevalent",
+                "summary": "Perhaps protective (CCP p240)."
+            },
+            {
+                "name": "HLA-DR4",
+                "badge": "Type 1 diabetes",
+                "hemodynamics": "Complications",
+                "summary": "Conflicting in periodontitis (CCP p240)."
+            },
+            {
+                "name": "IL-1 composite",
+                "badge": "Chronic",
+                "hemodynamics": "6.8 times",
+                "summary": "In nonsmokers (CCP p245)."
+            },
+            {
+                "name": "TNF-alpha",
+                "badge": "Chronic",
+                "hemodynamics": "No association",
+                "summary": "Raised production with one genotype (CCP p245)."
+            },
+            {
+                "name": "Fc-gamma RIIIb-NA2",
+                "badge": "Recurrent disease",
+                "hemodynamics": "Neutrophil receptor",
+                "summary": "Japanese study (CCP p245)."
+            },
+            {
+                "name": "Vitamin D receptor",
+                "badge": "Aggressive",
+                "hemodynamics": "Association",
+                "summary": "Few such findings verified (CCP p243)."
+            }
+        ]
+    },
+    "etio_ch11_chronic_twin_clinical": {
+        "title": "Evidence in Chronic Periodontitis",
+        "types": [
+            {
+                "name": "Minnesota twins",
+                "badge": "38-82%",
+                "hemodynamics": "Genetic variance",
+                "summary": "Gingivitis, pockets, attachment loss (CCP p243)."
+            },
+            {
+                "name": "Questionnaire twins",
+                "badge": "23% against 8%",
+                "hemodynamics": "Concordance",
+                "summary": "MZ against DZ (CCP p243)."
+            },
+            {
+                "name": "Attachment loss",
+                "badge": "48%",
+                "hemodynamics": "Heritability",
+                "summary": "Confidence interval 21-71% (CCP p243)."
+            },
+            {
+                "name": "Adolescent flora",
+                "badge": "Twins alike",
+                "hemodynamics": "Initial colonization",
+                "summary": "Effect lost in adults (CCP p243-p244)."
+            },
+            {
+                "name": "IL-1 genotype",
+                "badge": "2.7 times",
+                "hemodynamics": "Tooth loss",
+                "summary": "Maintenance patients (CCP p246)."
+            },
+            {
+                "name": "Genotype with heavy smoking",
+                "badge": "Nearly 8 times",
+                "hemodynamics": "Tooth loss",
+                "summary": "Combined effect (CCP p246)."
+            }
+        ]
     }
 }
 
@@ -9736,6 +9912,187 @@ COMPARISON_PAIRS = [
                 "ECP p118"
             ]
         ]
+    },
+    {
+        "id": "comp_linkage_vs_association_studies",
+        "title": "Linkage vs Association Studies",
+        "table": [
+            [
+                "**Feature**",
+                "**Linkage study**",
+                "**Association study**"
+            ],
+            [
+                "**Subjects**",
+                "Families with several affected members",
+                "Cases and controls from one population"
+            ],
+            [
+                "**Compares**",
+                "Marker and disease passing together",
+                "Allele frequencies"
+            ],
+            [
+                "**Statistic or idea**",
+                "LOD score",
+                "Linkage disequilibrium"
+            ],
+            [
+                "**Range or limit**",
+                "Within 20-30 centimorgans",
+                "Chance, race and environment can mislead"
+            ]
+        ]
+    },
+    {
+        "id": "comp_monogenic_vs_multifactorial_disease",
+        "title": "Monogenic vs Multifactorial Disease",
+        "table": [
+            [
+                "**Feature**",
+                "**Monogenic disease**",
+                "**Multifactorial disease**"
+            ],
+            [
+                "**Example**",
+                "Huntington's disease",
+                "Periodontitis"
+            ],
+            [
+                "**Genes are called**",
+                "Causative",
+                "Susceptibility genes or alleles"
+            ],
+            [
+                "**Effect of the gene**",
+                "Almost everyone with it is affected",
+                "Disease only with a harmful environment"
+            ],
+            [
+                "**Environment**",
+                "Minor role",
+                "Major role"
+            ]
+        ]
+    },
+    {
+        "id": "comp_leukocyte_adhesion_deficiency_type_i_vs_type_ii",
+        "title": "Leukocyte Adhesion Deficiency Type I vs Type II",
+        "table": [
+            [
+                "**Feature**",
+                "**Type I**",
+                "**Type II**"
+            ],
+            [
+                "**Molecule**",
+                "CD18, beta-2 integrin chain",
+                "CD15, ligand for E and P selectins"
+            ],
+            [
+                "**Basic fault**",
+                "Integrin of the LFA molecule",
+                "Inborn error in fucose metabolism"
+            ],
+            [
+                "**Result**",
+                "Leukocytes cannot adhere to endothelium",
+                "Leukocytes cannot adhere to endothelium"
+            ]
+        ]
+    },
+    {
+        "id": "comp_papillon_lefevre_syndrome_vs_hypophosphatasia",
+        "title": "Papillon-Lefevre Syndrome vs Hypophosphatasia",
+        "table": [
+            [
+                "**Feature**",
+                "**Papillon-Lefevre syndrome**",
+                "**Hypophosphatasia**"
+            ],
+            [
+                "**Defect**",
+                "Cathepsin C",
+                "Tissue-nonspecific alkaline phosphatase"
+            ],
+            [
+                "**Inheritance**",
+                "Autosomal recessive",
+                "Autosomal dominant and recessive forms"
+            ],
+            [
+                "**Outside the mouth**",
+                "Palmoplantar hyperkeratosis",
+                "Skeletal anomalies"
+            ],
+            [
+                "**Teeth**",
+                "Aggressive periodontitis, both dentitions",
+                "Cementum hypoplasia, early loss of primary teeth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hla_markers_vs_il_1_genotype",
+        "title": "HLA Markers vs IL-1 Genotype",
+        "table": [
+            [
+                "**Feature**",
+                "**HLA antigens**",
+                "**IL-1 genotype**"
+            ],
+            [
+                "**Chromosome**",
+                "6",
+                "2, long arm"
+            ],
+            [
+                "**Main association**",
+                "Aggressive periodontitis (A9, B15)",
+                "Severe chronic periodontitis"
+            ],
+            [
+                "**Size of risk**",
+                "About 1.5-3.5 times",
+                "6.8 times in nonsmokers"
+            ],
+            [
+                "**Protective marker**",
+                "A2 perhaps",
+                "Not described"
+            ]
+        ]
+    },
+    {
+        "id": "comp_genetics_of_aggressive_vs_chronic_periodontitis",
+        "title": "Genetics of Aggressive vs Chronic Periodontitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Aggressive periodontitis**",
+                "**Chronic periodontitis**"
+            ],
+            [
+                "**Main evidence**",
+                "Family segregation, inherited disorders",
+                "Twin studies"
+            ],
+            [
+                "**Likely model**",
+                "A major gene; mode disputed",
+                "Heritability about 50%"
+            ],
+            [
+                "**Markers**",
+                "HLA-A9, B15; 1q25",
+                "Composite IL-1 genotype"
+            ],
+            [
+                "**Resistance marker**",
+                "HLA-A2 perhaps",
+                "HLA-B5 in one study"
+            ]
+        ]
     }
 ]
 
@@ -10649,6 +11006,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Oral hygiene is excellent; the line recurs.",
         "diagnosis": "Black stain.",
         "viva_pearl": "Chromogenic Actinomyces and P. melaninogenica (ECP p118)."
+    },
+    {
+        "id": "spot_palmoplantar_keratosis",
+        "title": "Thick Scaly Palms and Soles With Loose Primary Teeth",
+        "clue": "A child with bone loss soon after eruption.",
+        "diagnosis": "Papillon-Lefevre syndrome.",
+        "viva_pearl": "Cathepsin C mutation, autosomal recessive (CCP p237-p238)."
+    },
+    {
+        "id": "spot_lad_child",
+        "title": "Young Child With Severe Periodontitis and Ear Infections",
+        "clue": "CD18 is absent on leukocytes.",
+        "diagnosis": "Leukocyte adhesion deficiency type I.",
+        "viva_pearl": "Leukocytes cannot adhere to the vessel wall (CCP p237-p239)."
+    },
+    {
+        "id": "spot_ideogram",
+        "title": "Banded Chromosome Diagram With p and q Arms",
+        "clue": "The label reads 11q23.",
+        "diagnosis": "Ideogram showing a gene locus.",
+        "viva_pearl": "Long arm of chromosome 11, second region, third band (CCP p234)."
     }
 ]
 
