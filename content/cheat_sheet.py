@@ -1329,6 +1329,37 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Severe periodontitis | 14% and 23% by age `[p321]` | 8% to 15% of Western adults `[CCP p853]` | Different surveys |
 | IL-1 beta after root planing | No change `[p320]` | Decreases after therapy `[CCP p307]` | Conflict inside CCP |
 | Adjunct on prostaglandins | NSAIDs and low-dose doxycycline `[p319]` | See the drugs in Ch 53 | Figure 16-3 |"""
+            },
+            {
+                "title": "55. Periodontal Medicine, Ch 17 Systemic Disorders & Stress: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Diabetes, attachment loss | **2 times**; Pima Indians **3 times** periodontitis | `[CCP p327]` |
+| Type 1 periodontitis | **9.8%** (13 to 18 years), **39%** (19 or older) | `[CCP p325]` |
+| Epinephrine in diabetics | Not above **1:100,000** | `[ECP p151]` |
+| Pregnancy gingivitis | **50% to 100%**; peak month **8** | `[CCP p328]` |
+| Contraceptives | Harm after **1.5 years** | `[CCP p329]` |
+| Leukemic enlargement | Monocytic **66.7%**, overall **3.6%** | `[CCP p332]` |
+| Presenting oral bleeding | Acute **17.7%**, chronic **4.4%** | `[CCP p334]` |
+| Platelets for surgery | **80,000/mm3** | `[ECP p148]` |
+| Neutropenia | Under **1500**; severe under **500** per microliter | `[CCP p337]` |
+| Cyclic neutropenia | **19 to 21 days** | `[ECP p146]` |
+| Papillon-Lefevre | **1 to 4** per million; edentulous by **15** | `[CCP p338]` |
+| Down syndrome | Almost **100%** under 30 | `[CCP p339]` |
+| Financial stress, poor coping | **2 times** | `[CCP p340]` |
+| Severe NUP | Metronidazole **400 mg** three times daily, **5 to 7 days** | `[ECP p153]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Definition of diabetes | Chronic hyperglycemia `[p325]` | Glucose intolerance `[p149]` | Both kept |
+| Diabetes prevalence | 5.9% `[p325]`; 5% to 9% `[p347]` | Not stated | Differs inside CCP |
+| AGE flowchart start | Hyperglycemia `[p327]` | "Chronic hypoglycemia" `[p150]` | ECP misprint |
+| Pregnancy organism | P. intermedia `[p329]` | Bacteroides melaninogenicus (key) `[p154]` | Both kept |
+| Vitamin C mechanisms | Several lack evidence `[p343-p344]` | Listed without limits `[p145]` | Emphasis differs |
+| Vitamin D radiograph | Seen in osteomalacic animals `[p342]` | Given as the general sign `[p146]` | Both kept |
+| Papillon-Lefevre neutrophils | No significant change `[p339]` | Not stated | CCP also lists it as secondary neutrophil impairment `[p337]` |
+| Chediak-Higashi | Aggressive periodontitis `[p338]` | Severe gingival inflammation `[p148]` | Both kept |
+| Sex hormones and teeth | Mobility unchanged in menstruation `[p328]` | Not stated | Raised in pregnancy |"""
             }
         ],
         "comparisons": [],

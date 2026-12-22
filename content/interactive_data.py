@@ -5396,6 +5396,275 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Corrective dentistry (CCP p319)."
             }
         ]
+    },
+    "sys_ch17_diabetes_periodontium": {
+        "title": "Types of Diabetes",
+        "types": [
+            {
+                "name": "Type 1",
+                "badge": "5% to 10%",
+                "hemodynamics": "Beta-cell destruction",
+                "summary": "Needs insulin (CCP p325)."
+            },
+            {
+                "name": "Type 2",
+                "badge": "90% to 95%",
+                "hemodynamics": "Insulin resistance",
+                "summary": "Often obese adults (CCP p325)."
+            },
+            {
+                "name": "Gestational",
+                "badge": "2% to 5% of pregnancies",
+                "hemodynamics": "Ends after delivery",
+                "summary": "Later type 2 risk (CCP p325)."
+            },
+            {
+                "name": "Other types",
+                "badge": "Secondary",
+                "hemodynamics": "Pancreas, drugs, endocrine",
+                "summary": "Acromegaly, Cushing (CCP p325; ECP p149)."
+            }
+        ]
+    },
+    "sys_ch17_female_sex_hormones": {
+        "title": "Hormonal Gingival Conditions",
+        "types": [
+            {
+                "name": "Puberty gingivitis",
+                "badge": "Exaggerated response",
+                "hemodynamics": "Bluish red, enlarged",
+                "summary": "Preventable by hygiene (CCP p328)."
+            },
+            {
+                "name": "Menstrual changes",
+                "badge": "Occasional",
+                "hemodynamics": "More exudate if inflamed",
+                "summary": "No active treatment (CCP p328; ECP p152)."
+            },
+            {
+                "name": "Pregnancy gingivitis",
+                "badge": "50% to 100%",
+                "hemodynamics": "Bleeds easily",
+                "summary": "Peak in month 8 (CCP p328)."
+            },
+            {
+                "name": "Pregnancy tumor",
+                "badge": "Localized",
+                "hemodynamics": "Tumorlike mass",
+                "summary": "Excision and scaling (CCP p329; ECP p152)."
+            },
+            {
+                "name": "Contraceptive effect",
+                "badge": "Over 1.5 years",
+                "hemodynamics": "More destruction",
+                "summary": "Not related to brand content (CCP p329-p330)."
+            },
+            {
+                "name": "Menopausal gingivostomatitis",
+                "badge": "Uncommon",
+                "hemodynamics": "Dry, burning, atrophic",
+                "summary": "Senile atrophic gingivitis (CCP p330)."
+            }
+        ]
+    },
+    "sys_ch17_hematologic_disorders": {
+        "title": "Blood Disorders and Their Sign",
+        "types": [
+            {
+                "name": "Acute monocytic leukemia",
+                "badge": "White cell",
+                "hemodynamics": "Gingival enlargement",
+                "summary": "66.7% (CCP p332)."
+            },
+            {
+                "name": "Chronic leukemia",
+                "badge": "White cell",
+                "hemodynamics": "Oral signs rare",
+                "summary": "Avoid surgery (CCP p335; ECP p147)."
+            },
+            {
+                "name": "Thrombocytopenic purpura",
+                "badge": "Platelet",
+                "hemodynamics": "Petechiae, bleeding",
+                "summary": "80,000 for surgery (ECP p148)."
+            },
+            {
+                "name": "Pernicious anemia",
+                "badge": "Red cell",
+                "hemodynamics": "Smooth red tongue",
+                "summary": "75% (CCP p336)."
+            },
+            {
+                "name": "Sickle cell anemia",
+                "badge": "Red cell",
+                "hemodynamics": "Stepladder trabeculae",
+                "summary": "Infection may cause crisis (CCP p336)."
+            },
+            {
+                "name": "Aplastic anemia",
+                "badge": "Marrow",
+                "hemodynamics": "Pallor, infection",
+                "summary": "Neutropenia also (CCP p336)."
+            }
+        ]
+    },
+    "sys_ch17_leukocyte_antibody_disorders": {
+        "title": "Leukocyte Disorders",
+        "types": [
+            {
+                "name": "Neutropenia",
+                "badge": "Number",
+                "hemodynamics": "Under 1500 per microliter",
+                "summary": "Severe under 500 (CCP p337)."
+            },
+            {
+                "name": "Cyclic neutropenia",
+                "badge": "Number",
+                "hemodynamics": "19 to 21 days",
+                "summary": "Ulcers, bone loss (ECP p146)."
+            },
+            {
+                "name": "Agranulocytosis",
+                "badge": "Number",
+                "hemodynamics": "Drug idiosyncrasy",
+                "summary": "Necrosis without inflammation (CCP p337)."
+            },
+            {
+                "name": "Chediak-Higashi",
+                "badge": "Killing",
+                "hemodynamics": "Giant lysosomes",
+                "summary": "Partial albinism (CCP p338)."
+            },
+            {
+                "name": "LAD",
+                "badge": "Adhesion",
+                "hemodynamics": "CD18 lacking",
+                "summary": "Begins with primary teeth (CCP p338)."
+            },
+            {
+                "name": "Lazy leukocyte",
+                "badge": "Chemotaxis",
+                "hemodynamics": "Defective movement",
+                "summary": "Early tooth loss (CCP p338)."
+            },
+            {
+                "name": "Papillon-Lefevre",
+                "badge": "Syndrome",
+                "hemodynamics": "Palms and soles",
+                "summary": "Edentulous by 15 (CCP p338)."
+            }
+        ]
+    },
+    "sys_ch17_stress_psychosomatic": {
+        "title": "Paths From Stress to Breakdown",
+        "types": [
+            {
+                "name": "Behavior",
+                "badge": "Indirect",
+                "hemodynamics": "Hygiene, smoking, clenching",
+                "summary": "Less dental care (CCP p341)."
+            },
+            {
+                "name": "Cortisol",
+                "badge": "Hormonal",
+                "hemodynamics": "ACTH to adrenal cortex",
+                "summary": "Neutrophils, IgG, IgA fall (CCP p341)."
+            },
+            {
+                "name": "Neurotransmitters",
+                "badge": "Neural",
+                "hemodynamics": "Substance P and others",
+                "summary": "Leukocytes destroy more (CCP p341)."
+            },
+            {
+                "name": "Self-injury",
+                "badge": "Habit",
+                "hemodynamics": "Fingers, objects",
+                "summary": "Recession (CCP p341-p342)."
+            }
+        ]
+    },
+    "sys_ch17_nutrition": {
+        "title": "Deficiency and Oral Sign",
+        "types": [
+            {
+                "name": "Vitamin C",
+                "badge": "Scurvy",
+                "hemodynamics": "Swollen bleeding gingiva",
+                "summary": "Collagen defect (CCP p343)."
+            },
+            {
+                "name": "Riboflavin",
+                "badge": "Ariboflavinosis",
+                "hemodynamics": "Magenta tongue",
+                "summary": "Angular cheilitis (CCP p343)."
+            },
+            {
+                "name": "Niacin",
+                "badge": "Pellagra",
+                "hemodynamics": "NUG, glossitis",
+                "summary": "Dermatitis, diarrhea, dementia (CCP p343)."
+            },
+            {
+                "name": "Folic acid",
+                "badge": "Macrocytic anemia",
+                "hemodynamics": "Stomatitis",
+                "summary": "Also from methotrexate (CCP p343)."
+            },
+            {
+                "name": "Vitamin D",
+                "badge": "Rickets, osteomalacia",
+                "hemodynamics": "Lamina dura lost",
+                "summary": "Like hyperparathyroidism (CCP p342)."
+            },
+            {
+                "name": "Protein",
+                "badge": "Hypoproteinemia",
+                "hemodynamics": "Osteoporosis",
+                "summary": "Less bone formed (CCP p344)."
+            }
+        ]
+    },
+    "sys_ch17_other_systemic_conditions": {
+        "title": "Other Conditions and Key Sign",
+        "types": [
+            {
+                "name": "Hyperparathyroidism",
+                "badge": "Endocrine",
+                "hemodynamics": "Lamina dura absent",
+                "summary": "Brown tumors (CCP p330)."
+            },
+            {
+                "name": "Hypophosphatasia",
+                "badge": "Enzyme",
+                "hemodynamics": "Primary incisors lost",
+                "summary": "Little cementum (CCP p345)."
+            },
+            {
+                "name": "Tetralogy of Fallot",
+                "badge": "Heart",
+                "hemodynamics": "Purplish red gingiva",
+                "summary": "Normal after surgery (CCP p345)."
+            },
+            {
+                "name": "Bismuth",
+                "badge": "Metal",
+                "hemodynamics": "Bluish black line",
+                "summary": "Bismuth sulfide (CCP p346)."
+            },
+            {
+                "name": "Lead",
+                "badge": "Metal",
+                "hemodynamics": "Steel gray line",
+                "summary": "Burtonian line (CCP p346)."
+            },
+            {
+                "name": "Mercury",
+                "badge": "Metal",
+                "hemodynamics": "Mercuric sulfide line",
+                "summary": "Ptyalism (CCP p346)."
+            }
+        ]
     }
 }
 
@@ -12029,6 +12298,363 @@ COMPARISON_PAIRS = [
                 "Host modulation, frequent visits"
             ]
         ]
+    },
+    {
+        "id": "comp_type_1_vs_type_2_diabetes_for_the_periodontist",
+        "title": "Type 1 vs Type 2 Diabetes for the Periodontist",
+        "table": [
+            [
+                "**Feature**",
+                "**Type 1**",
+                "**Type 2**"
+            ],
+            [
+                "**Cause**",
+                "Autoimmune beta-cell destruction",
+                "Insulin resistance"
+            ],
+            [
+                "**Share**",
+                "5% to 10%",
+                "90% to 95%"
+            ],
+            [
+                "**Patient**",
+                "Young, thin or normal",
+                "Adult, obese"
+            ],
+            [
+                "**Ketosis**",
+                "Marked tendency",
+                "Uncommon"
+            ],
+            [
+                "**Periodontal data**",
+                "9.8% at 13 to 18 years; 39% at 19 or older",
+                "Threefold risk in Pima Indians"
+            ]
+        ]
+    },
+    {
+        "id": "comp_controlled_vs_uncontrolled_diabetes_periodontal_view",
+        "title": "Controlled vs Uncontrolled Diabetes: Periodontal View",
+        "table": [
+            [
+                "**Feature**",
+                "**Well controlled**",
+                "**Uncontrolled**"
+            ],
+            [
+                "**Tissue response**",
+                "Normal",
+                "Exaggerated, abscesses"
+            ],
+            [
+                "**Neutrophils**",
+                "Normal defense",
+                "Impaired"
+            ],
+            [
+                "**Collagen**",
+                "Not described as altered",
+                "More collagenase, AGE cross-links"
+            ],
+            [
+                "**Periodontal treatment**",
+                "The state in which to treat",
+                "Contraindicated until controlled"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pubertal_pregnancy_and_menopausal_gingival_conditions",
+        "title": "Pubertal, Pregnancy and Menopausal Gingival Conditions",
+        "table": [
+            [
+                "**Feature**",
+                "**Puberty**",
+                "**Pregnancy**",
+                "**Menopause**"
+            ],
+            [
+                "**Color**",
+                "Bluish red",
+                "Bright red to bluish red",
+                "Pale to red, dry and shiny"
+            ],
+            [
+                "**Epithelium**",
+                "Not described here",
+                "Hyperplastic",
+                "Atrophic"
+            ],
+            [
+                "**Main complaint**",
+                "Swelling",
+                "Bleeding",
+                "Burning, altered taste"
+            ],
+            [
+                "**Frequency**",
+                "Increased, not universal",
+                "50% to 100%",
+                "Uncommon"
+            ],
+            [
+                "**Local plaque needed**",
+                "Yes",
+                "Yes",
+                "Hormonal change is the basis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_acute_vs_chronic_leukemia_oral_view",
+        "title": "Acute vs Chronic Leukemia: Oral View",
+        "table": [
+            [
+                "**Feature**",
+                "**Acute**",
+                "**Chronic**"
+            ],
+            [
+                "**Cells in blood**",
+                "Primitive blasts",
+                "More mature forms"
+            ],
+            [
+                "**Age**",
+                "Under 20",
+                "Over 40"
+            ],
+            [
+                "**Gingival enlargement**",
+                "Present, most in monocytic",
+                "Not found"
+            ],
+            [
+                "**Oral bleeding at presentation**",
+                "17.7%",
+                "4.4%"
+            ],
+            [
+                "**Periodontal care**",
+                "Control bleeding and infection",
+                "Scaling allowed, avoid surgery"
+            ]
+        ]
+    },
+    {
+        "id": "comp_oral_signs_of_pernicious_and_sickle_cell_anemia",
+        "title": "Oral Signs of Pernicious and Sickle Cell Anemia",
+        "table": [
+            [
+                "**Feature**",
+                "**Pernicious anemia**",
+                "**Sickle cell anemia**"
+            ],
+            [
+                "**Cause**",
+                "Vitamin B12 not absorbed",
+                "Hereditary hemolytic"
+            ],
+            [
+                "**Tongue**",
+                "Smooth, red, atrophic",
+                "Not described"
+            ],
+            [
+                "**Gingiva or mucosa**",
+                "Marked pallor",
+                "Pallor, yellowish"
+            ],
+            [
+                "**Bone**",
+                "Not described",
+                "Osteoporosis, stepladder trabeculae"
+            ]
+        ]
+    },
+    {
+        "id": "comp_papillon_lefevre_syndrome_vs_leukocyte_adhesion_deficiency",
+        "title": "Papillon-Lefevre Syndrome vs Leukocyte Adhesion Deficiency",
+        "table": [
+            [
+                "**Feature**",
+                "**Papillon-Lefevre syndrome**",
+                "**Leukocyte adhesion deficiency**"
+            ],
+            [
+                "**Onset**",
+                "Before age 4",
+                "At eruption of primary teeth"
+            ],
+            [
+                "**Outside the periodontium**",
+                "Hyperkeratosis of palms and soles",
+                "Respiratory infection, otitis media"
+            ],
+            [
+                "**Defect in blood leukocytes**",
+                "None significant reported",
+                "CD18 lacking"
+            ],
+            [
+                "**Healing after extraction**",
+                "Uneventful",
+                "Not described"
+            ],
+            [
+                "**Survival**",
+                "Not described",
+                "Many children die"
+            ]
+        ]
+    },
+    {
+        "id": "comp_problem_focused_vs_emotion_focused_coping",
+        "title": "Problem-Focused vs Emotion-Focused Coping",
+        "table": [
+            [
+                "**Feature**",
+                "**Problem focused**",
+                "**Emotion focused**"
+            ],
+            [
+                "**Other names**",
+                "Practical, active",
+                "Avoidance, defensive"
+            ],
+            [
+                "**Behavior**",
+                "Tries to control the situation",
+                "Averts blame, plays the condition down"
+            ],
+            [
+                "**Periodontal disease**",
+                "Less",
+                "More"
+            ]
+        ]
+    },
+    {
+        "id": "comp_scorbutic_gingivitis_vs_plaque_induced_gingivitis",
+        "title": "Scorbutic Gingivitis vs Plaque-Induced Gingivitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Vitamin C deficiency**",
+                "**Plaque-induced**"
+            ],
+            [
+                "**Initiating factor**",
+                "Plaque, aggravated by deficiency",
+                "Plaque"
+            ],
+            [
+                "**Gingiva**",
+                "Brilliant red to purple, spongy, bleeds spontaneously",
+                "Microscopically quite different from deficiency"
+            ],
+            [
+                "**Without plaque**",
+                "Minimal change, if any",
+                "Does not occur"
+            ],
+            [
+                "**General signs**",
+                "Petechiae at hair follicles, joint and muscle hemorrhage",
+                "Not described"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bone_loss_in_vitamin_d_vs_protein_deficiency",
+        "title": "Bone Loss in Vitamin D vs Protein Deficiency",
+        "table": [
+            [
+                "**Feature**",
+                "**Vitamin D deficiency**",
+                "**Protein deficiency**"
+            ],
+            [
+                "**Osteoid**",
+                "Formed but not calcified",
+                "Less formed"
+            ],
+            [
+                "**Osteoclasts**",
+                "Severe resorption in osteomalacia",
+                "Not increased"
+            ],
+            [
+                "**Osteoblasts**",
+                "Osteoid at a normal rate",
+                "Reduced in number"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bismuth_vs_lead_vs_mercury_line",
+        "title": "Bismuth vs Lead vs Mercury Line",
+        "table": [
+            [
+                "**Feature**",
+                "**Bismuth**",
+                "**Lead**",
+                "**Mercury**"
+            ],
+            [
+                "**Color or name**",
+                "Bluish black",
+                "Steel gray, burtonian line",
+                "Linear, mercuric sulfide"
+            ],
+            [
+                "**Taste**",
+                "Metallic",
+                "Sweetish",
+                "Metallic"
+            ],
+            [
+                "**Saliva**",
+                "Not noted",
+                "Increased",
+                "Pronounced ptyalism"
+            ],
+            [
+                "**Tissue damage**",
+                "Ulcerative gingivostomatitis",
+                "Ulceration",
+                "Ulceration and bone destruction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tetralogy_of_fallot_vs_eisenmenger_s_syndrome",
+        "title": "Tetralogy of Fallot vs Eisenmenger's Syndrome",
+        "table": [
+            [
+                "**Feature**",
+                "**Tetralogy of Fallot**",
+                "**Eisenmenger's syndrome**"
+            ],
+            [
+                "**Origin**",
+                "Four congenital defects",
+                "Large septal defect with rising lung resistance"
+            ],
+            [
+                "**Cyanosis**",
+                "Severe, often at birth",
+                "Gradual, milder"
+            ],
+            [
+                "**Periodontium**",
+                "Severe marginal gingivitis",
+                "Severe generalized periodontitis reported"
+            ]
+        ]
     }
 ]
 
@@ -13075,6 +13701,55 @@ SPOTTER_HOTSPOTS = [
         "clue": "The level is unchanged after root planing.",
         "diagnosis": "Marker of type I collagen breakdown.",
         "viva_pearl": "Mechanical therapy alone may not lower it (CCP p320)."
+    },
+    {
+        "id": "spot_multiple_abscess_diabetic",
+        "title": "Several Periodontal Abscesses in One Mouth",
+        "clue": "The patient drinks and urinates often.",
+        "diagnosis": "Uncontrolled diabetes mellitus.",
+        "viva_pearl": "Frequent abscesses are an important feature (CCP p326)."
+    },
+    {
+        "id": "spot_pregnancy_tumor",
+        "title": "Raspberry-Like Mass Between Two Teeth in a Pregnant Woman",
+        "clue": "It bleeds easily and is painless.",
+        "diagnosis": "Pregnancy tumor.",
+        "viva_pearl": "Tumorlike inflammatory mass, not a neoplasm (CCP p329)."
+    },
+    {
+        "id": "spot_leukemic_papillae",
+        "title": "Bluish Red Tense Papillae Covering Part of the Crowns",
+        "clue": "There are flat papules on the cheek.",
+        "diagnosis": "Acute leukemia with gingival infiltration and leukemia cutis.",
+        "viva_pearl": "Commonest in monocytic leukemia (CCP p332-p334)."
+    },
+    {
+        "id": "spot_smooth_tongue",
+        "title": "Smooth, Red, Shiny Tongue With Pale Gingiva",
+        "clue": "Vitamin B12 is not absorbed.",
+        "diagnosis": "Pernicious anemia.",
+        "viva_pearl": "Tongue changes in 75% (CCP p336)."
+    },
+    {
+        "id": "spot_plf_teenager",
+        "title": "Boy of 15 With Only Third Molars and Scaly Palms",
+        "clue": "Extraction sites healed normally.",
+        "diagnosis": "Papillon-Lefevre syndrome.",
+        "viva_pearl": "Autosomal recessive (CCP p338)."
+    },
+    {
+        "id": "spot_no_lamina_dura",
+        "title": "Ground-Glass Bone Without Lamina Dura",
+        "clue": "Woman of 35 with kidney disease.",
+        "diagnosis": "Secondary hyperparathyroidism.",
+        "viva_pearl": "Look for brown tumors (CCP p330)."
+    },
+    {
+        "id": "spot_burton_line",
+        "title": "Steel Gray Line at the Gingival Margin",
+        "clue": "The patient notes a sweetish taste.",
+        "diagnosis": "Burtonian line of lead.",
+        "viva_pearl": "Needs marginal inflammation (CCP p346)."
     }
 ]
 

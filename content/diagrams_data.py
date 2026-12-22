@@ -9411,6 +9411,476 @@ _SCHEMATICS = {
 <line x1="530" y1="326" x2="628" y2="326" stroke="#334155" stroke-width="1.4"/>
 <text x="579" y="340" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Sequelae</text>
 <text x="320" y="358" font-size="9" fill="#64748b" text-anchor="middle">All are added to scaling, root planing and surgery; none replaces them</text>
+</svg>""",
+    "sys_ch17_diabetes_periodontium": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two-Way Relationship: Periodontitis and Diabetes (after ECP p151)</text>
+<rect x="16" y="38" width="250" height="348" fill="#fff7f7" stroke="#b91c1c" stroke-width="1.2" rx="8"/>
+<rect x="374" y="38" width="250" height="348" fill="#eff6ff" stroke="#0369a1" stroke-width="1.2" rx="8"/>
+<text x="141" y="56" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal disease</text>
+<text x="499" y="56" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Diabetes mellitus</text>
+<rect x="34" y="66" width="214" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="141.0" y="84.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal pathogens</text>
+<text x="141.0" y="96.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Endotoxin, toxins</text>
+<line x1="141" y1="108" x2="141" y2="134" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="141.0,134.0 143.9,127.6 138.1,127.6" fill="#b91c1c"/>
+<rect x="34" y="136" width="214" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="141.0" y="154.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Proinflammatory cascade</text>
+<text x="141.0" y="166.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Set off by bacterial products</text>
+<line x1="141" y1="178" x2="141" y2="204" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="141.0,204.0 143.9,197.6 138.1,197.6" fill="#b91c1c"/>
+<rect x="34" y="206" width="214" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="141.0" y="224.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">TNF-alpha and IL-1 beta</text>
+<text x="141.0" y="236.2" font-size="8.5" fill="#1e293b" text-anchor="middle">In the periodontium</text>
+<line x1="141" y1="248" x2="141" y2="274" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="141.0,274.0 143.9,267.6 138.1,267.6" fill="#b91c1c"/>
+<rect x="34" y="276" width="214" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="141.0" y="298.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Tissue destruction</text>
+<text x="141.0" y="310.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Collagen lost, bone resorbed</text>
+<rect x="392" y="66" width="214" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="499.0" y="84.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Insulin resistance</text>
+<text x="499.0" y="96.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Then hyperglycemia</text>
+<line x1="499" y1="108" x2="499" y2="134" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="499.0,134.0 501.9,127.6 496.1,127.6" fill="#0369a1"/>
+<rect x="392" y="136" width="214" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="499.0" y="154.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">AGE-protein</text>
+<text x="499.0" y="166.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Binds the macrophage receptor</text>
+<line x1="499" y1="178" x2="499" y2="204" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="499.0,204.0 501.9,197.6 496.1,197.6" fill="#0369a1"/>
+<rect x="392" y="206" width="214" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="499.0" y="224.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">TNF-alpha and IL-1 beta</text>
+<text x="499.0" y="236.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Secreted by the macrophage</text>
+<line x1="499" y1="248" x2="499" y2="274" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="499.0,274.0 501.9,267.6 496.1,267.6" fill="#0369a1"/>
+<rect x="392" y="276" width="214" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="499.0" y="298.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Degradative enzymes</text>
+<text x="499.0" y="310.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Hydrolases, MMP, collagenase</text>
+<line x1="250" y1="86" x2="390" y2="86" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="390.0,86.0 383.6,83.1 383.6,88.9" fill="#b91c1c"/>
+<text x="320" y="80" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Raises</text>
+<line x1="250" y1="156" x2="390" y2="216" stroke="#b91c1c" stroke-width="1.8"/>
+<polygon points="390.0,216.0 385.2,210.9 383.0,216.1" fill="#b91c1c"/>
+<text x="320" y="172" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Feeds</text>
+<line x1="390" y1="232" x2="250" y2="226" stroke="#0369a1" stroke-width="2.2"/>
+<polygon points="250.0,226.0 256.3,229.1 256.5,223.4" fill="#0369a1"/>
+<text x="320" y="246" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Adds</text>
+<line x1="390" y1="300" x2="250" y2="300" stroke="#0369a1" stroke-width="2.2"/>
+<polygon points="250.0,300.0 256.4,302.9 256.4,297.1" fill="#0369a1"/>
+<text x="320" y="294" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Worsens</text>
+<text x="141" y="346" font-size="9" fill="#1e293b" text-anchor="middle">Seen as pockets, abscesses,</text>
+<text x="141" y="359" font-size="9" fill="#1e293b" text-anchor="middle">mobility and tooth loss</text>
+<text x="499" y="346" font-size="9" fill="#1e293b" text-anchor="middle">Also weak neutrophils and thick</text>
+<text x="499" y="359" font-size="9" fill="#1e293b" text-anchor="middle">capillary basement membrane</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Bacteria start the lesion; diabetes makes it faster and slower to heal</text>
+</svg>""",
+    "sys_ch17_female_sex_hormones": """<svg viewBox="0 0 640 368" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="368" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sex Hormones and the Gingiva (after CCP p328-p330, ECP p152)</text>
+<line x1="60" y1="60" x2="60" y2="220" stroke="#334155" stroke-width="1.4"/>
+<line x1="60" y1="220" x2="470" y2="220" stroke="#334155" stroke-width="1.4"/>
+<text x="70" y="54" font-size="9.5" fill="#1e293b" text-anchor="start" font-weight="bold">Severity of gingivitis</text>
+<path d="M94,206 L128,196 L162,174 L230,146 L298,116 L332,104 L366,132 L448,180 L468,190" fill="none" stroke="#b91c1c" stroke-width="2.6"/>
+<text x="94" y="234" font-size="9" fill="#1e293b" text-anchor="middle">1</text>
+<text x="128" y="234" font-size="9" fill="#1e293b" text-anchor="middle">2</text>
+<text x="162" y="234" font-size="9" fill="#1e293b" text-anchor="middle">3</text>
+<text x="196" y="234" font-size="9" fill="#1e293b" text-anchor="middle">4</text>
+<text x="230" y="234" font-size="9" fill="#1e293b" text-anchor="middle">5</text>
+<text x="264" y="234" font-size="9" fill="#1e293b" text-anchor="middle">6</text>
+<text x="298" y="234" font-size="9" fill="#1e293b" text-anchor="middle">7</text>
+<text x="332" y="234" font-size="9" fill="#1e293b" text-anchor="middle">8</text>
+<text x="366" y="234" font-size="9" fill="#1e293b" text-anchor="middle">9</text>
+<text x="230" y="250" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Month of pregnancy</text>
+<text x="440.79999999999995" y="234" font-size="9" fill="#1e293b" text-anchor="middle">2 months after</text>
+<line x1="366" y1="60" x2="366" y2="220" stroke="#475569" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="372" y="70" font-size="9" fill="#475569" text-anchor="start" font-weight="bold">Birth</text>
+<text x="332" y="96" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Peak</text>
+<text x="117.8" y="178" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Begins</text>
+<rect x="482" y="58" width="144" height="74" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="554.0" y="81.8" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Progesterone</text>
+<text x="554.0" y="93.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Vessels dilated, tortuous</text>
+<text x="554.0" y="105.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Stasis and leakage</text>
+<text x="554.0" y="116.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Easily irritated</text>
+<rect x="482" y="142" width="144" height="74" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="554.0" y="165.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Plaque and host</text>
+<text x="554.0" y="177.8" font-size="8.5" fill="#1e293b" text-anchor="middle">P. intermedia rises</text>
+<text x="554.0" y="189.2" font-size="8.5" fill="#1e293b" text-anchor="middle">T cells depressed</text>
+<text x="554.0" y="200.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Mast cells destroyed</text>
+<rect x="16" y="268" width="196" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="289.8" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Puberty</text>
+<text x="114.0" y="301.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Bluish red, edema</text>
+<text x="114.0" y="313.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Exaggerated response</text>
+<text x="114.0" y="324.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Good hygiene prevents it</text>
+<rect x="222" y="268" width="196" height="70" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="289.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pregnancy</text>
+<text x="320.0" y="301.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Bleeds easily, pits on pressure</text>
+<text x="320.0" y="313.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Raspberry-like, tumor at times</text>
+<text x="320.0" y="324.8" font-size="8.5" fill="#1e293b" text-anchor="middle">No attachment loss</text>
+<rect x="428" y="268" width="196" height="70" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="289.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Menopause</text>
+<text x="526.0" y="301.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Dry, shiny, burning</text>
+<text x="526.0" y="313.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Salty, peppery, sour taste</text>
+<text x="526.0" y="324.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Epithelium atrophic</text>
+<text x="320" y="358" font-size="9" fill="#64748b" text-anchor="middle">Curve is schematic: it shows the order of events, not measured values</text>
+</svg>""",
+    "sys_ch17_hematologic_disorders": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Leukemia Affects the Gingiva (after CCP p332-p334, ECP p147-p148)</text>
+<rect x="16" y="60" width="150" height="210" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="10"/>
+<text x="91" y="78" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bone marrow</text>
+<circle cx="38" cy="100" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="39" cy="100" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="38" cy="124" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="39" cy="124" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="38" cy="148" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="39" cy="148" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="38" cy="172" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="39" cy="172" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="38" cy="196" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="39" cy="196" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="38" cy="220" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="39" cy="220" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="64" cy="100" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="65" cy="100" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="64" cy="124" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="65" cy="124" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="64" cy="148" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="65" cy="148" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="64" cy="172" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="65" cy="172" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="64" cy="196" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="65" cy="196" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="64" cy="220" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="65" cy="220" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="90" cy="100" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="91" cy="100" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="90" cy="124" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="91" cy="124" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="90" cy="148" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="91" cy="148" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="90" cy="172" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="91" cy="172" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="90" cy="196" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="91" cy="196" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="90" cy="220" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="91" cy="220" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="116" cy="100" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="117" cy="100" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="116" cy="124" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="117" cy="124" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="116" cy="148" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="117" cy="148" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="116" cy="172" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="117" cy="172" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="116" cy="196" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="117" cy="196" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="116" cy="220" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="117" cy="220" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="142" cy="100" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="143" cy="100" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="142" cy="124" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="143" cy="124" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="142" cy="148" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="143" cy="148" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="142" cy="172" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="143" cy="172" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="142" cy="196" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="143" cy="196" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="142" cy="220" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="143" cy="220" r="5.5" fill="#4338ca" stroke="#312e81" stroke-width="1.2"/>
+<text x="91" y="252" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Packed with leukemic cells</text>
+<line x1="168" y1="84" x2="208" y2="70" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="208.0,70.0 201.0,69.4 202.9,74.8" fill="#b91c1c"/>
+<line x1="168" y1="134" x2="208" y2="130" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="208.0,130.0 201.4,127.8 201.9,133.5" fill="#0369a1"/>
+<line x1="168" y1="184" x2="208" y2="190" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="208.0,190.0 202.1,186.2 201.3,191.9" fill="#6d28d9"/>
+<line x1="168" y1="234" x2="208" y2="250" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="208.0,250.0 203.1,245.0 201.0,250.3" fill="#4338ca"/>
+<rect x="210" y="48" width="170" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="295.0" y="69.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Fewer red cells</text>
+<text x="295.0" y="81.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Anemia: pale, friable</text>
+<rect x="210" y="108" width="170" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="295.0" y="129.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Fewer normal white cells</text>
+<text x="295.0" y="141.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Ulcers, necrosis, infection</text>
+<rect x="210" y="168" width="170" height="46" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="295.0" y="189.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Fewer platelets</text>
+<text x="295.0" y="201.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Bleeding, petechiae</text>
+<rect x="210" y="228" width="170" height="46" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="295.0" y="249.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Leukemic infiltrate</text>
+<text x="295.0" y="261.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Tense bluish papillae</text>
+<path d="M412,100 Q408,160 420,196 L460,196 Q472,160 468,100 Q440,88 412,100 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M482,100 Q478,160 490,196 L530,196 Q542,160 538,100 Q510,88 482,100 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M552,100 Q548,160 560,196 L600,196 Q612,160 608,100 Q580,88 552,100 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M404,214 Q404,180 416,196 Q440,216 462,190 Q475,132 488,190 Q510,216 532,190 Q545,132 558,190 Q580,216 602,196 Q616,180 616,214 L616,252 L404,252 Z" fill="#c084fc" stroke="#6b21a8" stroke-width="1.4"/>
+<circle cx="470" cy="200" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="478" cy="182" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="484" cy="206" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="540" cy="200" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="548" cy="182" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="553" cy="206" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="430" cy="226" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="510" cy="230" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="590" cy="228" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="450" cy="236" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="560" cy="238" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="475" cy="226" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<circle cx="536" cy="224" r="3" fill="#312e81" stroke="#312e81" stroke-width="1.2"/>
+<text x="510" y="78" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Papillae cover part of the crowns</text>
+<text x="510" y="268" font-size="9" fill="#1e293b" text-anchor="middle">Not in edentulous patients</text>
+<line x1="382" y1="251" x2="402" y2="238" stroke="#0b3a5b" stroke-width="1.6"/>
+<polygon points="402.0,238.0 395.1,239.1 398.2,243.9" fill="#0b3a5b"/>
+<rect x="16" y="290" width="196" height="60" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="312.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Most often enlarged</text>
+<text x="114.0" y="324.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Acute monocytic 66.7%</text>
+<text x="114.0" y="336.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Myelocytic-monocytic 18.7%</text>
+<rect x="222" y="290" width="196" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="312.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bleeding point</text>
+<text x="320.0" y="324.5" font-size="8.5" fill="#1e293b" text-anchor="middle">3% H2O2, thrombin pellet</text>
+<text x="320.0" y="336.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Pressure 15 to 20 minutes</text>
+<rect x="428" y="290" width="196" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="312.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Surgery</text>
+<text x="526.0" y="324.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Platelets at least 80,000/mm3</text>
+<text x="526.0" y="336.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Avoid in chronic leukemia</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Swelling or bleeding out of proportion to plaque: refer for a blood count</text>
+</svg>""",
+    "sys_ch17_leukocyte_antibody_disorders": """<svg viewBox="0 0 640 386" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="386" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where the Neutrophil Fails (after CCP p337-p340, ECP p146-p148)</text>
+<rect x="16" y="60" width="120" height="130" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="8"/>
+<text x="76" y="78" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Marrow</text>
+<circle cx="56" cy="116" r="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="94" cy="140" r="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<text x="76" y="178" font-size="9" fill="#1e293b" text-anchor="middle">Makes neutrophils</text>
+<rect x="162" y="60" width="140" height="130" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2" rx="8"/>
+<text x="232" y="78" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Vessel</text>
+<circle cx="200" cy="126" r="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="276" cy="126" r="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<text x="232" y="178" font-size="9" fill="#1e293b" text-anchor="middle">Rolls and adheres</text>
+<rect x="302" y="60" width="8" height="130" fill="#f87171" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="330" y="60" width="140" height="130" fill="#fdf2f8" stroke="#be185d" stroke-width="1.2" rx="8"/>
+<text x="400" y="78" font-size="10" fill="#be185d" text-anchor="middle" font-weight="bold">Tissue</text>
+<circle cx="360" cy="126" r="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<line x1="376" y1="126" x2="440" y2="126" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="440.0,126.0 433.6,123.1 433.6,128.9" fill="#4338ca"/>
+<text x="400" y="178" font-size="9" fill="#1e293b" text-anchor="middle">Moves to bacteria</text>
+<rect x="494" y="60" width="130" height="130" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="8"/>
+<text x="559" y="78" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Pocket</text>
+<circle cx="544" cy="126" r="20" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="544" cy="126" r="6" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="590" cy="118" r="5" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="596" cy="136" r="5" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<text x="559" y="178" font-size="9" fill="#1e293b" text-anchor="middle">Engulfs and kills</text>
+<line x1="137" y1="126" x2="160" y2="126" stroke="#475569" stroke-width="1.6"/>
+<polygon points="160.0,126.0 153.6,123.1 153.6,128.9" fill="#475569"/>
+<line x1="311" y1="126" x2="328" y2="126" stroke="#475569" stroke-width="1.6"/>
+<polygon points="328.0,126.0 321.6,123.1 321.6,128.9" fill="#475569"/>
+<line x1="471" y1="126" x2="492" y2="126" stroke="#475569" stroke-width="1.6"/>
+<polygon points="492.0,126.0 485.6,123.1 485.6,128.9" fill="#475569"/>
+<line x1="76" y1="192" x2="76" y2="206" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="232" y1="192" x2="232" y2="206" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="400" y1="192" x2="400" y2="206" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="559" y1="192" x2="559" y2="206" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4 3"/>
+<rect x="12" y="208" width="142" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="83.0" y="233.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Too few</text>
+<text x="83.0" y="245.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Neutropenia under 1500</text>
+<text x="83.0" y="257.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Cyclic: 19 to 21 days</text>
+<text x="83.0" y="268.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Agranulocytosis: drugs</text>
+<rect x="162" y="208" width="142" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="233.0" y="239.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cannot adhere</text>
+<text x="233.0" y="251.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Leukocyte adhesion</text>
+<text x="233.0" y="263.0" font-size="8.5" fill="#1e293b" text-anchor="middle">deficiency: CD18</text>
+<rect x="326" y="208" width="148" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="400.0" y="233.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cannot move well</text>
+<text x="400.0" y="245.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Lazy leukocyte</text>
+<text x="400.0" y="257.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Down syndrome</text>
+<text x="400.0" y="268.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Uncontrolled diabetes</text>
+<rect x="486" y="208" width="142" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="557.0" y="233.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cannot kill</text>
+<text x="557.0" y="245.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Chediak-Higashi:</text>
+<text x="557.0" y="257.2" font-size="8.5" fill="#1e293b" text-anchor="middle">giant lysosomes</text>
+<text x="557.0" y="268.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Granulomatous disease</text>
+<rect x="12" y="300" width="300" height="56" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="162.0" y="320.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Papillon-Lefevre syndrome</text>
+<text x="162.0" y="332.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Palms and soles hyperkeratotic</text>
+<text x="162.0" y="344.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Teeth lost by 6, again by 15 years</text>
+<rect x="328" y="300" width="300" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="320.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Antibody deficiency</text>
+<text x="478.0" y="332.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Bruton: no mature B cells, males only</text>
+<text x="478.0" y="344.0" font-size="8.5" fill="#1e293b" text-anchor="middle">CVID: B cells do not become plasma cells</text>
+<text x="320" y="376" font-size="9" fill="#64748b" text-anchor="middle">The common result is severe periodontal destruction, often in childhood</text>
+</svg>""",
+    "sys_ch17_stress_psychosomatic": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Stress to Periodontal Breakdown (after CCP p340-p341)</text>
+<rect x="220" y="38" width="200" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="56.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Chronic, uncontrollable stress</text>
+<text x="320.0" y="68.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Money, bereavement, job loss</text>
+<line x1="270" y1="80" x2="120" y2="100" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="120.0,100.0 126.7,102.0 126.0,96.3" fill="#b45309"/>
+<line x1="320" y1="80" x2="320" y2="100" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="320.0,100.0 322.9,93.6 317.1,93.6" fill="#b45309"/>
+<line x1="370" y1="80" x2="520" y2="100" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="520.0,100.0 514.0,96.3 513.3,102.0" fill="#b45309"/>
+<rect x="20" y="102" width="200" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="120.0" y="124.0" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Pituitary: more ACTH</text>
+<line x1="120" y1="140" x2="120" y2="152" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="120.0,152.0 122.9,145.6 117.1,145.6" fill="#6d28d9"/>
+<rect x="20" y="154" width="200" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="120.0" y="176.0" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Adrenal cortex: cortisol</text>
+<line x1="120" y1="192" x2="120" y2="204" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="120.0,204.0 122.9,197.6 117.1,197.6" fill="#6d28d9"/>
+<rect x="20" y="206" width="200" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="120.0" y="225.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Immunosuppression</text>
+<text x="120.0" y="237.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Neutrophil activity falls</text>
+<text x="120.0" y="249.0" font-size="8.5" fill="#1e293b" text-anchor="middle">IgG and salivary IgA fall</text>
+<rect x="232" y="102" width="176" height="60" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="124.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Nerve transmitters</text>
+<text x="320.0" y="136.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Epinephrine, norepinephrine</text>
+<text x="320.0" y="148.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Neurokinin, substance P</text>
+<line x1="320" y1="164" x2="320" y2="204" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="320.0,204.0 322.9,197.6 317.1,197.6" fill="#0369a1"/>
+<rect x="232" y="206" width="176" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="231.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Leukocytes</text>
+<text x="320.0" y="243.2" font-size="8.5" fill="#1e293b" text-anchor="middle">More tissue-destructive</text>
+<rect x="420" y="102" width="204" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="522.0" y="124.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Emotional coping</text>
+<text x="522.0" y="136.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Avoidance, blames others</text>
+<text x="522.0" y="148.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Practical coping protects</text>
+<line x1="520" y1="164" x2="520" y2="204" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="520.0,204.0 522.9,197.6 517.1,197.6" fill="#b91c1c"/>
+<rect x="420" y="206" width="204" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="522.0" y="225.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Behavior</text>
+<text x="522.0" y="237.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Poor hygiene, more smoking</text>
+<text x="522.0" y="249.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Clenching, fewer visits</text>
+<line x1="120" y1="262" x2="236" y2="292" stroke="#475569" stroke-width="1.6"/>
+<polygon points="236.0,292.0 230.5,287.6 229.1,293.2" fill="#475569"/>
+<line x1="320" y1="262" x2="320" y2="292" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,292.0 322.9,285.6 317.1,285.6" fill="#475569"/>
+<line x1="520" y1="262" x2="404" y2="292" stroke="#475569" stroke-width="1.6"/>
+<polygon points="404.0,292.0 410.9,293.2 409.5,287.6" fill="#475569"/>
+<rect x="200" y="294" width="240" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="314.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal breakdown</text>
+<text x="320.0" y="326.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Financial stress, poor coping: 2 times</text>
+<rect x="20" y="296" width="150" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="95.0" y="314.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Plaque bacteria</text>
+<text x="95.0" y="326.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Always essential</text>
+<line x1="172" y1="316" x2="198" y2="316" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="198.0,316.0 191.6,313.1 191.6,318.9" fill="#15803d"/>
+<rect x="470" y="296" width="154" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="547.0" y="314.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">NUG</text>
+<text x="547.0" y="326.2" font-size="8.5" fill="#1e293b" text-anchor="middle">"Trench mouth"</text>
+<text x="320" y="362" font-size="9" fill="#64748b" text-anchor="middle">Stress alone does not cause periodontitis</text>
+</svg>""",
+    "sys_ch17_nutrition": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Deficiency and Its Oral Sign (after CCP p342-p345, ECP p145-p146)</text>
+<path d="M230,90 Q320,60 410,90 Q440,170 410,270 Q320,320 230,270 Q200,170 230,90 Z" fill="#fecdd3" stroke="#be123c" stroke-width="2"/>
+<path d="M252,112 Q320,90 388,112 L380,136 Q320,118 260,136 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M260,248 Q320,272 380,248 L388,224 Q320,248 252,224 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M270,222 Q270,160 320,158 Q370,160 370,222 Q320,244 270,222 Z" fill="#f472b6" stroke="#9d174d" stroke-width="1.4"/>
+<line x1="320" y1="166" x2="320" y2="226" stroke="#9d174d" stroke-width="1.2"/>
+<text x="320" y="200" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Tongue</text>
+<rect x="14" y="44" width="180" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="104.0" y="65.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Vitamin A: epithelium</text>
+<text x="104.0" y="77.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Keratinizing metaplasia</text>
+<text x="104.0" y="89.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Rats: hyperkeratosis</text>
+<line x1="196" y1="74" x2="250" y2="104" stroke="#b45309" stroke-width="1.4"/>
+<rect x="14" y="122" width="180" height="62" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="104.0" y="145.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Vitamin C: gingiva</text>
+<text x="104.0" y="157.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Scurvy: red to purple, spongy</text>
+<text x="104.0" y="169.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Collagen and capillaries fail</text>
+<line x1="196" y1="152" x2="256" y2="130" stroke="#b91c1c" stroke-width="1.4"/>
+<rect x="14" y="204" width="180" height="58" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="104.0" y="225.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Riboflavin: lip angles</text>
+<text x="104.0" y="237.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Angular cheilitis</text>
+<text x="104.0" y="249.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Magenta tongue</text>
+<line x1="196" y1="230" x2="222" y2="200" stroke="#6d28d9" stroke-width="1.4"/>
+<rect x="446" y="44" width="180" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="65.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Niacin: pellagra</text>
+<text x="536.0" y="77.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Dermatitis, diarrhea, dementia</text>
+<text x="536.0" y="89.0" font-size="8.5" fill="#1e293b" text-anchor="middle">NUG at irritated sites</text>
+<line x1="444" y1="74" x2="384" y2="118" stroke="#b91c1c" stroke-width="1.4"/>
+<rect x="446" y="122" width="180" height="62" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="145.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">B complex, folic acid</text>
+<text x="536.0" y="157.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Glossitis, stomatitis</text>
+<text x="536.0" y="169.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Macrocytic anemia</text>
+<line x1="444" y1="156" x2="366" y2="190" stroke="#6d28d9" stroke-width="1.4"/>
+<rect x="446" y="204" width="180" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="225.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Vitamin D: bone</text>
+<text x="536.0" y="237.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Lamina dura lost</text>
+<text x="536.0" y="249.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoid not calcified</text>
+<line x1="444" y1="232" x2="384" y2="240" stroke="#0369a1" stroke-width="1.4"/>
+<rect x="100" y="326" width="440" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="344.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Protein deficiency: alveolar osteoporosis</text>
+<text x="320.0" y="356.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Fewer osteoblasts and less osteoid, not more resorption</text>
+<line x1="320" y1="324" x2="320" y2="292" stroke="#15803d" stroke-width="1.4"/>
+<text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">None of these causes gingivitis or periodontitis without plaque</text>
+</svg>""",
+    "sys_ch17_other_systemic_conditions": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone, Gingival Line and Other Signs (after CCP p330, p345-p346)</text>
+<rect x="16" y="60" width="180" height="200" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" rx="4"/>
+<line x1="24" y1="116" x2="68" y2="124" stroke="#f8fafc" stroke-width="2"/>
+<line x1="144" y1="124" x2="188" y2="116" stroke="#f8fafc" stroke-width="2"/>
+<line x1="24" y1="140" x2="68" y2="148" stroke="#f8fafc" stroke-width="2"/>
+<line x1="144" y1="148" x2="188" y2="140" stroke="#f8fafc" stroke-width="2"/>
+<line x1="24" y1="164" x2="68" y2="172" stroke="#f8fafc" stroke-width="2"/>
+<line x1="144" y1="172" x2="188" y2="164" stroke="#f8fafc" stroke-width="2"/>
+<line x1="24" y1="188" x2="68" y2="196" stroke="#f8fafc" stroke-width="2"/>
+<line x1="144" y1="196" x2="188" y2="188" stroke="#f8fafc" stroke-width="2"/>
+<line x1="24" y1="212" x2="68" y2="220" stroke="#f8fafc" stroke-width="2"/>
+<line x1="144" y1="220" x2="188" y2="212" stroke="#f8fafc" stroke-width="2"/>
+<line x1="24" y1="236" x2="68" y2="244" stroke="#f8fafc" stroke-width="2"/>
+<line x1="144" y1="244" x2="188" y2="236" stroke="#f8fafc" stroke-width="2"/>
+<line x1="32" y1="104" x2="32" y2="250" stroke="#f8fafc" stroke-width="1.4"/>
+<line x1="152" y1="104" x2="152" y2="250" stroke="#f8fafc" stroke-width="1.4"/>
+<line x1="46" y1="104" x2="46" y2="250" stroke="#f8fafc" stroke-width="1.4"/>
+<line x1="166" y1="104" x2="166" y2="250" stroke="#f8fafc" stroke-width="1.4"/>
+<line x1="60" y1="104" x2="60" y2="250" stroke="#f8fafc" stroke-width="1.4"/>
+<line x1="180" y1="104" x2="180" y2="250" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M74,100 L84,196 Q106,232 128,196 L138,100" fill="#475569" stroke="#ffffff" stroke-width="3"/>
+<path d="M79,100 L88,192 Q106,222 124,192 L133,100 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.4"/>
+<path d="M79,100 Q72,74 88,68 L124,68 Q140,74 133,100 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<rect x="214" y="60" width="180" height="200" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="4"/>
+<circle cx="228" cy="120" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="244" cy="140" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="232" cy="166" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="248" cy="190" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="234" cy="214" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="354" cy="118" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="374" cy="136" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="360" cy="160" r="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<path d="M266,100 L278,200 Q304,240 330,200 L342,100" fill="#475569" stroke="#475569" stroke-width="1"/>
+<path d="M277,100 L286,192 Q304,222 322,192 L331,100 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.4"/>
+<ellipse cx="362" cy="218" rx="24" ry="26" fill="#78350f" stroke="#451a03" stroke-width="1.2"/>
+<path d="M277,100 Q270,74 286,68 L322,68 Q338,74 331,100 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<text x="106" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Normal</text>
+<text x="304" y="52" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Hyperparathyroidism</text>
+<text x="106" y="276" font-size="9" fill="#1e293b" text-anchor="middle">White line: lamina dura</text>
+<text x="304" y="276" font-size="9" fill="#1e293b" text-anchor="middle">No lamina dura, wide ligament space</text>
+<text x="304" y="289" font-size="9" fill="#1e293b" text-anchor="middle">Ground-glass bone, brown tumor (right)</text>
+<text x="516" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Metal line</text>
+<path d="M440,70 Q436,130 452,160 Q480,180 508,160 Q524,130 520,70 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M526,70 Q522,130 538,160 Q566,180 594,160 Q610,130 606,70 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M416,150 Q440,150 452,162 Q480,184 508,162 Q523,120 538,162 Q566,184 594,162 Q606,150 624,150 L624,230 L416,230 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M444,160 Q480,192 510,164 Q523,130 536,164 Q566,192 602,160" fill="none" stroke="#1e293b" stroke-width="4"/>
+<text x="520" y="214" font-size="9" fill="#1e293b" text-anchor="middle">Line follows the inflamed margin</text>
+<text x="520" y="248" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Lead: steel gray, burtonian</text>
+<text x="520" y="262" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bismuth: bluish black</text>
+<text x="520" y="276" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Mercury: mercuric sulfide</text>
+<rect x="16" y="304" width="196" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="323.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Hypophosphatasia</text>
+<text x="114.0" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Primary incisors lost early</text>
+<text x="114.0" y="347.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Little cementum, no inflammation</text>
+<rect x="222" y="304" width="196" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="323.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Tetralogy of Fallot</text>
+<text x="320.0" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Purplish red lips and gingiva</text>
+<text x="320.0" y="347.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Normal after surgery</text>
+<rect x="428" y="304" width="196" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="323.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Pituitary</text>
+<text x="526.0" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Excess: hypercementosis</text>
+<text x="526.0" y="347.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Lack: crowding</text>
+<text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">Lamina dura is also lost in Paget disease, fibrous dysplasia and osteomalacia</text>
 </svg>"""
 }
 
@@ -20005,6 +20475,476 @@ FLASHCARDS = {
         {
             "q": "How many treated patients relapse?",
             "a": "17% to 28% develop refractory or recurrent periodontitis [CCP p321]."
+        }
+    ],
+    "sys_ch17_diabetes_periodontium": [
+        {
+            "q": "Does diabetes cause periodontitis?",
+            "a": "No, it alters the tissue response to local factors, hastens bone loss and delays healing [CCP p326]."
+        },
+        {
+            "q": "What is the sixth complication of diabetes?",
+            "a": "Periodontal disease [CCP p325; ECP p155]."
+        },
+        {
+            "q": "Which type is commonest?",
+            "a": "Type 2, 90% to 95% of cases [CCP p325]."
+        },
+        {
+            "q": "What causes type 1 diabetes?",
+            "a": "Autoimmune destruction of the pancreatic beta cells [CCP p325]."
+        },
+        {
+            "q": "Give the classic symptoms.",
+            "a": "Polyphagia, polydipsia, polyuria and infections [CCP p325]."
+        },
+        {
+            "q": "What gingival lesions suggest uncontrolled diabetes?",
+            "a": "Enlarged gingiva, polyps and abscesses [CCP p325]."
+        },
+        {
+            "q": "When does periodontitis start in type 1 patients?",
+            "a": "After about age 12 [CCP p325]."
+        },
+        {
+            "q": "How much is attachment loss increased?",
+            "a": "Diabetic people are twice as likely to show it [CCP p327]."
+        },
+        {
+            "q": "What happens to neutrophils?",
+            "a": "Chemotaxis, phagocytosis, adherence and killing are impaired [CCP p327; ECP p150]."
+        },
+        {
+            "q": "Are immunoglobulins altered?",
+            "a": "No change in IgA, IgG or IgM was found [CCP p327]."
+        },
+        {
+            "q": "What are AGEs?",
+            "a": "Advanced glycation end products formed by nonenzymatic glycosylation [CCP p327]."
+        },
+        {
+            "q": "How do AGEs harm collagen?",
+            "a": "They cross-link it, so it is less soluble and less likely to be replaced [CCP p327]."
+        },
+        {
+            "q": "What is RAGE?",
+            "a": "The cellular receptor for AGEs, raised in inflammation and diabetes [ECP p150]."
+        },
+        {
+            "q": "What happens to the capillary basement membrane?",
+            "a": "It thickens and slows transport of oxygen and white cells [ECP p149-p150]."
+        },
+        {
+            "q": "How can periodontitis worsen diabetes?",
+            "a": "Bacterial products cause insulin resistance and hyperglycemia [ECP p151]."
+        },
+        {
+            "q": "Best time to treat a diabetic patient?",
+            "a": "In the morning after breakfast and insulin [ECP p151]."
+        },
+        {
+            "q": "What is the limit for epinephrine?",
+            "a": "Not greater than 1:100,000 [ECP p151]."
+        },
+        {
+            "q": "What is the antibiotic rule for a brittle diabetic?",
+            "a": "Start 2 days before; penicillin is the first choice [ECP p150]."
+        }
+    ],
+    "sys_ch17_female_sex_hormones": [
+        {
+            "q": "Does pregnancy cause gingivitis?",
+            "a": "No, plaque causes it; pregnancy accentuates the response [CCP p328; ECP p152]."
+        },
+        {
+            "q": "When does it begin and peak?",
+            "a": "It begins in the second or third month and is worst by the eighth [CCP p328; ECP p152]."
+        },
+        {
+            "q": "What is the most striking clinical feature?",
+            "a": "Pronounced ease of bleeding [CCP p328]."
+        },
+        {
+            "q": "Which organism increases?",
+            "a": "Prevotella intermedia [CCP p329]."
+        },
+        {
+            "q": "Which hormone is mainly responsible?",
+            "a": "Progesterone [CCP p329; ECP p152]."
+        },
+        {
+            "q": "How does progesterone act?",
+            "a": "It dilates and twists the microvasculature with stasis and leakage [CCP p329]."
+        },
+        {
+            "q": "What is a pregnancy tumor?",
+            "a": "A discrete tumorlike mass of inflamed gingiva, not a neoplasm [CCP p329]."
+        },
+        {
+            "q": "How is a pregnancy tumor treated?",
+            "a": "Surgical excision with scaling and planing of the tooth surface [ECP p152]."
+        },
+        {
+            "q": "Is attachment lost in pregnancy?",
+            "a": "No significant loss was found up to 15 months postpartum [CCP p328]."
+        },
+        {
+            "q": "What occurs to crevicular fluid in menstruation?",
+            "a": "Exudate rises only from inflamed gingiva [CCP p328]."
+        },
+        {
+            "q": "What happens with long contraceptive use?",
+            "a": "More periodontal destruction after 1.5 years [CCP p329]."
+        },
+        {
+            "q": "What is another name for menopausal gingivostomatitis?",
+            "a": "Senile atrophic gingivitis [CCP p330]."
+        },
+        {
+            "q": "What are its taste complaints?",
+            "a": "Salty, peppery or sour [CCP p330; ECP p153]."
+        },
+        {
+            "q": "What does its histology show?",
+            "a": "Atrophy of the germinal and prickle cell layers [CCP p330]."
+        },
+        {
+            "q": "Can puberty gingivitis be prevented?",
+            "a": "Yes, with good oral hygiene [CCP p328]."
+        }
+    ],
+    "sys_ch17_hematologic_disorders": [
+        {
+            "q": "Which leukemia most often enlarges the gingiva?",
+            "a": "Acute monocytic leukemia, 66.7% [CCP p332]."
+        },
+        {
+            "q": "Does leukemic enlargement occur in edentulous patients?",
+            "a": "No, nor in chronic leukemia [CCP p332]."
+        },
+        {
+            "q": "What causes gingival bleeding in leukemia?",
+            "a": "Thrombocytopenia [CCP p334; ECP p147]."
+        },
+        {
+            "q": "What is aleukemic leukemia?",
+            "a": "Leukemia with a normal blood count and leukemic cells mainly in the marrow [CCP p332]."
+        },
+        {
+            "q": "What is leukemia cutis?",
+            "a": "Leukemic cell infiltrate of the skin forming macules and papules [CCP p334]."
+        },
+        {
+            "q": "Does a negative gingival biopsy exclude leukemia?",
+            "a": "No [CCP p336]."
+        },
+        {
+            "q": "How is acute gingival bleeding in leukemia controlled?",
+            "a": "Clean with 3% hydrogen peroxide, apply thrombin on cotton, then gauze pressure for 15 to 20 minutes [ECP p147]."
+        },
+        {
+            "q": "May surgery be done in chronic leukemia?",
+            "a": "Scaling and root planing yes, surgery should be avoided [ECP p147]."
+        },
+        {
+            "q": "What platelet count permits periodontal surgery?",
+            "a": "At least 80,000 cells/mm3 [ECP p148]."
+        },
+        {
+            "q": "What are the laboratory signs of thrombocytopenic purpura?",
+            "a": "Low platelets, prolonged bleeding time and clot retraction, nearly normal clotting time [CCP p337; ECP p147]."
+        },
+        {
+            "q": "What is Werlhof's disease?",
+            "a": "Idiopathic thrombocytopenic purpura [CCP p337]."
+        },
+        {
+            "q": "Where are petechiae usually seen?",
+            "a": "On the soft palate [CCP p331]."
+        },
+        {
+            "q": "What is Hunter's glossitis?",
+            "a": "A beefy red tongue with atrophied filiform papillae in pernicious anemia [ECP p148]."
+        },
+        {
+            "q": "What is Plummer-Vinson syndrome?",
+            "a": "Glossitis, ulceration and dysphagia in iron deficiency anemia [CCP p336]."
+        },
+        {
+            "q": "What is the jaw sign of sickle cell anemia?",
+            "a": "Stepladder alignment of the interdental trabeculae [CCP p336]."
+        },
+        {
+            "q": "Why treat periodontal infection in sickle cell anemia?",
+            "a": "It may precipitate a sickle cell crisis [CCP p336; ECP p149]."
+        },
+        {
+            "q": "What are the periodontal findings in Fanconi's anemia?",
+            "a": "Tooth loss and severe bone loss with pockets over 10 mm [ECP p148]."
+        }
+    ],
+    "sys_ch17_leukocyte_antibody_disorders": [
+        {
+            "q": "Define neutropenia.",
+            "a": "An absolute neutrophil count under 1500 cells per microliter [CCP p337]."
+        },
+        {
+            "q": "At what count do infections become life threatening?",
+            "a": "Under 500 cells per microliter [CCP p337]."
+        },
+        {
+            "q": "How long is the cycle in cyclic neutropenia?",
+            "a": "19 to 21 days [ECP p146]."
+        },
+        {
+            "q": "Where is bone loss worst in cyclic neutropenia?",
+            "a": "Lower incisors and first permanent molars [ECP p146]."
+        },
+        {
+            "q": "What is the usual cause of agranulocytosis?",
+            "a": "Drug idiosyncrasy [CCP p337]."
+        },
+        {
+            "q": "What is striking about its oral lesions?",
+            "a": "Necrosis without a notable inflammatory reaction [CCP p337]."
+        },
+        {
+            "q": "What does the neutrophil show in Chediak-Higashi syndrome?",
+            "a": "Abnormal giant lysosomes [CCP p338]."
+        },
+        {
+            "q": "Which non-oral sign suggests Chediak-Higashi syndrome?",
+            "a": "Partial albinism [CCP p338]."
+        },
+        {
+            "q": "What is lazy leukocyte syndrome?",
+            "a": "Neutropenia with defective neutrophil chemotaxis [CCP p338; ECP p148]."
+        },
+        {
+            "q": "Which molecule is missing in LAD?",
+            "a": "The integrin CD18 [CCP p338]."
+        },
+        {
+            "q": "How is Papillon-Lefevre syndrome inherited?",
+            "a": "Autosomal recessive [CCP p338]."
+        },
+        {
+            "q": "When are the teeth lost in Papillon-Lefevre syndrome?",
+            "a": "Primary by 5 or 6 years, permanent by 15 except third molars [CCP p338]."
+        },
+        {
+            "q": "What does the cementum show?",
+            "a": "It is extremely thin [CCP p339]."
+        },
+        {
+            "q": "Why is periodontal disease severe in Down syndrome?",
+            "a": "Poor neutrophil chemotaxis and phagocytosis [CCP p339]."
+        },
+        {
+            "q": "Which region is worst in Down syndrome?",
+            "a": "The lower anterior region [CCP p339]."
+        },
+        {
+            "q": "Who gets Bruton's agammaglobulinemia?",
+            "a": "Males only, as it is X-linked recessive [CCP p339]."
+        },
+        {
+            "q": "What fails in common variable immunodeficiency?",
+            "a": "Differentiation of B lymphocytes into plasma cells [CCP p340]."
+        },
+        {
+            "q": "What does lack of catalase cause?",
+            "a": "Hypoxia and necrosis of the gingiva, as in acatalasia [ECP p149]."
+        }
+    ],
+    "sys_ch17_stress_psychosomatic": [
+        {
+            "q": "Which periodontal disease is most clearly linked with stress?",
+            "a": "Necrotizing ulcerative gingivitis [CCP p340]."
+        },
+        {
+            "q": "Why was it called trench mouth?",
+            "a": "It affected soldiers under wartime stress in the trenches [CCP p340]."
+        },
+        {
+            "q": "Can stress alone cause periodontitis?",
+            "a": "No, periodontal pathogens remain essential [CCP p341]."
+        },
+        {
+            "q": "Which kind of stress is harmful?",
+            "a": "Chronic stress that the person cannot control [CCP p340]."
+        },
+        {
+            "q": "What did Genco find?",
+            "a": "Twice as much disease with high financial stress and poor coping [CCP p340]."
+        },
+        {
+            "q": "Which coping style is better?",
+            "a": "Problem-focused, practical coping [CCP p340]."
+        },
+        {
+            "q": "How does stress raise cortisol?",
+            "a": "Through pituitary ACTH acting on the adrenal cortex [CCP p341]."
+        },
+        {
+            "q": "What does cortisol suppress?",
+            "a": "Neutrophil activity, IgG production and salivary IgA secretion [CCP p341]."
+        },
+        {
+            "q": "Which neurotransmitters are involved?",
+            "a": "Epinephrine, norepinephrine, neurokinin and substance P [CCP p341]."
+        },
+        {
+            "q": "How does stress change behavior?",
+            "a": "Poorer hygiene, more smoking, clenching and fewer dental visits [CCP p341]."
+        },
+        {
+            "q": "What did Elter report?",
+            "a": "Less favorable therapy outcomes in patients with depression [CCP p341]."
+        },
+        {
+            "q": "Name the two routes of psychosomatic disorder in the mouth.",
+            "a": "Injurious habits and the autonomic nervous system [ECP p154]."
+        },
+        {
+            "q": "Name neurotic oral habits.",
+            "a": "Clenching, grinding, nail biting, nibbling objects and excess tobacco [CCP p341]."
+        },
+        {
+            "q": "Which factors were linked with aggressive periodontitis by Monteiro da Silva?",
+            "a": "Depression and loneliness [CCP p340]."
+        }
+    ],
+    "sys_ch17_nutrition": [
+        {
+            "q": "Can a nutritional deficiency alone cause periodontitis?",
+            "a": "No, but it can accentuate the effect of plaque [CCP p342; ECP p145]."
+        },
+        {
+            "q": "What is scurvy?",
+            "a": "Vitamin C deficiency with hemorrhagic diathesis and delayed wound healing [CCP p343; ECP p145]."
+        },
+        {
+            "q": "What is the main tissue defect in scurvy?",
+            "a": "Defective formation and maintenance of collagen [CCP p343]."
+        },
+        {
+            "q": "Does vitamin C deficiency increase the incidence of gingivitis?",
+            "a": "No, it increases the severity [CCP p344]."
+        },
+        {
+            "q": "How does vitamin C affect leukocytes?",
+            "a": "High levels enhance chemotaxis and migration, not phagocytosis [CCP p344; ECP p145]."
+        },
+        {
+            "q": "What do megadoses do?",
+            "a": "They seem to impair leukocyte bactericidal activity and do not improve periodontal health [CCP p344]."
+        },
+        {
+            "q": "What are the three Ds of pellagra?",
+            "a": "Dermatitis, diarrhea and dementia [CCP p343]."
+        },
+        {
+            "q": "Which gingival disease is commonest in niacin deficiency?",
+            "a": "Necrotizing ulcerative gingivitis, at areas of local irritation [CCP p343]."
+        },
+        {
+            "q": "Describe the tongue in riboflavin deficiency.",
+            "a": "Magenta with atrophic papillae [CCP p343]."
+        },
+        {
+            "q": "What is perleche?",
+            "a": "Candidiasis of the lip commissures in debilitated persons [CCP p343]."
+        },
+        {
+            "q": "Why is there no inflammation in folic acid-deficient animals?",
+            "a": "Deficiency-induced granulocytopenia [CCP p343]."
+        },
+        {
+            "q": "What is the radiographic sign of vitamin D deficiency?",
+            "a": "Loss of lamina dura with reduced bone density [CCP p342; ECP p146]."
+        },
+        {
+            "q": "What is the function of vitamin A in the gingiva?",
+            "a": "It maintains epithelial integrity [CCP p342]."
+        },
+        {
+            "q": "How does vitamin E act?",
+            "a": "As an antioxidant protecting cell membranes [CCP p342; ECP p146]."
+        },
+        {
+            "q": "How does protein deficiency reduce bone?",
+            "a": "By less osteoid and fewer osteoblasts, not by more resorption [CCP p344]."
+        },
+        {
+            "q": "Which diet gives more plaque?",
+            "a": "A soft diet, especially with much sucrose [ECP p145]."
+        }
+    ],
+    "sys_ch17_other_systemic_conditions": [
+        {
+            "q": "What is osteitis fibrosa cystica?",
+            "a": "The bone disease of hyperparathyroidism, von Recklinghausen's bone disease [CCP p330]."
+        },
+        {
+            "q": "What happens to the lamina dura in hyperparathyroidism?",
+            "a": "It is absent, though this is a late and uncommon sign [CCP p330; ECP p151]."
+        },
+        {
+            "q": "What are brown tumors?",
+            "a": "Reparative giant cell granulomas with hemosiderin-laden macrophages [CCP p330]."
+        },
+        {
+            "q": "Name three other causes of loss of lamina dura.",
+            "a": "Paget's disease, fibrous dysplasia and osteomalacia [CCP p330]."
+        },
+        {
+            "q": "Why do renal transplant patients show less gingivitis?",
+            "a": "They receive immunosuppressive therapy [CCP p330]."
+        },
+        {
+            "q": "What does hypothyroidism do to the periodontium?",
+            "a": "No notable change [ECP p151]."
+        },
+        {
+            "q": "Which drugs need caution in thyrotoxicosis?",
+            "a": "Epinephrine, atropine and other pressor amines [ECP p151]."
+        },
+        {
+            "q": "What is the laboratory finding in hypophosphatasia?",
+            "a": "Low serum alkaline phosphatase with phosphoethanolamine in serum and urine [CCP p345]."
+        },
+        {
+            "q": "Which teeth are lost early in hypophosphatasia?",
+            "a": "Primary teeth, particularly incisors [CCP p345]."
+        },
+        {
+            "q": "Name the four defects of Fallot's tetralogy.",
+            "a": "Ventricular septal defect, pulmonary stenosis, malposed aorta and right ventricular enlargement [CCP p345]."
+        },
+        {
+            "q": "What is the gingival color in tetralogy of Fallot?",
+            "a": "Purplish red [CCP p345; ECP p153]."
+        },
+        {
+            "q": "What is the burtonian line?",
+            "a": "The steel gray gingival line of lead [CCP p346; ECP p154]."
+        },
+        {
+            "q": "What forms the bismuth line?",
+            "a": "Bismuth sulfide precipitated in inflamed margins [CCP p346]."
+        },
+        {
+            "q": "Does a metal line prove poisoning?",
+            "a": "No, it only shows the metal in the bloodstream [CCP p346]."
+        },
+        {
+            "q": "Which chemicals cause necrosis of alveolar bone?",
+            "a": "Phosphorus, arsenic and chromium [CCP p347; ECP p154]."
+        },
+        {
+            "q": "What does hypopituitarism cause?",
+            "a": "Crowding and malposition of teeth [ECP p151]."
         }
     ]
 }
