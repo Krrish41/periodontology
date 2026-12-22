@@ -1594,6 +1594,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "No surgery without real hygiene improvement (CCP p863)."
             }
         ]
+    },
+    "nonsurg_ch54_power_scalers_mechanism": {
+        "title": "Power Scalers and Tip Designs",
+        "types": [
+            {
+                "name": "Sonic",
+                "badge": "2000-6500 cps",
+                "hemodynamics": "Compressed air",
+                "summary": "Elliptic to orbital stroke; large universal tips (CCP p869)."
+            },
+            {
+                "name": "Magnetostrictive",
+                "badge": "18,000-50,000 cps",
+                "hemodynamics": "Metal stack",
+                "summary": "Elliptic stroke, four active surfaces (CCP p870)."
+            },
+            {
+                "name": "Piezoelectric",
+                "badge": "18,000-50,000 cps",
+                "hemodynamics": "Ceramic discs",
+                "summary": "Linear stroke, two active surfaces (CCP p870)."
+            },
+            {
+                "name": "Universal large tip",
+                "badge": "High power",
+                "hemodynamics": "Heavy calculus",
+                "summary": "Large, tenacious deposits (CCP p871)."
+            },
+            {
+                "name": "Thin straight tip",
+                "badge": "Low power",
+                "hemodynamics": "Gingivitis, maintenance",
+                "summary": "Deplaquing (CCP p871)."
+            },
+            {
+                "name": "Thin contra-angled tips",
+                "badge": "Low power",
+                "hemodynamics": "Right and left",
+                "summary": "Adapt to root morphology; exploration (CCP p871)."
+            }
+        ]
+    },
+    "nonsurg_ch54_power_scalers_outcomes": {
+        "title": "Outcomes of Power Scaling",
+        "types": [
+            {
+                "name": "Bleeding, depth, attachment",
+                "badge": "Same as hand",
+                "hemodynamics": "Up to 2 years",
+                "summary": "Similar improvement with both (CCP p871)."
+            },
+            {
+                "name": "Furcations",
+                "badge": "Class II and III",
+                "hemodynamics": "Ultrasonic better",
+                "summary": "Equal in class I (CCP p871)."
+            },
+            {
+                "name": "Root substance",
+                "badge": "11.6 micrometers",
+                "hemodynamics": "Ultrasonic least",
+                "summary": "Hand 108.9, sonic 93.5 (CCP p871)."
+            },
+            {
+                "name": "Time",
+                "badge": "3.9 minutes per tooth",
+                "hemodynamics": "Hand 5.9",
+                "summary": "Less operator fatigue (CCP p872)."
+            },
+            {
+                "name": "Aerosol",
+                "badge": "Blood contaminated",
+                "hemodynamics": "Three defenses",
+                "summary": "Barriers, rinse, high-speed evacuation (CCP p873)."
+            },
+            {
+                "name": "Pacemaker",
+                "badge": "Magnetostrictive",
+                "hemodynamics": "Avoid",
+                "summary": "Electromagnetic interference with pacing (CCP p873)."
+            }
+        ]
     }
 }
 
@@ -3533,6 +3615,104 @@ COMPARISON_PAIRS = [
                 "Complementary"
             ]
         ]
+    },
+    {
+        "id": "comp_magnetostrictive_vs_piezoelectric_ccp_ch_54",
+        "title": "Magnetostrictive vs Piezoelectric (CCP Ch 54)",
+        "table": [
+            [
+                "**Feature**",
+                "**Magnetostrictive**",
+                "**Piezoelectric**"
+            ],
+            [
+                "**Transducer**",
+                "Metal stack",
+                "Ceramic discs"
+            ],
+            [
+                "**Tip motion**",
+                "Elliptic or orbital",
+                "Linear"
+            ],
+            [
+                "**Active surfaces**",
+                "Four",
+                "Two"
+            ],
+            [
+                "**Tip change**",
+                "Insert seated in the handpiece",
+                "Screwed in with a wrench"
+            ],
+            [
+                "**Pacemaker**",
+                "Avoid",
+                "Not specified in this chapter; ECP key includes it"
+            ]
+        ]
+    },
+    {
+        "id": "comp_manual_tuned_vs_auto_tuned_ultrasonic_units",
+        "title": "Manual-Tuned vs Auto-Tuned Ultrasonic Units",
+        "table": [
+            [
+                "**Feature**",
+                "**Manual-tuned**",
+                "**Auto-tuned**"
+            ],
+            [
+                "**Knobs**",
+                "Three: water, tuning, power",
+                "Two: water, power"
+            ],
+            [
+                "**Frequency**",
+                "Adjusted by the clinician",
+                "Kept stable by feedback"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hand_vs_power_driven_instruments_ccp_ch_54",
+        "title": "Hand vs Power-Driven Instruments (CCP Ch 54)",
+        "table": [
+            [
+                "**Feature**",
+                "**Hand**",
+                "**Power-driven**"
+            ],
+            [
+                "**Clinical outcome**",
+                "Similar",
+                "Similar"
+            ],
+            [
+                "**Time per tooth**",
+                "5.9 minutes",
+                "3.9 minutes (ultrasonic)"
+            ],
+            [
+                "**Class II and III furcations**",
+                "Less effective",
+                "More effective"
+            ],
+            [
+                "**Root loss**",
+                "108.9 micrometers",
+                "11.6 ultrasonic, 93.5 sonic"
+            ],
+            [
+                "**Aerosol**",
+                "Less",
+                "More, with blood"
+            ],
+            [
+                "**Infectious disease**",
+                "Preferred",
+                "Avoid"
+            ]
+        ]
     }
 ]
 
@@ -4033,6 +4213,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Patient treated for bone disease has a nonhealing socket.",
         "diagnosis": "Avascular necrosis of the jaw after bisphosphonate therapy.",
         "viva_pearl": "Long-term use is questioned for this reason (CCP p855-p856)."
+    },
+    {
+        "id": "spot_metal_stack_insert",
+        "title": "Insert With a Stack of Metal Strips",
+        "clue": "The stack is seated into a water-cooled handpiece.",
+        "diagnosis": "Magnetostrictive ultrasonic insert.",
+        "viva_pearl": "Elliptic motion, four active surfaces; avoid with pacemakers (CCP p870, p873)."
+    },
+    {
+        "id": "spot_paired_contra_angle_tips",
+        "title": "Paired Slender Curved Ultrasonic Tips",
+        "clue": "Right and left thin inserts beside a straight one.",
+        "diagnosis": "Site-specific microultrasonic inserts.",
+        "viva_pearl": "Low power; may be used even for exploration (CCP p871-p872)."
+    },
+    {
+        "id": "spot_three_knob_unit",
+        "title": "Ultrasonic Unit With Three Knobs",
+        "clue": "Knobs labeled water, tuning and power.",
+        "diagnosis": "Manual-tuned ultrasonic unit.",
+        "viva_pearl": "The tuning knob lets the clinician set the frequency (CCP p869)."
     }
 ]
 

@@ -778,6 +778,25 @@ CHAPTERS = [
 | Classification of agents | By route `[p854-p855]` | Preventing destruction or promoting healing `[p182]` | Both given |
 | SDD trials table | Table 53-1 `[p859]` blank in the PDF | Not described | Unreadable, nothing added |
 | Protocol and algorithm | Described `[p861-p863]` | Not described | CCP only |"""
+            },
+            {
+                "title": "30. Nonsurgical Therapy, Ch 54 Sonic and Ultrasonic Instrumentation: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Active tip area | **4.3 mm** at 25K; **4.2 mm** at 30K | `[CCP p868]` |
+| Sonic; ultrasonic | **2000-6500**; **18,000-50,000 cps** | `[CCP p869]` |
+| Active surfaces | Piezoelectric **2**; magnetostrictive **4** | `[CCP p870]` |
+| Root loss (micrometers) | Ultrasonic **11.6**, sonic **93.5**, hand **108.9**, diamond **118.7** | `[CCP p871]` |
+| Time per tooth | **3.9** against **5.9 minutes** | `[CCP p872]` |
+| Diamond sonic tip in furcation surgery | Time cut by **50%** | `[CCP p872]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Ultrasonic frequency | 18,000-50,000 `[p869]`; 20,000-45,000 `[p800]` | Both ranges `[p346, p359]` | Conflict inside both |
+| Water effects | Streaming, turbulence, cavitation `[p869]` | Flushing, cavitation, streaming `[p359]` | Both kept |
+| Pacemaker | Avoid magnetostrictive; sonic had no effect `[p873]`; older types only `[p825]` | All three types in MCQ 13 `[p361-p362]` | Conflict kept |
+| Killing of pathogens | Studies disagree `[p870]` | Cavitation lyses the cell wall `[p359]` | Both kept |
+| Fulcrum | Extraoral `[p873]` | Not stated for this chapter | CCP only |"""
             }
         ],
         "comparisons": [],

@@ -1919,18 +1919,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 56,
-    "readingTime": "56 min read",
+    "id": "sonic-ultrasonic-instrumentation-mechanism-of-action-types-of-power-scaler-tip-designs-technique",
+    "title": "Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 102,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/sonic-ultrasonic-instrumentation-mechanism-of-action-types-of-power-scaler-tip-designs-technique",
+    "order": 102,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "sonic-ultrasonic-instrumentation-mechanism-of-action-types-of-power-scaler-tip-designs-technique"
+    ]
+  },
+  {
+    "id": "power-driven-scalers-efficacy-clinical-outcomes-furcation-access-hazards-comparison-with-hand-instruments",
+    "title": "Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 103,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/power-driven-scalers-efficacy-clinical-outcomes-furcation-access-hazards-comparison-with-hand-instruments",
+    "order": 103,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "power-driven-scalers-efficacy-clinical-outcomes-furcation-access-hazards-comparison-with-hand-instruments"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 57,
+    "readingTime": "57 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 104,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 102,
+    "order": 104,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

@@ -303,7 +303,7 @@ CHAPTERS = [
 - **Predominant in periodontitis: MMP-8 and MMP-9** from polymorphonuclear leukocytes, extremely effective against **type I collagen**, the most abundant collagen of gingiva and ligament. Levels rise with severity and fall after therapy `[CCP p857]`.
 - *P. gingivalis* and *A. actinomycetemcomitans* also make collagenase, but **endogenous host MMPs**, not bacterial proteinases, are primarily responsible `[ECP p181]`.
 
-| Enzyme | Name `[CCP p858, p860]` |
+| Enzyme | Name (CCP p858, p860) |
 |---|---|
 | **MMP-8** | Collagenase 2, neutrophil type |
 | **MMP-13** | Collagenase 3, bone type |"""
@@ -330,7 +330,7 @@ CHAPTERS = [
                 "content": """- **Golub et al.:** semisynthetic compounds such as doxycycline were better than tetracycline at reducing crevicular collagenase. **Doxycycline** was chosen for its potency, safety, pharmacokinetics and ready absorption `[CCP p857]`.
 - **20-mg capsules** (against the antimicrobial 50 mg and 100 mg) were made to avoid resistant organisms. No difference in composition or resistance of the oral flora, no appreciable change in **fecal or vaginal** flora, no overgrowth of *Candida* `[CCP p857-p858]`.
 
-| Regimen | Result `[CCP p858]` |
+| Regimen | Result (CCP p858) |
 |---|---|
 | **2 weeks** | Less collagenase in crevicular fluid and gingival tissue |
 | **1 month** | Collagenase reduced, then **rapid rebound** to placebo levels |

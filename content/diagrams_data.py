@@ -4327,6 +4327,94 @@ _SCHEMATICS = {
 <text x="125.0" y="347" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Long-term maintenance</text>
 <text x="125.0" y="359" font-size="8.5" fill="#1e293b" text-anchor="middle">Every 3 months; levels annually</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">SDD: 3 months, maximum 9 months of continuous dosing; never used alone</text>
+</svg>""",
+    "nonsurg_ch54_power_scalers_mechanism": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stroke Patterns and Water Effects of Power Scalers (CCP p868-p870)</text>
+<rect x="14" y="40" width="196" height="130" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="112.0" y="55" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Sonic</text>
+<circle cx="112" cy="92" r="9" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+<ellipse cx="112" cy="92" rx="34" ry="24" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text x="112" y="138" font-size="8.5" fill="#1e293b" text-anchor="middle">Compressed air, 2000-6500 cps</text>
+<text x="112" y="150" font-size="8.5" fill="#1e293b" text-anchor="middle">Elliptic to orbital</text>
+<text x="112" y="162" font-size="8.5" fill="#1e293b" text-anchor="middle">All tooth surfaces</text>
+<rect x="222" y="40" width="196" height="130" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="55" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Magnetostrictive</text>
+<circle cx="320" cy="92" r="9" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+<ellipse cx="320" cy="92" rx="40" ry="20" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text x="320" y="138" font-size="8.5" fill="#1e293b" text-anchor="middle">Metal stack, 18,000-50,000 cps</text>
+<text x="320" y="150" font-size="8.5" fill="#1e293b" text-anchor="middle">Elliptic or orbital</text>
+<text x="320" y="162" font-size="8.5" fill="#1e293b" text-anchor="middle">Four active surfaces</text>
+<rect x="316" y="80" width="8" height="3" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="316" y="101" width="8" height="3" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="308" y="88" width="3" height="8" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="329" y="88" width="3" height="8" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="430" y="40" width="196" height="130" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="528.0" y="55" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Piezoelectric</text>
+<circle cx="528" cy="92" r="9" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+<line x1="500" y1="92" x2="480" y2="92" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="480.0,92.0 486.4,94.9 486.4,89.1" fill="#b91c1c"/>
+<line x1="556" y1="92" x2="576" y2="92" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="576.0,92.0 569.6,89.1 569.6,94.9" fill="#b91c1c"/>
+<rect x="516" y="88" width="3" height="8" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="537" y="88" width="3" height="8" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<text x="528" y="138" font-size="8.5" fill="#1e293b" text-anchor="middle">Ceramic discs, 18,000-50,000 cps</text>
+<text x="528" y="150" font-size="8.5" fill="#1e293b" text-anchor="middle">Linear</text>
+<text x="528" y="162" font-size="8.5" fill="#1e293b" text-anchor="middle">Two active surfaces</text>
+<path d="M40,196 L64,196 L52,286 Q48,292 46,284 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+<path d="M70,206 q14,10 0,20 q-10,10 6,20 q12,10 -2,20" fill="none" stroke="#0369a1" stroke-width="2"/>
+<circle cx="92" cy="214" r="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="98" cy="234" r="4" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="88" cy="252" r="6" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="100" cy="266" r="4" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="82" cy="274" r="5" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+<rect x="124" y="192" width="160" height="72" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="204.0" y="207" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Acoustic streaming</text>
+<text x="204.0" y="219" font-size="8.5" fill="#1e293b" text-anchor="middle">Unidirectional fluid flow</text>
+<text x="204.0" y="230.5" font-size="8.5" fill="#1e293b" text-anchor="middle">caused by ultrasound waves</text>
+<rect x="296" y="192" width="160" height="72" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="376.0" y="207" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Acoustic turbulence</text>
+<text x="376.0" y="219" font-size="8.5" fill="#1e293b" text-anchor="middle">Coolant accelerates</text>
+<text x="376.0" y="230.5" font-size="8.5" fill="#1e293b" text-anchor="middle">and swirls</text>
+<rect x="468" y="192" width="160" height="72" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="548.0" y="207" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Cavitation</text>
+<text x="548.0" y="219" font-size="8.5" fill="#1e293b" text-anchor="middle">Bubbles form and implode</text>
+<text x="548.0" y="230.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Shock waves</text>
+<line x1="285" y1="228" x2="294" y2="228" stroke="#475569" stroke-width="1.6"/>
+<polygon points="294.0,228.0 287.6,225.1 287.6,230.9" fill="#475569"/>
+<line x1="457" y1="228" x2="466" y2="228" stroke="#475569" stroke-width="1.6"/>
+<polygon points="466.0,228.0 459.6,225.1 459.6,230.9" fill="#475569"/>
+<text x="376" y="282" font-size="9" fill="#1e293b" text-anchor="middle">Active tip area: 4.3 mm at 25K, 4.2 mm at 30K</text>
+<text x="320" y="310" font-size="9" fill="#64748b" text-anchor="middle">Red marks: active sides of the tip. Power knob changes stroke length, not frequency</text>
+</svg>""",
+    "nonsurg_ch54_power_scalers_outcomes": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Substance Loss and Aerosol Defense (CCP p871, p873)</text>
+<line x1="36" y1="230" x2="372" y2="230" stroke="#475569" stroke-width="1.6"/>
+<rect x="50" y="214.34" width="50" height="15.7" fill="#99f6e4" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="75" y="208.3" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">11.6</text>
+<text x="75" y="246" font-size="9" fill="#1e293b" text-anchor="middle">Ultrasonic</text>
+<rect x="132" y="103.77499999999999" width="50" height="126.2" fill="#bae6fd" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="157" y="97.8" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">93.5</text>
+<text x="157" y="246" font-size="9" fill="#1e293b" text-anchor="middle">Sonic</text>
+<rect x="214" y="82.98499999999999" width="50" height="147.0" fill="#fde68a" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="239" y="77.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">108.9</text>
+<text x="239" y="246" font-size="9" fill="#1e293b" text-anchor="middle">Hand</text>
+<rect x="296" y="69.755" width="50" height="160.2" fill="#fecaca" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="321" y="63.8" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">118.7</text>
+<text x="321" y="246" font-size="9" fill="#1e293b" text-anchor="middle">Diamond bur</text>
+<text x="204" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Loss in micrometers after 12 strokes over 6 mm (Ritz et al.)</text>
+<rect x="400" y="48" width="226" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="513.0" y="63" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">1. Personal barriers</text>
+<text x="513.0" y="75" font-size="8.5" fill="#1e293b" text-anchor="middle">Mask, gloves, safety glasses</text>
+<rect x="400" y="112" width="226" height="50" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="513.0" y="127" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Preprocedural antiseptic rinse</text>
+<text x="513.0" y="139" font-size="8.5" fill="#1e293b" text-anchor="middle">Fewer viable bacteria in the aerosol</text>
+<rect x="400" y="176" width="226" height="50" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="513.0" y="191" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. High-speed evacuation</text>
+<text x="513.0" y="203" font-size="8.5" fill="#1e293b" text-anchor="middle">By assistant or attached to the scaler</text>
+<text x="513" y="246" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Infectious disease: hand scalers only</text>
+<text x="320" y="280" font-size="9" fill="#64748b" text-anchor="middle">Clinical outcomes of hand and power instruments are similar</text>
 </svg>"""
 }
 
@@ -9029,6 +9117,122 @@ FLASHCARDS = {
         {
             "q": "How do tissues look after SDD with root planing?",
             "a": "Pinker, firmer, more resilient and less inflamed [CCP p862]."
+        }
+    ],
+    "nonsurg_ch54_power_scalers_mechanism": [
+        {
+            "q": "Which three physical factors govern a power scaler?",
+            "a": "Frequency, stroke and water flow [CCP p868]."
+        },
+        {
+            "q": "Define frequency.",
+            "a": "The number of times per second an insert tip moves back and forth during one cycle in its stroke path [CCP p868]."
+        },
+        {
+            "q": "What happens to the active tip area at higher frequency?",
+            "a": "It becomes smaller: 4.2 mm at 30K and 4.3 mm at 25K [CCP p868]."
+        },
+        {
+            "q": "What is amplitude?",
+            "a": "One-half of the stroke distance [CCP p869]."
+        },
+        {
+            "q": "What does the power knob control?",
+            "a": "Stroke length, while frequency stays constant [CCP p869]."
+        },
+        {
+            "q": "What is acoustic streaming?",
+            "a": "Unidirectional fluid flow caused by ultrasound waves [CCP p869]."
+        },
+        {
+            "q": "What is cavitation?",
+            "a": "Formation of bubbles in water by high turbulence; they implode and produce shock waves [CCP p869]."
+        },
+        {
+            "q": "What drives a sonic scaler?",
+            "a": "Compressed air, at 2000 to 6500 cps [CCP p869]."
+        },
+        {
+            "q": "What powers a piezoelectric unit?",
+            "a": "Ceramic discs in the handpiece [CCP p870]."
+        },
+        {
+            "q": "How many surfaces of a magnetostrictive tip are active?",
+            "a": "Four, because motion is elliptic or orbital [CCP p870]."
+        },
+        {
+            "q": "Which tip suits a maintenance patient?",
+            "a": "A thin straight tip at low power [CCP p871]."
+        },
+        {
+            "q": "Which fulcrum is used with an ultrasonic scaler?",
+            "a": "Extraoral [CCP p873]."
+        },
+        {
+            "q": "In which direction is the deposit removed?",
+            "a": "From coronal to apical [CCP p873]."
+        },
+        {
+            "q": "Why must every square millimeter be touched in deplaquing?",
+            "a": "The subgingival lavage has limited lateral dispersion [CCP p873]."
+        }
+    ],
+    "nonsurg_ch54_power_scalers_outcomes": [
+        {
+            "q": "Are power scalers better than hand instruments?",
+            "a": "Efficacy is equal in single-rooted teeth; data are lacking for multirooted teeth [CCP p870]."
+        },
+        {
+            "q": "Does any instrument remove all calculus?",
+            "a": "No, neither hand nor power instruments do [CCP p870]."
+        },
+        {
+            "q": "Is a glassy-smooth root needed?",
+            "a": "No, some roughness may be tolerable [CCP p870]."
+        },
+        {
+            "q": "Which instrument removes least tooth substance?",
+            "a": "The ultrasonic scaler, 11.6 micrometers [CCP p871]."
+        },
+        {
+            "q": "And which removes most?",
+            "a": "The fine-grit diamond bur, 118.7 micrometers [CCP p871]."
+        },
+        {
+            "q": "Does chlorhexidine as coolant help?",
+            "a": "No, it is no better than water [CCP p871]."
+        },
+        {
+            "q": "Where are ultrasonics clearly better?",
+            "a": "In class II and III furcations [CCP p871]."
+        },
+        {
+            "q": "Why do hand instruments fail in furcations?",
+            "a": "The opening is often narrower than the instrument [CCP p871]."
+        },
+        {
+            "q": "How much time is saved?",
+            "a": "3.9 minutes per tooth against 5.9 with hand instruments [CCP p872]."
+        },
+        {
+            "q": "Is ultrasonic aerosol contaminated with blood?",
+            "a": "Yes, regardless of the level of inflammation [CCP p873]."
+        },
+        {
+            "q": "Name the three levels of defense against aerosol.",
+            "a": "Personal barriers, preprocedural antiseptic rinse and high-speed evacuation [CCP p873]."
+        },
+        {
+            "q": "Which scaler interferes with pacemakers?",
+            "a": "Magnetostrictive in CCP [CCP p873]; piezoelectric, magnetostrictive and sonic in the ECP key [ECP p361-p362]."
+        },
+        {
+            "q": "Which scaler for a patient with infectious disease?",
+            "a": "Hand scalers only [CCP p873]."
+        },
+        {
+            "q": "Do power scalers damage hearing or hand nerves?",
+            "a": "No direct proof exists [CCP p873]."
         }
     ]
 }

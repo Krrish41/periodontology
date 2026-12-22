@@ -203,7 +203,7 @@ CHAPTERS = [
 8. **Regenerative surgery** (Slots et al.): start **1 to 2 days before** surgery and continue for a total of **at least 8 days**. The value is not well documented.
 9. **Meta-analysis**, as adjuncts to scaling and root planing: see the table.
 
-| Drug as adjunct | Effect on attachment `[CCP p842]` |
+| Drug as adjunct | Effect on attachment (CCP p842) |
 |---|---|
 | Tetracycline, metronidazole | Statistically significant improvement |
 | Clindamycin, doxycycline | Statistically significant increase |
@@ -413,7 +413,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Tetracyclines: Agents, Doses, Adverse Effects and Interactions",
-                "content": """| Agent | CCP Reference `[p843]` | ECP Reference `[p517]` |
+                "content": """| Agent | CCP Reference (p843) | ECP Reference (p517) |
 |---|---|---|
 | **Tetracycline** | 250 mg four times daily; inexpensive; four capsules a day reduce compliance | Same |
 | **Minocycline** | **200 mg/day for 1 week**, can be given twice daily; suppresses spirochetes and motile rods as well as scaling and root planing, up to **3 months**; eliminates spirochetes for up to **2 months** | **200 mg twice a day** for 1 week (conflict kept) |
@@ -654,7 +654,7 @@ CHAPTERS = [
 **Aim** `[ECP p518]`
 > "The main aim of the drug delivery system is to direct antimicrobials to the infection sites and maintaining effective level of drugs for sufficient period of time without eliciting any major side effects."
 
-| Indications `[ECP p519]` | Contraindications `[ECP p519]` |
+| Indications (ECP p519) | Contraindications (ECP p519) |
 |---|---|
 | A few localized **nonresponding sites** in an otherwise controlled patient | Allergy to the agent |
 | **Ailing and failing implants** | Pregnancy and lactation |
@@ -663,7 +663,7 @@ CHAPTERS = [
 | Periodontal maintenance | Susceptibility to **infective endocarditis** |
 | Gastrointestinal intolerance to systemic drugs | |
 
-| Advantages `[ECP p516, p519]` | Disadvantages `[ECP p516, p519]` |
+| Advantages (ECP p516, p519) | Disadvantages (ECP p516, p519) |
 |---|---|
 | High subgingival concentration with a reduced dose | Difficult to place therapeutic concentrations in **deeper sites** |
 | Independent of patient compliance | Must be professionally placed, or needs manual dexterity and compliance |
@@ -687,7 +687,7 @@ CHAPTERS = [
 2. **Root biomodification:** tetracycline, doxycycline, citric acid or fibronectin applied to the root during surgery. May enhance connective tissue attachment; data are inconclusive.
 3. **Irrigation devices:**
 
-| Device | Features `[ECP p520]` |
+| Device | Features (ECP p520) |
 |---|---|
 | **Supragingival home** | Better access than rinsing; maximum penetration **4-5 mm**; suits gingivitis with shallow pockets |
 | **Subgingival home** | Blunt metal **cannula** inserted by the patient; deeper penetration, but depends on dexterity and can injure |
