@@ -1258,6 +1258,33 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Phagocytosis receptor and opsonin | iC3b through CR3, IgG `[p277]` | Not stated in this chapter | See Ch 12 |
 | IL-10 | Depresses inflammation `[p280]` | B cells to plasma cells; lowers monocyte response `[p166]` | Agree in part |
 | IgG2 | Dominant antibody in LAP `[p284]` | Not stated | See Ch 12 for the opsonin conflict |"""
+            },
+            {
+                "title": "52. Etiology, Ch 14 Smoking: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Smoker threshold | **100** cigarettes in a lifetime | `[CCP p292; ECP p177]` |
+| Risk, current; former | **4 times; 1.68 times** | `[CCP p292]` |
+| Dose response | **2.79** (9 or fewer) to almost **6** (31 or more) | `[CCP p292]` |
+| Attributable cases | **42%** current, **11%** former | `[CCP p292]` |
+| Bone loss over 10 years | **Twice** as rapid | `[CCP p292]` |
+| T. forsythia carriage | **2.3 times** | `[CCP p293]` |
+| Nicotine in GCF | Nearly **300 times** plasma | `[ECP p178]` |
+| Root planing, 7 mm pockets | **1.9** vs **2.5 mm** | `[CCP p295]` |
+| GTR attachment gain | **2.1** vs **5.2 mm** | `[CCP p295]` |
+| Deep pockets closed after flap | **16%** vs **47%** | `[CCP p296]` |
+| Refractory patients who smoke | About **90%** | `[CCP p296; ECP p176]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Heavy smoker | 20 or more a day `[p295]` | More than 20 `[p177]` | Both kept |
+| Light smoker | 19 or fewer `[p295]` | Less than 19 `[p177]` | Both kept |
+| Overall risk | 4 times; range 1.5 to 7.3 `[p292]` | 2 to 6 times (key) `[p179]` | Both kept |
+| Pathogen named | Eikenella nodatum `[p293]` | Eubacterium nodatum `[p176]` | CCP name probably a slip |
+| Fusobacterium line | F. nucleatum ss. vincentii `[p293]` | F. nucleatum and Borrelia vincentii `[p176]` | Both kept |
+| Deep pockets | Raised in the table; no difference at 4 mm or more in the text `[p293]` | Raised `[p177]` | Conflict inside CCP |
+| Hygiene | Rate of plaque unchanged `[p293]` | Rate unchanged, yet poorer hygiene `[p177, p178]` | Rate is not amount |
+| Refractory periodontitis | No longer a class `[p296]` | Term still used `[p176]` | Both kept |"""
             }
         ],
         "comparisons": [],

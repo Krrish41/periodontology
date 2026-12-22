@@ -59,136 +59,139 @@
 54. [Healing Processes in Periodontitis: Repair, Regeneration & Growth Factors](#etio_ch13_healing_processes) - *Etiology of Periodontal Diseases*
 55. [Microbiology & Immunology of Gingival Health, Gingivitis, Chronic & Refractory Periodontitis](#etio_ch13_health_gingivitis_chronic) - *Etiology of Periodontal Diseases*
 56. [Microbiology & Immunology of Aggressive Periodontitis, Necrotizing Diseases & Periodontal Abscess](#etio_ch13_aggressive_necrotizing_abscess) - *Etiology of Periodontal Diseases*
-57. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
-58. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
-59. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
-60. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
-61. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
-62. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
-63. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
-64. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
-65. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
-66. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
-67. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
-68. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
-69. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
-70. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
-71. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
-72. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
-73. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
-74. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
-75. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
-76. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
-77. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
-78. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
-79. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
-80. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
-81. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
-82. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
-83. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
-84. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
-85. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
-86. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
-87. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
-88. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
-89. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
-90. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
-91. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
-92. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
-93. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
-94. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
-95. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
-96. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
-97. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
-98. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
-99. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
-100. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
-101. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
-102. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
-103. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
-104. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
-105. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
-106. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
-107. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
-108. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
-109. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-110. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-111. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-112. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-113. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-114. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-115. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-116. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-117. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-118. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-119. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-120. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-121. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-122. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-123. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-124. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-125. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-126. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-127. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-128. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-129. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-130. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-131. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-132. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-133. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-134. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-135. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-136. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-137. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-138. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-139. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-140. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-141. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-142. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-143. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-144. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-145. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-146. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-147. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-148. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-149. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-150. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-151. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-152. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-153. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-154. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-155. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-156. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-157. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-158. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-159. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-160. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-161. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-162. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-163. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-164. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-165. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-166. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-167. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-168. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-169. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-170. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-171. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-172. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-173. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-174. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-175. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-176. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-177. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-178. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-179. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-180. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-181. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-182. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-183. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-184. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-185. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-186. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+57. [Smoking & Periodontal Disease: Classification of Smokers, Prevalence, Severity, Dose Response & Cessation](#etio_ch14_smoking_prevalence) - *Etiology of Periodontal Diseases*
+58. [How Smoking Damages the Periodontium: Microbiology, Immunology, Vascular Physiology & Effects on Oral Structures](#etio_ch14_smoking_pathogenesis) - *Etiology of Periodontal Diseases*
+59. [Smoking & Response to Periodontal Therapy: Scaling, Surgery, Regeneration, Implants, Maintenance & Refractory Disease](#etio_ch14_smoking_response_to_therapy) - *Etiology of Periodontal Diseases*
+60. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
+61. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
+62. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
+63. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
+64. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
+65. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
+66. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
+67. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
+68. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
+69. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
+70. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
+71. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
+72. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
+73. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
+74. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
+75. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
+76. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
+77. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
+78. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
+79. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
+80. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
+81. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
+82. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
+83. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
+84. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
+85. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
+86. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
+87. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
+88. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
+89. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
+90. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
+91. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
+92. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
+93. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
+94. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
+95. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
+96. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
+97. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
+98. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
+99. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
+100. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
+101. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
+102. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
+103. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
+104. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
+105. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
+106. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
+107. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
+108. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
+109. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
+110. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
+111. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
+112. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+113. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+114. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+115. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+116. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+117. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+118. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+119. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+120. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+121. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+122. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+123. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+124. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+125. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+126. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+127. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+128. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+129. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+130. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+131. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+132. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+133. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+134. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+135. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+136. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+137. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+138. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+139. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+140. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+141. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+142. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+143. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+144. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+145. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+146. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+147. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+148. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+149. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+150. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+151. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+152. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+153. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+154. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+155. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+156. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+157. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+158. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+159. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+160. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+161. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+162. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+163. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+164. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+165. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+166. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+167. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+168. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+169. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+170. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+171. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+172. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+173. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+174. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+175. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+176. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+177. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+178. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+179. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+180. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+181. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+182. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+183. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+184. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+185. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+186. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+187. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+188. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+189. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -11706,6 +11709,590 @@ Draw a flow: A. actinomycetemcomitans (leukotoxin, immunosuppressive factor) mee
 - Name the essential components of NUG. (Answer: Interdental gingival necrosis, pain and bleeding [CCP p285].)
 - Which organisms lie in advance of the necrosis in NUG? (Answer: Spirochetes [CCP p285].)
 - Which organisms are prevalent in periodontal abscesses? (Answer: P. intermedia, F. nucleatum and P. gingivalis [CCP p285].)
+
+
+---
+
+<a id='etio_ch14_smoking_prevalence'></a>
+## Smoking & Periodontal Disease: Classification of Smokers, Prevalence, Severity, Dose Response & Cessation
+**Category:** Etiology of Periodontal Diseases | **Standard:** 10-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Smoking is a major risk factor for periodontitis: it raises prevalence, extent and severity (CCP Reference, p291; ECP Reference, p176).
+- Smokers show LESS gingival inflammation and bleeding for the same plaque, but MORE destruction (CCP p291-p292; ECP p177).
+- NHANES III: current smokers were four times as likely to have periodontitis; former smokers 1.68 times (CCP p292).
+- Dose response: odds 2.79 at nine or fewer cigarettes a day, almost six times at 31 or more (CCP p292).
+- About 42% of United States periodontitis cases are attributable to current smoking and 11% to former smoking (CCP p292).
+- Bone loss is twice as rapid in smokers over 10 years, even with excellent plaque control (CCP p292).
+- Cigar and pipe smokers lie between cigarette smokers and nonsmokers; smokeless tobacco gives localized recession and attachment loss (CCP p292).
+- The five As: ask, advise, assess, assist, arrange (CCP p293).
+
+> [!TIP]
+> **Clinical Pearl:** Pink, firm gingiva that does not bleed is no proof of health in a smoker. Probe every site: deep pockets and advanced bone loss often lie beneath (CCP p294).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the effects of smoking on the periodontium, its pathogenesis and the response to therapy. (Predicted; needs all three topics of this chapter.)
+
+### Short Essay (5 marks)
+
+1. Write a short note on smoking and periodontal disease. (ECP p179)
+2. Classification of smokers. (Predicted)
+3. Tobacco cessation in the dental office. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Define current and former smoker. (Predicted)
+2. What are the five As? (Predicted)
+3. Effect of smokeless tobacco on the periodontium. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p179)
+
+1. In smokers the incidence of periodontal disease: **2-6 times** (key a).
+2. Smoking: **decreases signs of inflammation** (key b).
+
+
+#### 2. Classification of Smokers
+
+**By lifetime use: Centers for Disease Control and Prevention (CDC)** `[CCP p292; ECP p177]`
+
+| Class | Criterion |
+|---|---|
+| **Current smoker** | Smoked **100 or more** cigarettes over the lifetime **and** smoked at the time of interview |
+| **Former smoker** | Smoked **100 or more** in the lifetime but not currently smoking |
+| **Nonsmoker** | Has **not** smoked 100 or more in the lifetime |
+
+**By number smoked per day**
+
+| Class | CCP Reference (p295) | ECP Reference (p177) |
+|---|---|---|
+| **Heavy smoker** | **20 or more** a day | **More than 20** a day |
+| **Light smoker** | **19 or fewer** a day | **Less than 19** a day |
+
+- The CCP cut-offs leave no gap. By the ECP wording, 19 and 20 a day fall in neither class; both are kept as printed.
+
+
+#### 3. Who Smokes (United States Dentate Adults)
+
+`[CCP p291]`
+
+- **27.9%** current smokers; **23.3%** former smokers.
+- Males **30.9%**, females **25.1%**; highest in **non-Hispanic black men, 38.6%**.
+- Commoner in **low-income** adults (**37.1%**) and with **fewer years of education**.
+- By age: prevalence is higher in those "older than 34 years of age compared with older age groups" (as printed; the sentence is unclear).
+- **41.9%** of periodontitis cases are associated with smoking.
+
+
+#### 4. Effect on Gingivitis
+
+- **Experimental gingivitis:** inflammation in response to plaque is **reduced** in smokers `[CCP p291]`.
+- **Cross-sectional studies:** consistently **less gingival inflammation** than nonsmokers `[CCP p291]`.
+- So smokers have a **decreased expression of clinical inflammation** in the presence of plaque `[CCP p291]`.
+- Table entry: gingival inflammation and bleeding on probing **decreased** `[CCP p292; ECP p177]`.
+
+
+#### 5. Effect on Periodontitis
+
+**Table 14-1** `[CCP p292; ECP p177]`
+
+| Feature | Change |
+|---|---|
+| Prevalence and severity of periodontal destruction | **Increased** |
+| Pocket depth, attachment loss, bone loss | **Increased** |
+| Rate of periodontal destruction | **Increased** |
+| Prevalence of severe periodontitis | **Increased** |
+| Tooth loss | **Increased** |
+| Prevalence with more cigarettes per day | **Increased** (dose response) |
+| Prevalence and severity after smoking cessation | **Decreased** |
+
+**NHANES III** `[CCP p292]`: more than **12,000** dentate people over 18. Periodontitis = one or more sites with attachment loss **4 mm or more and** pocket depth **4 mm or more**. **9.2%** had it, about **15 million** cases.
+
+| Group | Risk of periodontitis against never smokers |
+|---|---|
+| **Current smokers** | **4 times** (adjusted for age, gender, race, education, income) |
+| **Former smokers** | **1.68 times**; falls with years since quitting |
+| **9 or fewer cigarettes a day** | **2.79** |
+| **31 or more a day** | **Almost 6 times** |
+
+- **Attributable share:** current smoking about **42%** (6.4 million cases); former smoking about **11%** (1.7 million).
+
+**Other studies** `[CCP p292]`
+
+| Finding | Figure |
+|---|---|
+| Odds ratio range, current smokers | **1.5 to 7.3**, by severity |
+| Meta-analysis of six studies (2361 subjects), severe periodontitis | **Almost 3 times** (ECP also "almost thrice" `[p176]`) |
+| Older-adult smokers, severe disease | About **3 times** |
+| Age 19 to 30 | **3.8 times** |
+| Continued attachment loss | More than **6 times** as likely |
+| Bone loss over 10 years | **Twice** as rapid, even with excellent plaque control |
+| Young people, more than 15 cigarettes a day | Highest risk of **tooth loss** |
+
+- **Older adults:** years of tobacco use are a significant factor in **tooth loss, coronal root caries and periodontal disease**.
+- **Young adults:** smoking increases the severity of **generalized aggressive periodontitis**.
+
+
+#### 6. Other Forms of Tobacco
+
+`[CCP p292]`
+
+- **Cigar and pipe:** effects similar to cigarettes; severity (moderate and severe periodontitis, teeth with **5 mm or more** attachment loss) is **intermediate** between cigarette smokers and nonsmokers. Tooth loss is increased.
+- **Smokeless tobacco:** oral **leukoplakia and carcinoma**. **No generalized** effect on periodontitis progression; only **localized attachment loss and recession** at the site of placement.
+
+
+#### 7. Smoking Cessation
+
+**Why it works** `[CCP p292]`
+
+- Former smokers carry **less risk than current smokers but more than nonsmokers**; risk falls with years since quitting.
+- Therefore (1) the host effects are **reversible**, and (2) cessation programs are an **integral part** of periodontal education and therapy.
+
+**The five As** (Agency for Healthcare Research and Quality) `[CCP p292-p293]`
+
+1. **Ask:** identify tobacco use status.
+2. **Advise:** on the link between oral disease and smoking, and the benefits of stopping.
+3. **Assess:** interest in and readiness for a cessation program.
+4. **Assist:** use appropriate techniques to help.
+5. **Arrange:** follow-up contacts.
+
+**Drugs**
+
+- **Nicotine replacement therapy** and **sustained bupropion** are effective `[CCP p293]`.
+- FDA-approved nicotine products: **chewing gum, lozenges, patches, nasal sprays, inhaler** `[ECP p178]`.
+- Neither chapter gives doses.
+
+**What the patient will see** `[ECP p178]`
+
+- While smoking, treated gingiva shows **minimal redness and bleeding**, presumably from immunosuppression or the vascular effect.
+- **Several weeks after stopping**, inflammation and **bleeding on brushing occur**; the gingiva loses its **thick fibrotic** look and regains normal anatomy. Warn the patient, so bleeding is not mistaken for harm (the warning is extra).
+- Smoking status belongs in **diagnosis, prognosis and treatment planning**.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- **100 cigarettes** in a lifetime divides smoker from nonsmoker `[CCP p292; ECP p177]`.
+- **4, 1.68, 2.79, almost 6:** current, former, light and very heavy smoking `[CCP p292]`.
+- **42% and 11%** of cases attributable `[CCP p292]`.
+- **Less bleeding, more bone loss** `[CCP p294; ECP p177]`.
+
+
+#### 9. Must-Draw Diagram: Smoking Dose and Periodontitis Risk
+
+Draw a bar chart of risk against never smokers: never 1, former 1.68, nine or fewer a day 2.79, current overall 4, 31 or more almost 6; add the five As as a chain below `[CCP p292-p293]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Periodontal Findings: Current, Former and Never Smokers
+
+| Feature | Current smoker | Former smoker | Never smoker |
+| --- | --- | --- | --- |
+| **CDC criterion** | 100 or more cigarettes, still smoking | 100 or more, has stopped | Fewer than 100 |
+| **Risk of periodontitis** | 4 times | 1.68 times, falling with time | Reference |
+| **Gingival bleeding** | Reduced | Returns after stopping | Reflects the plaque |
+| **Response to nonsurgical care** | Poorer | Equal to nonsmoker | Good |
+| **Source** | CCP p292, p295 | CCP p292, p295; ECP p178 | CCP p292, p295 |
+
+
+##### Smoked vs Smokeless Tobacco
+
+| Feature | Cigarette, cigar, pipe | Smokeless tobacco |
+| --- | --- | --- |
+| **Periodontal effect** | Generalized increase in periodontitis | Localized attachment loss and recession at the site |
+| **Mucosal effect** | Hyperkeratosis and gray gingiva | Leukoplakia and carcinoma |
+| **Source** | CCP p292; ECP p178 | CCP p292 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bar chart of periodontitis risk by smoking status and dose, with the five As.
+
+
+### High-Yield Viva Voce Pearls
+- Who is a current smoker by the CDC definition? (Answer: One who has smoked 100 or more cigarettes in the lifetime and still smokes [CCP p292; ECP p177].)
+- Who is a former smoker? (Answer: One who has smoked 100 or more cigarettes but is not currently smoking [CCP p292; ECP p177].)
+- Define a heavy smoker. (Answer: 20 or more cigarettes a day in CCP; more than 20 in ECP [CCP p295; ECP p177].)
+- How much does current smoking raise the risk of periodontitis? (Answer: Four times on average in NHANES III [CCP p292].)
+- What is the risk in former smokers? (Answer: 1.68 times, declining with years since quitting [CCP p292].)
+- Is there a dose response? (Answer: Yes, 2.79 at nine or fewer cigarettes a day to almost six times at 31 or more [CCP p292].)
+- What share of United States periodontitis is due to current smoking? (Answer: About 42% [CCP p292].)
+- What happens to gingival bleeding in smokers? (Answer: It is decreased despite greater destruction [CCP p292; ECP p177].)
+- How fast is bone loss in smokers? (Answer: Twice as rapid over 10 years, even with excellent plaque control [CCP p292].)
+- How do cigar and pipe smokers compare? (Answer: Their disease severity is intermediate between cigarette smokers and nonsmokers [CCP p292].)
+- What does smokeless tobacco do to the periodontium? (Answer: Localized attachment loss and recession at the placement site, without generalized progression [CCP p292].)
+- Name the five As. (Answer: Ask, advise, assess, assist and arrange [CCP p293].)
+- Which drugs help in cessation? (Answer: Nicotine replacement and sustained bupropion [CCP p293].)
+- Name FDA-approved nicotine products. (Answer: Chewing gum, lozenges, patches, nasal spray and inhaler [ECP p178].)
+- What happens to the gingiva some weeks after stopping? (Answer: Inflammation and bleeding on brushing appear and the fibrotic look is lost [ECP p178].)
+- Which form of aggressive periodontitis is worse in smokers? (Answer: The generalized form, in young adults [CCP p292].)
+
+
+---
+
+<a id='etio_ch14_smoking_pathogenesis'></a>
+## How Smoking Damages the Periodontium: Microbiology, Immunology, Vascular Physiology & Effects on Oral Structures
+**Category:** Etiology of Periodontal Diseases | **Standard:** 10-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Smoking does not change the rate of plaque accumulation; any change is qualitative (CCP Reference, p293; ECP Reference, p177).
+- Smokers were 2.3 times more likely to harbor T. forsythia (CCP p293).
+- Orange and red complex species colonize shallow sites (under 4 mm) more in smokers (CCP p293).
+- Neutrophil chemotaxis, phagocytosis and oxidative burst are altered; IgG2 is reduced (CCP p294; ECP p177).
+- TNF-alpha, PGE2, neutrophil elastase and MMP-8 rise in crevicular fluid (CCP p294).
+- Fewer gingival vessels, less crevicular fluid and less bleeding with inflammation; lower subgingival temperature (CCP p293-p294; ECP p177-p178).
+- Nicotine in crevicular fluid can reach nearly 300 times the plasma concentration (ECP p178).
+- ANUG risk rises through vasoconstriction, weaker leukocytes and fusospirochetal growth (ECP p178).
+
+> [!TIP]
+> **Clinical Pearl:** Local anesthesia: recovery from the vasoconstriction takes longer in a smoker (CCP p294; ECP p178). Expect slower return of blood flow, which also slows wound healing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the role of smoking in the etiology and pathogenesis of periodontal disease. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Write a short note on effect of smoking in periodontal tissue healing. (ECP p179)
+2. Effect of smoking on host defense. (Predicted)
+3. Effects of tobacco smoke on dental structures. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Why is bleeding on probing reduced in smokers? (Predicted)
+2. Effect of nicotine on fibroblasts. (Predicted)
+3. Why do smokers get ANUG? (Predicted)
+
+
+#### 2. The Basic Idea
+
+- Disease follows an **imbalance** between bacterial challenge and host response. Smoking may change the **plaque**, the **host**, or **both** `[CCP p293-p294]`.
+- CCP: the protective immune response is partly **downregulated**, while tissue-destructive enzymes **rise** `[CCP p294]`. The exact mechanisms of rapid destruction are **unclear** `[CCP p294]`.
+
+**Table 14-2** `[CCP p293; ECP p177]`
+
+| Factor | Impact of smoking |
+|---|---|
+| **Microbiology** | No effect on the rate of plaque accumulation; **more** colonization of shallow pockets by pathogens; **more** pathogens in deep pockets |
+| **Immunology** | **Altered** neutrophil chemotaxis, phagocytosis, oxidative burst; **raised** TNF-alpha and PGE2 in crevicular fluid (GCF); **raised** neutrophil collagenase and elastase in GCF; **raised** PGE2 from monocytes in response to LPS |
+| **Physiology** | **Fewer** gingival vessels, **less** GCF flow and bleeding with increased inflammation; **lower** subgingival temperature; **longer** recovery from local anesthesia |
+
+
+#### 3. Microbiology
+
+**Studies conflict** `[CCP p293]`
+
+| Study | Finding |
+|---|---|
+| **142** chronic periodontitis patients, pockets **6 mm or more** | No difference in counts of *A. actinomycetemcomitans*, *P. gingivalis*, *P. intermedia* |
+| **615** patients, immunoassay | No significant difference in those three and *E. corrodens* |
+| **798** subjects | Higher ***T. forsythia***; smokers **2.3 times** more likely to harbor it |
+| **272** adults (50 current, 98 past, 124 nonsmokers); all teeth except third molars; checkerboard DNA-DNA hybridization for **29** species | **Orange and red complexes** more prevalent in current smokers |
+
+**The 272-adult study**
+
+- Raised species: *Eikenella nodatum* (as printed), *F. nucleatum* ss. *vincentii*, *P. intermedia*, *P. micros*, *P. nigrescens*, *T. forsythia*, *P. gingivalis*, *T. denticola*.
+- Cause: more colonization of **shallow sites, under 4 mm**. **No difference** in pockets **4 mm or more**. More in the **maxilla** than the mandible.
+- Table 14-2 nevertheless lists raised levels in deep pockets. Both statements are in CCP.
+
+**After therapy:** more *T. forsythia*, *A. actinomycetemcomitans* and *P. gingivalis* **remain** in smokers' pockets `[CCP p293; ECP p176]`.
+
+**Why studies differ** `[CCP p293]`: counts versus proportions or prevalence; number of sites; pocket depths; sampling technique; disease status; methods of enumeration and data analysis.
+
+**ECP list of raised species** `[ECP p176]`: *Eubacterium nodatum*, *F. nucleatum*, *Borrelia vincentii*, *P. gingivalis*, *P. intermedia*, *P. micros*, *P. nigrescens*, *T. forsythia*. (CCP prints *Eikenella nodatum* and *F. nucleatum* ss. *vincentii*, and adds *T. denticola*.)
+
+
+#### 4. Immunology
+
+**Weaker protection**
+
+- **Neutrophils** from blood, mouth or saliva of smokers, or exposed to smoke or nicotine in vitro, show altered **chemotaxis, phagocytosis and oxidative burst** `[CCP p294; ECP p177]`.
+ - Chemotaxis: directed movement from the bloodstream to the site of infection.
+ - Phagocytosis: internalization of foreign particles such as bacteria.
+ - Killing: by oxidative and nonoxidative mechanisms.
+- **IgG2** to periodontal pathogens is **reduced**: less protection against infection `[CCP p294; ECP p177]`.
+
+**Stronger destruction** `[CCP p294; ECP p177]`
+
+- Raised in GCF: **TNF-alpha, PGE2, neutrophil elastase, MMP-8**.
+- Nicotine makes monocytes secrete more **PGE2** in response to **LPS**.
+
+**Nicotine and repair** `[ECP p178]`
+
+- Adversely affects **fibroblast** function. GCF nicotine can be up to nearly **300 times** the plasma level.
+- **Suppresses osteoblast proliferation** while **stimulating alkaline phosphatase** activity.
+- Nicotine products form a **layer on the root surface**: altered fibroblast attachment and **less collagen**.
+- Tobacco products alter the normal **reparative and regenerative potential** of the periodontium.
+
+
+#### 5. Physiology
+
+- Healthy gingiva: **no significant difference in vascular density**, but **less oxygen** in smokers; this is **reversed** in moderate inflammation `[CCP p294]`.
+- With developing inflammation, the rise in **GCF flow, bleeding on probing and gingival vessels** is **less** than in nonsmokers `[CCP p294]`.
+- **Subgingival temperature** is lower; **recovery from vasoconstriction** of local anesthetic is slower `[CCP p294; ECP p178]`.
+- Impaired **gingival blood flow** affects **wound healing** `[ECP p178]`.
+- **Conclusion:** altered microvasculature gives decreased blood flow and decreased clinical signs of inflammation `[CCP p295]`.
+- **Science Transfer** `[CCP p294]`: much of the impairment centers on **vascularity**, the ability to deliver oxygen, nutrients, cells and growth stimulants. It appears **reversible** on stopping.
+
+
+#### 6. Effects on Dental Structures
+
+`[ECP p178]`
+
+**Teeth**
+
+1. **Black or brown stains**.
+2. **More calculus**.
+3. **Poorer oral hygiene**.
+
+**Gingiva**
+
+1. **Grayish discoloration and hyperkeratosis** in heavy smokers.
+2. Epithelium: **keratotic, hyperkeratotic, hyperplastic, dyskeratotic**.
+3. Vessels: **more small and fewer large** vessels than nonsmokers; may suppress the inflammatory response.
+4. **ANUG:** increased susceptibility through
+ - **vasoconstriction** of gingival vessels,
+ - **reduced activity of oral leukocytes**,
+ - **proliferation of anaerobic fusospirochetal** organisms.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- Plaque **quantity** same, **quality** different `[CCP p293]`.
+- **IgG2 down; TNF-alpha, PGE2, elastase, MMP-8 up** `[CCP p294]`.
+- **300 times** nicotine in GCF `[ECP p178]`.
+- **Shallow** sites are colonized `[CCP p293]`.
+
+
+#### 8. Must-Draw Diagram: Pathways From Smoke to Destruction
+
+Draw tobacco smoke at the top with three arrows, to plaque (pathogens in shallow sites), host cells (weak neutrophils, low IgG2, high TNF-alpha, PGE2, MMP-8) and vessels (less flow, less bleeding); join them at more bone loss with fewer signs, and add nicotine on the root surface `[CCP p293-p295; ECP p177-p178]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Smoker vs Nonsmoker: Host and Flora
+
+| Feature | Smoker | Nonsmoker |
+| --- | --- | --- |
+| **Rate of plaque formation** | Same | Same |
+| **Shallow sites** | More red and orange complex species | Fewer |
+| **Neutrophils** | Altered chemotaxis, phagocytosis, oxidative burst | Normal function |
+| **IgG2 to pathogens** | Reduced | Higher |
+| **GCF flow and bleeding in inflammation** | Smaller rise | Full rise |
+| **Subgingival temperature** | Lower | Higher |
+| **Source** | CCP p293-p294 | CCP p293-p294 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three pathways from tobacco smoke (flora, host cells, vessels) to bone loss with masked signs.
+
+
+### High-Yield Viva Voce Pearls
+- Does smoking speed up plaque formation? (Answer: No, the rate of accumulation is unchanged; the change is qualitative [CCP p293].)
+- Which organism is 2.3 times more likely in smokers? (Answer: Tannerella forsythia [CCP p293].)
+- Where do smokers harbor more pathogens? (Answer: In shallow sites under 4 mm, more in the maxilla [CCP p293].)
+- Which complexes are raised in smokers? (Answer: The orange and red complexes [CCP p293].)
+- Which neutrophil functions are altered? (Answer: Chemotaxis, phagocytosis and the oxidative burst [CCP p294; ECP p177].)
+- Which immunoglobulin is reduced? (Answer: IgG2 [CCP p294; ECP p177].)
+- Which mediators rise in crevicular fluid? (Answer: TNF-alpha, PGE2, neutrophil elastase and MMP-8 [CCP p294].)
+- What does nicotine do to monocytes? (Answer: It increases PGE2 secretion in response to LPS [CCP p294].)
+- How concentrated is nicotine in crevicular fluid? (Answer: Up to nearly 300 times the plasma level [ECP p178].)
+- How does nicotine affect osteoblasts? (Answer: It suppresses proliferation but stimulates alkaline phosphatase activity [ECP p178].)
+- Why is bleeding on probing reduced in smokers? (Answer: The vascular response to plaque is altered, with fewer vessels and less flow [CCP p294-p295].)
+- What happens to subgingival temperature? (Answer: It is lower in smokers [CCP p294; ECP p178].)
+- How does smoking affect local anesthesia? (Answer: Recovery from the vasoconstriction takes longer [CCP p294; ECP p178].)
+- Why are smokers prone to ANUG? (Answer: Vasoconstriction, reduced oral leukocyte activity and fusospirochetal proliferation [ECP p178].)
+- What does tobacco do to the teeth? (Answer: Black or brown stains, more calculus and poorer hygiene [ECP p178].)
+- How does the gingiva of a heavy smoker look? (Answer: Grayish and hyperkeratotic [ECP p178].)
+
+
+---
+
+<a id='etio_ch14_smoking_response_to_therapy'></a>
+## Smoking & Response to Periodontal Therapy: Scaling, Surgery, Regeneration, Implants, Maintenance & Refractory Disease
+**Category:** Etiology of Periodontal Diseases | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Current smokers respond less well to nonsurgical and surgical therapy than nonsmokers or former smokers (CCP Reference, p295; ECP Reference, p179).
+- Pockets averaging 7 mm: 2.5 mm reduction in nonsmokers, 1.9 mm in smokers after scaling and root planing (CCP p295).
+- Excellent plaque control narrows the difference in 4 to 6 mm pockets (CCP p295).
+- GTR: attachment gain 2.1 mm in smokers against 5.2 mm in nonsmokers (CCP p295).
+- Membranes were exposed in all smokers and about half the nonsmokers (CCP p296).
+- Flap surgery: 16% of deep pockets returned to 3 mm or less in smokers, 47% in nonsmokers (CCP p296).
+- Evidence on implants conflicts; advise stopping before implants (CCP p295-p296; ECP p179).
+- About 90% of refractory patients were smokers (CCP p296; ECP p176).
+
+> [!TIP]
+> **Clinical Pearl:** Do not book root coverage, GTR or bone grafts until the patient has completed a successful smoking cessation program; these procedures suffer most (CCP p294).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Short Essay (5 marks)
+
+1. Write a short note on effect of smoking in periodontal tissue healing. (ECP p179)
+2. Effect of smoking on the response to periodontal therapy. (Predicted)
+3. Smoking and implants. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Effect of smoking on guided tissue regeneration. (Predicted)
+2. Smoking and refractory periodontitis. (Predicted)
+3. Do former smokers heal normally? (Predicted)
+
+
+#### 2. Overview Table
+
+**Table 14-3 (CCP), Table 14.4 (ECP)** `[CCP p295; ECP p179]`
+
+| Therapy | Effect of smoking |
+|---|---|
+| **Nonsurgical** | **Less** clinical response to scaling and root planing; **less** pocket reduction; **less** attachment gain; the negative impact is **smaller** with better plaque control |
+| **Surgery and implants** | **Less** pocket reduction; **more** furcation deterioration; after GTR **less** attachment gain and bone fill, **more** recession and membrane exposure; **less** pocket reduction after DFDBA; **less** pocket reduction and attachment gain after open flap debridement; **conflicting** implant data, but advise stopping before implants |
+| **Maintenance** | **Deeper** pockets during maintenance; **less** attachment gain |
+| **Recurrent (refractory) disease** | **More** recurrent disease; **more** re-treatment; **more** need for antibiotics to control the effect of infection on surgical outcomes; **more** tooth loss after surgery |
+
+GTR = guided tissue regeneration. DFDBA = decalcified (ECP: demineralized) freeze-dried bone allograft.
+
+
+#### 3. Nonsurgical Therapy
+
+`[CCP p295]`
+
+| Study | Smokers | Nonsmokers |
+|---|---|---|
+| Untreated advanced disease, pockets averaging **7 mm**, at **6 months**: reduction | **1.9 mm** | **2.5 mm** |
+| Pockets **5 mm or more**, at **3 months**: reduction | **1.29 mm** | **1.76 mm** |
+
+- **Plaque control:** with a high level, the difference in **4 to 6 mm** pockets becomes clinically less significant.
+- **Topical antimicrobials:** even with tetracycline fibers, minocycline gel or metronidazole gel added to root planing, smokers still show **less** reduction.
+- **Former smokers respond as well as nonsmokers**: the best argument for stopping.
+
+
+#### 4. Surgical and Regenerative Therapy
+
+**Four modalities over 7 years** `[CCP p295]`: coronal scaling, root planing, modified Widman flap, osseous resection. Heavy (**20 or more** a day) and light (**19 or fewer**) smokers had less pocket reduction and attachment gain from the start, through **7 years** of maintenance. **Furcations deteriorated** more.
+
+| Procedure | Smokers | Nonsmokers | Page |
+|---|---|---|---|
+| **GTR**, deep intrabony defects, 12 months: attachment gain | **2.1 mm** | **5.2 mm** | `[CCP p295]` |
+| **DFDBA**: reduction in presurgical pocket depth | **41.9%** | **48.3%** | `[CCP p296]` |
+| **Open flap debridement**, pockets **7 mm or more**, 6 months: reduction | **3 mm** | **4 mm** | `[CCP p296]` |
+| Same: attachment gain | **1.8 mm** | **2.8 mm** | `[CCP p296]` |
+| Same: deep pockets now 3 mm or less | **16%** | **47%** | `[CCP p296]` |
+
+**Table 14-4: second GTR study** (73 smokers in the text; membrane counts in the table are 10 and 28) `[CCP p295-p296]`
+
+| Parameter | Smokers | Nonsmokers | p value |
+|---|---|---|---|
+| **Clinical attachment gain** | 1.2 +/- 1.3 mm | 3.2 +/- 2.0 mm | < 0.007 |
+| **Gingival recession increase** | 2.8 +/- 1.2 mm | 1.3 +/- 1.3 mm | < 0.008 |
+| **Probing bone level gain** | 0.5 +/- 1.5 mm | 3.7 +/- 2.2 mm | < 0.000 |
+| **Membrane exposure** | 10/10 | 15/28 | < 0.008 |
+
+- Open flap debridement is the **most common** surgical procedure for access to root and bone `[CCP p296]`.
+- The loss of benefit is most dramatic in **mucogingival root coverage** and **regeneration** (GTR, bone grafts) `[CCP p294]`.
+
+
+#### 5. Implants
+
+`[CCP p296]`
+
+- The impact is **unclear**: several studies show reduced success in smokers, others no effect.
+- Many factors influence success, so controlled trials are needed to isolate smoking.
+- **Advice:** inform patients of the potential risk of failure and the benefit of stopping. Cessation should be recommended **before** implants `[CCP p295; ECP p179]`.
+
+
+#### 6. Maintenance Therapy
+
+`[CCP p296]`
+
+- The damage is **long lasting** and **independent of the frequency** of maintenance.
+- Hygienist recall every **3 months for 7 years**: deeper pockets and less attachment gain **each year**. Heavy smokers also had **more plaque**.
+- Monthly recall for **6 months** after flap surgery: still deeper and more residual pockets, although plaque and bleeding scores did not differ.
+- Conventional therapy alone may not manage it. Antimicrobials **combined with host modulation** need study.
+
+
+#### 7. Recurrent (Refractory) Disease
+
+- Many smokers become **refractory** to traditional treatment `[CCP p296]`.
+- **Refractory periodontitis has been removed** as a distinct classification: such patients are now thought to have **continuous or recurrent** disease `[CCP p296]`. ECP still uses the term `[ECP p176]`.
+- About **90%** of refractory patients were smokers `[CCP p296; ECP p176]`.
+
+**One study of 31 refractory patients** `[CCP p296]`
+
+| Item | Value |
+|---|---|
+| Mean age | **42 years** |
+| Smokers | **28 of 31** |
+| Surgical re-treatment once; twice | **19%; 10%** |
+| Courses of adjunctive antibiotics | Average **4** |
+| Lost teeth during treatment | **36%** lost an average of **3** teeth (range 1 to 10) |
+
+**Smokers therefore** (1) may present **early**, (2) may be **difficult to treat** conventionally, (3) may have **progressive or recurrent** disease leading to tooth loss.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- **1.9 vs 2.5 mm** after root planing `[CCP p295]`.
+- **2.1 vs 5.2 mm** after GTR `[CCP p295]`.
+- **16 vs 47%** pockets closed after flap surgery `[CCP p296]`.
+- **90%** of refractory cases `[CCP p296]`.
+
+
+#### 9. Must-Draw Diagram: Healing in Smokers and Nonsmokers
+
+Draw paired bars for smokers and nonsmokers: root planing 1.9 and 2.5 mm, open flap 3 and 4 mm, GTR attachment gain 2.1 and 5.2 mm, and deep pockets closed 16% and 47% `[CCP p295-p296]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Results of Therapy: Smokers vs Nonsmokers
+
+| Procedure | Smokers | Nonsmokers |
+| --- | --- | --- |
+| **Root planing, 7 mm pockets** | 1.9 mm reduction | 2.5 mm reduction |
+| **GTR attachment gain** | 2.1 mm | 5.2 mm |
+| **GTR membrane exposure** | 10 of 10 | 15 of 28 |
+| **DFDBA pocket reduction** | 41.9% | 48.3% |
+| **Flap: deep pockets closed** | 16% | 47% |
+| **Source** | CCP p295-p296 | CCP p295-p296 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Paired bars comparing healing in smokers and nonsmokers for four procedures.
+
+
+### High-Yield Viva Voce Pearls
+- How do smokers respond to scaling and root planing? (Answer: With less pocket reduction and less attachment gain [CCP p295; ECP p179].)
+- What were the reductions in 7 mm pockets? (Answer: 1.9 mm in smokers and 2.5 mm in nonsmokers [CCP p295].)
+- What reduces the harm of smoking on nonsurgical results? (Answer: A high level of plaque control [CCP p295; ECP p179].)
+- Do topical antimicrobials remove the difference? (Answer: No, smokers still show less pocket reduction [CCP p295].)
+- How do former smokers respond to nonsurgical care? (Answer: As well as nonsmokers [CCP p295].)
+- What happens to furcations after surgery in smokers? (Answer: They deteriorate more [CCP p295; ECP p179].)
+- What attachment gain follows GTR in smokers? (Answer: 2.1 mm against 5.2 mm in nonsmokers [CCP p295].)
+- How often was the GTR membrane exposed in smokers? (Answer: In all of them, 10 of 10 [CCP p296].)
+- What did DFDBA achieve? (Answer: Pocket reduction of 41.9% in smokers and 48.3% in nonsmokers [CCP p296].)
+- What proportion of deep pockets closed after open flap debridement? (Answer: 16% in smokers and 47% in nonsmokers [CCP p296].)
+- Does smoking cause implant failure? (Answer: The data conflict, but patients should be advised to stop before implants [CCP p295-p296; ECP p179].)
+- Does frequent maintenance cancel the effect? (Answer: No, the effect is independent of maintenance frequency [CCP p296].)
+- What share of refractory patients smoke? (Answer: About 90% [CCP p296; ECP p176].)
+- Why was refractory periodontitis dropped as a class? (Answer: Such patients are thought to have continuous or recurrent disease [CCP p296].)
+- Which procedures suffer most from smoking? (Answer: Mucogingival root coverage and regenerative surgery [CCP p294].)
 
 
 ---
@@ -41343,6 +41930,34 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Phagocytosis receptor and opsonin | iC3b through CR3, IgG `[p277]` | Not stated in this chapter | See Ch 12 |
 | IL-10 | Depresses inflammation `[p280]` | B cells to plasma cells; lowers monocyte response `[p166]` | Agree in part |
 | IgG2 | Dominant antibody in LAP `[p284]` | Not stated | See Ch 12 for the opsonin conflict |
+
+
+#### 52. Etiology, Ch 14 Smoking: Numbers & Conflicts
+
+| Parameter | Value | Source |
+|---|---|---|
+| Smoker threshold | **100** cigarettes in a lifetime | `[CCP p292; ECP p177]` |
+| Risk, current; former | **4 times; 1.68 times** | `[CCP p292]` |
+| Dose response | **2.79** (9 or fewer) to almost **6** (31 or more) | `[CCP p292]` |
+| Attributable cases | **42%** current, **11%** former | `[CCP p292]` |
+| Bone loss over 10 years | **Twice** as rapid | `[CCP p292]` |
+| T. forsythia carriage | **2.3 times** | `[CCP p293]` |
+| Nicotine in GCF | Nearly **300 times** plasma | `[ECP p178]` |
+| Root planing, 7 mm pockets | **1.9** vs **2.5 mm** | `[CCP p295]` |
+| GTR attachment gain | **2.1** vs **5.2 mm** | `[CCP p295]` |
+| Deep pockets closed after flap | **16%** vs **47%** | `[CCP p296]` |
+| Refractory patients who smoke | About **90%** | `[CCP p296; ECP p176]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Heavy smoker | 20 or more a day `[p295]` | More than 20 `[p177]` | Both kept |
+| Light smoker | 19 or fewer `[p295]` | Less than 19 `[p177]` | Both kept |
+| Overall risk | 4 times; range 1.5 to 7.3 `[p292]` | 2 to 6 times (key) `[p179]` | Both kept |
+| Pathogen named | Eikenella nodatum `[p293]` | Eubacterium nodatum `[p176]` | CCP name probably a slip |
+| Fusobacterium line | F. nucleatum ss. vincentii `[p293]` | F. nucleatum and Borrelia vincentii `[p176]` | Both kept |
+| Deep pockets | Raised in the table; no difference at 4 mm or more in the text `[p293]` | Raised `[p177]` | Conflict inside CCP |
+| Hygiene | Rate of plaque unchanged `[p293]` | Rate unchanged, yet poorer hygiene `[p177, p178]` | Rate is not amount |
+| Refractory periodontitis | No longer a class `[p296]` | Term still used `[p176]` | Both kept |
 
 
 ### High-Yield Viva Voce Pearls

@@ -5098,6 +5098,111 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Also from an impacted foreign object (CCP p285)."
             }
         ]
+    },
+    "etio_ch14_smoking_prevalence": {
+        "title": "Classification of Smokers",
+        "types": [
+            {
+                "name": "Current smoker",
+                "badge": "CDC",
+                "hemodynamics": "100 or more, still smoking",
+                "summary": "Four times the risk (CCP p292)."
+            },
+            {
+                "name": "Former smoker",
+                "badge": "CDC",
+                "hemodynamics": "100 or more, has stopped",
+                "summary": "1.68 times the risk (CCP p292)."
+            },
+            {
+                "name": "Nonsmoker",
+                "badge": "CDC",
+                "hemodynamics": "Fewer than 100 in a lifetime",
+                "summary": "Reference group (CCP p292)."
+            },
+            {
+                "name": "Heavy smoker",
+                "badge": "Per day",
+                "hemodynamics": "20 or more",
+                "summary": "ECP: more than 20 (CCP p295; ECP p177)."
+            },
+            {
+                "name": "Light smoker",
+                "badge": "Per day",
+                "hemodynamics": "19 or fewer",
+                "summary": "ECP: less than 19 (CCP p295; ECP p177)."
+            }
+        ]
+    },
+    "etio_ch14_smoking_pathogenesis": {
+        "title": "Pathways of Damage",
+        "types": [
+            {
+                "name": "Microbiology",
+                "badge": "Quality of plaque",
+                "hemodynamics": "Red and orange complexes",
+                "summary": "Shallow sites colonized (CCP p293)."
+            },
+            {
+                "name": "Weaker defense",
+                "badge": "Neutrophils, IgG2",
+                "hemodynamics": "Function altered, IgG2 low",
+                "summary": "Less protection (CCP p294)."
+            },
+            {
+                "name": "Stronger destruction",
+                "badge": "Mediators",
+                "hemodynamics": "TNF-alpha, PGE2, MMP-8",
+                "summary": "Raised in GCF (CCP p294)."
+            },
+            {
+                "name": "Blood vessels",
+                "badge": "Physiology",
+                "hemodynamics": "Less flow and bleeding",
+                "summary": "Signs are masked (CCP p294-p295)."
+            },
+            {
+                "name": "Repair",
+                "badge": "Nicotine",
+                "hemodynamics": "Fibroblasts and osteoblasts",
+                "summary": "Less collagen (ECP p178)."
+            }
+        ]
+    },
+    "etio_ch14_smoking_response_to_therapy": {
+        "title": "Therapy in Smokers",
+        "types": [
+            {
+                "name": "Nonsurgical",
+                "badge": "Root planing",
+                "hemodynamics": "1.9 against 2.5 mm",
+                "summary": "Better with good plaque control (CCP p295)."
+            },
+            {
+                "name": "GTR",
+                "badge": "Regeneration",
+                "hemodynamics": "2.1 against 5.2 mm",
+                "summary": "Membrane exposed in all smokers (CCP p295-p296)."
+            },
+            {
+                "name": "Open flap",
+                "badge": "Surgery",
+                "hemodynamics": "16% against 47% closed",
+                "summary": "Six months (CCP p296)."
+            },
+            {
+                "name": "Implants",
+                "badge": "Conflicting data",
+                "hemodynamics": "Stop before placement",
+                "summary": "Success reduced in several studies (CCP p296)."
+            },
+            {
+                "name": "Maintenance",
+                "badge": "3-month recall",
+                "hemodynamics": "Deeper pockets for 7 years",
+                "summary": "Independent of frequency (CCP p296)."
+            }
+        ]
     }
 }
 
@@ -11369,6 +11474,140 @@ COMPARISON_PAIRS = [
                 "Rapid, extensive necrosis of tissue and bone"
             ]
         ]
+    },
+    {
+        "id": "comp_periodontal_findings_current_former_and_never_smokers",
+        "title": "Periodontal Findings: Current, Former and Never Smokers",
+        "table": [
+            [
+                "**Feature**",
+                "**Current smoker**",
+                "**Former smoker**",
+                "**Never smoker**"
+            ],
+            [
+                "**CDC criterion**",
+                "100 or more cigarettes, still smoking",
+                "100 or more, has stopped",
+                "Fewer than 100"
+            ],
+            [
+                "**Risk of periodontitis**",
+                "4 times",
+                "1.68 times, falling with time",
+                "Reference"
+            ],
+            [
+                "**Gingival bleeding**",
+                "Reduced",
+                "Returns after stopping",
+                "Reflects the plaque"
+            ],
+            [
+                "**Response to nonsurgical care**",
+                "Poorer",
+                "Equal to nonsmoker",
+                "Good"
+            ]
+        ]
+    },
+    {
+        "id": "comp_smoked_vs_smokeless_tobacco",
+        "title": "Smoked vs Smokeless Tobacco",
+        "table": [
+            [
+                "**Feature**",
+                "**Cigarette, cigar, pipe**",
+                "**Smokeless tobacco**"
+            ],
+            [
+                "**Periodontal effect**",
+                "Generalized increase in periodontitis",
+                "Localized attachment loss and recession at the site"
+            ],
+            [
+                "**Mucosal effect**",
+                "Hyperkeratosis and gray gingiva",
+                "Leukoplakia and carcinoma"
+            ]
+        ]
+    },
+    {
+        "id": "comp_smoker_vs_nonsmoker_host_and_flora",
+        "title": "Smoker vs Nonsmoker: Host and Flora",
+        "table": [
+            [
+                "**Feature**",
+                "**Smoker**",
+                "**Nonsmoker**"
+            ],
+            [
+                "**Rate of plaque formation**",
+                "Same",
+                "Same"
+            ],
+            [
+                "**Shallow sites**",
+                "More red and orange complex species",
+                "Fewer"
+            ],
+            [
+                "**Neutrophils**",
+                "Altered chemotaxis, phagocytosis, oxidative burst",
+                "Normal function"
+            ],
+            [
+                "**IgG2 to pathogens**",
+                "Reduced",
+                "Higher"
+            ],
+            [
+                "**GCF flow and bleeding in inflammation**",
+                "Smaller rise",
+                "Full rise"
+            ],
+            [
+                "**Subgingival temperature**",
+                "Lower",
+                "Higher"
+            ]
+        ]
+    },
+    {
+        "id": "comp_results_of_therapy_smokers_vs_nonsmokers",
+        "title": "Results of Therapy: Smokers vs Nonsmokers",
+        "table": [
+            [
+                "**Procedure**",
+                "**Smokers**",
+                "**Nonsmokers**"
+            ],
+            [
+                "**Root planing, 7 mm pockets**",
+                "1.9 mm reduction",
+                "2.5 mm reduction"
+            ],
+            [
+                "**GTR attachment gain**",
+                "2.1 mm",
+                "5.2 mm"
+            ],
+            [
+                "**GTR membrane exposure**",
+                "10 of 10",
+                "15 of 28"
+            ],
+            [
+                "**DFDBA pocket reduction**",
+                "41.9%",
+                "48.3%"
+            ],
+            [
+                "**Flap: deep pockets closed**",
+                "16%",
+                "47%"
+            ]
+        ]
     }
 ]
 
@@ -12359,6 +12598,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "The patient is healthy and a sibling is affected.",
         "diagnosis": "Localized aggressive periodontitis.",
         "viva_pearl": "A. actinomycetemcomitans in up to 97% of patients (CCP p283)."
+    },
+    {
+        "id": "spot_smoker_gingiva",
+        "title": "Pale, Fibrotic, Nonbleeding Gingiva With 7 mm Pockets",
+        "clue": "Brown stains on the lingual surfaces.",
+        "diagnosis": "Periodontitis in a heavy smoker.",
+        "viva_pearl": "Smoking masks inflammation (CCP p294)."
+    },
+    {
+        "id": "spot_quid_recession",
+        "title": "Recession at One Mandibular Vestibule Site With a White Patch",
+        "clue": "The patient holds snuff there.",
+        "diagnosis": "Smokeless tobacco lesion.",
+        "viva_pearl": "Localized attachment loss; leukoplakia risk (CCP p292)."
+    },
+    {
+        "id": "spot_exposed_membrane",
+        "title": "Barrier Membrane Visible Through the Flap",
+        "clue": "The patient did not stop smoking.",
+        "diagnosis": "Membrane exposure after GTR.",
+        "viva_pearl": "10 of 10 smokers against 15 of 28 nonsmokers (CCP p296)."
     }
 ]
 

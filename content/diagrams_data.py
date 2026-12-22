@@ -8913,6 +8913,170 @@ _SCHEMATICS = {
 <text x="485.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Abscess: P. intermedia, F. nucleatum,</text>
 <text x="485.0" y="357.0" font-size="8.5" fill="#1e293b" text-anchor="middle">P. gingivalis</text>
 <text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Shaded teeth: first molars and incisors</text>
+</svg>""",
+    "etio_ch14_smoking_prevalence": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Smoking Dose and Risk of Periodontitis (after CCP p292-p293)</text>
+<line x1="60" y1="60" x2="60" y2="236" stroke="#334155" stroke-width="1.4"/>
+<line x1="60" y1="236" x2="610" y2="236" stroke="#334155" stroke-width="1.4"/>
+<text x="70" y="54" font-size="9.5" fill="#1e293b" text-anchor="start">Times the risk of a never smoker</text>
+<rect x="90" y="208" width="60" height="28" fill="#cbd5e1" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="120" y="202" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">1</text>
+<text x="120" y="251" font-size="9.5" fill="#1e293b" text-anchor="middle">Never</text>
+<text x="120" y="263" font-size="9.5" fill="#1e293b" text-anchor="middle">smoker</text>
+<rect x="196" y="189.0" width="60" height="47.0" fill="#fde68a" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="226" y="183.0" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">1.68</text>
+<text x="226" y="251" font-size="9.5" fill="#1e293b" text-anchor="middle">Former</text>
+<text x="226" y="263" font-size="9.5" fill="#1e293b" text-anchor="middle">smoker</text>
+<rect x="302" y="157.9" width="60" height="78.1" fill="#fdba74" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="332" y="151.9" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2.79</text>
+<text x="332" y="251" font-size="9.5" fill="#1e293b" text-anchor="middle">9 or fewer</text>
+<text x="332" y="263" font-size="9.5" fill="#1e293b" text-anchor="middle">a day</text>
+<rect x="408" y="124" width="60" height="112" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="438" y="118" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">4</text>
+<text x="438" y="251" font-size="9.5" fill="#1e293b" text-anchor="middle">Current</text>
+<text x="438" y="263" font-size="9.5" fill="#1e293b" text-anchor="middle">overall</text>
+<rect x="514" y="70.8" width="60" height="165.2" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2" rx="0"/>
+<text x="544" y="64.8" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Almost 6</text>
+<text x="544" y="251" font-size="9.5" fill="#1e293b" text-anchor="middle">31 or more</text>
+<text x="544" y="263" font-size="9.5" fill="#1e293b" text-anchor="middle">a day</text>
+<text x="320" y="290" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">The five As of smoking cessation</text>
+<rect x="16" y="302" width="110" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="71.0" y="320.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">1. Ask</text>
+<text x="71.0" y="332.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Tobacco status</text>
+<line x1="127" y1="322" x2="139" y2="322" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="139.0,322.0 132.6,319.1 132.6,324.9" fill="#15803d"/>
+<rect x="140" y="302" width="110" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="195.0" y="320.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">2. Advise</text>
+<text x="195.0" y="332.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Risk and benefit</text>
+<line x1="251" y1="322" x2="263" y2="322" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="263.0,322.0 256.6,319.1 256.6,324.9" fill="#15803d"/>
+<rect x="264" y="302" width="110" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="319.0" y="320.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">3. Assess</text>
+<text x="319.0" y="332.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Readiness</text>
+<line x1="375" y1="322" x2="387" y2="322" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="387.0,322.0 380.6,319.1 380.6,324.9" fill="#15803d"/>
+<rect x="388" y="302" width="110" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="443.0" y="320.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">4. Assist</text>
+<text x="443.0" y="332.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Techniques, drugs</text>
+<line x1="499" y1="322" x2="511" y2="322" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="511.0,322.0 504.6,319.1 504.6,324.9" fill="#15803d"/>
+<rect x="512" y="302" width="110" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="567.0" y="320.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">5. Arrange</text>
+<text x="567.0" y="332.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Follow-up</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Current smoking explains about 42% of cases in United States adults, former smoking about 11%</text>
+</svg>""",
+    "etio_ch14_smoking_pathogenesis": """<svg viewBox="0 0 640 424" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="424" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Tobacco Smoke to Bone Loss (after CCP p293-p295, ECP p177-p178)</text>
+<rect x="220" y="38" width="200" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="53.2" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Tobacco smoke and nicotine</text>
+<text x="320.0" y="65.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Acts on plaque, host cells and vessels</text>
+<line x1="250" y1="74" x2="110" y2="100" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110.0,100.0 116.8,101.6 115.8,96.0" fill="#475569"/>
+<line x1="320" y1="74" x2="320" y2="100" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,100.0 322.9,93.6 317.1,93.6" fill="#475569"/>
+<line x1="390" y1="74" x2="530" y2="100" stroke="#475569" stroke-width="1.6"/>
+<polygon points="530.0,100.0 524.2,96.0 523.2,101.6" fill="#475569"/>
+<rect x="14" y="104" width="196" height="92" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="112.0" y="131.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Plaque: quality changes</text>
+<text x="112.0" y="143.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Rate of formation unchanged</text>
+<text x="112.0" y="154.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Red and orange complexes rise</text>
+<text x="112.0" y="166.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Shallow sites under 4 mm</text>
+<text x="112.0" y="177.5" font-size="8.5" fill="#1e293b" text-anchor="middle">T. forsythia 2.3 times</text>
+<rect x="222" y="104" width="196" height="92" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="131.0" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Host cells</text>
+<text x="320.0" y="143.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Neutrophil function altered</text>
+<text x="320.0" y="154.5" font-size="8.5" fill="#1e293b" text-anchor="middle">IgG2 lower</text>
+<text x="320.0" y="166.0" font-size="8.5" fill="#1e293b" text-anchor="middle">TNF-alpha, PGE2 higher</text>
+<text x="320.0" y="177.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Elastase and MMP-8 higher</text>
+<rect x="430" y="104" width="196" height="92" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="528.0" y="131.0" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Blood vessels</text>
+<text x="528.0" y="143.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Smaller rise in GCF and bleeding</text>
+<text x="528.0" y="154.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Lower subgingival temperature</text>
+<text x="528.0" y="166.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Slow recovery from anesthetic</text>
+<text x="528.0" y="177.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Less flow to the wound</text>
+<line x1="112" y1="198" x2="200" y2="232" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="200.0,232.0 195.1,227.0 193.0,232.4" fill="#b91c1c"/>
+<line x1="320" y1="198" x2="320" y2="232" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="320.0,232.0 322.9,225.6 317.1,225.6" fill="#b91c1c"/>
+<line x1="528" y1="198" x2="440" y2="232" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="440.0,232.0 447.0,232.4 444.9,227.0" fill="#0369a1"/>
+<path d="M73.0,340.0 L44.0,340.0 L44.0,382.0 L82.0,382.0 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M72.0,338.0 L70.0,282.0 Q66.0,276.0 62.0,296.0 L44.0,304.0 L44.0,339.0 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M107.0,340.0 L136.0,340.0 L136.0,382.0 L98.0,382.0 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M108.0,338.0 L110.0,282.0 Q114.0,276.0 118.0,296.0 L136.0,304.0 L136.0,339.0 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M73.0,290.0 L80.0,366.0 Q90.0,382.0 100.0,366.0 L107.0,290.0 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M73.0,290.0 Q64.0,260.0 75.0,244.0 Q90.0,256.0 105.0,244.0 Q116.0,260.0 107.0,290.0 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<text x="90" y="398" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Deep pocket, bone loss</text>
+<text x="90" y="236" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Smoker</text>
+<rect x="180" y="236" width="280" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="252.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">More destruction, fewer signs</text>
+<text x="320.0" y="264.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Pockets, attachment loss, bone loss rise</text>
+<text x="320.0" y="276.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Redness and bleeding fall</text>
+<rect x="180" y="300" width="446" height="72" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="403.0" y="322.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Nicotine on the root and in the tissue (ECP p178)</text>
+<text x="403.0" y="334.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Layer on the root alters fibroblast attachment; less collagen</text>
+<text x="403.0" y="346.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoblast proliferation suppressed; alkaline phosphatase stimulated</text>
+<text x="403.0" y="357.8" font-size="8.5" fill="#1e293b" text-anchor="middle">GCF level up to nearly 300 times plasma</text>
+<rect x="472" y="236" width="154" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="549.0" y="258.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Reversible</text>
+<text x="549.0" y="270.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Stopping restores response</text>
+<text x="320" y="414" font-size="9" fill="#64748b" text-anchor="middle">Healthy-looking gingiva in a smoker may hide deep pockets and bone loss (CCP p294)</text>
+</svg>""",
+    "etio_ch14_smoking_response_to_therapy": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing in Smokers and Nonsmokers (after CCP p295-p296)</text>
+<rect x="16" y="64" width="146" height="212" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="89" y="80" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Root planing, 7 mm pockets</text>
+<text x="89" y="93" font-size="9" fill="#1e293b" text-anchor="middle">Reduction</text>
+<line x1="30" y1="240" x2="148" y2="240" stroke="#334155" stroke-width="1.4"/>
+<rect x="40" y="194.4" width="42" height="45.6" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="96" y="180.0" width="42" height="60.0" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<text x="61" y="190.4" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">1.9 mm</text>
+<text x="117" y="176.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2.5 mm</text>
+<text x="61" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Smoker</text>
+<text x="117" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Nonsmoker</text>
+<rect x="170" y="64" width="146" height="212" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="243" y="80" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Open flap, 7 mm or more</text>
+<text x="243" y="93" font-size="9" fill="#1e293b" text-anchor="middle">Reduction</text>
+<line x1="184" y1="240" x2="302" y2="240" stroke="#334155" stroke-width="1.4"/>
+<rect x="194" y="168" width="42" height="72" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="250" y="144" width="42" height="96" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<text x="215" y="164" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">3 mm</text>
+<text x="271" y="140" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">4 mm</text>
+<text x="215" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Smoker</text>
+<text x="271" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Nonsmoker</text>
+<rect x="324" y="64" width="146" height="212" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="397" y="80" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">GTR, intrabony defects</text>
+<text x="397" y="93" font-size="9" fill="#1e293b" text-anchor="middle">Attachment gain</text>
+<line x1="338" y1="240" x2="456" y2="240" stroke="#334155" stroke-width="1.4"/>
+<rect x="348" y="189.6" width="42" height="50.4" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="404" y="115.2" width="42" height="124.8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<text x="369" y="185.6" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2.1 mm</text>
+<text x="425" y="111.2" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">5.2 mm</text>
+<text x="369" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Smoker</text>
+<text x="425" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Nonsmoker</text>
+<rect x="478" y="64" width="146" height="212" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<text x="551" y="80" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Open flap, 6 months</text>
+<text x="551" y="93" font-size="9" fill="#1e293b" text-anchor="middle">Deep pockets closed</text>
+<line x1="492" y1="240" x2="610" y2="240" stroke="#334155" stroke-width="1.4"/>
+<rect x="502" y="198.4" width="42" height="41.6" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<rect x="558" y="117.8" width="42" height="122.2" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<text x="523" y="194.4" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">16%</text>
+<text x="579" y="113.8" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">47%</text>
+<text x="523" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Smoker</text>
+<text x="579" y="255" font-size="9" fill="#1e293b" text-anchor="middle">Nonsmoker</text>
+<text x="320" y="48" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Every procedure gives less in a current smoker</text>
+<rect x="16" y="290" width="296" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="164.0" y="307.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Membrane exposure after GTR</text>
+<text x="164.0" y="319.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Smokers 10 of 10, nonsmokers 15 of 28</text>
+<text x="164.0" y="331.0" font-size="8.5" fill="#1e293b" text-anchor="middle">More recession, less bone</text>
+<rect x="328" y="290" width="296" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="476.0" y="307.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Former smokers</text>
+<text x="476.0" y="319.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Respond to nonsurgical care as well as nonsmokers</text>
+<text x="476.0" y="331.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Stop before grafts, root coverage and implants</text>
+<text x="320" y="362" font-size="9" fill="#64748b" text-anchor="middle">Bars are drawn to scale within each panel; the last panel is a percentage</text>
 </svg>"""
 }
 
@@ -18987,6 +19151,200 @@ FLASHCARDS = {
         {
             "q": "Name the essential components of NUG.",
             "a": "Interdental gingival necrosis, pain and bleeding [CCP p285]."
+        }
+    ],
+    "etio_ch14_smoking_prevalence": [
+        {
+            "q": "Who is a current smoker by the CDC definition?",
+            "a": "One who has smoked 100 or more cigarettes in the lifetime and still smokes [CCP p292; ECP p177]."
+        },
+        {
+            "q": "Who is a former smoker?",
+            "a": "One who has smoked 100 or more cigarettes but is not currently smoking [CCP p292; ECP p177]."
+        },
+        {
+            "q": "Define a heavy smoker.",
+            "a": "20 or more cigarettes a day in CCP; more than 20 in ECP [CCP p295; ECP p177]."
+        },
+        {
+            "q": "How much does current smoking raise the risk of periodontitis?",
+            "a": "Four times on average in NHANES III [CCP p292]."
+        },
+        {
+            "q": "What is the risk in former smokers?",
+            "a": "1.68 times, declining with years since quitting [CCP p292]."
+        },
+        {
+            "q": "Is there a dose response?",
+            "a": "Yes, 2.79 at nine or fewer cigarettes a day to almost six times at 31 or more [CCP p292]."
+        },
+        {
+            "q": "What share of United States periodontitis is due to current smoking?",
+            "a": "About 42% [CCP p292]."
+        },
+        {
+            "q": "What happens to gingival bleeding in smokers?",
+            "a": "It is decreased despite greater destruction [CCP p292; ECP p177]."
+        },
+        {
+            "q": "How fast is bone loss in smokers?",
+            "a": "Twice as rapid over 10 years, even with excellent plaque control [CCP p292]."
+        },
+        {
+            "q": "How do cigar and pipe smokers compare?",
+            "a": "Their disease severity is intermediate between cigarette smokers and nonsmokers [CCP p292]."
+        },
+        {
+            "q": "What does smokeless tobacco do to the periodontium?",
+            "a": "Localized attachment loss and recession at the placement site, without generalized progression [CCP p292]."
+        },
+        {
+            "q": "Name the five As.",
+            "a": "Ask, advise, assess, assist and arrange [CCP p293]."
+        },
+        {
+            "q": "Which drugs help in cessation?",
+            "a": "Nicotine replacement and sustained bupropion [CCP p293]."
+        },
+        {
+            "q": "Name FDA-approved nicotine products.",
+            "a": "Chewing gum, lozenges, patches, nasal spray and inhaler [ECP p178]."
+        },
+        {
+            "q": "What happens to the gingiva some weeks after stopping?",
+            "a": "Inflammation and bleeding on brushing appear and the fibrotic look is lost [ECP p178]."
+        },
+        {
+            "q": "Which form of aggressive periodontitis is worse in smokers?",
+            "a": "The generalized form, in young adults [CCP p292]."
+        }
+    ],
+    "etio_ch14_smoking_pathogenesis": [
+        {
+            "q": "Does smoking speed up plaque formation?",
+            "a": "No, the rate of accumulation is unchanged; the change is qualitative [CCP p293]."
+        },
+        {
+            "q": "Which organism is 2.3 times more likely in smokers?",
+            "a": "Tannerella forsythia [CCP p293]."
+        },
+        {
+            "q": "Where do smokers harbor more pathogens?",
+            "a": "In shallow sites under 4 mm, more in the maxilla [CCP p293]."
+        },
+        {
+            "q": "Which complexes are raised in smokers?",
+            "a": "The orange and red complexes [CCP p293]."
+        },
+        {
+            "q": "Which neutrophil functions are altered?",
+            "a": "Chemotaxis, phagocytosis and the oxidative burst [CCP p294; ECP p177]."
+        },
+        {
+            "q": "Which immunoglobulin is reduced?",
+            "a": "IgG2 [CCP p294; ECP p177]."
+        },
+        {
+            "q": "Which mediators rise in crevicular fluid?",
+            "a": "TNF-alpha, PGE2, neutrophil elastase and MMP-8 [CCP p294]."
+        },
+        {
+            "q": "What does nicotine do to monocytes?",
+            "a": "It increases PGE2 secretion in response to LPS [CCP p294]."
+        },
+        {
+            "q": "How concentrated is nicotine in crevicular fluid?",
+            "a": "Up to nearly 300 times the plasma level [ECP p178]."
+        },
+        {
+            "q": "How does nicotine affect osteoblasts?",
+            "a": "It suppresses proliferation but stimulates alkaline phosphatase activity [ECP p178]."
+        },
+        {
+            "q": "Why is bleeding on probing reduced in smokers?",
+            "a": "The vascular response to plaque is altered, with fewer vessels and less flow [CCP p294-p295]."
+        },
+        {
+            "q": "What happens to subgingival temperature?",
+            "a": "It is lower in smokers [CCP p294; ECP p178]."
+        },
+        {
+            "q": "How does smoking affect local anesthesia?",
+            "a": "Recovery from the vasoconstriction takes longer [CCP p294; ECP p178]."
+        },
+        {
+            "q": "Why are smokers prone to ANUG?",
+            "a": "Vasoconstriction, reduced oral leukocyte activity and fusospirochetal proliferation [ECP p178]."
+        },
+        {
+            "q": "What does tobacco do to the teeth?",
+            "a": "Black or brown stains, more calculus and poorer hygiene [ECP p178]."
+        },
+        {
+            "q": "How does the gingiva of a heavy smoker look?",
+            "a": "Grayish and hyperkeratotic [ECP p178]."
+        }
+    ],
+    "etio_ch14_smoking_response_to_therapy": [
+        {
+            "q": "How do smokers respond to scaling and root planing?",
+            "a": "With less pocket reduction and less attachment gain [CCP p295; ECP p179]."
+        },
+        {
+            "q": "What were the reductions in 7 mm pockets?",
+            "a": "1.9 mm in smokers and 2.5 mm in nonsmokers [CCP p295]."
+        },
+        {
+            "q": "What reduces the harm of smoking on nonsurgical results?",
+            "a": "A high level of plaque control [CCP p295; ECP p179]."
+        },
+        {
+            "q": "Do topical antimicrobials remove the difference?",
+            "a": "No, smokers still show less pocket reduction [CCP p295]."
+        },
+        {
+            "q": "How do former smokers respond to nonsurgical care?",
+            "a": "As well as nonsmokers [CCP p295]."
+        },
+        {
+            "q": "What happens to furcations after surgery in smokers?",
+            "a": "They deteriorate more [CCP p295; ECP p179]."
+        },
+        {
+            "q": "What attachment gain follows GTR in smokers?",
+            "a": "2.1 mm against 5.2 mm in nonsmokers [CCP p295]."
+        },
+        {
+            "q": "How often was the GTR membrane exposed in smokers?",
+            "a": "In all of them, 10 of 10 [CCP p296]."
+        },
+        {
+            "q": "What did DFDBA achieve?",
+            "a": "Pocket reduction of 41.9% in smokers and 48.3% in nonsmokers [CCP p296]."
+        },
+        {
+            "q": "What proportion of deep pockets closed after open flap debridement?",
+            "a": "16% in smokers and 47% in nonsmokers [CCP p296]."
+        },
+        {
+            "q": "Does smoking cause implant failure?",
+            "a": "The data conflict, but patients should be advised to stop before implants [CCP p295-p296; ECP p179]."
+        },
+        {
+            "q": "Does frequent maintenance cancel the effect?",
+            "a": "No, the effect is independent of maintenance frequency [CCP p296]."
+        },
+        {
+            "q": "What share of refractory patients smoke?",
+            "a": "About 90% [CCP p296; ECP p176]."
+        },
+        {
+            "q": "Why was refractory periodontitis dropped as a class?",
+            "a": "Such patients are thought to have continuous or recurrent disease [CCP p296]."
+        },
+        {
+            "q": "Which procedures suffer most from smoking?",
+            "a": "Mucogingival root coverage and regenerative surgery [CCP p294]."
         }
     ]
 }
