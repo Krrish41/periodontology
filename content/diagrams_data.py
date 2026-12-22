@@ -2469,6 +2469,143 @@ _SCHEMATICS = {
 <text x="560" y="306" font-size="8.5" fill="#1e293b" text-anchor="middle">number of studies</text>
 <text x="560" y="317" font-size="8.5" fill="#1e293b" text-anchor="middle">rises</text>
 <text x="320" y="322" font-size="9" fill="#64748b" text-anchor="middle">Numbers 1 to 5 are those printed beside the levels in CCP Figure 1-2</text>
+</svg>""",
+    "class_ch02_twelve_tools_study_designs": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Controlled Study Designs and Direction of Enquiry (CCP p63-p64)</text>
+<rect x="14" y="40" width="120" height="78" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="74.0" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">RCT</text>
+<text x="74.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">Level 1</text>
+<text x="74.0" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">gold standard</text>
+<rect x="14" y="130" width="120" height="78" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="74.0" y="146" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Cohort study</text>
+<text x="74.0" y="160" font-size="8.5" fill="#1e293b" text-anchor="middle">Level 2</text>
+<text x="74.0" y="172" font-size="8.5" fill="#1e293b" text-anchor="middle">no randomization</text>
+<rect x="14" y="220" width="120" height="78" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="74.0" y="236" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Case-control</text>
+<text x="74.0" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Level 3</text>
+<text x="74.0" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">hardest to make</text>
+<text x="74.0" y="274" font-size="8.5" fill="#1e293b" text-anchor="middle">reliable</text>
+<rect x="160" y="56" width="120" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="220.0" y="72" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Random</text>
+<text x="220.0" y="86" font-size="8.5" fill="#1e293b" text-anchor="middle">assignment</text>
+<rect x="320" y="40" width="130" height="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Exposure A</text>
+<rect x="320" y="84" width="130" height="34" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="100" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Exposure B</text>
+<line x1="280" y1="74" x2="320" y2="57" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,57 313.0,56.7 315.3,62.2" fill="#475569"/>
+<line x1="280" y1="86" x2="320" y2="101" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,101 315.1,96.0 313.0,101.6" fill="#475569"/>
+<rect x="496" y="50" width="130" height="56" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="561.0" y="66" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Endpoint</text>
+<text x="561.0" y="80" font-size="8.5" fill="#1e293b" text-anchor="middle">frequency compared</text>
+<line x1="450" y1="57" x2="496" y2="72" stroke="#475569" stroke-width="1.6"/>
+<polygon points="496,72 490.9,67.2 489.1,72.9" fill="#475569"/>
+<line x1="450" y1="101" x2="496" y2="86" stroke="#475569" stroke-width="1.6"/>
+<polygon points="496,86 489.1,85.1 490.9,90.8" fill="#475569"/>
+<rect x="320" y="130" width="130" height="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="146" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Exposed</text>
+<rect x="320" y="174" width="130" height="34" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="190" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Nonexposed</text>
+<rect x="496" y="140" width="130" height="56" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="561.0" y="156" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Endpoint</text>
+<text x="561.0" y="170" font-size="8.5" fill="#1e293b" text-anchor="middle">frequency compared</text>
+<line x1="450" y1="147" x2="496" y2="162" stroke="#475569" stroke-width="1.6"/>
+<polygon points="496,162 490.9,157.2 489.1,162.9" fill="#475569"/>
+<line x1="450" y1="191" x2="496" y2="176" stroke="#475569" stroke-width="1.6"/>
+<polygon points="496,176 489.1,175.1 490.9,180.8" fill="#475569"/>
+<text x="220" y="162" font-size="8.5" fill="#1e293b" text-anchor="middle">followed forward</text>
+<text x="220" y="174" font-size="8.5" fill="#1e293b" text-anchor="middle">in time</text>
+<line x1="160" y1="182" x2="280" y2="182" stroke="#475569" stroke-width="1.6"/>
+<polygon points="280,182 273.7,179.0 273.7,185.0" fill="#475569"/>
+<rect x="496" y="220" width="130" height="34" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="561.0" y="236" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cases (endpoint)</text>
+<rect x="496" y="264" width="130" height="34" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="561.0" y="280" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Controls (none)</text>
+<rect x="320" y="231" width="130" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="247" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Exposure</text>
+<text x="385.0" y="261" font-size="8.5" fill="#1e293b" text-anchor="middle">prevalence compared</text>
+<line x1="496" y1="237" x2="450" y2="252" stroke="#475569" stroke-width="1.6"/>
+<polygon points="450,252 456.9,252.9 455.1,247.2" fill="#475569"/>
+<line x1="496" y1="281" x2="450" y2="266" stroke="#475569" stroke-width="1.6"/>
+<polygon points="450,266 455.1,270.8 456.9,265.1" fill="#475569"/>
+<text x="220" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">looks back at</text>
+<text x="220" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">past exposure</text>
+<line x1="280" y1="272" x2="160" y2="272" stroke="#475569" stroke-width="1.6"/>
+<polygon points="160,272 166.3,275.0 166.3,269.0" fill="#475569"/>
+<text x="320" y="322" font-size="9" fill="#64748b" text-anchor="middle">Biologic plausibility alone is level 5, the lowest level (CCP p63)</text>
+</svg>""",
+    "class_ch02_endpoints_odds_ratio_confounding": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Confounding Triangle and Two-by-Two Table (CCP p68-p69)</text>
+<rect x="110" y="42" width="160" height="48" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="190.0" y="58" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Confounding variable</text>
+<text x="190.0" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">example: smoking</text>
+<rect x="14" y="186" width="140" height="48" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="84.0" y="202" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Exposure</text>
+<text x="84.0" y="216" font-size="8.5" fill="#1e293b" text-anchor="middle">low beta-carotene</text>
+<rect x="226" y="186" width="140" height="48" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="296.0" y="202" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Endpoint</text>
+<text x="296.0" y="216" font-size="8.5" fill="#1e293b" text-anchor="middle">lung cancer</text>
+<line x1="150" y1="90" x2="84" y2="186" stroke="#475569" stroke-width="1.8" stroke-dasharray="5 4"/>
+<line x1="230" y1="90" x2="296" y2="186" stroke="#475569" stroke-width="1.6"/>
+<polygon points="296,186 294.9,179.1 290.0,182.5" fill="#475569"/>
+<line x1="154" y1="210" x2="226" y2="210" stroke="#475569" stroke-width="1.6"/>
+<polygon points="226,210 219.7,207.0 219.7,213.0" fill="#475569"/>
+<text x="62" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">association</text>
+<text x="62" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">(not necessarily</text>
+<text x="62" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">causal)</text>
+<text x="318" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">causal</text>
+<text x="318" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">association</text>
+<text x="190" y="228" font-size="8.5" fill="#1e293b" text-anchor="middle">investigated</text>
+<text x="190" y="240" font-size="8.5" fill="#1e293b" text-anchor="middle">causal association</text>
+<rect x="456" y="60" width="70" height="26" fill="#ffffff" stroke="#0369a1" stroke-width="1.4"/><text x="491.0" y="77.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Failure</text>
+<rect x="540" y="60" width="70" height="26" fill="#ffffff" stroke="#0369a1" stroke-width="1.4"/><text x="575.0" y="77.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Success</text>
+<rect x="384" y="92" width="66" height="26" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><text x="417.0" y="109.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Exposed</text>
+<rect x="384" y="124" width="66" height="26" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><text x="417.0" y="141.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Control</text>
+<rect x="456" y="92" width="70" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.4"/><text x="491.0" y="109.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">a</text>
+<rect x="540" y="92" width="70" height="26" fill="#ffffff" stroke="#0369a1" stroke-width="1.4"/><text x="575.0" y="109.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">b</text>
+<rect x="456" y="124" width="70" height="26" fill="#ffffff" stroke="#0369a1" stroke-width="1.4"/><text x="491.0" y="141.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">c</text>
+<rect x="540" y="124" width="70" height="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.4"/><text x="575.0" y="141.0" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">d</text>
+<rect x="384" y="166" width="242" height="82" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="505.0" y="182" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Odds ratio = ad / bc</text>
+<text x="505.0" y="196" font-size="8.5" fill="#1e293b" text-anchor="middle">1 = no association</text>
+<text x="505.0" y="208" font-size="8.5" fill="#1e293b" text-anchor="middle">above 1 = harmful; below 1 = protective</text>
+<text x="505.0" y="220" font-size="8.5" fill="#1e293b" text-anchor="middle">95% interval includes 1 = not significant</text>
+<text x="505.0" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">penciclovir 0.62 (0.52 to 0.73)</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Randomization is the only tool that reliably eliminates confounding (CCP p70)</text>
+</svg>""",
+    "class_ch02_randomization_placebo_conflict": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Elements of Proper Randomization (CCP p70)</text>
+<rect x="170" y="38" width="300" height="44" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Enroll first</text>
+<text x="320.0" y="68" font-size="8.5" fill="#1e293b" text-anchor="middle">baseline disease characteristics recorded</text>
+<line x1="320" y1="82" x2="320" y2="94" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,94 323.0,87.7 317.0,87.7" fill="#475569"/>
+<rect x="170" y="94" width="300" height="44" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="110" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">2. Independent, auditable random assignment</text>
+<text x="320.0" y="124" font-size="8.5" fill="#1e293b" text-anchor="middle">3. concealed so the code cannot be cracked</text>
+<line x1="250" y1="138" x2="170" y2="156" stroke="#475569" stroke-width="1.6"/>
+<polygon points="170,156 176.8,157.5 175.5,151.7" fill="#475569"/>
+<line x1="390" y1="138" x2="470" y2="156" stroke="#475569" stroke-width="1.6"/>
+<polygon points="470,156 464.5,151.7 463.2,157.5" fill="#475569"/>
+<rect x="60" y="156" width="220" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="170.0" y="172" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Treatment arm</text>
+<text x="170.0" y="186" font-size="8.5" fill="#1e293b" text-anchor="middle">compliant and noncompliant</text>
+<rect x="360" y="156" width="220" height="40" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="470.0" y="172" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Placebo or standard arm</text>
+<text x="470.0" y="186" font-size="8.5" fill="#1e293b" text-anchor="middle">compliant and noncompliant</text>
+<line x1="170" y1="196" x2="250" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="250,216 244.6,211.6 243.1,217.4" fill="#475569"/>
+<line x1="470" y1="196" x2="390" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="390,216 396.9,217.4 395.4,211.6" fill="#475569"/>
+<rect x="130" y="216" width="380" height="58" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="232" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">4. Outcome analysed by treatment assigned</text>
+<text x="320.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">regardless of follow-up time or compliance</text>
+<text x="320.0" y="258" font-size="8.5" fill="#1e293b" text-anchor="middle">5. imputation tests the effect of missing information</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">An unauditable process such as a coin toss is unacceptable</text>
 </svg>"""
 }
 
@@ -5123,6 +5260,156 @@ FLASHCARDS = {
         {
             "q": "How large is MEDLINE?",
             "a": "More than 4800 journals and 12 million citations since 1966 [CCP p56]."
+        }
+    ],
+    "class_ch02_twelve_tools_study_designs": [
+        {
+            "q": "How many tools for assessing evidence are described?",
+            "a": "Twelve [CCP p62]."
+        },
+        {
+            "q": "What fraction of treatments investigated for chronic diseases is effective?",
+            "a": "Less than 0.1% by estimate [CCP p62]."
+        },
+        {
+            "q": "What did trials show for beta-carotene?",
+            "a": "Increased risk of lung cancer, cardiovascular disease and overall mortality [CCP p62]."
+        },
+        {
+            "q": "What level of evidence is biologic plausibility?",
+            "a": "Level 5, the lowest [CCP p63]."
+        },
+        {
+            "q": "What is causal chain thinking?",
+            "a": "A causes B, B causes C, therefore A causes C [CCP p63]."
+        },
+        {
+            "q": "Give two plausible drugs that harmed patients.",
+            "a": "Encainide and clofibrate [CCP p63]."
+        },
+        {
+            "q": "Define exposure.",
+            "a": "A suspected etiologic factor or an intervention such as a treatment or diagnostic test [CCP p63]."
+        },
+        {
+            "q": "Define endpoint.",
+            "a": "The outcome of disease, quality-of-life measures or any condition of interest [CCP p63]."
+        },
+        {
+            "q": "What is an RCT?",
+            "a": "Individuals are randomly assigned to different exposures and monitored longitudinally for the endpoint; level 1 [CCP p63-p64]."
+        },
+        {
+            "q": "What is a cohort study?",
+            "a": "Exposed and nonexposed individuals are monitored longitudinally for the endpoint; level 2 [CCP p64]."
+        },
+        {
+            "q": "What is a case-control study?",
+            "a": "Cases with the endpoint are compared with controls for prevalence of the exposure; level 3 [CCP p64]."
+        },
+        {
+            "q": "Which is the optimal nonexperimental design?",
+            "a": "The cohort study [CCP p64]."
+        }
+    ],
+    "class_ch02_endpoints_odds_ratio_confounding": [
+        {
+            "q": "What is a true endpoint?",
+            "a": "A tangible outcome that directly measures how a patient feels, functions or survives [CCP p66]."
+        },
+        {
+            "q": "What is a surrogate endpoint?",
+            "a": "An intangible outcome used as a substitute for a true endpoint [CCP p66]."
+        },
+        {
+            "q": "Give a true and a surrogate endpoint in periodontics.",
+            "a": "Tooth loss; probing pocket depth [CCP p66]."
+        },
+        {
+            "q": "List the four characteristics of a clinically relevant pretrial hypothesis.",
+            "a": "Relevant endpoint, relevant exposure comparisons, representative sample, small type I and II error rates [CCP p66]."
+        },
+        {
+            "q": "Define type I error.",
+            "a": "Concluding there is an effect when in truth there is none; usually 1% or 5% [CCP p66]."
+        },
+        {
+            "q": "Define type II error.",
+            "a": "Concluding there is no effect when in truth there is one; usually 10% or 20% [CCP p66]."
+        },
+        {
+            "q": "What is power?",
+            "a": "1 minus the type II error rate [CCP p66]."
+        },
+        {
+            "q": "Formula for the odds ratio?",
+            "a": "ad/bc from a two-by-two table [CCP p68]."
+        },
+        {
+            "q": "What does an odds ratio of 1 mean?",
+            "a": "No association [CCP p68]."
+        },
+        {
+            "q": "Interpret an odds ratio of 0.62 for penciclovir.",
+            "a": "Protective; odds of failed healing by day 6 fall by 38% [CCP p68]."
+        },
+        {
+            "q": "When is an odds ratio statistically insignificant?",
+            "a": "When the 95% confidence interval includes 1 [CCP p68]."
+        },
+        {
+            "q": "Odds ratio of chronic periodontitis for fatal infarction in the example?",
+            "a": "1.21, 95% interval 0.25 to 5.72, not significant [CCP p68]."
+        }
+    ],
+    "class_ch02_randomization_placebo_conflict": [
+        {
+            "q": "Why is randomization counterintuitive?",
+            "a": "It creates heterogeneity, removes the physician's control of assignment, and analyses patients who refused treatment as if they received it [CCP p70]."
+        },
+        {
+            "q": "In which field was randomization introduced?",
+            "a": "Agriculture [CCP p70]."
+        },
+        {
+            "q": "What proportion of trials in elite journals do not ensure chance assignment?",
+            "a": "About one third [CCP p70]."
+        },
+        {
+            "q": "Why not use a coin toss?",
+            "a": "It is pseudorandom and not auditable [CCP p70]."
+        },
+        {
+            "q": "What happens if clinicians can break the code?",
+            "a": "Reported effects average 30% larger [CCP p70]."
+        },
+        {
+            "q": "Should noncompliant patients be deleted?",
+            "a": "No, it may cause bias; outcome is analysed by treatment assigned [CCP p70]."
+        },
+        {
+            "q": "What is imputation used for?",
+            "a": "Sensitivity analyses of the effect of missing information [CCP p70]."
+        },
+        {
+            "q": "What did the Women's Health Initiative show?",
+            "a": "Hormone replacement increased breast cancer, dementia, myocardial infarction and stroke [CCP p70]."
+        },
+        {
+            "q": "Give an event too rare for an RCT.",
+            "a": "Bacterial endocarditis after a dental procedure [CCP p70]."
+        },
+        {
+            "q": "List the ethical requirements for a trial.",
+            "a": "More good than harm, benefit to the study population, informed consent, genuine uncertainty about efficacy [CCP p70]."
+        },
+        {
+            "q": "Define placebo effect.",
+            "a": "Beneficial effects from participating in a study, patient-physician interaction, anticipation of improvement or desire to please the physician [CCP p71]."
+        },
+        {
+            "q": "How strong can the placebo effect be?",
+            "a": "Good to excellent responses in 45% to 90% of patients given ineffective treatments [CCP p71]."
         }
     ]
 }

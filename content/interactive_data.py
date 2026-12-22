@@ -496,6 +496,35 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Follows progression of a group with the disease (CCP p57)."
             }
         ]
+    },
+    "class_ch02_twelve_tools_study_designs": {
+        "title": "Controlled Study Designs",
+        "types": [
+            {
+                "name": "Randomized controlled trial",
+                "badge": "Level 1",
+                "hemodynamics": "Random assignment to exposure",
+                "summary": "Monitored longitudinally for the endpoint; the gold standard design (CCP p63-p64)."
+            },
+            {
+                "name": "Cohort study",
+                "badge": "Level 2",
+                "hemodynamics": "Exposed versus nonexposed",
+                "summary": "Optimal design when no randomization is used (CCP p64)."
+            },
+            {
+                "name": "Case-control study",
+                "badge": "Level 3",
+                "hemodynamics": "Cases versus controls",
+                "summary": "Compares prevalence of exposure; most challenging for reliable evidence (CCP p64)."
+            },
+            {
+                "name": "Biologic plausibility",
+                "badge": "Level 5",
+                "hemodynamics": "Deductive inference",
+                "summary": "Lowest level of evidence (CCP p63)."
+            }
+        ]
     }
 }
 
@@ -1571,6 +1600,69 @@ COMPARISON_PAIRS = [
                 "Descriptive"
             ]
         ]
+    },
+    {
+        "id": "comp_cohort_case_control",
+        "title": "Cohort vs Case-Control Study",
+        "table": [
+            [
+                "**Starts from**",
+                "Exposure",
+                "Endpoint"
+            ],
+            [
+                "**Compares**",
+                "Endpoint frequency",
+                "Prevalence of exposure"
+            ],
+            [
+                "**Level**",
+                "2",
+                "3"
+            ]
+        ]
+    },
+    {
+        "id": "comp_true_surrogate",
+        "title": "True vs Surrogate Endpoint",
+        "table": [
+            [
+                "**Nature**",
+                "Tangible",
+                "Intangible substitute"
+            ],
+            [
+                "**Example**",
+                "Tooth loss",
+                "Probing depth"
+            ],
+            [
+                "**Value**",
+                "Shows real benefit",
+                "Benefit may not follow"
+            ]
+        ]
+    },
+    {
+        "id": "comp_type1_type2",
+        "title": "Type I vs Type II Error",
+        "table": [
+            [
+                "**Conclusion**",
+                "Effect claimed, none exists",
+                "Effect missed"
+            ],
+            [
+                "**Result**",
+                "False-positive",
+                "False-negative"
+            ],
+            [
+                "**Usual rate**",
+                "1% or 5%",
+                "10% or 20%"
+            ]
+        ]
     }
 ]
 
@@ -1889,6 +1981,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Triangle with in vitro research at the base and systematic reviews at the top.",
         "diagnosis": "Levels of clinical evidence.",
         "viva_pearl": "Ranked by ability to control bias and demonstrate cause and effect (CCP p56)."
+    },
+    {
+        "id": "spot_two_by_two",
+        "title": "Two-by-Two Table",
+        "clue": "Cells a, b, c and d with rows for exposure and columns for failure and success.",
+        "diagnosis": "Table for calculating the odds ratio (ad/bc).",
+        "viva_pearl": "An odds ratio of 1 means no association (CCP p68)."
+    },
+    {
+        "id": "spot_confounding_triangle",
+        "title": "Triangle with a Third Variable above Exposure and Endpoint",
+        "clue": "The third variable is associated with the exposure and causally linked to the endpoint.",
+        "diagnosis": "Confounding.",
+        "viva_pearl": "Smoking is the classic example (CCP p69)."
     }
 ]
 

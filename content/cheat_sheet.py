@@ -530,6 +530,26 @@ CHAPTERS = [
 |---|---|---|---|
 | Whole chapter | Chapter 1 | No matching chapter | CCP only |
 | Articles found in the case search | **39** in text `[p56, p58]`; **42** in Figure 1-3 `[p57]` | -- | Conflict inside CCP |"""
+            },
+            {
+                "title": "20. Evidence-Based Practice, Ch 2 Assessing Evidence: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Tools for assessing evidence | **12** | `[CCP p62]` |
+| Effective among investigated chronic disease treatments | Less than **0.1%** | `[CCP p62]` |
+| Evidence levels | RCT **1**, cohort **2**, case-control **3**, plausibility **5** | `[CCP p63-p64]` |
+| Endpoints in a typical periodontal trial | **6**, none primary | `[CCP p65]` |
+| Type I, type II error rates | **1% or 5%**; **10% or 20%** | `[CCP p66]` |
+| Odds ratio examples | Penciclovir **0.62** (0.52 to 0.73); periodontitis and fatal infarction **1.21** (0.25 to 5.72) | `[CCP p68]` |
+| Persuasive odds ratio in epidemiology | **3 or 4** and above | `[CCP p68-p69]` |
+| Breakable randomization code | Effects **30%** larger | `[CCP p70]` |
+| Placebo response to ineffective treatments | **45% to 90%** | `[CCP p71]` |
+| Industry-funded trials | **32% to 62%**, 1980 to 2000; **3.6 times** pro-industry | `[CCP p72]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Whole chapter | Chapter 2 | No matching chapter | CCP only |
+| Case reports and opinion as a level | Level 4 and level 5 in Ch 1 `[p56]` | -- | In Ch 2 level 5 is given to deductive inference `[p63]`; both kept |"""
             }
         ],
         "comparisons": [],
