@@ -31898,7 +31898,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Objectives**
 
-| CCP: three objectives `[CCP p1046]` | ECP: five objectives `[ECP p433]` |
+| CCP: three objectives (CCP p1046) | ECP: five objectives (ECP p433) |
 |---|---|
 | Problems of attached gingiva | Widening the zone of attached gingiva |
 | | Coverage of denuded roots |
@@ -31931,7 +31931,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Vestibular depth** is measured from the **gingival margin to the bottom of the vestibule** `[CCP p1046]`.
 
-| Situation | Decision `[CCP p1046]` |
+| Situation | Decision (CCP p1046) |
 |---|---|
 | Minimal attached gingiva, **adequate** vestibule | May not need surgery if brushing is atraumatic with a soft brush |
 | Minimal attached gingiva, **no** vestibule | Usually benefits from mucogingival correction |
@@ -32124,7 +32124,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - **Indicated** with an inadequate zone of attached gingiva, abnormal muscle attachment, shallow vestibule, recession, and deep pockets, to prevent rapid initial downgrowth of epithelium `[ECP p434]`.
 - Also covers **nonpathologic dehiscences and fenestrations** found during flap surgery `[CCP p1052]`.
 
-| Advantages `[ECP p434]` | Disadvantages `[ECP p434]` |
+| Advantages (ECP p434) | Disadvantages (ECP p434) |
 |---|---|
 | Highly predictable for **widening** keratinized gingiva | **Two** operative sites |
 | Simple | Compromised blood supply |
@@ -32419,7 +32419,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Why cover roots** `[ECP p441-p442]`: reduces sensitivity, improves esthetics, manages defects after root caries removal or cervical abrasion, and manages mucogingival defects that do not respond to changes in brushing or plaque removal.
 
-| Donor site `[ECP p442]` | Procedures |
+| Donor site (ECP p442) | Procedures |
 |---|---|
 | **Adequate** width of attached gingiva | Laterally displaced, double-papilla, coronally positioned (including semilunar) flaps |
 | **Inadequate** width | Free soft-tissue autograft, subepithelial connective tissue graft |
@@ -32432,14 +32432,14 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Grupe and Warren, 1956** `[CCP p1056]`, `[ECP p442]`
 
-| Indications `[ECP p445]` | Contraindications `[ECP p445]` |
+| Indications (ECP p445) | Contraindications (ECP p445) |
 |---|---|
 | Isolated denuded root | Deep interproximal pockets |
 | Sufficient width of interdental papilla on adjacent teeth | Excessive root prominence |
 | Sufficient vestibular depth | Deep or extensive root abrasion or erosion |
 | | Significant loss of interproximal bone height |
 
-| Advantages `[ECP p445]` | Disadvantages `[ECP p445]` |
+| Advantages (ECP p445) | Disadvantages (ECP p445) |
 |---|---|
 | One surgical site | Limited by adjacent keratinized attached gingiva |
 | Good vascularity of the pedicle | Possible recession, dehiscence or fenestration at the donor site |
@@ -32658,7 +32658,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - Larger and multiple defects with good vestibular depth and gingival thickness for a split flap `[CCP p1059]`.
 - Esthetics is of prime concern; multiple denuded roots; insufficient attached gingiva in adjacent areas `[ECP p450]`.
 
-| Advantages `[ECP p450]` | Disadvantages `[ECP p450]` |
+| Advantages (ECP p450) | Disadvantages (ECP p450) |
 |---|---|
 | High cosmetic enhancement | High technical skill |
 | No added cost for donor tissue | Complicated suturing |
@@ -32969,7 +32969,7 @@ Used when inadequate depth causes tension or pull on the gingiva, which can lead
 
 - **"Black triangles":** the most common cause is loss of papilla height after plaque-associated loss of periodontal support `[ECP p433]`.
 
-| Technique `[ECP p456]` | Method |
+| Technique (ECP p456) | Method |
 |---|---|
 | **Beagle, 1992** | Pedicle graft: a split-thickness flap from the **palatal** side of the interdental area is raised labially, **folded** and sutured as a new facial papilla |
 | **Han and Takei, 1996** | **Semilunar coronally repositioned flap** with a free connective tissue graft |
