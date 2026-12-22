@@ -1963,6 +1963,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Prevents reintrusion or re-extrusion (CCP p905, p907)."
             }
         ]
+    },
+    "nonsurg_ch58_pulp_periodontium_pathways": {
+        "title": "Pulp and Periodontium: Links",
+        "types": [
+            {
+                "name": "Developmental",
+                "badge": "Apical foramen, canals",
+                "hemodynamics": "Grooves, projections",
+                "summary": "Also congenital absence of cementum (ECP p476)."
+            },
+            {
+                "name": "Pathologic",
+                "badge": "Vertical fracture",
+                "hemodynamics": "Resorption",
+                "summary": "Also lost cementum and destroyed Sharpey's fibers (ECP p476)."
+            },
+            {
+                "name": "Iatrogenic",
+                "badge": "Perforation",
+                "hemodynamics": "Root planing",
+                "summary": "Also root fracture from endodontic treatment (ECP p476-p477)."
+            },
+            {
+                "name": "Pulp to periodontium",
+                "badge": "After necrosis",
+                "hemodynamics": "Retrograde periodontitis",
+                "summary": "Bone loss at apex, furcation or root side (CCP p912; ECP p480)."
+            },
+            {
+                "name": "Periodontium to pulp",
+                "badge": "Rare",
+                "hemodynamics": "Retrograde pulpitis",
+                "summary": "Only when plaque reaches the apical foramina (CCP p913)."
+            },
+            {
+                "name": "Accessory canals",
+                "badge": "2% to 27%",
+                "hemodynamics": "Mostly apical",
+                "summary": "True incidence unknown (CCP p913)."
+            }
+        ]
+    },
+    "nonsurg_ch58_endo_perio_lesions": {
+        "title": "Endo-Perio Lesions: Treat and Predict",
+        "types": [
+            {
+                "name": "Primary endodontic",
+                "badge": "Root canal only",
+                "hemodynamics": "Excellent",
+                "summary": "Heals in 3-6 months (ECP p479)."
+            },
+            {
+                "name": "Endodontic, then periodontal",
+                "badge": "Root canal, then planing",
+                "hemodynamics": "Limited by periodontium",
+                "summary": "Plaque and calculus in the tract (ECP p479)."
+            },
+            {
+                "name": "Primary periodontal",
+                "badge": "Periodontal therapy",
+                "hemodynamics": "Depends on therapy",
+                "summary": "Pulp is vital (ECP p479)."
+            },
+            {
+                "name": "Periodontal, then endodontic",
+                "badge": "Both",
+                "hemodynamics": "Depends on therapy",
+                "summary": "Pulp tests may be mixed (ECP p479)."
+            },
+            {
+                "name": "True combined",
+                "badge": "Both, resection",
+                "hemodynamics": "Questionable",
+                "summary": "Includes vertical root fracture (ECP p479)."
+            },
+            {
+                "name": "Sequence",
+                "badge": "Endodontics first",
+                "hemodynamics": "Then residual pocket",
+                "summary": "Agreed in both books (CCP p917; ECP p481)."
+            }
+        ]
     }
 }
 
@@ -4343,6 +4425,115 @@ COMPARISON_PAIRS = [
                 "Abraded, overerupted incisor"
             ]
         ]
+    },
+    {
+        "id": "comp_reversible_vs_irreversible_pulpitis",
+        "title": "Reversible vs Irreversible Pulpitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Reversible**",
+                "**Irreversible**"
+            ],
+            [
+                "**Pain**",
+                "Brief, on stimulation",
+                "Prolonged or spontaneous"
+            ],
+            [
+                "**Heat**",
+                "Short response",
+                "Immediate, prolonged pain"
+            ],
+            [
+                "**Outcome**",
+                "Recovers",
+                "Necrosis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_retrograde_periodontitis_vs_retrograde_pulpitis",
+        "title": "Retrograde Periodontitis vs Retrograde Pulpitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Retrograde periodontitis**",
+                "**Retrograde pulpitis**"
+            ],
+            [
+                "**Origin**",
+                "Pulp",
+                "Periodontium"
+            ],
+            [
+                "**Direction**",
+                "Pulp to periodontal tissues",
+                "Pocket to pulp"
+            ],
+            [
+                "**Frequency**",
+                "Well documented effect of pulpal disease",
+                "Quite rare, if it exists"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periodontal_vs_periapical_abscess",
+        "title": "Periodontal vs Periapical Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Periodontal**",
+                "**Periapical**"
+            ],
+            [
+                "**Pulp**",
+                "Vital; normal response",
+                "No response"
+            ],
+            [
+                "**Pain**",
+                "Dull or absent; usually not severe",
+                "Dull, continuous; may be extreme"
+            ],
+            [
+                "**Percussion**",
+                "Usually normal",
+                "Sensitive"
+            ],
+            [
+                "**Pockets**",
+                "Throughout the mouth",
+                "Single"
+            ]
+        ]
+    },
+    {
+        "id": "comp_primary_endodontic_vs_primary_periodontal_lesion",
+        "title": "Primary Endodontic vs Primary Periodontal Lesion",
+        "table": [
+            [
+                "**Feature**",
+                "**Primary endodontic**",
+                "**Primary periodontal**"
+            ],
+            [
+                "**Vitality**",
+                "Negative",
+                "Vital"
+            ],
+            [
+                "**Treatment**",
+                "Root canal therapy only",
+                "Periodontal therapy"
+            ],
+            [
+                "**Prognosis**",
+                "Excellent, 3-6 months",
+                "Depends on periodontal therapy"
+            ]
+        ]
     }
 ]
 
@@ -4927,6 +5118,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Mandibular molar with a former class III furcation.",
         "diagnosis": "Orthodontic separation of hemisected roots.",
         "viva_pearl": "About 7 or 8 mm can be opened (CCP p902)."
+    },
+    {
+        "id": "spot_gutta_percha_tracing",
+        "title": "Radiograph With a Gutta-Percha Point in a Sinus Tract",
+        "clue": "The point passes through the furcation to the apex of the mesial root.",
+        "diagnosis": "Endodontic origin of a furcation defect.",
+        "viva_pearl": "Test vitality; root canal treatment resolves the tract (CCP p914, p916)."
+    },
+    {
+        "id": "spot_halo_radiolucency",
+        "title": "Thin Halo-Like Radiolucency Around a Post-Restored Root",
+        "clue": "Pain on chewing and an isolated deep defect.",
+        "diagnosis": "Vertical root fracture.",
+        "viva_pearl": "Generally hopeless for that root (CCP p918-p919)."
+    },
+    {
+        "id": "spot_combined_lesion_molar",
+        "title": "Angular Defect Reaching the Apex of a Nonvital Molar",
+        "clue": "Wide-based pocket meets an apical radiolucency.",
+        "diagnosis": "True combined endo-perio lesion.",
+        "viva_pearl": "Endodontics first, then treat the residual pocket (CCP p917)."
     }
 ]
 

@@ -2090,18 +2090,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 61,
-    "readingTime": "61 min read",
+    "id": "pulpoperiodontal-problems-pulpal-disease-pathways-of-communication-effects-of-pulp-and-periodontium-on-each-other",
+    "title": "Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 111,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/pulpoperiodontal-problems-pulpal-disease-pathways-of-communication-effects-of-pulp-and-periodontium-on-each-other",
+    "order": 111,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "pulpoperiodontal-problems-pulpal-disease-pathways-of-communication-effects-of-pulp-and-periodontium-on-each-other"
+    ]
+  },
+  {
+    "id": "endo-perio-lesions-classification-differential-diagnosis-treatment-sequence-prognosis",
+    "title": "Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 112,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/endo-perio-lesions-classification-differential-diagnosis-treatment-sequence-prognosis",
+    "order": 112,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "endo-perio-lesions-classification-differential-diagnosis-treatment-sequence-prognosis"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 62,
+    "readingTime": "62 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 113,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 111,
+    "order": 113,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

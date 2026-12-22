@@ -856,6 +856,24 @@ CHAPTERS = [
 | Osseous surgery | Craters and three-wall defects may be treated before `[p897-p898]` | Osseous reduction may be postponed to the end `[p507]` | Different emphasis |
 | Effects on roots, bands, bacteria | Not described | Root resorption, gingivitis, bacterial shift `[p507-p508]` | ECP only |
 | Bacterial counts near bands | Not described | Anaerobes listed as increased, then "facultative microorganisms/anaerobes" as decreased `[p508]` | Ambiguous as printed |"""
+            },
+            {
+                "title": "34. Nonsurgical Therapy, Ch 58 Endo-Perio: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Strains per infected canal | Mean of **five** | `[CCP p911]` |
+| Accessory and lateral canals | **2% to 27%** | `[CCP p913]` |
+| Healing, primary endodontic lesion | **3-6 months** | `[ECP p479]` |
+| Classifications | Oliet and Pollock **1968**; Simon **1972**; Weine **1972** | `[ECP p478]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Lateral canals | Mostly apical, few in the middle `[p913]` | More in the middle third `[p477]` | Conflict |
+| Effect of periodontitis on pulp | Rarely significant `[p913]` | Atrophic pulps `[p477]` | Both kept |
+| Infection through accessory canals | Significance unclear `[p913]` | Reported by many authors `[p477]` | Both kept |
+| True combined lesion | Endodontic lesion extends into a pocket `[p915]` | Independent lesions unite, usually periodontal origin `[p479]` | Conflict |
+| "Retrograde periodontitis ... exceedingly rare" | Printed in the pulp section `[p913]`; p915 says pulpitis | Defined as pulp to periodontium `[p480]` | Probable CCP slip |
+| Developmental pathway MCQ 2 | Not described | Key (d); text supports (c) tooth fracture `[p481, p476]` | Probable key slip |"""
             }
         ],
         "comparisons": [],

@@ -4672,6 +4672,118 @@ _SCHEMATICS = {
 <text x="548.0" y="226.5" font-size="8.5" fill="#1e293b" text-anchor="middle">about 6 months</text>
 <text x="548.0" y="238.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Check 1:1 root to crown</text>
 <text x="320" y="330" font-size="9" fill="#64748b" text-anchor="middle">Slow eruption brings bone along; rapid eruption leaves it behind temporarily</text>
+</svg>""",
+    "nonsurg_ch58_pulp_periodontium_pathways": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathways Between Pulp and Periodontium (CCP p912; ECP p476-p477)</text>
+<path d="M170,170 L240,170 L240,310 L170,310 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M400,170 L470,170 L470,310 L400,310 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M296,216 L344,216 L344,310 L296,310 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M250,140 L390,140 L384,220 L372,300 Q360,308 350,298 L338,216 Q320,190 302,216 L290,298 Q280,308 268,300 L256,220 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M250,140 Q236,92 262,58 Q292,72 320,60 Q350,72 378,58 Q404,92 390,140 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M284,104 L356,104 L362,150 L364,292 L358,292 L346,176 Q320,158 294,176 L282,292 L276,292 L278,150 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.4"/>
+<path d="M320,166 L320,204" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<path d="M362,240 L384,240" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<path d="M277,200 L254,200" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M368,150 L390,162" fill="none" stroke="#0369a1" stroke-width="2"/>
+<path d="M367,158 L389,170" fill="none" stroke="#0369a1" stroke-width="2"/>
+<path d="M262,150 L270,190 L262,232 L272,280" fill="none" stroke="#111827" stroke-width="1.6"/>
+<text x="20" y="60" font-size="10.5" fill="#7c3aed" text-anchor="start" font-weight="bold">Iatrogenic</text>
+<text x="20" y="196" font-size="9.5" fill="#7c3aed" text-anchor="start">Lateral perforation</text>
+<line x1="120" y1="194" x2="250" y2="200" stroke="#7c3aed" stroke-width="1.2"/>
+<polygon points="250.0,200.0 243.7,196.9 243.5,202.6" fill="#7c3aed"/>
+<text x="20" y="150" font-size="9.5" fill="#111827" text-anchor="start">Vertical fracture</text>
+<line x1="108" y1="148" x2="258" y2="160" stroke="#111827" stroke-width="1.2"/>
+<polygon points="258.0,160.0 251.9,156.6 251.4,162.3" fill="#111827"/>
+<text x="20" y="132" font-size="10.5" fill="#111827" text-anchor="start" font-weight="bold">Pathologic</text>
+<text x="20" y="75" font-size="9" fill="#1e293b" text-anchor="start">Perforation, root fracture,</text>
+<text x="20" y="87" font-size="9" fill="#1e293b" text-anchor="start">tubules exposed by planing</text>
+<text x="490" y="60" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="bold">Developmental</text>
+<text x="490" y="150" font-size="9.5" fill="#0369a1" text-anchor="start">Exposed dentinal tubules</text>
+<line x1="486" y1="148" x2="394" y2="164" stroke="#0369a1" stroke-width="1.2"/>
+<polygon points="394.0,164.0 400.8,165.7 399.8,160.1" fill="#0369a1"/>
+<text x="490" y="236" font-size="9.5" fill="#b91c1c" text-anchor="start">Lateral canal</text>
+<line x1="486" y1="234" x2="390" y2="240" stroke="#b91c1c" stroke-width="1.2"/>
+<polygon points="390.0,240.0 396.6,242.5 396.2,236.8" fill="#b91c1c"/>
+<text x="490" y="296" font-size="9.5" fill="#b91c1c" text-anchor="start">Apical foramen</text>
+<line x1="486" y1="294" x2="370" y2="300" stroke="#b91c1c" stroke-width="1.2"/>
+<polygon points="370.0,300.0 376.5,302.5 376.2,296.8" fill="#b91c1c"/>
+<text x="490" y="76" font-size="9" fill="#1e293b" text-anchor="start">Foramen, canals, grooves,</text>
+<text x="490" y="88" font-size="9" fill="#1e293b" text-anchor="start">enamel projections</text>
+<text x="320" y="326" font-size="9.5" fill="#b91c1c" text-anchor="middle">Accessory canal opens into the furcation</text>
+<line x1="320" y1="316" x2="320" y2="210" stroke="#b91c1c" stroke-width="1.2"/>
+<polygon points="320.0,210.0 317.1,216.4 322.9,216.4" fill="#b91c1c"/>
+<text x="320" y="340" font-size="9" fill="#64748b" text-anchor="middle">Tubules open through absent cementum (developmental) or after root planing (iatrogenic)</text>
+</svg>""",
+    "nonsurg_ch58_endo_perio_lesions": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Five Endo-Perio Lesions of Simon (CCP p912; ECP p478-p479)</text>
+<path d="M18,120 L50,120 L50,260 L18,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M90,120 L122,120 L122,260 L90,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<rect x="50" y="212" width="40" height="48" fill="#e7e5e4" stroke="#e7e5e4" stroke-width="1.2" rx="0"/>
+<circle cx="70" cy="222" r="17" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<path d="M50,104 L90,104 L79,216 Q70,224 61,216 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M50,104 Q42,74 56,54 Q70,48 84,54 Q98,74 90,104 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M63,80 L77,80 L73,212 L67,212 Z" fill="#6b7280" stroke="#7f1d1d" stroke-width="1.4"/>
+<line x1="92" y1="216" x2="92" y2="122" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="92.0,122.0 89.1,128.4 94.9,128.4" fill="#b91c1c"/>
+<text x="70" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">1. Primary</text>
+<text x="70" y="292" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">endodontic</text>
+<text x="70" y="308" font-size="9" fill="#1e293b" text-anchor="middle">Root canal only</text>
+<path d="M143,120 L175,120 L175,260 L143,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M215,120 L247,120 L247,260 L215,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<rect x="175" y="212" width="40" height="48" fill="#e7e5e4" stroke="#e7e5e4" stroke-width="1.2" rx="0"/>
+<circle cx="195" cy="222" r="17" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<path d="M211,112 L231,112 L209,200 L203,200 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.4"/>
+<path d="M175,104 L215,104 L204,216 Q195,224 186,216 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M175,104 Q167,74 181,54 Q195,48 209,54 Q223,74 215,104 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M188,80 L202,80 L198,212 L192,212 Z" fill="#6b7280" stroke="#7f1d1d" stroke-width="1.4"/>
+<line x1="222" y1="212" x2="222" y2="126" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="222.0,126.0 219.1,132.4 224.9,132.4" fill="#b91c1c"/>
+<text x="195" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2. Endodontic, then</text>
+<text x="195" y="292" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">periodontal</text>
+<text x="195" y="308" font-size="9" fill="#1e293b" text-anchor="middle">Root canal, then planing</text>
+<path d="M268,120 L300,120 L300,260 L268,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M340,120 L372,120 L372,260 L340,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<rect x="300" y="212" width="40" height="48" fill="#e7e5e4" stroke="#e7e5e4" stroke-width="1.2" rx="0"/>
+<path d="M336,112 L356,112 L334,214 L328,214 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.4"/>
+<path d="M300,104 L340,104 L329,216 Q320,224 311,216 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M300,104 Q292,74 306,54 Q320,48 334,54 Q348,74 340,104 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M313,80 L327,80 L323,212 L317,212 Z" fill="#f87171" stroke="#7f1d1d" stroke-width="1.4"/>
+<line x1="347" y1="118" x2="336" y2="200" stroke="#c2410c" stroke-width="2"/>
+<polygon points="336.0,200.0 339.7,194.0 334.0,193.3" fill="#c2410c"/>
+<text x="320" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">3. Primary</text>
+<text x="320" y="292" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">periodontal</text>
+<text x="320" y="308" font-size="9" fill="#1e293b" text-anchor="middle">Periodontal only</text>
+<path d="M393,120 L425,120 L425,260 L393,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M465,120 L497,120 L497,260 L465,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<rect x="425" y="212" width="40" height="48" fill="#e7e5e4" stroke="#e7e5e4" stroke-width="1.2" rx="0"/>
+<circle cx="445" cy="222" r="17" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<path d="M461,112 L481,112 L459,210 L453,210 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.4"/>
+<path d="M425,104 L465,104 L454,216 Q445,224 436,216 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M425,104 Q417,74 431,54 Q445,48 459,54 Q473,74 465,104 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M438,80 L452,80 L448,212 L442,212 Z" fill="#6b7280" stroke="#7f1d1d" stroke-width="1.4"/>
+<line x1="472" y1="118" x2="461" y2="204" stroke="#c2410c" stroke-width="2"/>
+<polygon points="461.0,204.0 464.6,198.0 459.0,197.3" fill="#c2410c"/>
+<text x="445" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">4. Periodontal, then</text>
+<text x="445" y="292" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">endodontic</text>
+<text x="445" y="308" font-size="9" fill="#1e293b" text-anchor="middle">Both</text>
+<path d="M518,120 L550,120 L550,260 L518,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<path d="M590,120 L622,120 L622,260 L590,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<rect x="550" y="212" width="40" height="48" fill="#e7e5e4" stroke="#e7e5e4" stroke-width="1.2" rx="0"/>
+<circle cx="570" cy="222" r="17" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<path d="M586,112 L606,112 L584,170 L578,170 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.4"/>
+<path d="M550,104 L590,104 L579,216 Q570,224 561,216 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M550,104 Q542,74 556,54 Q570,48 584,54 Q598,74 590,104 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M563,80 L577,80 L573,212 L567,212 Z" fill="#6b7280" stroke="#7f1d1d" stroke-width="1.4"/>
+<line x1="594" y1="214" x2="592" y2="184" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="592.0,184.0 589.6,190.6 595.3,190.2" fill="#b91c1c"/>
+<line x1="598" y1="118" x2="590" y2="160" stroke="#c2410c" stroke-width="2"/>
+<polygon points="590.0,160.0 594.0,154.3 588.4,153.2" fill="#c2410c"/>
+<text x="570" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">5. True combined</text>
+<text x="570" y="292" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold"></text>
+<text x="570" y="308" font-size="9" fill="#1e293b" text-anchor="middle">Both; questionable</text>
+<text x="320" y="330" font-size="9" fill="#64748b" text-anchor="middle">Gray pulp: necrotic. Red pulp: vital. Red arrow: spread from the pulp. Orange arrow: spread from the pocket</text>
 </svg>"""
 }
 
@@ -9896,6 +10008,122 @@ FLASHCARDS = {
         {
             "q": "Three causes of open gingival embrasures?",
             "a": "Tooth shape, root angulation and periodontal bone loss [CCP p908]."
+        }
+    ],
+    "nonsurg_ch58_pulp_periodontium_pathways": [
+        {
+            "q": "Most common cause of pulpal disease?",
+            "a": "Dental caries [CCP p911; ECP p477]."
+        },
+        {
+            "q": "Three groups of pathways between pulp and periodontium?",
+            "a": "Developmental, pathologic and iatrogenic [ECP p476-p477]."
+        },
+        {
+            "q": "Name developmental pathways.",
+            "a": "Apical foramen, accessory and lateral canals, grooves, enamel projections and absent cementum [ECP p476]."
+        },
+        {
+            "q": "Name iatrogenic pathways.",
+            "a": "Tubules exposed by root planing, lateral perforation and root fracture [ECP p476-p477]."
+        },
+        {
+            "q": "What is retrograde periodontitis?",
+            "a": "Periodontal destruction from pulpal inflammation through the apical foramen or lateral canals [ECP p480]."
+        },
+        {
+            "q": "What is retrograde pulpitis?",
+            "a": "Pulpal involvement by bacteria and products of periodontitis [CCP p913]."
+        },
+        {
+            "q": "When does pulpal disease harm the periodontium?",
+            "a": "After pulpal necrosis [CCP p912]."
+        },
+        {
+            "q": "When does periodontitis cause severe pulpal breakdown?",
+            "a": "When plaque involves the main apical foramina [CCP p913]."
+        },
+        {
+            "q": "What protects the pulp from plaque products?",
+            "a": "An intact layer of cementum [CCP p913]."
+        },
+        {
+            "q": "Incidence of accessory and lateral canals?",
+            "a": "2% to 27% [CCP p913]."
+        },
+        {
+            "q": "Accessory against lateral canals in direction?",
+            "a": "Accessory run parallel to the main canal, lateral run perpendicular [ECP p477]."
+        },
+        {
+            "q": "Which fibers carry sharp pulpal pain?",
+            "a": "A-delta myelinated fibers [CCP p913]."
+        },
+        {
+            "q": "Which fibers carry dull, diffuse pain?",
+            "a": "Unmyelinated C fibers [CCP p913]."
+        },
+        {
+            "q": "Most frequent genus in Table 58-1?",
+            "a": "Eubacterium, 59 strains [CCP p912]."
+        }
+    ],
+    "nonsurg_ch58_endo_perio_lesions": [
+        {
+            "q": "Which is the most used classification of endo-perio lesions?",
+            "a": "Simon et al., 1972, five groups [ECP p478]."
+        },
+        {
+            "q": "How did Oliet and Pollock classify lesions?",
+            "a": "By the treatment required [ECP p478]."
+        },
+        {
+            "q": "What is Weine class III?",
+            "a": "No pulpal problem, but endodontics and root amputation are needed for periodontal healing [ECP p478]."
+        },
+        {
+            "q": "Treatment of a primary endodontic lesion?",
+            "a": "Root canal therapy only [ECP p479; CCP p914]."
+        },
+        {
+            "q": "Why not root plane the sinus tract?",
+            "a": "The ligament fibers are needed for reattachment [ECP p479]."
+        },
+        {
+            "q": "How long does a primary endodontic lesion take to heal?",
+            "a": "3-6 months [ECP p479]."
+        },
+        {
+            "q": "Is the pulp vital in a primary periodontal lesion?",
+            "a": "Yes [ECP p479]."
+        },
+        {
+            "q": "What is a true combined lesion?",
+            "a": "An endodontic lesion extending into an existing pocket in CCP; lesions developing independently and uniting in ECP [CCP p915; ECP p479]."
+        },
+        {
+            "q": "Which is treated first in a combined lesion?",
+            "a": "The endodontic lesion [CCP p917; ECP p481]."
+        },
+        {
+            "q": "What decides the prognosis of a combined lesion?",
+            "a": "The extent and configuration of periodontal attachment loss [CCP p917]."
+        },
+        {
+            "q": "How is a sinus tract traced?",
+            "a": "A gutta-percha point is placed in it and a radiograph is taken [CCP p914]."
+        },
+        {
+            "q": "Limitation of pulp testing?",
+            "a": "It shows neural response, not vascularity [ECP p480]."
+        },
+        {
+            "q": "Which lesion darkens the tooth?",
+            "a": "The periapical lesion [ECP p480]."
+        },
+        {
+            "q": "Why is a periodontal abscess less painful?",
+            "a": "There is little or no elevation of the periosteum [CCP p914]."
         }
     ]
 }
