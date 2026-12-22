@@ -352,6 +352,38 @@ CHAPTERS = [
 | Most common furcation site | Unclear; mandibular first molars in some reports, upper molars in others `[p502]` | Mandibular first molars; least maxillary premolars `[p275]` | CCP less definite |
 | Combined defect figure | Text cites Figure 23-20; figure is 28-20 `[p500, p502]` | Not applicable | Typo in CCP |
 | ECP Table 24.1 | -- | IFN-alpha row blank in the printed table `[p268]` | Noted |"""
+            },
+            {
+                "title": "13. Periodontal Disease, Ch 29 Trauma from Occlusion: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Factors of occlusal force | Magnitude, direction, duration, frequency | `[CCP p507; ECP p135]` |
+| Physiological occlusal force | Rarely exceeds **5 N** | `[ECP p135]` |
+| Fulcrum, single-rooted tooth | Junction of **middle and apical thirds** of the clinical root | `[CCP p509; ECP p138]` |
+| Fulcrum, multirooted tooth | At the **furcation** area | `[ECP p138]` |
+| Vascular changes under pressure | **30 min** stasis; **2-3 h** packed erythrocytes; **1-7 days** wall disintegration | `[CCP p509-p510]` |
+| Experimental wedging | Wedge in place **48 hours**, then moved to the opposite side | `[CCP p513]` |
+| Eastman group | Squirrel monkeys; up to **10 weeks**; no extra attachment loss | `[CCP p513]` |
+| Gothenburg group | Beagle dogs; up to **1 year**; more destruction | `[CCP p513]` |
+| WHO definition | **1978**, damage caused by stress from the teeth of the opposing jaw | `[ECP p136]` |
+| Glickman concept | **1965, 1967** | `[ECP p139]` |
+| Waerhaug supporters | Prichard **1965**, Manson **1976** | `[ECP p140]` |
+| Box changes | **1930**: McCall's festoons, Stillman's clefts, recession, wedge defects, gingival crescent | `[ECP p137]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Definition | Injury when forces exceed adaptive capacity; also traumatism, occlusal trauma `[p507]` | Orban and Glickman 1968; WHO 1978; more synonyms `[p136]` | ECP adds two definitions |
+| Fulcrum | Single-rooted only `[p509]` | Adds multirooted at the furcation `[p138]` | ECP broader |
+| Primary TFO reversibility | No attachment change, no pockets `[p508]` | Usually reversible; same reasoning `[p136]` | Agree |
+| Combined trauma | Not named | Combined occlusal trauma `[p137]` | ECP only |
+| Clinical indicators | Mobility main sign `[p514]` | Eight indicators incl. fremitus, wear facets, hypertonicity `[p137]` | ECP lists more |
+| Zone of co-destruction | Named for Glickman `[p513]` | Full zone of irritation and co-destruction `[p139]` | ECP fuller |
+| Waerhaug | Not discussed in text `[p513]` | Refutes TFO role `[p139-p140]` | ECP only |
+| Experimental groups | Eastman versus Gothenburg `[p513]` | Not described | CCP only |
+| Peri-implant tissue | Not discussed | Overload plus plaque may break down tissue `[p141]` | ECP only |
+| Treatment | Evaluate and treat as part of overall therapy `[p509]` | Six options listed `[p141]` | ECP fuller |
+| MCQ 4 key | Mobility is the most common sign `[p514]` | Printed key reads (c) resorption of ridge `[p143]` | Conflict recorded |
+| CCP Figure 29-9 | Graph day labels illegible in the extraction `[p512]` | -- | Unsure |"""
             }
         ],
         "comparisons": [],

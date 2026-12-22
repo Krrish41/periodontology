@@ -1251,6 +1251,177 @@ _SCHEMATICS = {
 <text x="548" y="238" font-size="8.5" fill="#334155" text-anchor="middle">As III with recession</text>
 <text x="320" y="258" font-size="8.5" fill="#64748b" text-anchor="middle">Buccal view of a mandibular molar: bone fill between the roots falls from grade I to III; probe horizontally and vertically (CCP p503)</text>
 
+</svg>""",
+    "perio_ch29_tfo_definition_types_signs": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Primary and Secondary Trauma from Occlusion (CCP p509 Figure 29-3)</text>
+<rect x="14" y="36" width="197" height="222" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="112.5" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">A  Primary TFO</text>
+<rect x="28" y="126" width="169" height="122" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="92,118 132,118 122,226 102,226" fill="#fde68a" stroke="#b45309"/>
+<rect x="88" y="66" width="48" height="52" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<line x1="38" y1="80" x2="84" y2="94" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="84,89 90,96 80,98" fill="#b91c1c"/>
+<text x="30" y="64" font-size="8.5" fill="#b91c1c">excess force</text>
+<text x="60" y="142" font-size="7.5" fill="#334155" text-anchor="middle">normal bone height</text>
+<text x="112.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Normal periodontium: no attachment loss, no pocket</text>
+<rect x="221" y="36" width="197" height="222" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="319.5" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">B  Secondary TFO</text>
+<rect x="235" y="170" width="169" height="78" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="299,118 339,118 329,226 309,226" fill="#fde68a" stroke="#b45309"/>
+<rect x="295" y="66" width="48" height="52" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<line x1="245" y1="80" x2="291" y2="94" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="291,89 297,96 287,98" fill="#b91c1c"/>
+<text x="237" y="64" font-size="8.5" fill="#b91c1c">same force</text>
+<text x="266" y="186" font-size="7.5" fill="#334155" text-anchor="middle">reduced bone height</text>
+<text x="319.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Healthy gingiva, reduced support, force now traumatic</text>
+<rect x="428" y="36" width="197" height="222" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="526.5" y="52" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">C  Secondary TFO</text>
+<rect x="442" y="170" width="169" height="78" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="506,118 546,118 536,226 516,226" fill="#fde68a" stroke="#b45309"/>
+<polygon points="496,118 506,118 516,168 500,168" fill="#fecaca" stroke="#b91c1c"/>
+<polygon points="546,118 556,118 552,168 536,168" fill="#fecaca" stroke="#b91c1c"/>
+<rect x="502" y="66" width="48" height="52" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<line x1="452" y1="80" x2="498" y2="94" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="498,89 504,96 494,98" fill="#b91c1c"/>
+<text x="444" y="64" font-size="8.5" fill="#b91c1c">excess force</text>
+<text x="473" y="186" font-size="7.5" fill="#334155" text-anchor="middle">reduced bone height</text>
+<text x="526.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Marginal periodontitis with pockets plus force</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Four factors: magnitude, direction, duration, frequency; lateral and torque forces injure most (CCP p507)</text>
+</svg>""",
+    "perio_ch29_tissue_response_stages": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pressure and Tension Zones and the Three Stages (CCP p509-p512; ECP p138)</text>
+<rect x="14" y="36" width="300" height="240" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<rect x="30" y="140" width="268" height="114" fill="#e2e8f0" stroke="#64748b"/>
+<polygon points="140,128 190,128 176,246 154,246" fill="#fde68a" stroke="#b45309"/>
+<rect x="136" y="64" width="58" height="64" fill="#fef3c7" stroke="#b45309" rx="6"/>
+<line x1="56" y1="90" x2="130" y2="100" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="130,95 136,101 126,104" fill="#b91c1c"/>
+<text x="42" y="84" font-size="8.5" fill="#b91c1c">lateral force</text>
+<circle cx="165" cy="208" r="4" fill="#0b3a5b"/>
+<line x1="165" y1="208" x2="186" y2="222" stroke="#0b3a5b" stroke-width="1"/>
+<text x="190" y="224" font-size="8.5" fill="#0b3a5b">fulcrum</text>
+<text x="190" y="236" font-size="8" fill="#0b3a5b">(middle/apical third)</text>
+<rect x="196" y="136" width="108" height="30" fill="#fecaca" stroke="#b91c1c" rx="4"/>
+<text x="250" y="148" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">PRESSURE (crown side)</text>
+<text x="250" y="160" font-size="7.5" fill="#7f1d1d" text-anchor="middle">PDL narrowed, bone resorbed</text>
+<rect x="26" y="136" width="108" height="30" fill="#bbf7d0" stroke="#15803d" rx="4"/>
+<text x="80" y="148" font-size="8.5" fill="#14532d" text-anchor="middle" font-weight="bold">TENSION (crown side)</text>
+<text x="80" y="160" font-size="7.5" fill="#14532d" text-anchor="middle">fibers elongated, bone formed</text>
+<text x="164" y="268" font-size="8.5" fill="#334155" text-anchor="middle">Opposite zones at the apex; furcations most susceptible</text>
+<rect x="326" y="36" width="300" height="72" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="476" y="54" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">I  Injury</text>
+<text x="476" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">Compression, hyalinization, necrosis; stasis at 30 min</text>
+<text x="476" y="84" font-size="8.5" fill="#1e293b" text-anchor="middle">Undermining resorption; mitotic depression</text>
+<text x="476" y="98" font-size="8.5" fill="#64748b" text-anchor="middle">Bone resorption up, formation down</text>
+<line x1="476" y1="108" x2="476" y2="120" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="472,117 480,117 476,123" fill="#64748b"/>
+<rect x="326" y="124" width="300" height="72" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="476" y="142" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">II  Repair</text>
+<text x="476" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">New cells, fibers, bone, cementum</text>
+<text x="476" y="172" font-size="8.5" fill="#1e293b" text-anchor="middle">Buttressing bone: central and peripheral (lipping)</text>
+<text x="476" y="186" font-size="8.5" fill="#64748b" text-anchor="middle">Resorption down, formation up</text>
+<line x1="476" y1="196" x2="476" y2="208" stroke="#64748b" stroke-width="1.4"/>
+<polygon points="472,205 480,205 476,211" fill="#64748b"/>
+<rect x="326" y="212" width="300" height="64" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="476" y="230" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">III  Adaptive remodeling</text>
+<text x="476" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">Thick funnel-shaped PDL, angular defects, no pocket, loose tooth</text>
+<text x="476" y="260" font-size="8.5" fill="#64748b" text-anchor="middle">Resorption and formation return to normal</text>
+<text x="320" y="290" font-size="9" fill="#64748b" text-anchor="middle">Forces stay traumatic only while damage exceeds repair; the force must be relieved for repair (CCP p511-p512)</text>
+</svg>""",
+    "perio_ch29_tfo_and_periodontitis": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Zone of Irritation and Zone of Co-destruction (ECP p139 Figures 9.1, 9.2; CCP p513)</text>
+<rect x="14" y="36" width="380" height="238" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<polygon points="40,70 120,70 120,250 40,250" fill="#fef3c7" stroke="#b45309"/>
+<text x="80" y="160" font-size="9" fill="#92400e" text-anchor="middle">tooth</text>
+<path d="M120,76 Q150,66 190,78 L250,78 L250,128 L120,128 Z" fill="#fecaca" stroke="#b91c1c"/>
+<text x="196" y="108" font-size="9" fill="#7f1d1d" text-anchor="middle">gingiva (zone of irritation)</text>
+<line x1="120" y1="128" x2="250" y2="128" stroke="#334155" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="190" y="123" font-size="7.5" fill="#334155" text-anchor="middle">transseptal and dentoalveolar fibers</text>
+<rect x="120" y="150" width="14" height="100" fill="#fde68a" stroke="#b45309"/>
+<text x="150" y="168" font-size="8" fill="#92400e">PDL</text>
+<polygon points="134,150 250,150 250,250 134,250" fill="#e2e8f0" stroke="#64748b"/>
+<text x="200" y="232" font-size="9" fill="#334155" text-anchor="middle">alveolar bone</text>
+<line x1="170" y1="132" x2="208" y2="158" stroke="#0369a1" stroke-width="2.4"/>
+<polygon points="204,152 212,160 201,162" fill="#0369a1"/>
+<text x="196" y="176" font-size="8" fill="#0369a1" font-weight="bold">A  to bone: horizontal loss</text>
+<line x1="127" y1="132" x2="127" y2="176" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="123,172 131,172 127,182" fill="#b91c1c"/>
+<text x="196" y="196" font-size="8" fill="#b91c1c" font-weight="bold">B  into PDL: angular defect</text>
+<line x1="256" y1="70" x2="268" y2="70" stroke="#334155"/>
+<line x1="268" y1="70" x2="268" y2="140" stroke="#334155"/>
+<line x1="256" y1="140" x2="268" y2="140" stroke="#334155"/>
+<text x="274" y="102" font-size="8.5" fill="#334155">Zone of</text>
+<text x="274" y="114" font-size="8.5" fill="#334155">irritation</text>
+<line x1="256" y1="142" x2="268" y2="142" stroke="#334155"/>
+<line x1="268" y1="142" x2="268" y2="252" stroke="#334155"/>
+<line x1="256" y1="252" x2="268" y2="252" stroke="#334155"/>
+<text x="274" y="214" font-size="8.5" fill="#334155">Zone of</text>
+<text x="274" y="226" font-size="8.5" fill="#334155">co-destruction</text>
+<rect x="406" y="36" width="220" height="112" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="516" y="54" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Glickman (1965, 1967)</text>
+<text x="516" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">TFO is a co-destructive factor</text>
+<text x="516" y="86" font-size="8.5" fill="#1e293b" text-anchor="middle">Alters the pathway: PDL first</text>
+<text x="516" y="100" font-size="8.5" fill="#1e293b" text-anchor="middle">Angular defects, infrabony pockets</text>
+<text x="516" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">Untraumatized tooth: suprabony pocket,</text>
+<text x="516" y="128" font-size="8.5" fill="#1e293b" text-anchor="middle">horizontal bone loss</text>
+<rect x="406" y="160" width="220" height="114" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="516" y="178" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Waerhaug</text>
+<text x="516" y="196" font-size="8.5" fill="#1e293b" text-anchor="middle">TFO plays no role in the spread</text>
+<text x="516" y="210" font-size="8.5" fill="#1e293b" text-anchor="middle">Angular defects occur at teeth</text>
+<text x="516" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">not affected by TFO: plaque deeper than</text>
+<text x="516" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">neighbor and a large bone volume</text>
+<text x="516" y="256" font-size="8.5" fill="#64748b" text-anchor="middle">Supported by Prichard, Manson</text>
+<text x="320" y="284" font-size="9" fill="#64748b" text-anchor="middle">TFO does not start gingivitis or pockets; it can be a co-factor in progression (CCP p514)</text>
+</svg>""",
+    "perio_ch29_pathologic_tooth_migration": """<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="280" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Unreplaced Mandibular First Molar: Pattern of Migration (CCP p516-p517)</text>
+<text x="40" y="52" font-size="9" fill="#64748b">Lateral view; anterior at left, posterior at right</text>
+<rect x="40" y="70" width="22" height="46" fill="#fef3c7" stroke="#b45309" rx="4" transform="rotate(-24 51 93)"/>
+<rect x="68" y="76" width="22" height="42" fill="#fef3c7" stroke="#b45309" rx="4" transform="rotate(-18 79 97)"/>
+<rect x="98" y="80" width="22" height="38" fill="#fef3c7" stroke="#b45309" rx="4"/>
+<rect x="128" y="82" width="26" height="36" fill="#fef3c7" stroke="#b45309" rx="4"/>
+<rect x="160" y="84" width="26" height="34" fill="#fef3c7" stroke="#b45309" rx="4"/>
+<rect x="194" y="86" width="40" height="32" fill="#fef3c7" stroke="#b45309" rx="4"/>
+<text x="64" y="66" font-size="8.5" fill="#0b3a5b" font-weight="bold">upper incisors pushed labially, extruded, diastemata</text>
+<line x1="42" y1="80" x2="18" y2="70" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="16,66 24,66 20,74" fill="#b91c1c"/>
+<rect x="46" y="150" width="20" height="40" fill="#fde68a" stroke="#b45309" rx="4" transform="rotate(14 56 170)"/>
+<rect x="72" y="146" width="20" height="44" fill="#fde68a" stroke="#b45309" rx="4" transform="rotate(10 82 168)"/>
+<rect x="100" y="146" width="20" height="44" fill="#fde68a" stroke="#b45309" rx="4"/>
+<rect x="128" y="146" width="24" height="44" fill="#fde68a" stroke="#b45309" rx="4"/>
+<rect x="158" y="148" width="26" height="42" fill="#fde68a" stroke="#b45309" rx="4" transform="rotate(8 171 169)"/>
+<rect x="192" y="148" width="26" height="42" fill="#fde68a" stroke="#b45309" rx="4" transform="rotate(10 205 169)"/>
+<rect x="300" y="146" width="36" height="42" fill="#fde68a" stroke="#b45309" rx="4" transform="rotate(-22 318 167)"/>
+<rect x="344" y="148" width="34" height="40" fill="#fde68a" stroke="#b45309" rx="4" transform="rotate(-30 361 168)"/>
+<rect x="228" y="146" width="62" height="44" fill="none" stroke="#b91c1c" stroke-dasharray="5 3" rx="4"/>
+<text x="259" y="172" font-size="9" fill="#b91c1c" text-anchor="middle">missing 6</text>
+<line x1="196" y1="196" x2="236" y2="196" stroke="#0369a1" stroke-width="2.4"/>
+<polygon points="234,192 242,196 234,200" fill="#0369a1"/>
+<text x="200" y="212" font-size="8.5" fill="#0369a1">premolars drift distally</text>
+<line x1="300" y1="130" x2="268" y2="148" stroke="#0369a1" stroke-width="2.4"/>
+<polygon points="270,142 272,150 264,150" fill="#0369a1"/>
+<text x="292" y="124" font-size="8.5" fill="#0369a1">2nd and 3rd molars tilt mesially</text>
+<line x1="54" y1="214" x2="82" y2="214" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="82,210 90,214 82,218" fill="#15803d"/>
+<text x="40" y="228" font-size="8.5" fill="#15803d">lower incisors tilt lingually</text>
+<rect x="404" y="40" width="222" height="214" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="515" y="58" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Sequence of changes</text>
+<text x="414" y="78" font-size="8.5" fill="#1e293b">1  Second and third molars tilt; vertical dimension falls</text>
+<text x="414" y="94" font-size="8.5" fill="#1e293b">2  Premolars distal; lower incisors lingual</text>
+<text x="414" y="110" font-size="8.5" fill="#1e293b">3  Anterior overbite increased</text>
+<text x="414" y="126" font-size="8.5" fill="#1e293b">4  Upper incisors pushed labially and laterally</text>
+<text x="414" y="142" font-size="8.5" fill="#1e293b">5  Anterior teeth extrude</text>
+<text x="414" y="158" font-size="8.5" fill="#1e293b">6  Diastemata form</text>
+<text x="414" y="182" font-size="8.5" fill="#b45309" font-weight="bold">Then: disturbed contacts, food impaction,</text>
+<text x="414" y="196" font-size="8.5" fill="#b45309" font-weight="bold">inflammation, pockets, bone loss, mobility,</text>
+<text x="414" y="210" font-size="8.5" fill="#b45309" font-weight="bold">occlusal disharmony, mutilated occlusion</text>
+<text x="414" y="230" font-size="8.5" fill="#64748b">Drifting is not pathologic migration:</text>
+<text x="414" y="243" font-size="8" fill="#64748b">no periodontal destruction (CCP p516)</text>
+<text x="320" y="272" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale: the weakened periodontium is the abnormality, not necessarily the force (CCP p516)</text>
 </svg>"""
 }
 
@@ -2755,6 +2926,202 @@ FLASHCARDS = {
         {
             "q": "Why miss on radiographs?",
             "a": "Beam angulation and neighboring radiopacity [CCP p504]."
+        }
+    ],
+    "perio_ch29_tfo_definition_types_signs": [
+        {
+            "q": "Define trauma from occlusion.",
+            "a": "Tissue injury when occlusal forces exceed the adaptive capacity of the periodontium; it is the injury, not the force [CCP p507]."
+        },
+        {
+            "q": "Four factors of occlusal force?",
+            "a": "Magnitude, direction, duration, frequency [CCP p507]."
+        },
+        {
+            "q": "Most injurious force directions?",
+            "a": "Lateral (horizontal) and torque forces [CCP p507]."
+        },
+        {
+            "q": "Normal occlusal force limit?",
+            "a": "Rarely exceeds 5 N [ECP p135]."
+        },
+        {
+            "q": "Most traumatic force type?",
+            "a": "Jiggling forces, such as high fillings [ECP p136]."
+        },
+        {
+            "q": "Acute TFO causes?",
+            "a": "Biting a hard object; faulty restoration or prosthesis [CCP p508]."
+        },
+        {
+            "q": "Why is chronic TFO more important?",
+            "a": "More common; wear, drifting, extrusion plus bruxism [CCP p508]."
+        },
+        {
+            "q": "Primary TFO?",
+            "a": "Altered force on a periodontium of normal height; no attachment loss, no pocket [CCP p508]."
+        },
+        {
+            "q": "Secondary TFO?",
+            "a": "Reduced tissue capacity from bone loss; normal forces become traumatic [CCP p508-p509]."
+        },
+        {
+            "q": "Most common sign?",
+            "a": "Increased tooth mobility [CCP p514]."
+        },
+        {
+            "q": "Radiographic signs?",
+            "a": "Wider PDL, thick lamina dura, vertical septal loss, root resorption [CCP p514]."
+        },
+        {
+            "q": "WHO 1978 definition?",
+            "a": "Damage in the periodontium caused by stress on the teeth produced directly or indirectly by teeth of the opposing jaw [ECP p136]."
+        }
+    ],
+    "perio_ch29_tissue_response_stages": [
+        {
+            "q": "Three stages of response?",
+            "a": "Injury, repair, adaptive remodeling [CCP p509]."
+        },
+        {
+            "q": "Fulcrum of a single-rooted tooth?",
+            "a": "Junction of middle and apical thirds of the clinical root [CCP p509]."
+        },
+        {
+            "q": "Slight pressure effect?",
+            "a": "PDL widening and bone resorption [CCP p509]."
+        },
+        {
+            "q": "Slight tension effect?",
+            "a": "Fiber elongation and bone apposition [CCP p509]."
+        },
+        {
+            "q": "Vascular timeline under pressure?",
+            "a": "30 min stasis, 2-3 h packed vessels, 1-7 days wall breakdown [CCP p509-p510]."
+        },
+        {
+            "q": "What is undermining resorption?",
+            "a": "Resorption from viable PDL and marrow beside necrotic areas [CCP p510]."
+        },
+        {
+            "q": "Most susceptible area?",
+            "a": "The furcation [CCP p510]."
+        },
+        {
+            "q": "Buttressing bone: two types?",
+            "a": "Central (endosteal) and peripheral (lipping, bulge) [CCP p511]."
+        },
+        {
+            "q": "Adaptive remodeling result?",
+            "a": "Funnel-shaped thick PDL, angular defects without pockets, loose teeth [CCP p511]."
+        },
+        {
+            "q": "Injury phase histometry?",
+            "a": "Resorption up, formation down [CCP p511]."
+        },
+        {
+            "q": "Insufficient force effect?",
+            "a": "Thin PDL, fiber atrophy, osteoporosis, bone height loss [CCP p511]."
+        },
+        {
+            "q": "Is TFO reversible?",
+            "a": "Yes, if the injurious force is relieved; inflammation may impair it [CCP p511-p512]."
+        }
+    ],
+    "perio_ch29_tfo_and_periodontitis": [
+        {
+            "q": "Does TFO cause pockets?",
+            "a": "No; nor gingivitis or more gingival fluid [CCP p513]."
+        },
+        {
+            "q": "Who named the zone of co-destruction?",
+            "a": "Glickman [CCP p513]."
+        },
+        {
+            "q": "Zone of irritation?",
+            "a": "Marginal and interdental gingiva [ECP p139]."
+        },
+        {
+            "q": "Zone of co-destruction?",
+            "a": "PDL, cementum, alveolar bone below the transseptal fibers [ECP p139]."
+        },
+        {
+            "q": "Glickman's view?",
+            "a": "TFO alters the pathway so inflammation enters the PDL: angular defects, infrabony pockets [ECP p139]."
+        },
+        {
+            "q": "Waerhaug's view?",
+            "a": "Angular defects occur often where there is no TFO [ECP p139-p140]."
+        },
+        {
+            "q": "Eastman group result?",
+            "a": "Squirrel monkeys, 10 weeks: no extra attachment loss [CCP p513]."
+        },
+        {
+            "q": "Gothenburg group result?",
+            "a": "Beagle dogs, 1 year, severe inflammation: more destruction [CCP p513]."
+        },
+        {
+            "q": "Bone loss after TFO removal?",
+            "a": "Reverses substantially, except with periodontitis [CCP p513]."
+        },
+        {
+            "q": "Crest shape change?",
+            "a": "Wider marginal PDL, narrower septum, shelflike margin [CCP p513]."
+        },
+        {
+            "q": "Bacteria higher on mobile teeth?",
+            "a": "C. rectus and P. micros [CCP p513]."
+        },
+        {
+            "q": "Goals of TFO treatment?",
+            "a": "Occlusal adjustment, bite guard, splint, orthodontics, reconstruction, extraction [ECP p141]."
+        }
+    ],
+    "perio_ch29_pathologic_tooth_migration": [
+        {
+            "q": "Define pathologic migration.",
+            "a": "Displacement when the balance maintaining tooth position is disturbed by periodontal disease [CCP p514]."
+        },
+        {
+            "q": "Where is it most frequent?",
+            "a": "Anterior region [CCP p514]."
+        },
+        {
+            "q": "What is extrusion?",
+            "a": "Migration in the occlusal or incisal direction [CCP p514]."
+        },
+        {
+            "q": "Two factors keeping position?",
+            "a": "Periodontal health and height; forces on the teeth [CCP p514]."
+        },
+        {
+            "q": "Where is the abnormality?",
+            "a": "In the weakened periodontium, not necessarily the force [CCP p516]."
+        },
+        {
+            "q": "Drifting versus migration?",
+            "a": "Drifting is not from periodontal destruction [CCP p516]."
+        },
+        {
+            "q": "Direction of drifting?",
+            "a": "Mesial with tilt or extrusion; premolars distal [CCP p516]."
+        },
+        {
+            "q": "Lost first molar: effects?",
+            "a": "Molars tilt, premolars distal, lower incisors lingual, more overbite, upper incisors labial, extrusion, diastemata [CCP p516-p517]."
+        },
+        {
+            "q": "Early sign of which disease?",
+            "a": "Localized aggressive periodontitis [CCP p516]."
+        },
+        {
+            "q": "Forces continuing migration?",
+            "a": "Tongue, food bolus, granulation tissue [CCP p516]."
+        },
+        {
+            "q": "After pocket elimination?",
+            "a": "Teeth may return, or be pulled toward the lesser destruction [CCP p517]."
         }
     ]
 }

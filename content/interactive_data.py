@@ -189,6 +189,29 @@ CLASSIFICATION_PRESETS = {
                             "summary": "35.2% of all defects; 62% of mandibular defects (CCP p502)."
                     }
             ]
+    },
+    "perio_ch29_tissue_response_stages": {
+            "title": "Stages of Tissue Response to Occlusal Force",
+            "types": [
+                    {
+                            "name": "Stage I Injury",
+                            "badge": "Resorption up",
+                            "hemodynamics": "Pressure and tension zones; stasis at 30 minutes",
+                            "summary": "Compression, hyalinization, necrosis, undermining resorption; bone resorption increases and formation falls (CCP p509-p511)."
+                    },
+                    {
+                            "name": "Stage II Repair",
+                            "badge": "Formation up",
+                            "hemodynamics": "New cells, fibers, bone and cementum",
+                            "summary": "Buttressing bone, central and peripheral (lipping); resorption falls and formation rises (CCP p510-p511)."
+                    },
+                    {
+                            "name": "Stage III Adaptive remodeling",
+                            "badge": "Back to normal",
+                            "hemodynamics": "Thickened funnel-shaped PDL",
+                            "summary": "Angular defects without pockets, loose teeth, more vessels; resorption and formation return to normal (CCP p511; ECP p138)."
+                    }
+            ]
     }
 }
 
@@ -893,6 +916,43 @@ COMPARISON_PAIRS = [
                 "Yes"
             ]
         ]
+    },
+    {
+        "id": "comp_primary_secondary_tfo",
+        "title": "Primary vs Secondary Trauma from Occlusion",
+        "table": [
+            ["**Cause**", "Altered occlusal force", "Reduced tissue resistance"],
+            ["**Bone height**", "Normal", "Reduced by marginal inflammation"],
+            ["**Attachment and pockets**", "No change; no pocket", "Periodontitis present"],
+            ["**Examples**", "High filling, prosthesis, drifting, orthodontic movement", "Periodontitis; systemic disorders (experimental)"]
+        ]
+    },
+    {
+        "id": "comp_glickman_waerhaug",
+        "title": "Glickman vs Waerhaug (Role of TFO)",
+        "table": [
+            ["**Role of TFO**", "Co-destructive; alters the pathway of inflammation", "No role in the spread of the lesion"],
+            ["**Angular defects and infrabony pockets**", "Seen where TFO acts", "Often at teeth not affected by TFO"],
+            ["**Explanation**", "Zones of irritation and co-destruction", "Plaque level of neighbor; bone volume around roots"]
+        ]
+    },
+    {
+        "id": "comp_pressure_tension_pdl",
+        "title": "Pressure vs Tension Side of the PDL",
+        "table": [
+            ["**Slight force**", "PDL widened, bone resorbed", "Fibers elongated, bone apposed"],
+            ["**Severe force**", "Hyalinization and necrosis", "Thrombosis, hemorrhage, tearing"],
+            ["**Vessels (slight force)**", "Numerous but small", "Enlarged"]
+        ]
+    },
+    {
+        "id": "comp_drifting_pathologic_migration",
+        "title": "Drifting vs Pathologic Migration",
+        "table": [
+            ["**Periodontal destruction**", "Not the cause", "Caused by periodontal disease"],
+            ["**Typical trigger**", "Unreplaced missing teeth", "Weakened support with force imbalance"],
+            ["**Direction**", "Mesial; premolars distal", "Any direction, with mobility and rotation"]
+        ]
     }
 ]
 
@@ -1085,6 +1145,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Probe moves from buccal to lingual through the furcation, gingiva not receded.",
         "diagnosis": "Grade III furcation involvement (grade IV if the furcation is exposed by recession).",
         "viva_pearl": "No unique pathology: a phase of rootward pocket extension (CCP p503)."
+    },
+    {
+        "id": "spot_perio_high_filling_tfo",
+        "title": "Sore Tooth Two Days After a New Filling",
+        "clue": "Tenderness on percussion and slightly increased mobility; healthy gingiva and normal bone height; filling high on biting.",
+        "diagnosis": "Acute primary trauma from occlusion.",
+        "viva_pearl": "Heals if the force is dissipated or the restoration corrected; no attachment loss or pocket (CCP p508)."
+    },
+    {
+        "id": "spot_perio_widened_pdl",
+        "title": "Widened PDL Space with Thickened Lamina Dura on a Mobile Tooth",
+        "clue": "Radiograph shows widened PDL space, thick lamina dura laterally and at the apex and bifurcation; vertical rather than horizontal septal loss.",
+        "diagnosis": "Radiographic signs of trauma from occlusion.",
+        "viva_pearl": "May be a favorable strengthening response; also radiolucency, condensation and root resorption (CCP p514; ECP p137)."
+    },
+    {
+        "id": "spot_perio_buttressing_lipping",
+        "title": "Shelflike Thickening of the Alveolar Margin",
+        "clue": "Facial and lingual margin thickened in a ledge after chronic occlusal overload.",
+        "diagnosis": "Peripheral buttressing bone formation (lipping).",
+        "viva_pearl": "Reparative response; central buttressing is endosteal and shrinks marrow spaces (CCP p511)."
+    },
+    {
+        "id": "spot_perio_zone_codestruction",
+        "title": "Angular Defect with Infrabony Pocket at a Traumatized Tooth",
+        "clue": "Inflammation passes from the gingiva directly into the PDL below the transseptal fibers.",
+        "diagnosis": "Zone of co-destruction (Glickman); Waerhaug disputed the role of trauma.",
+        "viva_pearl": "Zone of irritation: gingiva only; co-destruction: PDL, cementum, bone (ECP p139-p140)."
+    },
+    {
+        "id": "spot_perio_lost_first_molar",
+        "title": "Flared, Extruded Upper Incisors with Spaces After an Unreplaced Lower First Molar",
+        "clue": "Tilted second and third molars, distal premolars, lingual lower incisors, deep overbite, diastemata.",
+        "diagnosis": "Pathologic migration after failure to replace the first molar.",
+        "viva_pearl": "Contact disturbance leads to food impaction, pockets, bone loss and mobility (CCP p516-p517)."
     }
 ]
 
