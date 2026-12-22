@@ -874,6 +874,24 @@ CHAPTERS = [
 | True combined lesion | Endodontic lesion extends into a pocket `[p915]` | Independent lesions unite, usually periodontal origin `[p479]` | Conflict |
 | "Retrograde periodontitis ... exceedingly rare" | Printed in the pulp section `[p913]`; p915 says pulpitis | Defined as pulp to periodontium `[p480]` | Probable CCP slip |
 | Developmental pathway MCQ 2 | Not described | Key (d); text supports (c) tooth fracture `[p481, p476]` | Probable key slip |"""
+            },
+            {
+                "title": "35. Surgical Therapy, Ch 59 Phase II Therapy: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Critical probing depth, root planing | **2.9 mm** | `[CCP p924]` |
+| Critical probing depth, modified Widman flap | **4.2 mm** | `[CCP p924]` |
+| Maintenance interval | **3 months or less** | `[CCP p923-p924]` |
+| Depths settle after treatment | About **6 months** | `[CCP p924]` |
+| Smokers stop | At least **a few weeks** | `[CCP p925]` |
+| Modified Widman internal bevel | **1-2 mm** from the margin | `[CCP p926]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Time from Phase I to surgery | 1 to 3 months, up to 9 `[p924]` | 4 weeks, MCQ 2 key `[p387-p388]` | Both kept |
+| Intrabony pockets as an indication | Distal of last molars `[p925]` | Nonaccessible areas `[p376]` | Both kept |
+| Contraindications | Not listed as such | Six listed `[p376]` | ECP only |
+| Implant surgery | Placement and site development `[p922]` | 1-stage and 2-stage `[p377]` | Both kept |"""
             }
         ],
         "comparisons": [],

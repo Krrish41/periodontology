@@ -4784,6 +4784,123 @@ _SCHEMATICS = {
 <text x="570" y="292" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold"></text>
 <text x="570" y="308" font-size="9" fill="#1e293b" text-anchor="middle">Both; questionable</text>
 <text x="320" y="330" font-size="9" fill="#64748b" text-anchor="middle">Gray pulp: necrotic. Red pulp: vital. Red arrow: spread from the pulp. Orange arrow: spread from the pocket</text>
+</svg>""",
+    "surg_ch59_phase_ii_objectives": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Possible Results of Pocket Therapy (after CCP p923)</text>
+<rect x="16" y="46" width="116" height="222" fill="#ffffff" stroke="#cbd5e1" rx="5"/>
+<text x="74" y="62" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Active pocket</text>
+<path d="M60,78 Q70,100 64,122 L30,122 L30,78 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M64,122 L58,236 L30,236 L30,122 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M71,110 L77,104 Q102,120 108,148 L114,236 L59,236 L62,186 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M65,203 Q80,194 96,206 L100,236 L65,236 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="63" y1="186" x2="61" y2="192" stroke="#b91c1c" stroke-width="3.2"/>
+<line x1="50" y1="122" x2="66" y2="122" stroke="#0369a1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="74" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Deep, bleeding,</text>
+<text x="74" y="261" font-size="8.5" fill="#64748b" text-anchor="middle">bone being lost</text>
+<rect x="139" y="46" width="116" height="222" fill="#ffffff" stroke="#cbd5e1" rx="5"/>
+<text x="197" y="62" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Inactive pocket</text>
+<path d="M183,78 Q193,100 187,122 L153,122 L153,78 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M187,122 L181,236 L153,236 L153,122 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M194,122 L200,116 Q225,132 231,160 L237,236 L182,236 L185,186 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M188,203 Q203,194 219,206 L223,236 L188,236 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="186" y1="186" x2="184" y2="192" stroke="#b91c1c" stroke-width="3.2"/>
+<line x1="173" y1="122" x2="189" y2="122" stroke="#0369a1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="197" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Inflammation gone,</text>
+<text x="197" y="261" font-size="8.5" fill="#64748b" text-anchor="middle">shallower, may recur</text>
+<rect x="262" y="46" width="116" height="222" fill="#ffffff" stroke="#cbd5e1" rx="5"/>
+<text x="320" y="62" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Long junctional ep.</text>
+<path d="M306,78 Q316,100 310,122 L276,122 L276,78 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M310,122 L304,236 L276,236 L276,122 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M317,122 L323,116 Q348,132 354,160 L360,236 L305,236 L308,134 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M311,203 Q326,194 342,206 L346,236 L311,236 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="309" y1="134" x2="307" y2="190" stroke="#b91c1c" stroke-width="3.2"/>
+<line x1="296" y1="122" x2="312" y2="122" stroke="#0369a1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="320" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Weak epithelial</text>
+<text x="320" y="261" font-size="8.5" fill="#64748b" text-anchor="middle">union, may re-form</text>
+<rect x="385" y="46" width="116" height="222" fill="#ffffff" stroke="#cbd5e1" rx="5"/>
+<text x="443" y="62" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Healthy sulcus</text>
+<path d="M429,78 Q439,100 433,122 L399,122 L399,78 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M433,122 L427,236 L399,236 L399,122 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M440,178 L446,172 Q471,188 477,216 L483,236 L428,236 L431,186 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M434,203 Q449,194 465,206 L469,236 L434,236 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="432" y1="186" x2="430" y2="192" stroke="#b91c1c" stroke-width="3.2"/>
+<line x1="419" y1="122" x2="435" y2="122" stroke="#0369a1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="443" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">No gain; root</text>
+<text x="443" y="261" font-size="8.5" fill="#64748b" text-anchor="middle">exposure uncovered</text>
+<rect x="508" y="46" width="116" height="222" fill="#ffffff" stroke="#cbd5e1" rx="5"/>
+<text x="566" y="62" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Restored</text>
+<path d="M552,78 Q562,100 556,122 L522,122 L522,78 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M556,122 L550,236 L522,236 L522,122 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M563,114 L569,108 Q594,124 600,152 L606,236 L551,236 L554,122 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M557,143 Q572,134 588,146 L592,236 L557,236 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="555" y1="122" x2="553" y2="130" stroke="#b91c1c" stroke-width="3.2"/>
+<line x1="542" y1="122" x2="558" y2="122" stroke="#0369a1" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="566" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Gain of attachment,</text>
+<text x="566" y="261" font-size="8.5" fill="#64748b" text-anchor="middle">bone and ligament</text>
+<text x="20" y="288" font-size="9" fill="#1e293b" text-anchor="start">Red line: junctional epithelium. Dashed blue: cementoenamel junction. Pink: gingiva. Gray: bone</text>
+<text x="20" y="302" font-size="9" fill="#1e293b" text-anchor="start">First two panels: before and after Phase I. Last three: ways a pocket may heal</text>
+<text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Schematic, one tooth side only</text>
+</svg>""",
+    "surg_ch59_selection_of_method": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing the Technique (CCP p924-p926)</text>
+<rect x="30" y="42" width="180" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="120.0" y="57" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Phase I therapy</text>
+<text x="120.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling and root planing</text>
+<line x1="210" y1="65" x2="236" y2="65" stroke="#475569" stroke-width="1.6"/>
+<polygon points="236.0,65.0 229.6,62.1 229.6,67.9" fill="#475569"/>
+<rect x="238" y="42" width="180" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="328.0" y="57" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Reevaluation</text>
+<text x="328.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">1 to 3 months; reprobe mouth</text>
+<line x1="418" y1="65" x2="444" y2="65" stroke="#475569" stroke-width="1.6"/>
+<polygon points="444.0,65.0 437.6,62.1 437.6,67.9" fill="#475569"/>
+<rect x="446" y="42" width="180" height="58" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="57" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Four critical zones</text>
+<text x="536.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Pocket wall, tooth surface,</text>
+<text x="536.0" y="80.5" font-size="8.5" fill="#1e293b" text-anchor="middle">bone, attached gingiva</text>
+<line x1="480" y1="100" x2="230" y2="126" stroke="#475569" stroke-width="1.6"/>
+<polygon points="230.0,126.0 236.6,128.2 236.0,122.4" fill="#475569"/>
+<line x1="540" y1="100" x2="500" y2="126" stroke="#475569" stroke-width="1.6"/>
+<polygon points="500.0,126.0 506.9,125.0 503.7,120.1" fill="#475569"/>
+<rect x="20" y="128" width="296" height="58" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="143" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Anterior teeth: esthetics</text>
+<text x="168.0" y="155.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling and root planing is the first therapy</text>
+<text x="168.0" y="166.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Surgery for access or regeneration</text>
+<rect x="330" y="128" width="296" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="143" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Posterior teeth: access</text>
+<text x="478.0" y="155.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Surgery frequently indicated</text>
+<text x="478.0" y="166.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Undisplaced or apically displaced flap for access</text>
+<line x1="168" y1="186" x2="168" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="168.0,206.0 170.9,199.6 165.1,199.6" fill="#475569"/>
+<line x1="400" y1="186" x2="400" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="400.0,206.0 402.9,199.6 397.1,199.6" fill="#475569"/>
+<line x1="556" y1="186" x2="556" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="556.0,206.0 558.9,199.6 553.1,199.6" fill="#475569"/>
+<rect x="20" y="208" width="296" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="223" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Papilla preservation flap</text>
+<rect x="20" y="246" width="296" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="261" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Sulcular flap: teeth too close</text>
+<rect x="20" y="284" width="296" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="299" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Modified Widman flap: esthetics secondary</text>
+<rect x="20" y="322" width="296" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="337" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Apically displaced flap with bone contouring</text>
+<rect x="330" y="208" width="142" height="148" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="401.0" y="223" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Reconstructable</text>
+<text x="401.0" y="235.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Defect can be rebuilt:</text>
+<text x="401.0" y="246.5" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="401.0" y="258.0" font-size="8.5" fill="#1e293b" text-anchor="middle">1. Papilla preservation</text>
+<text x="401.0" y="269.5" font-size="8.5" fill="#1e293b" text-anchor="middle">2. Sulcular flap</text>
+<text x="401.0" y="281.0" font-size="8.5" fill="#1e293b" text-anchor="middle">3. Modified Widman flap</text>
+<text x="401.0" y="292.5" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="401.0" y="304.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Keep the papilla</text>
+<rect x="484" y="208" width="142" height="148" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="555.0" y="223" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Not reconstructable</text>
+<text x="555.0" y="235.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental craters:</text>
+<text x="555.0" y="246.5" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="555.0" y="258.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Flap with osseous</text>
+<text x="555.0" y="269.5" font-size="8.5" fill="#1e293b" text-anchor="middle">contouring</text>
+<text x="320.0" y="380" font-size="9" fill="#64748b" text-anchor="middle">Edematous gingival pockets are scaled; fibrotic ones need surgery</text>
 </svg>"""
 }
 
@@ -10124,6 +10241,122 @@ FLASHCARDS = {
         {
             "q": "Why is a periodontal abscess less painful?",
             "a": "There is little or no elevation of the periosteum [CCP p914]."
+        }
+    ],
+    "surg_ch59_phase_ii_objectives": [
+        {
+            "q": "What is Phase II therapy?",
+            "a": "The surgical phase: techniques that intentionally sever or incise gingival tissue [CCP p921]."
+        },
+        {
+            "q": "Is scaling and root planing part of Phase II?",
+            "a": "No, it is not used intentionally to act on the gingival tissue [CCP p921]."
+        },
+        {
+            "q": "Two main objectives of the surgical phase?",
+            "a": "To improve the prognosis of teeth and their replacements, and to improve esthetics [CCP p921]."
+        },
+        {
+            "q": "Two broad groups of periodontal surgery?",
+            "a": "Pocket reduction surgery and correction of anatomic or morphologic defects [CCP p922; ECP p377]."
+        },
+        {
+            "q": "Name three resective procedures.",
+            "a": "Gingivectomy, apically displaced flap and undisplaced flap [CCP p922; ECP p377]."
+        },
+        {
+            "q": "Name three preprosthetic procedures.",
+            "a": "Crown lengthening, ridge augmentation and vestibular deepening [CCP p922; ECP p377]."
+        },
+        {
+            "q": "In what tissue state are morphologic defects corrected?",
+            "a": "Noninflamed tissue without periodontal pockets [CCP p922]."
+        },
+        {
+            "q": "Define pocket elimination.",
+            "a": "Reducing the depth of periodontal pockets to that of a physiologic sulcus to enable cleansing by the patient [CCP p922]."
+        },
+        {
+            "q": "What is an active pocket?",
+            "a": "One under which bone is being lost, often shown by bleeding [CCP p922]."
+        },
+        {
+            "q": "Why may a long junctional epithelium be unstable?",
+            "a": "The epithelial union to the tooth is weak and the pocket can re-form [CCP p923]."
+        },
+        {
+            "q": "Does pocket surgery cause recession?",
+            "a": "It uncovers the recession already induced by the disease [CCP p923]."
+        },
+        {
+            "q": "What is the ideal result of pocket therapy?",
+            "a": "A healthy sulcus with gain of attachment and a restored periodontium [CCP p923]."
+        },
+        {
+            "q": "Best predictor of a stable periodontium?",
+            "a": "Absence of deep pockets in treated patients [CCP p923]."
+        },
+        {
+            "q": "Most important variable for judging progression?",
+            "a": "The level of attachment, measured from the cementoenamel junction [CCP p924]."
+        }
+    ],
+    "surg_ch59_selection_of_method": [
+        {
+            "q": "When is the need for surgery decided?",
+            "a": "After evaluating the effects of Phase I therapy [CCP p924; ECP p377]."
+        },
+        {
+            "q": "How long after Phase I is reevaluation done?",
+            "a": "No less than 1 to 3 months, sometimes 9 months; the ECP key gives 4 weeks [CCP p924; ECP p387-p388]."
+        },
+        {
+            "q": "Name the critical zones in pocket surgery.",
+            "a": "Soft tissue pocket wall, tooth surface, underlying bone and attached gingiva [CCP p924]."
+        },
+        {
+            "q": "Three causes of inadequate attached gingiva?",
+            "a": "High frenum attachment, marked recession and a deep pocket reaching the mucogingival junction [CCP p924]."
+        },
+        {
+            "q": "Which furcation grades indicate surgery?",
+            "a": "Grades II and III [CCP p925; ECP p376]."
+        },
+        {
+            "q": "What may persistent inflammation in a shallow sulcus mean?",
+            "a": "A mucogingival problem that needs surgery [CCP p925]."
+        },
+        {
+            "q": "Name three contraindications to periodontal surgery.",
+            "a": "Inadequate motivation, presence of infection and hopeless prognosis [ECP p376]."
+        },
+        {
+            "q": "Three main methods of pocket therapy?",
+            "a": "New attachment, removal of the pocket wall and removal of the tooth side of the pocket [CCP p925]."
+        },
+        {
+            "q": "Which method is the most common?",
+            "a": "Removal of the pocket wall [CCP p925]."
+        },
+        {
+            "q": "Which method is ideal?",
+            "a": "New attachment [CCP p925]."
+        },
+        {
+            "q": "How is the tooth side of a pocket removed?",
+            "a": "Extraction, hemisection or root resection [CCP p925]."
+        },
+        {
+            "q": "Treatment of a gingival pocket with an edematous wall?",
+            "a": "Scaling and root planing [CCP p925]."
+        },
+        {
+            "q": "Why avoid gingivectomy in severe phenytoin enlargement?",
+            "a": "It leaves a large wound with painful, prolonged healing [CCP p925]."
+        },
+        {
+            "q": "First choice for anterior teeth?",
+            "a": "Scaling and root planing [CCP p926]."
         }
     ]
 }

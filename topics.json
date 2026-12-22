@@ -2128,18 +2128,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 62,
-    "readingTime": "62 min read",
+    "id": "phase-ii-periodontal-therapy-objectives-classification-results-of-pocket-therapy-pocket-elimination-versus-maintenance",
+    "title": "Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance",
+    "category": "Surgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 113,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/phase-ii-periodontal-therapy-objectives-classification-results-of-pocket-therapy-pocket-elimination-versus-maintenance",
+    "order": 113,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "phase-ii-periodontal-therapy-objectives-classification-results-of-pocket-therapy-pocket-elimination-versus-maintenance"
+    ]
+  },
+  {
+    "id": "selecting-the-surgical-method-reevaluation-critical-zones-indications-contraindications-approaches-to-specific-pocket-problems",
+    "title": "Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems",
+    "category": "Surgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 114,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/selecting-the-surgical-method-reevaluation-critical-zones-indications-contraindications-approaches-to-specific-pocket-problems",
+    "order": 114,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "selecting-the-surgical-method-reevaluation-critical-zones-indications-contraindications-approaches-to-specific-pocket-problems"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 63,
+    "readingTime": "63 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 115,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 113,
+    "order": 115,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

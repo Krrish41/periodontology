@@ -2045,6 +2045,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Agreed in both books (CCP p917; ECP p481)."
             }
         ]
+    },
+    "surg_ch59_phase_ii_objectives": {
+        "title": "Classification of Periodontal Surgery",
+        "types": [
+            {
+                "name": "Resective",
+                "badge": "Pocket reduction",
+                "hemodynamics": "Remove or displace the wall",
+                "summary": "Gingivectomy, apically displaced flap, undisplaced flap (CCP p922; ECP p377)."
+            },
+            {
+                "name": "Regenerative",
+                "badge": "Pocket reduction",
+                "hemodynamics": "Rebuild lost tissue",
+                "summary": "Flaps with grafts and membranes (CCP p922; ECP p377)."
+            },
+            {
+                "name": "Plastic surgery",
+                "badge": "Morphologic defects",
+                "hemodynamics": "Widen attached gingiva",
+                "summary": "Free gingival grafts and other techniques (CCP p922)."
+            },
+            {
+                "name": "Esthetic surgery",
+                "badge": "Morphologic defects",
+                "hemodynamics": "Cover roots, rebuild papillae",
+                "summary": "Root coverage and papilla re-creation (CCP p922)."
+            },
+            {
+                "name": "Preprosthetic",
+                "badge": "Morphologic defects",
+                "hemodynamics": "Prepare for restorations",
+                "summary": "Crown lengthening, ridge augmentation, vestibular deepening (CCP p922)."
+            },
+            {
+                "name": "Implant surgery",
+                "badge": "Morphologic defects",
+                "hemodynamics": "1-stage or 2-stage",
+                "summary": "Placement, guided bone regeneration, sinus grafts (CCP p922; ECP p377)."
+            }
+        ]
+    },
+    "surg_ch59_selection_of_method": {
+        "title": "Critical Zones and Methods",
+        "types": [
+            {
+                "name": "Zone 1",
+                "badge": "Soft tissue wall",
+                "hemodynamics": "Edematous or fibrotic",
+                "summary": "Morphology, thickness, topography, inflammation (CCP p924)."
+            },
+            {
+                "name": "Zone 2",
+                "badge": "Tooth surface",
+                "hemodynamics": "Deposits and access",
+                "summary": "Phase I should have solved most problems (CCP p924)."
+            },
+            {
+                "name": "Zone 3",
+                "badge": "Underlying bone",
+                "hemodynamics": "Shape and height",
+                "summary": "Craters and angular loss guide the technique (CCP p924)."
+            },
+            {
+                "name": "Zone 4",
+                "badge": "Attached gingiva",
+                "hemodynamics": "Adequate band?",
+                "summary": "Check frenum, recession and pocket at the mucogingival junction (CCP p924)."
+            },
+            {
+                "name": "New attachment",
+                "badge": "Ideal method",
+                "hemodynamics": "Coronal reunion",
+                "summary": "Bone fill with new ligament and cementum (CCP p925)."
+            },
+            {
+                "name": "Removal of the wall",
+                "badge": "Most common method",
+                "hemodynamics": "Shrink, excise or displace",
+                "summary": "Scaling, gingivectomy, undisplaced or apically displaced flap (CCP p925)."
+            }
+        ]
     }
 }
 
@@ -4534,6 +4616,146 @@ COMPARISON_PAIRS = [
                 "Depends on periodontal therapy"
             ]
         ]
+    },
+    {
+        "id": "comp_resective_vs_regenerative_pocket_surgery",
+        "title": "Resective vs Regenerative Pocket Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Resective**",
+                "**Regenerative**"
+            ],
+            [
+                "**Techniques**",
+                "Gingivectomy, apically displaced flap, undisplaced flap",
+                "Flaps with grafts and membranes"
+            ],
+            [
+                "**How depth is reduced**",
+                "Pocket wall removed or displaced, with or without osseous resection",
+                "Lost tissue re-formed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_active_vs_inactive_pocket",
+        "title": "Active vs Inactive Pocket",
+        "table": [
+            [
+                "**Feature**",
+                "**Active**",
+                "**Inactive**"
+            ],
+            [
+                "**Bone**",
+                "Being lost",
+                "Quiescent"
+            ],
+            [
+                "**Bleeding**",
+                "Spontaneous or on probing",
+                "Inflammatory changes subsided"
+            ],
+            [
+                "**When seen**",
+                "Before therapy",
+                "After Phase I therapy"
+            ],
+            [
+                "**Outlook**",
+                "Progression",
+                "May recur; may heal with long junctional epithelium"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pocket_therapy_vs_correction_of_morphologic_defects",
+        "title": "Pocket Therapy vs Correction of Morphologic Defects",
+        "table": [
+            [
+                "**Feature**",
+                "**Pocket reduction surgery**",
+                "**Correction of morphologic defects**"
+            ],
+            [
+                "**Aim**",
+                "Treats diseased pocket walls",
+                "Corrects defects that may predispose to disease"
+            ],
+            [
+                "**Tissue state**",
+                "Pockets present",
+                "Noninflamed, no pockets"
+            ],
+            [
+                "**Examples**",
+                "Gingivectomy, flaps",
+                "Grafts, root coverage, crown lengthening"
+            ]
+        ]
+    },
+    {
+        "id": "comp_edematous_vs_fibrotic_pocket_wall",
+        "title": "Edematous vs Fibrotic Pocket Wall",
+        "table": [
+            [
+                "**Feature**",
+                "**Edematous**",
+                "**Fibrotic**"
+            ],
+            [
+                "**Response to scaling**",
+                "Shrinks; depth reduced or eliminated",
+                "Not appreciably reduced"
+            ],
+            [
+                "**Treatment of choice**",
+                "Scaling and root planing",
+                "Surgery: gingivectomy or modified flap"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pocket_surgery_anterior_vs_posterior_teeth",
+        "title": "Pocket Surgery: Anterior vs Posterior Teeth",
+        "table": [
+            [
+                "**Feature**",
+                "**Anterior**",
+                "**Posterior**"
+            ],
+            [
+                "**Roots and access**",
+                "Single rooted, easy",
+                "Furcations, difficult"
+            ],
+            [
+                "**Esthetics**",
+                "Important",
+                "Usually no problem"
+            ],
+            [
+                "**Osseous defects**",
+                "Less often",
+                "More often"
+            ],
+            [
+                "**First therapy**",
+                "Scaling and root planing",
+                "Surgery frequently indicated"
+            ],
+            [
+                "**If reconstruction is possible**",
+                "Papilla preservation flap",
+                "Papilla preservation flap"
+            ],
+            [
+                "**Bone contouring**",
+                "Infrequent: apically displaced flap",
+                "Common for craters"
+            ]
+        ]
     }
 ]
 
@@ -5139,6 +5361,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Wide-based pocket meets an apical radiolucency.",
         "diagnosis": "True combined endo-perio lesion.",
         "viva_pearl": "Endodontics first, then treat the residual pocket (CCP p917)."
+    },
+    {
+        "id": "spot_root_exposed_after_surgery",
+        "title": "Root Exposed After Pocket Surgery",
+        "clue": "Healthy 2 mm sulcus on a root surface below the cementoenamel junction.",
+        "diagnosis": "Healthy sulcus without gain of attachment.",
+        "viva_pearl": "The recession was caused by the disease and only uncovered by surgery (CCP p923)."
+    },
+    {
+        "id": "spot_vicious_cycle_pocket",
+        "title": "Circle of Plaque, Inflammation and Deepening",
+        "clue": "Three linked stages feeding each other.",
+        "diagnosis": "Vicious cycle of the periodontal pocket.",
+        "viva_pearl": "Broken by reducing depth so the patient can clean (CCP p922-p923)."
     }
 ]
 
