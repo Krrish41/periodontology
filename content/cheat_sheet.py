@@ -408,6 +408,33 @@ CHAPTERS = [
 | Box 30-2 item numbers | Numbers lost in the extraction; items 7 and 8 run together `[p527]` | -- | Unsure |
 | Science Transfer, first line | Garbled in the extraction `[p527]` | -- | Unsure |
 | Printed typos | "Palpitation" and "trapezeius" in the printed text `[p527-p528]` | -- | Noted |"""
+            },
+            {
+                "title": "15. Periodontal Disease, Ch 31 Chronic Periodontitis: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Localized | **Under 30%** of sites with attachment and bone loss | `[CCP p536; ECP p280]` |
+| Generalized | **30% or more** (CCP); **more than 30%** (ECP) | `[CCP p536; ECP p280]` |
+| Slight | **1 to 2 mm** clinical attachment loss | `[CCP p537; ECP p280]` |
+| Moderate | **3 to 4 mm** | `[CCP p537; ECP p280]` |
+| Severe | **5 mm or more** (CCP); **7 mm or more** (ECP) | `[CCP p537; ECP p280]` |
+| ECP bone loss | Slight **under 20%**; moderate **up to 40%**; severe **over 40%** | `[ECP p280]` |
+| Age of onset | **30 to 35** years (ECP); mid-30s or later (CCP) | `[ECP p278; CCP p537]` |
+| Type 2 diabetes | **90%** of diabetic patients | `[CCP p538]` |
+| IL-1 tooth loss risk | **2.7**, **2.9** and **7.7** times | `[CCP p538-p539]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Generalized limit | 30% or more `[p536]` | More than 30% `[p280]` | Boundary differs |
+| Severe threshold | 5 mm or more `[p537]` | 7 mm or more `[p280]` | Conflict kept |
+| Organisms | Red complex `[p537]` | P. gingivalis, P. intermedia, Capnocytophaga, A. actinomycetemcomitans, E. corrodens, C. rectus `[p279]`; also P. gingivalis, B. forsythus, T. denticola `[p281]` | ECP broader |
+| Models of progression | Three `[p537]` | Three plus five other models `[p281]` | ECP fuller |
+| Model examples | None | Random burst: chronic adult periodontitis; asynchronous: juvenile periodontitis `[p281]` | ECP only |
+| Continuous model | Slow, constant `[p537]` | Reported in longitudinal studies, not responsive to treatment `[p281]` | ECP adds |
+| IL-1 risk figures | Science Transfer 2.9 times `[p538]`; text 2.7 and 2.9 times `[p539]` | Not given | Conflict inside CCP |
+| Treatment | Principle only `[p538]` | Nonsurgical and surgical lists `[p282]` | ECP only |
+| MCQ 2 key | Not applicable | Printed key (d) loss of lamina dura, option (b) is loss of crestal bone `[p282-p283]` | Recorded |
+| ECP Flowcharts 25.1, 25.2 | -- | Figure text did not extract `[p282]` | Unsure |"""
             }
         ],
         "comparisons": [],

@@ -1631,6 +1631,99 @@ _SCHEMATICS = {
 <line x1="204" y1="210" x2="212" y2="210" stroke="#334155" stroke-width="1.6"/>
 <line x1="404" y1="210" x2="412" y2="210" stroke="#334155" stroke-width="1.6"/>
 <text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Document trauma and disharmony for trend analysis at every maintenance visit (CCP p529)</text>
+</svg>""",
+    "perio_ch31_chronic_periodontitis_features_severity": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Chronic Periodontitis: Distribution, Bone Loss Pattern and Severity (CCP p536-p537; ECP p280)</text>
+<rect x="14" y="36" width="300" height="170" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="164" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Localized, vertical (angular) loss</text>
+<rect x="24" y="112" width="280" height="84" fill="#e2e8f0" stroke="#64748b"/>
+<rect x="57" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="57,88 83,88 75,150 65,150" fill="#fde68a" stroke="#b45309"/><rect x="117" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="117,88 143,88 135,150 125,150" fill="#fde68a" stroke="#b45309"/><rect x="177" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="177,88 203,88 195,150 185,150" fill="#fde68a" stroke="#b45309"/><rect x="237" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="237,88 263,88 255,150 245,150" fill="#fde68a" stroke="#b45309"/>
+<polygon points="143,112 177,112 177,138 160,150 143,138" fill="#ffffff" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="160" y="132" font-size="7" fill="#b91c1c" text-anchor="middle">angular</text>
+<text x="164" y="186" font-size="8.5" fill="#334155" text-anchor="middle">One site worse than neighbour: intrabony pocket; under 30% of sites</text>
+<rect x="326" y="36" width="300" height="170" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="476" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Generalized, horizontal loss</text>
+<rect x="336" y="130" width="280" height="66" fill="#e2e8f0" stroke="#64748b"/>
+<rect x="369" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="369,88 395,88 387,150 377,150" fill="#fde68a" stroke="#b45309"/><rect x="429" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="429,88 455,88 447,150 437,150" fill="#fde68a" stroke="#b45309"/><rect x="489" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="489,88 515,88 507,150 497,150" fill="#fde68a" stroke="#b45309"/><rect x="549" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="549,88 575,88 567,150 557,150" fill="#fde68a" stroke="#b45309"/>
+<text x="476" y="186" font-size="8.5" fill="#334155" text-anchor="middle">Uniform bone loss: suprabony pockets; 30% or more of sites (ECP: more than 30%)</text>
+<rect x="14" y="216" width="612" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320" y="232" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Severity by clinical attachment loss</text>
+<rect x="30" y="242" width="180" height="30" fill="#dcfce7" stroke="#15803d"/>
+<text x="120" y="255" font-size="9" fill="#14532d" text-anchor="middle" font-weight="bold">Slight 1 to 2 mm</text>
+<text x="120" y="266" font-size="7.5" fill="#14532d" text-anchor="middle">ECP: bone loss under 20%</text>
+<rect x="230" y="242" width="180" height="30" fill="#fef3c7" stroke="#b45309"/>
+<text x="320" y="255" font-size="9" fill="#78350f" text-anchor="middle" font-weight="bold">Moderate 3 to 4 mm</text>
+<text x="320" y="266" font-size="7.5" fill="#78350f" text-anchor="middle">ECP: bone loss up to 40%</text>
+<rect x="430" y="242" width="180" height="30" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="520" y="255" font-size="9" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Severe 5 mm or more (CCP)</text>
+<text x="520" y="266" font-size="7.5" fill="#7f1d1d" text-anchor="middle">ECP: 7 mm or more; bone loss over 40%</text>
+<text x="320" y="296" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale; both books' severity limits are shown</text>
+</svg>""",
+    "perio_ch31_progression_models_prevalence": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Models of Disease Progression (CCP p537; ECP p281)</text>
+<rect x="14" y="36" width="200" height="224" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="114" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Continuous</text>
+<line x1="34" y1="226" x2="34" y2="70" stroke="#334155" stroke-width="1.4"/>
+<line x1="34" y1="226" x2="196" y2="226" stroke="#334155" stroke-width="1.4"/>
+<polyline points="34,216 196,96" fill="none" stroke="#0369a1" stroke-width="3"/>
+<text x="30" y="82" font-size="7.5" fill="#334155" text-anchor="end">loss</text>
+<text x="196" y="240" font-size="7.5" fill="#334155" text-anchor="end">time</text>
+<text x="114" y="254" font-size="8" fill="#334155" text-anchor="middle">slow, constant destruction</text>
+<rect x="224" y="36" width="200" height="224" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="324" y="52" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Random (episodic burst)</text>
+<line x1="244" y1="226" x2="244" y2="70" stroke="#334155" stroke-width="1.4"/>
+<line x1="244" y1="226" x2="406" y2="226" stroke="#334155" stroke-width="1.4"/>
+<polyline points="244,214 268,214 272,196 306,196 310,170 336,170 340,148 372,148 376,124 406,124" fill="none" stroke="#b45309" stroke-width="3"/>
+<text x="324" y="254" font-size="8" fill="#334155" text-anchor="middle">bursts then none; random site, time</text>
+<rect x="434" y="36" width="192" height="224" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="530" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Asynchronous multiple burst</text>
+<line x1="452" y1="226" x2="452" y2="70" stroke="#334155" stroke-width="1.4"/>
+<line x1="452" y1="226" x2="614" y2="226" stroke="#334155" stroke-width="1.4"/>
+<polyline points="452,214 480,214 500,170 530,170 530,170 550,170 570,122 614,122" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<text x="530" y="254" font-size="8" fill="#334155" text-anchor="middle">defined periods, remission between</text>
+<text x="320" y="284" font-size="9" fill="#64748b" text-anchor="middle">Progression is measured as attachment loss over a given period; sites differ in rate (CCP p537)</text>
+</svg>""",
+    "perio_ch31_risk_factors_treatment_considerations": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Risk Factors and the Host-Bacteria Balance (CCP p537-p539)</text>
+<polygon points="320,170 296,206 344,206" fill="#94a3b8" stroke="#475569"/>
+<line x1="150" y1="150" x2="490" y2="118" stroke="#334155" stroke-width="4"/>
+<rect x="60" y="100" width="190" height="62" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="155" y="118" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Plaque side</text>
+<text x="155" y="132" font-size="8" fill="#1e293b" text-anchor="middle">red complex, calculus,</text>
+<text x="155" y="144" font-size="8" fill="#1e293b" text-anchor="middle">retentive factors</text>
+<text x="155" y="156" font-size="8" fill="#1e293b" text-anchor="middle">(overhangs, furcations, crowding)</text>
+<rect x="400" y="62" width="190" height="62" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="495" y="80" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Host response side</text>
+<text x="495" y="94" font-size="8" fill="#1e293b" text-anchor="middle">maintenance, plaque removal,</text>
+<text x="495" y="106" font-size="8" fill="#1e293b" text-anchor="middle">risk factor management</text>
+<rect x="14" y="216" width="150" height="68" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="89" y="232" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Diabetes</text>
+<text x="89" y="246" font-size="8" fill="#1e293b" text-anchor="middle">type 2 = 90% of diabetics;</text>
+<text x="89" y="258" font-size="8" fill="#1e293b" text-anchor="middle">uncontrolled type 1</text>
+<text x="89" y="270" font-size="8" fill="#1e293b" text-anchor="middle">raises destruction</text>
+<rect x="174" y="216" width="150" height="68" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="249" y="232" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Smoking</text>
+<text x="249" y="246" font-size="8" fill="#1e293b" text-anchor="middle">more loss, furcations,</text>
+<text x="249" y="258" font-size="8" fill="#1e293b" text-anchor="middle">deeper pockets, less</text>
+<text x="249" y="270" font-size="8" fill="#1e293b" text-anchor="middle">bleeding on probing</text>
+<rect x="334" y="216" width="150" height="68" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="409" y="232" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Emotional stress</text>
+<text x="409" y="246" font-size="8" fill="#1e293b" text-anchor="middle">immune effects; extent</text>
+<text x="409" y="258" font-size="8" fill="#1e293b" text-anchor="middle">and severity; first</text>
+<text x="409" y="270" font-size="8" fill="#1e293b" text-anchor="middle">linked to NUG</text>
+<rect x="494" y="216" width="132" height="68" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="560" y="232" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">IL-1 genotype</text>
+<text x="560" y="246" font-size="8" fill="#1e293b" text-anchor="middle">IL-1 alpha and beta;</text>
+<text x="560" y="258" font-size="8" fill="#1e293b" text-anchor="middle">with smoking, tooth</text>
+<text x="560" y="270" font-size="8" fill="#1e293b" text-anchor="middle">loss risk 7.7 times</text>
+<line x1="89" y1="216" x2="190" y2="170" stroke="#b45309" stroke-width="1.4"/>
+<line x1="249" y1="216" x2="230" y2="170" stroke="#b45309" stroke-width="1.4"/>
+<line x1="409" y1="216" x2="380" y2="150" stroke="#b45309" stroke-width="1.4"/>
+<line x1="560" y1="216" x2="430" y2="140" stroke="#b45309" stroke-width="1.4"/>
+<text x="320" y="296" font-size="9" fill="#64748b" text-anchor="middle">Modifying factors tilt the balance toward attachment and bone loss (CCP p538)</text>
 </svg>"""
 }
 
@@ -3515,6 +3608,132 @@ FLASHCARDS = {
         {
             "q": "Diagnostic strategy?",
             "a": "Include all sources, exclude the least likely first [CCP p529]."
+        }
+    ],
+    "perio_ch31_chronic_periodontitis_features_severity": [
+        {
+            "q": "Define chronic periodontitis.",
+            "a": "Infectious disease with inflammation in the supporting tissues, progressive attachment loss and bone loss [CCP p534; ECP p278]."
+        },
+        {
+            "q": "Former names?",
+            "a": "Adult periodontitis; slowly progressing periodontitis [CCP p534; ECP p278]."
+        },
+        {
+            "q": "Why is it site-specific?",
+            "a": "Direct site-specific effects of subgingival plaque [CCP p536]."
+        },
+        {
+            "q": "Localized versus generalized?",
+            "a": "Under 30% of sites versus 30% or more (CCP) or more than 30% (ECP) [CCP p536; ECP p280]."
+        },
+        {
+            "q": "Severity in CCP?",
+            "a": "Slight 1 to 2 mm, moderate 3 to 4 mm, severe 5 mm or more clinical attachment loss [CCP p537]."
+        },
+        {
+            "q": "Severe in ECP?",
+            "a": "7 mm or more; furcation up to grade III; bone loss over 40% [ECP p280]."
+        },
+        {
+            "q": "Vertical bone loss?",
+            "a": "Greater on one surface; angular defect, intrabony pocket [CCP p536]."
+        },
+        {
+            "q": "Horizontal bone loss?",
+            "a": "Uniform; suprabony pocket [CCP p536]."
+        },
+        {
+            "q": "Hidden inflammation?",
+            "a": "Good home care or fibrotic tissue may mask it; bleeding on probing may be the only sign [CCP p534-p535]."
+        },
+        {
+            "q": "Chronic versus aggressive?",
+            "a": "Age, rate, familial nature, absence of local factors in aggressive disease [CCP p535]."
+        }
+    ],
+    "perio_ch31_progression_models_prevalence": [
+        {
+            "q": "Is chronic periodontitis painful?",
+            "a": "Usually painless; a negative pain history does not exclude it [CCP p537]."
+        },
+        {
+            "q": "Susceptibility through life?",
+            "a": "Appears the same throughout life [CCP p537]."
+        },
+        {
+            "q": "Clinically significant when?",
+            "a": "Mid-30s or later [CCP p537]."
+        },
+        {
+            "q": "Where do rapid lesions occur?",
+            "a": "Interproximal areas and sites hard to clean [CCP p537]."
+        },
+        {
+            "q": "Continuous model?",
+            "a": "Slow, constant destruction [CCP p537]."
+        },
+        {
+            "q": "Random burst model?",
+            "a": "Short bursts then no destruction, random site and time [CCP p537]."
+        },
+        {
+            "q": "Asynchronous multiple burst?",
+            "a": "Defined periods of destruction with remission, asynchronous between teeth [CCP p537]."
+        },
+        {
+            "q": "Other ECP models?",
+            "a": "Gradual, epidemiologic, Brownian motion, random walk, autoregressive time series [ECP p281]."
+        },
+        {
+            "q": "Age-associated, not age-related?",
+            "a": "Prevalence follows duration of plaque challenge, not age itself [CCP p537]."
+        },
+        {
+            "q": "Prior history?",
+            "a": "A disease predictor, not a true risk factor [CCP p537]."
+        }
+    ],
+    "perio_ch31_risk_factors_treatment_considerations": [
+        {
+            "q": "Primary initiating agent?",
+            "a": "Plaque at the dentogingival junction [CCP p537]."
+        },
+        {
+            "q": "Red complex?",
+            "a": "P. gingivalis, T. forsythia, T. denticola [CCP p537]."
+        },
+        {
+            "q": "Specific plaque hypothesis?",
+            "a": "Increased proportions of red complex members precipitate attachment and bone loss [CCP p538]."
+        },
+        {
+            "q": "Most important retentive factor?",
+            "a": "Calculus [CCP p538]."
+        },
+        {
+            "q": "Type 2 diabetes share?",
+            "a": "90% of diabetic patients [CCP p538]."
+        },
+        {
+            "q": "Smoking effects?",
+            "a": "More loss, furcations, deeper pockets, more supragingival calculus, less bleeding [CCP p538]."
+        },
+        {
+            "q": "Stress?",
+            "a": "May influence extent and severity; first linked with necrotizing disease [CCP p539]."
+        },
+        {
+            "q": "Genetic polymorphism?",
+            "a": "IL-1alpha and IL-1beta, Northern European origin [CCP p539]."
+        },
+        {
+            "q": "IL-1 plus smoking?",
+            "a": "Tooth loss risk 7.7 times [CCP p539]."
+        },
+        {
+            "q": "ECP therapy?",
+            "a": "SRP, antimicrobials, plaque control; flap, pocket elimination, regeneration [ECP p282]."
         }
     ]
 }

@@ -241,6 +241,29 @@ CLASSIFICATION_PRESETS = {
                             "summary": "Self-reduction often possible; if discs are trapped posteriorly the mandible is locked open (CCP p525)."
                     }
             ]
+    },
+    "perio_ch31_chronic_periodontitis_features_severity": {
+            "title": "Severity of Chronic Periodontitis (Clinical Attachment Loss)",
+            "types": [
+                    {
+                            "name": "Slight (mild)",
+                            "badge": "1 to 2 mm",
+                            "hemodynamics": "ECP: bone loss under 20%",
+                            "summary": "No more than 1 to 2 mm clinical attachment loss; minimal furcation involvement (CCP p537; ECP p280)."
+                    },
+                    {
+                            "name": "Moderate",
+                            "badge": "3 to 4 mm",
+                            "hemodynamics": "ECP: bone loss up to 40%",
+                            "summary": "3 to 4 mm clinical attachment loss; early to moderate furcation involvement in ECP (CCP p537; ECP p280)."
+                    },
+                    {
+                            "name": "Severe",
+                            "badge": "5 mm or more (CCP)",
+                            "hemodynamics": "ECP: 7 mm or more, bone loss over 40%",
+                            "summary": "CCP 5 mm or more; ECP 7 mm or more with furcation up to grade III and excessive mobility (CCP p537; ECP p280)."
+                    }
+            ]
     }
 }
 
@@ -1018,6 +1041,42 @@ COMPARISON_PAIRS = [
             ["**Use**", "Difficult or strategic diagnoses", "Difficult or strategic diagnoses", "Screening only"],
             ["**Availability**", "Specialized", "Specialized", "Most readily available"]
         ]
+    },
+    {
+        "id": "comp_localized_generalized_chronic_perio",
+        "title": "Localized vs Generalized Chronic Periodontitis",
+        "table": [
+            ["**Sites with attachment and bone loss**", "Under 30%", "30% or more (CCP); more than 30% (ECP)"],
+            ["**Typical figure**", "Vertical angular defect distal to a molar", "Severe horizontal loss with molars lost"]
+        ]
+    },
+    {
+        "id": "comp_chronic_progression_models",
+        "title": "Continuous vs Random Burst vs Asynchronous Multiple-Burst Models",
+        "table": [
+            ["**Pattern**", "Slow, constant destruction", "Short bursts then no destruction", "Defined periods then remission"],
+            ["**Timing**", "Throughout the disease", "Random for site and time", "Asynchronous between teeth"],
+            ["**ECP example**", "Not responsive to treatment", "Chronic adult periodontitis", "Juvenile periodontitis"]
+        ]
+    },
+    {
+        "id": "comp_smokers_nonsmokers_chronic_perio",
+        "title": "Smokers vs Nonsmokers with Chronic Periodontitis",
+        "table": [
+            ["**Attachment and bone loss**", "More", "Less"],
+            ["**Furcation involvement**", "More", "Less"],
+            ["**Calculus**", "More supragingival, less subgingival", "Less supragingival, more subgingival"],
+            ["**Bleeding on probing**", "Less", "More"]
+        ]
+    },
+    {
+        "id": "comp_chronic_severity_ccp_ecp",
+        "title": "Severity of Chronic Periodontitis: CCP vs ECP",
+        "table": [
+            ["**Slight**", "1 to 2 mm", "1 to 2 mm; bone loss under 20%"],
+            ["**Moderate**", "3 to 4 mm", "3 to 4 mm; bone loss up to 40%"],
+            ["**Severe**", "5 mm or more", "7 mm or more; bone loss over 40%"]
+        ]
     }
 ]
 
@@ -1266,6 +1325,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Condyles lie beyond the eminentia; discs trapped posteriorly.",
         "diagnosis": "Hypermobility with the mandible locked open.",
         "viva_pearl": "Subluxation often self-reduces; the combined steepness of disc and eminentia prevents reduction here (CCP p525)."
+    },
+    {
+        "id": "spot_perio_smoker_generalized",
+        "title": "Generalized Horizontal Bone Loss with Little Inflammation in a Heavy Smoker",
+        "clue": "Minimal plaque and gingival inflammation, negligible bleeding on probing, spacing of incisors, molars already lost with furcation involvement.",
+        "diagnosis": "Generalized chronic periodontitis modified by smoking.",
+        "viva_pearl": "Smokers show more loss, more furcation involvement, deeper pockets and less bleeding on probing (CCP p536, p538)."
+    },
+    {
+        "id": "spot_perio_localized_angular",
+        "title": "Vertical Angular Defect Distal to the Maxillary First Molar",
+        "clue": "Good plaque control elsewhere; angular bone loss distal to one molar with a distobuccal furcation defect at surgery.",
+        "diagnosis": "Localized chronic periodontitis with vertical bone loss.",
+        "viva_pearl": "Localized means under 30% of sites; vertical loss goes with angular defects and intrabony pockets (CCP p536)."
     }
 ]
 

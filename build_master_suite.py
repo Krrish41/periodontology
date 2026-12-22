@@ -47,12 +47,13 @@ from content.perio_periodontal_pocket import CHAPTERS as c_perio27
 from content.perio_bone_loss_patterns import CHAPTERS as c_perio28
 from content.perio_trauma_from_occlusion import CHAPTERS as c_perio29
 from content.perio_masticatory_system_disorders import CHAPTERS as c_perio30
+from content.perio_chronic_periodontitis import CHAPTERS as c_perio31
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_cheat
+ALL_CHAPTERS = c1 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_perio31 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
