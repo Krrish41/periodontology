@@ -2698,18 +2698,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 73,
-    "readingTime": "73 min read",
+    "id": "furcation-involvement-definition-anatomy-etiology-local-factors",
+    "title": "Furcation Involvement: Definition, Anatomy, Etiology & Local Factors",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 143,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/furcation-involvement-definition-anatomy-etiology-local-factors",
+    "order": 143,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "furcation-involvement-definition-anatomy-etiology-local-factors"
+    ]
+  },
+  {
+    "id": "furcation-involvement-classification-clinical-features-diagnosis-prognosis",
+    "title": "Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 144,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/furcation-involvement-classification-clinical-features-diagnosis-prognosis",
+    "order": 144,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "furcation-involvement-classification-clinical-features-diagnosis-prognosis"
+    ]
+  },
+  {
+    "id": "management-of-furcation-involvement-by-grade",
+    "title": "Management of Furcation Involvement by Grade",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 145,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/management-of-furcation-involvement-by-grade",
+    "order": 145,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "management-of-furcation-involvement-by-grade"
+    ]
+  },
+  {
+    "id": "root-resection-hemisection-root-separation-bicuspidization",
+    "title": "Root Resection, Hemisection & Root Separation (Bicuspidization)",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 146,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/root-resection-hemisection-root-separation-bicuspidization",
+    "order": 146,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "root-resection-hemisection-root-separation-bicuspidization"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 75,
+    "readingTime": "75 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 147,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 143,
+    "order": 147,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

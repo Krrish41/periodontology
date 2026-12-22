@@ -6121,6 +6121,194 @@ _SCHEMATICS = {
 <rect x="14" y="300" width="612" height="34" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="315" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Better fill: deeper lesion, more walls, good flap coverage, smaller angle to the long axis</text>
 <text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Teal: enamel matrix derivative on the root. Dots: graft. Blue: barrier. Gray: bone</text>
+</svg>""",
+    "surg_ch68_furcation_anatomy_etiology": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Complex and Furcation Terms (after ECP p465-p466; CCP p1034)</text>
+<path d="M222.6,140 L377.4,140 Q396.4,253.4 382.6,360 Q328.8,294.4 304.0,196 Q300.0,191 296.0,196 Q271.2,294.4 217.4,360 Q203.6,253.4 222.6,140 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M217.56,52 Q258.6,42 300.0,56 Q341.4,42 382.44,52 Q395,94.0 377.4,140 L222.6,140 Q205,94.0 217.56,52 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M292,140 L308,140 L302,186 L298,186 Z" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+<line x1="196" y1="140" x2="404" y2="140" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="5,3"/>
+<path d="M186,140 L178,140 L178,196 L186,196" fill="none" stroke="#0369a1" stroke-width="1.6"/>
+<text x="172" y="166" font-size="9.5" fill="#0369a1" text-anchor="end" font-weight="bold">Root trunk</text>
+<text x="172" y="178" font-size="8.5" fill="#1e293b" text-anchor="end">(undivided region)</text>
+<path d="M186,200 L178,200 L178,360 L186,360" fill="none" stroke="#15803d" stroke-width="1.6"/>
+<text x="172" y="278" font-size="9.5" fill="#15803d" text-anchor="end" font-weight="bold">Root cones</text>
+<text x="172" y="290" font-size="8.5" fill="#1e293b" text-anchor="end">(divided region)</text>
+<path d="M62,140 L54,140 L54,360 L62,360" fill="none" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="50" y="246" font-size="9.5" fill="#6d28d9" text-anchor="end" font-weight="bold">Root</text>
+<text x="50" y="258" font-size="9.5" fill="#6d28d9" text-anchor="end" font-weight="bold">complex</text>
+<line x1="427" y1="129" x2="398" y2="140" stroke="#64748b" stroke-width="0.9"/>
+<text x="430" y="132" font-size="8.5" fill="#b91c1c" text-anchor="start" font-weight="bold">CEJ</text>
+<line x1="427" y1="159" x2="305" y2="160" stroke="#64748b" stroke-width="0.9"/>
+<text x="430" y="162" font-size="8.5" fill="#1e293b" text-anchor="start">Cervical enamel projection (grade II here)</text>
+<line x1="427" y1="191" x2="303" y2="195" stroke="#64748b" stroke-width="0.9"/>
+<text x="430" y="194" font-size="8.5" fill="#1e293b" text-anchor="start">Furcation fornix (roof), may be concave</text>
+<line x1="427" y1="221" x2="308" y2="210" stroke="#64748b" stroke-width="0.9"/>
+<text x="430" y="224" font-size="8.5" fill="#1e293b" text-anchor="start">Entrance: 81% are 1 mm or less</text>
+<line x1="427" y1="251" x2="352" y2="262" stroke="#64748b" stroke-width="0.9"/>
+<text x="430" y="254" font-size="8.5" fill="#1e293b" text-anchor="start">Inner root surface: concave</text>
+<line x1="300" y1="318" x2="272.0" y2="318.0" stroke="#b45309" stroke-width="1.6"/>
+<path d="M266,318 L272.0,321.5 L272.0,314.5 Z" fill="#b45309"/>
+<line x1="300" y1="318" x2="328.0" y2="318.0" stroke="#b45309" stroke-width="1.6"/>
+<path d="M334,318 L328.0,314.5 L328.0,321.5 Z" fill="#b45309"/>
+<line x1="427" y1="297" x2="338" y2="316" stroke="#64748b" stroke-width="0.9"/>
+<text x="430" y="300" font-size="8.5" fill="#1e293b" text-anchor="start">Divergence: increases apically</text>
+<rect x="430" y="316" width="196" height="40" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="528.0" y="331" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Enamel projections</text>
+<text x="528.0" y="343.5" font-size="8.5" fill="#1e293b" text-anchor="middle">8.6-28.6% (CCP); about 15% (ECP)</text>
+<text x="320.0" y="382" font-size="9" fill="#64748b" text-anchor="middle">Short root trunk: early involvement, easier care. Long trunk: late involvement, harder care</text>
+</svg>""",
+    "surg_ch68_furcation_classification_diagnosis": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Glickman&#x27;s Classification of Furcation Involvement (after CCP p1032-p1033; ECP p467)</text>
+<path d="M43.0,96 L129.0,96 Q140.0,160.6 133.0,236 Q102.0,189.6 90.0,120 Q86.0,115 82.0,120 Q70.0,189.6 39.0,236 Q32.0,160.6 43.0,96 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M40.2,48 Q63.0,38 86.0,52 Q109.0,38 131.8,48 Q141,70.0 129.0,96 L43.0,96 Q31,70.0 40.2,48 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M18,116 L38,116 L46,127 Q86,121 126,127 L134,116 L154,116 L154,246 L18,246 Z" fill="#d6d3d1" fill-opacity="0.75" stroke="#78716c" stroke-width="1.6"/>
+<path d="M18,102 Q40,92 52,104 Q86,111 120,104 Q132,92 154,102 L154,246 L18,246 Z" fill="#f9a8d4" fill-opacity="0.38" stroke="#be185d" stroke-width="1.6"/>
+<rect x="12" y="254" width="148" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="86.0" y="269" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Grade I</text>
+<text x="86.0" y="281.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Incipient; suprabony</text>
+<text x="86.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">No horizontal entry</text>
+<text x="86.0" y="304.5" font-size="8.5" fill="#1e293b" text-anchor="middle">No radiographic change</text>
+<path d="M199.0,96 L285.0,96 Q296.0,160.6 289.0,236 Q258.0,189.6 246.0,120 Q242.0,115 238.0,120 Q226.0,189.6 195.0,236 Q188.0,160.6 199.0,96 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M196.2,48 Q219.0,38 242.0,52 Q265.0,38 287.8,48 Q297,70.0 285.0,96 L199.0,96 Q187,70.0 196.2,48 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M174,124 L194,124 L202,150 Q242,140 282,150 L290,124 L310,124 L310,246 L174,246 Z" fill="#d6d3d1" fill-opacity="0.75" stroke="#78716c" stroke-width="1.6"/>
+<path d="M229,140 Q242,118 255,140 L259,148 L225,148 Z" fill="#1e293b" fill-opacity="0.45"/>
+<path d="M174,104 Q196,94 208,106 Q242,113 276,106 Q288,94 310,104 L310,246 L174,246 Z" fill="#f9a8d4" fill-opacity="0.38" stroke="#be185d" stroke-width="1.6"/>
+<rect x="168" y="254" width="148" height="60" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="242.0" y="269" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Grade II</text>
+<text x="242.0" y="281.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Cul-de-sac</text>
+<text x="242.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Probe enters partly</text>
+<text x="242.0" y="304.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Radiograph may miss it</text>
+<path d="M355.0,96 L441.0,96 Q452.0,160.6 445.0,236 Q414.0,189.6 402.0,120 Q398.0,115 394.0,120 Q382.0,189.6 351.0,236 Q344.0,160.6 355.0,96 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M352.2,48 Q375.0,38 398.0,52 Q421.0,38 443.8,48 Q453,70.0 441.0,96 L355.0,96 Q343,70.0 352.2,48 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M330,128 L350,128 L358,168 Q398,158 438,168 L446,128 L466,128 L466,246 L330,246 Z" fill="#d6d3d1" fill-opacity="0.75" stroke="#78716c" stroke-width="1.6"/>
+<path d="M393,122 Q398,116 403,122 L420,164 L376,164 Z" fill="#0f172a" fill-opacity="0.55"/>
+<path d="M330,106 Q352,96 364,108 Q398,115 432,108 Q444,96 466,106 L466,246 L330,246 Z" fill="#f9a8d4" fill-opacity="0.38" stroke="#be185d" stroke-width="1.6"/>
+<rect x="324" y="254" width="148" height="60" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="398.0" y="269" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Grade III</text>
+<text x="398.0" y="281.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Through-and-through</text>
+<text x="398.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Covered by gingiva</text>
+<text x="398.0" y="304.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Radiolucent</text>
+<path d="M511.0,96 L597.0,96 Q608.0,160.6 601.0,236 Q570.0,189.6 558.0,120 Q554.0,115 550.0,120 Q538.0,189.6 507.0,236 Q500.0,160.6 511.0,96 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M508.2,48 Q531.0,38 554.0,52 Q577.0,38 599.8,48 Q609,70.0 597.0,96 L511.0,96 Q499,70.0 508.2,48 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M486,146 L506,146 L514,174 Q554,164 594,174 L602,146 L622,146 L622,246 L486,246 Z" fill="#d6d3d1" fill-opacity="0.75" stroke="#78716c" stroke-width="1.6"/>
+<path d="M549,122 Q554,116 559,122 L576,170 L532,170 Z" fill="#0f172a" fill-opacity="0.9"/>
+<path d="M486,154 Q508,144 520,156 Q554,170 588,156 Q600,144 622,154 L622,246 L486,246 Z" fill="#f9a8d4" fill-opacity="0.38" stroke="#be185d" stroke-width="1.6"/>
+<rect x="480" y="254" width="148" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="554.0" y="269" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Grade IV</text>
+<text x="554.0" y="281.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Through-and-through</text>
+<text x="554.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Opening visible</text>
+<text x="554.0" y="304.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Tunnel; radiolucent</text>
+<text x="320" y="334" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Grade III test: buccal plus lingual probing equals or exceeds the buccolingual width at the furcation (CCP p1033)</text>
+<text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Pink outline: gingiva. Gray: bone. Dark area: lost interradicular bone</text>
+</svg>""",
+    "surg_ch68_furcation_treatment": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treatment of Furcation Involvement (after CCP p1035-p1041; ECP p469-p470)</text>
+<rect x="180" y="36" width="280" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="51" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Probe, sound, radiograph</text>
+<text x="320.0" y="63.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Grade, vertical loss, root trunk, neighbors</text>
+<line x1="320" y1="77" x2="98.0" y2="97.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M92,98 L98.3,100.9 L97.7,94.0 Z" fill="#475569"/>
+<line x1="320" y1="77" x2="251.8" y2="96.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M246,98 L252.7,99.7 L250.8,93.0 Z" fill="#475569"/>
+<line x1="320" y1="77" x2="394.2" y2="96.5" stroke="#475569" stroke-width="1.6"/>
+<path d="M400,98 L395.1,93.1 L393.3,99.9 Z" fill="#475569"/>
+<line x1="320" y1="77" x2="546.0" y2="97.5" stroke="#475569" stroke-width="1.6"/>
+<path d="M552,98 L546.3,94.0 L545.7,100.9 Z" fill="#475569"/>
+<rect x="14" y="100" width="150" height="80" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="89.0" y="115" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Grade I</text>
+<text x="89.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Oral hygiene</text>
+<text x="89.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling, root planing</text>
+<text x="89.0" y="150.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Odontoplasty of grooves,</text>
+<text x="89.0" y="162.0" font-size="8.5" fill="#1e293b" text-anchor="middle">overhangs, projections</text>
+<rect x="168" y="100" width="150" height="80" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="243.0" y="115" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Early grade II</text>
+<text x="243.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Localized flap</text>
+<text x="243.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoplasty</text>
+<text x="243.0" y="150.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Odontoplasty</text>
+<text x="243.0" y="162.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Limited ostectomy (ECP)</text>
+<rect x="322" y="100" width="150" height="80" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="115" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Deep grade II</text>
+<text x="397.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone grafts, GTR</text>
+<text x="397.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Citric acid with a</text>
+<text x="397.0" y="150.5" font-size="8.5" fill="#1e293b" text-anchor="middle">coronally positioned flap</text>
+<text x="397.0" y="162.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Combination</text>
+<rect x="476" y="100" width="150" height="80" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="551.0" y="115" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Grades III, IV</text>
+<text x="551.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Nonsurgical care usually</text>
+<text x="551.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">ineffective</text>
+<text x="551.0" y="150.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Regeneration: limited</text>
+<text x="551.0" y="162.0" font-size="8.5" fill="#1e293b" text-anchor="middle">success</text>
+<line x1="400" y1="181" x2="345.5" y2="203.7" stroke="#475569" stroke-width="1.6"/>
+<path d="M340,206 L346.9,206.9 L344.2,200.5 Z" fill="#475569"/>
+<line x1="552" y1="181" x2="485.7" y2="204.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M480,206 L486.8,207.3 L484.5,200.7 Z" fill="#475569"/>
+<rect x="120" y="208" width="440" height="40" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="340.0" y="223" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Is the tooth important, with enough attachment, good hygiene and low caries?</text>
+<text x="340.0" y="235.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Fused roots, untreatable canals or uniform horizontal loss count against resection</text>
+<line x1="230" y1="249" x2="175.7" y2="268.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M170,270 L176.8,271.3 L174.5,264.7 Z" fill="#475569"/>
+<line x1="450" y1="249" x2="484.7" y2="267.2" stroke="#475569" stroke-width="1.6"/>
+<path d="M490,270 L486.3,264.1 L483.1,270.3 Z" fill="#475569"/>
+<rect x="40" y="272" width="280" height="78" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="180.0" y="287" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Yes: eliminate the furcation</text>
+<text x="180.0" y="299.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Upper molar: root resection (distobuccal)</text>
+<text x="180.0" y="311.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Lower molar: hemisection or bicuspidization</text>
+<text x="180.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Endodontics first, provisional restoration, surgery</text>
+<text x="180.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Tunnel: given up because of root caries (ECP)</text>
+<rect x="360" y="272" width="260" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="490.0" y="287" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">No: extraction</text>
+<text x="490.0" y="299.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Classes III and IV with advanced loss</text>
+<text x="490.0" y="311.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Poor plaque control, high caries activity</text>
+<text x="490.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">No commitment to maintenance</text>
+<text x="490.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Consider an implant</text>
+<text x="320.0" y="394" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Prognosis: mandibular first molar good, maxillary first premolar poor (ECP p469)</text>
+<text x="320.0" y="410" font-size="9" fill="#64748b" text-anchor="middle">Aims: easier maintenance, no further attachment loss, no furcation defect</text>
+</svg>""",
+    "surg_ch68_root_resection_hemisection": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Resection, Hemisection and Bicuspidization (after CCP p1036-p1040; ECP p470)</text>
+<rect x="12" y="262" width="202" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="113.0" y="277" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Root resection</text>
+<text x="113.0" y="289.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Distobuccal root of the upper first molar</text>
+<text x="113.0" y="301.0" font-size="8.2" fill="#1e293b" text-anchor="middle">Crown and other roots stay</text>
+<text x="113.0" y="312.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Oblique cut; horizontal if vital</text>
+<rect x="220" y="262" width="202" height="62" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="321.0" y="277" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Hemisection</text>
+<text x="321.0" y="289.5" font-size="8.2" fill="#1e293b" text-anchor="middle">ECP: root and its part of the crown removed</text>
+<text x="321.0" y="301.0" font-size="8.2" fill="#1e293b" text-anchor="middle">Lower molar; distal root usually kept</text>
+<text x="321.0" y="312.5" font-size="8.2" fill="#1e293b" text-anchor="middle">CCP: any split into two portions</text>
+<rect x="428" y="262" width="202" height="62" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="529.0" y="277" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Bicuspidization</text>
+<text x="529.0" y="289.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Split, and both roots kept</text>
+<text x="529.0" y="301.0" font-size="8.2" fill="#1e293b" text-anchor="middle">Lower molar becomes two units</text>
+<text x="529.0" y="312.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Embrasure needed; may need orthodontics</text>
+<path d="M50,186 L166,186 Q172,120 150,56 Q136,56 130,120 Q124,150 116,152 Q112,150 108,120 Q104,44 92,44 Q80,44 84,120 Q82,150 76,152 Q70,140 66,110 Q58,60 48,60 Q38,64 44,120 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M50,186 L166,186 Q176,216 164,240 Q136,250 108,238 Q80,250 54,240 Q42,216 50,186 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M116,152 Q124,150 130,120 Q136,56 150,56 Q172,120 167,178 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="4,3"/>
+<line x1="108" y1="146" x2="178" y2="184" stroke="#b91c1c" stroke-width="2.6"/>
+<text x="176" y="60" font-size="9" fill="#b91c1c" text-anchor="start" font-weight="bold">DB root</text>
+<text x="108" y="38" font-size="8.5" fill="#64748b" text-anchor="middle">Upper molar</text>
+<path d="M270.12,116 L369.88,116 Q382.0,178.4 372.92,246 Q338.56,204.4 324.0,142 Q320.0,137 316.0,142 Q301.44,204.4 267.08,246 Q258.0,178.4 270.12,116 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M266.872,58 Q293.32,48 320.0,62 Q346.68,48 373.128,58 Q383,85.0 369.88,116 L270.12,116 Q257,85.0 266.872,58 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M258,50 L320,50 L320,142 Q306,200 268,250 L248,250 Q256,150 258,50 Z" fill="#fecaca" fill-opacity="0.75" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="320" y1="44" x2="320" y2="146" stroke="#b91c1c" stroke-width="2.6"/>
+<text x="288" y="40" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Mesial half out</text>
+<text x="356" y="40" font-size="8.5" fill="#15803d" text-anchor="middle" font-weight="bold">Distal kept</text>
+<path d="M462,116 L512,116 Q514,170 494,246 Q472,246 460,180 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M460,58 Q474,48 487,62 Q500,48 514,58 Q520,90 512,116 L462,116 Q454,90 460,58 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M546,116 L596,116 Q598,170 592,246 Q570,246 552,180 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M544,58 Q558,48 571,62 Q584,48 598,58 Q604,90 596,116 L546,116 Q538,90 544,58 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<line x1="516" y1="200" x2="512.0" y2="200.0" stroke="#15803d" stroke-width="1.6"/>
+<path d="M506,200 L512.0,203.5 L512.0,196.5 Z" fill="#15803d"/>
+<line x1="530" y1="200" x2="538.0" y2="200.0" stroke="#15803d" stroke-width="1.6"/>
+<path d="M544,200 L538.0,196.5 L538.0,203.5 Z" fill="#15803d"/>
+<text x="528" y="40" font-size="8.5" fill="#15803d" text-anchor="middle" font-weight="bold">Two premolar-like units</text>
+<text x="320.0" y="346" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Finish endodontic treatment before resection whenever possible</text>
+<text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Red dashed: part removed. Cut metal restorations before raising the flap (CCP p1038)</text>
 </svg>"""
 }
 
@@ -13429,6 +13617,302 @@ FLASHCARDS = {
         {
             "q": "Who described the classic combined technique in 1988?",
             "a": "Schallhorn and McClain [CCP p1022]."
+        }
+    ],
+    "surg_ch68_furcation_anatomy_etiology": [
+        {
+            "q": "Define furcation involvement.",
+            "a": "Commonly occurring conditions in which the bifurcations and trifurcations of multirooted teeth are invaded by the disease process [ECP p465]."
+        },
+        {
+            "q": "Give the AAP 2001 definition.",
+            "a": "Pathologic resorption of bone within the furcation [ECP p465]."
+        },
+        {
+            "q": "What is the primary cause?",
+            "a": "Bacterial plaque and the inflammation it causes [CCP p1031; ECP p466]."
+        },
+        {
+            "q": "What is the root trunk?",
+            "a": "The undivided region between the CEJ and the separation of the roots [ECP p465]."
+        },
+        {
+            "q": "What is the furcation fornix?",
+            "a": "The roof of the furcation [ECP p465]."
+        },
+        {
+            "q": "What is the root complex?",
+            "a": "The part of the tooth apical to the CEJ [ECP p465]."
+        },
+        {
+            "q": "What is the coefficient of separation?",
+            "a": "The length of the root cones in relation to the root complex [ECP p466]."
+        },
+        {
+            "q": "How wide are most furcation entrances?",
+            "a": "81% are 1 mm or less [CCP p1032]."
+        },
+        {
+            "q": "Why does a short root trunk matter?",
+            "a": "The furcation is involved early but is easier to maintain and operate [CCP p1034; ECP p466]."
+        },
+        {
+            "q": "How often do cervical enamel projections occur?",
+            "a": "8.6% to 28.6% of molars in CCP and about 15% in ECP [CCP p1034; ECP p466]."
+        },
+        {
+            "q": "Who classified them?",
+            "a": "Masters and Hoskins in 1964 [CCP p1034; ECP p466]."
+        },
+        {
+            "q": "What is a grade III enamel projection?",
+            "a": "It extends horizontally into the furcation [CCP p1034; ECP p467]."
+        },
+        {
+            "q": "Which teeth show them most?",
+            "a": "Mandibular and maxillary second molars [CCP p1034]."
+        },
+        {
+            "q": "How do furcation ridges run?",
+            "a": "Mesiodistally in lower and buccolingually in upper molars [ECP p466]."
+        },
+        {
+            "q": "How far is the roof from the CEJ in maxillary first molars?",
+            "a": "4.5 mm apical to it [ECP p466]."
+        },
+        {
+            "q": "What is the benefit of root concavities?",
+            "a": "More attachment area and resistance to torque [ECP p466]."
+        },
+        {
+            "q": "Why are accessory canals important?",
+            "a": "They can cause endoperio communication [ECP p467]."
+        }
+    ],
+    "surg_ch68_furcation_classification_diagnosis": [
+        {
+            "q": "Name Glickman's four grades.",
+            "a": "Incipient, cul-de-sac, through-and-through covered by gingiva, and through-and-through visible [CCP p1032-p1033; ECP p467]."
+        },
+        {
+            "q": "What kind of pocket is in grade I?",
+            "a": "Suprabony [CCP p1032; ECP p467]."
+        },
+        {
+            "q": "Why is grade II called a cul-de-sac?",
+            "a": "Part of the bone remains, so the probe enters only partly [CCP p1032; ECP p467]."
+        },
+        {
+            "q": "How do grades III and IV differ?",
+            "a": "In grade IV the gingiva has receded and the opening is visible [CCP p1033; ECP p467]."
+        },
+        {
+            "q": "How can grade III be confirmed if the probe does not pass through?",
+            "a": "Buccal plus lingual probing equals or exceeds the buccolingual width at the furcation [CCP p1033]."
+        },
+        {
+            "q": "Classify by Hamp et al.",
+            "a": "Degree I under 3 mm, degree II over 3 mm, degree III through-and-through [ECP p468]."
+        },
+        {
+            "q": "Classify by Tarnow and Fletcher.",
+            "a": "Subgroup A 0 to 3 mm, B 4 to 7 mm, C 7 mm or more of vertical loss [ECP p467]."
+        },
+        {
+            "q": "What is the Ramfjord and Ash cut-off?",
+            "a": "2 mm, or one-third of the tooth width [ECP p468]."
+        },
+        {
+            "q": "How does Fedi's classification work?",
+            "a": "Glickman's grades with grade II split at 3 mm [ECP p468]."
+        },
+        {
+            "q": "Which furcation site is most common?",
+            "a": "The mandibular first molar [ECP p468]."
+        },
+        {
+            "q": "Which probe is used?",
+            "a": "The curved, graduated Nabers probe [ECP p469]."
+        },
+        {
+            "q": "From which side is the mesial furcation of an upper molar probed?",
+            "a": "From the palatal side [ECP p469]."
+        },
+        {
+            "q": "Which maxillary furcation is most often involved?",
+            "a": "The distal [ECP p469]."
+        },
+        {
+            "q": "What is the role of radiographs?",
+            "a": "Only to confirm the findings of probing [ECP p469]."
+        },
+        {
+            "q": "Why may a radiograph miss a grade II maxillary furcation?",
+            "a": "The roots overlap [CCP p1032-p1033]."
+        },
+        {
+            "q": "Which furcated tooth has the worst prognosis?",
+            "a": "The maxillary first premolar [ECP p469]."
+        },
+        {
+            "q": "Which has a good prognosis?",
+            "a": "The mandibular first molar [ECP p469]."
+        },
+        {
+            "q": "What must be prevented for long-term success?",
+            "a": "Caries in the furcation [CCP p1043]."
+        },
+        {
+            "q": "What are the keys to long-term success?",
+            "a": "Thorough diagnosis, good oral hygiene, and careful surgical and restorative management [CCP p1043]."
+        }
+    ],
+    "surg_ch68_furcation_treatment": [
+        {
+            "q": "What are the objectives of furcation therapy?",
+            "a": "To facilitate maintenance, prevent further attachment loss and obliterate the defect [CCP p1035]."
+        },
+        {
+            "q": "Name the two approaches to treatment.",
+            "a": "Traditional and reconstructive or regenerative [ECP p469]."
+        },
+        {
+            "q": "How is grade I treated?",
+            "a": "Oral hygiene, scaling and root planing, with odontoplasty where needed [CCP p1035; ECP p469]."
+        },
+        {
+            "q": "What is odontoplasty for?",
+            "a": "Reshaping the tooth, such as a facial groove, to prevent plaque accumulation [ECP p469]."
+        },
+        {
+            "q": "How is a shallow grade II treated?",
+            "a": "A flap with osteoplasty and odontoplasty [CCP p1035; ECP p469]."
+        },
+        {
+            "q": "Which grade responds best to regeneration?",
+            "a": "Grade II [ECP p470]."
+        },
+        {
+            "q": "Name five regenerative options in grade II.",
+            "a": "Autogenous bone, allografts, alloplasts, citric acid with a coronally positioned flap, and GTR [ECP p470]."
+        },
+        {
+            "q": "Why is nonsurgical therapy ineffective in advanced furcations?",
+            "a": "The surfaces cannot be instrumented adequately [CCP p1035]."
+        },
+        {
+            "q": "What is tunnel preparation?",
+            "a": "Opening the furcation completely to give access for hygiene [ECP p470, p595]."
+        },
+        {
+            "q": "Why was it abandoned?",
+            "a": "Increased root caries [ECP p470]."
+        },
+        {
+            "q": "How well do grades III and IV regenerate?",
+            "a": "Success is limited [ECP p470]."
+        },
+        {
+            "q": "Which furcation defects suit reconstruction?",
+            "a": "Those with deep two-walled or significant three-walled components [CCP p1039]."
+        },
+        {
+            "q": "Why is regeneration limited in furcations?",
+            "a": "Tooth surfaces bound the area, so blood supply is less [CCP p1040]."
+        },
+        {
+            "q": "When is extraction preferred?",
+            "a": "Class III or IV with advanced loss and poor plaque control, high caries or no commitment to maintenance [CCP p1039]."
+        },
+        {
+            "q": "What has changed planning for teeth with a poor prognosis?",
+            "a": "Osseointegrated implants [CCP p1041]."
+        },
+        {
+            "q": "Name four factors that decide therapy.",
+            "a": "Degree of involvement, crown-root ratio, root separation and strategic value of the tooth [ECP p469]."
+        }
+    ],
+    "surg_ch68_root_resection_hemisection": [
+        {
+            "q": "Define root resection.",
+            "a": "The surgical removal of all or a portion of the root before or after endodontic treatment [ECP p470]."
+        },
+        {
+            "q": "Define hemisection.",
+            "a": "Splitting a two-rooted tooth into two portions in CCP; removal of a root with the associated part of the crown in ECP [CCP p1036; ECP p470]."
+        },
+        {
+            "q": "What is bicuspidization?",
+            "a": "Sectioning of the root complex with maintenance of all roots [ECP p470]."
+        },
+        {
+            "q": "Which root is resected most often?",
+            "a": "The distobuccal root of the maxillary first molar [CCP p1037; ECP p470]."
+        },
+        {
+            "q": "On which teeth is hemisection usually done?",
+            "a": "Mandibular molars [CCP p1036; ECP p470]."
+        },
+        {
+            "q": "Which root of a hemisected lower molar is usually kept?",
+            "a": "The distal root [CCP p1036]."
+        },
+        {
+            "q": "Why is the mesial root often removed?",
+            "a": "Its anatomy makes endodontic and restorative care difficult [CCP p1036]."
+        },
+        {
+            "q": "When should endodontics be done?",
+            "a": "Preferably before resection [CCP p1035; ECP p470]."
+        },
+        {
+            "q": "Name the three phases of treatment.",
+            "a": "Endodontic, restorative and surgical [ECP p470]."
+        },
+        {
+            "q": "Why cut horizontally in a vital resection?",
+            "a": "It exposes less pulp and causes less postoperative pain [CCP p1038; ECP p470]."
+        },
+        {
+            "q": "Which bur is used?",
+            "a": "A high-speed, surgical-length fissure or cross-cut fissure carbide bur [CCP p1038]."
+        },
+        {
+            "q": "Where does the cut start?",
+            "a": "Just apical to the contact point [CCP p1038; ECP p470]."
+        },
+        {
+            "q": "What guides the angle of the cut?",
+            "a": "A curved periodontal probe in the furcation [CCP p1038]."
+        },
+        {
+            "q": "When is a metal restoration sectioned?",
+            "a": "Before flap elevation [CCP p1038]."
+        },
+        {
+            "q": "Name four contraindications.",
+            "a": "Poor oral hygiene, systemic disease, fused roots and endodontically untreatable roots [ECP p470]."
+        },
+        {
+            "q": "Which bone loss pattern does not suit resection?",
+            "a": "Uniform advanced horizontal bone loss [CCP p1036]."
+        },
+        {
+            "q": "State the first rule for choosing a root.",
+            "a": "Remove the root that eliminates the furcation and leaves a maintainable form [CCP p1036]."
+        },
+        {
+            "q": "What is done to the occlusion afterwards?",
+            "a": "Keep centric holds and remove eccentric forces over the resected area [CCP p1039]."
+        },
+        {
+            "q": "Why may orthodontics be needed after bicuspidization?",
+            "a": "To separate the roots and give an adequate embrasure [CCP p1037]."
+        },
+        {
+            "q": "Who summarized the indications for root resection?",
+            "a": "Bassaraba [CCP p1035]."
         }
     ]
 }

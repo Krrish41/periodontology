@@ -1059,6 +1059,26 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Emdogain vehicle | Polypropylene liquid `[p1015]` | Propylene liquid `[p426]` | As printed |
 | GTR contraindication | Not given | Thickness of attached gingiva "< 5 mm" `[p424]` | Probable misprint |
 | Alloplastic graft, glossary | Not given | One entry repeats the allograft definition `[p574]` | Misprint |"""
+            },
+            {
+                "title": "44. Surgical Therapy, Ch 68 Furcation Involvement: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Furcation entrance | **81%** are 1 mm or less; **58%** are 0.75 mm or less | `[CCP p1032]` |
+| Roof of upper first molar furcation | Concave in **50%**; **4.5 mm** apical to CEJ | `[ECP p466]` |
+| Hamp et al. (1975) | Under 3 mm, over 3 mm, through | `[ECP p468]` |
+| Tarnow and Fletcher (1984) | A **0-3**, B **4-7**, C **7 mm or more** | `[ECP p467]` |
+| Ramfjord and Ash (1979) | Cut-off **2 mm** (one-third of tooth width) | `[ECP p468]` |
+| Most common site | Mandibular first molar | `[ECP p468]` |
+| Most common resection | Distobuccal root, maxillary first molar | `[CCP p1037; ECP p470]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Hemisection | Splitting a two-rooted tooth; same as bicuspidization `[p1036]` | Removal of a root with its part of the crown `[p470]`; glossary prints both `[p583]` | State both |
+| Enamel projections | 8.6% to 28.6% of molars `[p1034]` | About 15% of molars `[p466]` | Both kept |
+| Resection range | Grade II to IV `[p1035]` | Class II or III `[p470]`; also "severe grades II to IV" `[p470]` | Both kept |
+| Tarnow and Fletcher | Named only `[p1033]` | 7 mm falls in both B and C `[p467]` | As printed |
+| Tunnel preparation | Not described in this chapter | Not performed anymore `[p470]`, yet listed as an osteoplasty indication `[p418]` | Differs inside ECP |"""
             }
         ],
         "comparisons": [],

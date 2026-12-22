@@ -3269,6 +3269,170 @@ CLASSIFICATION_PRESETS = {
                 "summary": "PerioGlas and BioGran (CCP p1022; ECP p430)."
             }
         ]
+    },
+    "surg_ch68_furcation_anatomy_etiology": {
+        "title": "Cervical Enamel Projections and Anatomic Factors",
+        "types": [
+            {
+                "name": "Enamel projection grade I",
+                "badge": "Toward the furcation",
+                "hemodynamics": "From the CEJ",
+                "summary": "Extends toward the entrance (CCP p1034; ECP p466)."
+            },
+            {
+                "name": "Enamel projection grade II",
+                "badge": "Reaches the entrance",
+                "hemodynamics": "No horizontal part",
+                "summary": "Does not enter the furcation (CCP p1034; ECP p466)."
+            },
+            {
+                "name": "Enamel projection grade III",
+                "badge": "Enters",
+                "hemodynamics": "Horizontal",
+                "summary": "Extends into the furcation (CCP p1034; ECP p467)."
+            },
+            {
+                "name": "Short root trunk",
+                "badge": "Early involvement",
+                "hemodynamics": "Easier access",
+                "summary": "Little attachment loss opens the furcation (CCP p1034; ECP p466)."
+            },
+            {
+                "name": "Long root trunk",
+                "badge": "Late involvement",
+                "hemodynamics": "Harder access",
+                "summary": "May not suit treatment once involved (CCP p1034; ECP p466)."
+            },
+            {
+                "name": "Accessory canals",
+                "badge": "Pulp link",
+                "hemodynamics": "Endo-perio",
+                "summary": "Can cause endoperio communication (ECP p467)."
+            }
+        ]
+    },
+    "surg_ch68_furcation_classification_diagnosis": {
+        "title": "Classifications of Furcation Involvement",
+        "types": [
+            {
+                "name": "Glickman I",
+                "badge": "Incipient",
+                "hemodynamics": "Suprabony",
+                "summary": "No horizontal component, no radiographic change (CCP p1032; ECP p467)."
+            },
+            {
+                "name": "Glickman II",
+                "badge": "Cul-de-sac",
+                "hemodynamics": "Partial",
+                "summary": "Some bone remains attached (CCP p1032; ECP p467)."
+            },
+            {
+                "name": "Glickman III",
+                "badge": "Through",
+                "hemodynamics": "Covered",
+                "summary": "Opening hidden by soft tissue (CCP p1033; ECP p467)."
+            },
+            {
+                "name": "Glickman IV",
+                "badge": "Through",
+                "hemodynamics": "Visible",
+                "summary": "Gingiva has receded; a tunnel (CCP p1033; ECP p467)."
+            },
+            {
+                "name": "Hamp et al.",
+                "badge": "Horizontal",
+                "hemodynamics": "3 mm",
+                "summary": "Degree I under 3 mm, II over 3 mm, III through (ECP p468)."
+            },
+            {
+                "name": "Tarnow and Fletcher",
+                "badge": "Vertical",
+                "hemodynamics": "0-3, 4-7, 7+ mm",
+                "summary": "Subgroups A, B and C (ECP p467)."
+            }
+        ]
+    },
+    "surg_ch68_furcation_treatment": {
+        "title": "Treatment by Grade",
+        "types": [
+            {
+                "name": "Grade I",
+                "badge": "Conservative",
+                "hemodynamics": "Scaling, odontoplasty",
+                "summary": "Inflammation control is usually enough (CCP p1035; ECP p469)."
+            },
+            {
+                "name": "Early grade II",
+                "badge": "Reshape",
+                "hemodynamics": "Flap",
+                "summary": "Osteoplasty and odontoplasty (CCP p1035; ECP p469)."
+            },
+            {
+                "name": "Deep grade II",
+                "badge": "Regenerate",
+                "hemodynamics": "Grafts, GTR",
+                "summary": "Best grade for regeneration (ECP p470)."
+            },
+            {
+                "name": "Grades III and IV",
+                "badge": "Eliminate",
+                "hemodynamics": "Resect or separate",
+                "summary": "Nonsurgical care usually ineffective (CCP p1035; ECP p470)."
+            },
+            {
+                "name": "Tunnel preparation",
+                "badge": "Abandoned",
+                "hemodynamics": "Root caries",
+                "summary": "Opened the furcation for access (ECP p470)."
+            },
+            {
+                "name": "Extraction",
+                "badge": "Last option",
+                "hemodynamics": "Implant",
+                "summary": "Advanced loss with poor plaque control (CCP p1039-p1041)."
+            }
+        ]
+    },
+    "surg_ch68_root_resection_hemisection": {
+        "title": "Resection Procedures and Phases",
+        "types": [
+            {
+                "name": "Root resection",
+                "badge": "Root out",
+                "hemodynamics": "Crown stays",
+                "summary": "Usually the distobuccal root of the upper first molar (CCP p1037; ECP p470)."
+            },
+            {
+                "name": "Hemisection",
+                "badge": "Half out (ECP)",
+                "hemodynamics": "Lower molar",
+                "summary": "CCP uses the word for any split into two (CCP p1036; ECP p470)."
+            },
+            {
+                "name": "Bicuspidization",
+                "badge": "Both kept",
+                "hemodynamics": "Lower molar",
+                "summary": "Root separation (CCP p1036; ECP p470)."
+            },
+            {
+                "name": "Endodontic phase",
+                "badge": "First",
+                "hemodynamics": "Before surgery",
+                "summary": "Precise flap closure and recontouring (ECP p470)."
+            },
+            {
+                "name": "Restorative phase",
+                "badge": "Second",
+                "hemodynamics": "Provisional",
+                "summary": "Provisional restoration (ECP p470)."
+            },
+            {
+                "name": "Surgical phase",
+                "badge": "Third",
+                "hemodynamics": "Flap, cut, elevate",
+                "summary": "Then odontoplasty and sutures (CCP p1037-p1039; ECP p470)."
+            }
+        ]
     }
 }
 
@@ -7350,6 +7514,255 @@ COMPARISON_PAIRS = [
                 "Osteoconductive"
             ]
         ]
+    },
+    {
+        "id": "comp_short_vs_long_root_trunk",
+        "title": "Short vs Long Root Trunk",
+        "table": [
+            [
+                "**Feature**",
+                "**Short root trunk**",
+                "**Long root trunk**"
+            ],
+            [
+                "**Furcation involved**",
+                "Early",
+                "Late"
+            ],
+            [
+                "**Attachment lost first**",
+                "Little",
+                "Much; with short roots, most of it"
+            ],
+            [
+                "**Access after exposure**",
+                "Easier",
+                "Harder"
+            ],
+            [
+                "**Surgery**",
+                "Some procedures are easier",
+                "May not be suitable for treatment"
+            ]
+        ]
+    },
+    {
+        "id": "comp_glickman_s_grades_i_to_iv",
+        "title": "Glickman's Grades I to IV",
+        "table": [
+            [
+                "**Feature**",
+                "**Grade I**",
+                "**Grade II**",
+                "**Grade III**",
+                "**Grade IV**"
+            ],
+            [
+                "**Name**",
+                "Incipient",
+                "Cul-de-sac",
+                "Through, covered",
+                "Through, visible"
+            ],
+            [
+                "**Interradicular bone**",
+                "Slight loss",
+                "Partly lost",
+                "Completely lost",
+                "Completely lost"
+            ],
+            [
+                "**Probe**",
+                "No horizontal entry",
+                "Partial entry",
+                "Through, may be blocked",
+                "Passes readily"
+            ],
+            [
+                "**Gingiva**",
+                "Covers",
+                "Covers",
+                "Covers or fills opening",
+                "Receded"
+            ],
+            [
+                "**Radiograph**",
+                "No change",
+                "May or may not show",
+                "Radiolucent",
+                "Radiolucent"
+            ]
+        ]
+    },
+    {
+        "id": "comp_glickman_vs_hamp_vs_tarnow_and_fletcher",
+        "title": "Glickman vs Hamp vs Tarnow and Fletcher",
+        "table": [
+            [
+                "**Feature**",
+                "**Glickman (1953)**",
+                "**Hamp et al. (1975)**",
+                "**Tarnow and Fletcher (1984)**"
+            ],
+            [
+                "**Basis**",
+                "Horizontal spread and visibility",
+                "Horizontal loss in millimeters",
+                "Vertical loss from the roof"
+            ],
+            [
+                "**Classes**",
+                "Grades I to IV",
+                "Degrees I to III",
+                "Subgroups A, B, C"
+            ],
+            [
+                "**Cut-off**",
+                "None in millimeters",
+                "3 mm",
+                "3 mm and 7 mm"
+            ]
+        ]
+    },
+    {
+        "id": "comp_treatment_of_furcations_by_grade",
+        "title": "Treatment of Furcations by Grade",
+        "table": [
+            [
+                "**Feature**",
+                "**Grade I**",
+                "**Grade II**",
+                "**Grades III and IV**"
+            ],
+            [
+                "**Mainstay**",
+                "Hygiene, scaling, root planing",
+                "Flap, osteoplasty, odontoplasty",
+                "Resection, separation or extraction"
+            ],
+            [
+                "**Regeneration**",
+                "Not needed",
+                "Best chance of success",
+                "Limited success"
+            ],
+            [
+                "**Nonsurgical care alone**",
+                "Effective",
+                "Not enough in advanced defects",
+                "Usually ineffective"
+            ],
+            [
+                "**Extra step**",
+                "Remove overhangs, grooves, enamel projections",
+                "Grafts, GTR, citric acid with coronal flap",
+                "Endodontics and restoration"
+            ]
+        ]
+    },
+    {
+        "id": "comp_traditional_vs_regenerative_furcation_therapy",
+        "title": "Traditional vs Regenerative Furcation Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Traditional**",
+                "**Regenerative**"
+            ],
+            [
+                "**Aim**",
+                "Stop progression, allow plaque control",
+                "Rebuild lost periodontium"
+            ],
+            [
+                "**Methods**",
+                "Scaling, odontoplasty, osteoplasty, resection",
+                "Grafts, GTR, root conditioning"
+            ],
+            [
+                "**Best grade**",
+                "All",
+                "Grade II"
+            ]
+        ]
+    },
+    {
+        "id": "comp_root_resection_vs_hemisection_vs_bicuspidization",
+        "title": "Root Resection vs Hemisection vs Bicuspidization",
+        "table": [
+            [
+                "**Feature**",
+                "**Root resection**",
+                "**Hemisection**",
+                "**Bicuspidization**"
+            ],
+            [
+                "**What is removed**",
+                "Root only",
+                "Root with its part of the crown (ECP)",
+                "Nothing"
+            ],
+            [
+                "**What is kept**",
+                "Crown and other roots",
+                "Other half of the tooth",
+                "Both halves"
+            ],
+            [
+                "**Usual tooth**",
+                "Maxillary first molar, distobuccal root",
+                "Mandibular molar",
+                "Mandibular molar"
+            ],
+            [
+                "**Cut**",
+                "Oblique; horizontal if vital",
+                "Vertical, faciolingual",
+                "Vertical, faciolingual"
+            ],
+            [
+                "**CCP usage**",
+                "Same",
+                "Same word for any split into two",
+                "Same as hemisection"
+            ]
+        ]
+    },
+    {
+        "id": "comp_vital_vs_endodontically_treated_root_resection",
+        "title": "Vital vs Endodontically Treated Root Resection",
+        "table": [
+            [
+                "**Feature**",
+                "**Vital**",
+                "**Endodontically treated**"
+            ],
+            [
+                "**Preference**",
+                "Only if unavoidable",
+                "Preferred"
+            ],
+            [
+                "**Cut**",
+                "More horizontal",
+                "Oblique"
+            ],
+            [
+                "**Pulp exposed**",
+                "Less with a horizontal cut",
+                "Already treated"
+            ],
+            [
+                "**Root removal**",
+                "Harder",
+                "Easier"
+            ],
+            [
+                "**Stump**",
+                "Removed later by odontoplasty",
+                "Shaped at surgery"
+            ]
+        ]
     }
 ]
 
@@ -8137,6 +8550,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Applied after EDTA conditioning and a saline rinse.",
         "diagnosis": "Enamel matrix derivative (Emdogain).",
         "viva_pearl": "90% amelogenin; induces acellular cementum (CCP p1014-p1015; ECP p426)."
+    },
+    {
+        "id": "spot_nabers_probe",
+        "title": "Curved Probe with Graduations Entering Between Roots",
+        "clue": "Passed from the palatal side for the mesial furcation of an upper molar.",
+        "diagnosis": "Nabers furcation probe.",
+        "viva_pearl": "The distal maxillary furcation can be probed from the buccal or palatal side (ECP p469)."
+    },
+    {
+        "id": "spot_furcation_radiolucency",
+        "title": "Radiolucent Area in the Crotch of a Lower Molar",
+        "clue": "Opening not visible in the mouth because gingiva covers it.",
+        "diagnosis": "Grade III furcation involvement (Glickman).",
+        "viva_pearl": "Radiographs of grades III and IV look essentially the same; visibility separates them (CCP p1033; ECP p467)."
+    },
+    {
+        "id": "spot_bicuspidized_molar",
+        "title": "Lower Molar Restored as Two Premolar-Shaped Crowns",
+        "clue": "One root under each crown with an embrasure between them.",
+        "diagnosis": "Bicuspidization (root separation).",
+        "viva_pearl": "All roots are kept; in ECP hemisection removes one (CCP p1036; ECP p470)."
     }
 ]
 
