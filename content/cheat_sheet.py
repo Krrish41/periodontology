@@ -610,6 +610,39 @@ CHAPTERS = [
 | Abnormal color | Under gingival excess `[p148]` | Separate item `[p73]` | Both kept |
 | Refractory, juvenile periodontitis | Dropped `[p145]` | Still in Table 4.2 `[p73]`; dropped `[p74]` | Conflict inside ECP |
 | 1988, Genco, Ranney systems | Not given | Given `[p69-p70]` | ECP only |"""
+            },
+            {
+                "title": "24. Classification, Ch 8 Epidemiology and Indices: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Sensitivity; specificity | A/(A+C); D/(B+D) | `[CCP p153]` |
+| Gingival index | **1963**; 0-3; mild **0.1-1.0**, moderate **1.1-2.0**, severe **2.1-3.0** | `[CCP p155-p156; ECP p78-p79]` |
+| PMA; SBI; PBI | **1944**; **1971** (0-5); **1977** (0-4) | `[ECP p78-p79]` |
+| Periodontal index | **1956**; 0, 1, 2, (4), 6, 8 | `[CCP p160; ECP p80]` |
+| Periodontal disease index | **1959**; teeth 16, 21, 24, 36, 41, 44 | `[CCP p160; ECP p80]` |
+| OHI-S | **1964**; good **0-1.2**, fair **1.3-3.0**, poor **3.1-6.0** | `[ECP p82]` |
+| Plaque index; Turesky | **1964** (0-3); **1970** (0-5) | `[ECP p82-p83]` |
+| Plaque control record goal | Under **10%** | `[ECP p84]` |
+| Gingival bleeding, NHANES III | **54%**; peak **63%** at 13-17 | `[CCP p156-p157]` |
+| Experimental gingivitis | **12** subjects, **10-21 days**, GI **0.27 to 1.05** | `[CCP p159]` |
+| Attachment loss over 3 mm; pockets over 4 mm | **53.1%**; **23.1%** | `[CCP p162-p163]` |
+| Smoking; diabetes (Pima) | Up to **5 times**; **3 times** | `[CCP p166]` |
+| No bleeding on probing | Predictive value **0.972** | `[CCP p167]` |
+| Aggressive, localized; generalized | **0.53%**; **0.13%** | `[CCP p168]` |
+| Depressed neutrophil chemotaxis | **70-75%** of localized cases | `[CCP p169]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Cross-sectional study | Descriptive `[p152]` | Listed under analytical `[p75]` | Conflict kept |
+| Definition of epidemiology | Distribution and determinants, applied to control `[p151]` | Health and disease in populations and influences `[p75]` | Both quoted |
+| PI score 4 | Not in the box `[p160]` | When radiographs are available `[p80]` | ECP fuller |
+| PDI sites | Mesial, facial, distal, lingual `[p161]` | Buccal and mesial `[p81]` | Conflict kept |
+| Sulcus bleeding index author | -- | Muhlemann and Mazor `[p77]`; Muhlemann and Son `[p79]` | Conflict inside ECP |
+| PTNS class C pocket | -- | Over 5 mm in table; 5 mm or deeper in text `[p86]` | Conflict inside ECP |
+| Threshold for the 53% figure | Over 3 mm `[p162]`; 3 mm or more `[p165]` | -- | Difference inside CCP |
+| Table 8-2 | Lines shifted between columns `[p158]` | -- | Check the page |
+| Plaque, calculus, mobility, CPITN indices | Not described | Described `[p81-p86]` | ECP only |
+| Diagnostic tests, risk, surveys | Described `[p152-p169]` | Not described | CCP only |"""
             }
         ],
         "comparisons": [],

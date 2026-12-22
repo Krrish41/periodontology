@@ -2974,6 +2974,278 @@ _SCHEMATICS = {
 <text x="530" y="266" font-size="8.5" fill="#1e293b" text-anchor="middle">infections merge: intrabony</text>
 <text x="530" y="278" font-size="8.5" fill="#1e293b" text-anchor="middle">defect</text>
 <text x="320" y="304" font-size="9" fill="#64748b" text-anchor="middle">Control the endodontic infection before definitive periodontal treatment</text>
+</svg>""",
+    "class_ch08_epidemiology_study_designs": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Epidemiologic Study Designs and the Randomized Trial (ECP p75-p76; CCP p152)</text>
+<rect x="90" y="40" width="220" height="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="200.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Epidemiologic studies</text>
+<line x1="150" y1="68" x2="110" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110,88 117.0,87.8 114.3,82.5" fill="#475569"/>
+<line x1="250" y1="68" x2="300" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="300,88 295.2,82.9 293.0,88.4" fill="#475569"/>
+<rect x="14" y="88" width="190" height="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="104" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Observational</text>
+<rect x="214" y="88" width="190" height="28" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="309.0" y="104" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Experimental</text>
+<rect x="14" y="126" width="190" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="142" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Cross-sectional</text>
+<text x="109.0" y="156" font-size="8.5" fill="#1e293b" text-anchor="middle">one time point: prevalence</text>
+<rect x="14" y="176" width="190" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="192" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Case-control</text>
+<text x="109.0" y="206" font-size="8.5" fill="#1e293b" text-anchor="middle">effect to cause: rare disease</text>
+<rect x="14" y="226" width="190" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="242" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Cohort</text>
+<text x="109.0" y="256" font-size="8.5" fill="#1e293b" text-anchor="middle">exposure to disease: incidence</text>
+<rect x="214" y="126" width="190" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="309.0" y="142" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Randomized clinical trial</text>
+<text x="309.0" y="156" font-size="8.5" fill="#1e293b" text-anchor="middle">controlled exposure</text>
+<rect x="214" y="176" width="190" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="309.0" y="192" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Field trials (ECP)</text>
+<text x="309.0" y="206" font-size="8.5" fill="#1e293b" text-anchor="middle">community trials (CCP)</text>
+<rect x="424" y="40" width="202" height="27" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="56" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Suitable population</text>
+<rect x="424" y="76" width="202" height="27" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="92" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Suitable sample</text>
+<rect x="424" y="112" width="202" height="27" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="128" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Exclusions (ineligible, no consent)</text>
+<rect x="424" y="148" width="202" height="27" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="164" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Randomise</text>
+<rect x="424" y="184" width="202" height="27" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="200" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Experimental | control</text>
+<rect x="424" y="220" width="202" height="27" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="236" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Manipulation and follow-up</text>
+<rect x="424" y="256" width="202" height="27" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="525.0" y="272" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Assessment</text>
+<line x1="525" y1="67" x2="525" y2="76" stroke="#475569" stroke-width="1.6"/>
+<polygon points="525,76 528.0,69.7 522.0,69.7" fill="#475569"/>
+<line x1="525" y1="103" x2="525" y2="112" stroke="#475569" stroke-width="1.6"/>
+<polygon points="525,112 528.0,105.7 522.0,105.7" fill="#475569"/>
+<line x1="525" y1="139" x2="525" y2="148" stroke="#475569" stroke-width="1.6"/>
+<polygon points="525,148 528.0,141.7 522.0,141.7" fill="#475569"/>
+<line x1="525" y1="175" x2="525" y2="184" stroke="#475569" stroke-width="1.6"/>
+<polygon points="525,184 528.0,177.7 522.0,177.7" fill="#475569"/>
+<line x1="525" y1="211" x2="525" y2="220" stroke="#475569" stroke-width="1.6"/>
+<polygon points="525,220 528.0,213.7 522.0,213.7" fill="#475569"/>
+<line x1="525" y1="247" x2="525" y2="256" stroke="#475569" stroke-width="1.6"/>
+<polygon points="525,256 528.0,249.7 522.0,249.7" fill="#475569"/>
+<text x="320" y="322" font-size="9" fill="#64748b" text-anchor="middle">ECP lists cross-sectional under analytical; CCP calls it descriptive</text>
+</svg>""",
+    "class_ch08_diagnostic_tests_risk_prognosis": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Diagnostic Test Results against True Disease Status (CCP p153-p154)</text>
+<rect x="150" y="40" width="150" height="28" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="225.0" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Disease</text>
+<rect x="310" y="40" width="150" height="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="56" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">No disease</text>
+<rect x="14" y="78" width="126" height="56" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="77.0" y="94" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Test positive</text>
+<rect x="14" y="144" width="126" height="56" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="77.0" y="160" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Test negative</text>
+<rect x="150" y="78" width="150" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="225.0" y="94" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">A</text>
+<text x="225.0" y="108" font-size="8.5" fill="#1e293b" text-anchor="middle">true positive</text>
+<rect x="310" y="78" width="150" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="94" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">B</text>
+<text x="385.0" y="108" font-size="8.5" fill="#1e293b" text-anchor="middle">false positive</text>
+<rect x="150" y="144" width="150" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="225.0" y="160" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">C</text>
+<text x="225.0" y="174" font-size="8.5" fill="#1e293b" text-anchor="middle">false negative</text>
+<rect x="310" y="144" width="150" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="160" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">D</text>
+<text x="385.0" y="174" font-size="8.5" fill="#1e293b" text-anchor="middle">true negative</text>
+<line x1="460" y1="106" x2="480" y2="106" stroke="#475569" stroke-width="1.6"/>
+<polygon points="480,106 473.7,103.0 473.7,109.0" fill="#475569"/>
+<line x1="460" y1="172" x2="480" y2="172" stroke="#475569" stroke-width="1.6"/>
+<polygon points="480,172 473.7,169.0 473.7,175.0" fill="#475569"/>
+<rect x="480" y="78" width="146" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="553.0" y="94" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Positive predictive</text>
+<text x="553.0" y="108" font-size="8.5" fill="#1e293b" text-anchor="middle">A / (A + B)</text>
+<rect x="480" y="144" width="146" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="553.0" y="160" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Negative predictive</text>
+<text x="553.0" y="174" font-size="8.5" fill="#1e293b" text-anchor="middle">D / (C + D)</text>
+<line x1="225" y1="200" x2="225" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="225,216 228.0,209.7 222.0,209.7" fill="#475569"/>
+<line x1="385" y1="200" x2="385" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="385,216 388.0,209.7 382.0,209.7" fill="#475569"/>
+<rect x="150" y="216" width="150" height="44" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="225.0" y="232" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Sensitivity</text>
+<text x="225.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">A / (A + C)</text>
+<rect x="310" y="216" width="150" height="44" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="385.0" y="232" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Specificity</text>
+<text x="385.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">D / (B + D)</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Sensitivity and specificity read down the columns; predictive values read along the rows</text>
+</svg>""",
+    "class_ch08_indices_gingival": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingival Index: Areas Scored and Scale (CCP p155-p156; ECP p78-p79)</text>
+<rect x="40" y="120" width="240" height="130" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="8"/>
+<rect x="115" y="60" width="90" height="120" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="16"/>
+<path d="M96,176 L118,96 L128,170 Z" fill="#f9a8d4" stroke="#be185d"/>
+<path d="M224,176 L202,96 L192,170 Z" fill="#f9a8d4" stroke="#be185d"/>
+<path d="M122,172 Q160,206 198,172" fill="none" stroke="#be185d" stroke-width="6"/>
+<text x="66" y="88" font-size="9" fill="#1e293b" text-anchor="middle">distal papilla</text>
+<text x="254" y="88" font-size="9" fill="#1e293b" text-anchor="middle">mesial papilla</text>
+<line x1="80" y1="92" x2="108" y2="122" stroke="#475569" stroke-width="1.6"/>
+<polygon points="108,122 105.9,115.3 101.5,119.4" fill="#475569"/>
+<line x1="240" y1="92" x2="212" y2="122" stroke="#475569" stroke-width="1.6"/>
+<polygon points="212,122 218.5,119.4 214.1,115.3" fill="#475569"/>
+<text x="160" y="226" font-size="9" fill="#1e293b" text-anchor="middle">facial margin</text>
+<line x1="160" y1="216" x2="160" y2="196" stroke="#475569" stroke-width="1.6"/>
+<polygon points="160,196 157.0,202.3 163.0,202.3" fill="#475569"/>
+<text x="160" y="266" font-size="9" fill="#1e293b" text-anchor="middle">fourth area: entire lingual margin</text>
+<rect x="320" y="44" width="306" height="44" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="473.0" y="60" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">0  Normal gingiva</text>
+<text x="473.0" y="74" font-size="8.5" fill="#1e293b" text-anchor="middle">no inflammation</text>
+<rect x="320" y="96" width="306" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="473.0" y="112" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">1  Mild</text>
+<text x="473.0" y="126" font-size="8.5" fill="#1e293b" text-anchor="middle">slight color change and edema; no bleeding on probing</text>
+<rect x="320" y="148" width="306" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="473.0" y="164" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">2  Moderate</text>
+<text x="473.0" y="178" font-size="8.5" fill="#1e293b" text-anchor="middle">redness, edema, glazing; bleeding on probing</text>
+<rect x="320" y="200" width="306" height="44" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="473.0" y="216" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">3  Severe</text>
+<text x="473.0" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">marked redness, ulceration; spontaneous bleeding</text>
+<text x="473" y="266" font-size="9" fill="#1e293b" text-anchor="middle">0.1-1.0 mild | 1.1-2.0 moderate | 2.1-3.0 severe</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Tooth score = sum of four areas / 4; person score = sum of tooth scores / number of teeth</text>
+</svg>""",
+    "class_ch08_indices_destruction_needs": """<svg viewBox="0 0 640 326" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="326" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Indirect Measurement of Attachment Loss, Ramfjord (CCP p160-p161)</text>
+<text x="170" y="48" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">No recession</text>
+<rect x="100" y="120" width="140" height="130" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="0"/>
+<rect x="146" y="70" width="48" height="80" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="8"/>
+<polygon points="146,150 194,150 180,250 160,250" fill="#fde68a" stroke="#b45309"/>
+<polygon points="194,120 204,120 196,200 192,200" fill="#bae6fd" stroke="#0369a1"/>
+<line x1="90" y1="150" x2="260" y2="150" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="66" y="154" font-size="9" fill="#b91c1c" text-anchor="middle">CEJ</text>
+<text x="66" y="116" font-size="9" fill="#be185d" text-anchor="middle">margin</text>
+<line x1="260" y1="200" x2="192" y2="200" stroke="#0369a1" stroke-width="1.3" stroke-dasharray="3 3"/>
+<line x1="246" y1="150" x2="246" y2="200" stroke="#475569" stroke-width="1.6"/>
+<polygon points="246,200 249.0,193.7 243.0,193.7" fill="#475569"/>
+<line x1="246" y1="200" x2="246" y2="150" stroke="#475569" stroke-width="1.6"/>
+<polygon points="246,150 243.0,156.3 249.0,156.3" fill="#475569"/>
+<text x="282" y="179" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">loss</text>
+<text x="170" y="270" font-size="9" fill="#1e293b" text-anchor="middle">margin on enamel:</text>
+<text x="170" y="283" font-size="9" fill="#1e293b" text-anchor="middle">(margin to base) minus (margin to CEJ)</text>
+<text x="470" y="48" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Recession</text>
+<rect x="400" y="172" width="140" height="78" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="0"/>
+<rect x="446" y="70" width="48" height="80" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="8"/>
+<polygon points="446,150 494,150 480,250 460,250" fill="#fde68a" stroke="#b45309"/>
+<polygon points="494,172 504,172 496,210 492,210" fill="#bae6fd" stroke="#0369a1"/>
+<line x1="390" y1="150" x2="560" y2="150" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="366" y="154" font-size="9" fill="#b91c1c" text-anchor="middle">CEJ</text>
+<text x="366" y="184" font-size="9" fill="#be185d" text-anchor="middle">margin</text>
+<line x1="560" y1="210" x2="492" y2="210" stroke="#0369a1" stroke-width="1.3" stroke-dasharray="3 3"/>
+<line x1="546" y1="150" x2="546" y2="210" stroke="#475569" stroke-width="1.6"/>
+<polygon points="546,210 549.0,203.7 543.0,203.7" fill="#475569"/>
+<line x1="546" y1="210" x2="546" y2="150" stroke="#475569" stroke-width="1.6"/>
+<polygon points="546,150 543.0,156.3 549.0,156.3" fill="#475569"/>
+<text x="582" y="184" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">loss</text>
+<text x="470" y="270" font-size="9" fill="#1e293b" text-anchor="middle">margin on cementum: CEJ to margin is a</text>
+<text x="470" y="283" font-size="9" fill="#1e293b" text-anchor="middle">minus value; also measure CEJ to base</text>
+<text x="320" y="318" font-size="9" fill="#64748b" text-anchor="middle">PDI: 4 = up to 3 mm, 5 = 3 to 6 mm, 6 = more than 6 mm apical to the cementoenamel junction</text>
+</svg>""",
+    "class_ch08_indices_plaque_calculus_mobility": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Simplified Debris Index and OHI-S Levels (ECP p82)</text>
+<rect x="62" y="60" width="56" height="72" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="9"/>
+<line x1="62" y1="84" x2="118" y2="84" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<line x1="62" y1="108" x2="118" y2="108" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<rect x="214" y="60" width="56" height="72" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="9"/>
+<rect x="215" y="108" width="54" height="23" fill="#fcd34d" stroke="none" stroke-width="1.2" rx="6"/>
+<line x1="214" y1="84" x2="270" y2="84" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<line x1="214" y1="108" x2="270" y2="108" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<rect x="366" y="60" width="56" height="72" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="9"/>
+<rect x="367" y="84" width="54" height="47" fill="#fcd34d" stroke="none" stroke-width="1.2" rx="6"/>
+<line x1="366" y1="84" x2="422" y2="84" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<line x1="366" y1="108" x2="422" y2="108" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<rect x="518" y="60" width="56" height="72" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="9"/>
+<rect x="519" y="66" width="54" height="65" fill="#fcd34d" stroke="none" stroke-width="1.2" rx="6"/>
+<line x1="518" y1="84" x2="574" y2="84" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<line x1="518" y1="108" x2="574" y2="108" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="90" y="150" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Score 0</text>
+<text x="242" y="150" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Score 1</text>
+<text x="394" y="150" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Score 2</text>
+<text x="546" y="150" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Score 3</text>
+<text x="90" y="164" font-size="9" fill="#1e293b" text-anchor="middle">no debris</text>
+<text x="242" y="164" font-size="9" fill="#1e293b" text-anchor="middle">up to one-third</text>
+<text x="394" y="164" font-size="9" fill="#1e293b" text-anchor="middle">up to two-thirds</text>
+<text x="546" y="164" font-size="9" fill="#1e293b" text-anchor="middle">more than two-thirds</text>
+<text x="74" y="204" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">DI-S or CI-S</text>
+<rect x="130" y="186" width="160" height="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="210.0" y="202" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Good 0.0-0.6</text>
+<rect x="296" y="186" width="160" height="28" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="376.0" y="202" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Fair 0.7-1.8</text>
+<rect x="462" y="186" width="160" height="28" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="542.0" y="202" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Poor 1.9-3.0</text>
+<text x="74" y="242" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">OHI-S</text>
+<rect x="130" y="224" width="160" height="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="210.0" y="240" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Good 0.0-1.2</text>
+<rect x="296" y="224" width="160" height="28" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="376.0" y="240" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Fair 1.3-3.0</text>
+<rect x="462" y="224" width="160" height="28" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="542.0" y="240" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Poor 3.1-6.0</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Debris on facial of 3, 8, 14, 24 and lingual of 19, 30; OHI-S = DI-S + CI-S</text>
+</svg>""",
+    "class_ch08_epidemiology_gingivitis_chronic": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Prevalence in the United States, NHANES III 1988-1994 (CCP p156-p163)</text>
+<line x1="30" y1="230" x2="620" y2="230" stroke="#334155" stroke-width="1.3" stroke-dasharray=""/>
+<rect x="50" y="138.2" width="44" height="91.8" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="72.0" y="133.2" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">54%</text>
+<text x="72.0" y="243" font-size="8" fill="#1e293b" text-anchor="middle">bleeding</text>
+<text x="72.0" y="254" font-size="8" fill="#1e293b" text-anchor="middle">age 13+</text>
+<rect x="120" y="122.9" width="44" height="107.1" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="142.0" y="117.9" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">63%</text>
+<text x="142.0" y="243" font-size="8" fill="#1e293b" text-anchor="middle">bleeding</text>
+<text x="142.0" y="254" font-size="8" fill="#1e293b" text-anchor="middle">age 13-17</text>
+<rect x="215" y="139.7" width="44" height="90.3" fill="#fcd34d" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="237.0" y="134.7" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">53.1%</text>
+<text x="237.0" y="243" font-size="8" fill="#1e293b" text-anchor="middle">loss over 3 mm</text>
+<text x="237.0" y="254" font-size="8" fill="#1e293b" text-anchor="middle">age 30+</text>
+<rect x="290" y="169.3" width="44" height="60.7" fill="#fcd34d" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="312.0" y="164.3" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">35.7%</text>
+<text x="312.0" y="243" font-size="8" fill="#1e293b" text-anchor="middle">loss over 3 mm</text>
+<text x="312.0" y="254" font-size="8" fill="#1e293b" text-anchor="middle">age 30-39</text>
+<rect x="365" y="78.4" width="44" height="151.6" fill="#fcd34d" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="387.0" y="73.4" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">89.2%</text>
+<text x="387.0" y="243" font-size="8" fill="#1e293b" text-anchor="middle">loss over 3 mm</text>
+<text x="387.0" y="254" font-size="8" fill="#1e293b" text-anchor="middle">age 80-90</text>
+<rect x="460" y="190.7" width="44" height="39.3" fill="#93c5fd" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="482.0" y="185.7" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">23.1%</text>
+<text x="482.0" y="243" font-size="8" fill="#1e293b" text-anchor="middle">pockets over</text>
+<text x="482.0" y="254" font-size="8" fill="#1e293b" text-anchor="middle">4 mm, age 30+</text>
+<rect x="545" y="218.1" width="44" height="11.9" fill="#c4b5fd" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="567.0" y="213.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">7%</text>
+<text x="567.0" y="243" font-size="8" fill="#1e293b" text-anchor="middle">loss over 7 mm</text>
+<text x="567.0" y="254" font-size="8" fill="#1e293b" text-anchor="middle">age 30+</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Percentage of persons; the figure depends on the case definition chosen</text>
+</svg>""",
+    "class_ch08_risk_factors_aggressive_epidemiology": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Aggressive Periodontitis in U.S. Adolescents, 1986-1987 (CCP p168)</text>
+<line x1="30" y1="230" x2="620" y2="230" stroke="#334155" stroke-width="1.3" stroke-dasharray=""/>
+<rect x="70" y="164.4" width="56" height="65.6" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="98.0" y="159.4" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">2.05%</text>
+<rect x="132" y="225.5" width="56" height="4.5" fill="#93c5fd" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="160.0" y="220.5" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">0.14%</text>
+<text x="129" y="248" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Localized</text>
+<rect x="260" y="211.1" width="56" height="18.9" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="288.0" y="206.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">0.59%</text>
+<rect x="322" y="229.0" width="56" height="1.0" fill="#93c5fd" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="350.0" y="224.0" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">0.03%</text>
+<text x="319" y="248" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Generalized</text>
+<rect x="450" y="81.80000000000001" width="56" height="148.2" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="478.0" y="76.80000000000001" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">4.63%</text>
+<rect x="512" y="200.9" width="56" height="29.1" fill="#93c5fd" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="540.0" y="195.9" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">0.91%</text>
+<text x="509" y="248" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Incidental loss</text>
+<rect x="200" y="262" width="12" height="10" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="262" y="271" font-size="9" fill="#1e293b" text-anchor="middle">African American</text>
+<rect x="350" y="262" width="12" height="10" fill="#93c5fd" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="384" y="271" font-size="9" fill="#1e293b" text-anchor="middle">White</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Percentage of adolescents; attachment loss over 3 mm</text>
 </svg>"""
 }
 
@@ -6178,6 +6450,356 @@ FLASHCARDS = {
         {
             "q": "What happens when a restoration invades the biologic width?",
             "a": "Inflammation, attachment and bone loss, and a new attachment at a more apical level [CCP p148]."
+        }
+    ],
+    "class_ch08_epidemiology_study_designs": [
+        {
+            "q": "Define epidemiology.",
+            "a": "The study of the distribution and determinants of health-related states or events in specified populations, and the application of this study to control health problems [CCP p151]."
+        },
+        {
+            "q": "Three aims of epidemiology?",
+            "a": "Describe distribution and size, identify etiological factors, provide data for planning and evaluating services [ECP p76]."
+        },
+        {
+            "q": "Define prevalence.",
+            "a": "Proportion of persons in a population who have the disease at a given point in or period of time [CCP p151]."
+        },
+        {
+            "q": "Define incidence.",
+            "a": "Average percentage of unaffected persons who will develop the disease during a given period [CCP p151]."
+        },
+        {
+            "q": "Two types of prevalence?",
+            "a": "Point and period [ECP p75]."
+        },
+        {
+            "q": "Who forms the denominator for incidence?",
+            "a": "Persons at risk who do not have the disease at the start [CCP p151]."
+        },
+        {
+            "q": "Why can a better treatment raise prevalence?",
+            "a": "Enhanced survival keeps more cases in the population [CCP p151]."
+        },
+        {
+            "q": "Which study gives prevalence?",
+            "a": "Cross-sectional [CCP p152; ECP p75]."
+        },
+        {
+            "q": "Two limitations of cross-sectional studies?",
+            "a": "No incidence, and the time order of exposure and disease may be unknown [CCP p152]."
+        },
+        {
+            "q": "Best design for a rare disease?",
+            "a": "Case-control [CCP p152; ECP p87]."
+        },
+        {
+            "q": "Why is a cohort study stronger than a case-control study?",
+            "a": "It shows that exposure preceded disease and gives incidence [CCP p152]."
+        },
+        {
+            "q": "Which studies give the strongest evidence of cause?",
+            "a": "Experimental studies, because exposure is controlled [CCP p152]."
+        }
+    ],
+    "class_ch08_diagnostic_tests_risk_prognosis": [
+        {
+            "q": "Define sensitivity.",
+            "a": "Proportion of subjects with the disease who test positive, A / (A + C) [CCP p153]."
+        },
+        {
+            "q": "Define specificity.",
+            "a": "Proportion of subjects without the disease who test negative, D / (B + D) [CCP p153]."
+        },
+        {
+            "q": "When is a sensitive test most informative?",
+            "a": "When negative [CCP p153]."
+        },
+        {
+            "q": "When is a specific test most informative?",
+            "a": "When positive [CCP p154]."
+        },
+        {
+            "q": "Define positive predictive value.",
+            "a": "Probability that a person with a positive test has the disease, A / (A + B) [CCP p154]."
+        },
+        {
+            "q": "How does low prevalence affect positive predictive value?",
+            "a": "It falls toward zero because more positives are false [CCP p154]."
+        },
+        {
+            "q": "What happens to specificity if the threshold is raised?",
+            "a": "It increases, while sensitivity decreases [CCP p154]."
+        },
+        {
+            "q": "What sequence of tests is used?",
+            "a": "Sensitive first to rule out, then specific to rule in [CCP p154]."
+        },
+        {
+            "q": "Define risk.",
+            "a": "Likelihood that a person will get a disease in a specified time period [CCP p154]."
+        },
+        {
+            "q": "Must a risk factor come before disease?",
+            "a": "Yes [CCP p154]."
+        },
+        {
+            "q": "Define prognosis.",
+            "a": "Prediction of the course or outcome of the disease [CCP p154]."
+        },
+        {
+            "q": "Name one factor that is both risk and prognostic.",
+            "a": "Smoking [CCP p155]."
+        }
+    ],
+    "class_ch08_indices_gingival": [
+        {
+            "q": "Define an index.",
+            "a": "Numerical values describing the relative status of the population on a graduated scale with definite upper and lower limits, permitting comparison with other populations classified by the same criteria and methods [ECP p77]."
+        },
+        {
+            "q": "Ideal properties of an index?",
+            "a": "Simple and quick, accurate, reproducible and quantitative [CCP p155]."
+        },
+        {
+            "q": "Who gave the gingival index and when?",
+            "a": "Loe and Silness, 1963 [ECP p78; CCP p155]."
+        },
+        {
+            "q": "Which areas are scored in the GI?",
+            "a": "Facial, mesial, distal and lingual [CCP p155]."
+        },
+        {
+            "q": "GI score 2 criteria?",
+            "a": "Moderate inflammation: redness, edema, glazing and bleeding on probing [CCP p155]."
+        },
+        {
+            "q": "GI interpretation?",
+            "a": "0.1-1.0 mild, 1.1-2.0 moderate, 2.1-3.0 severe [CCP p156; ECP p79]."
+        },
+        {
+            "q": "Two changes in the modified gingival index?",
+            "a": "No probing, and redefined scores for mild and moderate inflammation [CCP p156]."
+        },
+        {
+            "q": "What does PMA stand for?",
+            "a": "Papillary, marginal and attached gingiva [ECP p78]."
+        },
+        {
+            "q": "Does PMA count severity?",
+            "a": "Originally only the number of units affected; severity was added later [ECP p78]."
+        },
+        {
+            "q": "Sulcus bleeding index score 1?",
+            "a": "No color or contour change but bleeding on probing [ECP p79]."
+        },
+        {
+            "q": "How long after probing is the SBI read?",
+            "a": "30 seconds [ECP p79]."
+        },
+        {
+            "q": "Papillary bleeding index score 3?",
+            "a": "Interdental triangle fills with blood shortly after probing [ECP p79]."
+        }
+    ],
+    "class_ch08_indices_destruction_needs": [
+        {
+            "q": "Who developed the periodontal index?",
+            "a": "Russell, 1956 [CCP p160; ECP p80]."
+        },
+        {
+            "q": "Scores of the periodontal index?",
+            "a": "0, 1, 2, 6 and 8, with 4 when radiographs are available [CCP p160; ECP p80]."
+        },
+        {
+            "q": "PI score 6?",
+            "a": "Gingivitis with pocket formation; tooth firm, no loss of function [CCP p160; ECP p80]."
+        },
+        {
+            "q": "Main criticism of the PI?",
+            "a": "It underestimates disease [CCP p160; ECP p80]."
+        },
+        {
+            "q": "Name the Ramfjord teeth.",
+            "a": "16, 21, 24, 36, 41 and 44 [ECP p80; CCP p160]."
+        },
+        {
+            "q": "Is a missing Ramfjord tooth substituted?",
+            "a": "No [CCP p161]."
+        },
+        {
+            "q": "What fixed landmark did Ramfjord introduce?",
+            "a": "Cementoenamel junction [CCP p160]."
+        },
+        {
+            "q": "PDI score 5?",
+            "a": "Crevice 3 to 6 mm apical to the CEJ [CCP p161; ECP p81]."
+        },
+        {
+            "q": "What is the indirect method?",
+            "a": "Margin to sulcus base minus margin to CEJ [CCP p161]."
+        },
+        {
+            "q": "What does ESI (20, 3.0) mean?",
+            "a": "20% of sites diseased with a mean loss of 3.0 mm in them [CCP p161]."
+        },
+        {
+            "q": "Threshold for a diseased site in the ESI?",
+            "a": "Attachment loss greater than 1 mm [CCP p161]."
+        },
+        {
+            "q": "CPITN index teeth?",
+            "a": "17, 16, 11, 26, 27, 47, 46, 31, 36, 37 [ECP p86]."
+        }
+    ],
+    "class_ch08_indices_plaque_calculus_mobility": [
+        {
+            "q": "Components of the OHI-S?",
+            "a": "Simplified debris index and simplified calculus index [ECP p82]."
+        },
+        {
+            "q": "Teeth examined in the OHI-S?",
+            "a": "Facial of 3, 8, 14, 24 and lingual of 19, 30 [ECP p82]."
+        },
+        {
+            "q": "Interpret an OHI-S of 1.0.",
+            "a": "Good, 0.0 to 1.2 [ECP p82]."
+        },
+        {
+            "q": "OHI-S poor range?",
+            "a": "3.1 to 6.0 [ECP p82]."
+        },
+        {
+            "q": "Is a disclosing agent used in the OHI-S?",
+            "a": "No [ECP p82]."
+        },
+        {
+            "q": "What is unique about the Silness and Loe plaque index?",
+            "a": "It assesses thickness of plaque at the gingival area and ignores coronal extent [ECP p82]."
+        },
+        {
+            "q": "Plaque index score 1?",
+            "a": "A film recognized only by running a probe across the tooth [ECP p83]."
+        },
+        {
+            "q": "Turesky score 2?",
+            "a": "Thin continuous band up to 1 mm at the cervical margin [ECP p82]."
+        },
+        {
+            "q": "Stain used in the Ramfjord plaque component?",
+            "a": "Bismarck brown [ECP p81]."
+        },
+        {
+            "q": "Goal in O'Leary's record?",
+            "a": "Less than 10% of surfaces with plaque [ECP p84]."
+        },
+        {
+            "q": "First index for assessing debris removal after instruction?",
+            "a": "Patient hygiene performance index of Podshadley and Haley [ECP p84]."
+        },
+        {
+            "q": "How is plaque-free score calculated?",
+            "a": "Plaque-free surfaces divided by available surfaces x 100 [ECP p84]."
+        }
+    ],
+    "class_ch08_epidemiology_gingivitis_chronic": [
+        {
+            "q": "Prevalence of gingival bleeding in NHANES III?",
+            "a": "54% of persons aged 13 and older [CCP p156]."
+        },
+        {
+            "q": "Age group with most gingival bleeding?",
+            "a": "13 to 17 years, 63% [CCP p157]."
+        },
+        {
+            "q": "Do males or females have more gingivitis?",
+            "a": "Males, in all age groups [CCP p159]."
+        },
+        {
+            "q": "Who showed that plaque causes gingivitis?",
+            "a": "Loe et al., in 12 individuals who stopped oral hygiene [CCP p159]."
+        },
+        {
+            "q": "How soon did gingivitis develop?",
+            "a": "Within 10 to 21 days [CCP p159]."
+        },
+        {
+            "q": "How soon did it resolve?",
+            "a": "Within 1 week of resuming hygiene [CCP p159]."
+        },
+        {
+            "q": "Why may bleeding be reduced in smokers?",
+            "a": "Vasoconstrictive effect of nicotine [CCP p160]."
+        },
+        {
+            "q": "Prevalence of attachment loss over 3 mm?",
+            "a": "53.1% of U.S. adults aged 30 and older [CCP p162]."
+        },
+        {
+            "q": "Why does prevalence vary between studies?",
+            "a": "It depends on the case definition or threshold [CCP p162-p163]."
+        },
+        {
+            "q": "Teeth most affected by attachment loss?",
+            "a": "Maxillary molars and mandibular incisors [CCP p163]."
+        },
+        {
+            "q": "Teeth least affected?",
+            "a": "Maxillary central incisors [CCP p163]."
+        },
+        {
+            "q": "Why do pockets not increase with age?",
+            "a": "Recession increases with age [CCP p165]."
+        }
+    ],
+    "class_ch08_risk_factors_aggressive_epidemiology": [
+        {
+            "q": "Which three organisms were accepted as etiologic agents in 1996?",
+            "a": "A. actinomycetemcomitans, P. gingivalis and T. forsythia [CCP p165]."
+        },
+        {
+            "q": "Are pathogens sufficient to cause periodontitis?",
+            "a": "No, necessary but not sufficient; host response decides expression [CCP p166]."
+        },
+        {
+            "q": "Most important environmental risk factor?",
+            "a": "Cigarette smoking [CCP p166]."
+        },
+        {
+            "q": "How much does smoking raise the risk of severe periodontitis?",
+            "a": "Up to five times [CCP p166]."
+        },
+        {
+            "q": "Why were the Pima Indians studied?",
+            "a": "Highest recorded incidence of type 2 diabetes; diabetics had a threefold risk [CCP p166]."
+        },
+        {
+            "q": "Does aging cause periodontitis?",
+            "a": "No, by current opinion; the effect is cumulative [CCP p166]."
+        },
+        {
+            "q": "Is low socioeconomic status an independent factor?",
+            "a": "No, the association is lost after adjusting for oral hygiene and smoking [CCP p167]."
+        },
+        {
+            "q": "Significance of no bleeding on repeated probing?",
+            "a": "Excellent indicator of health, predictive value 0.972 [CCP p167]."
+        },
+        {
+            "q": "Best clinical predictor of future loss?",
+            "a": "Existing advanced periodontitis; it is a predictor, not a cause [CCP p167]."
+        },
+        {
+            "q": "Is obesity an accepted risk factor?",
+            "a": "Not yet; evidence is cross-sectional [CCP p167]."
+        },
+        {
+            "q": "Prevalence of localized aggressive periodontitis in U.S. adolescents?",
+            "a": "0.53% [CCP p168]."
+        },
+        {
+            "q": "In which group is it commoner?",
+            "a": "African Americans, 2.05% against 0.14% in whites [CCP p168]."
         }
     ]
 }

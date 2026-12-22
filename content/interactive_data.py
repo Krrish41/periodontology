@@ -671,6 +671,105 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Bright-red, swollen, bleeding gingiva (CCP p143)."
             }
         ]
+    },
+    "class_ch08_epidemiology_study_designs": {
+        "title": "Epidemiologic Study Designs",
+        "types": [
+            {
+                "name": "Cross-sectional",
+                "badge": "Prevalence",
+                "hemodynamics": "One point in time",
+                "summary": "Cannot give incidence or time order (CCP p152)."
+            },
+            {
+                "name": "Case-control",
+                "badge": "Retrospective",
+                "hemodynamics": "Effect to cause",
+                "summary": "Preferred for rare disease (CCP p152; ECP p76)."
+            },
+            {
+                "name": "Cohort",
+                "badge": "Prospective",
+                "hemodynamics": "Exposure to disease",
+                "summary": "Gives incidence; long and expensive (CCP p152)."
+            },
+            {
+                "name": "Randomized clinical trial",
+                "badge": "Experimental",
+                "hemodynamics": "Controlled exposure",
+                "summary": "Strongest evidence for cause and effect (CCP p152)."
+            }
+        ]
+    },
+    "class_ch08_indices_gingival": {
+        "title": "Gingival Index (Loe and Silness, 1963)",
+        "types": [
+            {
+                "name": "Normal",
+                "badge": "Score 0",
+                "hemodynamics": "No inflammation",
+                "summary": "Normal gingiva (CCP p155)."
+            },
+            {
+                "name": "Mild",
+                "badge": "Score 1",
+                "hemodynamics": "No bleeding on probing",
+                "summary": "Slight change in color, slight edema (CCP p155)."
+            },
+            {
+                "name": "Moderate",
+                "badge": "Score 2",
+                "hemodynamics": "Bleeding on probing",
+                "summary": "Redness, edema, glazing (CCP p155)."
+            },
+            {
+                "name": "Severe",
+                "badge": "Score 3",
+                "hemodynamics": "Spontaneous bleeding",
+                "summary": "Marked redness, edema, ulceration (CCP p155)."
+            }
+        ]
+    },
+    "class_ch08_indices_destruction_needs": {
+        "title": "Russell's Periodontal Index",
+        "types": [
+            {
+                "name": "Negative",
+                "badge": "Score 0",
+                "hemodynamics": "Normal",
+                "summary": "No overt inflammation or loss of function (CCP p160)."
+            },
+            {
+                "name": "Mild gingivitis",
+                "badge": "Score 1",
+                "hemodynamics": "Part of the tooth",
+                "summary": "Does not circumscribe the tooth (CCP p160)."
+            },
+            {
+                "name": "Gingivitis",
+                "badge": "Score 2",
+                "hemodynamics": "Whole tooth",
+                "summary": "No break in the epithelial attachment (CCP p160)."
+            },
+            {
+                "name": "Early crestal resorption",
+                "badge": "Score 4",
+                "hemodynamics": "Radiographs only",
+                "summary": "Notch-like resorption of the crest (ECP p80)."
+            },
+            {
+                "name": "Gingivitis with pocket formation",
+                "badge": "Score 6",
+                "hemodynamics": "Tooth firm",
+                "summary": "Attachment broken, function normal (CCP p160)."
+            },
+            {
+                "name": "Advanced destruction",
+                "badge": "Score 8",
+                "hemodynamics": "Loss of function",
+                "summary": "Loose, drifted, dull, depressible (CCP p160)."
+            }
+        ]
     }
 }
 
@@ -1935,6 +2034,69 @@ COMPARISON_PAIRS = [
                 "Endodontic and periodontal, or extraction"
             ]
         ]
+    },
+    {
+        "id": "comp_prev_incid",
+        "title": "Prevalence vs Incidence",
+        "table": [
+            [
+                "**Cases**",
+                "New and old",
+                "New only"
+            ],
+            [
+                "**Study**",
+                "Cross-sectional",
+                "Longitudinal"
+            ],
+            [
+                "**ECP key**",
+                "Proportion",
+                "Rate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sens_spec",
+        "title": "Sensitivity vs Specificity",
+        "table": [
+            [
+                "**Subjects**",
+                "With disease",
+                "Without disease"
+            ],
+            [
+                "**Formula**",
+                "A / (A + C)",
+                "D / (B + D)"
+            ],
+            [
+                "**Most informative**",
+                "When negative",
+                "When positive"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pi_pdi",
+        "title": "Russell's PI vs Ramfjord's PDI",
+        "table": [
+            [
+                "**Teeth**",
+                "All present",
+                "Six selected"
+            ],
+            [
+                "**Probe**",
+                "No",
+                "Yes"
+            ],
+            [
+                "**Scores**",
+                "0, 1, 2, (4), 6, 8",
+                "0 to 6"
+            ]
+        ]
     }
 ]
 
@@ -2295,6 +2457,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Single deep pocket extending to the apex of a tooth with a periapical lesion.",
         "diagnosis": "Endodontic-periodontal lesion.",
         "viva_pearl": "Control the endodontic infection first (CCP p147)."
+    },
+    {
+        "id": "spot_ramfjord_teeth",
+        "title": "Chart with Teeth 16, 21, 24, 36, 41, 44 Marked",
+        "clue": "Six teeth marked on a charting form.",
+        "diagnosis": "Ramfjord teeth, used in the periodontal disease index.",
+        "viva_pearl": "A missing tooth is not substituted (CCP p161)."
+    },
+    {
+        "id": "spot_nidr_probe",
+        "title": "Color-Coded Probe Graduated at 2 mm Intervals",
+        "clue": "Markings at 2, 4, 6, 8, 10 and 12 mm.",
+        "diagnosis": "NIDR probe.",
+        "viva_pearl": "Inserted 2 mm and swept for the gingival bleeding assessment (CCP p156)."
     }
 ]
 
