@@ -2392,6 +2392,83 @@ _SCHEMATICS = {
 <rect x="14" y="268" width="612" height="24" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
 <text x="320.0" y="284" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Throughout: confidentiality, a calm setting, counseling</text>
 <text x="320" y="308" font-size="9" fill="#64748b" text-anchor="middle">HIV status alone does not call for special precautions (CCP p567)</text>
+</svg>""",
+    "class_ch01_evidence_based_decision_making": """<svg viewBox="0 0 640 306" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="306" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Evidence-Based Decision Making: Four Inputs, Five Steps (CCP p53-p54)</text>
+<rect x="14" y="40" width="190" height="52" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Scientific evidence</text>
+<text x="109.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">current best evidence</text>
+<rect x="436" y="40" width="190" height="52" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="531.0" y="56" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Experience and judgment</text>
+<text x="531.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">clinical expertise</text>
+<rect x="14" y="130" width="190" height="52" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="146" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Patient preferences or values</text>
+<text x="109.0" y="160" font-size="8.5" fill="#1e293b" text-anchor="middle">input from the patient</text>
+<rect x="436" y="130" width="190" height="52" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="531.0" y="146" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Clinical patient circumstances</text>
+<text x="531.0" y="160" font-size="8.5" fill="#1e293b" text-anchor="middle">context of the decision</text>
+<rect x="250" y="84" width="140" height="54" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="100" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">EBDM</text>
+<text x="320.0" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">integrates all four</text>
+<line x1="204" y1="66" x2="250" y2="98" stroke="#475569" stroke-width="1.6"/>
+<polygon points="250,98 246.5,91.9 243.1,96.8" fill="#475569"/>
+<line x1="436" y1="66" x2="390" y2="98" stroke="#475569" stroke-width="1.6"/>
+<polygon points="390,98 396.9,96.8 393.5,91.9" fill="#475569"/>
+<line x1="204" y1="156" x2="250" y2="124" stroke="#475569" stroke-width="1.6"/>
+<polygon points="250,124 243.1,125.2 246.5,130.1" fill="#475569"/>
+<line x1="436" y1="156" x2="390" y2="124" stroke="#475569" stroke-width="1.6"/>
+<polygon points="390,124 393.5,130.1 396.9,125.2" fill="#475569"/>
+<rect x="14" y="208" width="116" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="72.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Ask</text>
+<text x="72.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">PICO question</text>
+<rect x="138" y="208" width="116" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="196.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Search</text>
+<text x="196.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">databases, best</text>
+<text x="196.0" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">external evidence</text>
+<rect x="262" y="208" width="116" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Appraise</text>
+<text x="320.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">validity and</text>
+<text x="320.0" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">usefulness</text>
+<rect x="386" y="208" width="116" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="444.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Apply</text>
+<text x="444.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">in clinical</text>
+<text x="444.0" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">practice</text>
+<rect x="510" y="208" width="116" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="568.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">5. Evaluate</text>
+<text x="568.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">process and</text>
+<text x="568.0" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">performance</text>
+<line x1="130" y1="241" x2="138" y2="241" stroke="#475569" stroke-width="1.6"/>
+<polygon points="138,241 131.7,238.0 131.7,244.0" fill="#475569"/>
+<line x1="254" y1="241" x2="262" y2="241" stroke="#475569" stroke-width="1.6"/>
+<polygon points="262,241 255.7,238.0 255.7,244.0" fill="#475569"/>
+<line x1="378" y1="241" x2="386" y2="241" stroke="#475569" stroke-width="1.6"/>
+<polygon points="386,241 379.7,238.0 379.7,244.0" fill="#475569"/>
+<line x1="502" y1="241" x2="510" y2="241" stroke="#475569" stroke-width="1.6"/>
+<polygon points="510,241 503.7,238.0 503.7,244.0" fill="#475569"/>
+<text x="320" y="298" font-size="9" fill="#64748b" text-anchor="middle">Evidence alone is never sufficient to make a clinical decision (CCP p53)</text>
+</svg>""",
+    "class_ch01_levels_sources_of_evidence": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Evidence Pyramid (CCP p56, Figure 1-2)</text>
+<rect x="195" y="38" width="210" height="30" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="300.0" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">1  Meta-analysis, systematic reviews</text>
+<polygon points="240,74 360,74 376,106 224,106" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.4"/><text x="300" y="94" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">RCTs</text>
+<polygon points="224,106 376,106 392,138 208,138" fill="#dcfce7" stroke="#15803d" stroke-width="1.4"/><text x="300" y="126" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2  Cohort studies</text>
+<polygon points="208,138 392,138 408,170 192,170" fill="#dcfce7" stroke="#15803d" stroke-width="1.4"/><text x="300" y="158" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">3  Case control studies</text>
+<polygon points="192,170 408,170 424,202 176,202" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/><text x="300" y="190" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">4  Case reports</text>
+<polygon points="176,202 424,202 440,234 160,234" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/><text x="300" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">5  Ideas, editorials, opinions</text>
+<polygon points="160,234 440,234 456,266 144,266" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><text x="300" y="254" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Animal research</text>
+<polygon points="144,266 456,266 472,298 128,298" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><text x="300" y="286" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">In vitro (test tube) research</text>
+<line x1="70" y1="290" x2="70" y2="60" stroke="#475569" stroke-width="1.6"/>
+<polygon points="70,60 67.0,66.3 73.0,66.3" fill="#475569"/>
+<text x="70" y="306" font-size="8.5" fill="#1e293b" text-anchor="middle">bias control and</text>
+<text x="70" y="317" font-size="8.5" fill="#1e293b" text-anchor="middle">clinical relevance rise</text>
+<line x1="560" y1="60" x2="560" y2="290" stroke="#475569" stroke-width="1.6"/>
+<polygon points="560,290 563.0,283.7 557.0,283.7" fill="#475569"/>
+<text x="560" y="306" font-size="8.5" fill="#1e293b" text-anchor="middle">number of studies</text>
+<text x="560" y="317" font-size="8.5" fill="#1e293b" text-anchor="middle">rises</text>
+<text x="320" y="322" font-size="9" fill="#64748b" text-anchor="middle">Numbers 1 to 5 are those printed beside the levels in CCP Figure 1-2</text>
 </svg>"""
 }
 
@@ -4946,6 +5023,106 @@ FLASHCARDS = {
         {
             "q": "Psychologic issues?",
             "a": "Dementia, depression, anxiety, anger [CCP p572]."
+        }
+    ],
+    "class_ch01_evidence_based_decision_making": [
+        {
+            "q": "Where and when was evidence-based medicine pioneered?",
+            "a": "McMaster University, Ontario, Canada, in the 1980s [CCP p52]."
+        },
+        {
+            "q": "Define EBM.",
+            "a": "The integration of the best research evidence with clinical expertise and patient values [CCP p52]."
+        },
+        {
+            "q": "Define EBDM.",
+            "a": "The formalized process and structure for learning these skills so that the best scientific evidence is considered when making patient care decisions [CCP p53]."
+        },
+        {
+            "q": "Who defined evidence-based dentistry?",
+            "a": "The American Dental Association [CCP p53]."
+        },
+        {
+            "q": "State the two principles of EBDM.",
+            "a": "Evidence alone is never sufficient; hierarchies of quality and applicability of evidence guide decisions [CCP p53]."
+        },
+        {
+            "q": "Name the four components of EBDM.",
+            "a": "Scientific evidence, experience and judgment, patient preferences or values, clinical patient circumstances [CCP p53]."
+        },
+        {
+            "q": "What does traditional decision making rely on?",
+            "a": "Intuition, unsystematic clinical experience and pathophysiologic rationale [CCP p53]."
+        },
+        {
+            "q": "Which two forces create the need for EBDM?",
+            "a": "Variations in practice patterns, and difficulty assimilating scientific evidence into practice [CCP p53]."
+        },
+        {
+            "q": "Expand PICO.",
+            "a": "Patient problem or population, intervention, comparison, outcome [CCP p54]."
+        },
+        {
+            "q": "Name the five skills of EBDM.",
+            "a": "Ask an answerable question, search, critically appraise, apply, evaluate process and performance [CCP p54]."
+        },
+        {
+            "q": "Three purposes of PICO?",
+            "a": "Focuses on the most important issue and outcome, supplies search key terms, and identifies the problem, results and outcomes of care [CCP p54]."
+        },
+        {
+            "q": "Name four advantages of the evidence-based approach.",
+            "a": "Objective, scientifically sound, patient-focused, transparent methodology; it also uses clinical experience and good judgment and is comprehensive [CCP p54]."
+        }
+    ],
+    "class_ch01_levels_sources_of_evidence": [
+        {
+            "q": "What is the highest level of evidence?",
+            "a": "Systematic review and meta-analysis using two or more RCTs of human subjects [CCP p56]."
+        },
+        {
+            "q": "On what is the hierarchy of evidence based?",
+            "a": "The concept of causation and the need to control bias [CCP p56]."
+        },
+        {
+            "q": "Give the order below systematic reviews.",
+            "a": "RCTs, cohort studies, case-control studies, then studies not involving human subjects [CCP p56]."
+        },
+        {
+            "q": "What is used when no scientific evidence exists?",
+            "a": "Consensus opinion of experts [CCP p56]."
+        },
+        {
+            "q": "What happens to the number of studies going up the pyramid?",
+            "a": "It decreases, while clinical relevance increases [CCP p56]."
+        },
+        {
+            "q": "What is meta-analysis?",
+            "a": "A statistical process that combines the analyses of several individual studies into one analysis [CCP p56]."
+        },
+        {
+            "q": "Why pool data?",
+            "a": "Sample size and power usually increase, giving more precise estimates [CCP p56]."
+        },
+        {
+            "q": "Best evidence for a therapy question?",
+            "a": "Systematic review of RCTs [CCP p56-p57]."
+        },
+        {
+            "q": "Best evidence for a prognosis question?",
+            "a": "Systematic review of inception cohort studies [CCP p56-p57]."
+        },
+        {
+            "q": "What is an inception cohort?",
+            "a": "All have the disease but are free of the outcome of interest [CCP p57]."
+        },
+        {
+            "q": "Primary versus secondary sources?",
+            "a": "Original unfiltered research versus synthesized publications of the primary literature [CCP p56]."
+        },
+        {
+            "q": "How large is MEDLINE?",
+            "a": "More than 4800 journals and 12 million citations since 1966 [CCP p56]."
         }
     ]
 }

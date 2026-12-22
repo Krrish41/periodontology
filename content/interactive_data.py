@@ -467,6 +467,35 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Soft tissue and bone necrosis with sequestration (CCP p569; ECP p299)."
             }
         ]
+    },
+    "class_ch01_levels_sources_of_evidence": {
+        "title": "Best Methodology by Type of Question (CCP Table 1-1)",
+        "types": [
+            {
+                "name": "Therapy, prevention",
+                "badge": "Question 1",
+                "hemodynamics": "SR of RCTs",
+                "summary": "Allows comparison between intervention and control groups; largest volume of evidence-based literature (CCP p57)."
+            },
+            {
+                "name": "Diagnosis",
+                "badge": "Question 2",
+                "hemodynamics": "SR of controlled trials",
+                "summary": "Compares a diagnostic measure with the gold standard measure for the same disease (CCP p57)."
+            },
+            {
+                "name": "Etiology, causation, harm",
+                "badge": "Question 3",
+                "hemodynamics": "SR of cohort studies",
+                "summary": "Compares an exposed group with an unexposed group (CCP p57)."
+            },
+            {
+                "name": "Prognosis",
+                "badge": "Question 4",
+                "hemodynamics": "SR of inception cohort studies",
+                "summary": "Follows progression of a group with the disease (CCP p57)."
+            }
+        ]
     }
 }
 
@@ -1495,6 +1524,53 @@ COMPARISON_PAIRS = [
                 "Metronidazole, bone removal"
             ]
         ]
+    },
+    {
+        "id": "comp_ebdm_traditional",
+        "title": "Evidence-Based vs Traditional Decision Making",
+        "table": [
+            [
+                "**Basis**",
+                "Scientific evidence, expertise, patient values",
+                "Intuition, unsystematic experience, pathophysiologic rationale"
+            ],
+            [
+                "**Rules**",
+                "Formal rules for interpreting research",
+                "Individual experience or authorities"
+            ],
+            [
+                "**Authority**",
+                "Lower value",
+                "Relied upon"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sr_literature_review",
+        "title": "Systematic Review vs Literature Review",
+        "table": [
+            [
+                "**Focus**",
+                "Specific, narrow",
+                "Range of issues, broad"
+            ],
+            [
+                "**Conducted by**",
+                "Multidisciplinary team",
+                "Individual"
+            ],
+            [
+                "**Selection**",
+                "Preestablished criteria",
+                "Criteria not preestablished"
+            ],
+            [
+                "**Synthesis**",
+                "May combine results statistically",
+                "Descriptive"
+            ]
+        ]
     }
 ]
 
@@ -1806,6 +1882,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Painless brown, blue or purple macules or nodules on palate and gingiva.",
         "diagnosis": "Kaposi's sarcoma.",
         "viva_pearl": "Exclude bacillary angiomatosis by biopsy (CCP p563-p564)."
+    },
+    {
+        "id": "spot_evidence_pyramid",
+        "title": "Evidence Pyramid",
+        "clue": "Triangle with in vitro research at the base and systematic reviews at the top.",
+        "diagnosis": "Levels of clinical evidence.",
+        "viva_pearl": "Ranked by ability to control bias and demonstrate cause and effect (CCP p56)."
     }
 ]
 

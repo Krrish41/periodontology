@@ -514,6 +514,22 @@ CHAPTERS = [
 | LGE extent | Localized or generalized `[p568]` | Generally all teeth `[p298]` | Differs |
 | Name | Linear gingival erythema `[p567]` | Linear gingivitis, also LGE `[p298-p299]` | Same lesion |
 | Klein et al. | Gingivitis 70%, moderate 27%, severe 27% as printed `[p570]` | -- | Adds to more than 100% |"""
+            },
+            {
+                "title": "19. Evidence-Based Practice, Ch 1 Introduction to EBDM: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Origin of EBM | **McMaster University, 1980s** | `[CCP p52]` |
+| Principles of EBDM | **2**; components **4**; steps **5** | `[CCP p53-p54]` |
+| AAP consensus conference | **15** systematic reviews | `[CCP p54]` |
+| MEDLINE | **4800+** journals, **70** other countries, **12 million** citations since **1966**, **520,000** a year | `[CCP p56]` |
+| Cochrane | About **50** groups, **13** countries; updates every **2 to 4 years** | `[CCP p58]` |
+| Gold standard | SR and meta-analysis of **two or more RCTs** | `[CCP p56]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Whole chapter | Chapter 1 | No matching chapter | CCP only |
+| Articles found in the case search | **39** in text `[p56, p58]`; **42** in Figure 1-3 `[p57]` | -- | Conflict inside CCP |"""
             }
         ],
         "comparisons": [],
