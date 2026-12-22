@@ -2280,18 +2280,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 65,
-    "readingTime": "65 min read",
+    "id": "gingival-curettage-types-rationale-indications-technique-enap-healing-current-status",
+    "title": "Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status",
+    "category": "Surgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 121,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingival-curettage-types-rationale-indications-technique-enap-healing-current-status",
+    "order": 121,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "gingival-curettage-types-rationale-indications-technique-enap-healing-current-status"
+    ]
+  },
+  {
+    "id": "gingivectomy-gingivoplasty-definitions-prerequisites-indications-surgical-technique-healing",
+    "title": "Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing",
+    "category": "Surgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 122,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingivectomy-gingivoplasty-definitions-prerequisites-indications-surgical-technique-healing",
+    "order": 122,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "gingivectomy-gingivoplasty-definitions-prerequisites-indications-surgical-technique-healing"
+    ]
+  },
+  {
+    "id": "gingivectomy-by-electrosurgery-laser-chemosurgery",
+    "title": "Gingivectomy by Electrosurgery, Laser & Chemosurgery",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 123,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingivectomy-by-electrosurgery-laser-chemosurgery",
+    "order": 123,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "gingivectomy-by-electrosurgery-laser-chemosurgery"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 66,
+    "readingTime": "66 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 124,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 121,
+    "order": 124,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

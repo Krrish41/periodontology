@@ -5156,6 +5156,110 @@ _SCHEMATICS = {
 <text x="500" y="340" font-size="9" fill="#0f766e" text-anchor="middle" font-weight="bold">Above the mylohyoid: sublingual space</text>
 <text x="500" y="354" font-size="9" fill="#0f766e" text-anchor="middle" font-weight="bold">Below it: submandibular and submental spaces</text>
 <text x="320.0" y="390" font-size="9" fill="#64748b" text-anchor="middle">Ludwig's angina: submandibular infection reaching the sublingual and submental spaces</text>
+</svg>""",
+    "surg_ch62_gingival_curettage": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingival Curettage, Subgingival Curettage and ENAP (after CCP p950-p951)</text>
+<text x="110" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Gingival curettage</text>
+<path d="M34,64 L76,64 Q90,90 82,112 L34,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M34,112 L82,112 L74,268 L34,268 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M92,100 Q104,84 126,114 Q152,150 160,268 L74,268 L79,176 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M80,218 Q102,204 126,226 L134,268 L75,268 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M94,102 Q104,140 82,174 L79,174 L92,100 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="110" y="284" font-size="8.5" fill="#1e293b" text-anchor="middle">Inflamed lining lateral to</text>
+<text x="110" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">the pocket wall</text>
+<text x="320" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Subgingival curettage</text>
+<path d="M244,64 L286,64 Q300,90 292,112 L244,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M244,112 L292,112 L284,268 L244,268 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M302,100 Q314,84 336,114 Q362,150 370,268 L284,268 L289,176 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M290,218 Q312,204 336,226 L344,268 L285,268 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M304,102 Q316,150 312,204 L289,210 L289,176 L302,100 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="320" y="284" font-size="8.5" fill="#1e293b" text-anchor="middle">Lining, junctional epithelium and</text>
+<text x="320" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">attachment down to the crest</text>
+<text x="530" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">ENAP</text>
+<path d="M454,64 L496,64 Q510,90 502,112 L454,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M454,112 L502,112 L494,268 L454,268 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M512,100 Q524,84 546,114 Q572,150 580,268 L494,268 L499,176 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M500,218 Q522,204 546,226 L554,268 L495,268 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M518,96 Q520,140 500,184" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="503" y1="176" x2="499" y2="188" stroke="#1d4ed8" stroke-width="2.2"/>
+<polygon points="499.0,188.0 503.8,182.9 498.2,181.0" fill="#1d4ed8"/>
+<text x="530" y="284" font-size="8.5" fill="#1e293b" text-anchor="middle">Internal bevel from the margin to</text>
+<text x="530" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">below the bottom of the pocket</text>
+<text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Red: tissue removed. Blue: knife incision. Yellow: root. Gray: bone</text>
+</svg>""",
+    "surg_ch62_gingivectomy": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Surgical Gingivectomy: Mark, Bevel, Remove (after CCP p953; ECP p394)</text>
+<text x="110" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Before: mark the pocket</text>
+<path d="M34,64 L76,64 Q90,90 82,112 L34,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M34,112 L82,112 L74,268 L34,268 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M92,100 Q104,84 126,114 Q152,150 160,268 L74,268 L79,176 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M80,218 Q102,204 126,226 L134,268 L75,268 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="144" cy="176" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<line x1="196" y1="176" x2="150" y2="176" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="150.0,176.0 156.4,178.9 156.4,173.1" fill="#b91c1c"/>
+<text x="110" y="284" font-size="8.5" fill="#1e293b" text-anchor="middle">Bleeding point shows the</text>
+<text x="110" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">level of the pocket base</text>
+<text x="320" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Incision</text>
+<path d="M244,64 L286,64 Q300,90 292,112 L244,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M244,112 L292,112 L284,268 L244,268 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M302,100 Q314,84 336,114 Q362,150 370,268 L284,268 L289,176 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M290,218 Q312,204 336,226 L344,268 L285,268 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M302,100 Q314,84 336,114 Q352,142 356,176 L360,206 L289,180 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,2"/>
+<circle cx="354" cy="176" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<line x1="384" y1="216" x2="290" y2="181" stroke="#1d4ed8" stroke-width="2.4"/>
+<polygon points="290.0,181.0 294.9,186.0 297.0,180.5" fill="#1d4ed8"/>
+<text x="320" y="284" font-size="8.5" fill="#1e293b" text-anchor="middle">Start apical to the mark, cut coronally</text>
+<text x="320" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">at about 45 degrees to the tooth</text>
+<text x="530" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">After</text>
+<path d="M454,64 L496,64 Q510,90 502,112 L454,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M454,112 L502,112 L494,268 L454,268 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M499,180 L570,206 Q578,236 580,268 L494,268 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M500,218 Q522,204 546,226 L554,268 L495,268 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="499" y1="180" x2="570" y2="206" stroke="#b91c1c" stroke-width="3"/>
+<text x="530" y="284" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone stays covered; raw surface</text>
+<text x="530" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">heals by secondary intention</text>
+<text x="320" y="318" font-size="9.5" fill="#0f766e" text-anchor="middle" font-weight="bold">Surface epithelium 5 to 14 days; complete epithelial repair 1 month; connective tissue 7 weeks</text>
+<text x="320.0" y="340" font-size="9" fill="#64748b" text-anchor="middle">Red: tissue removed. Blue: Kirkland knife incision</text>
+</svg>""",
+    "surg_ch62_electrosurgery_laser_chemosurgery": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Electrodes in Periodontal Electrosurgery (CCP p955; ECP p398)</text>
+<line x1="74" y1="110" x2="74" y2="176" stroke="#475569" stroke-width="5"/>
+<line x1="197" y1="110" x2="197" y2="176" stroke="#475569" stroke-width="5"/>
+<line x1="320" y1="110" x2="320" y2="176" stroke="#475569" stroke-width="5"/>
+<line x1="443" y1="110" x2="443" y2="176" stroke="#475569" stroke-width="5"/>
+<line x1="566" y1="110" x2="566" y2="176" stroke="#475569" stroke-width="5"/>
+<line x1="74" y1="110" x2="74" y2="58" stroke="#b45309" stroke-width="2.4"/>
+<ellipse cx="197" cy="84" rx="15" ry="26" fill="none" stroke="#b45309" stroke-width="2.4"/>
+<path d="M320,56 L338,83 L320,110 L302,83 Z" fill="none" stroke="#b45309" stroke-width="2.4"/>
+<circle cx="443" cy="94" r="16" fill="#fdba74" stroke="#b45309" stroke-width="1.6"/>
+<rect x="562" y="60" width="8" height="50" fill="#fdba74" stroke="#b45309" stroke-width="1.4" rx="2"/>
+<rect x="16" y="186" width="116" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="74.0" y="201" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Needle</text>
+<text x="74.0" y="213.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Gingivectomy,</text>
+<text x="74.0" y="224.5" font-size="8.5" fill="#1e293b" text-anchor="middle">abscess incision</text>
+<text x="74.0" y="236.0" font-size="8.5" fill="#1e293b" text-anchor="middle">(bent: pericoronitis)</text>
+<rect x="139" y="186" width="116" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="197.0" y="201" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Loop</text>
+<text x="197.0" y="213.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Planing, frenum</text>
+<text x="197.0" y="224.5" font-size="8.5" fill="#1e293b" text-anchor="middle">and muscle</text>
+<text x="197.0" y="236.0" font-size="8.5" fill="#1e293b" text-anchor="middle">relocation</text>
+<rect x="262" y="186" width="116" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="201" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Diamond</text>
+<text x="320.0" y="213.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Festooning in</text>
+<text x="320.0" y="224.5" font-size="8.5" fill="#1e293b" text-anchor="middle">gingivoplasty</text>
+<rect x="385" y="186" width="116" height="70" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="443.0" y="201" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Ball</text>
+<text x="443.0" y="213.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Hemostasis, after</text>
+<text x="443.0" y="224.5" font-size="8.5" fill="#1e293b" text-anchor="middle">pressure</text>
+<rect x="508" y="186" width="116" height="70" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="566.0" y="201" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Thin bar</text>
+<text x="566.0" y="213.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Interproximal</text>
+<text x="566.0" y="224.5" font-size="8.5" fill="#1e293b" text-anchor="middle">bleeding points</text>
+<text x="320" y="280" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Superficial work only: never near bone, never on the root, not with a poorly shielded pacemaker</text>
+<text x="320.0" y="310" font-size="9" fill="#64748b" text-anchor="middle">Keep the tip moving; electrode shapes are schematic</text>
 </svg>"""
 }
 
@@ -10960,6 +11064,180 @@ FLASHCARDS = {
         {
             "q": "How does Ludwig's angina kill?",
             "a": "Asphyxiation from edema of the neck and glottis [CCP p948]."
+        }
+    ],
+    "surg_ch62_gingival_curettage": [
+        {
+            "q": "Define curettage.",
+            "a": "Scraping of the gingival wall of a periodontal pocket to separate diseased soft tissue [CCP p949; ECP p389]."
+        },
+        {
+            "q": "Differentiate gingival from subgingival curettage.",
+            "a": "Gingival is lateral to the pocket wall; subgingival is apical to the epithelial attachment, down to the crest [CCP p949]."
+        },
+        {
+            "q": "What is inadvertent curettage?",
+            "a": "Curettage done unintentionally during scaling and root planing [CCP p949; ECP p389]."
+        },
+        {
+            "q": "Does curettage improve on scaling and root planing?",
+            "a": "No additional improvement has been shown [CCP p950]."
+        },
+        {
+            "q": "Which purpose of curettage is still valid?",
+            "a": "Removing epithelium when new attachment is attempted [CCP p950]."
+        },
+        {
+            "q": "Three indications of curettage?",
+            "a": "New attachment in accessible intrabony pockets, nondefinitive reduction of inflammation and recall maintenance [CCP p950; ECP p390]."
+        },
+        {
+            "q": "Which Gracey curette suits mesial surfaces here?",
+            "a": "#13-14; #11-12 for distal [CCP p951]."
+        },
+        {
+            "q": "What does ENAP stand for?",
+            "a": "Excisional new attachment procedure [CCP p951; ECP p390]."
+        },
+        {
+            "q": "Who developed ENAP?",
+            "a": "The U.S. Naval Dental Corps [CCP p951; ECP p390]."
+        },
+        {
+            "q": "Which incision is used in ENAP?",
+            "a": "An internal bevel from the free gingival margin to below the bottom of the pocket [CCP p951; ECP p390]."
+        },
+        {
+            "q": "Name three caustic drugs once used.",
+            "a": "Sodium sulfide, Antiformin and phenol [CCP p952; ECP p391]."
+        },
+        {
+            "q": "Why were they discarded?",
+            "a": "They were ineffective and tissue destruction could not be controlled [CCP p952; ECP p391]."
+        },
+        {
+            "q": "Advantage of ultrasonic curettage?",
+            "a": "Less inflammation and less connective tissue removal [CCP p952; ECP p391]."
+        },
+        {
+            "q": "When does the sulcus epithelialize?",
+            "a": "In 2 to 7 days [CCP p952; ECP p391]."
+        }
+    ],
+    "surg_ch62_gingivectomy": [
+        {
+            "q": "Define gingivectomy.",
+            "a": "Excision of the gingiva; the soft tissue wall of the pocket is removed [CCP p952; ECP p393]."
+        },
+        {
+            "q": "Who coined the term gingivectomy?",
+            "a": "Pickerill, in 1912 [ECP p393]."
+        },
+        {
+            "q": "Define gingivoplasty.",
+            "a": "Reshaping of the gingiva to create physiologic contours in the absence of pockets [CCP p954; ECP p393]."
+        },
+        {
+            "q": "Three prerequisites for gingivectomy?",
+            "a": "Adequate attached gingiva, normal or horizontally resorbed bone and no infrabony pockets [ECP p393]."
+        },
+        {
+            "q": "Three indications in CCP?",
+            "a": "Fibrous suprabony pockets, gingival enlargements and suprabony abscesses [CCP p952-p953]."
+        },
+        {
+            "q": "Three contraindications in CCP?",
+            "a": "Need for bone surgery, pocket apical to the mucogingival junction and esthetics [CCP p953]."
+        },
+        {
+            "q": "What does the pocket marker do?",
+            "a": "Makes pinpoint perforations that indicate pocket depth [CCP p953; ECP p394]."
+        },
+        {
+            "q": "Where does the incision start?",
+            "a": "Apical to the points marking the course of the pocket [CCP p953; ECP p394]."
+        },
+        {
+            "q": "Where does it end?",
+            "a": "Between the base of the pocket and the crest of the bone [CCP p953; ECP p394]."
+        },
+        {
+            "q": "Angle of the bevel?",
+            "a": "About 45 degrees to the tooth surface [CCP p953; ECP p394]."
+        },
+        {
+            "q": "Result of not beveling?",
+            "a": "A broad fibrous plateau that takes longer to develop physiologic contour [CCP p953; ECP p394]."
+        },
+        {
+            "q": "Which knife is used interdentally?",
+            "a": "The Orban knife [CCP p953; ECP p394]."
+        },
+        {
+            "q": "Type of healing after gingivectomy?",
+            "a": "Secondary intention [ECP p398]."
+        },
+        {
+            "q": "When does epithelial activity peak?",
+            "a": "At 24 to 36 hours [CCP p954]."
+        }
+    ],
+    "surg_ch62_electrosurgery_laser_chemosurgery": [
+        {
+            "q": "Two advantages of electrosurgery?",
+            "a": "Adequate contouring and control of hemorrhage [CCP p955; ECP p398]."
+        },
+        {
+            "q": "Medical contraindication to electrosurgery?",
+            "a": "Noncompatible or poorly shielded cardiac pacemaker [CCP p955; ECP p398]."
+        },
+        {
+            "q": "What happens if the tip touches bone?",
+            "a": "Irreparable damage can be done [CCP p955; ECP p398]."
+        },
+        {
+            "q": "What happens if it touches the root?",
+            "a": "Areas of cementum burn [CCP p955]."
+        },
+        {
+            "q": "Which electrode is used for hemostasis?",
+            "a": "The ball electrode [CCP p955; ECP p398]."
+        },
+        {
+            "q": "Which electrode relocates a frenum?",
+            "a": "The loop electrode [CCP p955; ECP p398]."
+        },
+        {
+            "q": "Which current is used for gingivoplasty?",
+            "a": "Blended cutting and coagulating, fully rectified current [CCP p955]."
+        },
+        {
+            "q": "Is electrosurgery used for flaps?",
+            "a": "No, because of proximity to bone [CCP p955]."
+        },
+        {
+            "q": "Effects of deep electrosurgery near bone?",
+            "a": "Recession, bone necrosis, loss of bone height, furcation exposure and mobility [CCP p955]."
+        },
+        {
+            "q": "Wavelength of the carbon dioxide laser?",
+            "a": "10,600 nm [CCP p955]."
+        },
+        {
+            "q": "Wavelength of the Nd:YAG laser?",
+            "a": "1064 nm [CCP p955]."
+        },
+        {
+            "q": "Why combine a visible laser?",
+            "a": "Both beams are infrared and cannot be seen or aimed alone [CCP p955]."
+        },
+        {
+            "q": "Healing after laser gingivectomy?",
+            "a": "Delayed compared with the scalpel [CCP p955]."
+        },
+        {
+            "q": "Chemicals used for gingivectomy?",
+            "a": "5% paraformaldehyde or potassium hydroxide [CCP p955; ECP p399]."
         }
     ]
 }

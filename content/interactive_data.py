@@ -2373,6 +2373,129 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Ludwig's angina if severe (CCP p948)."
             }
         ]
+    },
+    "surg_ch62_gingival_curettage": {
+        "title": "Types of Curettage",
+        "types": [
+            {
+                "name": "Gingival",
+                "badge": "Lateral to the wall",
+                "hemodynamics": "Horizontal stroke",
+                "summary": "Removes inflamed pocket lining (CCP p949, p951)."
+            },
+            {
+                "name": "Subgingival",
+                "badge": "Down to the crest",
+                "hemodynamics": "Scooping stroke",
+                "summary": "Severs the connective tissue attachment (CCP p949)."
+            },
+            {
+                "name": "Inadvertent",
+                "badge": "Unintentional",
+                "hemodynamics": "During scaling",
+                "summary": "Occurs in every scaling and root planing (CCP p949)."
+            },
+            {
+                "name": "ENAP",
+                "badge": "Knife",
+                "hemodynamics": "Internal bevel",
+                "summary": "Definitive subgingival curettage (CCP p951; ECP p390)."
+            },
+            {
+                "name": "Ultrasonic",
+                "badge": "Microcauterization",
+                "hemodynamics": "Morse tips",
+                "summary": "Less inflammation than manual (CCP p952)."
+            },
+            {
+                "name": "Chemical",
+                "badge": "Discarded",
+                "hemodynamics": "Uncontrolled depth",
+                "summary": "Sodium sulfide, Antiformin, phenol (CCP p952)."
+            }
+        ]
+    },
+    "surg_ch62_gingivectomy": {
+        "title": "Five Steps of Surgical Gingivectomy",
+        "types": [
+            {
+                "name": "Step 1",
+                "badge": "Mark",
+                "hemodynamics": "Pocket marker",
+                "summary": "Bleeding points outline the pocket base (CCP p953)."
+            },
+            {
+                "name": "Step 2",
+                "badge": "Incise",
+                "hemodynamics": "45 degree bevel",
+                "summary": "Apical to the marks, directed coronally (CCP p953)."
+            },
+            {
+                "name": "Step 3",
+                "badge": "Remove",
+                "hemodynamics": "Inspect the root",
+                "summary": "Light band shows where tissue was attached (CCP p953)."
+            },
+            {
+                "name": "Step 4",
+                "badge": "Curette",
+                "hemodynamics": "Smooth the root",
+                "summary": "Granulation tissue, calculus, necrotic cementum (CCP p953)."
+            },
+            {
+                "name": "Step 5",
+                "badge": "Cover",
+                "hemodynamics": "Surgical pack",
+                "summary": "Protects the open wound (CCP p954)."
+            },
+            {
+                "name": "Gingivoplasty",
+                "badge": "No pockets",
+                "hemodynamics": "Reshape",
+                "summary": "Taper, scallop, thin, groove, shape papillae (CCP p954)."
+            }
+        ]
+    },
+    "surg_ch62_electrosurgery_laser_chemosurgery": {
+        "title": "Nonscalpel Gingivectomy",
+        "types": [
+            {
+                "name": "Electrosection",
+                "badge": "Cuts",
+                "hemodynamics": "Needle or loop",
+                "summary": "Incise, excise and plane (ECP p398)."
+            },
+            {
+                "name": "Electrocoagulation",
+                "badge": "Seals",
+                "hemodynamics": "Ball electrode",
+                "summary": "Pressure first, then a light touch (CCP p955)."
+            },
+            {
+                "name": "Electrofulguration",
+                "badge": "High voltage",
+                "hemodynamics": "Limited",
+                "summary": "Little use in dentistry (ECP p398)."
+            },
+            {
+                "name": "Electrodesiccation",
+                "badge": "Dehydrating",
+                "hemodynamics": "Dangerous",
+                "summary": "Dermatologic and cancer surgery only (ECP p398)."
+            },
+            {
+                "name": "Laser",
+                "badge": "10,600 and 1064 nm",
+                "hemodynamics": "Infrared",
+                "summary": "Delayed healing; protect the eyes (CCP p955)."
+            },
+            {
+                "name": "Chemosurgery",
+                "badge": "5% paraformaldehyde",
+                "hemodynamics": "Historical",
+                "summary": "Depth cannot be controlled (CCP p955; ECP p399)."
+            }
+        ]
     }
 }
 
@@ -5303,6 +5426,161 @@ COMPARISON_PAIRS = [
                 "Severe trismus and pain"
             ]
         ]
+    },
+    {
+        "id": "comp_gingival_vs_subgingival_curettage",
+        "title": "Gingival vs Subgingival Curettage",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingival**",
+                "**Subgingival**"
+            ],
+            [
+                "**Tissue removed**",
+                "Inflamed tissue lateral to the pocket wall",
+                "Junctional epithelium and attachment apical to it"
+            ],
+            [
+                "**Extent**",
+                "Pocket wall only",
+                "Down to the osseous crest"
+            ],
+            [
+                "**Stroke**",
+                "Horizontal",
+                "Scooping toward the tooth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_basic_curettage_vs_enap",
+        "title": "Basic Curettage vs ENAP",
+        "table": [
+            [
+                "**Feature**",
+                "**Basic curettage**",
+                "**ENAP**"
+            ],
+            [
+                "**Instrument**",
+                "Curette",
+                "Knife"
+            ],
+            [
+                "**Incision**",
+                "None",
+                "Internal bevel to below the pocket"
+            ],
+            [
+                "**Closure**",
+                "Finger pressure; sutures if needed",
+                "Sutures and pack"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingivectomy_vs_gingivoplasty",
+        "title": "Gingivectomy vs Gingivoplasty",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingivectomy**",
+                "**Gingivoplasty**"
+            ],
+            [
+                "**Purpose**",
+                "Eliminate pockets; includes reshaping",
+                "Reshape only"
+            ],
+            [
+                "**Pockets**",
+                "Present",
+                "Absent"
+            ],
+            [
+                "**Typical use**",
+                "Suprabony pockets, enlargement",
+                "Craters, clefts, thick margins"
+            ],
+            [
+                "**Instruments**",
+                "Kirkland and Orban knives",
+                "Knives, scalpel, diamond stones, electrodes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingivectomy_vs_gingival_curettage",
+        "title": "Gingivectomy vs Gingival Curettage",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingivectomy**",
+                "**Curettage**"
+            ],
+            [
+                "**What is removed**",
+                "Whole pocket wall",
+                "Inner diseased lining"
+            ],
+            [
+                "**Depth reduced by**",
+                "Excision",
+                "Shrinkage"
+            ],
+            [
+                "**Sulcus or surface epithelium**",
+                "5 to 14 days",
+                "2 to 7 days"
+            ],
+            [
+                "**Healing**",
+                "Secondary intention",
+                "Long junctional epithelium"
+            ]
+        ]
+    },
+    {
+        "id": "comp_scalpel_vs_electrosurgery_vs_laser_vs_chemical_gingivectomy",
+        "title": "Scalpel vs Electrosurgery vs Laser vs Chemical Gingivectomy",
+        "table": [
+            [
+                "**Feature**",
+                "**Scalpel**",
+                "**Electrosurgery**",
+                "**Laser**",
+                "**Chemical**"
+            ],
+            [
+                "**Bleeding**",
+                "Controlled by pack",
+                "Controlled by current",
+                "Not stated",
+                "Not stated"
+            ],
+            [
+                "**Depth control**",
+                "Good",
+                "Risk near bone",
+                "Beam reflection risk",
+                "None"
+            ],
+            [
+                "**Healing**",
+                "Standard",
+                "Similar if shallow, poor if deep",
+                "Delayed",
+                "Slower"
+            ],
+            [
+                "**Status**",
+                "Recommended",
+                "Superficial procedures only",
+                "Excision of overgrowth",
+                "Not recommended"
+            ]
+        ]
     }
 ]
 
@@ -5971,6 +6249,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Difficulty swallowing and breathing.",
         "diagnosis": "Ludwig's angina.",
         "viva_pearl": "Asphyxiation may follow edema of the neck and glottis (CCP p948)."
+    },
+    {
+        "id": "spot_pocket_marker_points",
+        "title": "Row of Pinpoint Bleeding on the Attached Gingiva",
+        "clue": "Facial marks parallel to the margin, before a Kirkland incision.",
+        "diagnosis": "Pocket marking for gingivectomy.",
+        "viva_pearl": "Incise apical to the marks, at 45 degrees (CCP p953)."
+    },
+    {
+        "id": "spot_fibrous_plateau",
+        "title": "Broad Flat Shelf of Gingiva After Surgery",
+        "clue": "Thick ledge at the tooth, collecting food.",
+        "diagnosis": "Unbeveled gingivectomy incision.",
+        "viva_pearl": "Delays physiologic contour and lets pockets recur (CCP p953)."
+    },
+    {
+        "id": "spot_enap_incision",
+        "title": "Inner Wall of the Pocket Cut with a Knife",
+        "clue": "Internal bevel from the free margin to below the pocket.",
+        "diagnosis": "Excisional new attachment procedure.",
+        "viva_pearl": "U.S. Naval Dental Corps; keeps attached root fibers (CCP p951)."
     }
 ]
 

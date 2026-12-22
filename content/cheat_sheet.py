@@ -929,6 +929,29 @@ CHAPTERS = [
 | Mental nerve | **Three** branches | `[CCP p942]` |
 
 - **ECP Reference** has no matching chapter, so there is no conflict to record."""
+            },
+            {
+                "title": "38. Surgical Therapy, Ch 62 Curettage and Gingivectomy: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Sulcus after curettage | **2-7 days**; junctional epithelium **5 days** in animals; collagen **21 days** | `[CCP p952; ECP p391]` |
+| Gingiva normal after curettage | **2 weeks** | `[CCP p952; ECP p391]` |
+| Gingivectomy bevel | **45 degrees** | `[CCP p953; ECP p394]` |
+| Peak epithelial activity | **24-36 hours** | `[CCP p954]` |
+| Surface epithelialization | **5-14 days** | `[CCP p954; ECP p398]` |
+| Epithelial repair complete | **1 month**; connective tissue **7 weeks** | `[CCP p954; ECP p398]` |
+| Maximal gingival fluid | **1 week** | `[CCP p955]` |
+| Lasers | CO2 **10,600 nm**; Nd:YAG **1064 nm** | `[CCP p955]` |
+| History | Pickerill **1912**, Kronfeld **1935**, Orban about **1940** | `[ECP p393]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Curettage and root planing | Preceded by it `[p951]` | Followed by it `[p390]`; box says after it `[p391]` | Conflict |
+| Curettage, pocket type | Moderately deep intrabony `[p950]` | Same in text; MCQ 2 key: shallow with gingivitis `[p392]` | Key disagrees with text |
+| Edematous pockets | Scaling and root planing `[p925]` | MCQ 3 key: curettage `[p392]` | Both kept |
+| Current status of curettage | Indications very limited `[p950]` | No justifiable application, 1989 workshop `[p391]` | Both kept |
+| Gingivectomy definition | Excision of the gingiva `[p952]` | Excision of the pocket wall `[p393]` | Both kept |
+| Suprabony pockets | Wall fibrous and firm `[p952]` | Fibrous or edematous enlargement `[p393]` | Both kept |"""
             }
         ],
         "comparisons": [],
