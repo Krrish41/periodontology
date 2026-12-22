@@ -2869,18 +2869,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 76,
-    "readingTime": "76 min read",
+    "id": "magnification-systems-periodontal-microsurgery",
+    "title": "Magnification Systems & Periodontal Microsurgery",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 152,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/magnification-systems-periodontal-microsurgery",
+    "order": 152,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "magnification-systems-periodontal-microsurgery"
+    ]
+  },
+  {
+    "id": "lasers-in-periodontics-principles-types-uses-safety",
+    "title": "Lasers in Periodontics: Principles, Types, Uses & Safety",
+    "category": "Surgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 153,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/lasers-in-periodontics-principles-types-uses-safety",
+    "order": 153,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "lasers-in-periodontics-principles-types-uses-safety"
+    ]
+  },
+  {
+    "id": "periodontal-tissue-engineering-cells-scaffolds-gene-therapy",
+    "title": "Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 154,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontal-tissue-engineering-cells-scaffolds-gene-therapy",
+    "order": 154,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "periodontal-tissue-engineering-cells-scaffolds-gene-therapy"
+    ]
+  },
+  {
+    "id": "platelet-concentrates-platelet-rich-plasma-platelet-rich-fibrin",
+    "title": "Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 155,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/platelet-concentrates-platelet-rich-plasma-platelet-rich-fibrin",
+    "order": 155,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "platelet-concentrates-platelet-rich-plasma-platelet-rich-fibrin"
+    ]
+  },
+  {
+    "id": "photodynamic-therapy-nanotechnology-in-periodontics",
+    "title": "Photodynamic Therapy & Nanotechnology in Periodontics",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 156,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/photodynamic-therapy-nanotechnology-in-periodontics",
+    "order": 156,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "photodynamic-therapy-nanotechnology-in-periodontics"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 77,
+    "readingTime": "77 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 157,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 152,
+    "order": 157,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

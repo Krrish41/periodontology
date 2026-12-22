@@ -6679,6 +6679,342 @@ _SCHEMATICS = {
 <text x="455.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Incision (ECP: and relocation)</text>
 <text x="455.0" y="357.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Generally enough for periodontal purposes</text>
 <text x="320.0" y="386" font-size="9" fill="#64748b" text-anchor="middle">Dashed line: mucogingival junction. High lingual frenum: separate 2 mm each week (CCP p1065)</text>
+</svg>""",
+    "surg_ch70_microsurgery": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Loupes and Surgical Microscope (after CCP p1070-p1073; ECP p533-p534)</text>
+<text x="160" y="48" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Loupes: Keplerian</text>
+<text x="480" y="48" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Microscope: Galilean</text>
+<path d="M100,72 Q120,58 140,72 Q120,86 100,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<circle cx="120" cy="72" r="7" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="120" cy="72" r="3" fill="#0f172a" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="120" y1="88" x2="160" y2="212" stroke="#b45309" stroke-width="1.8"/>
+<path d="M115,98 L137,98 L142,128 L124,128 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M180,72 Q200,58 220,72 Q200,86 180,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<circle cx="200" cy="72" r="7" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="200" cy="72" r="3" fill="#0f172a" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="200" y1="88" x2="160" y2="212" stroke="#b45309" stroke-width="1.8"/>
+<path d="M183,98 L205,98 L196,128 L178,128 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M110,214 Q160,200 210,214 L210,228 L110,228 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<text x="160" y="224" font-size="8.5" fill="#831843" text-anchor="middle">Field</text>
+<line x1="225" y1="165" x2="180" y2="168" stroke="#64748b" stroke-width="0.9"/>
+<text x="228" y="168" font-size="8.5" fill="#1e293b" text-anchor="start">Sight lines converge</text>
+<text x="228" y="180" font-size="8.5" fill="#1e293b" text-anchor="start">Eyestrain, fatigue</text>
+<path d="M430,72 Q450,58 470,72 Q450,86 430,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<circle cx="450" cy="72" r="7" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="450" cy="72" r="3" fill="#0f172a" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="450" y1="88" x2="450" y2="150" stroke="#0369a1" stroke-width="1.8"/>
+<path d="M440,92 L460,92 L460,116 L440,116 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<path d="M490,72 Q510,58 530,72 Q510,86 490,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<circle cx="510" cy="72" r="7" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="510" cy="72" r="3" fill="#0f172a" stroke="#0f172a" stroke-width="1.2"/>
+<line x1="510" y1="88" x2="510" y2="150" stroke="#0369a1" stroke-width="1.8"/>
+<path d="M500,92 L520,92 L520,116 L500,116 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<path d="M432,120 L528,120 L528,152 L432,152 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<text x="480" y="140" font-size="8.5" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Magnification changer</text>
+<path d="M456,152 L504,152 L500,164 L460,164 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.4"/>
+<path d="M464,165 L496,165 L514,212 L446,212 Z" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+<text x="480" y="192" font-size="8.5" fill="#713f12" text-anchor="middle">Coaxial light</text>
+<path d="M430,214 Q480,200 530,214 L530,228 L430,228 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<text x="480" y="224" font-size="8.5" fill="#831843" text-anchor="middle">Field</text>
+<line x1="541" y1="99" x2="512" y2="104" stroke="#64748b" stroke-width="0.9"/>
+<text x="544" y="102" font-size="8.5" fill="#1e293b" text-anchor="start">Parallel axes</text>
+<text x="544" y="114" font-size="8.5" fill="#1e293b" text-anchor="start">Relaxed vision</text>
+<line x1="541" y1="181" x2="508" y2="192" stroke="#64748b" stroke-width="0.9"/>
+<text x="544" y="184" font-size="8.5" fill="#1e293b" text-anchor="start">No shadows</text>
+<line x1="60" y1="268" x2="590" y2="268" stroke="#475569" stroke-width="2"/>
+<line x1="80" y1="262" x2="80" y2="274" stroke="#475569" stroke-width="2"/>
+<text x="80" y="258" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">1.5x</text>
+<line x1="200" y1="262" x2="200" y2="274" stroke="#475569" stroke-width="2"/>
+<text x="200" y="258" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">3x</text>
+<line x1="280" y1="262" x2="280" y2="274" stroke="#475569" stroke-width="2"/>
+<text x="280" y="258" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">4x</text>
+<line x1="400" y1="262" x2="400" y2="274" stroke="#475569" stroke-width="2"/>
+<text x="400" y="258" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">6x</text>
+<line x1="550" y1="262" x2="550" y2="274" stroke="#475569" stroke-width="2"/>
+<text x="550" y="258" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">over 10x</text>
+<text x="80" y="288" font-size="8.3" fill="#1e293b" text-anchor="middle">Simple loupe limit</text>
+<text x="195" y="288" font-size="8.3" fill="#1e293b" text-anchor="middle">Compound loupe limit</text>
+<text x="300" y="288" font-size="8.3" fill="#1e293b" text-anchor="middle">Prism loupe: adequate</text>
+<text x="415" y="288" font-size="8.3" fill="#1e293b" text-anchor="middle">Top of loupe range</text>
+<text x="550" y="288" font-size="8.8" fill="#0369a1" text-anchor="middle" font-weight="bold">Microsurgery</text>
+<rect x="20" y="298" width="290" height="34" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="313" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Wound rules</text>
+<text x="165.0" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">90 degree incision, butt joint, primary healing</text>
+<rect x="330" y="298" width="290" height="34" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="313" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Sutures</text>
+<text x="475.0" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">CCP: 6-0 to 9-0. ECP: 7-0 to 10-0</text>
+<text x="320.0" y="358" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Triad: magnification, light, instruments (ECP p543)</text>
+<text x="320.0" y="374" font-size="9" fill="#64748b" text-anchor="middle">As magnification rises, field of view and depth of focus fall</text>
+</svg>""",
+    "surg_ch70_lasers": """<svg viewBox="0 0 640 436" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="436" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dental Laser Wavelengths and Tissue Interaction (after CCP p1075-p1076; ECP p540)</text>
+<path d="M40.0,122 L159.3,122 L159.3,146 L40.0,146 Z" fill="#ddd6fe" stroke="#475569" stroke-width="1"/>
+<text x="99.65" y="138" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Ultraviolet</text>
+<path d="M159.3,122 L227.3,122 L227.3,146 L159.3,146 Z" fill="#bbf7d0" stroke="#475569" stroke-width="1"/>
+<text x="193.3" y="138" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Visible</text>
+<path d="M227.3,122 L600.0,122 L600.0,146 L227.3,146 Z" fill="#fecaca" stroke="#475569" stroke-width="1"/>
+<text x="413.65" y="138" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Infrared</text>
+<line x1="138.4" y1="122" x2="118" y2="84" stroke="#64748b" stroke-width="1.2"/>
+<text x="118" y="66" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Alexandrite*</text>
+<text x="118" y="78" font-size="8.8" fill="#1e293b" text-anchor="middle">337</text>
+<line x1="215.9" y1="122" x2="212" y2="84" stroke="#64748b" stroke-width="1.2"/>
+<text x="212" y="66" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">He-Ne</text>
+<text x="212" y="78" font-size="8.8" fill="#1e293b" text-anchor="middle">637</text>
+<line x1="278.2" y1="122" x2="290" y2="84" stroke="#64748b" stroke-width="1.2"/>
+<text x="290" y="66" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Nd:YAG</text>
+<text x="290" y="78" font-size="8.8" fill="#1e293b" text-anchor="middle">1064</text>
+<line x1="395.0" y1="122" x2="394" y2="84" stroke="#64748b" stroke-width="1.2"/>
+<text x="394" y="66" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Er,Cr:YSGG</text>
+<text x="394" y="78" font-size="8.8" fill="#1e293b" text-anchor="middle">2780</text>
+<line x1="557.8" y1="122" x2="557.8" y2="84" stroke="#64748b" stroke-width="1.2"/>
+<text x="557.8" y="66" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">CO2</text>
+<text x="557.8" y="78" font-size="8.8" fill="#1e293b" text-anchor="middle">10,600</text>
+<line x1="106.9" y1="146" x2="100" y2="172" stroke="#64748b" stroke-width="1.2"/>
+<text x="100" y="184" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Excimer</text>
+<text x="100" y="196" font-size="8.8" fill="#1e293b" text-anchor="middle">193-350</text>
+<line x1="180.4" y1="146" x2="180" y2="172" stroke="#64748b" stroke-width="1.2"/>
+<text x="180" y="184" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Argon</text>
+<text x="180" y="196" font-size="8.8" fill="#1e293b" text-anchor="middle">438-515</text>
+<line x1="243.6" y1="146" x2="254" y2="172" stroke="#64748b" stroke-width="1.2"/>
+<text x="254" y="184" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Diode</text>
+<text x="254" y="196" font-size="8.8" fill="#1e293b" text-anchor="middle">655-980</text>
+<line x1="360.9" y1="146" x2="344" y2="172" stroke="#64748b" stroke-width="1.2"/>
+<text x="344" y="184" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Ho:YAG</text>
+<text x="344" y="196" font-size="8.8" fill="#1e293b" text-anchor="middle">2100</text>
+<line x1="395.5" y1="146" x2="418" y2="172" stroke="#64748b" stroke-width="1.2"/>
+<text x="418" y="184" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Er:YSGG</text>
+<text x="418" y="196" font-size="8.8" fill="#1e293b" text-anchor="middle">2790</text>
+<line x1="401.8" y1="146" x2="486" y2="172" stroke="#64748b" stroke-width="1.2"/>
+<text x="486" y="184" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Er:YAG</text>
+<text x="486" y="196" font-size="8.8" fill="#1e293b" text-anchor="middle">2940</text>
+<text x="320" y="46" font-size="8.8" fill="#64748b" text-anchor="middle">Wavelength in nanometers (log scale). *Frequency-doubled</text>
+<path d="M40,262 L300,262 L300,372 L40,372 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="80" y1="218" x2="160.7" y2="259.3" stroke="#b91c1c" stroke-width="2.6"/>
+<path d="M166,262 L162.3,256.2 L159.1,262.4 Z" fill="#b91c1c"/>
+<line x1="170" y1="260" x2="244.6" y2="224.6" stroke="#b45309" stroke-width="1.8"/>
+<path d="M250,222 L243.1,221.4 L246.1,227.7 Z" fill="#b45309"/>
+<text x="76" y="214" font-size="9.5" fill="#b91c1c" text-anchor="end" font-weight="bold">Laser</text>
+<text x="256" y="224" font-size="9" fill="#b45309" text-anchor="start" font-weight="bold">Reflection</text>
+<path d="M128,284 Q170,262 212,284 Q216,306 170,312 Q124,306 128,284 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<text x="170" y="293" font-size="9.5" fill="#881337" text-anchor="middle" font-weight="bold">Absorption</text>
+<line x1="133.7" y1="310.4" x2="109.3" y2="323.2" stroke="#6d28d9" stroke-width="1.4"/>
+<path d="M104,326 L110.9,326.3 L107.7,320.1 Z" fill="#6d28d9"/>
+<line x1="206.3" y1="310.4" x2="230.7" y2="323.2" stroke="#6d28d9" stroke-width="1.4"/>
+<path d="M236,326 L232.3,320.1 L229.1,326.3 Z" fill="#6d28d9"/>
+<line x1="127.1" y1="300.0" x2="98.0" y2="300.0" stroke="#6d28d9" stroke-width="1.4"/>
+<path d="M92,300 L98.0,303.5 L98.0,296.5 Z" fill="#6d28d9"/>
+<line x1="212.9" y1="300.0" x2="242.0" y2="300.0" stroke="#6d28d9" stroke-width="1.4"/>
+<path d="M248,300 L242.0,296.5 L242.0,303.5 Z" fill="#6d28d9"/>
+<text x="76" y="342" font-size="9" fill="#6d28d9" text-anchor="middle" font-weight="bold">Scatter</text>
+<text x="262" y="342" font-size="9" fill="#6d28d9" text-anchor="middle" font-weight="bold">Scatter</text>
+<line x1="170" y1="314" x2="170.0" y2="360.0" stroke="#0369a1" stroke-width="2"/>
+<path d="M170,366 L173.5,360.0 L166.5,360.0 Z" fill="#0369a1"/>
+<text x="178" y="360" font-size="9" fill="#0369a1" text-anchor="start" font-weight="bold">Transmission</text>
+<rect x="324" y="214" width="296" height="48" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="229" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">CO2, Nd:YAG, diode</text>
+<text x="472.0" y="241.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Soft tissue: gingivectomy, frenectomy, pigment</text>
+<text x="472.0" y="253.0" font-size="8.5" fill="#1e293b" text-anchor="middle">On root or bone: carbonization, heat damage</text>
+<rect x="324" y="270" width="296" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="285" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Er:YAG, Er,Cr:YSGG</text>
+<text x="472.0" y="297.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Highest absorption in water</text>
+<text x="472.0" y="309.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Soft and hard tissue; more research needed</text>
+<rect x="324" y="326" width="296" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="341" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Safety</text>
+<text x="472.0" y="353.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Eyewear for all; wet gauze over metal</text>
+<text x="472.0" y="365.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Evacuate the plume; standby when idle</text>
+<text x="320.0" y="410" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The wavelength decides what the laser does</text>
+<text x="320.0" y="426" font-size="9" fill="#64748b" text-anchor="middle">Absorbers: water, proteins, apatite and pigments</text>
+</svg>""",
+    "surg_ch70_tissue_engineering": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Tissue Engineering (after ECP p532-p533)</text>
+<circle cx="170" cy="170" r="46" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+<text x="170" y="167" font-size="9.5" fill="#047857" text-anchor="middle" font-weight="bold">Regenerated</text>
+<text x="170" y="180" font-size="9.5" fill="#047857" text-anchor="middle" font-weight="bold">periodontium</text>
+<rect x="100" y="42" width="140" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="170.0" y="57" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Cells</text>
+<text x="170.0" y="69.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Stem cells: ligament,</text>
+<text x="170.0" y="81.0" font-size="8.5" fill="#1e293b" text-anchor="middle">adipose, iPS</text>
+<line x1="170" y1="96" x2="170.0" y2="116.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M170,122 L173.5,116.0 L166.5,116.0 Z" fill="#475569"/>
+<rect x="12" y="246" width="140" height="52" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="82.0" y="261" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Scaffolds</text>
+<text x="82.0" y="273.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Hold space; support</text>
+<text x="82.0" y="285.0" font-size="8.5" fill="#1e293b" text-anchor="middle">growth of cells</text>
+<line x1="90" y1="244" x2="127.7" y2="208.1" stroke="#475569" stroke-width="1.6"/>
+<path d="M132,204 L125.2,205.6 L130.1,210.7 Z" fill="#475569"/>
+<rect x="190" y="246" width="140" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="260.0" y="261" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Signaling molecules</text>
+<text x="260.0" y="273.5" font-size="8.5" fill="#1e293b" text-anchor="middle">PDGF, FGF,</text>
+<text x="260.0" y="285.0" font-size="8.5" fill="#1e293b" text-anchor="middle">BMP, EMD</text>
+<line x1="250" y1="244" x2="212.3" y2="208.1" stroke="#475569" stroke-width="1.6"/>
+<path d="M208,204 L209.9,210.7 L214.8,205.6 Z" fill="#475569"/>
+<rect x="238" y="144" width="92" height="52" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="284.0" y="159" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Blood supply</text>
+<text x="284.0" y="171.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Not in the</text>
+<text x="284.0" y="183.0" font-size="8.5" fill="#1e293b" text-anchor="middle">original triad</text>
+<line x1="236" y1="170" x2="225.0" y2="170.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M219,170 L225.0,173.5 L225.0,166.5 Z" fill="#475569"/>
+<text x="488" y="52" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three approaches</text>
+<rect x="352" y="60" width="272" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="488.0" y="75" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Cell-based</text>
+<text x="488.0" y="87.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Cells grown in vitro, then placed or injected</text>
+<rect x="352" y="106" width="272" height="40" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="488.0" y="121" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">2. Scaffold-based</text>
+<text x="488.0" y="133.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Multiphasic: varied structure or composition</text>
+<rect x="352" y="152" width="272" height="40" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="488.0" y="167" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. Gene-based</text>
+<text x="488.0" y="179.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Viral or nonviral vectors carry the gene</text>
+<line x1="430" y1="193" x2="418.7" y2="207.3" stroke="#475569" stroke-width="1.6"/>
+<path d="M415,212 L421.5,209.5 L416.0,205.1 Z" fill="#475569"/>
+<line x1="546" y1="193" x2="556.4" y2="207.2" stroke="#475569" stroke-width="1.6"/>
+<path d="M560,212 L559.3,205.1 L553.6,209.2 Z" fill="#475569"/>
+<rect x="352" y="214" width="130" height="52" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="417.0" y="229" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">In vivo</text>
+<text x="417.0" y="241.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Gene put directly</text>
+<text x="417.0" y="253.0" font-size="8.5" fill="#1e293b" text-anchor="middle">into the target site</text>
+<rect x="494" y="214" width="130" height="52" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="559.0" y="229" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Ex vivo</text>
+<text x="559.0" y="241.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Biopsy, modify cells,</text>
+<text x="559.0" y="253.0" font-size="8.5" fill="#1e293b" text-anchor="middle">reimplant</text>
+<rect x="352" y="276" width="272" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="488.0" y="291" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Cell sheets</text>
+<text x="488.0" y="303.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Grown on temperature-sensitive plates (PIPAAm)</text>
+<text x="488.0" y="315.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Cooling releases the sheet</text>
+<text x="170" y="322" font-size="9" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Langer (chemist) and Vacanti (surgeon), 1980s</text>
+<text x="320.0" y="366" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tissue is made outside the body, then implanted to restore function</text>
+<text x="320.0" y="382" font-size="9" fill="#64748b" text-anchor="middle">Limits: mostly intrabony defects; cell signaling is poorly understood</text>
+</svg>""",
+    "surg_ch70_platelet_concentrates": """<svg viewBox="0 0 640 412" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="412" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Platelet-Rich Plasma and Platelet-Rich Fibrin (after ECP p537-p539)</text>
+<path d="M40,66 L96,66 L96,142 L40,142 Z" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.2"/>
+<path d="M40,142 L96,142 L96,156 L40,156 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+<path d="M40,156 L96,156 L96,236 Q96,260 68,260 Q40,260 40,236 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<path d="M36,50 L100,50 L100,62 L36,62 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+<text x="68" y="44" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">PRP, first spin</text>
+<line x1="109" y1="103" x2="97" y2="104" stroke="#64748b" stroke-width="0.9"/>
+<text x="112" y="106" font-size="8.5" fill="#1e293b" text-anchor="start">Platelet-poor plasma, 40%</text>
+<line x1="109" y1="149" x2="97" y2="149" stroke="#64748b" stroke-width="0.9"/>
+<text x="112" y="152" font-size="8.5" fill="#0369a1" text-anchor="start" font-weight="bold">Buffy coat (PRP), 5%</text>
+<line x1="109" y1="211" x2="97" y2="210" stroke="#64748b" stroke-width="0.9"/>
+<text x="112" y="214" font-size="8.5" fill="#1e293b" text-anchor="start">Red blood cells, 55%</text>
+<path d="M356,66 L412,66 L412,136 L356,136 Z" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.2"/>
+<path d="M356,136 L412,136 L412,188 L356,188 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<path d="M356,188 L412,188 L412,236 Q412,260 384,260 Q356,260 356,236 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<path d="M352,50 L416,50 L416,62 L352,62 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+<text x="384" y="44" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">PRF, only spin</text>
+<line x1="425" y1="101" x2="413" y2="102" stroke="#64748b" stroke-width="0.9"/>
+<text x="428" y="104" font-size="8.5" fill="#1e293b" text-anchor="start">Platelet-poor plasma</text>
+<line x1="425" y1="163" x2="413" y2="162" stroke="#64748b" stroke-width="0.9"/>
+<text x="428" y="166" font-size="8.5" fill="#b45309" text-anchor="start" font-weight="bold">Platelet-rich fibrin clot</text>
+<line x1="425" y1="223" x2="413" y2="222" stroke="#64748b" stroke-width="0.9"/>
+<text x="428" y="226" font-size="8.5" fill="#1e293b" text-anchor="start">Red blood cells</text>
+<rect x="20" y="272" width="290" height="74" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="287" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">PRP: first generation (Whitman et al.)</text>
+<text x="165.0" y="299.5" font-size="8.5" fill="#1e293b" text-anchor="middle">10-20 mL blood with citrate-phosphate-dextrose</text>
+<text x="165.0" y="311.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Soft spin, then a longer and faster hard spin</text>
+<text x="165.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Add bovine thrombin and calcium chloride</text>
+<text x="165.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Result: gel</text>
+<rect x="330" y="272" width="290" height="74" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="287" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">PRF: second generation (Choukroun et al.)</text>
+<text x="475.0" y="299.5" font-size="8.5" fill="#1e293b" text-anchor="middle">10 mL blood, no anticoagulant</text>
+<text x="475.0" y="311.0" font-size="8.5" fill="#1e293b" text-anchor="middle">3,000 rpm for 10 minutes</text>
+<text x="475.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Squeeze the clot for a membrane</text>
+<text x="475.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Result: firm clot or membrane</text>
+<text x="320" y="366" font-size="9" fill="#047857" text-anchor="middle" font-weight="bold">Alpha granules &gt; growth factors &gt; cell membrane &gt; signal protein &gt; gene expression</text>
+<text x="320.0" y="402" font-size="9" fill="#64748b" text-anchor="middle">Uses: sinus lift, ridge and socket, intrabony and furcation defects, soft tissue grafts</text>
+</svg>""",
+    "surg_ch70_photodynamic_nanotechnology": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Photodynamic Therapy and Nanotechnology (after ECP p535-p537, p542)</text>
+<line x1="60" y1="200" x2="190" y2="200" stroke="#0369a1" stroke-width="3.4"/>
+<line x1="60" y1="195" x2="190" y2="195" stroke="#0369a1" stroke-width="1"/>
+<line x1="60" y1="190" x2="190" y2="190" stroke="#0369a1" stroke-width="1"/>
+<text x="125.0" y="213" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Ground state of dye</text>
+<line x1="60" y1="74" x2="190" y2="74" stroke="#6d28d9" stroke-width="3.4"/>
+<line x1="60" y1="69" x2="190" y2="69" stroke="#6d28d9" stroke-width="1"/>
+<line x1="60" y1="64" x2="190" y2="64" stroke="#6d28d9" stroke-width="1"/>
+<text x="125.0" y="87" font-size="9" fill="#6d28d9" text-anchor="middle" font-weight="bold">Excited singlet state</text>
+<line x1="250" y1="114" x2="370" y2="114" stroke="#b45309" stroke-width="3.4"/>
+<line x1="250" y1="109" x2="370" y2="109" stroke="#b45309" stroke-width="1"/>
+<line x1="250" y1="104" x2="370" y2="104" stroke="#b45309" stroke-width="1"/>
+<text x="310.0" y="127" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">Triplet state</text>
+<line x1="90" y1="184" x2="90.0" y2="100.0" stroke="#b91c1c" stroke-width="2.2"/>
+<path d="M90,94 L86.5,100.0 L93.5,100.0 Z" fill="#b91c1c"/>
+<text x="84" y="142" font-size="9" fill="#b91c1c" text-anchor="end" font-weight="bold">Red light</text>
+<text x="84" y="154" font-size="8.5" fill="#b91c1c" text-anchor="end">630-700 nm</text>
+<line x1="192" y1="72" x2="241.7" y2="97.3" stroke="#475569" stroke-width="1.6"/>
+<path d="M247,100 L243.2,94.2 L240.1,100.4 Z" fill="#475569"/>
+<text x="224" y="72" font-size="8.8" fill="#475569" text-anchor="start">Relaxation</text>
+<line x1="160" y1="94" x2="160.0" y2="178.0" stroke="#64748b" stroke-width="1.2"/>
+<path d="M160,184 L163.5,178.0 L156.5,178.0 Z" fill="#64748b"/>
+<text x="166" y="150" font-size="8.5" fill="#64748b" text-anchor="start">Fluorescence</text>
+<line x1="290" y1="134" x2="199.1" y2="190.8" stroke="#64748b" stroke-width="1.2"/>
+<path d="M194,194 L200.9,193.8 L197.2,187.9 Z" fill="#64748b"/>
+<text x="252" y="176" font-size="8.5" fill="#64748b" text-anchor="start">Phosphorescence</text>
+<line x1="374" y1="104" x2="418.8" y2="78.9" stroke="#047857" stroke-width="2"/>
+<path d="M424,76 L417.1,75.9 L420.5,82.0 Z" fill="#047857"/>
+<line x1="374" y1="116" x2="419.2" y2="150.4" stroke="#be123c" stroke-width="2"/>
+<path d="M424,154 L421.3,147.6 L417.1,153.2 Z" fill="#be123c"/>
+<rect x="428" y="46" width="196" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="61" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Type 2: energy transfer</text>
+<text x="526.0" y="73.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Oxygen becomes</text>
+<text x="526.0" y="85.0" font-size="8.5" fill="#1e293b" text-anchor="middle">singlet oxygen</text>
+<rect x="428" y="126" width="196" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="141" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Type 1: electron transfer</text>
+<text x="526.0" y="153.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Superoxide, hydrogen peroxide,</text>
+<text x="526.0" y="165.0" font-size="8.5" fill="#1e293b" text-anchor="middle">hydroxyl radical</text>
+<text x="526" y="196" font-size="9.2" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bacteria killed; endotoxin inactivated</text>
+<rect x="14" y="228" width="114" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="71.0" y="243" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1</text>
+<text x="71.0" y="255.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Scale and</text>
+<text x="71.0" y="267.0" font-size="8.5" fill="#1e293b" text-anchor="middle">root plane</text>
+<line x1="129" y1="252" x2="131.0" y2="252.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M137,252 L131.0,248.5 L131.0,255.5 Z" fill="#475569"/>
+<rect x="138" y="228" width="114" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="195.0" y="243" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2</text>
+<text x="195.0" y="255.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Dye in pocket</text>
+<text x="195.0" y="267.0" font-size="8.5" fill="#1e293b" text-anchor="middle">for 2 minutes</text>
+<line x1="253" y1="252" x2="255.0" y2="252.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M261,252 L255.0,248.5 L255.0,255.5 Z" fill="#475569"/>
+<rect x="262" y="228" width="114" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="319.0" y="243" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3</text>
+<text x="319.0" y="255.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Fiber 1 mm short</text>
+<text x="319.0" y="267.0" font-size="8.5" fill="#1e293b" text-anchor="middle">of the pocket</text>
+<line x1="377" y1="252" x2="379.0" y2="252.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M385,252 L379.0,248.5 L379.0,255.5 Z" fill="#475569"/>
+<rect x="386" y="228" width="114" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="443.0" y="243" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4</text>
+<text x="443.0" y="255.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Side to side,</text>
+<text x="443.0" y="267.0" font-size="8.5" fill="#1e293b" text-anchor="middle">moving coronally</text>
+<line x1="501" y1="252" x2="503.0" y2="252.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M509,252 L503.0,248.5 L503.0,255.5 Z" fill="#475569"/>
+<rect x="510" y="228" width="114" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="567.0" y="243" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">5</text>
+<text x="567.0" y="255.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Rinse with</text>
+<text x="567.0" y="267.0" font-size="8.5" fill="#1e293b" text-anchor="middle">water spray</text>
+<text x="320" y="298" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Nanotechnology: 1-100 nm (Feynman, 1959)</text>
+<rect x="14" y="306" width="146" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="87.0" y="321" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">First, 2000</text>
+<text x="87.0" y="333.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Passive structures</text>
+<text x="87.0" y="345.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Patient monitoring</text>
+<rect x="169" y="306" width="146" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="242.0" y="321" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Second, 2005</text>
+<text x="242.0" y="333.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Active systems</text>
+<text x="242.0" y="345.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Targeted cancer therapy</text>
+<rect x="324" y="306" width="146" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="321" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Third, 2010</text>
+<text x="397.0" y="333.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Integrated systems</text>
+<text x="397.0" y="345.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Artificial organs</text>
+<rect x="479" y="306" width="146" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="552.0" y="321" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Fourth, 2015/20</text>
+<text x="552.0" y="333.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Heterogeneous, molecular</text>
+<text x="552.0" y="345.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Genetic therapies</text>
+<text x="320" y="374" font-size="9" fill="#6d28d9" text-anchor="middle" font-weight="bold">Periodontal uses: hypersensitivity, nanorobotic dentifrices, drug delivery, bone regeneration</text>
+<text x="320.0" y="410" font-size="9" fill="#64748b" text-anchor="middle">Photodynamic therapy = dye + light + oxygen; an adjunct to mechanical therapy</text>
 </svg>"""
 }
 
@@ -14701,6 +15037,376 @@ FLASHCARDS = {
         {
             "q": "What is the roll technique?",
             "a": "Abrams' method of rolling a palatal split flap to augment a ridge [ECP p460]."
+        }
+    ],
+    "surg_ch70_microsurgery": [
+        {
+            "q": "Define microsurgery.",
+            "a": "A refinement in surgical technique by which visual acuity is increased using a microscope at magnifications exceeding 10x [CCP p1070]."
+        },
+        {
+            "q": "What makes up the microsurgery triad?",
+            "a": "Magnification, light and instruments [ECP p543]."
+        },
+        {
+            "q": "Name CCP's three types of loupes.",
+            "a": "Simple, compound and prism telescopic [CCP p1071]."
+        },
+        {
+            "q": "What is a Keplerian system?",
+            "a": "An optical system with convergent lenses [CCP p1071]."
+        },
+        {
+            "q": "What is the drawback of convergent loupes?",
+            "a": "Eyestrain, fatigue and even pathologic vision changes [CCP p1071]."
+        },
+        {
+            "q": "Beyond what magnification are simple loupes impractical?",
+            "a": "1.5x [CCP p1071]."
+        },
+        {
+            "q": "What is an achromatic lens?",
+            "a": "Two glass lenses joined with clear resin that correct each other's chromatic aberration [CCP p1071]."
+        },
+        {
+            "q": "Which loupe is the most advanced?",
+            "a": "The prism telescopic loupe [CCP p1071; ECP p533]."
+        },
+        {
+            "q": "What magnification do periodontists prefer in loupes?",
+            "a": "3.5x to 4.5x [ECP p533]."
+        },
+        {
+            "q": "Which optics does the surgical microscope use?",
+            "a": "Galilean optics with parallel optical axes [CCP p1072]."
+        },
+        {
+            "q": "What is the greatest advantage of the microscope?",
+            "a": "Magnification can be changed easily to suit the task [CCP p1072]."
+        },
+        {
+            "q": "What working distance is useful in dentistry?",
+            "a": "250 to 350 mm [CCP p1072]."
+        },
+        {
+            "q": "Why is coaxial light useful?",
+            "a": "It is parallel to the optical axis, so no shadows form [CCP p1072]."
+        },
+        {
+            "q": "At what angle is a microsurgical incision made?",
+            "a": "90 degrees to the surface [CCP p1073]."
+        },
+        {
+            "q": "What suture sizes are used?",
+            "a": "6-0 to 9-0 in CCP and 7-0 to 10-0 in ECP [CCP p1073; ECP p534]."
+        },
+        {
+            "q": "Why are instruments made of titanium?",
+            "a": "It is strong, light and nonmagnetic [CCP p1074]."
+        },
+        {
+            "q": "What is the weight limit for each instrument?",
+            "a": "15 to 20 g [ECP p543]."
+        },
+        {
+            "q": "How soon do microsurgical wounds show epithelial anastomosis?",
+            "a": "Within 48 hours in animals [CCP p1073]."
+        },
+        {
+            "q": "Who first introduced the microscope to dentistry?",
+            "a": "Apotheker and Jako [ECP p543]."
+        }
+    ],
+    "surg_ch70_lasers": [
+        {
+            "q": "What does LASER stand for?",
+            "a": "Light amplification by stimulated emission of radiation [CCP p1075; ECP p539]."
+        },
+        {
+            "q": "Who invented the first laser?",
+            "a": "Maiman in 1960; it was a ruby laser [CCP p1075; ECP p539]."
+        },
+        {
+            "q": "Whose theories was it based on?",
+            "a": "Einstein's [CCP p1075]."
+        },
+        {
+            "q": "Who first applied a laser to dental tissue?",
+            "a": "Stern and Sognnaes in 1964 [ECP p544]."
+        },
+        {
+            "q": "Name three properties of laser light.",
+            "a": "Monochromatic, coherent and collimated [CCP p1075; ECP p539]."
+        },
+        {
+            "q": "What are the four fates of laser energy in tissue?",
+            "a": "Reflection, scattering, absorption and transmission [CCP p1075]."
+        },
+        {
+            "q": "What is a chromophore?",
+            "a": "A tissue component that absorbs laser energy, such as water, apatite or pigment [ECP p540]."
+        },
+        {
+            "q": "What are the components of a laser device?",
+            "a": "Laser medium, optical cavity with two mirrors and an external power source [ECP p540]."
+        },
+        {
+            "q": "Name the emission modes.",
+            "a": "Continuous wave, gated pulse and free running pulse [ECP p540]."
+        },
+        {
+            "q": "What is the wavelength of the Nd:YAG laser?",
+            "a": "1064 nm [CCP p1075]."
+        },
+        {
+            "q": "What is the wavelength of the Er:YAG laser?",
+            "a": "2940 nm [CCP p1075]."
+        },
+        {
+            "q": "What is the wavelength of the CO2 laser?",
+            "a": "10,600 nm [CCP p1075]."
+        },
+        {
+            "q": "Which lasers suit gingivectomy and frenectomy?",
+            "a": "CO2, Nd:YAG and diode [CCP p1076]."
+        },
+        {
+            "q": "Why are they not used on root or bone?",
+            "a": "They cause carbonization and major thermal damage [CCP p1076]."
+        },
+        {
+            "q": "Why do erbium lasers cut hard tissue?",
+            "a": "Their absorption in water is the highest of all dental lasers [CCP p1076]."
+        },
+        {
+            "q": "Which laser detects caries and calculus?",
+            "a": "The InGaAsP diode laser [CCP p1076]."
+        },
+        {
+            "q": "What is LANAP?",
+            "a": "Laser-assisted new attachment procedure [ECP p541]."
+        },
+        {
+            "q": "How is reflection from metal instruments prevented?",
+            "a": "With wet gauze packs [CCP p1077]."
+        },
+        {
+            "q": "Who must wear eye protection?",
+            "a": "The patient, operator and assistants [CCP p1077]."
+        },
+        {
+            "q": "Why keep CO2 and Nd:YAG beams off enamel?",
+            "a": "They may melt it [CCP p1077]."
+        },
+        {
+            "q": "What is Waterlase?",
+            "a": "A device that uses laser-energized water to cut or ablate tissue [ECP p541]."
+        }
+    ],
+    "surg_ch70_tissue_engineering": [
+        {
+            "q": "Who proposed tissue engineering?",
+            "a": "R Langer, a chemist, and JP Vacanti, a surgeon, in the 1980s [ECP p532]."
+        },
+        {
+            "q": "What is tissue engineering?",
+            "a": "Fabrication of tissues outside the body for implantation, to regenerate lost biological function [ECP p532]."
+        },
+        {
+            "q": "Name its four requirements.",
+            "a": "Cells, scaffolds, signaling molecules and blood supply [ECP p532]."
+        },
+        {
+            "q": "Which requirement was not in the original triad?",
+            "a": "Blood supply [ECP p543]."
+        },
+        {
+            "q": "Name the three approaches.",
+            "a": "Cell-based, scaffold-based and gene-based therapy [ECP p532]."
+        },
+        {
+            "q": "What can periodontal ligament stem cells become?",
+            "a": "Cementoblasts or osteoblasts, adipocytes and collagen-forming cells [ECP p532]."
+        },
+        {
+            "q": "What are iPS cells?",
+            "a": "Pluripotent stem cells made from somatic cells by forced gene expression [ECP p532]."
+        },
+        {
+            "q": "Name the growth factors used.",
+            "a": "Fibroblast growth factor, PDGF, recombinant bone morphogenetic proteins and enamel matrix derivative [ECP p532]."
+        },
+        {
+            "q": "What is the source of Emdogain?",
+            "a": "Piglets; it is an enamel matrix derivative [ECP p542]."
+        },
+        {
+            "q": "What is the main protein in Emdogain?",
+            "a": "Amelogenin [ECP p542]."
+        },
+        {
+            "q": "What does a scaffold do?",
+            "a": "Maintains space and supports cell colonization, migration, growth and differentiation [ECP p533]."
+        },
+        {
+            "q": "Name three viral vectors.",
+            "a": "Retroviruses, adenoviruses and adeno-associated viruses [ECP p533]."
+        },
+        {
+            "q": "Name two nonviral vectors.",
+            "a": "Plasmids and DNA polymer complexes [ECP p533]."
+        },
+        {
+            "q": "What is ex vivo gene transfer?",
+            "a": "Cells from a biopsy are genetically modified and reimplanted [ECP p533]."
+        },
+        {
+            "q": "How is a cell sheet released?",
+            "a": "By lowering the temperature of the culture plate [ECP p533]."
+        },
+        {
+            "q": "What limits tissue engineering at present?",
+            "a": "Most treatments suit only intrabony defects, and cell signaling is poorly understood [ECP p533]."
+        }
+    ],
+    "surg_ch70_platelet_concentrates": [
+        {
+            "q": "Classify platelet concentrates.",
+            "a": "First generation, PRP; second generation, PRF [ECP p537-p538]."
+        },
+        {
+            "q": "What is PRP?",
+            "a": "An autologous concentrate of human platelets in plasma [ECP p537]."
+        },
+        {
+            "q": "Who first developed PRP?",
+            "a": "Whitman et al. for oral surgical procedures [ECP p538]."
+        },
+        {
+            "q": "Who first developed PRF?",
+            "a": "Choukroun et al. [ECP p538]."
+        },
+        {
+            "q": "Where are the growth factors stored?",
+            "a": "In the alpha granules of platelets [ECP p538]."
+        },
+        {
+            "q": "Name four growth factors in platelet concentrates.",
+            "a": "PDGF, TGF-beta, VEGF and basic fibroblast growth factor [ECP p537]."
+        },
+        {
+            "q": "Why does PRP need an anticoagulant?",
+            "a": "To avoid premature platelet activation and degranulation [ECP p538]."
+        },
+        {
+            "q": "Which anticoagulant is used?",
+            "a": "Citrate-phosphate-dextrose [ECP p538]."
+        },
+        {
+            "q": "What are the three layers after the soft spin?",
+            "a": "Platelet-poor plasma 40%, buffy coat 5% and red blood cells 55% [ECP p538]."
+        },
+        {
+            "q": "How does the second spin differ?",
+            "a": "It is longer and faster, the hard spin [ECP p538]."
+        },
+        {
+            "q": "What turns PRP into a gel?",
+            "a": "Bovine thrombin and calcium chloride [ECP p538]."
+        },
+        {
+            "q": "How is PRF prepared?",
+            "a": "10 mL of blood is spun at 3,000 rpm for 10 minutes without anticoagulant [ECP p538]."
+        },
+        {
+            "q": "Which layer of the tube is PRF?",
+            "a": "The middle layer [ECP p538]."
+        },
+        {
+            "q": "How is a PRF membrane made?",
+            "a": "By squeezing the PRF clot [ECP p538]."
+        },
+        {
+            "q": "Give two periodontal uses.",
+            "a": "Intrabony and furcation defects, and soft tissue grafts [ECP p538-p539]."
+        },
+        {
+            "q": "Give two limitations of PRF.",
+            "a": "Limited volume, and tissue banks are unfeasible [ECP p539]."
+        }
+    ],
+    "surg_ch70_photodynamic_nanotechnology": [
+        {
+            "q": "What three things does photodynamic therapy need?",
+            "a": "A photosensitizer, light of a specific wavelength and oxygen [ECP p535]."
+        },
+        {
+            "q": "Give another name for photodynamic therapy.",
+            "a": "Photoradiation therapy, phototherapy or photochemotherapy [ECP p535]."
+        },
+        {
+            "q": "When did the FDA first approve it?",
+            "a": "In 1999, for precancerous lesions of the face [ECP p535]."
+        },
+        {
+            "q": "Which product kills the target cell?",
+            "a": "Singlet oxygen, with other reactive oxygen species [ECP p535]."
+        },
+        {
+            "q": "What light activates most photosensitizers?",
+            "a": "Red light between 630 and 700 nm [ECP p535]."
+        },
+        {
+            "q": "How deep does this light penetrate?",
+            "a": "0.5 to 1.5 cm [ECP p535]."
+        },
+        {
+            "q": "Name the two antimicrobial dyes.",
+            "a": "Toluidine blue O and methylene blue [ECP p536]."
+        },
+        {
+            "q": "Name a second generation photosensitizer.",
+            "a": "5-aminolevulinic acid [ECP p536]."
+        },
+        {
+            "q": "Which antibiotic is also a photosensitizer?",
+            "a": "Tetracycline [ECP p537]."
+        },
+        {
+            "q": "What is done before photodynamic therapy?",
+            "a": "Scaling and root planing [ECP p537]."
+        },
+        {
+            "q": "How long is the dye left in the pocket?",
+            "a": "2 minutes [ECP p537]."
+        },
+        {
+            "q": "How far is the fiber inserted?",
+            "a": "1 mm short of the pocket [ECP p537]."
+        },
+        {
+            "q": "What does it do to endotoxin?",
+            "a": "It inactivates it by decreasing its biological activity [ECP p537]."
+        },
+        {
+            "q": "What is the main systemic risk?",
+            "a": "Skin photosensitivity with burns in daylight [ECP p537]."
+        },
+        {
+            "q": "Define nanotechnology.",
+            "a": "Creation and use of materials, devices and systems by controlling matter at 1 to 100 nm [ECP p542]."
+        },
+        {
+            "q": "Who introduced the vision of nanotechnology?",
+            "a": "Feynman in 1959 [ECP p542]."
+        },
+        {
+            "q": "What is a nanorobotic dentifrice?",
+            "a": "Toothpaste or mouthwash with nanorobots that can monitor bacterial load in plaque [ECP p542]."
+        },
+        {
+            "q": "What are nanofibers used for?",
+            "a": "Drug delivery and tissue engineering scaffolds [ECP p542]."
         }
     ]
 }

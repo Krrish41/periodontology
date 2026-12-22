@@ -3644,6 +3644,187 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Moderate ridge loss (ECP p460)."
             }
         ]
+    },
+    "surg_ch70_microsurgery": {
+        "title": "Magnification Systems",
+        "types": [
+            {
+                "name": "Simple loupes",
+                "badge": "Up to 1.5x",
+                "hemodynamics": "Single meniscus lenses",
+                "summary": "Aberration distorts shape and color (CCP p1071)."
+            },
+            {
+                "name": "Compound loupes",
+                "badge": "Up to 3x",
+                "hemodynamics": "Lenses with air spaces",
+                "summary": "Can be achromatic (CCP p1071)."
+            },
+            {
+                "name": "Prism telescopic loupes",
+                "badge": "About 4x",
+                "hemodynamics": "Folded light path",
+                "summary": "Most advanced loupe (CCP p1071; ECP p533)."
+            },
+            {
+                "name": "Surgical microscope",
+                "badge": "Over 10x possible",
+                "hemodynamics": "Galilean, parallel",
+                "summary": "Variable magnification and coaxial light (CCP p1070, p1072)."
+            }
+        ]
+    },
+    "surg_ch70_lasers": {
+        "title": "Lasers Used in Dentistry",
+        "types": [
+            {
+                "name": "CO2",
+                "badge": "10,600 nm",
+                "hemodynamics": "Gas",
+                "summary": "Soft tissue surgery (CCP p1075-p1076)."
+            },
+            {
+                "name": "Nd:YAG",
+                "badge": "1064 nm",
+                "hemodynamics": "Solid state",
+                "summary": "Soft tissue, sulcular debridement (CCP p1075-p1076)."
+            },
+            {
+                "name": "Diode",
+                "badge": "655-980 nm",
+                "hemodynamics": "Semiconductor",
+                "summary": "Soft tissue; InGaAsP detects caries and calculus (CCP p1075-p1076)."
+            },
+            {
+                "name": "Er:YAG",
+                "badge": "2940 nm",
+                "hemodynamics": "Solid state",
+                "summary": "Soft and hard tissue (CCP p1075-p1076)."
+            },
+            {
+                "name": "Er,Cr:YSGG",
+                "badge": "2780 nm",
+                "hemodynamics": "Solid state",
+                "summary": "High absorption in water (CCP p1075-p1076)."
+            },
+            {
+                "name": "Argon",
+                "badge": "438-515 nm",
+                "hemodynamics": "Gas",
+                "summary": "Composite curing, whitening, soft tissue (CCP p1075-p1076)."
+            }
+        ]
+    },
+    "surg_ch70_tissue_engineering": {
+        "title": "Elements and Approaches",
+        "types": [
+            {
+                "name": "Cells",
+                "badge": "Requirement",
+                "hemodynamics": "Stem cells",
+                "summary": "Dental or nondental origin (ECP p532)."
+            },
+            {
+                "name": "Scaffolds",
+                "badge": "Requirement",
+                "hemodynamics": "Space",
+                "summary": "Support colonization and growth (ECP p532-p533)."
+            },
+            {
+                "name": "Signaling molecules",
+                "badge": "Requirement",
+                "hemodynamics": "Growth factors",
+                "summary": "PDGF, FGF, BMP, EMD (ECP p532)."
+            },
+            {
+                "name": "Blood supply",
+                "badge": "Requirement",
+                "hemodynamics": "Fourth element",
+                "summary": "Not in the original triad (ECP p532, p543)."
+            },
+            {
+                "name": "Gene therapy",
+                "badge": "Approach",
+                "hemodynamics": "Vectors",
+                "summary": "In vivo or ex vivo (ECP p533)."
+            },
+            {
+                "name": "Cell sheets",
+                "badge": "Technique",
+                "hemodynamics": "PIPAAm plates",
+                "summary": "Released by cooling (ECP p533)."
+            }
+        ]
+    },
+    "surg_ch70_platelet_concentrates": {
+        "title": "Platelet Concentrates",
+        "types": [
+            {
+                "name": "PRP",
+                "badge": "First generation",
+                "hemodynamics": "Two spins",
+                "summary": "Anticoagulant, thrombin and calcium chloride (ECP p538)."
+            },
+            {
+                "name": "PRF",
+                "badge": "Second generation",
+                "hemodynamics": "One spin",
+                "summary": "3,000 rpm for 10 minutes, nothing added (ECP p538)."
+            },
+            {
+                "name": "PRF membrane",
+                "badge": "From PRF",
+                "hemodynamics": "Squeezed clot",
+                "summary": "Firm structure (ECP p538-p539)."
+            },
+            {
+                "name": "Platelet-poor plasma",
+                "badge": "Top layer",
+                "hemodynamics": "Acellular",
+                "summary": "40% of the PRP tube (ECP p538)."
+            }
+        ]
+    },
+    "surg_ch70_photodynamic_nanotechnology": {
+        "title": "Photosensitizers and Nanotechnology",
+        "types": [
+            {
+                "name": "Toluidine blue O",
+                "badge": "Antimicrobial",
+                "hemodynamics": "Blue-violet",
+                "summary": "Gram-positive and gram-negative bacteria (ECP p536-p537)."
+            },
+            {
+                "name": "Methylene blue",
+                "badge": "Antimicrobial",
+                "hemodynamics": "Redox indicator",
+                "summary": "Colorless when reduced (ECP p536)."
+            },
+            {
+                "name": "First generation dyes",
+                "badge": "Photofrin",
+                "hemodynamics": "Hematoporphyrin",
+                "summary": "Earlier sensitizers (ECP p536)."
+            },
+            {
+                "name": "Second generation dyes",
+                "badge": "5-ALA",
+                "hemodynamics": "More singlet oxygen",
+                "summary": "Also temoporfin, texaphyrin (ECP p536)."
+            },
+            {
+                "name": "Nanorobotic dentifrice",
+                "badge": "Nanotechnology",
+                "hemodynamics": "Plaque",
+                "summary": "Monitors bacterial load (ECP p542)."
+            },
+            {
+                "name": "Nanofibers",
+                "badge": "Nanotechnology",
+                "hemodynamics": "Drug delivery",
+                "summary": "Also scaffolds (ECP p542)."
+            }
+        ]
     }
 }
 
@@ -8170,6 +8351,176 @@ COMPARISON_PAIRS = [
                 "Zone of attached gingiva between margin and frenum"
             ]
         ]
+    },
+    {
+        "id": "comp_loupes_vs_surgical_microscope",
+        "title": "Loupes vs Surgical Microscope",
+        "table": [
+            [
+                "**Feature**",
+                "**Loupes**",
+                "**Surgical microscope**"
+            ],
+            [
+                "**Optics**",
+                "Keplerian, convergent",
+                "Galilean, parallel axes"
+            ],
+            [
+                "**Eyes**",
+                "Converge; strain and fatigue",
+                "Relaxed"
+            ],
+            [
+                "**Magnification**",
+                "1.5x to 6x, limited",
+                "Higher, and easily changed"
+            ],
+            [
+                "**Light**",
+                "Often needs a headlamp",
+                "Coaxial, no shadows"
+            ],
+            [
+                "**Training**",
+                "Simpler",
+                "Needs training and practice"
+            ],
+            [
+                "**Documentation**",
+                "Not described",
+                "Camera or video by beam splitter"
+            ]
+        ]
+    },
+    {
+        "id": "comp_co2_nd_yag_and_diode_vs_erbium_lasers",
+        "title": "CO2, Nd:YAG and Diode vs Erbium Lasers",
+        "table": [
+            [
+                "**Feature**",
+                "**CO2, Nd:YAG, diode**",
+                "**Er:YAG, Er,Cr:YSGG**"
+            ],
+            [
+                "**Target**",
+                "Soft tissue",
+                "Soft and hard tissue"
+            ],
+            [
+                "**Absorption in water**",
+                "Lower",
+                "Highest of all dental lasers"
+            ],
+            [
+                "**On root and bone**",
+                "Carbonization, thermal damage",
+                "Promising; needs more research"
+            ],
+            [
+                "**Typical use**",
+                "Gingivectomy, frenectomy, depigmentation",
+                "Root scaling, osseous and implant uses"
+            ]
+        ]
+    },
+    {
+        "id": "comp_in_vivo_vs_ex_vivo_gene_transfer",
+        "title": "In Vivo vs Ex Vivo Gene Transfer",
+        "table": [
+            [
+                "**Feature**",
+                "**In vivo**",
+                "**Ex vivo**"
+            ],
+            [
+                "**Where the gene enters**",
+                "Directly in the body, at the target site",
+                "In harvested cells outside the body"
+            ],
+            [
+                "**Biopsy**",
+                "Not needed",
+                "Needed"
+            ],
+            [
+                "**Reimplantation**",
+                "No",
+                "Yes, after expansion and transduction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_platelet_rich_plasma_vs_platelet_rich_fibrin",
+        "title": "Platelet-Rich Plasma vs Platelet-Rich Fibrin",
+        "table": [
+            [
+                "**Feature**",
+                "**PRP**",
+                "**PRF**"
+            ],
+            [
+                "**Generation**",
+                "First",
+                "Second"
+            ],
+            [
+                "**Developed by**",
+                "Whitman et al.",
+                "Choukroun et al."
+            ],
+            [
+                "**Blood**",
+                "10-20 mL",
+                "10 mL"
+            ],
+            [
+                "**Anticoagulant**",
+                "Citrate-phosphate-dextrose",
+                "None"
+            ],
+            [
+                "**Centrifugation**",
+                "Two: soft, then hard",
+                "One: 3,000 rpm, 10 minutes"
+            ],
+            [
+                "**Activator**",
+                "Bovine thrombin and calcium chloride",
+                "None described"
+            ],
+            [
+                "**Form**",
+                "Gel",
+                "Firm clot or membrane"
+            ]
+        ]
+    },
+    {
+        "id": "comp_type_1_vs_type_2_photodynamic_reaction",
+        "title": "Type 1 vs Type 2 Photodynamic Reaction",
+        "table": [
+            [
+                "**Feature**",
+                "**Type 1**",
+                "**Type 2**"
+            ],
+            [
+                "**Transfer**",
+                "Electron",
+                "Energy"
+            ],
+            [
+                "**Product**",
+                "Superoxide, hydrogen peroxide, hydroxyl radical",
+                "Singlet oxygen"
+            ],
+            [
+                "**Starts from**",
+                "Triplet state",
+                "Triplet state"
+            ]
+        ]
     }
 ]
 
@@ -9006,6 +9357,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Incisions follow its upper and under surfaces.",
         "diagnosis": "Frenectomy.",
         "viva_pearl": "The triangular piece comes out with the hemostat and exposes fibers on bone (CCP p1065; ECP p458)."
+    },
+    {
+        "id": "spot_prism_loupes",
+        "title": "Short-Barreled Loupes on an Eyeglass Frame",
+        "clue": "Rooftop prisms fold the light path.",
+        "diagnosis": "Prism telescopic loupes.",
+        "viva_pearl": "Above 4x a headband is more comfortable than an eyeglass frame (CCP p1071)."
+    },
+    {
+        "id": "spot_prf_clot",
+        "title": "Yellow Clot Between Plasma and Red Cells in a Tube",
+        "clue": "Blood was spun once, with no anticoagulant.",
+        "diagnosis": "Platelet-rich fibrin.",
+        "viva_pearl": "3,000 rpm for 10 minutes; squeeze the clot for a membrane (ECP p538)."
+    },
+    {
+        "id": "spot_pdt_dye",
+        "title": "Blue Dye in a Pocket Lit by a Thin Red Fiber",
+        "clue": "Used after scaling; no heat is felt.",
+        "diagnosis": "Antimicrobial photodynamic therapy.",
+        "viva_pearl": "The dye stays 2 minutes and the fiber goes 1 mm short of the pocket (ECP p537)."
     }
 ]
 

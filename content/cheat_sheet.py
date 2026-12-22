@@ -1101,6 +1101,28 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Frenotomy | Incision `[p1063]` | Incision and relocation `[p456]` | Both kept |
 | Coronal flap | Mucoperiosteal `[p1058]` | Split at the ends, full apical to the recession `[p449]` | Both kept |
 | Free gingival graft on roots | Predictable coverage `[p1056]` | Lacks predictability `[p434]` | Both kept |"""
+            },
+            {
+                "title": "46. Surgical Therapy, Ch 70 Recent Advances: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Microsurgery | Over **10x** | `[CCP p1070]` |
+| Loupes | 1.5x-6x; limits **1.5x** simple, **3x** compound | `[CCP p1071]` |
+| Microscope working distance | **250-350 mm** | `[CCP p1072]` |
+| Nd:YAG, Er:YAG, CO2 | **1064, 2940, 10,600 nm** | `[CCP p1075]` |
+| First laser | Maiman, **1960** | `[CCP p1075; ECP p539]` |
+| PRP layers | **40, 5, 55%** | `[ECP p538]` |
+| PRF spin | **3,000 rpm, 10 minutes** | `[ECP p538]` |
+| Photodynamic dye | **2 minutes**; fiber 1 mm short | `[ECP p537]` |
+| Nanoscale | **1-100 nm** | `[ECP p542]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Microsutures | 6-0 to 9-0 `[p1073]` | 7-0 to 10-0 `[p534]` | State both |
+| Useful loupe power | 3x to 4x `[p1071-p1072]` | Periodontists 3.5x-4.5x `[p533]` | Both kept |
+| CO2, Nd:YAG, diode | High power `[p1075]` | Printed beside soft, low output `[p540]` | Both kept |
+| Helium-neon wavelength | 637 nm `[p1075]` | 633 nm `[p535]` | Both kept |
+| Status of lasers | Not fully recommended `[p1070]` | Instrument of choice in many uses `[p539]` | Both kept |"""
             }
         ],
         "comparisons": [],
