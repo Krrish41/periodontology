@@ -5203,6 +5203,129 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Independent of frequency (CCP p296)."
             }
         ]
+    },
+    "etio_ch15_tlr_innate_signaling": {
+        "title": "Toll-Like Receptors and Ligands",
+        "types": [
+            {
+                "name": "TLR-2",
+                "badge": "Gram-positive PAMPs",
+                "hemodynamics": "Peptidoglycan, lipoproteins",
+                "summary": "Also P. gingivalis LPS (CCP p300)."
+            },
+            {
+                "name": "TLR-3",
+                "badge": "Viral pattern",
+                "hemodynamics": "Double-stranded RNA",
+                "summary": "As listed (CCP p300)."
+            },
+            {
+                "name": "TLR-4",
+                "badge": "Gram-negative PAMPs",
+                "hemodynamics": "LPS, heat-shock proteins",
+                "summary": "Works with MD-2 (CCP p300-p302)."
+            },
+            {
+                "name": "TLR-5",
+                "badge": "Motile bacteria",
+                "hemodynamics": "Flagellin",
+                "summary": "As listed (CCP p300)."
+            },
+            {
+                "name": "TLR-9",
+                "badge": "Bacterial DNA",
+                "hemodynamics": "CpG motifs",
+                "summary": "Found on B cells (CCP p300, p305)."
+            }
+        ]
+    },
+    "etio_ch15_pamp_effects_on_cells": {
+        "title": "Cells and Their Response to PAMPs",
+        "types": [
+            {
+                "name": "Epithelial cell",
+                "badge": "First stimulated",
+                "hemodynamics": "IL-8, ICAM-1, MMPs",
+                "summary": "Calls neutrophils (CCP p302)."
+            },
+            {
+                "name": "Dendritic cell",
+                "badge": "Sentinel",
+                "hemodynamics": "MHC class II",
+                "summary": "Th1 or Th2 (CCP p302)."
+            },
+            {
+                "name": "Endothelial cell",
+                "badge": "Vessel wall",
+                "hemodynamics": "E-selectin, ICAM-1, VCAM-1",
+                "summary": "Monocytes adhere (CCP p304)."
+            },
+            {
+                "name": "Fibroblast",
+                "badge": "Most abundant",
+                "hemodynamics": "Cytokines, PGE2",
+                "summary": "Gingival type raises OPG (CCP p303)."
+            },
+            {
+                "name": "Cementoblast",
+                "badge": "Root surface",
+                "hemodynamics": "RANKL down, OPG up",
+                "summary": "Protective (CCP p304)."
+            },
+            {
+                "name": "Osteoblast",
+                "badge": "Bone",
+                "hemodynamics": "RANKL up, OPG down",
+                "summary": "Favors resorption (CCP p304)."
+            },
+            {
+                "name": "Monocyte",
+                "badge": "Nonresident",
+                "hemodynamics": "Becomes osteoclast",
+                "summary": "Even without osteoblasts (CCP p305)."
+            }
+        ]
+    },
+    "etio_ch15_bone_destruction_rankl": {
+        "title": "Agents Against Bone Resorption",
+        "types": [
+            {
+                "name": "NSAIDs, p38 and NF-kappa B inhibitors",
+                "badge": "Early step",
+                "hemodynamics": "Pre-osteoclast formation",
+                "summary": "Signal blocked (CCP p309)."
+            },
+            {
+                "name": "OPG, anti-RANKL",
+                "badge": "Differentiation",
+                "hemodynamics": "RANKL-RANK",
+                "summary": "Decoy or antibody (CCP p309)."
+            },
+            {
+                "name": "Estrogen, SERMs",
+                "badge": "Activity",
+                "hemodynamics": "Osteoclast life span",
+                "summary": "May promote apoptosis (CCP p309)."
+            },
+            {
+                "name": "Bisphosphonates",
+                "badge": "Survival",
+                "hemodynamics": "Osteoclast apoptosis",
+                "summary": "Shorter life (CCP p309)."
+            },
+            {
+                "name": "Modified tetracyclines",
+                "badge": "Matrix",
+                "hemodynamics": "Protease breakdown",
+                "summary": "Such as doxycycline (CCP p309)."
+            },
+            {
+                "name": "Anti-integrins",
+                "badge": "Adhesion",
+                "hemodynamics": "Osteoclast to matrix",
+                "summary": "First contact blocked (CCP p309)."
+            }
+        ]
     }
 }
 
@@ -11608,6 +11731,177 @@ COMPARISON_PAIRS = [
                 "47%"
             ]
         ]
+    },
+    {
+        "id": "comp_innate_vs_acquired_immunity_time_course",
+        "title": "Innate vs Acquired Immunity: Time Course",
+        "table": [
+            [
+                "**Feature**",
+                "**Innate**",
+                "**Acquired**"
+            ],
+            [
+                "**Onset**",
+                "Within minutes",
+                "At least 7 to 10 days"
+            ],
+            [
+                "**Specificity**",
+                "Believed nonspecific; uses PRRs",
+                "Specific"
+            ],
+            [
+                "**Main agents**",
+                "Cellular and humoral components",
+                "T and B lymphocytes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tlr_2_vs_tlr_4",
+        "title": "TLR-2 vs TLR-4",
+        "table": [
+            [
+                "**Feature**",
+                "**TLR-2**",
+                "**TLR-4**"
+            ],
+            [
+                "**General target**",
+                "Gram-positive PAMPs",
+                "Gram-negative PAMPs"
+            ],
+            [
+                "**Ligands**",
+                "Peptidoglycan, lipoproteins, atypical LPS, zymosan",
+                "LPS, heat-shock proteins"
+            ],
+            [
+                "**Oral examples**",
+                "P. gingivalis LPS and fimbriae, treponemes",
+                "A. actinomycetemcomitans and F. nucleatum LPS"
+            ],
+            [
+                "**Special adapter**",
+                "TIRAP (Mal)",
+                "TIRAP (Mal) and MD-2"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingival_vs_pdl_fibroblasts_under_bacterial_challenge",
+        "title": "Gingival vs PDL Fibroblasts Under Bacterial Challenge",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingival fibroblast**",
+                "**PDL fibroblast**"
+            ],
+            [
+                "**CD14**",
+                "Disputed; some express it",
+                "Reported to lack it; 5% to 22.9% positive in one study"
+            ],
+            [
+                "**TLR-2**",
+                "Lower",
+                "Higher"
+            ],
+            [
+                "**IL-8 after LPS**",
+                "Higher",
+                "Lower"
+            ],
+            [
+                "**IL-8 after peptidoglycan**",
+                "Lower",
+                "Higher"
+            ],
+            [
+                "**Alkaline phosphatase**",
+                "Not described",
+                "Present"
+            ]
+        ]
+    },
+    {
+        "id": "comp_th1_vs_th2_drive_by_p_gingivalis_components",
+        "title": "Th1 vs Th2 Drive by P. gingivalis Components",
+        "table": [
+            [
+                "**Feature**",
+                "**Toward Th1**",
+                "**Toward Th2**"
+            ],
+            [
+                "**Stimulus**",
+                "Fimbriated organism; LPS with IL-12",
+                "LPS without co-stimulation"
+            ],
+            [
+                "**Key cytokines**",
+                "IL-12, IFN-gamma",
+                "IL-10"
+            ],
+            [
+                "**Immunity**",
+                "Cell mediated",
+                "Not stated here"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rankl_vs_osteoprotegerin",
+        "title": "RANKL vs Osteoprotegerin",
+        "table": [
+            [
+                "**Feature**",
+                "**RANKL**",
+                "**Osteoprotegerin**"
+            ],
+            [
+                "**Nature**",
+                "Ligand of the TNF family",
+                "Soluble decoy receptor"
+            ],
+            [
+                "**Made by**",
+                "Stromal cells, osteoblasts, T cells",
+                "Osteoblasts, marrow stromal cells, others"
+            ],
+            [
+                "**Effect on bone**",
+                "Osteoclasts form and survive",
+                "Osteoclast formation blocked"
+            ],
+            [
+                "**Effect of LPS on osteoblasts**",
+                "Raised",
+                "Lowered"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tnf_receptor_1_vs_tnf_receptor_2",
+        "title": "TNF Receptor 1 vs TNF Receptor 2",
+        "table": [
+            [
+                "**Feature**",
+                "**TNF-R1 (p55)**",
+                "**TNF-R2 (p75)**"
+            ],
+            [
+                "**Distribution**",
+                "Multiple cell types",
+                "Endothelial and hematopoietic cells"
+            ],
+            [
+                "**Effect**",
+                "Upregulates inflammation",
+                "Appears to dampen it"
+            ]
+        ]
     }
 ]
 
@@ -12619,6 +12913,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "The patient did not stop smoking.",
         "diagnosis": "Membrane exposure after GTR.",
         "viva_pearl": "10 of 10 smokers against 15 of 28 nonsmokers (CCP p296)."
+    },
+    {
+        "id": "spot_tlr_schematic",
+        "title": "Membrane Receptor With Leucine-Rich Outer Domain",
+        "clue": "The inner tail resembles the IL-1 receptor.",
+        "diagnosis": "Toll-like receptor.",
+        "viva_pearl": "The tail is the TIR domain (CCP p300)."
+    },
+    {
+        "id": "spot_rat_microct",
+        "title": "MicroCT of a Rat Maxilla With Horizontal, Vertical and Furcation Bone Loss",
+        "clue": "LPS was injected three times a week for 8 weeks.",
+        "diagnosis": "P. gingivalis LPS-mediated experimental bone destruction.",
+        "viva_pearl": "LPS alone can cause the lesion (CCP p305)."
+    },
+    {
+        "id": "spot_ruffled_osteoclast",
+        "title": "Multinucleated Cell in a Bone Pit",
+        "clue": "It carries RANK.",
+        "diagnosis": "Active osteoclast.",
+        "viva_pearl": "Needs RANKL and M-CSF; blocked by OPG (CCP p308)."
     }
 ]
 

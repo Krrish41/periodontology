@@ -62,136 +62,139 @@
 57. [Smoking & Periodontal Disease: Classification of Smokers, Prevalence, Severity, Dose Response & Cessation](#etio_ch14_smoking_prevalence) - *Etiology of Periodontal Diseases*
 58. [How Smoking Damages the Periodontium: Microbiology, Immunology, Vascular Physiology & Effects on Oral Structures](#etio_ch14_smoking_pathogenesis) - *Etiology of Periodontal Diseases*
 59. [Smoking & Response to Periodontal Therapy: Scaling, Surgery, Regeneration, Implants, Maintenance & Refractory Disease](#etio_ch14_smoking_response_to_therapy) - *Etiology of Periodontal Diseases*
-60. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
-61. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
-62. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
-63. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
-64. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
-65. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
-66. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
-67. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
-68. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
-69. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
-70. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
-71. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
-72. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
-73. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
-74. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
-75. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
-76. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
-77. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
-78. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
-79. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
-80. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
-81. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
-82. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
-83. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
-84. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
-85. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
-86. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
-87. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
-88. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
-89. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
-90. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
-91. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
-92. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
-93. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
-94. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
-95. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
-96. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
-97. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
-98. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
-99. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
-100. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
-101. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
-102. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
-103. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
-104. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
-105. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
-106. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
-107. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
-108. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
-109. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
-110. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
-111. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
-112. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-113. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-114. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-115. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-116. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-117. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-118. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-119. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-120. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-121. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-122. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-123. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-124. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-125. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-126. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-127. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-128. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-129. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-130. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-131. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-132. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-133. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-134. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-135. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-136. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-137. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-138. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-139. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-140. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-141. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-142. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-143. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-144. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-145. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-146. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-147. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-148. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-149. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-150. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-151. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-152. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-153. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-154. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-155. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-156. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-157. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-158. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-159. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-160. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-161. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-162. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-163. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-164. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-165. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-166. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-167. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-168. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-169. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-170. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-171. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-172. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-173. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-174. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-175. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-176. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-177. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-178. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-179. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-180. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-181. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-182. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-183. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-184. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-185. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-186. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-187. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-188. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-189. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+60. [Toll-Like Receptors & Innate Immunity: Pattern Recognition, PAMPs, MyD88 Pathway, NF-kappa B & AP-1](#etio_ch15_tlr_innate_signaling) - *Etiology of Periodontal Diseases*
+61. [Effects of Microbial PAMPs on Periodontal Cells: Epithelium, Dendritic Cells, Fibroblasts, Osteoblasts & Leukocytes](#etio_ch15_pamp_effects_on_cells) - *Etiology of Periodontal Diseases*
+62. [Molecular Basis of Bone Destruction: LPS, Cytokines, RANKL-RANK-OPG, Rheumatoid Arthritis Link & Therapeutic Targets](#etio_ch15_bone_destruction_rankl) - *Etiology of Periodontal Diseases*
+63. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
+64. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
+65. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
+66. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
+67. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
+68. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
+69. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
+70. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
+71. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
+72. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
+73. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
+74. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
+75. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
+76. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
+77. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
+78. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
+79. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
+80. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
+81. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
+82. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
+83. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
+84. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
+85. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
+86. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
+87. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
+88. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
+89. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
+90. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
+91. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
+92. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
+93. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
+94. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
+95. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
+96. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
+97. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
+98. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
+99. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
+100. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
+101. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
+102. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
+103. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
+104. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
+105. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
+106. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
+107. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
+108. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
+109. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
+110. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
+111. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
+112. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
+113. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
+114. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
+115. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+116. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+117. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+118. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+119. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+120. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+121. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+122. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+123. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+124. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+125. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+126. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+127. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+128. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+129. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+130. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+131. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+132. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+133. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+134. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+135. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+136. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+137. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+138. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+139. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+140. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+141. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+142. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+143. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+144. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+145. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+146. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+147. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+148. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+149. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+150. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+151. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+152. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+153. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+154. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+155. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+156. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+157. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+158. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+159. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+160. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+161. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+162. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+163. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+164. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+165. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+166. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+167. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+168. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+169. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+170. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+171. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+172. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+173. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+174. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+175. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+176. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+177. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+178. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+179. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+180. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+181. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+182. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+183. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+184. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+185. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+186. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+187. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+188. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+189. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+190. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+191. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+192. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -12293,6 +12296,644 @@ Draw paired bars for smokers and nonsmokers: root planing 1.9 and 2.5 mm, open f
 - What share of refractory patients smoke? (Answer: About 90% [CCP p296; ECP p176].)
 - Why was refractory periodontitis dropped as a class? (Answer: Such patients are thought to have continuous or recurrent disease [CCP p296].)
 - Which procedures suffer most from smoking? (Answer: Mucogingival root coverage and regenerative surgery [CCP p294].)
+
+
+---
+
+<a id='etio_ch15_tlr_innate_signaling'></a>
+## Toll-Like Receptors & Innate Immunity: Pattern Recognition, PAMPs, MyD88 Pathway, NF-kappa B & AP-1
+**Category:** Etiology of Periodontal Diseases | **Standard:** Short Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Innate immunity acts within minutes; acquired immunity needs at least 7 to 10 days (CCP Reference, p299).
+- Pattern recognition receptors (PRRs) recognize pathogen-associated molecular patterns (PAMPs), conserved structures absent from the host (CCP p299-p300).
+- Ten mammalian toll-like receptors have been identified in humans (CCP p300).
+- TLR-2: lipoproteins, peptidoglycan, atypical LPS; TLR-4: LPS and heat-shock proteins; TLR-5: flagellin; TLR-9: CpG DNA (CCP p300).
+- P. gingivalis LPS preferentially uses TLR-2, not TLR-4 (CCP p300).
+- Signal chain: TLR, MyD88, IRAK, TRAF6, TAK1, then NF-kappa B and AP-1 to cytokine genes (CCP p300-p301).
+- The MyD88-independent pathway gives delayed NF-kappa B and interferon-beta, probably not cytokine induction (CCP p302).
+- TLR-2 and TLR-4 expression appears increased in severe periodontal disease (CCP p300).
+
+> [!TIP]
+> **Clinical Pearl:** Remember P. gingivalis as the exception: a gram-negative organism whose LPS signals mainly through TLR-2 (CCP p300).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the molecular biology of host-microbe interaction in periodontal disease. (Predicted; needs all three topics of this chapter.)
+
+### Short Essay (5 marks)
+
+1. Toll-like receptors. (Predicted)
+2. Innate immune response in periodontal disease. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. What is a PAMP? (Predicted)
+2. Ligands of TLR-2 and TLR-4. (Predicted)
+3. What is NF-kappa B? (Predicted)
+
+*Source: CCP Reference, Ch 15 (p299-p302).*
+
+
+#### 2. Innate and Acquired Immunity
+
+`[CCP p299]`
+
+- The two are activated **one after the other**; both aim to eliminate the pathogen.
+- **Innate:** within **minutes**; defends for the first **hours and days**; cellular and humoral parts; believed **nonspecific** but very effective.
+- **Acquired:** needs at least **7 to 10 days**; **T and B lymphocytes**; specific; covers any lapse of the innate system.
+- **The problem for innate immunity:** many pathogens, few receptors, and microbes that **mutate** to escape. **The answer:** recognize structures that are **conserved** and absent from higher eukaryotes.
+
+
+#### 3. PRRs, PAMPs and Toll
+
+**Pathogen-associated molecular patterns (PAMPs)** `[CCP p300]`
+> "PAMPs are shared among pathogens but not expressed by the host."
+
+- PAMPs have **essential roles** for the pathogen, so they are **not** subject to high mutation rates `[CCP p300]`.
+- **Pattern recognition receptors (PRRs)** on host cells bind them. The toll-like receptors (TLRs) are a major class and **bridge innate and acquired** responses `[CCP p300]`.
+- **Toll:** first described as the gene of a type I transmembrane receptor for **dorsoventral development** of the fruit fly (*Drosophila*) embryo. Flies without it resist **fungi and gram-positive bacteria** poorly `[CCP p300]`.
+- **Ten** TLRs are known in humans `[CCP p300]`.
+- **Where:** myelomonocytic, endothelial and epithelial cells, gingival fibroblasts and others. TLR-2 and TLR-4 seem **increased in severe disease** `[CCP p300]`.
+
+
+#### 4. Ligands of the Toll-Like Receptors
+
+**General ligands** `[CCP p300]`
+
+| Receptor | Ligand |
+|---|---|
+| **TLR-2** | Peptidoglycan, bacterial lipoproteins, atypical LPS, zymosan |
+| **TLR-3** | Double-stranded RNA |
+| **TLR-4** | LPS, heat-shock proteins |
+| **TLR-5** | Flagellin |
+| **TLR-9** | CpG motifs of bacterial DNA |
+
+**Table 15-1: in periodontal disease** `[CCP p300]`
+
+| Receptor | PAMP | Pathogen |
+|---|---|---|
+| **TLR-2** | Lipoproteins | *Tannerella forsythia* (printed *Bacteroides forsythus*) |
+| **TLR-2** | Atypical LPS | *P. gingivalis*, *C. ochracea* |
+| **TLR-2** | Outer membrane proteins | Oral treponemes |
+| **TLR-2** | Fimbriae | *P. gingivalis* |
+| **TLR-2** | Nonendotoxic glycoprotein | *P. intermedia* |
+| **TLR-4** | HSP-60 (GroEL) | *P. gingivalis* |
+| **TLR-4** | LPS | *A. actinomycetemcomitans*, *F. nucleatum* |
+| **TLR-9** | CpG-containing DNA | *A. actinomycetemcomitans*, *P. gingivalis*, *P. micros* |
+
+- Most studies cover TLR-2 and TLR-4, which recognize **gram-positive** and **gram-negative** PAMPs respectively.
+- **Exception:** *P. gingivalis* LPS prefers **TLR-2**. Earlier data had it binding TLR-4 in gingival fibroblasts.
+- A later page calls CpG DNA a ligand for **TLR-3 and TLR-9** `[CCP p305]`; the list above gives TLR-3 double-stranded RNA only.
+
+
+#### 5. Receptor Structure and MyD88 Signaling
+
+**Structure** `[CCP p300]`: extracellular **leucine-rich** domain; intracellular domain homologous with the **IL-1 receptor type I**, called the **toll/IL-1R (TIR) domain**.
+
+**MyD88-dependent pathway (Figure 15-1)** `[CCP p300-p301]`
+
+1. PAMP binds the TLR; **MyD88** associates with the receptor tail. (Mal is another adapter.)
+2. MyD88 recruits **IRAK-4**, which phosphorylates **IRAK-1**.
+3. **TRAF6** joins the IRAK complex, which leaves the receptor.
+4. It forms a complex with **TAK1** (with TAB1 and TAB2); TAK1 is phosphorylated.
+5. TAK1 activates two arms:
+ - **IKK complex:** phosphorylates I-kappa B, freeing **NF-kappa B (p50/p65)** to enter the nucleus and switch on cytokine genes.
+ - **MKK3/6:** phosphorylate **p38 MAPK**, which activates **AP-1**.
+6. **p38** also phosphorylates RNA-binding proteins that **stabilize cytokine mRNA**, amplifying production.
+
+**Full names** `[CCP p301]`: MyD88 = myeloid differentiation primary-response protein 88; IRAK = IL-1 receptor-associated kinase; TRAF6 = TNF receptor-associated factor-6; TAK1 = transforming growth factor-beta-activated kinase.
+
+
+#### 6. Branch Points and MAP Kinases
+
+`[CCP p302]`
+
+| Pathway | Adapter | Result |
+|---|---|---|
+| **MyD88-dependent** | MyD88 | IRAK, TRAF6, NF-kappa B; **essential for cytokine induction** |
+| **MyD88-independent** | TIRAP, TRIF, TRAM | No IRAK; NF-kappa B with **delayed** kinetics; **interferon-beta** and IFN-dependent genes |
+
+- **First branch point:** the receptor's cytoplasmic domain. **Second:** **TAK-1** (a MAPKKK), leading to **AP-1** (through MAPK) or **NF-kappa B** (through IKK).
+- **Adapters:** MyD88 is common to all known TLRs; **MD-2** belongs only to TLR-4; **TIRAP (Mal)** serves TLR-2 and TLR-4 `[CCP p301-p302]`.
+- **MAP kinases:** **ERK** mainly by growth factors and hormones; **JNK and p38** by environmental stress and inflammatory cytokines.
+- Why one receptor uses several pathways is not fully understood: perhaps compensation, or specificity of the response.
+
+
+#### 7. Receptors on Periodontal Fibroblasts
+
+- Gingival and PDL fibroblasts make **IL-1, IL-6 and IL-8** when stimulated by LPS of *P. gingivalis*, *P. intermedia* or *A. actinomycetemcomitans* `[CCP p300]`.
+- **CD14** is the membrane receptor for common surface components such as LPS and peptidoglycan. Fibroblasts are generally **devoid** of it `[CCP p300]`.
+- **Controversy:** some report activation through **soluble** CD14, others found **membrane** CD14 on gingival fibroblasts. Expression is heterogeneous; in PDL fibroblasts **5% to 22.9%** of cells were CD14 positive `[CCP p300-p301]`.
+- Both types **constitutively** express TLR-2 and TLR-4. PDL cells express **more TLR-2**, and similar TLR-4 `[CCP p301]`.
+- **Cementoblasts** express TLR-2, TLR-4 and CD14 `[CCP p301]`.
+- Whether TLR-4 is specific for LPS and TLR-2 for peptidoglycan and lipoprotein is **controversial**; both can respond to LPS `[CCP p301]`.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- **Minutes** against **7 to 10 days** `[CCP p299]`.
+- **TLR-4: LPS. TLR-5: flagellin. TLR-9: CpG DNA** `[CCP p300]`.
+- **MyD88, IRAK, TRAF6, TAK1, NF-kappa B** `[CCP p301]`.
+- **Ten** human TLRs `[CCP p300]`.
+
+
+#### 9. Must-Draw Diagram: TLR Signaling
+
+Draw the cell membrane with TLR-2 and TLR-4 (with CD14 and MD-2), and TLR-9 with its DNA ligand; lead MyD88 to IRAK, TRAF6 and TAK1; split to NF-kappa B and to MKK3/6, p38 and AP-1; end at cytokine genes in the nucleus `[CCP p301]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Innate vs Acquired Immunity: Time Course
+
+| Feature | Innate | Acquired |
+| --- | --- | --- |
+| **Onset** | Within minutes | At least 7 to 10 days |
+| **Specificity** | Believed nonspecific; uses PRRs | Specific |
+| **Main agents** | Cellular and humoral components | T and B lymphocytes |
+| **Source** | CCP p299 | CCP p299 |
+
+
+##### TLR-2 vs TLR-4
+
+| Feature | TLR-2 | TLR-4 |
+| --- | --- | --- |
+| **General target** | Gram-positive PAMPs | Gram-negative PAMPs |
+| **Ligands** | Peptidoglycan, lipoproteins, atypical LPS, zymosan | LPS, heat-shock proteins |
+| **Oral examples** | P. gingivalis LPS and fimbriae, treponemes | A. actinomycetemcomitans and F. nucleatum LPS |
+| **Special adapter** | TIRAP (Mal) | TIRAP (Mal) and MD-2 |
+| **Source** | CCP p300-p302 | CCP p300-p302 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Toll-like receptor signaling from membrane to cytokine genes.
+
+
+### High-Yield Viva Voce Pearls
+- How fast does innate immunity act? (Answer: Within minutes of invasion [CCP p299].)
+- How long does acquired immunity need? (Answer: At least 7 to 10 days [CCP p299].)
+- What are PAMPs? (Answer: Pathogen-associated molecular patterns, conserved structures shared among pathogens but not expressed by the host [CCP p300].)
+- Why do PAMPs rarely mutate? (Answer: They have essential roles for the pathogen [CCP p300].)
+- Where was toll first described? (Answer: In Drosophila, for dorsoventral development of the embryo [CCP p300].)
+- How many human TLRs are known? (Answer: Ten to date [CCP p300].)
+- What does TLR-4 recognize? (Answer: LPS and heat-shock proteins [CCP p300].)
+- What does TLR-5 recognize? (Answer: Flagellin [CCP p300].)
+- What does TLR-9 recognize? (Answer: CpG motifs of bacterial DNA [CCP p300].)
+- Which TLR does P. gingivalis LPS prefer? (Answer: TLR-2 [CCP p300].)
+- What is the TIR domain? (Answer: The intracellular domain shared by toll-like receptors and the IL-1 receptor [CCP p300].)
+- Name the first adapter of the main pathway. (Answer: MyD88 [CCP p300-p302].)
+- Which transcription factors are activated? (Answer: NF-kappa B and AP-1 [CCP p300].)
+- What holds NF-kappa B back in the cytoplasm? (Answer: I-kappa B, until it is phosphorylated by the IKK complex [CCP p301].)
+- What does p38 do besides activating AP-1? (Answer: It stabilizes cytokine mRNA through RNA-binding proteins [CCP p301].)
+- What does the MyD88-independent pathway produce? (Answer: Interferon-beta, with delayed NF-kappa B activation [CCP p302].)
+- Which periodontal fibroblast has more TLR-2? (Answer: The periodontal ligament fibroblast [CCP p301].)
+
+
+---
+
+<a id='etio_ch15_pamp_effects_on_cells'></a>
+## Effects of Microbial PAMPs on Periodontal Cells: Epithelium, Dendritic Cells, Fibroblasts, Osteoblasts & Leukocytes
+**Category:** Etiology of Periodontal Diseases | **Standard:** Short Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Resident cells meet PAMPs first; the epithelial cell is the first type stimulated (CCP Reference, p302).
+- Epithelial IL-8 calls neutrophils; ICAM-1 guides leukocytes to the pocket (CCP p302).
+- P. gingivalis LPS downregulates ICAM-1 and IL-8, which helps it evade defense (CCP p302).
+- Dendritic cells link innate and acquired immunity through MHC class II and co-stimulation (CCP p302).
+- The fibroblast is the most abundant cell of the periodontium (CCP p303).
+- Gingival fibroblasts and cementoblasts raise osteoprotegerin under LPS, a protective effect (CCP p303-p304).
+- LPS makes osteoblasts release resorptive mediators and lowers osteoprotegerin (CCP p304).
+- LPS can turn monocytes into osteoclasts even without osteoblasts (CCP p305).
+
+> [!TIP]
+> **Clinical Pearl:** The same bacterium can excite and silence the host. P. gingivalis LPS lowers IL-8 and ICAM-1, and its proteinases degrade TNF-alpha (CCP p302): quiet tissue does not mean harmless flora.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
+
+### Short Essay (5 marks)
+
+1. Role of resident cells of the periodontium in host defense. (Predicted)
+2. Effect of bacterial lipopolysaccharide on periodontal cells. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Role of dendritic cells. (Predicted)
+2. How does P. gingivalis evade the host? (Predicted)
+3. Most abundant cell of the periodontium. (Predicted)
+
+*Source: CCP Reference, Ch 15 (p302-p305).*
+
+
+#### 2. General Principles
+
+`[CCP p302]`
+
+- PAMPs act on **resident** cells (present in health) and **nonresident** inflammatory cells.
+- Exposure can cause cell death by **necrosis or apoptosis**, or release of mediators. These form a network of cytokines and chemokines whose main purpose is to **prevent sepsis**.
+- Some PAMPs **inhibit** the host: a means of **evasion**. *P. gingivalis* proteinases **degrade TNF-alpha**.
+
+
+#### 3. Mediators by Cell Type
+
+**Table 15-2** `[CCP p304]`
+
+| Cell | PAMPs | Mediators or effects |
+|---|---|---|
+| **Epithelial cells** | LPS, fimbriae, glycoprotein, whole bacteria, cell wall extracts | IL-8, G-CSF, GM-CSF, beta-defensin-2, MMP-3, MMP-9 |
+| **Dendritic cells** | Fimbriae, LPS, CpG DNA, DNA | IFN-alpha, IL-6, IL-8, IL-10, IL-12, TNF-alpha, GM-CSF |
+| **Endothelial cells** | LPS, heat-shock proteins | IL-6, GM-CSF, ICAM-1 |
+| **Gingival fibroblasts** | LPS, peptidoglycan, CpG DNA | IL-1 beta, IL-6, IL-8, TNF-alpha, PGE2, MCP-1 |
+| **PDL fibroblasts** | LPS | IL-6, IL-8, MMP-13 |
+| **Cementoblasts** | LPS | OPN, OCN, RANKL |
+| **Macrophages** | LPS, CpG DNA | IL-1 alpha, IL-1 beta, IL-6, IL-12, TNF-alpha, MMP-1, NO |
+| **Osteoblasts** | LPS | IL-1 beta, IL-6, TNF-alpha, RANKL, PGE2, NO, MMP-2, MMP-9 |
+| **Neutrophils** | DNA | IL-8, chemotaxis, shedding of L-selectin |
+| **Monocytes** | LPS, CpG DNA, fimbriae | IFN-gamma, IL-1 beta, IL-6, IL-8, IL-12, TNF-alpha, RANKL, PGE2 |
+| **B lymphocytes** | CpG DNA, heat-stress proteins, cell sonicate extracts | IL-6, IL-10, IL-12, TNF-alpha, proliferation, antibody production |
+| **T lymphocytes** | LPS, CpG DNA, peptidoglycan | IFN-beta, IL-4, IL-10, IL-13, inhibition of apoptosis |
+
+
+#### 4. Epithelial, Dendritic and Endothelial Cells
+
+**Epithelial cell: first to be stimulated** `[CCP p302]`
+
+- Expresses **TLR-2 and TLR-9**.
+- LPS of *A. actinomycetemcomitans* raises **ICAM-1**, ligand of **LFA-1**: leukocytes attach and migrate toward the pocket lumen.
+- Makes **IL-8**, a neutrophil chemoattractant and activator. *P. gingivalis* LPS **lowers** both ICAM-1 and IL-8.
+- Makes **MMPs**: direct tissue damage.
+
+**Dendritic (Langerhans) cell: sentinel of innate immunity** `[CCP p302]`
+
+- In epithelium and connective tissue. TLR-9 recognition starts **maturation**.
+- Mature cells present antigen with **MHC class II** and make cytokines and co-stimulators (**CD40, CD54, CD80, CD86**), giving **Th1 or Th2** responses.
+- Fimbriated *P. gingivalis* gives **Th1**; its LPS may shift to **Th2** (it activates TLR-2, not TLR-9).
+
+**Endothelial cell** `[CCP p304]`
+
+- Stimulated by IL-8, and directly by LPS through **TLR-4 and p38 MAPK**: **monocyte adhesion** rises.
+- More **E-selectin, ICAM-1, VCAM-1**.
+- Can present antigen (**MHC class I and II**) and induce IL-2, IL-4 and IFN-beta from T cells with **LFA-3**, but cannot by itself turn naive cells into Th1 effectors.
+
+
+#### 5. Macrophages, Fibroblasts and Cementoblasts
+
+**Macrophage** `[CCP p302-p303]`: few in health; efficient **antigen-presenting cell** derived from blood monocytes. CpG DNA and LPS make it release cytokines, **MMP-1** and **nitric oxide**.
+
+**Fibroblast: most abundant cell of the periodontium** `[CCP p303]`
+
+| Feature | Gingival fibroblast | PDL fibroblast |
+|---|---|---|
+| **Alkaline phosphatase** | Not described | Present, like osteoblasts |
+| **IL-8 after LPS** | Higher | Lower (reported to lack CD14) |
+| **IL-8 after peptidoglycan** | Lower | Higher (more TLR-2) |
+| **Other** | Adhesion molecules; more **OPG** under LPS | Proteinases that degrade soft and mineralized tissue |
+
+- **Evasion:** the capsular polysaccharide of *A. actinomycetemcomitans* strain **Y4** inhibits IL-6 and IL-8 induction by LPS of the same organism. This may lean toward blocking bone resorption.
+
+**Cementoblast** `[CCP p304]`: LPS **lowers RANKL** and raises **OPG and osteopontin**, through TLR-4 and possibly TLR-2. Possibly protects bone and root from resorption. (Table 15-2 lists RANKL among the mediators; the text says it is decreased.)
+
+
+#### 6. Osteoblasts and Osteoclast Precursors
+
+`[CCP p304]`
+
+- LPS makes osteoblasts release **resorptive** mediators and **inhibits OPG**.
+- *P. intermedia* LPS inhibits osteoblast **differentiation and mineralization**.
+- LPS, CpG DNA and capsular polysaccharide of *A. actinomycetemcomitans* **promote osteoclast differentiation** of marrow cells.
+- **Paradox:** without stromal cells and osteoblasts, LPS **inhibits** RANKL-induced differentiation (less M-CSF receptor and RANK). If precursors are first **primed with RANKL**, LPS increases differentiation **synergistically**, helped by TNF-alpha and PGE2.
+
+
+#### 7. Nonresident Cells
+
+`[CCP p305]`
+
+**Neutrophils:** respond to IL-8 and endothelial adhesion molecules; PAMPs also act directly through **TLR-2** (chemotaxis, L-selectin shedding, cytokines).
+
+**Monocytes**
+
+- Release cytokines, proliferate and adhere to endothelium.
+- LPS turns them into **osteoclasts even without osteoblasts**; **RANKL** is thought central.
+- Effects may need co-stimulation such as **GM-CSF**.
+- With **IL-12**, *P. gingivalis* LPS raises **IFN-gamma** from T cells: **Th1**, cell-mediated, positive feedback.
+- Without co-stimulation it induces **IL-10** instead, lowers IL-12 and shifts to **Th2**. Blocking MEK1 (ERK1/2) and PI3K reverses this.
+- **MMP control:** p38 raises MMP-1; ERK1/2 regulated MMP-1 and MMP-9 in one study.
+- *P. gingivalis* LPS potently induces **IL-1 receptor antagonist**, which may restrain destruction.
+
+**B lymphocytes:** lack TLR-4 but express **TLR-9**; CpG DNA causes proliferation, antibody production and co-stimulators (MHC class II, CD80, CD86), and IL-12 with co-stimulation.
+
+**T lymphocytes**
+
+- Usually activated through other cells. LPS can act directly, depending on species and strain and on monocytes and soluble co-stimulation.
+- *E. coli* LPS: **IFN-gamma** from CD4+ and CD8+ cells. *P. gingivalis* LPS: more **Th2** cytokines.
+- No difference in proliferation between naive and memory CD4+ cells.
+- **CpG DNA** inhibits CD4+ **apoptosis**; peptidoglycan and LPS do not.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- First cell stimulated: **epithelial**. Most abundant: **fibroblast** `[CCP p302-p303]`.
+- **IL-8** calls neutrophils `[CCP p302]`.
+- B cells: **TLR-9 yes, TLR-4 no** `[CCP p305]`.
+- **IL-12 gives Th1; IL-10 gives Th2** `[CCP p305]`.
+
+
+#### 9. Must-Draw Diagram: PAMPs Acting on Periodontal Cells
+
+Draw biofilm on the tooth, the epithelium sending IL-8 to neutrophils in a vessel, a dendritic cell presenting to a T cell, a macrophage and fibroblast releasing cytokines and MMPs, and an osteoblast sending RANKL to an osteoclast on bone `[CCP p303]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gingival vs PDL Fibroblasts Under Bacterial Challenge
+
+| Feature | Gingival fibroblast | PDL fibroblast |
+| --- | --- | --- |
+| **CD14** | Disputed; some express it | Reported to lack it; 5% to 22.9% positive in one study |
+| **TLR-2** | Lower | Higher |
+| **IL-8 after LPS** | Higher | Lower |
+| **IL-8 after peptidoglycan** | Lower | Higher |
+| **Alkaline phosphatase** | Not described | Present |
+| **Source** | CCP p301, p303 | CCP p301, p303 |
+
+
+##### Th1 vs Th2 Drive by P. gingivalis Components
+
+| Feature | Toward Th1 | Toward Th2 |
+| --- | --- | --- |
+| **Stimulus** | Fimbriated organism; LPS with IL-12 | LPS without co-stimulation |
+| **Key cytokines** | IL-12, IFN-gamma | IL-10 |
+| **Immunity** | Cell mediated | Not stated here |
+| **Source** | CCP p302, p305 | CCP p302, p305 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Biofilm PAMPs acting on epithelial, dendritic, connective tissue and bone cells.
+
+
+### High-Yield Viva Voce Pearls
+- Which cell is first stimulated by PAMPs? (Answer: The epithelial cell [CCP p302].)
+- What does epithelial IL-8 do? (Answer: It attracts and activates neutrophils [CCP p302].)
+- What is the ligand of LFA-1? (Answer: ICAM-1 [CCP p302].)
+- How does P. gingivalis LPS affect ICAM-1 and IL-8? (Answer: It downregulates both [CCP p302].)
+- What do P. gingivalis proteinases do to TNF-alpha? (Answer: They degrade it [CCP p302].)
+- What is the role of dendritic cells? (Answer: They are sentinels that present antigen with MHC class II and activate T cells [CCP p302].)
+- Name the co-stimulatory molecules of dendritic cells. (Answer: CD40, CD54, CD80 and CD86 [CCP p302].)
+- What is the most abundant cell of the periodontium? (Answer: The fibroblast [CCP p303].)
+- Which fibroblast has alkaline phosphatase activity? (Answer: The periodontal ligament fibroblast [CCP p303].)
+- How do cementoblasts respond to LPS? (Answer: They lower RANKL and raise osteoprotegerin and osteopontin [CCP p304].)
+- How do osteoblasts respond to LPS? (Answer: They release resorptive mediators and reduce osteoprotegerin [CCP p304].)
+- Which adhesion molecules rise on endothelium? (Answer: E-selectin, ICAM-1 and VCAM-1 [CCP p304].)
+- Can monocytes become osteoclasts without osteoblasts? (Answer: Yes, LPS can induce it [CCP p305].)
+- Which TLR do B cells lack? (Answer: TLR-4; they express TLR-9 [CCP p305].)
+- Which cytokine drives a Th1 response? (Answer: IL-12, through IFN-gamma [CCP p305].)
+- Which PAMP inhibits CD4+ apoptosis? (Answer: CpG DNA [CCP p305].)
+
+
+---
+
+<a id='etio_ch15_bone_destruction_rankl'></a>
+## Molecular Basis of Bone Destruction: LPS, Cytokines, RANKL-RANK-OPG, Rheumatoid Arthritis Link & Therapeutic Targets
+**Category:** Etiology of Periodontal Diseases | **Standard:** 10-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- LPS raises osteoblastic RANKL, IL-1, PGE2 and TNF-alpha, all of which drive osteoclasts (CCP Reference, p305).
+- RANKL binds RANK on osteoclast precursors; osteoprotegerin is the soluble decoy receptor (CCP p308-p309).
+- Active osteoclast formation also requires M-CSF (CCP p308).
+- IL-1 with TNF: IL-1 activity doubles, TNF or lymphotoxin activity rises 100-fold (CCP p307).
+- C-reactive protein is twofold in periodontal or cardiovascular disease and threefold in both (CCP p307).
+- Periodontitis and rheumatoid arthritis share high cytokines and MMPs with low TIMPs (CCP p306).
+- Pyridinoline cross-links are markers of collagen resorption (CCP p307-p308).
+- Targets of therapy: osteoclast formation, RANKL, MMPs, IL-1 and TNF, NF-kappa B and p38 (CCP p309).
+
+> [!TIP]
+> **Clinical Pearl:** RANKL opens the lock, RANK is the lock, osteoprotegerin blocks the key. A low OPG or a high RANKL both end in bone loss (CCP p308-p309).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the molecular mechanism of bone destruction in periodontal disease. (Predicted)
+
+### Short Essay (5 marks)
+
+1. RANKL-RANK-OPG system. (Predicted)
+2. Similarities between periodontitis and rheumatoid arthritis. (Predicted)
+3. Therapeutic strategies against bone resorption. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. What is osteoprotegerin? (Predicted)
+2. Name four stimulators of bone resorption. (Predicted)
+3. What are gingipains? (Predicted)
+
+*Source: CCP Reference, Ch 15 (p305-p309).*
+
+
+#### 2. LPS-Mediated Bone Destruction
+
+- *P. gingivalis* LPS is considered a **key factor** in periodontitis `[CCP p305]`.
+- It sets off **recruitment** of inflammatory cells, **prostanoids and cytokines**, **lytic enzymes** and **osteoclast activation** `[CCP p305]`.
+- LPS raises osteoblastic **RANKL, IL-1, PGE2, TNF-alpha**: each increases osteoclast activity, viability and differentiation `[CCP p305]`.
+- **Experiment** `[CCP p305]`: LPS injected interproximally in rats **three times a week for 8 weeks** gave severe horizontal and vertical bone loss with generalized furcation lesions on microCT.
+
+**Bone-remodeling cycle (Figure 15-4), about 3 months** `[CCP p306]`
+
+1. **Pre-osteoclasts** are recruited and become active **osteoclasts**, which dig **resorption pits**.
+2. Transient **mononuclear cells** replace them.
+3. By **coupling**, **pre-osteoblasts** are recruited, become matrix-secreting **osteoblasts** and form bone.
+4. Some are trapped in the matrix as **osteocytes**.
+
+
+#### 3. The Inflammatory Response
+
+**Sequence** `[CCP p306]`
+
+1. More **blood flow** and **vascular permeability**.
+2. **Neutrophils** cross the pocket lining: first line, nonspecific, acute.
+3. **Monocytes/macrophages, T cells, B cells**: modulate the response.
+4. Mediators: **anaphylatoxins**, **kinins**, **leukotrienes, prostaglandins, neuropeptides**.
+
+**Cytokine balance** `[CCP p306]`
+
+| Group | Members |
+|---|---|
+| **Early response** | IL-1 alpha, IL-1 beta, IL-6, TNF-alpha |
+| **Other proinflammatory** | LIF, IFN-gamma, oncostatin M, CNTF, TGF-beta, GM-CSF, IL-11, IL-12, IL-17, IL-18, IL-8, other chemokines, neuromodulatory factors |
+| **Antiinflammatory** | IL-4, IL-10, IL-13, IL-16, IFN-alpha, TGF-beta, IL-1ra, GM-CSF, soluble TNF and IL-6 receptors |
+
+- TGF-beta and GM-CSF appear in **both** printed lists.
+
+**Acute-phase response** `[CCP p307]`: macrophage TNF-alpha, IL-1 and IL-6 raise **C-reactive protein (CRP)** and **mannose-binding protein**, natural activators of complement.
+
+- CRP: **twofold** in periodontal **or** cardiovascular disease, **threefold** in both.
+- Periodontal treatment lowers **CRP and IL-6** and may improve the systemic condition.
+
+
+#### 4. TNF-Alpha and IL-1
+
+**TNF-alpha** `[CCP p307]`: from activated monocytes/macrophages and T lymphocytes.
+
+| Receptor | Site | Effect |
+|---|---|---|
+| **TNF-R1 (p55)** | Many cell types | **Upregulates** inflammation |
+| **TNF-R2 (p75)** | Endothelium and hematopoietic cells | Appears to **dampen** it |
+
+- Blocking TNF-alpha inhibits **osteoclast formation**. High TNF is found in GCF in periodontitis and synovial fluid in rheumatoid arthritis.
+
+**IL-1** `[CCP p307]`
+
+- Raised in diseased sites; correlates with **probing depth and attachment loss**.
+- **Synergy:** IL-1 with TNF or lymphotoxin **doubles** the resorbing activity of IL-1 and raises that of TNF or lymphotoxin **100-fold**.
+- Therapy lowers **IL-1 beta and TNF-alpha**.
+
+**Why some people lose more bone** `[CCP p307]`: cytokine hyperresponsiveness from **single-nucleotide polymorphisms**, which vary between racial and ethnic groups (see Ch 11).
+
+
+#### 5. Tissue Destruction and Its Markers
+
+- Destruction is **initiated by bacteria**, mainly LPS, but **propagated by the host** `[CCP p307]`.
+- Bacterial enzymes: hyaluronidases, collagenases, proteases. ***P. gingivalis* gingipains** (Arg- and Lys-specific cysteine proteinases) are key virulence factors `[CCP p307]`.
+- Other *P. gingivalis* factors: cytoplasmic membranes, peptidoglycans, outer membrane proteins, LPS, capsules, fimbriae `[CCP p307]`.
+- Host proteases break collagen and open **inroads for leukocytes** `[CCP p307]`.
+- **Markers** `[CCP p307-p308]`: collagen cross-links **hydroxylysylpyridinoline (HP, pyridinoline)** and **lysylpyridinoline (LP, deoxypyridinoline)**. LP is most prominent in **bone and dentin**. Both rise when collagen is resorbed.
+- **MMPs outweigh** their inhibitors `[CCP p308]`.
+- **Course** `[CCP p308-p309]`: attachment lost, epithelium migrates apically, pocket deepens, osteoclasts act, plaque and anaerobes increase, tooth is finally lost.
+
+
+#### 6. RANKL, RANK and Osteoprotegerin
+
+`[CCP p308-p309]`
+
+| Molecule | What it is | Action |
+|---|---|---|
+| **RANKL** | Receptor activator of NF-kappa B ligand; **TNF ligand family**; on stromal cells, osteoblasts, T cells | Binds RANK: proliferation and differentiation to osteoclasts, **less apoptosis** |
+| **RANK** | Receptor on osteoclasts and precursors | Receives the signal |
+| **OPG** | **Soluble decoy receptor** from osteoblasts, marrow stromal and other cells | Blocks RANKL from RANK: **less resorption** |
+
+- **M-CSF** is also required, with **cell-to-cell contact** between monocyte/macrophage precursors and osteoblasts, stromal cells, T and B cells.
+- Hormones and cytokines that enhance osteoclasts: **PTH, calcitriol, PTH-related protein, PGE2, thyroxine, IL-11**.
+- *A. actinomycetemcomitans* raises **RANKL on CD4+ T cells**: bone loss. Similar excess occurs in rheumatoid arthritis and osteoporosis.
+
+**Table 15-4: mediators of bone resorption** `[CCP p307]`
+
+| Stimulators | Inhibitors |
+|---|---|
+| IL-1, IL-6, TNF | Interferon-gamma |
+| Parathyroid hormone, PTH-related protein | Osteoprotegerin |
+| Prostaglandin E2 | Estrogens |
+| M-CSF | Androgens |
+| RANK, RANK ligand | Calcitonin |
+| 1,25-dihydroxyvitamin D3 | Cyclosporin |
+
+
+#### 7. Periodontitis and Rheumatoid Arthritis
+
+**Table 15-3** `[CCP p306]`
+
+| Feature | Periodontal disease | Rheumatoid arthritis |
+|---|---|---|
+| **IL-1, IL-6, TNF-alpha** | High | High |
+| **MMPs** | High | High |
+| **TIMPs** | Low | Low |
+| **PGE2** | Present | Present |
+| **Inflammatory infiltrate** | Present | Present |
+| **Active osteoclast** | Present | Present |
+| **C-reactive protein** | Elevated | Elevated |
+| **NSAID effect** | Reported | Reported |
+
+- Both are bone-destructive. Rheumatoid arthritis shows **remission and exacerbation** `[CCP p306]`.
+
+
+#### 8. Therapeutic Strategies
+
+**Figure 15-6: agents against resorption** `[CCP p309]`
+
+| Agent | Point of action |
+|---|---|
+| **NSAIDs, p38 inhibitors, NF-kappa B inhibitors** | Block hematoprogenitor cells becoming pre-osteoclasts |
+| **OPG, anti-RANKL antibody** | Block RANKL-RANK interaction |
+| **Estrogen, SERMs** | Lower osteoclast activity; may promote apoptosis |
+| **Bisphosphonates** | Promote osteoclast apoptosis |
+| **Chemically modified tetracyclines** (such as doxycycline) | Less protease breakdown of organic matrix |
+| **Anti-integrins** | Block first osteoclast adhesion to matrix |
+
+- **Low-dose doxycycline** (an MMP inhibitor) is used with root planing or surgery; diabetic and refractory patients benefited. (CCP prints "systemic MMP administration" here; MMP **inhibitor** is evidently meant.)
+- **Soluble IL-1 and TNF antagonists**, given locally: encouraging in nonhuman primates. **Gene therapy vectors** may lengthen delivery.
+- **NF-kappa B and p38 inhibitors** are being developed: they act before gene expression or mRNA stability `[CCP p308-p309]`.
+- Clinical use is in Ch 53, Host Modulation Agents.
+
+
+#### 9. Viva Pearls & Rapid Review
+
+- **RANKL up or OPG down = bone loss** `[CCP p308-p309]`.
+- **100-fold** synergy of TNF with IL-1 `[CCP p307]`.
+- CRP **2 times**, then **3 times** `[CCP p307]`.
+- **R1 rouses, R2 restrains** (TNF receptors) `[CCP p307]`.
+
+
+#### 10. Must-Draw Diagram: RANKL, RANK and OPG
+
+Draw LPS above an osteoblast or stromal cell and a T cell, each carrying RANKL; a precursor cell with RANK receiving RANKL and M-CSF; an arrow to a multinucleated osteoclast in its pit; and OPG capturing RANKL `[CCP p308]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### RANKL vs Osteoprotegerin
+
+| Feature | RANKL | Osteoprotegerin |
+| --- | --- | --- |
+| **Nature** | Ligand of the TNF family | Soluble decoy receptor |
+| **Made by** | Stromal cells, osteoblasts, T cells | Osteoblasts, marrow stromal cells, others |
+| **Effect on bone** | Osteoclasts form and survive | Osteoclast formation blocked |
+| **Effect of LPS on osteoblasts** | Raised | Lowered |
+| **Source** | CCP p304-p308 | CCP p304, p308-p309 |
+
+
+##### TNF Receptor 1 vs TNF Receptor 2
+
+| Feature | TNF-R1 (p55) | TNF-R2 (p75) |
+| --- | --- | --- |
+| **Distribution** | Multiple cell types | Endothelial and hematopoietic cells |
+| **Effect** | Upregulates inflammation | Appears to dampen it |
+| **Source** | CCP p307 | CCP p307 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** RANKL, RANK and osteoprotegerin control of osteoclast formation.
+
+
+### High-Yield Viva Voce Pearls
+- What is RANKL? (Answer: Receptor activator of NF-kappa B ligand, a TNF family member essential for osteoclast formation [CCP p308].)
+- Where is RANK found? (Answer: On osteoclasts and their precursors [CCP p308].)
+- What is osteoprotegerin? (Answer: A soluble decoy receptor that stops RANKL from binding RANK [CCP p308-p309].)
+- Which other factor is required for osteoclast formation? (Answer: M-CSF [CCP p308].)
+- Which osteoblastic products does LPS raise? (Answer: RANKL, IL-1, PGE2 and TNF-alpha [CCP p305].)
+- How long is the bone-remodeling cycle? (Answer: About 3 months [CCP p306].)
+- Name four stimulators of bone resorption. (Answer: IL-1, TNF, PGE2 and parathyroid hormone [CCP p307].)
+- Name four inhibitors of bone resorption. (Answer: Osteoprotegerin, interferon-gamma, estrogens and calcitonin [CCP p307].)
+- What is the synergy of IL-1 and TNF? (Answer: IL-1 activity doubles and TNF activity rises 100-fold [CCP p307].)
+- Which TNF receptor promotes inflammation? (Answer: TNF-R1, p55 [CCP p307].)
+- How high is CRP in patients with both periodontal and cardiovascular disease? (Answer: Threefold above those with neither [CCP p307].)
+- Give three features common to periodontitis and rheumatoid arthritis. (Answer: High cytokines, high MMPs with low TIMPs, and active osteoclasts [CCP p306].)
+- What are gingipains? (Answer: Arg- and Lys-specific cysteine proteinases of P. gingivalis [CCP p307].)
+- Which collagen cross-link is prominent in bone and dentin? (Answer: Lysylpyridinoline [CCP p308].)
+- How do bisphosphonates act? (Answer: They promote osteoclast apoptosis [CCP p309].)
+- How do anti-integrins act? (Answer: They block initial osteoclast adhesion to the matrix [CCP p309].)
 
 
 ---
@@ -41958,6 +42599,32 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Deep pockets | Raised in the table; no difference at 4 mm or more in the text `[p293]` | Raised `[p177]` | Conflict inside CCP |
 | Hygiene | Rate of plaque unchanged `[p293]` | Rate unchanged, yet poorer hygiene `[p177, p178]` | Rate is not amount |
 | Refractory periodontitis | No longer a class `[p296]` | Term still used `[p176]` | Both kept |
+
+
+#### 53. Etiology, Ch 15 Molecular Biology: Numbers & Conflicts
+
+| Parameter | Value | Source |
+|---|---|---|
+| Acquired immunity delay | At least **7 to 10 days** | `[CCP p299]` |
+| Human TLRs | **10** | `[CCP p300]` |
+| TLR-4; TLR-5; TLR-9 | LPS; flagellin; CpG DNA | `[CCP p300]` |
+| CD14-positive PDL fibroblasts | **5% to 22.9%** | `[CCP p301]` |
+| LPS experiment in rats | **8 weeks**, three injections a week | `[CCP p305]` |
+| Bone-remodeling cycle | About **3 months** | `[CCP p306]` |
+| CRP | **2 times** in one disease, **3 times** in both | `[CCP p307]` |
+| IL-1 with TNF | IL-1 activity **2 times**, TNF **100 times** | `[CCP p307]` |
+| TNF receptors | R1 **p55**, R2 **p75** | `[CCP p307]` |
+
+The **ECP Reference** has no matching chapter. Points that do not agree inside CCP:
+
+| Topic | One statement | Other statement | Note |
+|---|---|---|---|
+| TLR-3 ligand | Double-stranded RNA `[p300]` | CpG DNA also `[p305]` | Both kept |
+| TLR for P. gingivalis LPS | TLR-2 `[p300]` | TLR-4 in earlier fibroblast data `[p300]` | Newer data favor TLR-2 |
+| CD14 on gingival fibroblasts | Absent, soluble CD14 used `[p300]` | Membrane CD14 present `[p301]` | Heterogeneous cells |
+| Cementoblast RANKL under LPS | Listed as a mediator `[p304]` | Decreased `[p304]` | Table against text |
+| TGF-beta and GM-CSF | Proinflammatory `[p306]` | Antiinflammatory `[p306]` | In both lists |
+| Systemic agent in diabetics | "MMP administration" `[p309]` | MMP inhibitors `[p309]` | Probable misprint |
 
 
 ### High-Yield Viva Voce Pearls

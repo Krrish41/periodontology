@@ -1285,6 +1285,31 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Deep pockets | Raised in the table; no difference at 4 mm or more in the text `[p293]` | Raised `[p177]` | Conflict inside CCP |
 | Hygiene | Rate of plaque unchanged `[p293]` | Rate unchanged, yet poorer hygiene `[p177, p178]` | Rate is not amount |
 | Refractory periodontitis | No longer a class `[p296]` | Term still used `[p176]` | Both kept |"""
+            },
+            {
+                "title": "53. Etiology, Ch 15 Molecular Biology: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Acquired immunity delay | At least **7 to 10 days** | `[CCP p299]` |
+| Human TLRs | **10** | `[CCP p300]` |
+| TLR-4; TLR-5; TLR-9 | LPS; flagellin; CpG DNA | `[CCP p300]` |
+| CD14-positive PDL fibroblasts | **5% to 22.9%** | `[CCP p301]` |
+| LPS experiment in rats | **8 weeks**, three injections a week | `[CCP p305]` |
+| Bone-remodeling cycle | About **3 months** | `[CCP p306]` |
+| CRP | **2 times** in one disease, **3 times** in both | `[CCP p307]` |
+| IL-1 with TNF | IL-1 activity **2 times**, TNF **100 times** | `[CCP p307]` |
+| TNF receptors | R1 **p55**, R2 **p75** | `[CCP p307]` |
+
+The **ECP Reference** has no matching chapter. Points that do not agree inside CCP:
+
+| Topic | One statement | Other statement | Note |
+|---|---|---|---|
+| TLR-3 ligand | Double-stranded RNA `[p300]` | CpG DNA also `[p305]` | Both kept |
+| TLR for P. gingivalis LPS | TLR-2 `[p300]` | TLR-4 in earlier fibroblast data `[p300]` | Newer data favor TLR-2 |
+| CD14 on gingival fibroblasts | Absent, soluble CD14 used `[p300]` | Membrane CD14 present `[p301]` | Heterogeneous cells |
+| Cementoblast RANKL under LPS | Listed as a mediator `[p304]` | Decreased `[p304]` | Table against text |
+| TGF-beta and GM-CSF | Proinflammatory `[p306]` | Antiinflammatory `[p306]` | In both lists |
+| Systemic agent in diabetics | "MMP administration" `[p309]` | MMP inhibitors `[p309]` | Probable misprint |"""
             }
         ],
         "comparisons": [],

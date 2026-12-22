@@ -9077,6 +9077,220 @@ _SCHEMATICS = {
 <text x="476.0" y="319.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Respond to nonsurgical care as well as nonsmokers</text>
 <text x="476.0" y="331.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Stop before grafts, root coverage and implants</text>
 <text x="320" y="362" font-size="9" fill="#64748b" text-anchor="middle">Bars are drawn to scale within each panel; the last panel is a percentage</text>
+</svg>""",
+    "etio_ch15_tlr_innate_signaling": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Toll-Like Receptor Signaling (after CCP p301)</text>
+<rect x="16" y="96" width="608" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.2" rx="2"/>
+<text x="560" y="90" font-size="9" fill="#1e293b" text-anchor="middle">Cell membrane</text>
+<rect x="110" y="60" width="16" height="60" fill="#fde68a" stroke="#92400e" stroke-width="1.2" rx="6"/>
+<rect x="128" y="60" width="16" height="60" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="6"/>
+<text x="127" y="52" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">TLR-2</text>
+<rect x="300" y="60" width="18" height="60" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2" rx="6"/>
+<rect x="276" y="72" width="12" height="30" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.2" rx="4"/>
+<text x="309" y="52" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">TLR-4</text>
+<text x="262" y="86" font-size="8.5" fill="#1e293b" text-anchor="end">CD14</text>
+<text x="326" y="86" font-size="8.5" fill="#1e293b" text-anchor="start">MD-2</text>
+<rect x="488" y="128" width="18" height="44" fill="#fdba74" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<text x="516" y="148" font-size="10" fill="#1e293b" text-anchor="start" font-weight="bold">TLR-9</text>
+<text x="516" y="162" font-size="8.5" fill="#1e293b" text-anchor="start">CpG DNA</text>
+<text x="60" y="52" font-size="8.5" fill="#1e293b" text-anchor="middle">Peptidoglycan,</text>
+<text x="60" y="64" font-size="8.5" fill="#1e293b" text-anchor="middle">P. gingivalis LPS</text>
+<text x="388" y="58" font-size="8.5" fill="#1e293b" text-anchor="middle">LPS, heat-shock</text>
+<text x="388" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">proteins</text>
+<ellipse cx="127" cy="138" rx="28" ry="11" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<text x="127" y="141" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">MyD88</text>
+<ellipse cx="309" cy="138" rx="28" ry="11" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<text x="309" y="141" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">MyD88</text>
+<ellipse cx="497" cy="188" rx="28" ry="11" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<text x="497" y="191" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">MyD88</text>
+<line x1="156" y1="146" x2="262" y2="176" stroke="#475569" stroke-width="1.6"/>
+<polygon points="262.0,176.0 256.6,171.5 255.1,177.0" fill="#475569"/>
+<line x1="309" y1="150" x2="309" y2="164" stroke="#475569" stroke-width="1.6"/>
+<polygon points="309.0,164.0 311.9,157.6 306.1,157.6" fill="#475569"/>
+<line x1="468" y1="188" x2="358" y2="186" stroke="#475569" stroke-width="1.6"/>
+<polygon points="358.0,186.0 364.3,189.0 364.4,183.3" fill="#475569"/>
+<rect x="264" y="166" width="92" height="36" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="310.0" y="188.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">IRAK, TRAF6</text>
+<line x1="309" y1="203" x2="309" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="309.0,216.0 311.9,209.6 306.1,209.6" fill="#475569"/>
+<rect x="264" y="218" width="92" height="28" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="310.0" y="236.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">TAK1</text>
+<line x1="290" y1="247" x2="208" y2="264" stroke="#475569" stroke-width="1.6"/>
+<polygon points="208.0,264.0 214.8,265.5 213.7,259.9" fill="#475569"/>
+<line x1="328" y1="247" x2="410" y2="264" stroke="#475569" stroke-width="1.6"/>
+<polygon points="410.0,264.0 404.3,259.9 403.2,265.5" fill="#475569"/>
+<rect x="120" y="266" width="176" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="208.0" y="285.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">IKK frees NF-kappa B</text>
+<text x="208.0" y="297.2" font-size="8.5" fill="#1e293b" text-anchor="middle">I-kappa B is phosphorylated</text>
+<rect x="336" y="266" width="176" height="42" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="424.0" y="285.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">MKK3/6, then p38</text>
+<text x="424.0" y="297.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Also stabilizes cytokine mRNA</text>
+<path d="M20,336 Q320,310 620,336" fill="none" stroke="#334155" stroke-width="2.4"/>
+<text x="566" y="318" font-size="9" fill="#1e293b" text-anchor="middle">Nuclear membrane</text>
+<line x1="208" y1="309" x2="250" y2="346" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="250.0,346.0 247.1,339.6 243.3,343.9" fill="#0369a1"/>
+<line x1="424" y1="309" x2="390" y2="346" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="390.0,346.0 396.4,343.2 392.2,339.4" fill="#6d28d9"/>
+<rect x="190" y="348" width="104" height="24" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.2" rx="3"/>
+<text x="242" y="364" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">NF-kappa B</text>
+<rect x="340" y="348" width="90" height="24" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.2" rx="3"/>
+<text x="385" y="364" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">AP-1</text>
+<line x1="120" y1="360" x2="190" y2="360" stroke="#334155" stroke-width="1.4"/>
+<line x1="294" y1="360" x2="340" y2="360" stroke="#334155" stroke-width="1.4"/>
+<line x1="430" y1="360" x2="462" y2="360" stroke="#334155" stroke-width="1.4"/>
+<line x1="462" y1="360" x2="480" y2="360" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="480.0,360.0 473.6,357.1 473.6,362.9" fill="#b91c1c"/>
+<rect x="482" y="344" width="142" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="553.0" y="359.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cytokine genes on</text>
+<text x="553.0" y="371.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Inflammation</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">MyD88-independent pathway (TIRAP, TRIF, TRAM): delayed NF-kappa B and interferon-beta (CCP p302)</text>
+</svg>""",
+    "etio_ch15_pamp_effects_on_cells": """<svg viewBox="0 0 640 398" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="398" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Microbial Patterns Acting on Periodontal Cells (after CCP p302-p305)</text>
+<rect x="12" y="40" width="70" height="330" fill="#fef3c7" stroke="#92400e" stroke-width="1.2" rx="4"/>
+<text x="47" y="360" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
+<ellipse cx="90" cy="56" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="78" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="100" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="122" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="144" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="166" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="188" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="210" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="232" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="254" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="276" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="298" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<ellipse cx="90" cy="320" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+<text x="47" y="58" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Biofilm</text>
+<text x="47" y="71" font-size="8.5" fill="#1e293b" text-anchor="middle">LPS, fimbriae</text>
+<text x="47" y="83" font-size="8.5" fill="#1e293b" text-anchor="middle">CpG DNA</text>
+<rect x="106" y="48" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="74" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="100" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="126" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="152" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="178" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="204" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="230" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="256" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="282" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="308" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<rect x="106" y="334" width="34" height="24" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="3"/>
+<text x="150" y="58" font-size="9.5" fill="#be185d" text-anchor="start" font-weight="bold">Epithelium: IL-8, ICAM-1, MMPs</text>
+<text x="150" y="70" font-size="8.5" fill="#1e293b" text-anchor="start">First cell to be stimulated</text>
+<rect x="520" y="40" width="106" height="190" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2" rx="8"/>
+<text x="573" y="56" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Blood vessel</text>
+<circle cx="560" cy="92" r="15" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<text x="573" y="120" font-size="9" fill="#1e293b" text-anchor="middle">Neutrophil</text>
+<circle cx="570" cy="150" r="15" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="573" y="178" font-size="9" fill="#1e293b" text-anchor="middle">Monocyte</text>
+<text x="573" y="204" font-size="8.5" fill="#1e293b" text-anchor="middle">E-selectin, ICAM-1</text>
+<text x="573" y="216" font-size="8.5" fill="#1e293b" text-anchor="middle">VCAM-1</text>
+<line x1="540" y1="92" x2="146" y2="92" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="146.0,92.0 152.4,94.9 152.4,89.1" fill="#4338ca"/>
+<text x="400" y="86" font-size="9" fill="#4338ca" text-anchor="middle" font-weight="bold">Drawn by IL-8</text>
+<circle cx="210" cy="140" r="17" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<line x1="195" y1="128" x2="180" y2="116" stroke="#b45309" stroke-width="1.4"/>
+<line x1="225" y1="128" x2="240" y2="116" stroke="#b45309" stroke-width="1.4"/>
+<line x1="196" y1="153" x2="182" y2="166" stroke="#b45309" stroke-width="1.4"/>
+<line x1="224" y1="153" x2="238" y2="166" stroke="#b45309" stroke-width="1.4"/>
+<text x="210" y="182" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Dendritic cell</text>
+<line x1="230" y1="140" x2="300" y2="140" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="300.0,140.0 293.6,137.1 293.6,142.9" fill="#b45309"/>
+<text x="265" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">MHC II</text>
+<circle cx="320" cy="140" r="15" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="320" y="168" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">T cell</text>
+<text x="320" y="180" font-size="8.5" fill="#1e293b" text-anchor="middle">Th1 (IL-12) or Th2 (IL-10)</text>
+<line x1="552" y1="156" x2="470" y2="176" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="470.0,176.0 476.9,177.3 475.5,171.7" fill="#b45309"/>
+<circle cx="450" cy="184" r="18" fill="#fcd34d" stroke="#b45309" stroke-width="1.2"/>
+<text x="450" y="216" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Macrophage</text>
+<text x="450" y="228" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1, TNF-alpha, NO</text>
+<path d="M180,236 q30,-14 60,0 q-30,14 -60,0 Z" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.4"/>
+<text x="210" y="262" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Fibroblast</text>
+<text x="210" y="274" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-6, IL-8, PGE2, MMP</text>
+<rect x="150" y="318" width="474" height="48" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="4"/>
+<text x="196" y="346" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Alveolar bone</text>
+<rect x="290" y="294" width="20" height="20" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.2" rx="3"/>
+<rect x="312" y="294" width="20" height="20" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.2" rx="3"/>
+<text x="311" y="284" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Osteoblasts: OPG falls</text>
+<line x1="336" y1="304" x2="424" y2="304" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="424.0,304.0 417.6,301.1 417.6,306.9" fill="#b91c1c"/>
+<text x="380" y="298" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">RANKL</text>
+<path d="M428,320 q6,-32 40,-32 q34,0 40,32 q-10,10 -14,0 q-10,12 -16,0 q-10,12 -18,0 q-8,10 -16,0 q-8,8 -16,0 Z" fill="#f0abfc" stroke="#86198f" stroke-width="1.4"/>
+<circle cx="452" cy="304" r="4" fill="#86198f" stroke="#86198f" stroke-width="1.2"/>
+<circle cx="468" cy="298" r="4" fill="#86198f" stroke="#86198f" stroke-width="1.2"/>
+<circle cx="484" cy="304" r="4" fill="#86198f" stroke="#86198f" stroke-width="1.2"/>
+<text x="560" y="306" font-size="9" fill="#86198f" text-anchor="middle" font-weight="bold">Osteoclast</text>
+<line x1="450" y1="234" x2="466" y2="282" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="466.0,282.0 466.7,275.0 461.3,276.8" fill="#b45309"/>
+<text x="320" y="388" font-size="9" fill="#64748b" text-anchor="middle">P. gingivalis can also silence the host: it lowers IL-8 and ICAM-1 and degrades TNF-alpha (CCP p302)</text>
+</svg>""",
+    "etio_ch15_bone_destruction_rankl": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">RANKL, RANK and OPG in Bone Loss (after CCP p307-p309)</text>
+<text x="210" y="52" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">LPS</text>
+<line x1="200" y1="58" x2="150" y2="78" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="150.0,78.0 157.0,78.3 154.9,73.0" fill="#b91c1c"/>
+<line x1="220" y1="58" x2="292" y2="78" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="292.0,78.0 286.6,73.5 285.1,79.0" fill="#b91c1c"/>
+<ellipse cx="130" cy="108" rx="58" ry="24" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="130" cy="108" r="11" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="130" y="146" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Osteoblast, stromal cell</text>
+<circle cx="310" cy="106" r="24" fill="#fef08a" stroke="#a16207" stroke-width="1.2"/>
+<circle cx="310" cy="106" r="11" fill="#eab308" stroke="#a16207" stroke-width="1.2"/>
+<text x="340" y="110" font-size="9.5" fill="#1e293b" text-anchor="start" font-weight="bold">T cell</text>
+<circle cx="222" cy="216" r="26" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="222" cy="218" r="10" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<text x="222" y="258" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Osteoclast precursor</text>
+<line x1="150" y1="154" x2="196" y2="194" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="196.0,194.0 193.0,187.7 189.3,192.0" fill="#0369a1"/>
+<text x="150" y="180" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">M-CSF</text>
+<line x1="296" y1="132" x2="244" y2="194" stroke="#a16207" stroke-width="1.6"/>
+<polygon points="244.0,194.0 250.3,190.9 245.9,187.3" fill="#a16207"/>
+<text x="340" y="182" font-size="9" fill="#a16207" text-anchor="middle" font-weight="bold">RANKL, TNF-alpha</text>
+<line x1="186" y1="116" x2="214" y2="172" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="4 3"/>
+<text x="214" y="130" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">RANKL</text>
+<path d="M214,186 l8,-9 l8,9 M222,186 l0,5" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<text x="222" y="205" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">RANK</text>
+<circle cx="50" cy="216" r="19" fill="#fed7aa" stroke="#b45309" stroke-width="1.2"/>
+<text x="50" y="250" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Monocyte</text>
+<line x1="72" y1="216" x2="192" y2="216" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="192.0,216.0 185.6,213.1 185.6,218.9" fill="#b45309"/>
+<text x="130" y="210" font-size="9" fill="#1e293b" text-anchor="middle">TNF-alpha, IL-1</text>
+<line x1="252" y1="216" x2="372" y2="216" stroke="#86198f" stroke-width="2"/>
+<polygon points="372.0,216.0 365.6,213.1 365.6,218.9" fill="#86198f"/>
+<text x="312" y="208" font-size="8.5" fill="#1e293b" text-anchor="middle">Differentiation, activation</text>
+<path d="M382,236 q8,-58 66,-58 q58,0 66,58 q-14,18 -22,0 q-14,20 -26,0 q-14,20 -30,0 q-12,18 -26,0 q-12,14 -28,0 Z" fill="#f0abfc" stroke="#86198f" stroke-width="1.4"/>
+<circle cx="424" cy="206" r="6" fill="#86198f" stroke="#86198f" stroke-width="1.2"/>
+<circle cx="448" cy="198" r="6" fill="#86198f" stroke="#86198f" stroke-width="1.2"/>
+<circle cx="472" cy="206" r="6" fill="#86198f" stroke="#86198f" stroke-width="1.2"/>
+<text x="448" y="170" font-size="10" fill="#86198f" text-anchor="middle" font-weight="bold">Active osteoclast</text>
+<rect x="366" y="252" width="166" height="24" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="4"/>
+<text x="449" y="268" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Bone resorption</text>
+<rect x="392" y="50" width="232" height="88" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="508.0" y="75.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Osteoprotegerin (OPG)</text>
+<text x="508.0" y="87.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Soluble decoy receptor</text>
+<text x="508.0" y="98.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Holds RANKL, so RANK stays empty</text>
+<text x="508.0" y="110.0" font-size="8.5" fill="#1e293b" text-anchor="middle">LPS lowers it in osteoblasts</text>
+<text x="508.0" y="121.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Estrogen and anti-RANKL also slow loss</text>
+<line x1="390" y1="124" x2="284" y2="160" stroke="#15803d" stroke-width="1.8" stroke-dasharray="4 3"/>
+<line x1="280" y1="152" x2="286" y2="168" stroke="#15803d" stroke-width="3"/>
+<text x="352" y="156" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">OPG blocks</text>
+<rect x="16" y="290" width="296" height="74" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="164.0" y="313.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Stimulators</text>
+<text x="164.0" y="325.8" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1, IL-6, TNF, PGE2, M-CSF</text>
+<text x="164.0" y="337.2" font-size="8.5" fill="#1e293b" text-anchor="middle">PTH, PTH-related protein</text>
+<text x="164.0" y="348.8" font-size="8.5" fill="#1e293b" text-anchor="middle">RANK, RANKL, vitamin D3 (active)</text>
+<rect x="326" y="290" width="298" height="74" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="313.8" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Inhibitors</text>
+<text x="475.0" y="325.8" font-size="8.5" fill="#1e293b" text-anchor="middle">OPG, interferon-gamma</text>
+<text x="475.0" y="337.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Estrogens, androgens</text>
+<text x="475.0" y="348.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Calcitonin, cyclosporin</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Bisphosphonates promote osteoclast apoptosis; modified tetracyclines spare the matrix (CCP p309)</text>
 </svg>"""
 }
 
@@ -19345,6 +19559,208 @@ FLASHCARDS = {
         {
             "q": "Which procedures suffer most from smoking?",
             "a": "Mucogingival root coverage and regenerative surgery [CCP p294]."
+        }
+    ],
+    "etio_ch15_tlr_innate_signaling": [
+        {
+            "q": "How fast does innate immunity act?",
+            "a": "Within minutes of invasion [CCP p299]."
+        },
+        {
+            "q": "How long does acquired immunity need?",
+            "a": "At least 7 to 10 days [CCP p299]."
+        },
+        {
+            "q": "What are PAMPs?",
+            "a": "Pathogen-associated molecular patterns, conserved structures shared among pathogens but not expressed by the host [CCP p300]."
+        },
+        {
+            "q": "Why do PAMPs rarely mutate?",
+            "a": "They have essential roles for the pathogen [CCP p300]."
+        },
+        {
+            "q": "Where was toll first described?",
+            "a": "In Drosophila, for dorsoventral development of the embryo [CCP p300]."
+        },
+        {
+            "q": "How many human TLRs are known?",
+            "a": "Ten to date [CCP p300]."
+        },
+        {
+            "q": "What does TLR-4 recognize?",
+            "a": "LPS and heat-shock proteins [CCP p300]."
+        },
+        {
+            "q": "What does TLR-5 recognize?",
+            "a": "Flagellin [CCP p300]."
+        },
+        {
+            "q": "What does TLR-9 recognize?",
+            "a": "CpG motifs of bacterial DNA [CCP p300]."
+        },
+        {
+            "q": "Which TLR does P. gingivalis LPS prefer?",
+            "a": "TLR-2 [CCP p300]."
+        },
+        {
+            "q": "What is the TIR domain?",
+            "a": "The intracellular domain shared by toll-like receptors and the IL-1 receptor [CCP p300]."
+        },
+        {
+            "q": "Name the first adapter of the main pathway.",
+            "a": "MyD88 [CCP p300-p302]."
+        },
+        {
+            "q": "Which transcription factors are activated?",
+            "a": "NF-kappa B and AP-1 [CCP p300]."
+        },
+        {
+            "q": "What holds NF-kappa B back in the cytoplasm?",
+            "a": "I-kappa B, until it is phosphorylated by the IKK complex [CCP p301]."
+        },
+        {
+            "q": "What does p38 do besides activating AP-1?",
+            "a": "It stabilizes cytokine mRNA through RNA-binding proteins [CCP p301]."
+        },
+        {
+            "q": "What does the MyD88-independent pathway produce?",
+            "a": "Interferon-beta, with delayed NF-kappa B activation [CCP p302]."
+        },
+        {
+            "q": "Which periodontal fibroblast has more TLR-2?",
+            "a": "The periodontal ligament fibroblast [CCP p301]."
+        }
+    ],
+    "etio_ch15_pamp_effects_on_cells": [
+        {
+            "q": "Which cell is first stimulated by PAMPs?",
+            "a": "The epithelial cell [CCP p302]."
+        },
+        {
+            "q": "What does epithelial IL-8 do?",
+            "a": "It attracts and activates neutrophils [CCP p302]."
+        },
+        {
+            "q": "What is the ligand of LFA-1?",
+            "a": "ICAM-1 [CCP p302]."
+        },
+        {
+            "q": "How does P. gingivalis LPS affect ICAM-1 and IL-8?",
+            "a": "It downregulates both [CCP p302]."
+        },
+        {
+            "q": "What do P. gingivalis proteinases do to TNF-alpha?",
+            "a": "They degrade it [CCP p302]."
+        },
+        {
+            "q": "What is the role of dendritic cells?",
+            "a": "They are sentinels that present antigen with MHC class II and activate T cells [CCP p302]."
+        },
+        {
+            "q": "Name the co-stimulatory molecules of dendritic cells.",
+            "a": "CD40, CD54, CD80 and CD86 [CCP p302]."
+        },
+        {
+            "q": "What is the most abundant cell of the periodontium?",
+            "a": "The fibroblast [CCP p303]."
+        },
+        {
+            "q": "Which fibroblast has alkaline phosphatase activity?",
+            "a": "The periodontal ligament fibroblast [CCP p303]."
+        },
+        {
+            "q": "How do cementoblasts respond to LPS?",
+            "a": "They lower RANKL and raise osteoprotegerin and osteopontin [CCP p304]."
+        },
+        {
+            "q": "How do osteoblasts respond to LPS?",
+            "a": "They release resorptive mediators and reduce osteoprotegerin [CCP p304]."
+        },
+        {
+            "q": "Which adhesion molecules rise on endothelium?",
+            "a": "E-selectin, ICAM-1 and VCAM-1 [CCP p304]."
+        },
+        {
+            "q": "Can monocytes become osteoclasts without osteoblasts?",
+            "a": "Yes, LPS can induce it [CCP p305]."
+        },
+        {
+            "q": "Which TLR do B cells lack?",
+            "a": "TLR-4; they express TLR-9 [CCP p305]."
+        },
+        {
+            "q": "Which cytokine drives a Th1 response?",
+            "a": "IL-12, through IFN-gamma [CCP p305]."
+        },
+        {
+            "q": "Which PAMP inhibits CD4+ apoptosis?",
+            "a": "CpG DNA [CCP p305]."
+        }
+    ],
+    "etio_ch15_bone_destruction_rankl": [
+        {
+            "q": "What is RANKL?",
+            "a": "Receptor activator of NF-kappa B ligand, a TNF family member essential for osteoclast formation [CCP p308]."
+        },
+        {
+            "q": "Where is RANK found?",
+            "a": "On osteoclasts and their precursors [CCP p308]."
+        },
+        {
+            "q": "What is osteoprotegerin?",
+            "a": "A soluble decoy receptor that stops RANKL from binding RANK [CCP p308-p309]."
+        },
+        {
+            "q": "Which other factor is required for osteoclast formation?",
+            "a": "M-CSF [CCP p308]."
+        },
+        {
+            "q": "Which osteoblastic products does LPS raise?",
+            "a": "RANKL, IL-1, PGE2 and TNF-alpha [CCP p305]."
+        },
+        {
+            "q": "How long is the bone-remodeling cycle?",
+            "a": "About 3 months [CCP p306]."
+        },
+        {
+            "q": "Name four stimulators of bone resorption.",
+            "a": "IL-1, TNF, PGE2 and parathyroid hormone [CCP p307]."
+        },
+        {
+            "q": "Name four inhibitors of bone resorption.",
+            "a": "Osteoprotegerin, interferon-gamma, estrogens and calcitonin [CCP p307]."
+        },
+        {
+            "q": "What is the synergy of IL-1 and TNF?",
+            "a": "IL-1 activity doubles and TNF activity rises 100-fold [CCP p307]."
+        },
+        {
+            "q": "Which TNF receptor promotes inflammation?",
+            "a": "TNF-R1, p55 [CCP p307]."
+        },
+        {
+            "q": "How high is CRP in patients with both periodontal and cardiovascular disease?",
+            "a": "Threefold above those with neither [CCP p307]."
+        },
+        {
+            "q": "Give three features common to periodontitis and rheumatoid arthritis.",
+            "a": "High cytokines, high MMPs with low TIMPs, and active osteoclasts [CCP p306]."
+        },
+        {
+            "q": "What are gingipains?",
+            "a": "Arg- and Lys-specific cysteine proteinases of P. gingivalis [CCP p307]."
+        },
+        {
+            "q": "Which collagen cross-link is prominent in bone and dentin?",
+            "a": "Lysylpyridinoline [CCP p308]."
+        },
+        {
+            "q": "How do bisphosphonates act?",
+            "a": "They promote osteoclast apoptosis [CCP p309]."
+        },
+        {
+            "q": "How do anti-integrins act?",
+            "a": "They block initial osteoclast adhesion to the matrix [CCP p309]."
         }
     ]
 }
