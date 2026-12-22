@@ -7990,6 +7990,442 @@ _SCHEMATICS = {
 <text x="320.0" y="329" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Clinical use</text>
 <text x="320.0" y="341" font-size="8.5" fill="#1e293b" text-anchor="middle">Find risk, counsel, target prevention, and always control tobacco use first</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Reared-apart identical twins were as alike as reared-together twins</text>
+</svg>""",
+    "etio_ch12_innate_host_defense": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Lines of Defense in the Gingival Crevice (after CCP p249-p252; ECP p121-p122)</text>
+<path d="M30,50 L120,50 L122,140 L110,340 L30,340 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="72" y="110" font-size="10" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
+<path d="M190,130 Q166,122 158,150 L128,320 L128,340 L392,340 L392,130 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
+<path d="M190,130 Q166,122 158,150 L128,320 L142,322 L172,156 Q178,142 194,144 L392,144 L392,130 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/>
+<path d="M128,120 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M134,150 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M128,178 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M130,206 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<line x1="134" y1="300" x2="146" y2="130" stroke="#0369a1" stroke-width="2"/>
+<polygon points="146.0,130.0 142.7,136.2 148.4,136.6" fill="#0369a1"/>
+<circle cx="136" cy="232" r="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="130.42" cy="230.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="136.0" cy="233.62" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="141.58" cy="230.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="130" cy="258" r="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="124.42" cy="256.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="130.0" cy="259.62" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="135.58" cy="256.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="182" cy="240" r="11" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="175.18" cy="238.68" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="182.0" cy="241.98" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="188.82" cy="238.68" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="232" cy="220" r="18" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="232.0" cy="217.84" r="9.0" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="286" cy="214" r="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="286.0" cy="212.56" r="6.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="312" cy="232" r="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="312.0" cy="230.56" r="6.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="276" cy="270" r="13" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="276.0" cy="268.44" r="6.5" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="306" cy="276" r="13" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="306.0" cy="274.44" r="6.5" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<path d="M250,296 L250,284 L243,275 M250,284 L257,275" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<path d="M334,280 L334,268 L327,259 M334,268 L341,259" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<rect x="352" y="150" width="26" height="184" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2" rx="10"/>
+<text x="365" y="244" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Vessel</text>
+<text x="226" y="252" font-size="8.5" fill="#1e293b" text-anchor="middle">Macrophage</text>
+<text x="300" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">Lymphocytes</text>
+<text x="292" y="304" font-size="8.5" fill="#1e293b" text-anchor="middle">Plasma cells, antibody</text>
+<text x="192" y="264" font-size="8.5" fill="#1e293b" text-anchor="middle">Neutrophil</text>
+<line x1="240" y1="86" x2="150" y2="112" stroke="#b91c1c" stroke-width="1.1"/>
+<polygon points="150.0,112.0 156.9,113.0 155.3,107.5" fill="#b91c1c"/>
+<text x="244" y="84" font-size="9" fill="#1e293b" text-anchor="start">Plaque bacteria</text>
+<line x1="240" y1="106" x2="150" y2="196" stroke="#0369a1" stroke-width="1.1"/>
+<polygon points="150.0,196.0 156.5,193.5 152.5,189.5" fill="#0369a1"/>
+<text x="244" y="108" font-size="9" fill="#1e293b" text-anchor="start">Crevicular fluid flows out</text>
+<rect x="410" y="48" width="216" height="132" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="63" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">First line: innate</text>
+<text x="518.0" y="75" font-size="8.5" fill="#1e293b" text-anchor="middle">Saliva: peroxidase, lactoferrin,</text>
+<text x="518.0" y="86.5" font-size="8.5" fill="#1e293b" text-anchor="middle">lysozyme</text>
+<text x="518.0" y="98.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Epithelial barrier</text>
+<text x="518.0" y="109.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Crevicular fluid, complement</text>
+<text x="518.0" y="121.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Neutrophils, macrophages</text>
+<text x="518.0" y="132.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Quick, no memory</text>
+<rect x="410" y="192" width="216" height="80" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="207" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Second line: acquired</text>
+<text x="518.0" y="219" font-size="8.5" fill="#1e293b" text-anchor="middle">T cells, B cells</text>
+<text x="518.0" y="230.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Immunoglobulins</text>
+<text x="518.0" y="242.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Slower, with memory</text>
+<rect x="410" y="284" width="216" height="56" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="299" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Stages of inflammation</text>
+<text x="518.0" y="311" font-size="8" fill="#1e293b" text-anchor="middle">Immediate: mast cells. Acute: neutrophils.</text>
+<text x="518.0" y="322.5" font-size="8" fill="#1e293b" text-anchor="middle">Chronic: lymphocytes, macrophages</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">The balance between protection and damage gives gingivitis or periodontitis</text>
+</svg>""",
+    "etio_ch12_inflammatory_cells": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Family Tree of Immune Cells (after CCP p250-p254)</text>
+<rect x="250" y="42" width="140" height="28" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="57" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Marrow stem cell</text>
+<line x1="290" y1="71" x2="180" y2="92" stroke="#475569" stroke-width="1.6"/>
+<polygon points="180.0,92.0 186.8,93.6 185.7,88.0" fill="#475569"/>
+<line x1="350" y1="71" x2="480" y2="92" stroke="#475569" stroke-width="1.6"/>
+<polygon points="480.0,92.0 474.1,88.2 473.2,93.8" fill="#475569"/>
+<rect x="110" y="94" width="140" height="28" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="180.0" y="109" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Myeloid arm</text>
+<rect x="410" y="94" width="140" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="109" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Lymphoid arm</text>
+<line x1="180" y1="123" x2="50" y2="150" stroke="#334155" stroke-width="1.4"/>
+<line x1="180" y1="123" x2="122" y2="150" stroke="#334155" stroke-width="1.4"/>
+<line x1="180" y1="123" x2="194" y2="150" stroke="#334155" stroke-width="1.4"/>
+<line x1="180" y1="123" x2="266" y2="150" stroke="#334155" stroke-width="1.4"/>
+<line x1="180" y1="123" x2="330" y2="150" stroke="#334155" stroke-width="1.4"/>
+<line x1="480" y1="123" x2="420" y2="150" stroke="#334155" stroke-width="1.4"/>
+<line x1="480" y1="123" x2="490" y2="150" stroke="#334155" stroke-width="1.4"/>
+<line x1="480" y1="123" x2="570" y2="150" stroke="#334155" stroke-width="1.4"/>
+<circle cx="50" cy="172" r="15" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="40.7" cy="170.2" r="4.8" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="50.0" cy="174.7" r="4.8" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="59.3" cy="170.2" r="4.8" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<text x="50" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Neutrophil</text>
+<text x="50" y="215" font-size="8.5" fill="#1e293b" text-anchor="middle">4000-8000</text>
+<circle cx="122" cy="172" r="15" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="122.0" cy="170.2" r="7.5" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+<text x="122" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Monocyte</text>
+<text x="122" y="215" font-size="8.5" fill="#1e293b" text-anchor="middle">200-800</text>
+<circle cx="194" cy="172" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="189.35" cy="170.2" r="4.8" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="198.65" cy="174.7" r="4.8" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="194" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Eosinophil</text>
+<text x="194" y="215" font-size="8.5" fill="#1e293b" text-anchor="middle">50-300</text>
+<circle cx="266" cy="172" r="15" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.2"/>
+<circle cx="261.35" cy="170.2" r="4.8" fill="#7c3aed" stroke="#6d28d9" stroke-width="1.2"/>
+<circle cx="270.65" cy="174.7" r="4.8" fill="#7c3aed" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="266" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Basophil</text>
+<text x="266" y="215" font-size="8.5" fill="#1e293b" text-anchor="middle">0-100</text>
+<circle cx="330" cy="172" r="15" fill="#fae8ff" stroke="#a21caf" stroke-width="1.2"/>
+<circle cx="330.0" cy="170.2" r="7.5" fill="#c026d3" stroke="#a21caf" stroke-width="1.2"/>
+<text x="332" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Mast precursor</text>
+<circle cx="420" cy="172" r="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="420.0" cy="170.2" r="7.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="420" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">NK cell</text>
+<text x="420" y="215" font-size="8.5" fill="#1e293b" text-anchor="middle">KIR, KAR</text>
+<circle cx="490" cy="172" r="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="490.0" cy="170.2" r="7.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="490" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">B cell</text>
+<text x="490" y="215" font-size="8.5" fill="#1e293b" text-anchor="middle">200-800</text>
+<circle cx="570" cy="172" r="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="570.0" cy="170.2" r="7.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="570" y="202" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Pre-T, thymus</text>
+<line x1="122" y1="220" x2="122" y2="246" stroke="#475569" stroke-width="1.6"/>
+<polygon points="122.0,246.0 124.9,239.6 119.1,239.6" fill="#475569"/>
+<circle cx="122" cy="270" r="22" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="122.0" cy="267.36" r="11.0" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+<text x="122" y="306" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Macrophage</text>
+<text x="122" y="319" font-size="8.5" fill="#1e293b" text-anchor="middle">over 20 micrometers</text>
+<line x1="332" y1="208" x2="332" y2="246" stroke="#475569" stroke-width="1.6"/>
+<polygon points="332.0,246.0 334.9,239.6 329.1,239.6" fill="#475569"/>
+<circle cx="332" cy="270" r="19" fill="#fae8ff" stroke="#a21caf" stroke-width="1.2"/>
+<circle cx="332.0" cy="267.72" r="9.5" fill="#c026d3" stroke="#a21caf" stroke-width="1.2"/>
+<text x="332" y="306" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Mast cell</text>
+<text x="332" y="319" font-size="8.5" fill="#1e293b" text-anchor="middle">Histamine, heparin</text>
+<line x1="206" y1="123" x2="226" y2="250" stroke="#475569" stroke-width="1.6"/>
+<polygon points="226.0,250.0 227.8,243.2 222.2,244.1" fill="#475569"/>
+<path d="M226,270 l-16,-16 M226,270 l16,-16 M226,270 l-18,12 M226,270 l18,12" fill="none" stroke="#15803d" stroke-width="4"/>
+<circle cx="226" cy="270" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<text x="226" y="306" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Dendritic cell</text>
+<text x="226" y="319" font-size="8.5" fill="#1e293b" text-anchor="middle">Langerhans cell</text>
+<line x1="490" y1="220" x2="490" y2="246" stroke="#475569" stroke-width="1.6"/>
+<polygon points="490.0,246.0 492.9,239.6 487.1,239.6" fill="#475569"/>
+<circle cx="490" cy="268" r="17" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="490.0" cy="265.96" r="8.5" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<text x="490" y="306" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Plasma or memory</text>
+<line x1="560" y1="208" x2="550" y2="246" stroke="#475569" stroke-width="1.6"/>
+<polygon points="550.0,246.0 554.4,240.5 548.9,239.1" fill="#475569"/>
+<line x1="580" y1="208" x2="596" y2="246" stroke="#475569" stroke-width="1.6"/>
+<polygon points="596.0,246.0 596.2,239.0 590.9,241.2" fill="#475569"/>
+<circle cx="550" cy="266" r="13" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="550.0" cy="264.44" r="6.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="598" cy="266" r="13" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="598.0" cy="264.44" r="6.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="550" y="306" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">CD4</text>
+<text x="598" y="306" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">CD8</text>
+<text x="550" y="319" font-size="8.5" fill="#1e293b" text-anchor="middle">MHC II</text>
+<text x="598" y="319" font-size="8.5" fill="#1e293b" text-anchor="middle">MHC I</text>
+<rect x="20" y="336" width="600" height="42" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="351" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Marrow time</text>
+<text x="320.0" y="363" font-size="8.5" fill="#1e293b" text-anchor="middle">Neutrophil 14 days, almost mature. Monocyte 2 days, matures in the tissue</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Numbers are normal blood levels as printed in Table 12-1</text>
+</svg>""",
+    "etio_ch12_complement_system": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Complement Cascade (after CCP p254-p256; ECP p123)</text>
+<rect x="20" y="42" width="220" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="130.0" y="57" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Classical pathway</text>
+<text x="130.0" y="69" font-size="8.5" fill="#1e293b" text-anchor="middle">Antigen-antibody: C1, C4, C2</text>
+<rect x="400" y="42" width="220" height="46" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="57" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Alternative pathway</text>
+<text x="510.0" y="69" font-size="8.5" fill="#1e293b" text-anchor="middle">C3 hydrolysis, endotoxin; factors B, D</text>
+<line x1="130" y1="90" x2="130" y2="110" stroke="#475569" stroke-width="1.6"/>
+<polygon points="130.0,110.0 132.9,103.6 127.1,103.6" fill="#475569"/>
+<line x1="510" y1="90" x2="510" y2="110" stroke="#475569" stroke-width="1.6"/>
+<polygon points="510.0,110.0 512.9,103.6 507.1,103.6" fill="#475569"/>
+<rect x="40" y="112" width="180" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="130.0" y="127" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">C3 convertase C4bC2b</text>
+<rect x="420" y="112" width="180" height="28" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="127" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">C3 convertase C3bBb</text>
+<line x1="222" y1="130" x2="262" y2="150" stroke="#475569" stroke-width="1.6"/>
+<polygon points="262.0,150.0 257.6,144.6 255.0,149.7" fill="#475569"/>
+<line x1="418" y1="130" x2="378" y2="150" stroke="#475569" stroke-width="1.6"/>
+<polygon points="378.0,150.0 385.0,149.7 382.4,144.6" fill="#475569"/>
+<rect x="264" y="146" width="112" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="161" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">C3 is split</text>
+<line x1="262" y1="166" x2="212" y2="182" stroke="#475569" stroke-width="1.6"/>
+<polygon points="212.0,182.0 219.0,182.8 217.2,177.3" fill="#475569"/>
+<line x1="320" y1="182" x2="320" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,206.0 322.9,199.6 317.1,199.6" fill="#475569"/>
+<rect x="70" y="176" width="140" height="42" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="140.0" y="191" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">C3a</text>
+<text x="140.0" y="203" font-size="8.5" fill="#1e293b" text-anchor="middle">Anaphylatoxin</text>
+<rect x="250" y="208" width="140" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="223" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">C3b</text>
+<line x1="248" y1="226" x2="212" y2="250" stroke="#475569" stroke-width="1.6"/>
+<polygon points="212.0,250.0 218.9,248.8 215.7,244.1" fill="#475569"/>
+<line x1="320" y1="244" x2="320" y2="266" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,266.0 322.9,259.6 317.1,259.6" fill="#475569"/>
+<rect x="40" y="236" width="170" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="125.0" y="251" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Opsonization</text>
+<text x="125.0" y="263" font-size="8.5" fill="#1e293b" text-anchor="middle">iC3b (CCP), C3b (ECP)</text>
+<line x1="392" y1="222" x2="440" y2="200" stroke="#475569" stroke-width="1.6"/>
+<polygon points="440.0,200.0 433.0,200.1 435.4,205.3" fill="#475569"/>
+<rect x="442" y="176" width="178" height="46" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="191" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Amplification</text>
+<text x="531.0" y="203" font-size="8.5" fill="#1e293b" text-anchor="middle">More C3b, more convertase</text>
+<rect x="236" y="268" width="168" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="283" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">C5 convertase</text>
+<text x="320.0" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">Very slow enzyme</text>
+<line x1="406" y1="288" x2="440" y2="276" stroke="#475569" stroke-width="1.6"/>
+<polygon points="440.0,276.0 433.0,275.4 434.9,280.8" fill="#475569"/>
+<line x1="320" y1="310" x2="320" y2="328" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,328.0 322.9,321.6 317.1,321.6" fill="#475569"/>
+<rect x="442" y="250" width="178" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="265" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">C5a</text>
+<text x="531.0" y="277" font-size="8.5" fill="#1e293b" text-anchor="middle">Main chemotaxin, anaphylatoxin</text>
+<rect x="170" y="330" width="300" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="345" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Membrane attack complex</text>
+<text x="320.0" y="357" font-size="8.5" fill="#1e293b" text-anchor="middle">C5b, C6, C7, C8, C9: pore and lysis</text>
+<text x="20" y="308" font-size="9" fill="#15803d" text-anchor="start">Factor H + factor I: C3b to iC3b</text>
+<text x="20" y="322" font-size="9" fill="#15803d" text-anchor="start">MCP, DAF: protect host cells</text>
+<text x="486" y="330" font-size="9" fill="#b91c1c" text-anchor="start">C1-INA lack:</text>
+<text x="486" y="344" font-size="9" fill="#b91c1c" text-anchor="start">angioedema</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Classical order: C1, C4, C2, C3, C5 to C9. Alternative: C3, C5 to C9</text>
+</svg>""",
+    "etio_ch12_leukocyte_functions": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Neutrophil: From Vessel to Kill (after CCP p256-p259; ECP p124-p126)</text>
+<rect x="16" y="60" width="608" height="64" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.2" rx="0"/>
+<rect x="18" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="94" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="170" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="246" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="322" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="398" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="474" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="550" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
+<rect x="16" y="144" width="608" height="5" fill="#a78bfa" stroke="#6d28d9" stroke-width="1.2" rx="0"/>
+<text x="320" y="54" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Vessel lumen</text>
+<circle cx="60" cy="108" r="13" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="51.94" cy="106.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="60.0" cy="110.34" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="68.06" cy="106.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="150" cy="109" r="13" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="141.94" cy="107.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="150.0" cy="111.34" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="158.06" cy="107.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="250" cy="110" r="13" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="241.94" cy="108.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="250.0" cy="112.34" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="258.06" cy="108.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="320" cy="131" r="12" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="312.56" cy="129.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="320.0" cy="133.16" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="327.44" cy="129.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="392" cy="172" r="13" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="383.94" cy="170.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="392.0" cy="174.34" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="400.06" cy="170.44" r="4.16" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<text x="60" y="76" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">1. Rolling</text>
+<text x="60" y="88" font-size="8.5" fill="#1e293b" text-anchor="middle">L-selectin</text>
+<text x="150" y="76" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">2. More rolling</text>
+<text x="150" y="88" font-size="8.5" fill="#1e293b" text-anchor="middle">P-, E-selectin</text>
+<text x="250" y="76" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">3. Arrest</text>
+<text x="250" y="88" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-8; LFA-1, ICAM-2</text>
+<text x="352" y="76" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">4. Zipper</text>
+<text x="352" y="88" font-size="8.5" fill="#1e293b" text-anchor="middle">CD31</text>
+<text x="414" y="168" font-size="9" fill="#4c1d95" text-anchor="start" font-weight="bold">5. Basement membrane</text>
+<text x="414" y="181" font-size="9" fill="#1e293b" text-anchor="start">uPAR, collagenase</text>
+<line x1="376" y1="186" x2="300" y2="214" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="300.0,214.0 307.0,214.5 305.0,209.1" fill="#4338ca"/>
+<path d="M262,206 q26,-10 32,12 q-2,20 -26,18 q-24,4 -34,14 q2,-24 28,-44 Z" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.4"/>
+<circle cx="272" cy="222" r="6" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="282" cy="216" r="5" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<text x="170" y="196" font-size="9" fill="#4338ca" text-anchor="start" font-weight="bold">6. Chemotaxis</text>
+<text x="170" y="209" font-size="9" fill="#1e293b" text-anchor="start">C5a, IL-8, LTB4,</text>
+<text x="170" y="221" font-size="9" fill="#1e293b" text-anchor="start">formyl peptides</text>
+<line x1="232" y1="244" x2="150" y2="264" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="150.0,264.0 156.9,265.3 155.5,259.7" fill="#4338ca"/>
+<circle cx="110" cy="276" r="34" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="104" cy="278" r="17" fill="#ffffff" stroke="#4338ca" stroke-width="1.2"/>
+<path d="M98,281 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="130" cy="262" r="3.5" fill="#b45309" stroke="#92400e" stroke-width="1.2"/>
+<circle cx="134" cy="274" r="3.5" fill="#b45309" stroke="#92400e" stroke-width="1.2"/>
+<circle cx="130" cy="288" r="3.5" fill="#b45309" stroke="#92400e" stroke-width="1.2"/>
+<path d="M76,252 L76,240 L69,231 M76,240 L83,231" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<text x="110" y="326" font-size="9" fill="#4338ca" text-anchor="middle" font-weight="bold">7. Phagocytosis</text>
+<text x="110" y="339" font-size="8.5" fill="#1e293b" text-anchor="middle">Opsonins IgG, C3b</text>
+<line x1="148" y1="280" x2="208" y2="290" stroke="#475569" stroke-width="1.6"/>
+<polygon points="208.0,290.0 202.2,286.1 201.2,291.8" fill="#475569"/>
+<rect x="212" y="252" width="200" height="96" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="312.0" y="267" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Oxidative killing</text>
+<text x="312.0" y="279" font-size="8" fill="#1e293b" text-anchor="middle">Oxygen to superoxide (NADPH oxidase)</text>
+<text x="312.0" y="290.5" font-size="8" fill="#1e293b" text-anchor="middle">Hydrogen peroxide, hydroxyl radical</text>
+<text x="312.0" y="302.0" font-size="8" fill="#1e293b" text-anchor="middle">Hypochlorous acid (myeloperoxidase)</text>
+<text x="312.0" y="313.5" font-size="8" fill="#1e293b" text-anchor="middle">Needs -160 mV or above</text>
+<rect x="424" y="252" width="200" height="96" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="524.0" y="267" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Nonoxidative killing</text>
+<text x="524.0" y="279" font-size="8" fill="#1e293b" text-anchor="middle">Azurophil: defensins, elastase,</text>
+<text x="524.0" y="290.5" font-size="8" fill="#1e293b" text-anchor="middle">cathepsin G</text>
+<text x="524.0" y="302.0" font-size="8" fill="#1e293b" text-anchor="middle">Specific: lysozyme, lactoferrin</text>
+<text x="524.0" y="313.5" font-size="8" fill="#1e293b" text-anchor="middle">Key in the anaerobic pocket</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Leukotoxin of A. actinomycetemcomitans kills neutrophils</text>
+</svg>""",
+    "etio_ch12_specific_immunity": """<svg viewBox="0 0 640 414" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="414" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">T-Cell Help, Antibody Classes and Antibody Structure (after CCP p260-p266; ECP p131)</text>
+<circle cx="70" cy="110" r="48" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="56" y="108" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Antigen-</text>
+<text x="56" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">presenting</text>
+<text x="56" y="132" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">cell</text>
+<circle cx="232" cy="110" r="48" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="248" y="114" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">CD4 T cell</text>
+<rect x="108" y="84" width="34" height="8" fill="#b45309" stroke="#92400e" stroke-width="1.2" rx="0"/>
+<circle cx="146" cy="88" r="5" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<rect x="152" y="84" width="36" height="8" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<text x="148" y="74" font-size="8.5" fill="#1e293b" text-anchor="middle">MHC II, antigen, receptor</text>
+<rect x="112" y="122" width="32" height="8" fill="#15803d" stroke="#14532d" stroke-width="1.2" rx="0"/>
+<rect x="150" y="122" width="34" height="8" fill="#0f766e" stroke="#134e4a" stroke-width="1.2" rx="0"/>
+<text x="148" y="146" font-size="8.5" fill="#15803d" text-anchor="middle" font-weight="bold">B7 with CD28</text>
+<text x="148" y="46" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Signal 1 and signal 2</text>
+<line x1="282" y1="110" x2="316" y2="110" stroke="#475569" stroke-width="1.6"/>
+<polygon points="316.0,110.0 309.6,107.1 309.6,112.9" fill="#475569"/>
+<rect x="320" y="92" width="60" height="34" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="350.0" y="107" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Th0</text>
+<line x1="382" y1="100" x2="416" y2="70" stroke="#475569" stroke-width="1.6"/>
+<polygon points="416.0,70.0 409.3,72.1 413.1,76.4" fill="#475569"/>
+<line x1="382" y1="110" x2="416" y2="122" stroke="#475569" stroke-width="1.6"/>
+<polygon points="416.0,122.0 410.9,117.2 409.0,122.6" fill="#475569"/>
+<line x1="382" y1="120" x2="416" y2="174" stroke="#475569" stroke-width="1.6"/>
+<polygon points="416.0,174.0 415.0,167.1 410.2,170.1" fill="#475569"/>
+<rect x="420" y="44" width="204" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="522.0" y="59" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Th1: high IL-12</text>
+<text x="522.0" y="71" font-size="8" fill="#1e293b" text-anchor="middle">Interferon-gamma, IL-2; intracellular</text>
+<rect x="420" y="98" width="204" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="522.0" y="113" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Th2: low IL-12</text>
+<text x="522.0" y="125" font-size="8" fill="#1e293b" text-anchor="middle">IL-4, IL-10; extracellular</text>
+<rect x="420" y="152" width="204" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="522.0" y="167" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Th3</text>
+<text x="522.0" y="179" font-size="8" fill="#1e293b" text-anchor="middle">TGF-beta; antiinflammatory</text>
+<circle cx="60" cy="234" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="60.0" cy="231.6" r="10.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="60" y="272" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">B cell (IgM)</text>
+<line x1="84" y1="234" x2="136" y2="234" stroke="#475569" stroke-width="1.6"/>
+<polygon points="136.0,234.0 129.6,231.1 129.6,236.9" fill="#475569"/>
+<text x="110" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">Gp39</text>
+<rect x="140" y="214" width="110" height="40" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="195.0" y="229" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Isotype switch</text>
+<text x="195.0" y="241" font-size="8" fill="#1e293b" text-anchor="middle">T-cell factors</text>
+<line x1="252" y1="226" x2="290" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="290.0,216.0 283.1,214.9 284.5,220.4" fill="#475569"/>
+<line x1="252" y1="240" x2="290" y2="262" stroke="#475569" stroke-width="1.6"/>
+<polygon points="290.0,262.0 285.9,256.3 283.0,261.3" fill="#475569"/>
+<rect x="294" y="196" width="104" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="346.0" y="211" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">IgG, IgE</text>
+<text x="346.0" y="223" font-size="8" fill="#1e293b" text-anchor="middle">Th1, Th2</text>
+<rect x="294" y="244" width="104" height="38" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="346.0" y="259" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">IgA</text>
+<text x="346.0" y="271" font-size="8" fill="#1e293b" text-anchor="middle">Th3; mucosa</text>
+<path d="M520,330 L520,278 L484,232 M532,330 L532,278 L568,232" fill="none" stroke="#1e3a8a" stroke-width="7"/>
+<path d="M500,278 L472,242 M552,278 L580,242" fill="none" stroke="#7dd3fc" stroke-width="6"/>
+<text x="546" y="322" font-size="9" fill="#1e293b" text-anchor="start">Fc: complement</text>
+<text x="590" y="240" font-size="9" fill="#1e293b" text-anchor="start">Fab</text>
+<text x="436" y="240" font-size="9" fill="#1e293b" text-anchor="start">Fab</text>
+<text x="526" y="222" font-size="9.5" fill="#1e3a8a" text-anchor="middle" font-weight="bold">Antibody</text>
+<rect x="16" y="300" width="400" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="216.0" y="315" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Selection, expansion, contraction, memory</text>
+<text x="216.0" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">Primary response 8-14 days, mainly IgM</text>
+<text x="216.0" y="338.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Secondary response 1-3 days, higher titer</text>
+<text x="216.0" y="350.0" font-size="8.5" fill="#1e293b" text-anchor="middle">No co-stimulation: the T cell is unresponsive or dies</text>
+<text x="320" y="404" font-size="9" fill="#64748b" text-anchor="middle">CD8 T cells scan MHC class I, which is on all cells</text>
+</svg>""",
+    "etio_ch12_cytokines_hypersensitivity": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Humoral Response to Plaque and Hypersensitivity (after ECP p128-p131)</text>
+<path d="M20,60 L70,60 L72,130 L62,250 L20,250 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M110,110 Q94,104 90,126 L72,244 L72,250 L250,250 L250,110 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
+<path d="M78,100 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M80,130 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M76,158 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<line x1="96" y1="150" x2="120" y2="158" stroke="#b91c1c" stroke-width="1.4"/>
+<polygon points="120.0,158.0 114.8,153.3 113.0,158.7" fill="#b91c1c"/>
+<text x="112" y="142" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
+<path d="M134,166 l-12,-10 M134,166 l12,-10 M134,166 l-13,9 M134,166 l13,9" fill="none" stroke="#15803d" stroke-width="3.4"/>
+<circle cx="134" cy="166" r="8" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<text x="146" y="190" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2 Langerhans</text>
+<line x1="150" y1="164" x2="292" y2="120" stroke="#15803d" stroke-width="1.8"/>
+<polygon points="292.0,120.0 285.0,119.2 286.7,124.6" fill="#15803d"/>
+<text x="216" y="132" font-size="8.5" fill="#15803d" text-anchor="middle" font-weight="bold">3 Lymphatics</text>
+<path d="M300,80 Q340,54 380,80 Q396,120 380,160 Q340,184 300,160 Q288,120 300,80 Z" fill="#ecfccb" stroke="#65a30d" stroke-width="1.4"/>
+<text x="340" y="50" font-size="9" fill="#3f6212" text-anchor="middle" font-weight="bold">4 Lymph node</text>
+<circle cx="320" cy="104" r="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="320.0" cy="102.8" r="5.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="346" cy="100" r="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="346.0" cy="98.8" r="5.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="364" cy="126" r="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="364.0" cy="124.56" r="6.0" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="330" cy="138" r="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="330.0" cy="136.56" r="6.0" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<path d="M352,164 L352,152 L345,143 M352,152 L359,143" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<text x="340" y="196" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">5 Plasma cells: IgG</text>
+<path d="M300,206 Q240,232 196,226" fill="none" stroke="#b91c1c" stroke-width="7"/>
+<line x1="196" y1="226" x2="96" y2="214" stroke="#b91c1c" stroke-width="1.8"/>
+<polygon points="96.0,214.0 102.0,217.6 102.7,211.9" fill="#b91c1c"/>
+<path d="M248,226 L248,214 L241,205 M248,214 L255,205" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<path d="M170,224 L170,212 L163,203 M170,212 L177,203" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<path d="M84,204 L84,192 L77,183 M84,192 L91,183" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<text x="312" y="262" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">6 Back by blood and transudate</text>
+<text x="130" y="268" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">7 Killing, opsonization, detoxification</text>
+<rect x="410" y="46" width="214" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="61" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Type I: anaphylactic</text>
+<text x="517.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">IgE on mast cell; histamine</text>
+<rect x="410" y="100" width="214" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="115" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Type II: cytotoxic</text>
+<text x="517.0" y="127" font-size="8.5" fill="#1e293b" text-anchor="middle">IgG, IgM on cells; pemphigus</text>
+<rect x="410" y="154" width="214" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="169" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Type III: immune complex</text>
+<text x="517.0" y="181" font-size="8.5" fill="#1e293b" text-anchor="middle">Arthus; vessels, complement</text>
+<rect x="410" y="208" width="214" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="223" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Type IV: cell-mediated</text>
+<text x="517.0" y="235" font-size="8.5" fill="#1e293b" text-anchor="middle">T cells; delayed</text>
+<rect x="20" y="284" width="296" height="92" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="299" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Inflame and resorb</text>
+<text x="168.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1: osteoclasts, PGE2 (IL-1B most potent)</text>
+<text x="168.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-6: acute phase, B cells</text>
+<text x="168.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-8: calls neutrophils</text>
+<text x="168.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">TNF-alpha, PGE2: bone resorption</text>
+<rect x="328" y="284" width="296" height="92" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="476.0" y="299" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Calm and repair</text>
+<text x="476.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-10: suppresses cytokines</text>
+<text x="476.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">TGF-beta: collagen synthesis and repair</text>
+<text x="476.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Macrophage and lymphocyte factors</text>
+<text x="476.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">activate fibroblasts</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">IgG is the predominant antibody to plaque and in the sulcular fluid</text>
 </svg>"""
 }
 
@@ -17310,6 +17746,354 @@ FLASHCARDS = {
         {
             "q": "Which parent's measures correlated more with the child in Beaty's study?",
             "a": "The mother's [CCP p243]."
+        }
+    ],
+    "etio_ch12_innate_host_defense": [
+        {
+            "q": "Name the two components of the host response.",
+            "a": "Innate or nonspecific immunity and acquired or specific immunity [ECP p121]."
+        },
+        {
+            "q": "Which is the first line of defense?",
+            "a": "Innate immunity [ECP p121]."
+        },
+        {
+            "q": "What does acquired immunity have that innate lacks?",
+            "a": "Memory [ECP p122]."
+        },
+        {
+            "q": "Define inflammation.",
+            "a": "An observable tissue alteration with changes in vascular permeability and dilation, often with leukocyte infiltration [CCP p249]."
+        },
+        {
+            "q": "List the cardinal signs.",
+            "a": "Erythema, edema, heat, pain and loss of function [CCP p249]."
+        },
+        {
+            "q": "Name the stages of inflammation.",
+            "a": "Immediate, acute and chronic [CCP p249]."
+        },
+        {
+            "q": "Which cell dominates acute inflammation?",
+            "a": "The neutrophil [CCP p251]."
+        },
+        {
+            "q": "Which cells dominate chronic inflammation?",
+            "a": "Lymphocytes and macrophages [CCP p251]."
+        },
+        {
+            "q": "How does the salivary peroxidase system work?",
+            "a": "Peroxidase uses hydrogen peroxide to oxidize thiocyanate to hypothiocyanous acid, which kills bacteria [ECP p122]."
+        },
+        {
+            "q": "How does lactoferrin act?",
+            "a": "It binds iron and is bacteriostatic [ECP p122]."
+        },
+        {
+            "q": "How does lysozyme act?",
+            "a": "It degrades mucopeptides of gram-positive cell walls, causing lysis [ECP p122]."
+        },
+        {
+            "q": "Name three functions of gingival epithelium.",
+            "a": "Tight cell attachment, keratinization and a permeability barrier [ECP p122]."
+        },
+        {
+            "q": "Name two functions of crevicular fluid.",
+            "a": "Washing out nonadherent bacteria and carrying complement and antibody [ECP p122]."
+        },
+        {
+            "q": "What does histamine do?",
+            "a": "Causes vasodilation and raises vascular permeability [ECP p123]."
+        }
+    ],
+    "etio_ch12_inflammatory_cells": [
+        {
+            "q": "What share of blood leukocytes are neutrophils?",
+            "a": "About two thirds in CCP; 40% to 75% in ECP [CCP p253; ECP p129]."
+        },
+        {
+            "q": "How long does a neutrophil mature in the marrow?",
+            "a": "14 days [CCP p253]."
+        },
+        {
+            "q": "What is a macrophage?",
+            "a": "A monocyte that has left the blood and differentiated in tissue [CCP p253]."
+        },
+        {
+            "q": "What do mast cell granules contain?",
+            "a": "Histamine, heparin and chemotactic factors for eosinophils and neutrophils [CCP p253]."
+        },
+        {
+            "q": "What are Langerhans cells?",
+            "a": "Dendritic cells of squamous epithelium that carry antigen to lymph nodes [CCP p253]."
+        },
+        {
+            "q": "What does a histiocyte release that harms tissue?",
+            "a": "Matrix metalloproteinases [CCP p253]."
+        },
+        {
+            "q": "Which MHC class does CD4 recognize?",
+            "a": "Class II [CCP p253]."
+        },
+        {
+            "q": "Which cells carry MHC class I?",
+            "a": "All cells [CCP p253]."
+        },
+        {
+            "q": "What does a B cell become?",
+            "a": "A plasma cell or a memory B cell [CCP p253-p254]."
+        },
+        {
+            "q": "What do KIR and KAR do?",
+            "a": "KIR inhibits and KAR activates killing by NK cells [CCP p254]."
+        },
+        {
+            "q": "What are orogranulocytes?",
+            "a": "Neutrophils that reach the oral cavity through the sulcular epithelium [ECP p134]."
+        },
+        {
+            "q": "Give three functions of macrophages.",
+            "a": "Killing bacteria, removing damaged tissue and presenting antigen [ECP p127]."
+        },
+        {
+            "q": "Name three neutrophil disorders linked with periodontal disease.",
+            "a": "Papillon-Lefevre syndrome, Chediak-Higashi syndrome and cyclic neutropenia [ECP p126]."
+        },
+        {
+            "q": "Which is the largest mature leukocyte?",
+            "a": "The monocyte, 12 to 20 micrometers [ECP p129]."
+        }
+    ],
+    "etio_ch12_complement_system": [
+        {
+            "q": "What is complement?",
+            "a": "A network of about 30 membrane receptors and soluble serum glycoproteins [CCP p254]."
+        },
+        {
+            "q": "Which component is the most important?",
+            "a": "C3 [CCP p254]."
+        },
+        {
+            "q": "Where is complement made?",
+            "a": "Mostly in the liver, and also by macrophages [CCP p254]."
+        },
+        {
+            "q": "What starts the classical pathway?",
+            "a": "An irritant such as an antigen-antibody complex [CCP p255; ECP p123]."
+        },
+        {
+            "q": "What starts the alternative pathway?",
+            "a": "Spontaneous hydrolysis of C3 on surfaces such as bacteria, or endotoxins [CCP p255; ECP p123]."
+        },
+        {
+            "q": "Give the classical sequence.",
+            "a": "C1, C4, C2, C3, C5, C6, C7, C8, C9 [ECP p123]."
+        },
+        {
+            "q": "Name the C3 convertases.",
+            "a": "C4bC2b in the classical and C3bBb in the alternative pathway [CCP p254]."
+        },
+        {
+            "q": "What are the anaphylatoxins?",
+            "a": "C3a and C5a [CCP p254]."
+        },
+        {
+            "q": "Which fragment is the main chemoattractant?",
+            "a": "C5a [CCP p256]."
+        },
+        {
+            "q": "Which fragment opsonizes?",
+            "a": "iC3b in CCP and C3b in ECP [CCP p254; ECP p123]."
+        },
+        {
+            "q": "What is the membrane attack complex?",
+            "a": "C5b with C6, C7, C8 and C9, which forms a large pore in the target membrane [CCP p256]."
+        },
+        {
+            "q": "What is amplification?",
+            "a": "Exponential increase in C3b formation by bound C3 convertase [CCP p256]."
+        },
+        {
+            "q": "What does factor H do?",
+            "a": "It enables factor I to inactivate C3b to iC3b [CCP p256]."
+        },
+        {
+            "q": "What does C1-INA deficiency cause?",
+            "a": "Angioedema, with swollen lips or eyelids [CCP p255]."
+        }
+    ],
+    "etio_ch12_leukocyte_functions": [
+        {
+            "q": "Define transendothelial migration.",
+            "a": "Selective leukocyte-endothelium interaction by which the leukocyte pushes between endothelial cells into the tissues [CCP p256]."
+        },
+        {
+            "q": "Which molecules cause rolling?",
+            "a": "Selectins: L-, P- and E-selectin [CCP p256; ECP p124]."
+        },
+        {
+            "q": "What does IL-8 do to the leukocyte?",
+            "a": "Makes it shed L-selectin and upregulate LFA-1 [CCP p257]."
+        },
+        {
+            "q": "What does LFA-1 bind?",
+            "a": "ICAM-2, and ICAM-1 in prolonged disturbance [CCP p257]."
+        },
+        {
+            "q": "What is the CD31 zipper?",
+            "a": "CD31 of leukocyte and endothelium bind and guide the cell between endothelial cells [CCP p257]."
+        },
+        {
+            "q": "Where is P-selectin stored?",
+            "a": "In Weibel-Palade bodies of endothelial cells [ECP p124]."
+        },
+        {
+            "q": "Define chemotaxis.",
+            "a": "Directed movement of a cell along a chemical gradient [ECP p124]."
+        },
+        {
+            "q": "Which chemotaxins come directly from bacteria?",
+            "a": "N-formyl-methionyl peptides [CCP p258]."
+        },
+        {
+            "q": "What does opsonization mean?",
+            "a": "To prepare for eating; coating a particle with serum proteins [ECP p126]."
+        },
+        {
+            "q": "Name the main opsonins.",
+            "a": "IgG and C3b in ECP; iC3b, IgG and LPS-binding protein in CCP [CCP p261; ECP p126]."
+        },
+        {
+            "q": "What is the respiratory burst?",
+            "a": "Increased oxygen consumption by stimulated phagocytes [ECP p126]."
+        },
+        {
+            "q": "What does myeloperoxidase make?",
+            "a": "Hypochlorous acid [CCP p259; ECP p126]."
+        },
+        {
+            "q": "Which disease follows NADPH oxidase deficiency?",
+            "a": "Chronic granulomatous disease [CCP p259]."
+        },
+        {
+            "q": "Why is nonoxidative killing important in the pocket?",
+            "a": "The subgingival environment is highly anaerobic [CCP p259]."
+        }
+    ],
+    "etio_ch12_specific_immunity": [
+        {
+            "q": "Where is the MHC located?",
+            "a": "On the short arm of chromosome 6 [CCP p260]."
+        },
+        {
+            "q": "Name the professional antigen-presenting cells.",
+            "a": "Peripheral dendritic cells, monocyte derivatives and B cells [CCP p260]."
+        },
+        {
+            "q": "What is co-stimulation?",
+            "a": "The second signal that confirms to the T cell that it has recognized an undesirable antigen [CCP p261]."
+        },
+        {
+            "q": "What happens without co-stimulation?",
+            "a": "The T cell becomes unresponsive or dies by apoptosis [CCP p261]."
+        },
+        {
+            "q": "Name the four phases of a specific response.",
+            "a": "Clonal selection, expansion, contraction and memory [CCP p262]."
+        },
+        {
+            "q": "How long does a primary response take?",
+            "a": "8 to 14 days [CCP p262]."
+        },
+        {
+            "q": "What is titer?",
+            "a": "The reciprocal dilution of antibody needed to detect a standardized amount of antigen [CCP p262]."
+        },
+        {
+            "q": "Which cytokine decides between Th1 and Th2?",
+            "a": "IL-12; high levels favor Th1 [CCP p264]."
+        },
+        {
+            "q": "How does cyclosporin suppress immunity?",
+            "a": "It activates immunophilins, which diminish calcineurin action [CCP p264]."
+        },
+        {
+            "q": "How many immunoglobulin isotypes do humans have?",
+            "a": "Nine [CCP p264]."
+        },
+        {
+            "q": "Which immunoglobulin crosses to the fetus?",
+            "a": "IgG, the only maternal immunoglobulin [ECP p133]."
+        },
+        {
+            "q": "Which immunoglobulin protects mucosa?",
+            "a": "IgA [CCP p265; ECP p133]."
+        },
+        {
+            "q": "Which immunoglobulin acts in immediate hypersensitivity?",
+            "a": "IgE [ECP p133]."
+        },
+        {
+            "q": "What are Fc and Fab?",
+            "a": "Fc is the tail with the complement binding site; Fab binds antigen [ECP p131]."
+        }
+    ],
+    "etio_ch12_cytokines_hypersensitivity": [
+        {
+            "q": "What are cytokines?",
+            "a": "Cell regulators with a major influence on cell proliferation, growth and activation [ECP p123]."
+        },
+        {
+            "q": "Which interleukin is the most potent bone resorber?",
+            "a": "IL-1B [ECP p134]."
+        },
+        {
+            "q": "Give three effects of IL-1.",
+            "a": "Osteoclast activation, more PGE2 from fibroblasts and more IL-6 [ECP p124]."
+        },
+        {
+            "q": "Which cytokine is a potent neutrophil chemotaxin?",
+            "a": "IL-8 [ECP p124]."
+        },
+        {
+            "q": "Name two antiinflammatory cytokines.",
+            "a": "IL-10 and TGF-beta [ECP p124]."
+        },
+        {
+            "q": "Which cells make PGE2 in the periodontium?",
+            "a": "Macrophages and fibroblasts [ECP p134]."
+        },
+        {
+            "q": "Name the four types of hypersensitivity.",
+            "a": "Anaphylactic, cytotoxic, immune complex and cell-mediated [ECP p130-p131]."
+        },
+        {
+            "q": "Which antibody acts in type I?",
+            "a": "IgE [ECP p130]."
+        },
+        {
+            "q": "Give an example of type II.",
+            "a": "Pemphigus or pemphigoid [ECP p131]."
+        },
+        {
+            "q": "What is the Arthus reaction?",
+            "a": "Type III, tissue damage from antigen-antibody complexes around small vessels with complement activation [ECP p131]."
+        },
+        {
+            "q": "Which cells act in type IV?",
+            "a": "T lymphocytes [ECP p131]."
+        },
+        {
+            "q": "Which antibody predominates against plaque?",
+            "a": "IgG [ECP p128]."
+        },
+        {
+            "q": "Which cell captures plaque antigen in the epithelium?",
+            "a": "The Langerhans cell [ECP p128]."
+        },
+        {
+            "q": "What is the immune finding in localized juvenile periodontitis?",
+            "a": "Neutrophil chemotactic defect with raised antibody to A. actinomycetemcomitans [ECP p133]."
         }
     ]
 }

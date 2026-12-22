@@ -4541,6 +4541,288 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Combined effect (CCP p246)."
             }
         ]
+    },
+    "etio_ch12_innate_host_defense": {
+        "title": "Defenses of Saliva and Crevice",
+        "types": [
+            {
+                "name": "Peroxidase system",
+                "badge": "Saliva",
+                "hemodynamics": "Hypothiocyanous acid",
+                "summary": "Kills bacteria (ECP p122)."
+            },
+            {
+                "name": "Lactoferrin",
+                "badge": "Serous glands",
+                "hemodynamics": "Binds iron",
+                "summary": "Bacteriostatic (ECP p122)."
+            },
+            {
+                "name": "Lysozyme",
+                "badge": "Mucous glands",
+                "hemodynamics": "Splits cell wall",
+                "summary": "Gram-positive bacteria (ECP p122)."
+            },
+            {
+                "name": "Epithelium",
+                "badge": "Barrier",
+                "hemodynamics": "Keratinization",
+                "summary": "Three functions (ECP p122)."
+            },
+            {
+                "name": "Crevicular fluid",
+                "badge": "Washing",
+                "hemodynamics": "Complement, antibody",
+                "summary": "Also protease inhibitors (ECP p122)."
+            },
+            {
+                "name": "Histamine",
+                "badge": "Mast cells",
+                "hemodynamics": "Vasodilation",
+                "summary": "Lets neutrophils marginate (ECP p123)."
+            }
+        ]
+    },
+    "etio_ch12_inflammatory_cells": {
+        "title": "Immune Cells",
+        "types": [
+            {
+                "name": "Neutrophil",
+                "badge": "4000-8000",
+                "hemodynamics": "Acute",
+                "summary": "14 days in the marrow (CCP p250, p253)."
+            },
+            {
+                "name": "Macrophage",
+                "badge": "From monocyte",
+                "hemodynamics": "Chronic",
+                "summary": "Presents antigen; most cytokines (CCP p253; ECP p127)."
+            },
+            {
+                "name": "Mast cell",
+                "badge": "Immediate",
+                "hemodynamics": "Histamine, heparin",
+                "summary": "C3a, C5a, IgE receptors (CCP p252-p253)."
+            },
+            {
+                "name": "Langerhans cell",
+                "badge": "Epithelium",
+                "hemodynamics": "Carries antigen",
+                "summary": "To lymph node (CCP p253)."
+            },
+            {
+                "name": "CD4 T cell",
+                "badge": "400-1600",
+                "hemodynamics": "MHC class II",
+                "summary": "Helper (CCP p250, p253)."
+            },
+            {
+                "name": "CD8 T cell",
+                "badge": "200-800",
+                "hemodynamics": "MHC class I",
+                "summary": "Cytotoxic (CCP p250, p253)."
+            },
+            {
+                "name": "B cell",
+                "badge": "200-800",
+                "hemodynamics": "High-affinity receptor",
+                "summary": "Plasma or memory cell (CCP p250, p253)."
+            },
+            {
+                "name": "NK cell",
+                "badge": "100-500",
+                "hemodynamics": "KIR and KAR",
+                "summary": "Tumor and virus-infected cells (CCP p250, p254)."
+            }
+        ]
+    },
+    "etio_ch12_complement_system": {
+        "title": "Complement Fragments",
+        "types": [
+            {
+                "name": "C3",
+                "badge": "Center of the system",
+                "hemodynamics": "One third of complement",
+                "summary": "Thioester bond (CCP p254)."
+            },
+            {
+                "name": "C3a",
+                "badge": "Anaphylatoxin",
+                "hemodynamics": "Mast cell secretion",
+                "summary": "ECP also lists it as chemotactic (CCP p254; ECP p123)."
+            },
+            {
+                "name": "C5a",
+                "badge": "Chemotaxin",
+                "hemodynamics": "Anaphylatoxin",
+                "summary": "Main leukocyte attractant (CCP p256)."
+            },
+            {
+                "name": "iC3b, C3b",
+                "badge": "Opsonin",
+                "hemodynamics": "Phagocytosis",
+                "summary": "iC3b in CCP, C3b in ECP (CCP p254; ECP p123)."
+            },
+            {
+                "name": "C5b-C9",
+                "badge": "Membrane attack",
+                "hemodynamics": "Lysis",
+                "summary": "Large pore (CCP p256)."
+            },
+            {
+                "name": "C2a",
+                "badge": "Kinin-like",
+                "hemodynamics": "Pain, permeability",
+                "summary": "From the classical pathway (CCP p254-p255)."
+            },
+            {
+                "name": "Factor H",
+                "badge": "Regulator",
+                "hemodynamics": "With factor I",
+                "summary": "C3b to iC3b (CCP p256)."
+            }
+        ]
+    },
+    "etio_ch12_leukocyte_functions": {
+        "title": "Steps of Leukocyte Action",
+        "types": [
+            {
+                "name": "Rolling",
+                "badge": "Selectins",
+                "hemodynamics": "L, P, E",
+                "summary": "Leukocyte pauses (CCP p256; ECP p124)."
+            },
+            {
+                "name": "Arrest",
+                "badge": "Integrins",
+                "hemodynamics": "LFA-1, ICAM-2",
+                "summary": "After IL-8 (CCP p257)."
+            },
+            {
+                "name": "Zipper",
+                "badge": "CD31",
+                "hemodynamics": "Between cells",
+                "summary": "Limits fluid leakage (CCP p257)."
+            },
+            {
+                "name": "Chemotaxis",
+                "badge": "Gradient",
+                "hemodynamics": "1% detected",
+                "summary": "Lamellipod leads (CCP p258)."
+            },
+            {
+                "name": "Phagocytosis",
+                "badge": "Opsonins",
+                "hemodynamics": "IgG, C3b",
+                "summary": "Phagosome forms (CCP p258; ECP p126)."
+            },
+            {
+                "name": "Oxidative killing",
+                "badge": "NADPH oxidase",
+                "hemodynamics": "Hypochlorous acid",
+                "summary": "Needs oxygen (CCP p258-p259)."
+            },
+            {
+                "name": "Nonoxidative killing",
+                "badge": "Granules",
+                "hemodynamics": "Defensins, lysozyme",
+                "summary": "Works without oxygen (CCP p259)."
+            }
+        ]
+    },
+    "etio_ch12_specific_immunity": {
+        "title": "Immunoglobulin Classes",
+        "types": [
+            {
+                "name": "IgG",
+                "badge": "9 mg/ml for IgG1",
+                "hemodynamics": "Main opsonin",
+                "summary": "Only maternal immunoglobulin (CCP p265; ECP p133)."
+            },
+            {
+                "name": "IgA",
+                "badge": "Mucosa",
+                "hemodynamics": "Antiinflammatory",
+                "summary": "No complement activation (CCP p265)."
+            },
+            {
+                "name": "IgM",
+                "badge": "970 kD",
+                "hemodynamics": "Primary response",
+                "summary": "Strong complement activation (CCP p265)."
+            },
+            {
+                "name": "IgD",
+                "badge": "0.03 mg/ml",
+                "hemodynamics": "Naive B cell",
+                "summary": "Function unknown in ECP (CCP p265; ECP p133)."
+            },
+            {
+                "name": "IgE",
+                "badge": "0.00005 mg/ml",
+                "hemodynamics": "Mast cell",
+                "summary": "Immediate hypersensitivity (CCP p265; ECP p133)."
+            },
+            {
+                "name": "Th1",
+                "badge": "High IL-12",
+                "hemodynamics": "Intracellular",
+                "summary": "Interferon-gamma (CCP p264)."
+            },
+            {
+                "name": "Th2",
+                "badge": "Low IL-12",
+                "hemodynamics": "Extracellular",
+                "summary": "IL-4 (CCP p264)."
+            }
+        ]
+    },
+    "etio_ch12_cytokines_hypersensitivity": {
+        "title": "Cytokines and Hypersensitivity",
+        "types": [
+            {
+                "name": "IL-1",
+                "badge": "Osteoclasts",
+                "hemodynamics": "Raises PGE2",
+                "summary": "Key mediator (ECP p124, p127)."
+            },
+            {
+                "name": "IL-8",
+                "badge": "Chemokine",
+                "hemodynamics": "Neutrophils",
+                "summary": "Potent chemotaxin (ECP p124)."
+            },
+            {
+                "name": "IL-10",
+                "badge": "Antiinflammatory",
+                "hemodynamics": "Lymphocytes",
+                "summary": "Suppresses cytokines (ECP p124)."
+            },
+            {
+                "name": "Type I",
+                "badge": "IgE",
+                "hemodynamics": "Mast cell",
+                "summary": "Anaphylactic (ECP p130)."
+            },
+            {
+                "name": "Type II",
+                "badge": "IgG, IgM",
+                "hemodynamics": "Cell-bound antigen",
+                "summary": "Cytotoxic (ECP p131)."
+            },
+            {
+                "name": "Type III",
+                "badge": "Complexes",
+                "hemodynamics": "Arthus",
+                "summary": "Around small vessels (ECP p131)."
+            },
+            {
+                "name": "Type IV",
+                "badge": "T cells",
+                "hemodynamics": "Delayed",
+                "summary": "No circulating antibody (ECP p131)."
+            }
+        ]
     }
 }
 
@@ -10093,6 +10375,358 @@ COMPARISON_PAIRS = [
                 "HLA-B5 in one study"
             ]
         ]
+    },
+    {
+        "id": "comp_innate_vs_acquired_immunity",
+        "title": "Innate vs Acquired Immunity",
+        "table": [
+            [
+                "**Feature**",
+                "**Innate immunity**",
+                "**Acquired immunity**"
+            ],
+            [
+                "**Line**",
+                "First",
+                "Second"
+            ],
+            [
+                "**Specificity**",
+                "Nonspecific",
+                "Specific to the pathogen"
+            ],
+            [
+                "**Speed**",
+                "Quick",
+                "Slower"
+            ],
+            [
+                "**Memory**",
+                "None",
+                "Present"
+            ],
+            [
+                "**Cells**",
+                "Neutrophils, monocytes, macrophages",
+                "T and B lymphocytes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_lactoferrin_vs_lysozyme",
+        "title": "Lactoferrin vs Lysozyme",
+        "table": [
+            [
+                "**Feature**",
+                "**Lactoferrin**",
+                "**Lysozyme**"
+            ],
+            [
+                "**Salivary gland**",
+                "Serous",
+                "Mainly mucous"
+            ],
+            [
+                "**Action**",
+                "Binds iron",
+                "Degrades cell wall mucopeptides"
+            ],
+            [
+                "**Effect**",
+                "Bacteriostatic",
+                "Lysis of gram-positive bacteria"
+            ]
+        ]
+    },
+    {
+        "id": "comp_neutrophil_vs_macrophage",
+        "title": "Neutrophil vs Macrophage",
+        "table": [
+            [
+                "**Feature**",
+                "**Neutrophil**",
+                "**Macrophage**"
+            ],
+            [
+                "**Stage**",
+                "Acute inflammation",
+                "Chronic inflammation"
+            ],
+            [
+                "**Maturation**",
+                "In marrow, 14 days",
+                "In tissue, after 2 days in marrow"
+            ],
+            [
+                "**Antigen presentation**",
+                "No",
+                "Yes, with MHC class II"
+            ],
+            [
+                "**Special role**",
+                "First cellular defense in the crevice",
+                "Links inflammation and immunity"
+            ]
+        ]
+    },
+    {
+        "id": "comp_cd4_vs_cd8_t_cells",
+        "title": "CD4 vs CD8 T Cells",
+        "table": [
+            [
+                "**Feature**",
+                "**CD4 T cell**",
+                "**CD8 T cell**"
+            ],
+            [
+                "**Name**",
+                "Helper",
+                "Cytotoxic (suppressor-cytotoxic in ECP)"
+            ],
+            [
+                "**Scans**",
+                "MHC class II",
+                "MHC class I"
+            ],
+            [
+                "**Partner cell**",
+                "Dendritic cell, macrophage, B cell",
+                "All cells"
+            ],
+            [
+                "**Task**",
+                "Growth and differentiation signals",
+                "Kills cells with intracellular antigen"
+            ]
+        ]
+    },
+    {
+        "id": "comp_classical_vs_alternative_pathway_of_complement",
+        "title": "Classical vs Alternative Pathway of Complement",
+        "table": [
+            [
+                "**Feature**",
+                "**Classical pathway**",
+                "**Alternative pathway**"
+            ],
+            [
+                "**Trigger**",
+                "Antigen-antibody complex",
+                "Spontaneous C3 hydrolysis, endotoxin"
+            ],
+            [
+                "**Starts at**",
+                "C1",
+                "C3"
+            ],
+            [
+                "**C3 convertase**",
+                "C4bC2b",
+                "C3bBb"
+            ],
+            [
+                "**End**",
+                "Membrane attack complex",
+                "Membrane attack complex"
+            ]
+        ]
+    },
+    {
+        "id": "comp_oxidative_vs_nonoxidative_killing",
+        "title": "Oxidative vs Nonoxidative Killing",
+        "table": [
+            [
+                "**Feature**",
+                "**Oxidative**",
+                "**Nonoxidative**"
+            ],
+            [
+                "**Needs**",
+                "Oxygen and suitable redox potential",
+                "Phagosome-lysosome fusion"
+            ],
+            [
+                "**Agents**",
+                "Superoxide, hydrogen peroxide, hypochlorous acid",
+                "Defensins, lysozyme, lactoferrin, elastase"
+            ],
+            [
+                "**In the pocket**",
+                "May be suboptimal",
+                "Of particular importance"
+            ]
+        ]
+    },
+    {
+        "id": "comp_selectin_phase_vs_integrin_phase",
+        "title": "Selectin Phase vs Integrin Phase",
+        "table": [
+            [
+                "**Feature**",
+                "**Selectin-dependent**",
+                "**Integrin-dependent**"
+            ],
+            [
+                "**Event**",
+                "Rolling and margination",
+                "Firm adhesion and diapedesis"
+            ],
+            [
+                "**On leukocyte**",
+                "L-selectin",
+                "LFA-1, Mac-1, CD11c/CD18"
+            ],
+            [
+                "**On endothelium**",
+                "P-selectin, E-selectin",
+                "ICAM-2, ICAM-1"
+            ]
+        ]
+    },
+    {
+        "id": "comp_th1_vs_th2_cells",
+        "title": "Th1 vs Th2 Cells",
+        "table": [
+            [
+                "**Feature**",
+                "**Th1**",
+                "**Th2**"
+            ],
+            [
+                "**Favored by**",
+                "High IL-12, interferon-gamma",
+                "Low IL-12, IL-4"
+            ],
+            [
+                "**Cytokines**",
+                "IL-2, interferon-gamma",
+                "IL-4, IL-10"
+            ],
+            [
+                "**Target**",
+                "Intracellular antigens, altered cells",
+                "Extracellular antigens"
+            ],
+            [
+                "**In the gingiva (ECP)**",
+                "Regulates cell-mediated activity",
+                "Controls local antibody"
+            ]
+        ]
+    },
+    {
+        "id": "comp_primary_vs_secondary_immune_response",
+        "title": "Primary vs Secondary Immune Response",
+        "table": [
+            [
+                "**Feature**",
+                "**Primary response**",
+                "**Secondary response**"
+            ],
+            [
+                "**Exposure**",
+                "First",
+                "Later, same antigen"
+            ],
+            [
+                "**Onset**",
+                "8-14 days",
+                "1-3 days"
+            ],
+            [
+                "**Titer**",
+                "Lower",
+                "Higher"
+            ],
+            [
+                "**Immunoglobulin**",
+                "IgM",
+                "IgG, IgE or IgA from memory cells"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mhc_class_i_vs_class_ii",
+        "title": "MHC Class I vs Class II",
+        "table": [
+            [
+                "**Feature**",
+                "**Class I**",
+                "**Class II**"
+            ],
+            [
+                "**Found on**",
+                "All cells",
+                "Professional antigen-presenting cells"
+            ],
+            [
+                "**Antigen**",
+                "Intracellular",
+                "Extracellular"
+            ],
+            [
+                "**Presents to**",
+                "CD8 T cells, NK cells",
+                "CD4 T cells"
+            ]
+        ]
+    },
+    {
+        "id": "comp_humoral_vs_cell_mediated_response",
+        "title": "Humoral vs Cell-Mediated Response",
+        "table": [
+            [
+                "**Feature**",
+                "**Humoral**",
+                "**Cell-mediated**"
+            ],
+            [
+                "**Cells**",
+                "B lymphocytes, plasma cells",
+                "T lymphocytes"
+            ],
+            [
+                "**Weapon**",
+                "Antibody",
+                "Direct contact"
+            ],
+            [
+                "**Good against**",
+                "Bacteria and toxins",
+                "Persistent antigen, virus-infected and tumor cells"
+            ],
+            [
+                "**Local control**",
+                "Type 2 helper cells",
+                "Type 1 helper cells"
+            ]
+        ]
+    },
+    {
+        "id": "comp_localized_vs_generalized_juvenile_periodontitis_im",
+        "title": "Localized vs Generalized Juvenile Periodontitis: Immune Findings",
+        "table": [
+            [
+                "**Feature**",
+                "**Localized**",
+                "**Generalized**"
+            ],
+            [
+                "**Neutrophils**",
+                "Chemotactic defect, depressed phagocytosis",
+                "Chemotactic defect, depressed phagocytosis"
+            ],
+            [
+                "**Antibody to**",
+                "A. actinomycetemcomitans",
+                "P. gingivalis"
+            ],
+            [
+                "**Receptor**",
+                "GP110 defect",
+                "Not described"
+            ]
+        ]
     }
 ]
 
@@ -11027,6 +11661,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "The label reads 11q23.",
         "diagnosis": "Ideogram showing a gene locus.",
         "viva_pearl": "Long arm of chromosome 11, second region, third band (CCP p234)."
+    },
+    {
+        "id": "spot_neutrophil_smear",
+        "title": "Cell With a Multilobed Nucleus and Fine Granules",
+        "clue": "The most common leukocyte in the blood and in crevicular fluid.",
+        "diagnosis": "Neutrophil.",
+        "viva_pearl": "First cellular defense in the crevice (ECP p124, p129, p134)."
+    },
+    {
+        "id": "spot_monocyte_smear",
+        "title": "Large Cell With a Horseshoe Nucleus and Pale Blue Cytoplasm",
+        "clue": "12 to 20 micrometers across.",
+        "diagnosis": "Monocyte.",
+        "viva_pearl": "Becomes the macrophage in tissue (ECP p127, p129)."
+    },
+    {
+        "id": "spot_angioedema_lip",
+        "title": "Swollen Lips and Eyelids",
+        "clue": "C1 inactivator is deficient.",
+        "diagnosis": "Angioedema.",
+        "viva_pearl": "Spontaneous activation of the classical pathway (CCP p255)."
+    },
+    {
+        "id": "spot_y_antibody",
+        "title": "Y-Shaped Molecule With Two Arms",
+        "clue": "The arms bind antigen and the tail binds complement.",
+        "diagnosis": "Immunoglobulin.",
+        "viva_pearl": "Arms Fab, tail Fc (ECP p131)."
     }
 ]
 

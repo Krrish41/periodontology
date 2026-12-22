@@ -1204,6 +1204,34 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Family likeness | Shared environment (Hawaii) `[CCP p243]` | Shared genes (twins) `[CCP p243]` | Both kept |
 | Segregation analysis | Separate from twin studies `[CCP p235]` | Twin study under the same entry `[ECP p593]` | CCP and ECP differ |
 | HLA-DR4 | More prevalent (Katz) `[CCP p240]` | No association `[CCP p240]` | Unsettled |"""
+            },
+            {
+                "title": "50. Etiology, Ch 12 Immunity and Inflammation: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Neutrophils | **4000-8000**; two thirds of leukocytes | `[CCP p250, p253]` |
+| Marrow time | Neutrophil **14 days**, monocyte **2 days** | `[CCP p253]` |
+| Complement | **5%** of serum protein; C3 one third of it | `[CCP p254]` |
+| Oxidative killing | Redox potential **-160 mV** or above | `[CCP p258]` |
+| Clonal expansion; contraction | **100-5000 times**; over **95%** lost | `[CCP p262]` |
+| Primary; secondary response | **8-14 days**; **1-3 days** | `[CCP p262]` |
+| Immunoglobulin | **20-25%** of serum protein; **9** isotypes | `[CCP p264]` |
+| Hypersensitivity | **4** types | `[ECP p130-p131]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Neutrophil size | 9-10 micrometers `[p250]` | 10-15 `[p129]` | Both kept |
+| Complement opsonin | iC3b `[p254]` | C3b `[p123]` | Both kept |
+| Lytic components | C5b-C9 `[p256]` | Text C1-C9; flowchart C5-C9 `[p123]` | ECP differs from itself |
+| Neutrophil granules | Two main types `[p259]` | Three types `[p126]` | Both kept |
+| Azurocidin | Azurophil granule `[p259]` | Specific granule `[p126]` | Conflict kept |
+| IL-4 source | Th2, a CD4 subset `[p264]` | TS (CD8) cells `[p128]` | Conflict kept |
+| IgM as opsonin | No direct opsonization `[p265]` | Less than IgG `[p128]`; more than IgG `[p133]` | Conflict, also inside ECP |
+| IgG2 as opsonin | Yes `[p261]`; no `[p265]` | IgG in general `[p126]` | Conflict inside CCP |
+| IgD | Helps B-cell response `[p265]` | Unknown `[p133]` | Both kept |
+| C3 level | 1.6 mg/ml `[p254]`; 1.2-1.3 `[p255]` | Not stated | Conflict inside CCP |
+| NK cell size | 15 micrometers or more `[p253]`; 8-15 `[p250]` | Not stated | Conflict inside CCP |
+| Oral species | More than 500 `[p175]` | Over 300 `[p121]`; about 400 `[p98]` | All kept |"""
             }
         ],
         "comparisons": [],

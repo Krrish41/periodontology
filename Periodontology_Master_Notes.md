@@ -46,136 +46,142 @@
 41. [Genetics of Aggressive Periodontitis: Inherited Disorders, Papillon-Lefevre Syndrome, Segregation & Linkage Studies](#etio_ch11_aggressive_inherited_disorders) - *Etiology of Periodontal Diseases*
 42. [Association Studies: HLA Antigens, Interleukin-1 Genotype, TNF-Alpha & Fc-Gamma Receptor Polymorphisms](#etio_ch11_hla_il1_polymorphisms) - *Etiology of Periodontal Diseases*
 43. [Genetics of Chronic Periodontitis: Family & Twin Studies, Gene-Smoking Interaction, Clinical Implications & Future](#etio_ch11_chronic_twin_clinical) - *Etiology of Periodontal Diseases*
-44. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
-45. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
-46. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
-47. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
-48. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
-49. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
-50. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
-51. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
-52. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
-53. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
-54. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
-55. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
-56. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
-57. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
-58. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
-59. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
-60. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
-61. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
-62. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
-63. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
-64. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
-65. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
-66. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
-67. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
-68. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
-69. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
-70. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
-71. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
-72. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
-73. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
-74. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
-75. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
-76. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
-77. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
-78. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
-79. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
-80. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
-81. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
-82. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
-83. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
-84. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
-85. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
-86. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
-87. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
-88. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
-89. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
-90. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
-91. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
-92. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
-93. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
-94. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
-95. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
-96. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-97. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-98. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-99. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-100. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-101. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-102. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-103. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-104. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-105. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-106. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-107. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-108. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-109. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-110. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-111. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-112. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-113. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-114. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-115. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-116. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-117. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-118. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-119. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-120. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-121. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-122. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-123. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-124. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-125. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-126. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-127. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-128. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-129. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-130. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-131. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-132. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-133. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-134. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-135. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-136. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-137. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-138. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-139. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-140. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-141. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-142. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-143. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-144. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-145. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-146. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-147. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-148. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-149. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-150. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-151. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-152. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-153. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-154. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-155. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-156. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-157. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-158. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-159. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-160. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-161. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-162. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-163. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-164. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-165. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-166. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-167. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-168. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-169. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-170. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-171. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-172. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-173. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+44. [Host Defense in Periodontal Disease: Innate vs Acquired Immunity, Saliva, Gingival Epithelium & Crevicular Fluid](#etio_ch12_innate_host_defense) - *Etiology of Periodontal Diseases*
+45. [Cells of Immunity & Inflammation: Mast Cells, Dendritic Cells, Neutrophils, Macrophages & Lymphocytes](#etio_ch12_inflammatory_cells) - *Etiology of Periodontal Diseases*
+46. [The Complement System: Components, Classical & Alternative Pathways, Regulation & Role in Periodontal Defense](#etio_ch12_complement_system) - *Etiology of Periodontal Diseases*
+47. [Leukocyte Functions: Transendothelial Migration, Chemotaxis, Phagocytosis & Neutrophil Killing Mechanisms](#etio_ch12_leukocyte_functions) - *Etiology of Periodontal Diseases*
+48. [Specific Immunity: Antigen Presentation, MHC, Co-Stimulation, T-Cell & B-Cell Responses, Immunoglobulins](#etio_ch12_specific_immunity) - *Etiology of Periodontal Diseases*
+49. [Immunology of Periodontal Disease: Cytokines, Hypersensitivity Reactions, Humoral & Cellular Response to Plaque](#etio_ch12_cytokines_hypersensitivity) - *Etiology of Periodontal Diseases*
+50. [Gingival Crevicular Fluid (Sulcular Fluid): Nature, Collection, Permeability, Amount, Composition & Clinical Significance](#ging_ch20_gingival_crevicular_fluid) - *Gingival Diseases*
+51. [Defense Mechanisms of the Gingiva: Nonspecific and Specific Mechanisms, Leukocytes in the Dentogingival Area & Saliva](#ging_ch20_defense_mechanisms_leukocytes_saliva) - *Gingival Diseases*
+52. [Gingival Inflammation: Pathogenesis and the Four Stages of Gingivitis (Initial, Early, Established & Advanced Lesion)](#ging_ch21_stages_of_gingivitis) - *Gingival Diseases*
+53. [Clinical Features of Gingivitis: Course, Distribution, Bleeding on Probing, Color, Consistency, Surface Texture & Contour](#ging_ch22_clinical_features_gingivitis) - *Gingival Diseases*
+54. [Gingival Recession: Positions of the Gingiva, Classification (Sullivan & Atkins; Miller), Etiology, Clinical Significance, Stillman's Clefts & McCall Festoons](#ging_ch22_gingival_recession) - *Gingival Diseases*
+55. [Gingival Enlargement: Terminology, Classification, Grading & Inflammatory (Chronic and Acute) Enlargement](#ging_ch23_classification_inflammatory_enlargement) - *Gingival Diseases*
+56. [Drug-Induced Gingival Enlargement (Phenytoin, Cyclosporine, Calcium Channel Blockers), Idiopathic Gingival Fibromatosis & Combined Enlargement](#ging_ch23_drug_induced_idiopathic_enlargement) - *Gingival Diseases*
+57. [Conditioned Enlargement (Pregnancy, Puberty, Vitamin C Deficiency, Plasma Cell Gingivitis, Pyogenic Granuloma) & Systemic Diseases (Leukemia, Wegener's Granulomatosis, Sarcoidosis)](#ging_ch23_conditioned_systemic_enlargement) - *Gingival Diseases*
+58. [Neoplastic Enlargement (Benign and Malignant Gingival Tumors) & False Enlargement](#ging_ch23_neoplastic_false_enlargement) - *Gingival Diseases*
+59. [Necrotizing Ulcerative Gingivitis (NUG): Clinical Features, Staging, Histopathology, Etiology, Epidemiology, Diagnosis & Treatment](#ging_ch24_necrotizing_ulcerative_gingivitis) - *Gingival Diseases*
+60. [Primary Herpetic Gingivostomatitis & Recurrent Aphthous Stomatitis: Clinical Features, Histopathology, Diagnosis, Differential Diagnosis & Treatment](#ging_ch24_herpetic_gingivostomatitis_aphthous) - *Gingival Diseases*
+61. [Pericoronitis: Definition, Types, Clinical Features, Complications & Treatment](#ging_ch24_pericoronitis) - *Gingival Diseases*
+62. [Periodontium of the Child & Gingival Diseases in Childhood: Eruption Changes, Chronic Marginal and Puberty Gingivitis, Acute Infections, Recession & Trauma](#ging_ch25_gingival_diseases_childhood) - *Gingival Diseases*
+63. [Periodontitis in Children and Adolescents: Classification, Prepubertal and Aggressive Periodontitis & Associated Syndromes (Papillon-Lefevre, Down, LAD and Others)](#ging_ch25_periodontitis_children_syndromes) - *Gingival Diseases*
+64. [Chronic Desquamative Gingivitis: Definition, Classification, Systematic Diagnosis, Management, Drug Eruptions & Mimics](#ging_ch26_desquamative_gingivitis_diagnosis) - *Gingival Diseases*
+65. [Lichen Planus, Pemphigoid (Bullous and Mucous Membrane) & Pemphigus Vulgaris Presenting as Desquamative Gingivitis](#ging_ch26_lichen_planus_pemphigoid_pemphigus) - *Gingival Diseases*
+66. [Chronic Ulcerative Stomatitis, Linear IgA Disease, Dermatitis Herpetiformis, Lupus Erythematosus & Erythema Multiforme](#ging_ch26_other_vesiculobullous_conditions) - *Gingival Diseases*
+67. [Periodontal Pocket: Definition, Classification & Clinical Features](#perio_ch27_pocket_classification_clinical_features) - *Periodontal Diseases*
+68. [Pathogenesis and Histopathology of the Periodontal Pocket (Soft Tissue Wall, Bacterial Invasion, Microtopography)](#perio_ch27_pocket_pathogenesis_histopathology) - *Periodontal Diseases*
+69. [Pocket as a Healing Lesion, Pocket Contents, Pus and Root Surface Wall Changes (Cementum, Root Caries, Zones)](#perio_ch27_pocket_healing_contents_root_surface) - *Periodontal Diseases*
+70. [Disease Activity, Site Specificity, Attachment and Bone Loss, Suprabony versus Intrabony Pockets and Treatment of the Pocket](#perio_ch27_pocket_activity_bone_treatment) - *Periodontal Diseases*
+71. [Periodontal Abscess and Periodontal Cyst: Formation, Classification, Microscopy, Treatment](#perio_ch27_periodontal_abscess_cyst) - *Periodontal Diseases*
+72. [Bone Destruction by Extension of Gingival Inflammation: Pathways, Radius of Action, Rate & Periods of Destruction](#perio_ch28_bone_destruction_inflammation) - *Periodontal Diseases*
+73. [Mechanisms of Bone Resorption and Bone Formation in Periodontal Disease (Cytokines, RANK/RANKL/OPG, Osteoclast Steps)](#perio_ch28_bone_resorption_mechanisms) - *Periodontal Diseases*
+74. [Other Causes of Bone Loss (Trauma from Occlusion, Systemic Disorders) and Factors Determining Bone Morphology](#perio_ch28_other_causes_bone_morphology) - *Periodontal Diseases*
+75. [Patterns of Bone Destruction: Horizontal Loss, Vertical (Angular) Defects, Craters, Bulbous Contours, Reversed Architecture, Ledges & Their Classifications](#perio_ch28_patterns_of_bone_destruction) - *Periodontal Diseases*
+76. [Furcation Involvement: Grades, Etiology, Pathology and Diagnosis](#perio_ch28_furcation_involvement) - *Periodontal Diseases*
+77. [Trauma from Occlusion: Adaptive Capacity, Definition, Terminology, Types (Acute vs Chronic, Primary vs Secondary) & Clinical Signs](#perio_ch29_tfo_definition_types_signs) - *Periodontal Diseases*
+78. [Stages of Tissue Response to Increased Occlusal Forces (Injury, Repair, Adaptive Remodeling), Insufficient Force, Reversibility & the Pulp](#perio_ch29_tissue_response_stages) - *Periodontal Diseases*
+79. [Role of Trauma from Occlusion in the Progression of Periodontitis: Glickman vs Waerhaug, Experimental Studies, Zone of Co-destruction & Management Goals](#perio_ch29_tfo_and_periodontitis) - *Periodontal Diseases*
+80. [Pathologic Tooth Migration: Pathogenesis, Weakened Support, Unreplaced Missing Teeth, Failure to Replace First Molars & Other Causes](#perio_ch29_pathologic_tooth_migration) - *Periodontal Diseases*
+81. [Masticatory System: TMJ Anatomy, Muscles and Nerves of Mastication, Centric Relation & Orthopedic Stability](#perio_ch30_masticatory_system_tmj_centric_relation) - *Periodontal Diseases*
+82. [Biomechanics of Mandibular Movement; Dysfunction and Deterioration: Trauma, Parafunction, Internal Derangement, Degeneration & Hypermobility](#perio_ch30_biomechanics_dysfunction_deterioration) - *Periodontal Diseases*
+83. [Orofacial Pain: Sources, Differential Diagnosis (Box 30-1), Muscle Disorders, Referral & Central Modulation](#perio_ch30_orofacial_pain_differential_diagnosis) - *Periodontal Diseases*
+84. [Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging & Diagnostic Decision Making](#perio_ch30_comprehensive_evaluation_diagnosis) - *Periodontal Diseases*
+85. [Chronic Periodontitis: Definition, Clinical Features, Diagnosis, Distribution (Localized vs Generalized) & Severity (Slight, Moderate, Severe)](#perio_ch31_chronic_periodontitis_features_severity) - *Periodontal Diseases*
+86. [Chronic Periodontitis: Symptoms, Disease Progression Models (Continuous, Random Burst, Asynchronous Multiple Burst), Prevalence & Prior History](#perio_ch31_progression_models_prevalence) - *Periodontal Diseases*
+87. [Risk Factors for Chronic Periodontitis: Local, Systemic (Diabetes), Environmental (Smoking, Stress), Genetic (IL-1) & Treatment Considerations](#perio_ch31_risk_factors_treatment_considerations) - *Periodontal Diseases*
+88. [Necrotizing Ulcerative Periodontitis (NUP): Relation to NUG, Classification, Clinical & Microscopic Features, HIV/AIDS Patients & Treatment](#perio_ch32_nup_features_treatment) - *Periodontal Diseases*
+89. [Etiology of Necrotizing Ulcerative Periodontitis: Microbial Flora, Immunocompromised Status, Psychologic Stress & Malnutrition](#perio_ch32_nup_etiology) - *Periodontal Diseases*
+90. [Refractory Periodontitis: Definition, Recurrent vs Refractory, Etiology, Microbial Complexes, Clinical Features & Treatment](#perio_ch32_refractory_periodontitis) - *Periodontal Diseases*
+91. [Periodontitis as a Manifestation of Systemic Disease: Papillon-Lefevre, Chediak-Higashi & Down Syndromes, Hypophosphatasia, Neutropenia & LAD](#perio_ch32_systemic_disease_periodontitis) - *Periodontal Diseases*
+92. [Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence](#perio_ch33_localized_aggressive_periodontitis) - *Periodontal Diseases*
+93. [Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP](#perio_ch33_generalized_aggressive_periodontitis) - *Periodontal Diseases*
+94. [Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking](#perio_ch33_risk_factors_aggressive) - *Periodontal Diseases*
+95. [Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection](#perio_ch33_treatment_aggressive) - *Periodontal Diseases*
+96. [HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART](#perio_ch34_hiv_aids_classification) - *Periodontal Diseases*
+97. [Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia](#perio_ch34_candidiasis_hairy_leukoplakia) - *Periodontal Diseases*
+98. [Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV](#perio_ch34_kaposi_bacillary_pigmentation) - *Periodontal Diseases*
+99. [Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects](#perio_ch34_ulcers_drug_effects) - *Periodontal Diseases*
+100. [Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis](#perio_ch34_gingival_periodontal_diseases_hiv) - *Periodontal Diseases*
+101. [Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors](#perio_ch34_treatment_protocol_hiv) - *Periodontal Diseases*
+102. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+103. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+104. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+105. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+106. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+107. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+108. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+109. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+110. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+111. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+112. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+113. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+114. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+115. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+116. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+117. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+118. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+119. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+120. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+121. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+122. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+123. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+124. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+125. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+126. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+127. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+128. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+129. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+130. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+131. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+132. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+133. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+134. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+135. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+136. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+137. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+138. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+139. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+140. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+141. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+142. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+143. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+144. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+145. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+146. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+147. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+148. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+149. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+150. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+151. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+152. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+153. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+154. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+155. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+156. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+157. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+158. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+159. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+160. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+161. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+162. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+163. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+164. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+165. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+166. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+167. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+168. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+169. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+170. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+171. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+172. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+173. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+174. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+175. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+176. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+177. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+178. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+179. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -9156,6 +9162,1146 @@ Draw two bar charts: concordance in MZ (23%) and DZ (8%) twins, and tooth loss r
 - What must accompany a genetic test? (Answer: Full information, action on the result, and advice and support before and after [CCP p245].)
 - Which parent's measures correlated more with the child in Beaty's study? (Answer: The mother's [CCP p243].)
 - How could genetics change treatment? (Answer: For example, selected antiinflammatory drugs for genetic hyperresponders [CCP p246].)
+
+
+---
+
+<a id='etio_ch12_innate_host_defense'></a>
+## Host Defense in Periodontal Disease: Innate vs Acquired Immunity, Saliva, Gingival Epithelium & Crevicular Fluid
+**Category:** Etiology of Periodontal Diseases | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Host response to plaque has two parts: innate (nonspecific) and acquired (specific) immunity (ECP Reference, p121).
+- Innate immunity is the first line of defense, ancient and quick, without lasting memory (ECP p121; CCP Reference, p249).
+- Acquired immunity uses T and B cells, takes longer and possesses memory (ECP p122).
+- Saliva defends by washing, blocking attachment, peroxidase, lysozyme and lactoferrin (ECP p122).
+- Lactoferrin binds iron and is bacteriostatic; lysozyme splits the wall of gram-positive bacteria (ECP p122).
+- Inflammation has three stages: immediate, acute and chronic, all controlled by leukocytes (CCP p249).
+- Five cardinal signs: erythema, edema, heat, pain and loss of function (CCP p249).
+- Each patient balances protective and damaging effects, giving gingivitis or periodontitis (CCP p252).
+
+> [!TIP]
+> **Clinical Pearl:** Redness, swelling and bleeding on probing are the tissue-damaging side of a defense that is working. Remove the plaque and the defense can stand down (CCP p252).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the host defense mechanisms of the periodontium. (Predicted)
+
+### Short Essay (5 marks)
+
+1. What are the functions of saliva and gingival crevicular fluids? `[ECP p133, Review Question 1]`
+2. Innate and acquired immunity. (Predicted)
+3. Stages of inflammation. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. The predominant immunoglobulin in sulcular fluid is: `[ECP p134 MCQ 2, key (b) IgG]`
+2. Sulcular fluid does not perform one of these functions: `[ECP p134 MCQ 5, key (d) provides nutrition to junctional epithelium via diffusion]`
+3. Salivary peroxidase system. (Predicted)
+
+
+#### 2. Definitions
+
+**Immune system** `[CCP p249]`
+> "The immune system is a network designed for the homeostasis of large molecules (oligomers) and cells based on specific recognition processes."
+
+**Inflammation** `[CCP p249]`
+> "Inflammation is an observable alteration in tissues associated with changes in vascular permeability and dilation, often with the infiltration of leukocytes into affected tissues."
+
+**Homeostasis** `[ECP p121]`: the constant process of readjustment to maintain functional integrity.
+
+- Host and oral bacteria live in **symbiosis**; disease follows only when the balance fails. ECP gives "over **300** species" here `[ECP p121]`.
+
+
+#### 3. Innate and Acquired Immunity
+
+| Feature | Innate (nonspecific) | Acquired (specific) |
+|---|---|---|
+| **Line of defense** | First | Second |
+| **Phylogeny** | Ancient | Younger |
+| **Speed** | Quick | Needs more time |
+| **Memory** | None; subsides when the threat is gone | **Memory**; higher levels kept for years |
+| **Range** | Many pathogens | One specific pathogen |
+| **Main parts** | Epithelium, fluids, complement, cytokines, vasoactive peptides, adhesion molecules, neutrophils, macrophages | T cells, B cells, immunoglobulins |
+
+Sources: `[CCP p249; ECP p121-p122]`
+
+- Innate responses **may adapt** on exposure to the same pathogen, but only for a time `[CCP p249]`.
+
+
+#### 4. Saliva, Epithelium and Crevicular Fluid
+
+**Saliva** `[ECP p122]`
+
+1. **Vehicle** for swallowing bacteria.
+2. Inhibits **attachment**.
+3. **Peroxidase system:** thiocyanate + hydrogen peroxide gives **hypothiocyanous acid**, which kills bacteria. Peroxidase comes from **acini**, thiocyanate from **ductal** cells, hydrogen peroxide from bacteria, neutrophils and other cells.
+4. **Lactoferrin:** from **serous** glands; binds **iron**; **bacteriostatic**.
+5. **Lysozyme:** mainly from **mucous** glands; degrades mucopeptides in **gram-positive** cell walls, causing lysis.
+
+**Gingival epithelium** `[ECP p122]`: tight cell attachment; **keratinization** against trauma; **permeability barrier**.
+
+**Gingival crevicular fluid** `[ECP p122]`
+
+- **Washes** nonadherent bacteria and products out of the crevice.
+- **Reduces diffusion** of plaque products into the tissue.
+- Carries inflammatory mediators, **protease inhibitors**, complement and antibody.
+
+**Vasoactive peptides** `[ECP p123]`: **histamine** from mast cells dilates vessels, slows flow and lets neutrophils marginate; it also raises permeability so that defense products enter.
+
+
+#### 5. Stages of Inflammation
+
+`[CCP p249, p251-p252]`
+
+| Stage | Time | Main cells |
+|---|---|---|
+| **Immediate** | At once | **Resident** leukocytes: mast cells, peripheral dendritic cells, dermal dendrocytes |
+| **Acute** | Within minutes, up to several hours | **Neutrophils** |
+| **Chronic** | Potentially unending | **Lymphocytes and macrophages** |
+
+- **Resident leukocytes** live in tissue before any insult; **inflammatory leukocytes** are recruited.
+- Mast cells act on vessels to give **erythema and edema**. Loss of function is a **side effect** of cells clearing and remodeling the tissue.
+- **Balance:** acute cells form a strong antibacterial barrier. In chronic disease B and T cells release cytokines that raise **prostaglandin E2** and drive macrophages and osteoclasts to release **hydrolases and collagenases**: collagen and bone are lost `[CCP p252]`.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- **Lactoferrin starves, lysozyme lyses** `[ECP p122]`.
+- **First line** innate, **second line** acquired `[ECP p121-p122]`.
+- **Immediate, acute, chronic** `[CCP p249]`.
+- IgG is the main immunoglobulin of sulcular fluid `[ECP p134]`.
+
+
+#### 7. Must-Draw Diagram: Lines of Defense in the Gingival Crevice
+
+Draw the tooth and crevice with saliva, crevicular fluid flow, epithelial barrier, neutrophil wall and, deeper, macrophage, lymphocyte and plasma cell; label first and second lines `[ECP p121-p122]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Innate vs Acquired Immunity
+
+| Feature | Innate immunity | Acquired immunity |
+| --- | --- | --- |
+| **Line** | First | Second |
+| **Specificity** | Nonspecific | Specific to the pathogen |
+| **Speed** | Quick | Slower |
+| **Memory** | None | Present |
+| **Cells** | Neutrophils, monocytes, macrophages | T and B lymphocytes |
+| **Source** | CCP p249; ECP p121-p122 | CCP p249; ECP p122 |
+
+
+##### Lactoferrin vs Lysozyme
+
+| Feature | Lactoferrin | Lysozyme |
+| --- | --- | --- |
+| **Salivary gland** | Serous | Mainly mucous |
+| **Action** | Binds iron | Degrades cell wall mucopeptides |
+| **Effect** | Bacteriostatic | Lysis of gram-positive bacteria |
+| **Source** | ECP p122 | ECP p122 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lines of defense in the gingival crevice.
+
+
+### High-Yield Viva Voce Pearls
+- Name the two components of the host response. (Answer: Innate or nonspecific immunity and acquired or specific immunity [ECP p121].)
+- Which is the first line of defense? (Answer: Innate immunity [ECP p121].)
+- What does acquired immunity have that innate lacks? (Answer: Memory [ECP p122].)
+- Define inflammation. (Answer: An observable tissue alteration with changes in vascular permeability and dilation, often with leukocyte infiltration [CCP p249].)
+- List the cardinal signs. (Answer: Erythema, edema, heat, pain and loss of function [CCP p249].)
+- Name the stages of inflammation. (Answer: Immediate, acute and chronic [CCP p249].)
+- Which cell dominates acute inflammation? (Answer: The neutrophil [CCP p251].)
+- Which cells dominate chronic inflammation? (Answer: Lymphocytes and macrophages [CCP p251].)
+- How does the salivary peroxidase system work? (Answer: Peroxidase uses hydrogen peroxide to oxidize thiocyanate to hypothiocyanous acid, which kills bacteria [ECP p122].)
+- How does lactoferrin act? (Answer: It binds iron and is bacteriostatic [ECP p122].)
+- How does lysozyme act? (Answer: It degrades mucopeptides of gram-positive cell walls, causing lysis [ECP p122].)
+- Name three functions of gingival epithelium. (Answer: Tight cell attachment, keratinization and a permeability barrier [ECP p122].)
+- Name two functions of crevicular fluid. (Answer: Washing out nonadherent bacteria and carrying complement and antibody [ECP p122].)
+- What does histamine do? (Answer: Causes vasodilation and raises vascular permeability [ECP p123].)
+- What are resident leukocytes? (Answer: Leukocytes found in tissue under normal conditions, such as mast cells and dermal dendrocytes [CCP p249].)
+
+
+---
+
+<a id='etio_ch12_inflammatory_cells'></a>
+## Cells of Immunity & Inflammation: Mast Cells, Dendritic Cells, Neutrophils, Macrophages & Lymphocytes
+**Category:** Etiology of Periodontal Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Neutrophils are about two thirds of blood leukocytes: 4000-8000 cells (CCP Reference, p250, p253).
+- Neutrophils mature in the marrow in 14 days; monocytes leave after 2 days, immature (CCP p253).
+- Mast cells start immediate inflammation; granules hold histamine and heparin; receptors for C3a, C5a and IgE (CCP p252-p253).
+- Langerhans cells are dendritic cells of squamous epithelium that carry antigen to lymph nodes (CCP p253).
+- CD4 T cells scan MHC class II; CD8 T cells scan MHC class I (CCP p253).
+- B cells bind antigen with high affinity and become plasma cells or memory cells (CCP p253-p254).
+- NK cells kill tumor and virus-infected cells; KIR inhibits and KAR activates (CCP p254).
+- Neutrophil disorders with periodontal disease include Papillon-Lefevre, Down and Chediak-Higashi syndromes and cyclic neutropenia (ECP Reference, p126).
+
+> [!TIP]
+> **Clinical Pearl:** Severe periodontal destruction in a young patient with little plaque should make you ask for a neutrophil count. Neutrophil disorders and periodontitis travel together (ECP p126; the request for a count is extra).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Role of neutrophils in periodontal disease. `[ECP p133, Review Question 2]` (Functions are in the leukocyte topic.)
+
+### Short Essay (5 marks)
+
+1. Macrophages in periodontal disease. (Predicted)
+2. Mast cells. (Predicted)
+3. Neutrophil disorders and periodontal disease. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. The predominant cell type in gingival crevicular fluid is: `[ECP p133-p134 MCQ 1, key (d) polymorphonuclear leukocyte]`
+2. Orogranulocytes are: `[ECP p134 MCQ 3, key (c) PMNs reaching the oral cavity through sulcular epithelium]`
+3. Which cell migrates into the sulcus in large numbers in response to plaque? `[ECP p134 MCQ 4, key (b) neutrophils]`
+
+
+#### 2. Origin and Table of Cells
+
+**Origin** `[CCP p251]`: a marrow stem cell gives a **myeloid** arm (dendritic cells, neutrophils, monocytes, mast cell precursors, basophils, eosinophils, platelets, erythrocytes) and a **lymphoid** arm (NK, B and pre-T cells). Pre-T cells mature in the **thymus**.
+
+**Table 12-1** `[CCP p250]`
+
+| Cell | Blood level (per mm, unit printed as mm2) | Size (micrometers) | Main function |
+|---|---|---|---|
+| **Neutrophil** | 4000-8000 | 9-10 | Phagocytic killing |
+| **Monocyte** | 200-800 | 9-10 | Becomes macrophage; phagocytosis, antigen presentation |
+| **Peripheral dendritic cell** | -- | 9-10 | Antigen processing and presentation |
+| **Eosinophil** | 50-300 | 9-10 | Antiparasitic, through IgE |
+| **Basophil** | 0-100 | 9-10 | May respond to bacteria and parasites |
+| **Mast cell** | -- | -- | Anaphylactic effect to C3a, C5a; antigen seen by IgE |
+| **CD4 cell** | 400-1600 | 8-10 | Scans antigen on professional presenting cells |
+| **CD8 cell** | 200-800 | 8-10 | Scans antigen on all cells; kills |
+| **B cell** | 200-800 | 8-10 | Binds soluble antigen; antibody |
+| **NK cell** | 100-500 | 8-15 | Kills if KAR scans, not if KIR scans |
+
+**Table 8.2** `[ECP p129]`
+
+| Cell | Share of leukocytes | Size (micrometers) | Nucleus |
+|---|---|---|---|
+| **Neutrophil** | 40-75% | 10-15 | Multilobed |
+| **Eosinophil** | 1-6% | 10-12 | Bilobed |
+| **Basophil** | 1% | 10-15 | Bilobed; histamine and heparin |
+| **Lymphocyte** | 20-45% | 9-12 | Round, clumped chromatin |
+| **Monocyte** | 4-10% | 12-20, the largest | Oval, notched or horseshoe |
+
+- The size ranges of the two books differ; both are kept. **CD** = cluster of differentiation, the naming system for receptors `[CCP p251]`.
+
+
+#### 3. Mast Cells, Dermal Dendrocytes and Dendritic Cells
+
+**Mast cells** `[CCP p252-p253]`
+
+- Receptors: **C3a, C5a**, Fc of **IgE and IgG**, **toll-like** receptors.
+- Stored in granules (lysosomes): **histamine**, eosinophil and neutrophil chemotactic factors, **heparin**.
+- Made anew: **SRS-A**, TNF-alpha, IL-6, leukotriene C4.
+- Cause **anaphylaxis**: systemic can be fatal; local starts the defense.
+
+**Dermal dendrocytes (histiocytes)** `[CCP p253]`: near blood vessels, collagen-associated; C3a receptor; MHC class II; can express **matrix metalloproteinases**, so may damage periodontal tissue directly.
+
+**Peripheral dendritic cells** `[CCP p253]`
+
+- **Langerhans cells** live in the suprabasilar epithelium (the table says parabasilar, p250). They ingest antigen and carry it by afferent lymphatics to the **lymph node**.
+- Rich in MHC class II, CD1, ICAM-1, LFA-3, **B7-1, B7-2**.
+
+
+#### 4. Neutrophils and Macrophages
+
+| Feature | Neutrophil | Monocyte or macrophage |
+|---|---|---|
+| **Marrow time** | **14 days**, almost fully mature | **2 days**, immature |
+| **Suited to** | Rapid response | Talking to lymphocytes, long stay |
+| **Size** | 10 micrometers in blood | 10 in blood; over 22 in tissue (over 20 in the table) |
+| **Receptors** | CR1, CR3, CR4, C5a, Fc-gamma | The same, with MHC class II |
+| **Presents antigen** | No | Yes |
+
+`[CCP p250, p253]`
+
+- Neutrophil receptors let it be **recruited**, **locate** and **ingest** the agent `[CCP p253]`.
+
+**Macrophage functions** `[ECP p127]`
+
+1. Phagocytose and kill bacteria.
+2. Remove damaged host tissue.
+3. Trap and **present antigen** to lymphocytes.
+
+- They secrete the **greatest quantity** of cytokines, with prostaglandins, leukotrienes and complement. **IL-1** is the key one; **TNF** acts similarly.
+- **Bystander damage:** direct (enzymes, toxins) and indirect (excess IL-1 and TNF: **bone resorption** and fibrosis).
+
+
+#### 5. Lymphocytes
+
+**T cells** `[CCP p253; ECP p127-p128]`
+
+- From the **thymus**; cell-mediated immunity. Low-affinity **T-cell receptor**.
+- **CD4 (helper):** scans MHC class II (HLA-DR, DP, DQ) on dendritic cells, macrophages, B cells; helps by growth signals.
+- **CD8 (cytotoxic):** scans MHC class I, found on **all** cells; controls intracellular antigen (viruses, certain bacteria, hyphal fungi). ECP calls it suppressor-cytotoxic.
+
+**B cells** `[CCP p253-p254]`
+
+- **High-affinity** receptor binds and ingests antigen without presentation; for extracellular antigen.
+- Before exposure: **IgM** receptor. After: **plasma cells** (IgM), or with T-cell help **memory cells**.
+
+**NK cells** `[CCP p254]`
+
+- Large granular lymphocytes, 15 micrometers or more (8-15 in the table).
+- **KIR** recognizes self on MHC class I and **prevents** killing; **KAR** activates and can **override** KIR.
+
+
+#### 6. Neutrophil Disorders
+
+`[ECP p126]`
+
+| Neutrophil disorders linked with periodontal disease | Periodontal diseases linked with neutrophil disorders |
+|---|---|
+| Diabetes mellitus | Acute necrotizing ulcerative gingivitis |
+| Papillon-Lefevre syndrome | Localized juvenile periodontitis |
+| Down syndrome | Prepubertal periodontitis |
+| Chediak-Higashi syndrome | Rapidly progressive periodontitis |
+| Drug-induced agranulocytosis | Refractory periodontitis |
+| Cyclic neutropenia | -- |
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- **14 days** neutrophil, **2 days** monocyte `[CCP p253]`.
+- **CD4 with class II, CD8 with class I** (product is 8) `[CCP p253]`; the multiplication trick is extra.
+- **KIR** keeps, **KAR** kills `[CCP p254]`.
+- Neutrophil: **first** in gingiva and **most** in crevicular fluid `[ECP p124, p134]`.
+
+
+#### 8. Must-Draw Diagram: Family Tree of Immune Cells
+
+Draw the marrow stem cell dividing into myeloid and lymphoid arms, with the thymus for T cells and the tissue forms macrophage, dendritic cell, mast cell and plasma cell `[CCP p251]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Neutrophil vs Macrophage
+
+| Feature | Neutrophil | Macrophage |
+| --- | --- | --- |
+| **Stage** | Acute inflammation | Chronic inflammation |
+| **Maturation** | In marrow, 14 days | In tissue, after 2 days in marrow |
+| **Antigen presentation** | No | Yes, with MHC class II |
+| **Special role** | First cellular defense in the crevice | Links inflammation and immunity |
+| **Source** | CCP p251, p253; ECP p124 | CCP p251, p253; ECP p127 |
+
+
+##### CD4 vs CD8 T Cells
+
+| Feature | CD4 T cell | CD8 T cell |
+| --- | --- | --- |
+| **Name** | Helper | Cytotoxic (suppressor-cytotoxic in ECP) |
+| **Scans** | MHC class II | MHC class I |
+| **Partner cell** | Dendritic cell, macrophage, B cell | All cells |
+| **Task** | Growth and differentiation signals | Kills cells with intracellular antigen |
+| **Source** | CCP p253; ECP p128 | CCP p253; ECP p128 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Family tree of immune cells from the marrow stem cell.
+
+
+### High-Yield Viva Voce Pearls
+- What share of blood leukocytes are neutrophils? (Answer: About two thirds in CCP; 40% to 75% in ECP [CCP p253; ECP p129].)
+- How long does a neutrophil mature in the marrow? (Answer: 14 days [CCP p253].)
+- What is a macrophage? (Answer: A monocyte that has left the blood and differentiated in tissue [CCP p253].)
+- What do mast cell granules contain? (Answer: Histamine, heparin and chemotactic factors for eosinophils and neutrophils [CCP p253].)
+- What are Langerhans cells? (Answer: Dendritic cells of squamous epithelium that carry antigen to lymph nodes [CCP p253].)
+- What does a histiocyte release that harms tissue? (Answer: Matrix metalloproteinases [CCP p253].)
+- Which MHC class does CD4 recognize? (Answer: Class II [CCP p253].)
+- Which cells carry MHC class I? (Answer: All cells [CCP p253].)
+- What does a B cell become? (Answer: A plasma cell or a memory B cell [CCP p253-p254].)
+- What do KIR and KAR do? (Answer: KIR inhibits and KAR activates killing by NK cells [CCP p254].)
+- What are orogranulocytes? (Answer: Neutrophils that reach the oral cavity through the sulcular epithelium [ECP p134].)
+- Give three functions of macrophages. (Answer: Killing bacteria, removing damaged tissue and presenting antigen [ECP p127].)
+- Name three neutrophil disorders linked with periodontal disease. (Answer: Papillon-Lefevre syndrome, Chediak-Higashi syndrome and cyclic neutropenia [ECP p126].)
+- Which is the largest mature leukocyte? (Answer: The monocyte, 12 to 20 micrometers [ECP p129].)
+- What is the CD system? (Answer: Cluster of differentiation, a systematic naming of cell receptors [CCP p251].)
+
+
+---
+
+<a id='etio_ch12_complement_system'></a>
+## The Complement System: Components, Classical & Alternative Pathways, Regulation & Role in Periodontal Defense
+**Category:** Etiology of Periodontal Diseases | **Standard:** 10-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Complement is a network of about 30 membrane receptors and soluble serum glycoproteins, about 5% of serum protein (CCP Reference, p254).
+- C3 is the most important and most abundant component, about one third of the total (CCP p254).
+- Both pathways form a C3 convertase: alternative C3bBb, classical C4bC2b (CCP p254-p255).
+- Classical sequence: C1, C4, C2, C3, C5 to C9; alternative: C3, C5 to C9 (ECP Reference, p123).
+- C3a and C5a are anaphylatoxins; C5a is also the main chemotaxin (CCP p254, p256).
+- iC3b is the opsonin in CCP; ECP names C3b (CCP p254; ECP p123).
+- C5b with C6, C7, C8, C9 forms the membrane attack complex (CCP p256).
+- Deficiency of C1 inactivator causes angioedema (CCP p255).
+
+> [!TIP]
+> **Clinical Pearl:** Swollen lips or eyelids may be angioedema from C1 inactivator deficiency, which often follows an infection (CCP p255).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the complement activation and functions of antibodies. `[ECP p133, Review Question 3]` (Antibodies are in the specific immunity topic.)
+
+### Short Essay (5 marks)
+
+1. Classical and alternative pathways of complement. (Predicted)
+2. Functions of complement. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. What are anaphylatoxins? (Predicted)
+2. What is the membrane attack complex? (Predicted)
+3. What is opsonization? (Predicted)
+
+
+#### 2. Definition and Components
+
+**Complement** `[CCP p254]`
+> "an interacting network of about 30 membrane-associated cell receptors and soluble serum glycoproteins"
+
+- Soluble parts: **3-4 mg/ml**, about **5%** of serum protein. Mostly made in the **liver**, also by macrophages. First seen to lyse cells as a "complement" of antibody `[CCP p254]`.
+- ECP: **nine** major proteins that circulate **inactive** and act as an enzyme **cascade**, like clotting `[ECP p123]`.
+
+**Table 12-2** `[CCP p255]`
+
+| Group | Components (molecular weight in kD; serum level in micrograms per ml) |
+|---|---|
+| **Classical pathway initiators** | C1q (410; 150-180), C1r (85; 50), C1s (85; 100), mannose-binding lectin (400; 1.5-1.8), MASP1 (93; 1.5-12), MASP2 (90; undetermined) |
+| **Convertase formation** | C2 (110; 30), C3 (195; 1200-1300), C4 (210; 400-450), factor B (93; 200-225), factor D (25; 1.5) |
+| **Membrane attack complex** | C5 (205; 80), C6 (128; 75), C7 (121; 55), C8 (155; 80), C9 (79; 200) |
+| **Listed under the same heading** | C1-INA (109; 180), factor I (88-93; 25-35), anaphylatoxin inactivator (310; 30) |
+| **Soluble regulators** | Factor H (150; 500-520), C4BP (570; 200) |
+| **Membrane regulators** | MCP (CD46) and DAF (CD55) on all cells; CR1 (CD35) on phagocytes, B cells, erythrocytes; CR2 (CD21) on B cells |
+| **Opsonic receptors of iC3b** | CR3 (Mac-1), CR4: phagocytes and dendritic cells |
+
+- C3 level: **1.6 mg/ml** in the text `[p254]`, **1.2-1.3 mg/ml** in the table `[p255]`.
+
+
+#### 3. Pathways
+
+**C3** holds an internal **thioester bond** (shared by C4). Splitting gives **C3a** and **C3b** and exposes the bond `[CCP p254]`.
+
+| Feature | Classical | Alternative |
+|---|---|---|
+| **Trigger** | Irritant: antigen-antibody complex, certain membranes, mannans | **Spontaneous** hydrolysis of C3 by water; bacterial surfaces |
+| **Trigger in ECP** | Antibody (IgG, IgM) on bacteria | Bacterial cell wall, **endotoxins**; the text adds antibodies |
+| **Sequence** | C1, C4, C2, C3, C5, C6, C7, C8, C9 | C3, C5, C6, C7, C8, C9 |
+| **C3 convertase** | **C4bC2b** | **C3bBb** |
+| **By-product** | Kinin-like C2a | -- |
+
+`[CCP p254-p255; ECP p123]`
+
+**After C3 convertase, without regulators** `[CCP p256]`
+
+1. **Amplification:** exponential rise of C3b, with C3a.
+2. **C3/C5 convertase** after about **100** C3b molecules. It is very slow: one C5 every **4 minutes** at best.
+3. C5 splits to **C5a** and **C5b**. C5b joins **C6, C7, C8, C9**: the **membrane attack complex** makes a large pore and lyses the cell.
+
+
+#### 4. Functions
+
+| Fragment | Function | Source |
+|---|---|---|
+| **C2a** | Kinin-like: pain, permeability, dilation | `[CCP p254]` |
+| **C3a, C5a** | **Anaphylatoxins**: mast cell secretion of histamine | `[CCP p254; ECP p123]` |
+| **C5a** | Main **chemotaxin**. ECP lists C3a as well | `[CCP p254, p256; ECP p123]` |
+| **iC3b** (CCP), **C3b** (ECP) | **Opsonin** | `[CCP p254; ECP p123]` |
+| **C5b-C9** | Lysis. ECP text prints C1-C9, its flowchart C5-C9 | `[CCP p256; ECP p123]` |
+
+- **ECP's three functions:** chemotaxis and cellular activation, opsonization, cytolysis `[ECP p123]`.
+- Central value: complement lets cells recognize foreign substances **for which they lack receptors** `[CCP p254]`.
+
+
+#### 5. Regulation
+
+`[CCP p255-p256]`
+
+- Six regulators are coded on **chromosome 1**: factor H, MCP, CR1, CR2, DAF, C4BP. Four (factor H, MCP, CR1, C4BP) are **cofactors of factor I**.
+- **Factor H + factor I:** clip C3b to **iC3b**, which can no longer form convertase.
+- **MCP** protects **host cells** from C3b; **DAF** from C3 convertase.
+- **CR1** on phagocytes, B cells and red cells binds C3b on **foreign** particles and turns it to iC3b, which phagocytes ingest: **opsonic phagocytosis**.
+- **C1-INA** controls spontaneous classical activation. Deficiency, often secondary to infection: swollen lips or eyelids (**angioedema**).
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- **C3** is the center `[CCP p254]`.
+- **C3a, C5a** signal; **C3b, iC3b** coat; **C5b** starts the lytic complex `[CCP p254, p256]`.
+- Classical order starts **1, 4, 2, 3** `[ECP p123]`.
+- **MCP protects, CR1 targets** `[CCP p256]`.
+
+
+#### 7. Must-Draw Diagram: Complement Cascade
+
+Draw the classical and alternative arms meeting at C3 convertase, then C3b, C5 convertase and the membrane attack complex, with side arrows for C3a, C5a and opsonization `[CCP p254-p256; ECP p123]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Classical vs Alternative Pathway of Complement
+
+| Feature | Classical pathway | Alternative pathway |
+| --- | --- | --- |
+| **Trigger** | Antigen-antibody complex | Spontaneous C3 hydrolysis, endotoxin |
+| **Starts at** | C1 | C3 |
+| **C3 convertase** | C4bC2b | C3bBb |
+| **End** | Membrane attack complex | Membrane attack complex |
+| **Source** | CCP p254-p256; ECP p123 | CCP p254-p256; ECP p123 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Complement cascade with both pathways and the functions of each fragment.
+
+
+### High-Yield Viva Voce Pearls
+- What is complement? (Answer: A network of about 30 membrane receptors and soluble serum glycoproteins [CCP p254].)
+- Which component is the most important? (Answer: C3 [CCP p254].)
+- Where is complement made? (Answer: Mostly in the liver, and also by macrophages [CCP p254].)
+- What starts the classical pathway? (Answer: An irritant such as an antigen-antibody complex [CCP p255; ECP p123].)
+- What starts the alternative pathway? (Answer: Spontaneous hydrolysis of C3 on surfaces such as bacteria, or endotoxins [CCP p255; ECP p123].)
+- Give the classical sequence. (Answer: C1, C4, C2, C3, C5, C6, C7, C8, C9 [ECP p123].)
+- Name the C3 convertases. (Answer: C4bC2b in the classical and C3bBb in the alternative pathway [CCP p254].)
+- What are the anaphylatoxins? (Answer: C3a and C5a [CCP p254].)
+- Which fragment is the main chemoattractant? (Answer: C5a [CCP p256].)
+- Which fragment opsonizes? (Answer: iC3b in CCP and C3b in ECP [CCP p254; ECP p123].)
+- What is the membrane attack complex? (Answer: C5b with C6, C7, C8 and C9, which forms a large pore in the target membrane [CCP p256].)
+- What is amplification? (Answer: Exponential increase in C3b formation by bound C3 convertase [CCP p256].)
+- What does factor H do? (Answer: It enables factor I to inactivate C3b to iC3b [CCP p256].)
+- What does C1-INA deficiency cause? (Answer: Angioedema, with swollen lips or eyelids [CCP p255].)
+- How do host cells escape complement? (Answer: Through MCP and DAF on their surfaces [CCP p256].)
+
+
+---
+
+<a id='etio_ch12_leukocyte_functions'></a>
+## Leukocyte Functions: Transendothelial Migration, Chemotaxis, Phagocytosis & Neutrophil Killing Mechanisms
+**Category:** Etiology of Periodontal Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Transendothelial migration runs from rolling to the CD31 zipper; defects are associated with aggressive periodontitis (CCP Reference, p256-p257).
+- Selectins mediate rolling; integrins mediate firm adhesion and diapedesis (ECP Reference, p124; CCP p256-p257).
+- IL-8 makes the leukocyte shed L-selectin and upregulate LFA-1, which binds ICAM-2 (CCP p257).
+- Chemotaxis is directed movement along a chemical gradient (ECP p124; CCP p258).
+- Opsonization coats a pathogen with recognizable ligands so that phagocytes can bind and ingest it (CCP p258).
+- Oxidative killing needs oxygen and a redox potential at or above -160 mV (CCP p258).
+- Myeloperoxidase makes hypochlorous acid from hydrogen peroxide and chloride (CCP p259).
+- In the anaerobic pocket nonoxidative killing is of particular importance (CCP p259).
+
+> [!TIP]
+> **Clinical Pearl:** The pocket has little oxygen, so the neutrophil must rely on its granules. Defensins, lysozyme and lactoferrin do the work that hypochlorous acid does elsewhere (CCP p259).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Role of neutrophils in periodontal disease. `[ECP p133, Review Question 2]`
+
+### Short Essay (5 marks)
+
+1. Phagocytosis. (Predicted)
+2. Transendothelial migration. (Predicted)
+3. Oxidative and nonoxidative killing by neutrophils. (Predicted)
+4. Chemotaxis. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Leukotoxin: `[ECP p134 MCQ 7, key (a) kills neutrophils]`
+2. Leukotoxin is released by: `[ECP p134 MCQ 9, key (d) A. actinomycetemcomitans]`
+3. Name the neutrophil granules. (Predicted)
+
+
+#### 2. Definitions
+
+**Transendothelial migration** `[CCP p256]`
+> "Transendothelial migration is a selective interaction between leukocytes and endothelium that results in the leukocyte pushing its way between endothelial cells to exit the blood and enter the tissues."
+
+**Phagocytosis** `[CCP p258]`
+> "Phagocytosis is the process by which cells ingest particles of a size visible to light microscopy."
+
+**Chemotaxis** `[ECP p124]`
+> "It is the directed movement of a cell along a chemical gradient."
+
+**Opsonization** `[ECP p126]`: coating the particle with host serum proteins; the word means "to prepare for eating".
+
+
+#### 3. Transendothelial Migration
+
+`[CCP p256-p258]`
+
+| Step | Event | Molecules |
+|---|---|---|
+| **1. Rolling** | Leukocyte pauses to inspect the wall | **L-selectin** with vascular addressins (CD34) |
+| **2. Insult** | Tissue cells release signals | IL-1 beta, TNF-alpha |
+| **3. Signaling the endothelium** | Mast cells respond to C3a, C5a | IL-1, TNF-alpha, C5a, lipopolysaccharide |
+| **4. Increased rolling** | Longer contact | **P-selectin, E-selectin** |
+| **5. Signal for arrest** | Chemokine binds CXCR2 | **IL-8**: L-selectin shed, LFA-1 up |
+| **6. Strong adhesion** | Rolling stops | **LFA-1 with ICAM-2**; ICAM-1 in prolonged disturbance |
+| **7. Zipper phase** | Slides between endothelial cells | **CD31** to CD31 |
+| **8. Basement membrane** | Pauses, digests it | **uPAR** activates collagenase |
+
+- **Time in blood:** neutrophils and monocytes under **12 hours**; lymphocytes about **30 minutes** at a time, recirculating up to **50 times a day**. Blood holds only **2%** of lymphocytes.
+- **Selectivity:** chemokines decide which cell enters. **Hypoxia** favors IL-8, hence neutrophils. **VLA-4 with VCAM-1** selects monocytes and lymphocytes in chronic inflammation.
+- The **zipper** may limit fluid leakage.
+
+**ECP version** `[ECP p124]`: (1) **selectin-dependent** phase: rolling and margination; (2) **integrin-dependent** phase: diapedesis. P-selectin is stored in **Weibel-Palade bodies**. Integrins: LFA-1, Mac-1 (CD11b/CD18), CD11c/CD18, held in specific granules.
+
+
+#### 4. Chemotaxis
+
+**Chemotaxins for neutrophils (Table 12-3)** `[CCP p258]`
+
+| Chemotaxin | Main source |
+|---|---|
+| **Tumor necrosis factor** | Macrophages, monocytes |
+| **IL-8** | Neutrophils, endothelium |
+| **Platelet-activating factor** | Many cells |
+| **C5a** | Serum or plasma |
+| **Neutrophil chemotactic factor** | Mast cells |
+| **IL-1** | B cells, macrophages |
+| **Interferon-gamma** | Activated T cells |
+| **N-formyl-methionyl peptides** | **Bacteria**: the only class directly from bacteria |
+
+- **Leukotriene B4** is listed with no source printed; ECP gives mast cells, neutrophils and macrophages `[ECP p124]`.
+- Receptors belong to the **G-protein coupled** family. A neutrophil detects a **1%** gradient across its body; movement is random until it is **10-20 micrometers** from the target `[CCP p258]`.
+- It becomes polarized: front **lamellipod**, rear **uropod** `[CCP p258]`.
+
+**Five stages** `[ECP p125]`: gradient forms; receptors detect; receptors move to the front and the cell polarizes; cell crawls up the gradient; movement stops when concentration is constant.
+
+
+#### 5. Phagocytosis and Opsonins
+
+- **Professional phagocytes:** neutrophils and monocytes/macrophages only. The pathogen is trapped in a **phagosome** `[CCP p258]`.
+
+**Table 12-4** `[CCP p261]`
+
+| Target | Opsonin | Receptor | Cell |
+|---|---|---|---|
+| **Gram-negative bacteria** | LPS-binding protein or septin | CD14 | Macrophage; neutrophil if primed by TNF-alpha |
+| **Any particle or cell** | **iC3b** | CR3, CR4 | Neutrophil, macrophage |
+| **Any particle or cell** | **IgG1, IgG2, IgG3** | Fc-gamma RI, RII | Macrophage; neutrophil |
+
+- ECP: two main opsonins, **IgG and C3b**, alone or together. Pseudopodia surround the organism `[ECP p125-p126]`.
+- *A. actinomycetemcomitans* is controlled by neutrophils only when opsonized by **IgG** `[CCP p265]`.
+
+
+#### 6. Killing Mechanisms
+
+**Oxidative (oxygen-dependent)** `[CCP p258-p259; ECP p126]`
+
+1. **Respiratory burst:** more oxygen is consumed.
+2. **NADPH oxidase:** oxygen to **superoxide**.
+3. **Hydrogen peroxide**, spontaneously or by superoxide dismutase; then **hydroxyl radical**, which damages DNA.
+4. **Myeloperoxidase** + hydrogen peroxide + chloride: **hypochlorous acid**, the acid form of the bleach used as an endodontic irrigant.
+
+- ECP divides it into **myeloperoxidase-dependent** and **independent** activity.
+- NADPH oxidase defect: **chronic granulomatous disease**, inconsistently linked with aggressive periodontal disease.
+
+**Nonoxidative** `[CCP p259; ECP p126]`: needs fusion of phagosome and lysosome (**phagolysosome**).
+
+| Granule | CCP contents | ECP contents |
+|---|---|---|
+| **Primary, azurophil** | Alpha-defensins, elastase, proteinase 3, azurocidin, cathepsin G, lysozyme; released minutes later | Myeloperoxidase, lysozyme, acid phosphatase, acid hydrolases |
+| **Secondary, specific** | Lysozyme, lactoferrin; released in under **30 seconds** | Lactoferrin, lysozyme, **azurocidin** |
+| **Tertiary** | Not listed (two main types) | Alkaline phosphatase, collagenase, gelatinase |
+
+- **Conflict kept:** azurocidin is azurophil in CCP, specific in ECP.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- **Selectins roll, integrins stick** `[ECP p124]`.
+- **CD31** is the zipper `[CCP p257]`.
+- **-160 mV** and oxygen for oxidative killing `[CCP p258]`.
+- **Leukotoxin** of *A. actinomycetemcomitans* kills neutrophils `[ECP p134]`.
+
+
+#### 8. Must-Draw Diagram: Neutrophil From Vessel to Kill
+
+Draw a vessel with rolling, arrest and zipper steps, then the polarized neutrophil following a gradient, engulfing a bacterium, and the phagolysosome with oxidative and nonoxidative killing `[CCP p257-p259; ECP p124-p126]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Oxidative vs Nonoxidative Killing
+
+| Feature | Oxidative | Nonoxidative |
+| --- | --- | --- |
+| **Needs** | Oxygen and suitable redox potential | Phagosome-lysosome fusion |
+| **Agents** | Superoxide, hydrogen peroxide, hypochlorous acid | Defensins, lysozyme, lactoferrin, elastase |
+| **In the pocket** | May be suboptimal | Of particular importance |
+| **Source** | CCP p258-p259; ECP p126 | CCP p259; ECP p126 |
+
+
+##### Selectin Phase vs Integrin Phase
+
+| Feature | Selectin-dependent | Integrin-dependent |
+| --- | --- | --- |
+| **Event** | Rolling and margination | Firm adhesion and diapedesis |
+| **On leukocyte** | L-selectin | LFA-1, Mac-1, CD11c/CD18 |
+| **On endothelium** | P-selectin, E-selectin | ICAM-2, ICAM-1 |
+| **Source** | CCP p256; ECP p124 | CCP p257; ECP p124 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Neutrophil rolling, arrest, migration, chemotaxis, phagocytosis and killing.
+
+
+### High-Yield Viva Voce Pearls
+- Define transendothelial migration. (Answer: Selective leukocyte-endothelium interaction by which the leukocyte pushes between endothelial cells into the tissues [CCP p256].)
+- Which molecules cause rolling? (Answer: Selectins: L-, P- and E-selectin [CCP p256; ECP p124].)
+- What does IL-8 do to the leukocyte? (Answer: Makes it shed L-selectin and upregulate LFA-1 [CCP p257].)
+- What does LFA-1 bind? (Answer: ICAM-2, and ICAM-1 in prolonged disturbance [CCP p257].)
+- What is the CD31 zipper? (Answer: CD31 of leukocyte and endothelium bind and guide the cell between endothelial cells [CCP p257].)
+- Where is P-selectin stored? (Answer: In Weibel-Palade bodies of endothelial cells [ECP p124].)
+- Define chemotaxis. (Answer: Directed movement of a cell along a chemical gradient [ECP p124].)
+- Which chemotaxins come directly from bacteria? (Answer: N-formyl-methionyl peptides [CCP p258].)
+- What does opsonization mean? (Answer: To prepare for eating; coating a particle with serum proteins [ECP p126].)
+- Name the main opsonins. (Answer: IgG and C3b in ECP; iC3b, IgG and LPS-binding protein in CCP [CCP p261; ECP p126].)
+- What is the respiratory burst? (Answer: Increased oxygen consumption by stimulated phagocytes [ECP p126].)
+- What does myeloperoxidase make? (Answer: Hypochlorous acid [CCP p259; ECP p126].)
+- Which disease follows NADPH oxidase deficiency? (Answer: Chronic granulomatous disease [CCP p259].)
+- Why is nonoxidative killing important in the pocket? (Answer: The subgingival environment is highly anaerobic [CCP p259].)
+- What do azurophil granules contain? (Answer: Defensins, elastase and cathepsin G in CCP; myeloperoxidase and acid hydrolases in ECP [CCP p259; ECP p126].)
+- Which immunoglobulin lets neutrophils control A. actinomycetemcomitans? (Answer: IgG [CCP p265].)
+
+
+---
+
+<a id='etio_ch12_specific_immunity'></a>
+## Specific Immunity: Antigen Presentation, MHC, Co-Stimulation, T-Cell & B-Cell Responses, Immunoglobulins
+**Category:** Etiology of Periodontal Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- The MHC lies on the short arm of chromosome 6 and codes class I, II and III molecules (CCP Reference, p260).
+- Professional antigen-presenting cells: peripheral dendritic cells, monocyte derivatives and B cells (CCP p260).
+- Without co-stimulation (B7 with CD28) a T cell becomes unresponsive or dies (CCP p261).
+- Four phases: clonal selection, expansion, contraction and memory (CCP p262).
+- Primary response takes 8-14 days; secondary 1-3 days (CCP p262).
+- High IL-12 favors Th1 (intracellular); low IL-12 favors Th2 (extracellular); Th3 is antiinflammatory (CCP p264).
+- Nine immunoglobulin isotypes; IgM is primary, IgG and IgE inflammatory, IgA antiinflammatory and mucosal (CCP p264-p265).
+- Immunoglobulin is Y-shaped, with Fc and Fab parts, made by plasma cells (ECP Reference, p131).
+
+> [!TIP]
+> **Clinical Pearl:** Cyclosporin works by blocking T-cell activation at calcineurin (CCP p264). The same drug is known to enlarge the gingiva, so ask transplant patients about it (gingival effect: extra to this chapter).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the complement activation and functions of antibodies. `[ECP p133, Review Question 3]` (Complement is in its own topic.)
+
+### Short Essay (5 marks)
+
+1. Immunoglobulins. (Predicted)
+2. T-cell subsets. (Predicted)
+3. Antigen presentation and co-stimulation. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. The predominant immunoglobulin in sulcular fluid is: `[ECP p134 MCQ 2, key (b) IgG]`
+2. Primary and secondary immune response. (Predicted)
+3. What is clonal expansion? (Predicted)
+
+
+#### 2. Antigen Processing and Presentation
+
+**Major histocompatibility complex:** 6p21.3 `[CCP p260]`
+
+| Class | Role |
+|---|---|
+| **I** | On **all** cells; intracellular (self) antigen to **CD8** and NK cells |
+| **II** | On **professional** presenting cells (HLA-DP, DQ, DR); extracellular antigen to **CD4** |
+| **III** | Complement factors **B, C2, C4** |
+
+- Macrophages need more than **20 hours** to process and present. Peptide joins class II in the multilaminar compartment (MIIC).
+- MHC molecules are highly **pleomorphic**: people bind different peptides, which protects the species and causes **transplant rejection** `[CCP p260-p261]`.
+
+**Co-stimulation** `[CCP p261]`: the second signal, which confirms an undesirable antigen.
+
+| Presenting cell | Factor (as printed) | Responding cell | Receptor |
+|---|---|---|---|
+| APC | B7-2 (CD86) | CD4 and CD8 T cells | CD28 |
+| APC | B7-2 (CD80) | Activated T cells | CD28 |
+| Nonprofessional APC | B7-3 | T cells | CD28 |
+| Stimulated B cell | CD70 | CD4 T cells | CD27 |
+
+- The text names **B7-1** and B7-2; the second row is probably B7-1.
+- **Three functions:** resists **apoptosis**; raises growth factor receptors; **shortens** time to trigger (amplification).
+- **Toll-like receptors** sense conserved bacterial parts such as lipopolysaccharide and raise B7.
+
+
+#### 3. Phases of the Specific Response
+
+`[CCP p261-p262]`
+
+1. **Clonal selection:** cells with the right receptor.
+2. **Clonal expansion:** **100 to 5000 times** more cells.
+3. **Clonal contraction:** apoptosis over several weeks; over **95%** of specific T cells lost.
+4. **Memory:** an expanded clone is kept, sustained by follicular dendritic cells.
+
+| Feature | Primary response | Secondary response |
+|---|---|---|
+| **Measurable** | **8-14 days** | **1-3 days** |
+| **Duration** | Shorter | Longer |
+| **Strength** | Lower titer | Higher titer, better specificity |
+
+- **Titer:** reciprocal dilution of antibody that detects a standard amount of antigen. **Vaccination** develops immunity after an adequate secondary response (booster).
+
+
+#### 4. T-Cell Responses
+
+**Activation** `[CCP p262-p264]`
+
+1. **Adhesion:** LFA-1 with ICAM-1.
+2. **Scanning:** CD4 or CD8 helps the T-cell receptor (3000-50,000 per cell, low affinity). Contact must last **2-20 hours**.
+3. **Co-stimulation:** B7 with CD28.
+4. **Differentiation:** kinases (Lck, Fyn, ZAP), phospholipase C, DAG and IP3, calcium, **calcineurin**, NF-AT; then **IL-2** and its receptor drive proliferation.
+
+- **Cyclosporin A and tacrolimus** activate **immunophilins**, which block calcineurin.
+
+**Subsets** `[CCP p264]`
+
+| Subset | Favored by | Cytokines | Role |
+|---|---|---|---|
+| **Th0** | IL-1 beta signal | IL-2, interferon-gamma, IL-4 | Precursor |
+| **Th1** | **High IL-12**, interferon-gamma | IL-2, interferon-gamma | Intracellular antigen, altered cells |
+| **Th2** | **Low IL-12**, IL-4 | IL-4, IL-10 | Extracellular antigen, proinflammatory |
+| **Th3** | -- | TGF-beta | Antiinflammatory, mucosal IgA |
+
+- **ECP** `[p128]`: TH (CD4) cells release IL-2 and interferon; TS (CD8) cells release IL-4 and IL-5. In adult periodontitis TH increase and TS decrease with inflammation. (CCP gives IL-4 to Th2, a CD4 subset.)
+
+
+#### 5. B-Cell Responses
+
+`[CCP p264-p265]`
+
+- **T-independent:** IgM only, low affinity, no memory. **T-dependent:** memory pathway with **isotype switching**.
+- **Activators:** T-cell Gp39 with CD40; Gp34 with OX40. Gp39 gene mutation: **X-linked hyperimmunoglobulinemia M** syndrome.
+- **Switch factors:** Th1 (IL-2, interferon-gamma) and Th2 (IL-4, IL-10) toward IgG or IgE; Th3 (TGF-beta) toward **IgA**.
+- Plasma cells lose surface immunoglobulin and CD40, and secrete.
+
+
+#### 6. Immunoglobulins
+
+**Definition** `[ECP p131]`
+> "Immunoglobulins or antibodies are glycoproteins, which represent the components of adaptive immune system"
+
+- **Y-shaped:** the tail (heavy chain ends) is **Fc**, the complement binding site; the rest has light chains and **Fab**, the antigen binding site `[ECP p131]`. About **20-25%** of serum protein `[CCP p264]`.
+
+**Table 12-6** `[CCP p265]`
+
+| Property | IgG1 | IgG2 | IgG3 | IgG4 | IgM | IgA1 | IgA2 | IgD | IgE |
+|---|---|---|---|---|---|---|---|---|---|
+| Serum (mg/ml) | 9 | 3 | 1 | 0.5 | 1.5 | 3 | 0.5 | 0.03 | 0.00005 |
+| Weight (kD) | 146 | 146 | 170 | 146 | 970 | 160 | 160 | 184 | 188 |
+| Complement (classical) | ++ | + | +++ | No | +++ | No | No | No | No |
+| Opsonin alone | + | No | + | + | No | No | No | No | No |
+| Special | -- | -- | -- | -- | Naive B cell | Mucosa | Mucosa | Naive B cell | Mast cells ++++, eosinophils ++ |
+
+- IgG2 is listed as an opsonin in Table 12-4 `[p261]` but not in Table 12-6 `[p265]`.
+
+| Class | Function (ECP p133) |
+|---|---|
+| **IgG** | Only maternal immunoglobulin; binds organisms for phagocytosis; most reactions |
+| **IgA** | Secretions; coats mucosa and stops penetration |
+| **IgM** | Primary response, made in the fetus; stronger than IgG in opsonization and killing |
+| **IgD** | Unknown |
+| **IgE** | Immediate hypersensitivity |
+
+- **Conflict kept:** ECP Table 8.5 says IgM is **more** effective than IgG in opsonization `[p133]`; ECP text calls it **less** effective `[p128]`; CCP says IgM has **no direct** opsonization `[p265]`.
+- IgD: ECP unknown; CCP believes it helps **B-cell responses** `[p265]`.
+- **IgA** is antiinflammatory: no complement, no direct opsonin; three times more is made daily than all others together `[CCP p265]`.
+- **Functions:** complement activation, opsonization, antigen binding, neutralizing viruses and toxins, hypersensitivity types I-III `[ECP p131]`.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- **Select, expand, contract, remember** `[CCP p262]`.
+- **IL-12 high: Th1** `[CCP p264]`.
+- **IgM first, IgG most, IgA mucosa, IgE mast cell** `[CCP p265; ECP p133]`.
+- No B7, no T-cell response `[CCP p261]`.
+
+
+#### 8. Must-Draw Diagram: T-Cell Help and Antibody Classes
+
+Draw the presenting cell with MHC II and B7 facing the CD4 cell with its receptor and CD28; then Th0 dividing into Th1, Th2 and Th3, and the B cell switching to IgG, IgE or IgA; beside it the Y-shaped antibody `[CCP p263-p266; ECP p131]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Th1 vs Th2 Cells
+
+| Feature | Th1 | Th2 |
+| --- | --- | --- |
+| **Favored by** | High IL-12, interferon-gamma | Low IL-12, IL-4 |
+| **Cytokines** | IL-2, interferon-gamma | IL-4, IL-10 |
+| **Target** | Intracellular antigens, altered cells | Extracellular antigens |
+| **In the gingiva (ECP)** | Regulates cell-mediated activity | Controls local antibody |
+| **Source** | CCP p264-p265; ECP p129 | CCP p264-p265; ECP p129 |
+
+
+##### Primary vs Secondary Immune Response
+
+| Feature | Primary response | Secondary response |
+| --- | --- | --- |
+| **Exposure** | First | Later, same antigen |
+| **Onset** | 8-14 days | 1-3 days |
+| **Titer** | Lower | Higher |
+| **Immunoglobulin** | IgM | IgG, IgE or IgA from memory cells |
+| **Source** | CCP p262, p265 | CCP p262, p265 |
+
+
+##### MHC Class I vs Class II
+
+| Feature | Class I | Class II |
+| --- | --- | --- |
+| **Found on** | All cells | Professional antigen-presenting cells |
+| **Antigen** | Intracellular | Extracellular |
+| **Presents to** | CD8 T cells, NK cells | CD4 T cells |
+| **Source** | CCP p260 | CCP p260 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Antigen presentation with co-stimulation, T-helper subsets, isotype switching and antibody structure.
+
+
+### High-Yield Viva Voce Pearls
+- Where is the MHC located? (Answer: On the short arm of chromosome 6 [CCP p260].)
+- Name the professional antigen-presenting cells. (Answer: Peripheral dendritic cells, monocyte derivatives and B cells [CCP p260].)
+- What is co-stimulation? (Answer: The second signal that confirms to the T cell that it has recognized an undesirable antigen [CCP p261].)
+- What happens without co-stimulation? (Answer: The T cell becomes unresponsive or dies by apoptosis [CCP p261].)
+- Name the four phases of a specific response. (Answer: Clonal selection, expansion, contraction and memory [CCP p262].)
+- How long does a primary response take? (Answer: 8 to 14 days [CCP p262].)
+- What is titer? (Answer: The reciprocal dilution of antibody needed to detect a standardized amount of antigen [CCP p262].)
+- Which cytokine decides between Th1 and Th2? (Answer: IL-12; high levels favor Th1 [CCP p264].)
+- How does cyclosporin suppress immunity? (Answer: It activates immunophilins, which diminish calcineurin action [CCP p264].)
+- How many immunoglobulin isotypes do humans have? (Answer: Nine [CCP p264].)
+- Which immunoglobulin crosses to the fetus? (Answer: IgG, the only maternal immunoglobulin [ECP p133].)
+- Which immunoglobulin protects mucosa? (Answer: IgA [CCP p265; ECP p133].)
+- Which immunoglobulin acts in immediate hypersensitivity? (Answer: IgE [ECP p133].)
+- What are Fc and Fab? (Answer: Fc is the tail with the complement binding site; Fab binds antigen [ECP p131].)
+- What is isotype switching? (Answer: The change of B cells in the memory pathway from IgM to other isotypes, with T-cell help [CCP p265].)
+- Which immunoglobulin has the highest serum level? (Answer: IgG1, 9 mg/ml [CCP p265].)
+
+
+---
+
+<a id='etio_ch12_cytokines_hypersensitivity'></a>
+## Immunology of Periodontal Disease: Cytokines, Hypersensitivity Reactions, Humoral & Cellular Response to Plaque
+**Category:** Etiology of Periodontal Diseases | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Cytokines are cell regulators of proliferation, growth and activation; chemokines attract cells (ECP Reference, p123).
+- IL-1 is the key mediator: osteoclast activation, more PGE2, IL-6 and TNF-alpha (ECP p124, p127).
+- IL-8 is a potent neutrophil chemotaxin; IL-10 and TGF-beta are antiinflammatory (ECP p124).
+- IL-1B is the most potent bone-resorbing interleukin (ECP p134).
+- Four types of hypersensitivity: anaphylactic, cytotoxic, immune complex (Arthus), cell-mediated (ECP p130-p131).
+- IgG is the predominant antibody to plaque; it opsonizes and activates complement (ECP p128).
+- Host response affects bacterial colonization, invasion, tissue destruction, and healing with fibrosis (ECP p133).
+- Localized juvenile periodontitis: neutrophil chemotactic defect and antibodies to A. actinomycetemcomitans (ECP p133).
+
+> [!TIP]
+> **Clinical Pearl:** The same IL-1 and TNF that call in the defenders also switch on osteoclasts. Lasting inflammation costs bone (ECP p124, p127).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the immunology of periodontal disease. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Hypersensitivity reactions in periodontal disease. (Predicted)
+2. Cytokines in periodontal disease. (Predicted)
+3. Humoral immune response to plaque. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. The most potent bone resorbing interleukin is: `[ECP p134 MCQ 8, key (b) IL-1B]`
+2. Cells that produce PGE2 in the periodontium: `[ECP p134 MCQ 10, key (d) macrophages and fibroblasts]`
+3. Delayed hypersensitivity is likely in periodontitis because subjects have: `[ECP p134 MCQ 6, key (c) T lymphocytes sensitized to bacterial plaque antigens]`
+
+
+#### 2. Cytokines
+
+**Definition** `[ECP p123]`
+> "Cytokines are cell regulators that have a major influence on the cell proliferation, cell growth, cell activation and others."
+
+**Table 8.1** `[ECP p124]`
+
+| Mediator | Origin | Effect |
+|---|---|---|
+| **IL-1** | Macrophages, fibroblasts, monocytes, epithelial cells | Activates **osteoclasts**; more PGE2 from fibroblasts; more IL-6 and TNF-alpha |
+| **IL-6** | Macrophages, fibroblasts, epithelial cells | Acute phase proteins; bone resorption; B-cell activation and IgG; T-cell activation |
+| **IL-8** | Macrophages, fibroblasts, platelets, endothelial and epithelial cells | Potent **neutrophil chemotaxin** |
+| **IL-10** | T and B lymphocytes | **Antiinflammatory**; suppresses cytokines |
+| **TGF-beta** | Most cells | **Antiinflammatory**; collagen synthesis and repair |
+| **TNF-alpha** | Macrophages, monocytes, epithelial cells, T cells | Phagocytosis, IL-1 synthesis, bone resorption, acute phase proteins |
+| **PGE2** | Macrophages, monocytes, neutrophils, mast cells, epithelial cells | Permeability and dilation; neutrophil chemotaxis; bone resorption |
+| **GM-CSF** | Epithelial cells, monocytes, endothelial cells, fibroblasts | More neutrophils released; more chemotaxis |
+
+- **Adhesion molecules** help host cells stick to each other and to matrix: ICAM-I and II, ELAM-I, LFA-I `[ECP p123]`.
+
+
+#### 3. Hypersensitivity Reactions
+
+**Definition:** a direct effect of an immune reaction to a foreign antigen that results in significant tissue damage `[ECP p130]`.
+
+| Type | Mechanism | Mediators or example |
+|---|---|---|
+| **I. Anaphylactic** | Antigen joins two **IgE** antibodies (Fab) fixed to a **mast cell** or basophil. Skin: cutaneous; intravenous: systemic | **Histamine** (permeability), alpha 2-macroglobulins (collagenase activation), **SRS-A** (smooth muscle contraction), bradykinin (permeability) |
+| **II. Cytotoxic** | **IgG or IgM** reacts with antigen bound to **cells**: lysis; lysosomal enzymes from neutrophils | Pemphigus (cell membrane), pemphigoid (basement membrane) |
+| **III. Immune complex (Arthus)** | High, persistent antigen; **IgG or IgM** complexes in and around small vessels; complement | Inflammation, hemorrhage, necrosis |
+| **IV. Cell-mediated, delayed** | **T lymphocytes**; no circulating antibody | T cells sensitized to plaque antigens |
+
+`[ECP p130-p131, p134]`
+
+- As printed, evidence suggests an "important role" for **cytotoxic** reactions in gingivitis and periodontitis `[ECP p131]`.
+
+
+#### 4. Humoral Response to Plaque
+
+**Seven steps** `[ECP p128]`
+
+1. Plaque antigens diffuse through the junctional epithelium.
+2. **Langerhans cells** capture and process them.
+3. Presenting cells leave in the **lymphatics**.
+4. In the **lymph node** they stimulate lymphocytes.
+5. **Plasma cells** make specific antibody, which returns by blood.
+6. Antibody enters the crevice in the **transudate**.
+7. Result: killing, aggregation, precipitation, detoxification, opsonization, phagocytosis.
+
+- Main antibody **IgG**; small amounts of **IgM**, more a complement activator than an opsonin.
+
+**How antibodies act** `[ECP p128]`
+
+- **On bacteria:** opsonize; activate neutrophil enzyme secretion; block attachment; activate complement; inhibit metabolism.
+- **On soluble factors:** neutralize toxins; inhibit enzymes.
+
+
+#### 5. Cell-Mediated Response
+
+- Contact between **cytotoxic T cells** and the target; effective against persistent antigens, virus-infected cells and tumor cells `[ECP p128]`.
+- **Local response** `[ECP p129]`: steps 1-4 as above; specific B and T cells multiply in the node and enter the blood; they **home** back to the periodontium. Local antibody is controlled by **type 2** helper cells, cell-mediated activity by **type 1**.
+
+
+#### 6. Influence of the Host Response
+
+**Box 8.1** `[ECP p133]`
+
+| Stage | Host effect |
+|---|---|
+| **Bacterial colonization** | Antibody and complement in crevicular fluid inhibit adherence and coaggregation; lysis |
+| **Bacterial invasion** | Antibody-complement and neutrophil lysis lower counts |
+| **Tissue destruction** | Antibody-mediated hypersensitivity, cell-mediated responses, collagenase activation |
+| **Healing and fibrosis** | Lymphocytes and macrophages release factors that attract and activate fibroblasts |
+
+**Table 8.3: immune findings** `[ECP p133]`
+
+| Disease | Finding |
+|---|---|
+| **ANUG** | Neutrophil chemotactic defects; antibody to *P. intermedia* and intermediate-sized spirochetes |
+| **Pregnancy gingivitis** | No significant findings |
+| **Adult periodontitis** | Antibody to *P. gingivalis* and others; immune complexes in tissue; cell-mediated immunity |
+| **Localized juvenile periodontitis** | Chemotactic defect, depressed phagocytosis; antibody to *A. actinomycetemcomitans*; GP110 receptor defect |
+| **Generalized juvenile periodontitis** | Chemotactic defect, depressed phagocytosis; antibody to *P. gingivalis* |
+| **Prepubertal periodontitis** | Neutrophil and monocyte chemotactic defects |
+| **Rapidly progressing periodontitis** | Suppressed or enhanced chemotaxis; antibody to several gram-negative bacteria |
+| **Refractory periodontitis** | Reduced neutrophil chemotaxis |
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- **I: IgE. II: cells. III: complexes. IV: T cells** `[ECP p130-p131]`.
+- **IL-1B** resorbs bone best `[ECP p134]`.
+- **IL-10 and TGF-beta** calm; the others inflame `[ECP p124]`.
+- **LJP:** antibody to Aa. **GJP:** antibody to *P. gingivalis* `[ECP p133]`.
+
+
+#### 8. Must-Draw Diagram: Humoral Response to Plaque
+
+Draw the crevice, a Langerhans cell taking antigen to the lymph node, plasma cells making IgG, and antibody returning by blood into the crevicular fluid; number the seven steps `[ECP p128]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Humoral vs Cell-Mediated Response
+
+| Feature | Humoral | Cell-mediated |
+| --- | --- | --- |
+| **Cells** | B lymphocytes, plasma cells | T lymphocytes |
+| **Weapon** | Antibody | Direct contact |
+| **Good against** | Bacteria and toxins | Persistent antigen, virus-infected and tumor cells |
+| **Local control** | Type 2 helper cells | Type 1 helper cells |
+| **Source** | ECP p128-p130 | ECP p128-p130 |
+
+
+##### Localized vs Generalized Juvenile Periodontitis: Immune Findings
+
+| Feature | Localized | Generalized |
+| --- | --- | --- |
+| **Neutrophils** | Chemotactic defect, depressed phagocytosis | Chemotactic defect, depressed phagocytosis |
+| **Antibody to** | A. actinomycetemcomitans | P. gingivalis |
+| **Receptor** | GP110 defect | Not described |
+| **Source** | ECP p133 | ECP p133 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Seven steps of the systemic humoral response to plaque.
+
+
+### High-Yield Viva Voce Pearls
+- What are cytokines? (Answer: Cell regulators with a major influence on cell proliferation, growth and activation [ECP p123].)
+- Which interleukin is the most potent bone resorber? (Answer: IL-1B [ECP p134].)
+- Give three effects of IL-1. (Answer: Osteoclast activation, more PGE2 from fibroblasts and more IL-6 [ECP p124].)
+- Which cytokine is a potent neutrophil chemotaxin? (Answer: IL-8 [ECP p124].)
+- Name two antiinflammatory cytokines. (Answer: IL-10 and TGF-beta [ECP p124].)
+- Which cells make PGE2 in the periodontium? (Answer: Macrophages and fibroblasts [ECP p134].)
+- Name the four types of hypersensitivity. (Answer: Anaphylactic, cytotoxic, immune complex and cell-mediated [ECP p130-p131].)
+- Which antibody acts in type I? (Answer: IgE [ECP p130].)
+- Give an example of type II. (Answer: Pemphigus or pemphigoid [ECP p131].)
+- What is the Arthus reaction? (Answer: Type III, tissue damage from antigen-antibody complexes around small vessels with complement activation [ECP p131].)
+- Which cells act in type IV? (Answer: T lymphocytes [ECP p131].)
+- Which antibody predominates against plaque? (Answer: IgG [ECP p128].)
+- Which cell captures plaque antigen in the epithelium? (Answer: The Langerhans cell [ECP p128].)
+- What is the immune finding in localized juvenile periodontitis? (Answer: Neutrophil chemotactic defect with raised antibody to A. actinomycetemcomitans [ECP p133].)
+- How does the host response aid healing? (Answer: Lymphocytes and macrophages release factors that attract and activate fibroblasts [ECP p133].)
 
 
 ---
@@ -38737,6 +39883,35 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Family likeness | Shared environment (Hawaii) `[CCP p243]` | Shared genes (twins) `[CCP p243]` | Both kept |
 | Segregation analysis | Separate from twin studies `[CCP p235]` | Twin study under the same entry `[ECP p593]` | CCP and ECP differ |
 | HLA-DR4 | More prevalent (Katz) `[CCP p240]` | No association `[CCP p240]` | Unsettled |
+
+
+#### 50. Etiology, Ch 12 Immunity and Inflammation: Numbers & Conflicts
+
+| Parameter | Value | Source |
+|---|---|---|
+| Neutrophils | **4000-8000**; two thirds of leukocytes | `[CCP p250, p253]` |
+| Marrow time | Neutrophil **14 days**, monocyte **2 days** | `[CCP p253]` |
+| Complement | **5%** of serum protein; C3 one third of it | `[CCP p254]` |
+| Oxidative killing | Redox potential **-160 mV** or above | `[CCP p258]` |
+| Clonal expansion; contraction | **100-5000 times**; over **95%** lost | `[CCP p262]` |
+| Primary; secondary response | **8-14 days**; **1-3 days** | `[CCP p262]` |
+| Immunoglobulin | **20-25%** of serum protein; **9** isotypes | `[CCP p264]` |
+| Hypersensitivity | **4** types | `[ECP p130-p131]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Neutrophil size | 9-10 micrometers `[p250]` | 10-15 `[p129]` | Both kept |
+| Complement opsonin | iC3b `[p254]` | C3b `[p123]` | Both kept |
+| Lytic components | C5b-C9 `[p256]` | Text C1-C9; flowchart C5-C9 `[p123]` | ECP differs from itself |
+| Neutrophil granules | Two main types `[p259]` | Three types `[p126]` | Both kept |
+| Azurocidin | Azurophil granule `[p259]` | Specific granule `[p126]` | Conflict kept |
+| IL-4 source | Th2, a CD4 subset `[p264]` | TS (CD8) cells `[p128]` | Conflict kept |
+| IgM as opsonin | No direct opsonization `[p265]` | Less than IgG `[p128]`; more than IgG `[p133]` | Conflict, also inside ECP |
+| IgG2 as opsonin | Yes `[p261]`; no `[p265]` | IgG in general `[p126]` | Conflict inside CCP |
+| IgD | Helps B-cell response `[p265]` | Unknown `[p133]` | Both kept |
+| C3 level | 1.6 mg/ml `[p254]`; 1.2-1.3 `[p255]` | Not stated | Conflict inside CCP |
+| NK cell size | 15 micrometers or more `[p253]`; 8-15 `[p250]` | Not stated | Conflict inside CCP |
+| Oral species | More than 500 `[p175]` | Over 300 `[p121]`; about 400 `[p98]` | All kept |
 
 
 ### High-Yield Viva Voce Pearls
