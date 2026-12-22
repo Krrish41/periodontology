@@ -3825,6 +3825,270 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Also scaffolds (ECP p542)."
             }
         ]
+    },
+    "etio_ch09_plaque_structure_biofilm": {
+        "title": "Types of Dental Plaque",
+        "types": [
+            {
+                "name": "Coronal plaque",
+                "badge": "Supragingival",
+                "hemodynamics": "Tooth surface only",
+                "summary": "Gram-positive, 50% matrix (ECP p92)."
+            },
+            {
+                "name": "Marginal plaque",
+                "badge": "Supragingival",
+                "hemodynamics": "Gingival margin",
+                "summary": "Initiates gingivitis (CCP p178)."
+            },
+            {
+                "name": "Tooth-associated",
+                "badge": "Subgingival, attached",
+                "hemodynamics": "Gram-positive",
+                "summary": "Calculus and root caries (CCP p178; ECP p93)."
+            },
+            {
+                "name": "Epithelium-associated",
+                "badge": "Subgingival",
+                "hemodynamics": "Gram-negative, motile",
+                "summary": "Gingivitis and periodontitis (ECP p93)."
+            },
+            {
+                "name": "Connective tissue-associated",
+                "badge": "Subgingival",
+                "hemodynamics": "In tissue",
+                "summary": "Seen in ANUG and localized aggressive periodontitis (ECP p93)."
+            },
+            {
+                "name": "Unattached",
+                "badge": "Subgingival",
+                "hemodynamics": "Loose",
+                "summary": "Rapid destruction (ECP p94)."
+            },
+            {
+                "name": "Peri-implant plaque",
+                "badge": "Third group",
+                "hemodynamics": "Around implants",
+                "summary": "Flora like that of teeth (ECP p92; CCP p178)."
+            }
+        ]
+    },
+    "etio_ch09_plaque_formation": {
+        "title": "Microbial Complexes",
+        "types": [
+            {
+                "name": "Independent",
+                "badge": "Early",
+                "hemodynamics": "A. naeslundii, A. viscosus",
+                "summary": "Outside defined complexes (CCP p183)."
+            },
+            {
+                "name": "Purple",
+                "badge": "Early",
+                "hemodynamics": "A. odontolyticus",
+                "summary": "ECP adds Veillonella parvula (CCP p183; ECP p100)."
+            },
+            {
+                "name": "Yellow",
+                "badge": "Early",
+                "hemodynamics": "Streptococci",
+                "summary": "S. sanguis, S. oralis, S. mitis (CCP p183; ECP p100)."
+            },
+            {
+                "name": "Green",
+                "badge": "Late",
+                "hemodynamics": "E. corrodens, Capnocytophaga",
+                "summary": "With Aa serotype a; the ECP list differs (CCP p183)."
+            },
+            {
+                "name": "Orange",
+                "badge": "Late",
+                "hemodynamics": "Fusobacterium, Prevotella",
+                "summary": "With Campylobacter (CCP p183)."
+            },
+            {
+                "name": "Red",
+                "badge": "Late",
+                "hemodynamics": "P. gingivalis, T. forsythia, T. denticola",
+                "summary": "Bleeding on probing (CCP p183)."
+            }
+        ]
+    },
+    "etio_ch09_biofilm_behavior_translocation": {
+        "title": "Types of Infection and Gene Exchange",
+        "types": [
+            {
+                "name": "Endogenous",
+                "badge": "Resident flora",
+                "hemodynamics": "Overgrowth",
+                "summary": "May infect other organs (ECP p101)."
+            },
+            {
+                "name": "Opportunistic",
+                "badge": "Avirulent turns virulent",
+                "hemodynamics": "Compromised host",
+                "summary": "Local or systemic compromise (ECP p101)."
+            },
+            {
+                "name": "Exogenous",
+                "badge": "Not resident",
+                "hemodynamics": "Acquired",
+                "summary": "Some clones of Aa and P. gingivalis (ECP p101)."
+            },
+            {
+                "name": "Conjugation",
+                "badge": "Gene exchange",
+                "hemodynamics": "Sex pilus",
+                "summary": "Direct interbacterial connection (CCP p191)."
+            },
+            {
+                "name": "Transformation",
+                "badge": "Gene exchange",
+                "hemodynamics": "DNA from environment",
+                "summary": "Enters the chromosome (CCP p191)."
+            },
+            {
+                "name": "Quorum sensing",
+                "badge": "Communication",
+                "hemodynamics": "Signal threshold",
+                "summary": "Switches genes on (CCP p190-p191)."
+            }
+        ]
+    },
+    "etio_ch09_microbial_specificity": {
+        "title": "Plaque Hypotheses and Criteria",
+        "types": [
+            {
+                "name": "Nonspecific",
+                "badge": "Theilade, 1986",
+                "hemodynamics": "Bulk of plaque",
+                "summary": "Entire flora is noxious (CCP p193; ECP p97)."
+            },
+            {
+                "name": "Specific",
+                "badge": "Loesche, 1976",
+                "hemodynamics": "Certain organisms",
+                "summary": "Accepted after Aa in aggressive disease (CCP p194; ECP p97)."
+            },
+            {
+                "name": "Environmental",
+                "badge": "Haffajee, 1991",
+                "hemodynamics": "Entire microbiota",
+                "summary": "Fits chronic periodontitis best (ECP p97)."
+            },
+            {
+                "name": "Ecological",
+                "badge": "Habitat change",
+                "hemodynamics": "Overgrowth",
+                "summary": "Flora is a result of the environment (CCP p190)."
+            },
+            {
+                "name": "Koch",
+                "badge": "1870s",
+                "hemodynamics": "Four postulates",
+                "summary": "Do not fit mixed infection (CCP p195; ECP p98)."
+            },
+            {
+                "name": "Socransky",
+                "badge": "1977",
+                "hemodynamics": "Five criteria",
+                "summary": "Used for periodontal pathogens (CCP p195; ECP p98)."
+            }
+        ]
+    },
+    "etio_ch09_microbiota_health_disease": {
+        "title": "Flora by Clinical State",
+        "types": [
+            {
+                "name": "Health",
+                "badge": "75% gram-positive",
+                "hemodynamics": "S. sanguis, Actinomyces",
+                "summary": "Facultative cocci and rods (CCP p195-p196)."
+            },
+            {
+                "name": "Chronic gingivitis",
+                "badge": "56% : 44%",
+                "hemodynamics": "Mixed",
+                "summary": "59% facultative, 41% anaerobic (CCP p196)."
+            },
+            {
+                "name": "Pregnancy gingivitis",
+                "badge": "Hormone fed",
+                "hemodynamics": "P. intermedia",
+                "summary": "Steroids act as growth factors (CCP p196)."
+            },
+            {
+                "name": "Chronic periodontitis",
+                "badge": "90% anaerobic",
+                "hemodynamics": "P. gingivalis, T. forsythia",
+                "summary": "75% gram-negative (CCP p197)."
+            },
+            {
+                "name": "Localized aggressive",
+                "badge": "Up to 90%",
+                "hemodynamics": "A. actinomycetemcomitans",
+                "summary": "Capnophilic rods (CCP p198)."
+            },
+            {
+                "name": "Necrotizing disease",
+                "badge": "Tissue invasion",
+                "hemodynamics": "Spirochetes",
+                "summary": "With P. intermedia (CCP p198)."
+            },
+            {
+                "name": "Periimplantitis",
+                "badge": "Complex",
+                "hemodynamics": "Pathogens plus staphylococci",
+                "summary": "Also Pseudomonas, Candida (CCP p199-p200)."
+            }
+        ]
+    },
+    "etio_ch09_key_periodontal_pathogens": {
+        "title": "Key Periodontal Pathogens",
+        "types": [
+            {
+                "name": "A. actinomycetemcomitans",
+                "badge": "Capnophilic rod",
+                "hemodynamics": "Leukotoxin",
+                "summary": "Star-shaped colony (CCP p201)."
+            },
+            {
+                "name": "P. gingivalis",
+                "badge": "Black pigmented",
+                "hemodynamics": "Gingipains",
+                "summary": "Capsule and fimbriae (CCP p201; ECP p102)."
+            },
+            {
+                "name": "T. forsythia",
+                "badge": "Spindle",
+                "hemodynamics": "Sialidase",
+                "summary": "14 days to grow (CCP p201; ECP p103)."
+            },
+            {
+                "name": "T. denticola",
+                "badge": "Spirochete",
+                "hemodynamics": "Msp",
+                "summary": "Travels through viscous fluid (CCP p203; ECP p102)."
+            },
+            {
+                "name": "C. rectus",
+                "badge": "Motile vibrio",
+                "hemodynamics": "Leukotoxin",
+                "summary": "Polar flagellum (CCP p202)."
+            },
+            {
+                "name": "F. nucleatum",
+                "badge": "Cigar shape",
+                "hemodynamics": "Bridge organism",
+                "summary": "Apoptosis of leukocytes (CCP p202)."
+            },
+            {
+                "name": "P. micros",
+                "badge": "Gram-positive coccus",
+                "hemodynamics": "Cell wall",
+                "summary": "Rough and smooth types (CCP p202; ECP p104)."
+            }
+        ]
     }
 }
 
@@ -8521,6 +8785,392 @@ COMPARISON_PAIRS = [
                 "Triplet state"
             ]
         ]
+    },
+    {
+        "id": "comp_supragingival_vs_subgingival_plaque",
+        "title": "Supragingival vs Subgingival Plaque",
+        "table": [
+            [
+                "**Feature**",
+                "**Supragingival plaque**",
+                "**Subgingival plaque**"
+            ],
+            [
+                "**Position**",
+                "At or above the gingival margin",
+                "Below the margin, in sulcus or pocket"
+            ],
+            [
+                "**Matrix**",
+                "50%",
+                "Little or none"
+            ],
+            [
+                "**Flora**",
+                "Mostly gram-positive",
+                "Mostly gram-negative"
+            ],
+            [
+                "**Motility and oxygen**",
+                "Few motile; aerobic unless thick",
+                "Motile common; anaerobic areas"
+            ],
+            [
+                "**Metabolism**",
+                "Carbohydrates",
+                "Proteins"
+            ],
+            [
+                "**Minerals from**",
+                "Saliva",
+                "Crevicular fluid"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tooth_associated_vs_tissue_associated_subgingival_",
+        "title": "Tooth-Associated vs Tissue-Associated Subgingival Plaque",
+        "table": [
+            [
+                "**Feature**",
+                "**Tooth-associated**",
+                "**Tissue-associated**"
+            ],
+            [
+                "**Matrix**",
+                "Adherent, similar to supragingival",
+                "No definite matrix, loose"
+            ],
+            [
+                "**Flora**",
+                "Gram-positive rods and cocci, filaments",
+                "Gram-negative rods, flagellates, spirochetes"
+            ],
+            [
+                "**Reaches junctional epithelium**",
+                "No",
+                "Yes"
+            ],
+            [
+                "**Penetrates**",
+                "Cementum",
+                "Epithelium and connective tissue"
+            ],
+            [
+                "**Result**",
+                "Calculus, root caries",
+                "Tissue destruction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_early_vs_late_plaque_colonizers",
+        "title": "Early vs Late Plaque Colonizers",
+        "table": [
+            [
+                "**Feature**",
+                "**Early (primary)**",
+                "**Late (secondary)**"
+            ],
+            [
+                "**Examples**",
+                "S. sanguis, A. viscosus",
+                "P. intermedia, F. nucleatum, P. gingivalis"
+            ],
+            [
+                "**Gram and oxygen**",
+                "Gram-positive, facultative",
+                "Gram-negative, anaerobic"
+            ],
+            [
+                "**Bind to**",
+                "Pellicle receptors",
+                "Bacteria already in plaque"
+            ],
+            [
+                "**Complex**",
+                "Independent, yellow, purple",
+                "Green, orange, red"
+            ],
+            [
+                "**Energy**",
+                "Sugars",
+                "Amino acids and peptides"
+            ]
+        ]
+    },
+    {
+        "id": "comp_reversible_vs_irreversible_bacterial_adhesion",
+        "title": "Reversible vs Irreversible Bacterial Adhesion",
+        "table": [
+            [
+                "**Feature**",
+                "**Reversible**",
+                "**Irreversible**"
+            ],
+            [
+                "**Position**",
+                "Secondary minimum, 5-20 nm",
+                "Primary minimum, under 2 nm"
+            ],
+            [
+                "**Forces**",
+                "Van der Waals and electrostatic",
+                "Hydrogen bonds, ion pairs, steric interaction"
+            ],
+            [
+                "**Strength**",
+                "Weak",
+                "Firm"
+            ],
+            [
+                "**Favored by**",
+                "Smooth surface under shear",
+                "Rough surface that shelters bacteria"
+            ]
+        ]
+    },
+    {
+        "id": "comp_biofilm_vs_planktonic_bacteria",
+        "title": "Biofilm vs Planktonic Bacteria",
+        "table": [
+            [
+                "**Feature**",
+                "**Biofilm**",
+                "**Planktonic**"
+            ],
+            [
+                "**State**",
+                "Adherent to a surface, in a matrix",
+                "Free floating in saliva or crevicular fluid"
+            ],
+            [
+                "**Antibiotic resistance**",
+                "1000 to 1500 times higher",
+                "Baseline"
+            ],
+            [
+                "**Growth**",
+                "Slower",
+                "Faster"
+            ],
+            [
+                "**Communication and gene exchange**",
+                "Easy, signals stay concentrated",
+                "Signals dissolve in the surroundings"
+            ]
+        ]
+    },
+    {
+        "id": "comp_one_stage_full_mouth_disinfection_vs_quadrant_root",
+        "title": "One-Stage Full-Mouth Disinfection vs Quadrant Root Planing",
+        "table": [
+            [
+                "**Feature**",
+                "**One-stage full-mouth**",
+                "**Quadrant by quadrant**"
+            ],
+            [
+                "**Time**",
+                "Within 24 hours",
+                "2-week intervals"
+            ],
+            [
+                "**Niches treated**",
+                "Pockets, tongue, mucosa, saliva, tonsils",
+                "Pockets of one quadrant"
+            ],
+            [
+                "**Chlorhexidine**",
+                "1% gel in all pockets, antiseptic brushing and rinsing",
+                "Not described"
+            ],
+            [
+                "**Result**",
+                "Better attachment, depth and flora",
+                "Risk of recolonization from untreated sites"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nonspecific_vs_specific_plaque_hypothesis",
+        "title": "Nonspecific vs Specific Plaque Hypothesis",
+        "table": [
+            [
+                "**Feature**",
+                "**Nonspecific**",
+                "**Specific**"
+            ],
+            [
+                "**Proposed by (ECP)**",
+                "Theilade, 1986",
+                "Loesche, 1976"
+            ],
+            [
+                "**Pathogenic plaque**",
+                "All plaque, equally",
+                "Only certain plaque"
+            ],
+            [
+                "**Decided by**",
+                "Total bulk",
+                "Specific microorganisms"
+            ],
+            [
+                "**Treatment**",
+                "Reduce plaque to a minimum",
+                "Eliminate or reduce specific pathogens"
+            ],
+            [
+                "**Status**",
+                "Discarded, but basis of daily treatment",
+                "Accepted in its place"
+            ]
+        ]
+    },
+    {
+        "id": "comp_koch_s_postulates_vs_socransky_s_criteria",
+        "title": "Koch's Postulates vs Socransky's Criteria",
+        "table": [
+            [
+                "**Feature**",
+                "**Koch**",
+                "**Socransky**"
+            ],
+            [
+                "**Association**",
+                "Routinely isolated from diseased individuals",
+                "Increased at diseased sites"
+            ],
+            [
+                "**Culture**",
+                "Pure culture required",
+                "Not required"
+            ],
+            [
+                "**Animals**",
+                "Similar disease and recovery of the organism",
+                "Capable of causing disease in animal models"
+            ],
+            [
+                "**Extra criteria**",
+                "None",
+                "Elimination, host response, virulence factors"
+            ],
+            [
+                "**Suits**",
+                "Single-organism infection, such as caries by S. mutans",
+                "Mixed infection of periodontitis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_microbiota_of_chronic_vs_localized_aggressive_peri",
+        "title": "Microbiota of Chronic vs Localized Aggressive Periodontitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Chronic periodontitis**",
+                "**Localized aggressive periodontitis**"
+            ],
+            [
+                "**Signature**",
+                "P. gingivalis, T. forsythia, Treponema",
+                "A. actinomycetemcomitans, up to 90% of the flora"
+            ],
+            [
+                "**Flora**",
+                "90% anaerobic, 75% gram-negative",
+                "Capnophilic and anaerobic gram-negative rods"
+            ],
+            [
+                "**P. gingivalis (Table 9-2)**",
+                "Over 50% of patients",
+                "Occasionally isolated"
+            ],
+            [
+                "**Host**",
+                "Broad susceptibility factors",
+                "Neutrophil defects common"
+            ],
+            [
+                "**Therapy point**",
+                "Debridement and hygiene",
+                "Debridement with systemic antibiotics"
+            ]
+        ]
+    },
+    {
+        "id": "comp_flora_of_healthy_vs_diseased_implants",
+        "title": "Flora of Healthy vs Diseased Implants",
+        "table": [
+            [
+                "**Feature**",
+                "**Healthy periimplant pocket**",
+                "**Periimplantitis**"
+            ],
+            [
+                "**Cells**",
+                "Mostly coccoid",
+                "Rods, motile organisms, spirochetes"
+            ],
+            [
+                "**Oxygen**",
+                "Low anaerobic to aerobic ratio",
+                "Mostly anaerobic gram-negative"
+            ],
+            [
+                "**Pathogens**",
+                "Low detection",
+                "Conventional periodontal pathogens"
+            ],
+            [
+                "**Unusual species**",
+                "Staphylococci also reported on implants",
+                "Pseudomonas, enterobacteria, Candida, staphylococci"
+            ]
+        ]
+    },
+    {
+        "id": "comp_p_gingivalis_vs_a_actinomycetemcomitans",
+        "title": "P. gingivalis vs A. actinomycetemcomitans",
+        "table": [
+            [
+                "**Feature**",
+                "**P. gingivalis**",
+                "**A. actinomycetemcomitans**"
+            ],
+            [
+                "**Oxygen**",
+                "Obligate anaerobe",
+                "Capnophilic, 5-10% carbon dioxide"
+            ],
+            [
+                "**Colony**",
+                "Black-brown on blood agar",
+                "White, translucent, star-shaped center"
+            ],
+            [
+                "**Energy**",
+                "Strongly proteolytic",
+                "Saccharolytic"
+            ],
+            [
+                "**Main weapon**",
+                "Gingipains, capsule, fimbriae",
+                "Leukotoxin"
+            ],
+            [
+                "**Typing**",
+                "Capsule types",
+                "Serotypes a to e"
+            ],
+            [
+                "**Disease**",
+                "Chronic periodontitis",
+                "Localized aggressive periodontitis"
+            ]
+        ]
     }
 ]
 
@@ -9378,6 +10028,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Used after scaling; no heat is felt.",
         "diagnosis": "Antimicrobial photodynamic therapy.",
         "viva_pearl": "The dye stays 2 minutes and the fiber goes 1 mm short of the pocket (ECP p537)."
+    },
+    {
+        "id": "spot_corncob_plaque",
+        "title": "Filament Covered With Round Cells",
+        "clue": "Scanning view of old supragingival plaque near the margin.",
+        "diagnosis": "Corncob formation.",
+        "viva_pearl": "Cocci held by coaggregation on a central filament (CCP p183, p185)."
+    },
+    {
+        "id": "spot_star_colony",
+        "title": "Translucent Colony With a Star Inside",
+        "clue": "Grown with vancomycin and bacitracin in 5-10% carbon dioxide.",
+        "diagnosis": "Aggregatibacter actinomycetemcomitans.",
+        "viva_pearl": "Primary agent of most localized aggressive periodontitis (CCP p198, p201)."
+    },
+    {
+        "id": "spot_black_colony",
+        "title": "Black Colonies on Blood Agar",
+        "clue": "Strongly proteolytic anaerobe.",
+        "diagnosis": "Porphyromonas gingivalis.",
+        "viva_pearl": "The pigment comes from hemin; Prevotella is also dark (CCP p201-p202)."
+    },
+    {
+        "id": "spot_plaque_strip",
+        "title": "Plastic Strip, Half Rough and Half Smooth, on an Incisor",
+        "clue": "The rough half carries thicker plaque after 3 days.",
+        "diagnosis": "Effect of surface roughness on plaque.",
+        "viva_pearl": "Threshold average roughness is about 0.2 micrometers (CCP p185-p186)."
     }
 ]
 

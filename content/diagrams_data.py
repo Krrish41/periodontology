@@ -7015,6 +7015,437 @@ _SCHEMATICS = {
 <text x="552.0" y="345.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Genetic therapies</text>
 <text x="320" y="374" font-size="9" fill="#6d28d9" text-anchor="middle" font-weight="bold">Periodontal uses: hypersensitivity, nanorobotic dentifrices, drug delivery, bone regeneration</text>
 <text x="320.0" y="410" font-size="9" fill="#64748b" text-anchor="middle">Photodynamic therapy = dye + light + oxygen; an adjunct to mechanical therapy</text>
+</svg>""",
+    "etio_ch09_plaque_structure_biofilm": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subgingival Plaque Zones and the Biofilm (after CCP p177-p180; ECP p92-p93)</text>
+<path d="M40,50 L110,50 L110,150 L104,350 L40,350 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="72" y="90" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Enamel</text>
+<text x="70" y="250" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Root</text>
+<path d="M196,120 Q170,112 162,140 L150,300 L108,316 L107,350 L250,350 L250,120 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<text x="214" y="150" font-size="9.5" fill="#831843" text-anchor="middle" font-weight="bold">Gingiva</text>
+<rect x="108" y="328" width="142" height="22" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<text x="180" y="343" font-size="9" fill="#57534e" text-anchor="middle" font-weight="bold">Bone</text>
+<circle cx="114" cy="80" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="114" cy="92" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="121" cy="86" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="114" cy="104" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="121" cy="98" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="114" cy="116" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="122" cy="110" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="115" cy="128" r="4" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<line x1="112" y1="150" x2="124.0" y2="150.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="112" y1="168" x2="124.0" y2="168.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="112" y1="186" x2="124.0" y2="186.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="112" y1="204" x2="124.0" y2="204.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="112" y1="222" x2="124.0" y2="222.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="112" y1="240" x2="124.0" y2="240.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="112" y1="258" x2="124.0" y2="258.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+<line x1="128" y1="160" x2="136.7" y2="165.0" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="128" y1="178" x2="136.7" y2="183.0" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="128" y1="196" x2="136.7" y2="201.0" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="128" y1="214" x2="136.7" y2="219.0" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="128" y1="232" x2="136.7" y2="237.0" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="128" y1="250" x2="136.7" y2="255.0" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M126,154 q4,-6 8,0 q4,6 8,0" fill="none" stroke="#6d28d9" stroke-width="1.8"/>
+<path d="M126,180 q4,-6 8,0 q4,6 8,0" fill="none" stroke="#6d28d9" stroke-width="1.8"/>
+<path d="M126,206 q4,-6 8,0 q4,6 8,0" fill="none" stroke="#6d28d9" stroke-width="1.8"/>
+<path d="M126,232 q4,-6 8,0 q4,6 8,0" fill="none" stroke="#6d28d9" stroke-width="1.8"/>
+<path d="M126,258 q4,-6 8,0 q4,6 8,0" fill="none" stroke="#6d28d9" stroke-width="1.8"/>
+<line x1="150" y1="170" x2="154.5" y2="177.8" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="150" y1="192" x2="154.5" y2="199.8" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="150" y1="214" x2="154.5" y2="221.8" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="150" y1="236" x2="154.5" y2="243.8" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="150" y1="258" x2="154.5" y2="265.8" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="118" cy="298" r="4" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+<circle cx="126" cy="300" r="4" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+<circle cx="134" cy="297" r="4" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+<circle cx="142" cy="294" r="4" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+<line x1="182" y1="220" x2="188.9" y2="225.8" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="196" y1="232" x2="202.9" y2="237.8" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="210" y1="244" x2="216.9" y2="249.8" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="150" y1="326" x2="159.0" y2="326.0" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="174" y1="326" x2="183.0" y2="326.0" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="198" y1="326" x2="207.0" y2="326.0" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="262" y1="76" x2="124" y2="86" stroke="#1e3a8a" stroke-width="1.1"/>
+<polygon points="124.0,86.0 130.6,88.4 130.2,82.7" fill="#1e3a8a"/>
+<text x="266" y="79" font-size="9" fill="#1e293b" text-anchor="start">Supragingival</text>
+<line x1="262" y1="176" x2="126" y2="186" stroke="#1d4ed8" stroke-width="1.1"/>
+<polygon points="126.0,186.0 132.6,188.4 132.2,182.7" fill="#1d4ed8"/>
+<text x="266" y="179" font-size="9" fill="#1e293b" text-anchor="start">Tooth attached</text>
+<line x1="262" y1="206" x2="144" y2="206" stroke="#6d28d9" stroke-width="1.1"/>
+<polygon points="144.0,206.0 150.4,208.9 150.4,203.1" fill="#6d28d9"/>
+<text x="266" y="209" font-size="9" fill="#1e293b" text-anchor="start">Unattached</text>
+<line x1="262" y1="236" x2="158" y2="236" stroke="#b45309" stroke-width="1.1"/>
+<polygon points="158.0,236.0 164.4,238.9 164.4,233.1" fill="#b45309"/>
+<text x="266" y="239" font-size="9" fill="#1e293b" text-anchor="start">Epithelium associated</text>
+<line x1="262" y1="264" x2="214" y2="250" stroke="#b91c1c" stroke-width="1.1"/>
+<polygon points="214.0,250.0 219.3,254.5 220.9,249.0" fill="#b91c1c"/>
+<text x="266" y="267" font-size="9" fill="#1e293b" text-anchor="start">In connective tissue</text>
+<line x1="262" y1="296" x2="146" y2="296" stroke="#475569" stroke-width="1.1"/>
+<polygon points="146.0,296.0 152.4,298.9 152.4,293.1" fill="#475569"/>
+<text x="266" y="299" font-size="9" fill="#1e293b" text-anchor="start">Leukocyte layer</text>
+<line x1="262" y1="324" x2="206" y2="325" stroke="#b45309" stroke-width="1.1"/>
+<polygon points="206.0,325.0 212.4,327.7 212.3,322.0" fill="#b45309"/>
+<text x="266" y="327" font-size="9" fill="#1e293b" text-anchor="start">On bone surface</text>
+<text x="508" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Biofilm cross-section</text>
+<rect x="392" y="60" width="232" height="26" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.2" rx="0"/>
+<text x="508" y="77" font-size="9" fill="#0c4a6e" text-anchor="middle">Moving fluid layer (saliva)</text>
+<rect x="392" y="86" width="232" height="16" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1.2" rx="0"/>
+<text x="508" y="98" font-size="8.5" fill="#0c4a6e" text-anchor="middle">Stationary sublayer</text>
+<path d="M400,250 L400,150 Q400,112 428,112 Q456,112 452,150 L446,250 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M470,250 L466,160 Q464,120 500,120 Q532,120 526,164 L520,250 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M546,250 L542,150 Q544,110 582,112 Q616,112 614,150 L616,250 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<circle cx="416" cy="140" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="430" cy="132" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="424" cy="160" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="436" cy="176" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="418" cy="196" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="430" cy="216" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="488" cy="146" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="504" cy="140" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="496" cy="170" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="510" cy="186" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="486" cy="206" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="502" cy="226" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="566" cy="138" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="586" cy="130" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="576" cy="160" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="596" cy="176" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="566" cy="198" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="586" cy="220" r="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/>
+<line x1="459" y1="106" x2="459" y2="240" stroke="#0369a1" stroke-width="2"/>
+<polygon points="459.0,240.0 461.9,233.6 456.1,233.6" fill="#0369a1"/>
+<line x1="534" y1="106" x2="534" y2="240" stroke="#0369a1" stroke-width="2"/>
+<polygon points="534.0,240.0 536.9,233.6 531.1,233.6" fill="#0369a1"/>
+<rect x="392" y="250" width="232" height="18" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="0"/>
+<text x="508" y="263" font-size="9" fill="#92400e" text-anchor="middle">Tooth surface with pellicle</text>
+<text x="392" y="288" font-size="9" fill="#1e293b" text-anchor="start">Blue arrows: water channels, the primitive circulation</text>
+<text x="392" y="302" font-size="9" fill="#1e293b" text-anchor="start">Red cells: microcolonies</text>
+<text x="392" y="316" font-size="9" fill="#1e293b" text-anchor="start">Yellow: matrix (dextran, glycoprotein, EPS)</text>
+<text x="392" y="330" font-size="9" fill="#1e293b" text-anchor="start">Deep zone: least oxygen</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Marginal plaque: gingivitis. Tooth associated: calculus, root caries. Tissue associated: periodontitis</text>
+</svg>""",
+    "etio_ch09_plaque_formation": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stages of Plaque Formation and Growth Curve (after CCP p180-p186)</text>
+<rect x="20" y="270" width="320" height="26" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="0"/>
+<text x="180" y="287" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Enamel</text>
+<rect x="20" y="260" width="320" height="10" fill="#99f6e4" stroke="#0f766e" stroke-width="1.2" rx="0"/>
+<text x="80" y="312" font-size="9" fill="#0f766e" text-anchor="middle" font-weight="bold">Pellicle with receptors</text>
+<text x="56" y="56" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Transport</text>
+<circle cx="56" cy="80" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<line x1="56" y1="92" x2="56" y2="130" stroke="#0369a1" stroke-width="1.3" stroke-dasharray="3,3"/>
+<polygon points="56.0,130.0 58.9,123.6 53.1,123.6" fill="#0369a1"/>
+<text x="56" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">Brownian, flow,</text>
+<text x="56" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">sedimentation,</text>
+<text x="56" y="170" font-size="8.5" fill="#1e293b" text-anchor="middle">chemotaxis</text>
+<text x="136" y="56" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Adhesion</text>
+<circle cx="136" cy="222" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<line x1="136" y1="232" x2="136" y2="256" stroke="#0369a1" stroke-width="1.3"/>
+<polygon points="136.0,256.0 138.9,249.6 133.1,249.6" fill="#0369a1"/>
+<line x1="146" y1="256" x2="146" y2="232" stroke="#0369a1" stroke-width="1.3"/>
+<polygon points="146.0,232.0 143.1,238.4 148.9,238.4" fill="#0369a1"/>
+<text x="136" y="196" font-size="8.5" fill="#1e293b" text-anchor="middle">Reversible,</text>
+<text x="136" y="208" font-size="8.5" fill="#1e293b" text-anchor="middle">5-20 nm</text>
+<text x="214" y="56" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Attachment</text>
+<circle cx="200" cy="252" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="216" cy="252" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="232" cy="252" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="214" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">Adhesin to</text>
+<text x="214" y="236" font-size="8.5" fill="#1e293b" text-anchor="middle">receptor</text>
+<text x="300" y="56" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Colonization</text>
+<circle cx="272" cy="252" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="288" cy="252" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="304" cy="252" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<circle cx="320" cy="252" r="8" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2"/>
+<line x1="280" y1="240" x2="280.0" y2="188.0" stroke="#15803d" stroke-width="6" stroke-linecap="round"/>
+<line x1="298" y1="240" x2="298.0" y2="188.0" stroke="#15803d" stroke-width="6" stroke-linecap="round"/>
+<line x1="316" y1="240" x2="316.0" y2="188.0" stroke="#15803d" stroke-width="6" stroke-linecap="round"/>
+<line x1="272" y1="180" x2="279.0" y2="167.9" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="287" y1="180" x2="294.0" y2="167.9" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="302" y1="180" x2="309.0" y2="167.9" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/>
+<line x1="317" y1="180" x2="324.0" y2="167.9" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/>
+<path d="M276,152 q4,-6 8,0 q4,6 8,0 q4,-6 8,0 q4,6 8,0 q4,-6 8,0" fill="none" stroke="#6d28d9" stroke-width="1.8"/>
+<text x="300" y="82" font-size="8.5" fill="#b91c1c" text-anchor="middle">Late: P. gingivalis,</text>
+<text x="300" y="94" font-size="8.5" fill="#b91c1c" text-anchor="middle">T. denticola</text>
+<text x="300" y="110" font-size="8.5" fill="#15803d" text-anchor="middle">Bridge: F. nucleatum (green)</text>
+<text x="300" y="126" font-size="8.5" fill="#1e3a8a" text-anchor="middle">Early: streptococci (blue)</text>
+<line x1="380" y1="300" x2="622" y2="300" stroke="#475569" stroke-width="1.6"/>
+<line x1="380" y1="300" x2="380" y2="130" stroke="#475569" stroke-width="1.6"/>
+<path d="M380,300 L412,286 L445,245 L477,199 L510,162 L542,157 L607,153" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<text x="412.4" y="314" font-size="8.5" fill="#1e293b" text-anchor="middle">Day 1</text>
+<text x="444.8" y="314" font-size="8.5" fill="#1e293b" text-anchor="middle">Day 2</text>
+<text x="477.2" y="314" font-size="8.5" fill="#1e293b" text-anchor="middle">Day 3</text>
+<text x="509.6" y="314" font-size="8.5" fill="#1e293b" text-anchor="middle">Day 4</text>
+<text x="542.0" y="314" font-size="8.5" fill="#1e293b" text-anchor="middle">Day 5</text>
+<text x="606.8" y="314" font-size="8.5" fill="#1e293b" text-anchor="middle">Day 7</text>
+<text x="498" y="56" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Crown covered by plaque</text>
+<text x="452" y="293" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">under 3%</text>
+<text x="536" y="146" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">30% at day 4</text>
+<text x="500" y="84" font-size="8.5" fill="#1e293b" text-anchor="middle">Generation time: 1 hour, then 12 hours by day 3</text>
+<text x="500" y="98" font-size="8.5" fill="#1e293b" text-anchor="middle">Night: growth halves</text>
+<rect x="20" y="326" width="290" height="42" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="341" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Threshold roughness: Ra 0.2 micrometers</text>
+<text x="165.0" y="353" font-size="8.5" fill="#1e293b" text-anchor="middle">Rough surfaces win over surface free energy</text>
+<rect x="330" y="326" width="290" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="341" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Red complex</text>
+<text x="475.0" y="353" font-size="8.5" fill="#1e293b" text-anchor="middle">P. gingivalis, T. forsythia, T. denticola: bleeding on probing</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Gram-positive facultative cocci give way to gram-negative anaerobes</text>
+</svg>""",
+    "etio_ch09_biofilm_behavior_translocation": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Biofilm Resistance and Intraoral Translocation (after CCP p190-p192; ECP p101)</text>
+<text x="160" y="48" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Why a biofilm resists drugs</text>
+<rect x="20" y="58" width="280" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="73" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1. Slow growth</text>
+<text x="160.0" y="85" font-size="8.5" fill="#1e293b" text-anchor="middle">Less susceptible to many antibiotics</text>
+<rect x="20" y="102" width="280" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="117" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">2. Ion-exchange matrix</text>
+<text x="160.0" y="129" font-size="8.5" fill="#1e293b" text-anchor="middle">Charged agents never reach the depth</text>
+<rect x="20" y="146" width="280" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="161" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">3. Trapped enzymes</text>
+<text x="160.0" y="173" font-size="8.5" fill="#1e293b" text-anchor="middle">Beta-lactamase and others; macrolides escape</text>
+<rect x="20" y="190" width="280" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="205" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">4. Efflux pumps</text>
+<text x="160.0" y="217" font-size="8.5" fill="#1e293b" text-anchor="middle">Super-resistant cells push the drug out</text>
+<rect x="20" y="234" width="280" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="249" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">5. Quorum sensing and gene exchange</text>
+<text x="160.0" y="261" font-size="8.5" fill="#1e293b" text-anchor="middle">Resistance genes switched on and shared</text>
+<text x="160" y="292" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1000 to 1500 times more resistant</text>
+<text x="480" y="48" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Five niches</text>
+<line x1="480" y1="164" x2="480" y2="82" stroke="#0369a1" stroke-width="1.3"/>
+<line x1="480" y1="164" x2="380" y2="130" stroke="#0369a1" stroke-width="1.3"/>
+<line x1="480" y1="164" x2="580" y2="130" stroke="#0369a1" stroke-width="1.3"/>
+<line x1="480" y1="164" x2="400" y2="230" stroke="#0369a1" stroke-width="1.3"/>
+<line x1="480" y1="164" x2="560" y2="230" stroke="#0369a1" stroke-width="1.3"/>
+<circle cx="480" cy="164" r="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+<text x="480" y="161" font-size="9" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Saliva,</text>
+<text x="480" y="173" font-size="9" fill="#0c4a6e" text-anchor="middle" font-weight="bold">instruments</text>
+<rect x="420" y="58" width="120" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="73" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Teeth, implants</text>
+<rect x="330" y="112" width="96" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="378.0" y="127" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Pocket</text>
+<rect x="534" y="112" width="92" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="580.0" y="127" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Mucosa</text>
+<rect x="346" y="220" width="104" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="398.0" y="235" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Tongue</text>
+<rect x="510" y="220" width="104" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="562.0" y="235" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Tonsils</text>
+<text x="480" y="268" font-size="9.5" fill="#1e293b" text-anchor="middle">Untreated sites reinfect treated sites</text>
+<text x="480" y="282" font-size="9" fill="#1e293b" text-anchor="middle">Probe: Aa. Explorer, floss: S. mutans</text>
+<rect x="20" y="306" width="600" height="72" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="321" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">One-stage full-mouth disinfection (Leuven)</text>
+<text x="320.0" y="333" font-size="8.5" fill="#1e293b" text-anchor="middle">1. Scaling and root planing of the whole mouth within 24 hours</text>
+<text x="320.0" y="344.5" font-size="8.5" fill="#1e293b" text-anchor="middle">2. 1% chlorhexidine gel in every pocket</text>
+<text x="320.0" y="356.0" font-size="8.5" fill="#1e293b" text-anchor="middle">3. Antiseptic tongue brushing      4. Antiseptic mouth rinse</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Transmission is transfer of the organism; contagion is the likelihood of disease after it</text>
+</svg>""",
+    "etio_ch09_microbial_specificity": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">What Makes Plaque Pathogenic (after CCP p192-p193; ECP p97-p98)</text>
+<g fill-opacity="0.55">
+<circle cx="100" cy="130" r="58" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="172" cy="130" r="58" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="136" cy="192" r="58" fill="#fef08a" stroke="#ca8a04" stroke-width="1.2"/>
+</g>
+<text x="76" y="112" font-size="9.5" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Susceptible</text>
+<text x="76" y="124" font-size="9.5" fill="#0c4a6e" text-anchor="middle" font-weight="bold">host</text>
+<text x="198" y="112" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Pathogens in</text>
+<text x="198" y="124" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">numbers</text>
+<text x="136" y="218" font-size="9.5" fill="#713f12" text-anchor="middle" font-weight="bold">Few beneficial</text>
+<text x="136" y="230" font-size="9.5" fill="#713f12" text-anchor="middle" font-weight="bold">bacteria</text>
+<text x="136" y="154" font-size="9.5" fill="#111827" text-anchor="middle" font-weight="bold">Active</text>
+<text x="136" y="166" font-size="9.5" fill="#111827" text-anchor="middle" font-weight="bold">disease</text>
+<rect x="20" y="268" width="232" height="38" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="136.0" y="283" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Nonspecific (Theilade): all plaque</text>
+<text x="136.0" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">Bulk decides</text>
+<rect x="20" y="312" width="232" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="136.0" y="327" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Specific (Loesche): certain plaque</text>
+<text x="136.0" y="339" font-size="8.5" fill="#1e293b" text-anchor="middle">Specific organisms decide</text>
+<rect x="20" y="356" width="232" height="38" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="136.0" y="371" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Environmental (Haffajee)</text>
+<text x="136.0" y="383" font-size="8.5" fill="#1e293b" text-anchor="middle">The entire microbiota has a role</text>
+<rect x="380" y="42" width="130" height="24" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="445.0" y="57" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Microbial plaque</text>
+<line x1="420" y1="67" x2="350" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="350.0,88.0 356.9,88.9 355.3,83.4" fill="#475569"/>
+<line x1="470" y1="67" x2="530" y2="88" stroke="#475569" stroke-width="1.6"/>
+<polygon points="530.0,88.0 524.9,83.2 523.0,88.6" fill="#475569"/>
+<rect x="290" y="90" width="110" height="24" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="345.0" y="105" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Quantity</text>
+<rect x="476" y="90" width="110" height="24" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="105" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Quality</text>
+<line x1="345" y1="115" x2="345" y2="134" stroke="#475569" stroke-width="1.6"/>
+<polygon points="345.0,134.0 347.9,127.6 342.1,127.6" fill="#475569"/>
+<rect x="290" y="136" width="110" height="24" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="345.0" y="151" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Gingivitis</text>
+<line x1="531" y1="115" x2="531" y2="134" stroke="#475569" stroke-width="1.6"/>
+<polygon points="531.0,134.0 533.9,127.6 528.1,127.6" fill="#475569"/>
+<rect x="470" y="136" width="122" height="24" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="151" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Virulence factors</text>
+<line x1="510" y1="161" x2="338" y2="192" stroke="#475569" stroke-width="1.6"/>
+<polygon points="338.0,192.0 344.8,193.7 343.8,188.1" fill="#475569"/>
+<line x1="531" y1="161" x2="456" y2="192" stroke="#475569" stroke-width="1.6"/>
+<polygon points="456.0,192.0 463.0,192.2 460.8,186.9" fill="#475569"/>
+<line x1="550" y1="161" x2="568" y2="192" stroke="#475569" stroke-width="1.6"/>
+<polygon points="568.0,192.0 567.3,185.0 562.3,187.9" fill="#475569"/>
+<rect x="272" y="194" width="122" height="72" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="333.0" y="209" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Enzymes</text>
+<text x="333.0" y="221" font-size="8" fill="#1e293b" text-anchor="middle">Collagenase, elastase</text>
+<text x="333.0" y="232.5" font-size="8" fill="#1e293b" text-anchor="middle">Hyaluronidase</text>
+<text x="333.0" y="244.0" font-size="8" fill="#1e293b" text-anchor="middle">Trypsin-like, antibody,</text>
+<text x="333.0" y="255.5" font-size="8" fill="#1e293b" text-anchor="middle">complement proteases</text>
+<rect x="402" y="194" width="104" height="72" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="454.0" y="209" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Toxins</text>
+<text x="454.0" y="221" font-size="8.5" fill="#1e293b" text-anchor="middle">Endotoxins</text>
+<text x="454.0" y="232.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Exotoxins</text>
+<rect x="514" y="194" width="112" height="72" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="570.0" y="209" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Metabolic products</text>
+<text x="570.0" y="221" font-size="8.5" fill="#1e293b" text-anchor="middle">Hydrogen sulfide</text>
+<text x="570.0" y="232.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Ammonia</text>
+<text x="570.0" y="244.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Volatile fatty acid</text>
+<line x1="333" y1="267" x2="420" y2="300" stroke="#475569" stroke-width="1.6"/>
+<polygon points="420.0,300.0 415.0,295.1 413.0,300.4" fill="#475569"/>
+<line x1="454" y1="267" x2="454" y2="300" stroke="#475569" stroke-width="1.6"/>
+<polygon points="454.0,300.0 456.9,293.6 451.1,293.6" fill="#475569"/>
+<line x1="570" y1="267" x2="490" y2="300" stroke="#475569" stroke-width="1.6"/>
+<polygon points="490.0,300.0 497.0,300.2 494.8,294.9" fill="#475569"/>
+<rect x="376" y="302" width="158" height="26" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="455.0" y="317" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal tissue damage</text>
+<rect x="272" y="340" width="354" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="449.0" y="355" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Socransky's criteria</text>
+<text x="449.0" y="367" font-size="8.5" fill="#1e293b" text-anchor="middle">Association, elimination, host response,</text>
+<text x="449.0" y="378.5" font-size="8.5" fill="#1e293b" text-anchor="middle">animal models, virulence factors</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Treatment still removes plaque in bulk, although the nonspecific hypothesis is discarded</text>
+</svg>""",
+    "etio_ch09_microbiota_health_disease": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The Microbial Shift From Health to Disease (after CCP p195-p198)</text>
+<line x1="44" y1="210" x2="374" y2="210" stroke="#475569" stroke-width="1.6"/>
+<rect x="60" y="67.5" width="34" height="142.5" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<rect x="98" y="185.3" width="34" height="24.7" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<text x="77" y="62.5" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">75%</text>
+<text x="115" y="180.3" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">13%</text>
+<text x="96" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Health</text>
+<rect x="168" y="126.4" width="34" height="83.6" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<rect x="206" y="134.0" width="34" height="76.0" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<text x="185" y="121.4" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">44%</text>
+<text x="223" y="129.0" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">40%</text>
+<text x="204" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Gingivitis</text>
+<rect x="276" y="188.15" width="34" height="21.849999999999998" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<rect x="314" y="69.4" width="34" height="140.6" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<text x="293" y="183.2" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">10-13%</text>
+<text x="331" y="64.4" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">74%</text>
+<text x="312" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Periodontitis</text>
+<rect x="60" y="240" width="10" height="10" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
+<text x="75" y="249" font-size="9" fill="#1e293b" text-anchor="start">Gram-positive facultative rods and cocci</text>
+<rect x="256" y="240" width="10" height="10" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
+<text x="271" y="249" font-size="9" fill="#1e293b" text-anchor="start">Gram-negative rods</text>
+<text x="510" y="52" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Signature organisms</text>
+<rect x="396" y="60" width="230" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="75" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Pregnancy gingivitis</text>
+<text x="511.0" y="87" font-size="8.5" fill="#1e293b" text-anchor="middle">P. intermedia</text>
+<rect x="396" y="100" width="230" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="115" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Chronic periodontitis</text>
+<text x="511.0" y="127" font-size="8.5" fill="#1e293b" text-anchor="middle">P. gingivalis, T. forsythia, Treponema</text>
+<rect x="396" y="140" width="230" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="155" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Localized aggressive periodontitis</text>
+<text x="511.0" y="167" font-size="8.5" fill="#1e293b" text-anchor="middle">A. actinomycetemcomitans, up to 90%</text>
+<rect x="396" y="180" width="230" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="195" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Necrotizing disease</text>
+<text x="511.0" y="207" font-size="8.5" fill="#1e293b" text-anchor="middle">Spirochetes and P. intermedia</text>
+<rect x="396" y="220" width="230" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="235" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Refractory; implants</text>
+<text x="511.0" y="247" font-size="8.5" fill="#1e293b" text-anchor="middle">Enteric rods, Pseudomonas, staphylococci</text>
+<rect x="16" y="284" width="116" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="74.0" y="299" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Gram stain</text>
+<text x="74.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">Positive to</text>
+<text x="74.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">negative</text>
+<rect x="139" y="284" width="116" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="197.0" y="299" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Shape</text>
+<text x="197.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">Cocci to rods,</text>
+<text x="197.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">then spirochetes</text>
+<rect x="262" y="284" width="116" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="299" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Motility</text>
+<text x="320.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">Nonmotile to</text>
+<text x="320.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">motile</text>
+<rect x="385" y="284" width="116" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="443.0" y="299" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Oxygen</text>
+<text x="443.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">Facultative to</text>
+<text x="443.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">obligate anaerobe</text>
+<rect x="508" y="284" width="116" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="566.0" y="299" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Metabolism</text>
+<text x="566.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">Fermenting to</text>
+<text x="566.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">proteolytic</text>
+<text x="320" y="274" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Five shifts</text>
+<text x="320" y="366" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Beneficial: S. sanguis, Veillonella parvula, Capnocytophaga ochraceus</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">The flora alone cannot tell one form of periodontitis from another</text>
+</svg>""",
+    "etio_ch09_key_periodontal_pathogens": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Shapes and Weapons of the Key Pathogens (after CCP p200-p203; ECP p102-p104)</text>
+<rect x="14" y="40" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<line x1="34" y1="72" x2="49.0" y2="77.5" stroke="#b91c1c" stroke-width="8" stroke-linecap="round"/>
+<line x1="40" y1="100" x2="54.5" y2="93.2" stroke="#b91c1c" stroke-width="8" stroke-linecap="round"/>
+<circle cx="112" cy="84" r="26" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+<path d="M112,66 L117,79 L130,80 L120,88 L124,102 L112,94 L100,102 L104,88 L94,80 L107,79 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+<text x="87" y="138" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">A. actinomycetemcomitans</text>
+<text x="87" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">Star-shaped colony</text>
+<text x="87" y="171" font-size="8.5" fill="#1e293b" text-anchor="middle">Leukotoxin</text>
+<rect x="168" y="40" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<circle cx="206" cy="82" r="17" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="206" cy="82" r="10" fill="#7f1d1d" stroke="#7f1d1d" stroke-width="1.2"/>
+<line x1="224.0" y1="82.0" x2="232.0" y2="82.0" stroke="#b45309" stroke-width="1.2"/>
+<line x1="218.72792206135784" y1="94.72792206135786" x2="224.38477631085024" y2="100.38477631085024" stroke="#b45309" stroke-width="1.2"/>
+<line x1="206.0" y1="100.0" x2="206.0" y2="108.0" stroke="#b45309" stroke-width="1.2"/>
+<line x1="193.27207793864216" y1="94.72792206135786" x2="187.61522368914976" y2="100.38477631085024" stroke="#b45309" stroke-width="1.2"/>
+<line x1="188.0" y1="82.0" x2="180.0" y2="82.0" stroke="#b45309" stroke-width="1.2"/>
+<line x1="193.27207793864216" y1="69.27207793864214" x2="187.61522368914976" y2="63.615223689149765" stroke="#b45309" stroke-width="1.2"/>
+<line x1="206.0" y1="64.0" x2="206.0" y2="56.0" stroke="#b45309" stroke-width="1.2"/>
+<line x1="218.72792206135784" y1="69.27207793864214" x2="224.38477631085024" y2="63.61522368914976" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="272" cy="84" r="20" fill="#111827" stroke="#111827" stroke-width="1.2"/>
+<text x="241" y="138" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">P. gingivalis</text>
+<text x="241" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">Black colony, capsule</text>
+<text x="241" y="171" font-size="8.5" fill="#1e293b" text-anchor="middle">Gingipains</text>
+<rect x="322" y="40" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M350,86 Q396,58 440,86 Q396,112 350,86 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="395" y="138" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">T. forsythia</text>
+<text x="395" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">Needs N-acetylmuramic acid</text>
+<text x="395" y="171" font-size="8.5" fill="#1e293b" text-anchor="middle">Sialidase, apoptosis</text>
+<rect x="476" y="40" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M500,84 q8,-22 16,0 q8,22 16,0 q8,-22 16,0 q8,22 16,0 q8,-22 16,0 q8,22 16,0" fill="none" stroke="#6d28d9" stroke-width="3.4"/>
+<text x="549" y="138" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">T. denticola</text>
+<text x="549" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">5-15 by 0.5 micrometers</text>
+<text x="549" y="171" font-size="8.5" fill="#1e293b" text-anchor="middle">Msp, invades tissue</text>
+<rect x="14" y="200" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<line x1="48" y1="232" x2="73.1" y2="238.7" stroke="#b91c1c" stroke-width="10" stroke-linecap="round"/>
+<line x1="92" y1="258" x2="116.4" y2="249.1" stroke="#b91c1c" stroke-width="10" stroke-linecap="round"/>
+<text x="87" y="298" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">P. intermedia</text>
+<text x="87" y="318" font-size="8.5" fill="#1e293b" text-anchor="middle">Brown-black colony</text>
+<text x="87" y="331" font-size="8.5" fill="#1e293b" text-anchor="middle">Uses steroid hormones</text>
+<rect x="168" y="200" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M196,250 Q216,222 242,240" fill="none" stroke="#b91c1c" stroke-width="10"/>
+<path d="M246,242 q8,-14 14,0 q8,14 14,0 q6,-12 12,0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<text x="241" y="298" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">C. rectus</text>
+<text x="241" y="318" font-size="8.5" fill="#1e293b" text-anchor="middle">Motile, polar flagellum</text>
+<text x="241" y="331" font-size="8.5" fill="#1e293b" text-anchor="middle">Leukotoxin</text>
+<rect x="322" y="200" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<path d="M340,246 Q395,230 450,246 Q395,262 340,246 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<text x="395" y="298" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">F. nucleatum</text>
+<text x="395" y="318" font-size="8.5" fill="#1e293b" text-anchor="middle">Cigar shape, bridge</text>
+<text x="395" y="331" font-size="8.5" fill="#1e293b" text-anchor="middle">Apoptosis, cytokines</text>
+<rect x="476" y="200" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
+<circle cx="514" cy="244" r="8" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.2"/>
+<circle cx="531" cy="248" r="8" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.2"/>
+<circle cx="548" cy="244" r="8" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.2"/>
+<circle cx="565" cy="248" r="8" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.2"/>
+<circle cx="582" cy="244" r="8" fill="#c4b5fd" stroke="#4c1d95" stroke-width="1.2"/>
+<text x="549" y="298" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">P. micros</text>
+<text x="549" y="318" font-size="8.5" fill="#1e293b" text-anchor="middle">Gram positive</text>
+<text x="549" y="331" font-size="8.5" fill="#1e293b" text-anchor="middle">Cell wall: cytokines</text>
+<text x="320" y="374" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Motile: C. rectus and spirochetes. The other key pathogens are nonmotile</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Gram positive: P. micros and Eubacterium. All others shown are gram negative</text>
 </svg>"""
 }
 
@@ -15407,6 +15838,354 @@ FLASHCARDS = {
         {
             "q": "What are nanofibers used for?",
             "a": "Drug delivery and tissue engineering scaffolds [ECP p542]."
+        }
+    ],
+    "etio_ch09_plaque_structure_biofilm": [
+        {
+            "q": "Define dental plaque clinically.",
+            "a": "A structured, resilient, yellow-grayish substance that adheres tenaciously to the intraoral hard surfaces, including removable and fixed restorations [CCP p177]."
+        },
+        {
+            "q": "How do you tell plaque from materia alba?",
+            "a": "Plaque is organized and is not removed by a water spray; materia alba is unorganized and is easily displaced [CCP p177; ECP p92]."
+        },
+        {
+            "q": "How many bacteria are in one gram of plaque?",
+            "a": "About 10^11, wet weight [CCP p177]."
+        },
+        {
+            "q": "How do bacterial counts differ between a healthy crevice and a deep pocket?",
+            "a": "10^3 in health and more than 10^8 in a deep pocket [CCP p177]."
+        },
+        {
+            "q": "Name the five oral niches.",
+            "a": "Supragingival hard surfaces, pocket, buccal and palatal and floor of mouth epithelium, dorsum of tongue, and tonsils [CCP p175; ECP p101]."
+        },
+        {
+            "q": "Why is Streptococcus mutans called an obligate periphyte?",
+            "a": "It is nearly restricted to solid surfaces and appears only when teeth erupt [CCP p175]."
+        },
+        {
+            "q": "Classify supragingival plaque.",
+            "a": "Coronal plaque and marginal plaque [ECP p92]."
+        },
+        {
+            "q": "Which plaque is important for calculus and root caries?",
+            "a": "Supragingival and tooth-associated subgingival plaque [CCP p178]."
+        },
+        {
+            "q": "Which plaque is important for tissue destruction?",
+            "a": "Tissue-associated subgingival plaque [CCP p178]."
+        },
+        {
+            "q": "What is a corncob formation?",
+            "a": "Cocci such as streptococci attached along a central filament or rod [CCP p183, p185; ECP p96]."
+        },
+        {
+            "q": "What is a test tube brush formation?",
+            "a": "Filaments to which gram-negative rods adhere [CCP p183; ECP p96]."
+        },
+        {
+            "q": "What is the predominant polysaccharide of the matrix?",
+            "a": "Dextran [CCP p180]."
+        },
+        {
+            "q": "What is the source of minerals in supragingival and subgingival plaque?",
+            "a": "Saliva for supragingival and crevicular fluid for subgingival plaque [CCP p180]."
+        },
+        {
+            "q": "What do water channels do in a biofilm?",
+            "a": "They carry nutrients and other agents and act as a primitive circulatory system [CCP p179-p180; ECP p92]."
+        }
+    ],
+    "etio_ch09_plaque_formation": [
+        {
+            "q": "What are the three phases of plaque formation?",
+            "a": "Pellicle formation, initial adhesion and attachment of bacteria, and colonization with maturation [CCP p180]."
+        },
+        {
+            "q": "What is the pellicle made of?",
+            "a": "Salivary glycoproteins, proline-rich proteins, phosphoproteins such as statherin, histidine-rich proteins and enzymes such as amylase [CCP p180]."
+        },
+        {
+            "q": "Why is the term acquired pellicle misleading?",
+            "a": "It implies that bacteria need hours of pellicle before colonizing, but they are present within seconds [CCP p180-p181]."
+        },
+        {
+            "q": "How thick is the pellicle?",
+            "a": "About 100 nm at 2 hours, rising to 500-1,000 nm [ECP p94]."
+        },
+        {
+            "q": "Name the four stages of bacterial adhesion.",
+            "a": "Transport, initial adhesion, attachment and colonization [CCP p181]."
+        },
+        {
+            "q": "What does DLVO stand for?",
+            "a": "Derjaguin, Landau, Verwey and Overbeek [CCP p181]."
+        },
+        {
+            "q": "What is a cryptitope?",
+            "a": "A hidden receptor in a pellicle protein that is exposed only after it adsorbs to the tooth [CCP p181]."
+        },
+        {
+            "q": "Define coaggregation.",
+            "a": "Cell-to-cell recognition of genetically distinct partner cell types [CCP p181]."
+        },
+        {
+            "q": "Which organism coaggregates with all other oral bacteria?",
+            "a": "Fusobacterium nucleatum, as part of the fusobacteria [CCP p183]."
+        },
+        {
+            "q": "Name the red complex.",
+            "a": "Porphyromonas gingivalis, Tannerella forsythia and Treponema denticola [CCP p183; ECP p100]."
+        },
+        {
+            "q": "Which clinical sign goes with the red complex?",
+            "a": "Bleeding on probing [CCP p183]."
+        },
+        {
+            "q": "How much of the crown is covered by plaque at day 4?",
+            "a": "About 30% on average [CCP p185]."
+        },
+        {
+            "q": "What happens to plaque growth at night?",
+            "a": "It falls by about 50% because nutrients come mainly from saliva [CCP p186]."
+        },
+        {
+            "q": "What is the threshold surface roughness?",
+            "a": "An average roughness of about 0.2 micrometers [CCP p186]."
+        }
+    ],
+    "etio_ch09_biofilm_behavior_translocation": [
+        {
+            "q": "What energy source do mature plaque bacteria use?",
+            "a": "Amino acids and small peptides [CCP p190]."
+        },
+        {
+            "q": "Which products feed Porphyromonas gingivalis?",
+            "a": "Succinate from Capnocytophaga ochraceus, protoheme from Campylobacter rectus and hemin iron from the host [CCP p190]."
+        },
+        {
+            "q": "Why does Prevotella intermedia rise in pregnancy?",
+            "a": "Steroid hormones increase its proportion in subgingival plaque [CCP p190]."
+        },
+        {
+            "q": "State the ecological plaque hypothesis.",
+            "a": "Environmental change in the habitat is the primary cause of overgrowth by pathogens [CCP p190]."
+        },
+        {
+            "q": "How much more resistant are biofilm bacteria?",
+            "a": "1000 to 1500 times more than in the planktonic state [CCP p190]."
+        },
+        {
+            "q": "How does the matrix resist antibiotics?",
+            "a": "It acts as an ion-exchange resin and traps inactivating enzymes such as beta-lactamase [CCP p190]."
+        },
+        {
+            "q": "Which antibiotics are unaffected by trapped enzymes?",
+            "a": "Macrolides, which are positively charged but hydrophobic [CCP p190]."
+        },
+        {
+            "q": "What are super-resistant bacteria?",
+            "a": "Biofilm cells with multidrug-resistance pumps that extrude the drug [CCP p190]."
+        },
+        {
+            "q": "Define quorum sensing.",
+            "a": "Communication by signaling compounds that activate genes when a threshold cell density is reached [CCP p190-p191]."
+        },
+        {
+            "q": "What is conjugation?",
+            "a": "Exchange of genes through a direct connection formed by a sex pilus [CCP p191]."
+        },
+        {
+            "q": "How does transmission differ from contagion?",
+            "a": "Transmission is transfer of the organism; contagion is the likelihood that it then causes disease [CCP p191; ECP p101]."
+        },
+        {
+            "q": "What did Christersson show?",
+            "a": "A periodontal probe can carry A. actinomycetemcomitans to a clean pocket [CCP p191]."
+        },
+        {
+            "q": "List the steps of one-stage full-mouth disinfection.",
+            "a": "Full-mouth planing within 24 hours, 1% chlorhexidine gel in pockets, antiseptic tongue brushing and antiseptic rinsing [CCP p191-p192; ECP p101]."
+        },
+        {
+            "q": "What happens to Streptococcus mutans after periodontal therapy?",
+            "a": "It increases for up to 8 months [CCP p192]."
+        }
+    ],
+    "etio_ch09_microbial_specificity": [
+        {
+            "q": "What three factors decide whether periodontitis becomes active?",
+            "a": "A susceptible host, pathogenic species, and absence or a small proportion of beneficial bacteria [CCP p192]."
+        },
+        {
+            "q": "Name the key pathogens with strong evidence.",
+            "a": "A. actinomycetemcomitans, T. forsythia and P. gingivalis [CCP p193]."
+        },
+        {
+            "q": "State the nonspecific plaque hypothesis.",
+            "a": "Disease results from noxious products elaborated by the entire plaque flora [CCP p193]."
+        },
+        {
+            "q": "State the specific plaque hypothesis.",
+            "a": "Only certain plaque is pathogenic, depending on the presence of or increase in specific microorganisms [CCP p193-p194]."
+        },
+        {
+            "q": "Who proposed the specific plaque hypothesis?",
+            "a": "Walter Loesche in 1976 [ECP p97]."
+        },
+        {
+            "q": "Who does ECP credit with the nonspecific hypothesis?",
+            "a": "Theilade, 1986 [ECP p97]."
+        },
+        {
+            "q": "What facts contradict the nonspecific hypothesis?",
+            "a": "Heavy plaque without periodontitis, and site specificity of disease [CCP p193]."
+        },
+        {
+            "q": "What is the environmental plaque hypothesis?",
+            "a": "The entire subgingival microbiota plays a key role in disease; Haffajee, 1991 [ECP p97]."
+        },
+        {
+            "q": "State Koch's postulates.",
+            "a": "Isolated from disease, grown in pure culture, reproduces disease in animals, and recovered from the animal lesion [CCP p195]."
+        },
+        {
+            "q": "Why do Koch's postulates fail in periodontitis?",
+            "a": "Not all organisms can be cultured, active sites are hard to define, and there is no good animal model [CCP p195]."
+        },
+        {
+            "q": "List Socransky's criteria.",
+            "a": "Association, elimination, host response, animal pathogenicity and virulence factors [CCP p195; ECP p98]."
+        },
+        {
+            "q": "Give one example of a beneficial bacterium.",
+            "a": "Streptococcus sanguis, whose hydrogen peroxide kills A. actinomycetemcomitans [CCP p193]."
+        },
+        {
+            "q": "What is the asynchronous multiple-burst model?",
+            "a": "Several sites burst over a finite period and then stay inactive for long periods [CCP p194]."
+        },
+        {
+            "q": "How fast is attachment lost in the gradual model?",
+            "a": "0.05 to 0.3 mm per year on average [CCP p197]."
+        }
+    ],
+    "etio_ch09_microbiota_health_disease": [
+        {
+            "q": "List the microbial shifts from health to disease.",
+            "a": "Gram-positive to gram-negative, cocci to rods and spirochetes, nonmotile to motile, facultative to obligate anaerobes, fermenting to proteolytic [CCP p197; ECP p100]."
+        },
+        {
+            "q": "What share of gram-negative rods is found in health, gingivitis and periodontitis?",
+            "a": "13%, 40% and 74% [CCP p196]."
+        },
+        {
+            "q": "Which organisms predominate in health?",
+            "a": "Gram-positive facultative Streptococcus and Actinomyces species [CCP p196; ECP p99]."
+        },
+        {
+            "q": "Name three beneficial species.",
+            "a": "S. sanguis, Veillonella parvula and Capnocytophaga ochraceus [CCP p196]."
+        },
+        {
+            "q": "Who described experimental gingivitis?",
+            "a": "Loe et al. and Theilade et al [CCP p196]."
+        },
+        {
+            "q": "How long does the experimental gingivitis model last?",
+            "a": "21 days without oral hygiene [CCP p196]."
+        },
+        {
+            "q": "When does plaque become clinically visible?",
+            "a": "After 36 hours [CCP p196]."
+        },
+        {
+            "q": "What is the gram-positive to gram-negative ratio in chronic gingivitis?",
+            "a": "56% to 44% [CCP p196; ECP p99]."
+        },
+        {
+            "q": "Which organism dominates pregnancy gingivitis and why?",
+            "a": "Prevotella intermedia, which uses steroid hormones as growth factors [CCP p196]."
+        },
+        {
+            "q": "Which viruses are associated with chronic periodontitis?",
+            "a": "Epstein-Barr virus-1 and human cytomegalovirus [CCP p197; ECP p99]."
+        },
+        {
+            "q": "Which organism is the primary agent of localized aggressive periodontitis?",
+            "a": "A. actinomycetemcomitans, up to 90% of the cultivable flora [CCP p198]."
+        },
+        {
+            "q": "Which organisms are high in necrotizing gingivitis?",
+            "a": "Prevotella intermedia and especially spirochetes [CCP p198]."
+        },
+        {
+            "q": "Which organisms are found in periodontal abscesses?",
+            "a": "F. nucleatum, P. intermedia, P. gingivalis, P. micros and T. forsythia [CCP p198; ECP p100]."
+        },
+        {
+            "q": "Which pathogen has the highest odds ratio for periodontitis?",
+            "a": "P. gingivalis, 12.3 [CCP p200]."
+        }
+    ],
+    "etio_ch09_key_periodontal_pathogens": [
+        {
+            "q": "Describe A. actinomycetemcomitans.",
+            "a": "A small, short, nonmotile gram-negative rod of 0.4-1 micrometer with rounded ends [CCP p200]."
+        },
+        {
+            "q": "What does its colony look like?",
+            "a": "White and translucent with a star-shaped internal structure [CCP p201]."
+        },
+        {
+            "q": "How does leukotoxin act?",
+            "a": "It forms pores in neutrophils, monocytes and some lymphocytes, which die by osmotic pressure [CCP p201]."
+        },
+        {
+            "q": "How many serotypes of A. actinomycetemcomitans are there?",
+            "a": "Five, a to e, with b raised in localized juvenile periodontitis [CCP p200; ECP p103]."
+        },
+        {
+            "q": "What is the new name of Actinobacillus actinomycetemcomitans?",
+            "a": "Aggregatibacter actinomycetemcomitans [ECP p99]."
+        },
+        {
+            "q": "What was Tannerella forsythia called before?",
+            "a": "Bacteroides forsythus [ECP p99]."
+        },
+        {
+            "q": "Which growth factor does T. forsythia need?",
+            "a": "N-acetylmuramic acid [CCP p201; ECP p103]."
+        },
+        {
+            "q": "Why is P. gingivalis black on blood agar?",
+            "a": "A metabolic end product from blood, hemin [CCP p201]."
+        },
+        {
+            "q": "What are gingipains?",
+            "a": "Proteases of P. gingivalis of types rgpA, rgpB and kgp [ECP p102]."
+        },
+        {
+            "q": "What is the function of its capsule and fimbriae?",
+            "a": "The capsule resists phagocytosis and fimbriae mediate adhesion [CCP p201]."
+        },
+        {
+            "q": "Which periodontal pathogen has a polar flagellum?",
+            "a": "Campylobacter rectus [CCP p202]."
+        },
+        {
+            "q": "Describe F. nucleatum.",
+            "a": "A gram-negative cigar-shaped bacillus with pointed ends that bridges early and late colonizers [CCP p202]."
+        },
+        {
+            "q": "Name the gram-positive pathogens.",
+            "a": "Peptostreptococcus micros and Eubacterium species [CCP p202]."
+        },
+        {
+            "q": "What are the dimensions of oral spirochetes?",
+            "a": "5-15 micrometers long and 0.5 micrometers in diameter [CCP p203; ECP p102]."
         }
     ]
 }

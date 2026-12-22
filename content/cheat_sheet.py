@@ -1123,6 +1123,35 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | CO2, Nd:YAG, diode | High power `[p1075]` | Printed beside soft, low output `[p540]` | Both kept |
 | Helium-neon wavelength | 637 nm `[p1075]` | 633 nm `[p535]` | Both kept |
 | Status of lasers | Not fully recommended `[p1070]` | Instrument of choice in many uses `[p539]` | Both kept |"""
+            },
+            {
+                "title": "47. Etiology, Ch 9 Microbiology and Dental Plaque: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Bacteria per gram of plaque | About **10^11** | `[CCP p177]` |
+| Healthy crevice; deep pocket | **10^3**; over **10^8** | `[CCP p177]` |
+| Plaque cover | Under **3%** at 24 hours; **30%** at day 4 | `[CCP p185]` |
+| Threshold roughness | Ra **0.2 micrometers** | `[CCP p186]` |
+| Biofilm resistance | **1000-1500 times** | `[CCP p190]` |
+| Gram-negative rods | **13, 40, 74%** | `[CCP p196]` |
+| Experimental gingivitis | **21 days**; visible at **36 hours** | `[CCP p196]` |
+| Odds ratios | *P. gingivalis* **12.3**, *T. forsythia* **10.4** | `[CCP p200]` |
+| Pellicle | **100 nm** at 2 hours, to 500-1,000 nm | `[ECP p94]` |
+| Attachment loss, gradual model | **0.05-0.3 mm** per year | `[CCP p197]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Species in the mouth | More than 500 `[p175, p177]`; at least 600 `[p192]` | About 400 `[p98]` | Conflict, also inside CCP |
+| Microcolonies | Nonrandomly distributed `[p178]` | Randomly distributed `[p92]` | Both kept |
+| Bacterial share | Not stated | 70-80% of plaque `[p94]`; 15-20% of biofilm `[p92]` | Conflict inside ECP |
+| Green complex | *E. corrodens*, Aa serotype a, *Capnocytophaga* `[p183]` | *Fusobacterium, Prevotella, Campylobacter* `[p100]` | ECP prints no orange row |
+| Red complex motility | *P. gingivalis, T. forsythia* nonmotile `[p201]` | Headed "motile" `[p100]`; *P. gingivalis* nonmotile `[p102]` | Both kept |
+| Corncob core | *B. matruchotii* or *Actinomyces* `[p183]` | *F. nucleatum* `[p96]` | Both kept |
+| Primary colonizers | Streptococci, cocci `[p181]` | Cocci `[p94]`; key says rods `[p106]` | ECP key disagrees with text |
+| Age and plaque rate | No influence `[p188]` | Influences `[p93]` | Conflict kept |
+| *P. micros* | Coccus, obligate anaerobe `[p202]` | Oval to rod, microaerophilic `[p104]` | Both kept |
+| *S. mutans* transfer study | On a dental inlay `[p191]` | "Dental implant" `[p101]` | Probable ECP slip |
+| Counts in sulci | 10^3 and 10^8 `[p177]` | Exponents lost in print `[p98]` | Use CCP |"""
             }
         ],
         "comparisons": [],
