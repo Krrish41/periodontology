@@ -3327,6 +3327,307 @@ _SCHEMATICS = {
 <text x="212" y="248" font-size="9" fill="#1e293b" text-anchor="middle">the root support</text>
 <text x="212" y="260" font-size="9" fill="#1e293b" text-anchor="middle">remains</text>
 <text x="320" y="313" font-size="9" fill="#64748b" text-anchor="middle">5 mm or greater at reevaluation: consider referral</text>
+</svg>""",
+    "nonsurg_ch50_plaque_control_toothbrushes": """<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="280" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Toothbrush: Parts and ADA Specification of the Head (ECP p364)</text>
+<rect x="40" y="118" width="300" height="22" fill="#a5f3fc" stroke="#0e7490" stroke-width="1.4" rx="10"/>
+<rect x="338" y="122" width="70" height="14" fill="#a5f3fc" stroke="#0e7490" stroke-width="1.4" rx="3"/>
+<rect x="406" y="114" width="190" height="28" fill="#a5f3fc" stroke="#0e7490" stroke-width="1.4" rx="8"/>
+<rect x="416" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="432" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="448" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="464" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="480" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="496" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="512" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="528" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="544" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="560" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<rect x="576" y="74" width="11" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.1" rx="3"/>
+<text x="190" y="160" font-size="10" fill="#0e7490" text-anchor="middle" font-weight="bold">Handle</text>
+<text x="373" y="160" font-size="10" fill="#0e7490" text-anchor="middle" font-weight="bold">Shank</text>
+<text x="500" y="160" font-size="10" fill="#0e7490" text-anchor="middle" font-weight="bold">Head</text>
+<text x="414" y="176" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">Heel</text>
+<line x1="414" y1="167" x2="412" y2="146" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="412.0,146.0 409.8,152.6 415.4,152.1" fill="#b45309"/>
+<text x="594" y="176" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">Toe</text>
+<line x1="594" y1="167" x2="592" y2="146" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="592.0,146.0 589.8,152.6 595.4,152.1" fill="#b45309"/>
+<text x="500" y="48" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Tufts of bristles</text>
+<line x1="500" y1="52" x2="500" y2="72" stroke="#475569" stroke-width="1.6"/>
+<polygon points="500.0,72.0 502.9,65.6 497.1,65.6" fill="#475569"/>
+<rect x="22" y="196" width="113" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="78.5" y="211" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Length</text>
+<text x="78.5" y="224" font-size="9.5" fill="#1e293b" text-anchor="middle">1 to 1 1/4 in</text>
+<rect x="143" y="196" width="113" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="199.5" y="211" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Width</text>
+<text x="199.5" y="224" font-size="9.5" fill="#1e293b" text-anchor="middle">5/16 to 3/8 in</text>
+<rect x="264" y="196" width="113" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.5" y="211" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Rows</text>
+<text x="320.5" y="224" font-size="9.5" fill="#1e293b" text-anchor="middle">2 to 4</text>
+<rect x="385" y="196" width="113" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="441.5" y="211" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Tufts per row</text>
+<text x="441.5" y="224" font-size="9.5" fill="#1e293b" text-anchor="middle">5 to 12</text>
+<rect x="506" y="196" width="113" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="562.5" y="211" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Bristles per tuft</text>
+<text x="562.5" y="224" font-size="9.5" fill="#1e293b" text-anchor="middle">80 to 86</text>
+<text x="320" y="262" font-size="9" fill="#64748b" text-anchor="middle">CCP: usually 3 or 4 rows; soft bristle 0.007 inch, medium 0.012, hard 0.014 (p771)</text>
+</svg>""",
+    "nonsurg_ch50_toothbrushing_methods": """<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="310" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bristle Direction in Three Methods (ECP p365-p367; CCP p773)</text>
+<rect x="14" y="40" width="192" height="206" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="110" y="57" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Bass</text>
+<path d="M63,150 L97,150 L87,238 L73,238 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M62,150 Q58,96 80,74 Q102,96 98,150 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M101,144 Q120,152 122,186 L122,240 L92,240 L97,162 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<line x1="95.6967" y1="140.697" x2="119.738" y2="116.655" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="99.2322" y1="144.232" x2="123.274" y2="120.191" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="102.768" y1="147.768" x2="126.809" y2="123.726" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="106.303" y1="151.303" x2="130.345" y2="127.262" stroke="#0369a1" stroke-width="1.6"/>
+<path d="M118.7,109.9 L137.1,128.3" fill="none" stroke="#0e7490" stroke-width="7"/>
+<text x="156" y="200" font-size="8.5" fill="#1e293b" text-anchor="middle">tips enter the</text>
+<text x="156" y="212" font-size="8.5" fill="#1e293b" text-anchor="middle">sulcus at 45</text>
+<text x="156" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">degrees</text>
+<rect x="224" y="40" width="192" height="206" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="320" y="57" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Modified Stillman</text>
+<path d="M273,150 L307,150 L297,238 L283,238 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M272,150 Q268,96 290,74 Q312,96 308,150 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M311,144 Q330,152 332,186 L332,240 L302,240 L307,162 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<line x1="311.697" y1="137.697" x2="335.738" y2="113.655" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="315.232" y1="141.232" x2="339.274" y2="117.191" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="318.768" y1="144.768" x2="342.809" y2="120.726" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="322.303" y1="148.303" x2="346.345" y2="124.262" stroke="#0369a1" stroke-width="1.6"/>
+<path d="M334.7,106.9 L353.1,125.3" fill="none" stroke="#0e7490" stroke-width="7"/>
+<text x="366" y="200" font-size="8.5" fill="#1e293b" text-anchor="middle">half on gingiva,</text>
+<text x="366" y="212" font-size="8.5" fill="#1e293b" text-anchor="middle">half on tooth;</text>
+<text x="366" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">moves coronally</text>
+<rect x="434" y="40" width="192" height="206" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="530" y="57" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Charters</text>
+<path d="M483,150 L517,150 L507,238 L493,238 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M482,150 Q478,96 500,74 Q522,96 518,150 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M521,144 Q540,152 542,186 L542,240 L512,240 L517,162 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<line x1="518.697" y1="137.303" x2="542.738" y2="161.345" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="522.232" y1="133.768" x2="546.274" y2="157.809" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="525.768" y1="130.232" x2="549.809" y2="154.274" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="529.303" y1="126.697" x2="553.345" y2="150.738" stroke="#0369a1" stroke-width="1.6"/>
+<path d="M541.7,168.1 L560.1,149.7" fill="none" stroke="#0e7490" stroke-width="7"/>
+<text x="576" y="200" font-size="8.5" fill="#1e293b" text-anchor="middle">tips toward</text>
+<text x="576" y="212" font-size="8.5" fill="#1e293b" text-anchor="middle">the crown at</text>
+<text x="576" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">45 degrees</text>
+<line x1="398" y1="176" x2="398" y2="116" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="398.0,116.0 395.1,122.4 400.9,122.4" fill="#b91c1c"/>
+<text x="110" y="264" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Periodontal patients, routine</text>
+<text x="320" y="264" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Recession, exposed roots</text>
+<text x="530" y="264" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">After surgery, receded papillae</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">All use a short vibratory motion; blanching of the gingiva shows adequate pressure</text>
+</svg>""",
+    "nonsurg_ch50_dentifrices_caries_disclosing": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Toothpaste Composition and Relative Abrasion (ECP p368; CCP p772)</text>
+<rect x="30" y="44" width="150" height="40" fill="#fde68a" stroke="#475569" stroke-width="1.2" rx="2"/>
+<text x="105" y="61" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Abrasives</text>
+<text x="105" y="75" font-size="9" fill="#1e293b" text-anchor="middle">20-40%</text>
+<rect x="180" y="44" width="150" height="40" fill="#bae6fd" stroke="#475569" stroke-width="1.2" rx="2"/>
+<text x="255" y="61" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Humectants</text>
+<text x="255" y="75" font-size="9" fill="#1e293b" text-anchor="middle">20-40%</text>
+<rect x="330" y="44" width="150" height="40" fill="#cffafe" stroke="#475569" stroke-width="1.2" rx="2"/>
+<text x="405" y="61" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Water</text>
+<text x="405" y="75" font-size="9" fill="#1e293b" text-anchor="middle">20-40%</text>
+<rect x="480" y="44" width="130" height="40" fill="#e9d5ff" stroke="#475569" stroke-width="1.2" rx="2"/>
+<text x="545" y="61" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Minor ingredients</text>
+<text x="545" y="75" font-size="9" fill="#1e293b" text-anchor="middle">each 2% or less</text>
+<text x="320" y="102" font-size="9" fill="#1e293b" text-anchor="middle">Minor: foaming 1-2%, flavoring oils 2%, desensitizing up to 2%, coloring and preservatives under 1%</text>
+<text x="320" y="114" font-size="9" fill="#1e293b" text-anchor="middle">plus thickener, sweetener, fluoride and pyrophosphate</text>
+<line x1="150" y1="262" x2="520" y2="262" stroke="#475569" stroke-width="1.4"/>
+<rect x="180" y="259" width="60" height="3" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="1"/>
+<text x="210" y="254" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">1x</text>
+<text x="210" y="276" font-size="9.5" fill="#1e293b" text-anchor="middle">Enamel</text>
+<rect x="300" y="187" width="60" height="75" fill="#fde68a" stroke="#475569" stroke-width="1.2" rx="1"/>
+<text x="330" y="182" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">25x</text>
+<text x="330" y="276" font-size="9.5" fill="#1e293b" text-anchor="middle">Dentin</text>
+<rect x="420" y="157" width="60" height="105" fill="#fdba74" stroke="#475569" stroke-width="1.2" rx="1"/>
+<text x="450" y="152" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">35x</text>
+<text x="450" y="276" font-size="9.5" fill="#1e293b" text-anchor="middle">Cementum</text>
+<text x="320" y="294" font-size="9" fill="#64748b" text-anchor="middle">Exposed roots need a dentifrice of minimum abrasiveness</text>
+</svg>""",
+    "nonsurg_ch50_interdental_cleaning_aids": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Embrasure Types and Interdental Aids (ECP p369; CCP p777)</text>
+<rect x="14" y="40" width="192" height="196" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="110" y="57" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Type 1: papilla intact</text>
+<path d="M29,150 L97,150 L81,232 L45,232 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M21,72 L105,72 Q115,96 97,150 L29,150 Q11,96 21,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M123,150 L191,150 L175,232 L139,232 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M115,72 L199,72 Q209,96 191,150 L123,150 Q105,96 115,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M20,168 Q80,164 110,116 L110,232 L20,232 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M200,168 Q140,164 110,116 L110,232 L200,232 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<line x1="110" y1="117" x2="110" y2="231" stroke="#fecdd3" stroke-width="2"/>
+<path d="M110,66 L109,100 Q105,130 97,150" fill="none" stroke="#0369a1" stroke-width="2.4"/>
+<text x="110" y="254" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Dental floss</text>
+<rect x="224" y="40" width="192" height="196" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="320" y="57" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Type 2: moderate recession</text>
+<path d="M239,150 L307,150 L291,232 L255,232 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M231,72 L315,72 Q325,96 307,150 L239,150 Q221,96 231,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M333,150 L401,150 L385,232 L349,232 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M325,72 L409,72 Q419,96 401,150 L333,150 Q315,96 325,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M230,182 Q290,178 320,172 L320,232 L230,232 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M410,182 Q350,178 320,172 L320,232 L410,232 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<line x1="320" y1="173" x2="320" y2="231" stroke="#fecdd3" stroke-width="2"/>
+<line x1="296" y1="150" x2="344" y2="150" stroke="#0369a1" stroke-width="1.8"/>
+<line x1="306.4" y1="139" x2="306.4" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="309.8" y1="139" x2="309.8" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="313.2" y1="139" x2="313.2" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="316.6" y1="139" x2="316.6" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="320" y1="139" x2="320" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="323.4" y1="139" x2="323.4" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="326.8" y1="139" x2="326.8" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="330.2" y1="139" x2="330.2" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<line x1="333.6" y1="139" x2="333.6" y2="161" stroke="#0369a1" stroke-width="1.2"/>
+<text x="320" y="254" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Interdental brush, wood tips</text>
+<rect x="434" y="40" width="192" height="196" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="530" y="57" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Type 3: papilla lost</text>
+<path d="M449,150 L517,150 L501,232 L465,232 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M441,72 L525,72 Q535,96 517,150 L449,150 Q431,96 441,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M543,150 L611,150 L595,232 L559,232 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M535,72 L619,72 Q629,96 611,150 L543,150 Q525,96 535,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M440,216 Q500,212 530,206 L530,232 L440,232 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M620,216 Q560,212 530,206 L530,232 L620,232 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<line x1="530" y1="207" x2="530" y2="231" stroke="#fecdd3" stroke-width="2"/>
+<line x1="522.2" y1="178" x2="516.2" y2="196" stroke="#0369a1" stroke-width="1.5"/>
+<line x1="524.8" y1="178" x2="520.8" y2="196" stroke="#0369a1" stroke-width="1.5"/>
+<line x1="527.4" y1="178" x2="525.4" y2="196" stroke="#0369a1" stroke-width="1.5"/>
+<line x1="530" y1="178" x2="530" y2="196" stroke="#0369a1" stroke-width="1.5"/>
+<line x1="532.6" y1="178" x2="534.6" y2="196" stroke="#0369a1" stroke-width="1.5"/>
+<line x1="535.2" y1="178" x2="539.2" y2="196" stroke="#0369a1" stroke-width="1.5"/>
+<line x1="537.8" y1="178" x2="543.8" y2="196" stroke="#0369a1" stroke-width="1.5"/>
+<rect x="520" y="160" width="20" height="18" fill="#0e7490" stroke="#0e7490" stroke-width="1" rx="3"/>
+<line x1="530" y1="160" x2="530" y2="120" stroke="#0e7490" stroke-width="4"/>
+<text x="530" y="254" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Single-tufted brush</text>
+<text x="320" y="278" font-size="9" fill="#64748b" text-anchor="middle">The largest device that fits the space cleans most efficiently</text>
+</svg>""",
+    "nonsurg_ch50_chemical_plaque_control_irrigation": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pincushion Effect of Chlorhexidine (ECP p372)</text>
+<rect x="30" y="222" width="580" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="3"/>
+<text x="320" y="244" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Tooth surface</text>
+<line x1="70" y1="212" x2="70" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="70" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="70" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="70" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="70" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="132.5" y1="212" x2="132.5" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="132.5" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="132.5" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="132.5" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="132.5" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="195" y1="212" x2="195" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="195" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="195" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="195" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="195" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="257.5" y1="212" x2="257.5" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="257.5" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="257.5" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="257.5" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="257.5" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="320" y1="212" x2="320" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="320" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="320" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="320" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="320" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="382.5" y1="212" x2="382.5" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="382.5" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="382.5" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="382.5" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="382.5" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="445" y1="212" x2="445" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="445" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="445" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="445" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="445" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="507.5" y1="212" x2="507.5" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="507.5" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="507.5" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="507.5" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="507.5" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<line x1="570" y1="212" x2="570" y2="168" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="570" cy="213" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="570" cy="164" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="570" y="217" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<text x="570" y="168" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">+</text>
+<circle cx="226" cy="104" r="50" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="226" y="98" font-size="9" fill="#1e293b" text-anchor="middle">Bacterium</text>
+<text x="226" y="110" font-size="9" fill="#1e293b" text-anchor="middle">negative cell wall</text>
+<text x="246.5" y="143.507" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">-</text>
+<text x="226" y="149" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">-</text>
+<text x="205.5" y="143.507" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">-</text>
+<line x1="272" y1="82" x2="326" y2="66" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="326.0,66.0 319.1,65.1 320.7,70.6" fill="#b91c1c"/>
+<text x="332" y="62" font-size="9" fill="#1e293b" text-anchor="start">Low concentration: leakage of low-molecular-</text>
+<text x="332" y="74" font-size="9" fill="#1e293b" text-anchor="start">weight substances (bacteriostatic)</text>
+<text x="332" y="86" font-size="9" fill="#1e293b" text-anchor="start">High concentration: cytoplasm precipitates</text>
+<text x="332" y="98" font-size="9" fill="#1e293b" text-anchor="start">(bactericidal)</text>
+<text x="332" y="124" font-size="9" fill="#0369a1" text-anchor="start">One end holds the tooth, the free end</text>
+<text x="332" y="136" font-size="9" fill="#0369a1" text-anchor="start">binds the approaching bacterium</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Substantivity: 30% of a 10 ml, 1 minute rinse is retained and released over 8 to 12 hours</text>
+</svg>""",
+    "nonsurg_ch50_motivation_education_scoring": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Plaque Control Record, O'Leary Index (CCP p783)</text>
+<path d="M40,62 L96,62 L68,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M40,118 L96,118 L68,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M40,62 L40,118 L68,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<path d="M96,62 L96,118 L68,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<text x="68" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">18</text>
+<path d="M110,62 L166,62 L138,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M110,118 L166,118 L138,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M110,62 L110,118 L138,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M166,62 L166,118 L138,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="138" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">17</text>
+<path d="M180,62 L236,62 L208,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M180,118 L236,118 L208,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<path d="M180,62 L180,118 L208,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M236,62 L236,118 L208,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="208" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">16</text>
+<path d="M250,62 L306,62 L278,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M250,118 L306,118 L278,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M250,62 L250,118 L278,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M306,62 L306,118 L278,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="278" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">15</text>
+<path d="M320,62 L376,62 L348,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M320,118 L376,118 L348,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M320,62 L320,118 L348,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<path d="M376,62 L376,118 L348,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<text x="348" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">14</text>
+<path d="M390,62 L446,62 L418,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M390,118 L446,118 L418,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M390,62 L390,118 L418,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M446,62 L446,118 L418,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="418" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">13</text>
+<path d="M460,62 L516,62 L488,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M460,118 L516,118 L488,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M460,62 L460,118 L488,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<path d="M516,62 L516,118 L488,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text x="488" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">12</text>
+<path d="M530,62 L586,62 L558,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<path d="M530,118 L586,118 L558,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M530,62 L530,118 L558,90 Z" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<path d="M586,62 L586,118 L558,90 Z" fill="#dc2626" stroke="#475569" stroke-width="1.1"/>
+<text x="558" y="134" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">11</text>
+<text x="68" y="54" font-size="8.5" fill="#64748b" text-anchor="middle">Facial</text>
+<text x="320" y="150" font-size="9" fill="#64748b" text-anchor="middle">Upper right quadrant shown; D distal (left triangle), M mesial (right), facial above, lingual below</text>
+<rect x="60" y="164" width="520" height="44" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="320" y="183" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">Score (%) = surfaces with plaque / total surfaces scored x 100</text>
+<text x="320" y="199" font-size="9.5" fill="#1e293b" text-anchor="middle">Here 8 stained of 32 surfaces = 25%</text>
+<rect x="60" y="218" width="250" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="185" y="233" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Goal</text>
+<text x="185" y="246" font-size="9.5" fill="#1e293b" text-anchor="middle">10% or fewer surfaces with plaque</text>
+<rect x="330" y="218" width="250" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="455" y="233" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Method</text>
+<text x="455" y="246" font-size="9.5" fill="#1e293b" text-anchor="middle">disclose; four surfaces; not occlusal</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Bleeding points index uses the same four surfaces: probe 1 mm, wait 30 seconds</text>
 </svg>"""
 }
 
@@ -6981,6 +7282,306 @@ FLASHCARDS = {
         {
             "q": "Why refer a young patient with extensive loss?",
             "a": "The disease is likely to be more aggressive [CCP p767]."
+        }
+    ],
+    "nonsurg_ch50_plaque_control_toothbrushes": [
+        {
+            "q": "Define plaque control.",
+            "a": "Regular removal of dental plaque and prevention of its accumulation on the teeth and adjacent gingival surfaces [CCP p768]."
+        },
+        {
+            "q": "Loe 1965: time to gingivitis?",
+            "a": "7 to 21 days; reversed in 1 week [CCP p768]."
+        },
+        {
+            "q": "Plaque removal interval in health?",
+            "a": "At least every 48 hours [CCP p769]."
+        },
+        {
+            "q": "In periodontal patients?",
+            "a": "At least every 24 hours [CCP p769]."
+        },
+        {
+            "q": "Least plaque is on?",
+            "a": "Lingual surfaces [CCP p769]."
+        },
+        {
+            "q": "ADA head length?",
+            "a": "1 to 1 1/4 inches [ECP p364]."
+        },
+        {
+            "q": "ADA bristles per tuft?",
+            "a": "80 to 86 [ECP p364]."
+        },
+        {
+            "q": "Soft bristle diameter?",
+            "a": "0.007 inch, 0.2 mm [CCP p771]."
+        },
+        {
+            "q": "Law of bristle hardness?",
+            "a": "Proportional to diameter squared, inverse to length squared [CCP p771]."
+        },
+        {
+            "q": "Replace the brush when?",
+            "a": "About every 3 months [CCP p771; ECP p365]."
+        },
+        {
+            "q": "Powered brush invented?",
+            "a": "1939 [CCP p771; ECP p367]."
+        },
+        {
+            "q": "Best researched powered design?",
+            "a": "Counterrotational oscillatory [CCP p769]."
+        }
+    ],
+    "nonsurg_ch50_toothbrushing_methods": [
+        {
+            "q": "Classify brushing methods.",
+            "a": "Roll, vibratory, circular, vertical, horizontal [CCP p773]."
+        },
+        {
+            "q": "Vibratory methods?",
+            "a": "Bass, Stillman, Charters [CCP p773]."
+        },
+        {
+            "q": "Most recommended for periodontal patients?",
+            "a": "Bass, the sulcular technique [CCP p773]."
+        },
+        {
+            "q": "Bass angle?",
+            "a": "45 degrees to the long axis at the margin [CCP p773]."
+        },
+        {
+            "q": "Sign of correct pressure?",
+            "a": "Gingival blanching [CCP p773]."
+        },
+        {
+            "q": "Modified Bass adds?",
+            "a": "An occlusal sweep [ECP p366]."
+        },
+        {
+            "q": "Modified Stillman is for?",
+            "a": "Progressing recession and root exposure [ECP p366]."
+        },
+        {
+            "q": "Charters is for?",
+            "a": "Healing wounds after surgery and receded papillae [ECP p367]."
+        },
+        {
+            "q": "Bristles in Charters point?",
+            "a": "Toward the crown [ECP p367]."
+        },
+        {
+            "q": "Fones motion?",
+            "a": "Circular [CCP p773]."
+        },
+        {
+            "q": "Scrub disadvantage?",
+            "a": "Cervical abrasion and recession [ECP p367]."
+        },
+        {
+            "q": "Is any method superior?",
+            "a": "No clear superiority [CCP p773]."
+        }
+    ],
+    "nonsurg_ch50_dentifrices_caries_disclosing": [
+        {
+            "q": "Abrasive content of paste and powder?",
+            "a": "20-40% and about 95% [CCP p772]."
+        },
+        {
+            "q": "Dentin abrasion relative to enamel?",
+            "a": "25 times [CCP p772]."
+        },
+        {
+            "q": "Cementum?",
+            "a": "35 times [CCP p772]."
+        },
+        {
+            "q": "Humectant example?",
+            "a": "Glycerin [ECP p368]."
+        },
+        {
+            "q": "Foaming agent?",
+            "a": "Sodium lauryl sulfate [ECP p368]."
+        },
+        {
+            "q": "Thickener?",
+            "a": "Sodium carboxymethyl cellulose [ECP p368]."
+        },
+        {
+            "q": "Routine fluoride level?",
+            "a": "1000-1100 ppm [CCP p772]."
+        },
+        {
+            "q": "High caries risk level?",
+            "a": "5000 ppm [CCP p780]."
+        },
+        {
+            "q": "Tartar control agent?",
+            "a": "Pyrophosphate [CCP p773; ECP p374]."
+        },
+        {
+            "q": "Does it act subgingivally?",
+            "a": "No [CCP p773]."
+        },
+        {
+            "q": "Common disclosing dye?",
+            "a": "Erythrosine, FDC No. 3 [ECP p372]."
+        },
+        {
+            "q": "Old plaque with two-tone dye?",
+            "a": "Deep violet [ECP p373]."
+        }
+    ],
+    "nonsurg_ch50_interdental_cleaning_aids": [
+        {
+            "q": "Purpose of interdental cleaning?",
+            "a": "Remove plaque, not food [CCP p775]."
+        },
+        {
+            "q": "Type 1 embrasure aid?",
+            "a": "Dental floss [ECP p369]."
+        },
+        {
+            "q": "Type 2?",
+            "a": "Interdental brush or wood tips [ECP p369]."
+        },
+        {
+            "q": "Type 3?",
+            "a": "Unitufted brush [ECP p369]."
+        },
+        {
+            "q": "Floss length?",
+            "a": "12 to 18 inches [CCP p775; ECP p369]."
+        },
+        {
+            "q": "Waxed or unwaxed?",
+            "a": "Equally effective [CCP p775]."
+        },
+        {
+            "q": "Damage from snapping floss?",
+            "a": "Interdental injury and gingival grooves [CCP p775]."
+        },
+        {
+            "q": "Interdental brush size?",
+            "a": "Slightly larger than the embrasure [CCP p777]."
+        },
+        {
+            "q": "Aid for furcations?",
+            "a": "Single-tufted brush or toothpick on a handle [CCP p777-p778]."
+        },
+        {
+            "q": "How is a triangular tip placed?",
+            "a": "Base on the gingiva [CCP p778; ECP p370]."
+        },
+        {
+            "q": "Where does massage increase keratinization?",
+            "a": "Only the oral gingiva [CCP p779]."
+        },
+        {
+            "q": "How to stop chronic food impaction?",
+            "a": "Correct contacts and plunger cusps [CCP p775]."
+        }
+    ],
+    "nonsurg_ch50_chemical_plaque_control_irrigation": [
+        {
+            "q": "ADA accepted agents?",
+            "a": "Chlorhexidine and essential oils [CCP p781; ECP p370]."
+        },
+        {
+            "q": "Trial length required?",
+            "a": "6 months or longer [CCP p781]."
+        },
+        {
+            "q": "Chlorhexidine dose?",
+            "a": "10 ml of 0.2% twice daily, 1 minute [CCP p781; ECP p372]."
+        },
+        {
+            "q": "Equally effective lower strength?",
+            "a": "0.12% [CCP p781; ECP p372]."
+        },
+        {
+            "q": "Percentage retained?",
+            "a": "30% [ECP p372]."
+        },
+        {
+            "q": "Release time?",
+            "a": "8 to 12 hours [ECP p372]."
+        },
+        {
+            "q": "Pincushion effect?",
+            "a": "One cationic end on the tooth, the other on the bacterium [ECP p372]."
+        },
+        {
+            "q": "Two main side effects?",
+            "a": "Brown stain and altered taste [CCP p781]."
+        },
+        {
+            "q": "Essential oil ingredients?",
+            "a": "Thymol, eucalyptol, menthol, methyl salicylate [CCP p781]."
+        },
+        {
+            "q": "Example of a second generation agent?",
+            "a": "Bisbiguanide [ECP p371]."
+        },
+        {
+            "q": "Who avoids subgingival irrigation?",
+            "a": "Patients needing antibiotic prophylaxis [CCP p780]."
+        },
+        {
+            "q": "Another name for anticalculus agents?",
+            "a": "Crystal growth inhibitors [ECP p373]."
+        }
+    ],
+    "nonsurg_ch50_motivation_education_scoring": [
+        {
+            "q": "Average home care time?",
+            "a": "Less than 2 minutes [CCP p782]."
+        },
+        {
+            "q": "Plaque removed by it?",
+            "a": "40% [CCP p782]."
+        },
+        {
+            "q": "Still using interdental aids at 6 months?",
+            "a": "20% [CCP p782]."
+        },
+        {
+            "q": "O'Leary formula?",
+            "a": "Surfaces with plaque divided by surfaces scored, times 100 [CCP p783]."
+        },
+        {
+            "q": "Its goal?",
+            "a": "10% or fewer [CCP p783]."
+        },
+        {
+            "q": "Surfaces per tooth?",
+            "a": "Four, not occlusal [CCP p783]."
+        },
+        {
+            "q": "Bleeding index probe depth?",
+            "a": "1 mm into the sulcus [CCP p783]."
+        },
+        {
+            "q": "Wait how long?",
+            "a": "30 seconds [CCP p784]."
+        },
+        {
+            "q": "Better predictor: plaque or bleeding?",
+            "a": "Bleeding [CCP p784]."
+        },
+        {
+            "q": "Kit for the first visit?",
+            "a": "Toothbrush, interdental cleaner, disclosing agent [CCP p784]."
+        },
+        {
+            "q": "Do threats work?",
+            "a": "No, use positive reinforcement [CCP p784]."
+        },
+        {
+            "q": "Home care time in complex cases?",
+            "a": "30 minutes [CCP p784]."
         }
     ]
 }

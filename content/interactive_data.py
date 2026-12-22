@@ -858,6 +858,216 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Further therapy may be necessary (CCP p767)."
             }
         ]
+    },
+    "nonsurg_ch50_plaque_control_toothbrushes": {
+        "title": "Plaque Control Aids and Bristle Grades",
+        "types": [
+            {
+                "name": "Soft bristle",
+                "badge": "0.007 inch",
+                "hemodynamics": "0.2 mm",
+                "summary": "Recommended nylon bristle; cleans slightly below the margin (CCP p771)."
+            },
+            {
+                "name": "Medium bristle",
+                "badge": "0.012 inch",
+                "hemodynamics": "0.3 mm",
+                "summary": "Most preferred in ECP Table 37.1 (CCP p771; ECP p365)."
+            },
+            {
+                "name": "Hard bristle",
+                "badge": "0.014 inch",
+                "hemodynamics": "0.4 mm",
+                "summary": "Associated with more recession (CCP p771)."
+            },
+            {
+                "name": "First generation powered",
+                "badge": "Broxodent",
+                "hemodynamics": "Electric or battery",
+                "summary": "Introduced from 1939 (ECP p367-p368)."
+            },
+            {
+                "name": "Second generation powered",
+                "badge": "Interplak, Rotadent",
+                "hemodynamics": "Vibrating, reciprocal, rotating",
+                "summary": "Rechargeable, pressure sensor heads (ECP p368)."
+            },
+            {
+                "name": "Third generation powered",
+                "badge": "Sonicare",
+                "hemodynamics": "Sonic",
+                "summary": "Acoustic energy adds fluid shear (CCP p771-p772; ECP p368)."
+            }
+        ]
+    },
+    "nonsurg_ch50_toothbrushing_methods": {
+        "title": "Toothbrushing Methods by Motion",
+        "types": [
+            {
+                "name": "Bass",
+                "badge": "Vibratory",
+                "hemodynamics": "45 degrees into the sulcus",
+                "summary": "Most often recommended for periodontal patients (CCP p773)."
+            },
+            {
+                "name": "Stillman",
+                "badge": "Vibratory",
+                "hemodynamics": "Half gingiva, half tooth",
+                "summary": "Removes cervical soft deposits (ECP p366)."
+            },
+            {
+                "name": "Modified Stillman",
+                "badge": "Roll",
+                "hemodynamics": "Coronal movement",
+                "summary": "For progressing recession and exposed roots (ECP p366)."
+            },
+            {
+                "name": "Charters",
+                "badge": "Vibratory",
+                "hemodynamics": "Bristles toward the crown",
+                "summary": "Healing wounds after surgery, receded papillae (ECP p367)."
+            },
+            {
+                "name": "Fones",
+                "badge": "Circular",
+                "hemodynamics": "Rotary",
+                "summary": "Listed as rotary or circular (CCP p773; ECP p365)."
+            },
+            {
+                "name": "Leonard",
+                "badge": "Vertical",
+                "hemodynamics": "Up and down",
+                "summary": "Vertical technique (CCP p773; ECP p365)."
+            },
+            {
+                "name": "Scrub",
+                "badge": "Horizontal",
+                "hemodynamics": "Simplest, commonest",
+                "summary": "Poor removal; abrasion and recession (CCP p773; ECP p367)."
+            }
+        ]
+    },
+    "nonsurg_ch50_dentifrices_caries_disclosing": {
+        "title": "Dentifrice Ingredients and Fluoride Levels",
+        "types": [
+            {
+                "name": "Abrasives",
+                "badge": "20-40%",
+                "hemodynamics": "Silicon and aluminum oxides",
+                "summary": "Tooth powder has about 95% (CCP p772)."
+            },
+            {
+                "name": "Humectants",
+                "badge": "20-40%",
+                "hemodynamics": "Glycerin, sorbitol",
+                "summary": "Maintain moisture (ECP p368)."
+            },
+            {
+                "name": "Detergent",
+                "badge": "1-2%",
+                "hemodynamics": "Sodium lauryl sulfate",
+                "summary": "Foaming agent (ECP p368)."
+            },
+            {
+                "name": "Pyrophosphate",
+                "badge": "Tartar control",
+                "hemodynamics": "30% or more; 10-50%",
+                "summary": "New supragingival calculus only (CCP p773; ECP p368)."
+            },
+            {
+                "name": "Routine fluoride",
+                "badge": "1000-1100 ppm",
+                "hemodynamics": "All periodontal patients",
+                "summary": "Daily use (CCP p780)."
+            },
+            {
+                "name": "High fluoride",
+                "badge": "5000 ppm",
+                "hemodynamics": "High caries risk",
+                "summary": "Better for reversing active root caries (CCP p780)."
+            }
+        ]
+    },
+    "nonsurg_ch50_interdental_cleaning_aids": {
+        "title": "Embrasure Types",
+        "types": [
+            {
+                "name": "Type 1",
+                "badge": "Papilla fills the space",
+                "hemodynamics": "Dental floss",
+                "summary": "No gingival recession (ECP p369; CCP p777)."
+            },
+            {
+                "name": "Type 2",
+                "badge": "Moderate recession",
+                "hemodynamics": "Interdental brush, wood tips",
+                "summary": "Exposed root surfaces (ECP p369; CCP p777)."
+            },
+            {
+                "name": "Type 3",
+                "badge": "Papilla lost",
+                "hemodynamics": "Single-tufted brush",
+                "summary": "Gingiva tightly bound to bone, as in diastema (ECP p369)."
+            }
+        ]
+    },
+    "nonsurg_ch50_chemical_plaque_control_irrigation": {
+        "title": "Antimicrobial Agents by Generation",
+        "types": [
+            {
+                "name": "First generation",
+                "badge": "Plaque down 20-50%",
+                "hemodynamics": "4-6 times daily",
+                "summary": "Antibiotics, quaternary ammonium compounds, phenols, sanguinarine (ECP p370-p371)."
+            },
+            {
+                "name": "Second generation",
+                "badge": "Plaque down 70-90%",
+                "hemodynamics": "1-2 times daily",
+                "summary": "Bisbiguanides such as chlorhexidine (ECP p371)."
+            },
+            {
+                "name": "Third generation",
+                "badge": "Not yet available",
+                "hemodynamics": "Specific organisms",
+                "summary": "Yet to be developed clinically (ECP p371)."
+            },
+            {
+                "name": "Essential oils",
+                "badge": "ADA accepted",
+                "hemodynamics": "Plaque down 20-35%",
+                "summary": "Thymol, eucalyptol, menthol, methyl salicylate (CCP p781)."
+            },
+            {
+                "name": "Triclosan",
+                "badge": "Toothpaste",
+                "hemodynamics": "With zinc citrate or copolymer",
+                "summary": "Some reduction of plaque and gingivitis (CCP p781)."
+            }
+        ]
+    },
+    "nonsurg_ch50_motivation_education_scoring": {
+        "title": "Scoring Systems for Patient Education",
+        "types": [
+            {
+                "name": "Plaque control record",
+                "badge": "O'Leary",
+                "hemodynamics": "Goal 10% or fewer",
+                "summary": "Four stained surfaces per tooth, not occlusal (CCP p783)."
+            },
+            {
+                "name": "Bleeding points index",
+                "badge": "Probe 1 mm",
+                "hemodynamics": "Goal 10%, 0 ideal",
+                "summary": "Read after 30 seconds, four surfaces per tooth (CCP p783-p784)."
+            },
+            {
+                "name": "Plaque index",
+                "badge": "Silness and Loe",
+                "hemodynamics": "No staining",
+                "summary": "Convenient, but plaque is not highlighted (CCP p783)."
+            }
+        ]
     }
 }
 
@@ -2206,6 +2416,140 @@ COMPARISON_PAIRS = [
                 "All supragingival areas"
             ]
         ]
+    },
+    {
+        "id": "comp_manual_powered_toothbrush",
+        "title": "Manual vs Powered Toothbrush",
+        "table": [
+            [
+                "**Technique**",
+                "Must be learnt",
+                "Systematic placement only"
+            ],
+            [
+                "**Plaque removal**",
+                "Good",
+                "As good, if not slightly better"
+            ],
+            [
+                "**Best for**",
+                "Most patients",
+                "Children, disabled, caregivers, orthodontic patients"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bass_stillman_charters",
+        "title": "Bass vs Modified Stillman vs Charters",
+        "table": [
+            [
+                "**Bristles**",
+                "Into the sulcus",
+                "Apical, half on gingiva",
+                "Toward the crown"
+            ],
+            [
+                "**Part used**",
+                "Tips",
+                "Sides",
+                "Sides"
+            ],
+            [
+                "**Use**",
+                "Routine periodontal",
+                "Recession",
+                "After surgery"
+            ]
+        ]
+    },
+    {
+        "id": "comp_floss_interdental_brush",
+        "title": "Dental Floss vs Interdental Brush",
+        "table": [
+            [
+                "**Embrasure**",
+                "Type 1",
+                "Type 2"
+            ],
+            [
+                "**Root**",
+                "Flat or convex",
+                "Concave, furcations"
+            ],
+            [
+                "**Plaque in periodontitis**",
+                "Slightly less removed",
+                "Slightly more removed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_chlorhexidine_essential_oil",
+        "title": "Chlorhexidine vs Essential Oil Rinse",
+        "table": [
+            [
+                "**Plaque reduction**",
+                "45-61%",
+                "20-35%"
+            ],
+            [
+                "**Gingivitis reduction**",
+                "27-67%",
+                "25-35%"
+            ],
+            [
+                "**Access**",
+                "Prescription",
+                "Nonprescription"
+            ],
+            [
+                "**Side effects**",
+                "Brown stain, taste change",
+                "Fewer"
+            ]
+        ]
+    },
+    {
+        "id": "comp_supragingival_subgingival_irrigation",
+        "title": "Supragingival vs Subgingival Irrigation",
+        "table": [
+            [
+                "**Tip**",
+                "Plastic nozzle, 90-degree bend",
+                "Soft rubber tip"
+            ],
+            [
+                "**Placement**",
+                "Across the papilla, 10-15 seconds",
+                "3 mm into the pocket, a few seconds"
+            ],
+            [
+                "**Antibiotic premedication patients**",
+                "Allowed",
+                "Avoid"
+            ]
+        ]
+    },
+    {
+        "id": "comp_plaque_record_bleeding_index",
+        "title": "Plaque Control Record vs Bleeding Points Index",
+        "table": [
+            [
+                "**Shows**",
+                "Compliance",
+                "Control of inflammation"
+            ],
+            [
+                "**Needs**",
+                "Disclosing agent",
+                "Probe, 30 seconds"
+            ],
+            [
+                "**Goal**",
+                "10% or fewer",
+                "10% or fewer; 0 ideal"
+            ]
+        ]
     }
 ]
 
@@ -2594,6 +2938,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Attachment loss of 5 mm, four weeks after scaling and root planing.",
         "diagnosis": "Candidate for referral by the 5-mm standard.",
         "viva_pearl": "Root about 13 mm, crest 2 mm below the pocket base, so about half the support remains (CCP p766)."
+    },
+    {
+        "id": "spot_disclosed_two_tone_plaque",
+        "title": "Teeth Stained Deep Violet and Pale Violet",
+        "clue": "Two-tone disclosing dye on the cervical and proximal surfaces.",
+        "diagnosis": "Deep violet is old plaque, pale violet is new plaque.",
+        "viva_pearl": "Erythrosine FDC No. 3 is the common single dye (ECP p372-p373)."
+    },
+    {
+        "id": "spot_cervical_abrasion_brushing",
+        "title": "Wedge-Shaped Cervical Defects With Recession",
+        "clue": "Defects on maxillary teeth, worse on the left side.",
+        "diagnosis": "Toothbrush abrasion from vigorous horizontal brushing with an abrasive dentifrice.",
+        "viva_pearl": "Cementum wears 35 times and dentin 25 times faster than enamel (CCP p771-p772)."
+    },
+    {
+        "id": "spot_interdental_brush",
+        "title": "Small Conical Brush on a Handle",
+        "clue": "Bristles slightly wider than an open embrasure with exposed concave roots.",
+        "diagnosis": "Interdental brush for a type 2 embrasure.",
+        "viva_pearl": "More effective than floss on concave roots (CCP p777-p778)."
+    },
+    {
+        "id": "spot_chlorhexidine_stain",
+        "title": "Brown Stain on Teeth and Tongue",
+        "clue": "Patient using a prescription mouth rinse twice daily.",
+        "diagnosis": "Chlorhexidine staining.",
+        "viva_pearl": "Reversible; altered taste is the other common effect (CCP p781)."
     }
 ]
 

@@ -661,6 +661,39 @@ CHAPTERS = [
 |---|---|---|---|
 | Reevaluation | About **4 weeks** `[p765]` | Not earlier than **2 weeks**, longer before deciding on surgery `[p358]` | Conflict kept |
 | Phase I therapy as a chapter | Chapter 49 | No chapter; scaling and root planing keyed as initial treatment `[p350]` | CCP fuller |"""
+            },
+            {
+                "title": "26. Nonsurgical Therapy, Ch 50 Plaque Control: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Loe 1965 | Gingivitis in **7-21 days**, reversed in **1 week** | `[CCP p768]` |
+| Plaque removal | Healthy **48 h**; periodontal patient **24 h** | `[CCP p769]` |
+| ADA brush head | **1-1 1/4 x 5/16-3/8 inch**, 2-4 rows, 5-12 tufts, 80-86 bristles | `[ECP p364]` |
+| Bristle diameter | **0.007, 0.012, 0.014 inch** | `[CCP p771]` |
+| Powered brush | **1939** | `[CCP p771; ECP p367]` |
+| Abrasion | Dentin **25x**, cementum **35x** enamel | `[CCP p772]` |
+| Fluoride | **1000-1100 ppm**; high risk **5000 ppm** | `[CCP p780]` |
+| Floss | **12-18 inches** | `[CCP p775; ECP p369]` |
+| Chlorhexidine | **0.2%, 10 ml, twice daily**; retained **30%, 8-12 h** | `[CCP p781; ECP p372]` |
+| Chlorhexidine effect | Plaque **45-61%**, gingivitis **27-67%** | `[CCP p781]` |
+| Essential oil effect | Plaque **20-35%**, gingivitis **25-35%** | `[CCP p781]` |
+| Subgingival irrigation | Half the pocket depth, up to **7 mm** | `[CCP p780]` |
+| O'Leary and bleeding goals | **10% or fewer** | `[CCP p783-p784]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Definition | "regular removal of dental plaque" `[p768]` | "removal of microbial plaque" `[p363]` | Both quoted |
+| Preferred bristle | Soft `[p771]` | Medium in Table 37.1 `[p365]`; soft in MCQ 25 `[p375]` | Conflict kept |
+| Soft; extra-hard diameter | 0.007 inch `[p771]` | Soft 0.007-0.009; extra-hard 0.015 in text, 0.016 in table `[p365]` | Conflict inside ECP |
+| Rows of tufts | 3 or 4 `[p771]` | 2 to 4 `[p364]` | Conflict kept |
+| Bass: teeth and strokes | 3-4 teeth, several strokes `[p773]` | 3 teeth, 20 strokes `[p365]` | Conflict kept |
+| Fones | Circular `[p773]` | Rotary `[p365]`; headed with roll method `[p367]` | Conflict inside ECP |
+| Least plaque removal at the margin | -- | MCQ 18 key: sulcular method `[p374]`; text points to roll `[p367]` | Conflict inside ECP |
+| Calculus reduction by pyrophosphate | 30% or more `[p773]` | 10-50% `[p368]` | Both kept |
+| Plaque reduction, chlorhexidine group | 45-61% `[p781]` | 70-90% for second generation agents `[p371]` | Both kept |
+| Brushing time | 5-10 minutes; up to 30 `[p769, p784]` | 10-20 minutes at first, later 3-5 `[p365]` | Both kept |
+| Motivation, scoring, root caries | Described `[p780-p785]` | Not described | CCP only |
+| Addy's classification, anticalculus agents | Not described | Described `[p371-p373]` | ECP only |"""
             }
         ],
         "comparisons": [],

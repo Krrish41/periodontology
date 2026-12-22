@@ -1539,18 +1539,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 47,
-    "readingTime": "47 min read",
+    "id": "plaque-control-definition-rationale-manual-toothbrush-design-powered-toothbrushes",
+    "title": "Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 82,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/plaque-control-definition-rationale-manual-toothbrush-design-powered-toothbrushes",
+    "order": 82,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "plaque-control-definition-rationale-manual-toothbrush-design-powered-toothbrushes"
+    ]
+  },
+  {
+    "id": "toothbrushing-methods-classification-bass-modified-bass-stillman-modified-stillman-charters-roll-fones-scrub",
+    "title": "Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 83,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/toothbrushing-methods-classification-bass-modified-bass-stillman-modified-stillman-charters-roll-fones-scrub",
+    "order": 83,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "toothbrushing-methods-classification-bass-modified-bass-stillman-modified-stillman-charters-roll-fones-scrub"
+    ]
+  },
+  {
+    "id": "dentifrices-calculus-control-toothpastes-caries-control-disclosing-agents",
+    "title": "Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 84,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/dentifrices-calculus-control-toothpastes-caries-control-disclosing-agents",
+    "order": 84,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "dentifrices-calculus-control-toothpastes-caries-control-disclosing-agents"
+    ]
+  },
+  {
+    "id": "interdental-cleaning-aids-embrasure-types-dental-floss-interdental-brushes-wooden-rubber-tips-gingival-massage",
+    "title": "Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 85,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/interdental-cleaning-aids-embrasure-types-dental-floss-interdental-brushes-wooden-rubber-tips-gingival-massage",
+    "order": 85,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "interdental-cleaning-aids-embrasure-types-dental-floss-interdental-brushes-wooden-rubber-tips-gingival-massage"
+    ]
+  },
+  {
+    "id": "chemical-plaque-control-antimicrobial-agents-chlorhexidine-essential-oils-oral-irrigation-anticalculus-agents",
+    "title": "Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 86,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/chemical-plaque-control-antimicrobial-agents-chlorhexidine-essential-oils-oral-irrigation-anticalculus-agents",
+    "order": 86,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "chemical-plaque-control-antimicrobial-agents-chlorhexidine-essential-oils-oral-irrigation-anticalculus-agents"
+    ]
+  },
+  {
+    "id": "frequency-of-plaque-removal-patient-motivation-education-plaque-control-record-bleeding-points-index",
+    "title": "Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 87,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/frequency-of-plaque-removal-patient-motivation-education-plaque-control-record-bleeding-points-index",
+    "order": 87,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "frequency-of-plaque-removal-patient-motivation-education-plaque-control-record-bleeding-points-index"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 50,
+    "readingTime": "50 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 88,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 82,
+    "order": 88,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
