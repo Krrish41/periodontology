@@ -59,12 +59,13 @@ from content.perio_aggressive_periodontitis import CHAPTERS as c_perio33
 from content.perio_hiv_periodontal_problems import CHAPTERS as c_perio34
 from content.nonsurg_phase_i_therapy import CHAPTERS as c_nonsurg49
 from content.nonsurg_plaque_control import CHAPTERS as c_nonsurg50
+from content.nonsurg_scaling_root_planing import CHAPTERS as c_nonsurg51
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_norm06 + c_class01 + c_class02 + c_class03 + c_class07 + c_class08 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_perio31 + c_perio32 + c_perio33 + c_perio34 + c_nonsurg49 + c_nonsurg50 + c_cheat
+ALL_CHAPTERS = c1 + c_norm06 + c_class01 + c_class02 + c_class03 + c_class07 + c_class08 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_perio31 + c_perio32 + c_perio33 + c_perio34 + c_nonsurg49 + c_nonsurg50 + c_nonsurg51 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

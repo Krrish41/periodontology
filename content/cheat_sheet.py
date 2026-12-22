@@ -694,6 +694,40 @@ CHAPTERS = [
 | Brushing time | 5-10 minutes; up to 30 `[p769, p784]` | 10-20 minutes at first, later 3-5 `[p365]` | Both kept |
 | Motivation, scoring, root caries | Described `[p780-p785]` | Not described | CCP only |
 | Addy's classification, anticalculus agents | Not described | Described `[p371-p373]` | ECP only |"""
+            },
+            {
+                "title": "27. Nonsurgical Therapy, Ch 51 Scaling & Root Planing: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Williams marks | **1, 2, 3, 5, 7, 8, 9, 10 mm** | `[CCP p790; ECP p341]` |
+| WHO probe | **0.5-mm ball; 3.5, 8.5, 11.5 mm** | `[CCP p790; ECP p341]` |
+| Universal; Gracey blade | **90**; **60-70 degrees** | `[CCP p792, p794; ECP p344]` |
+| After Five | Shank **3 mm** longer, pockets of **5 mm** or more | `[CCP p795; ECP p345]` |
+| Mini Five, Curvette | Blade **50%** shorter | `[CCP p795, p797]` |
+| Hoe | Bend **99 degrees**, bevel **45 degrees** | `[CCP p798; ECP p345]` |
+| Quetin | **0.9 mm** and **1.3 mm** | `[CCP p799]` |
+| Endoscope | **0.99 mm**, x24 to x46 | `[CCP p801-p802]` |
+| Working angulation | **45-90 degrees**; curettage more than 90 | `[CCP p810; ECP p356]` |
+| Calculus to pocket base | **0.2-1.0 mm** | `[CCP p816]` |
+| Ultrasonic tip angle | **15 degrees** at most | `[CCP p826]` |
+| Coolant flow | **14-23 mL/min** | `[ECP p362]` |
+| Evaluation | Not before **2 weeks** | `[CCP p826; ECP p358]` |
+| Sharpening | Internal **70-80**, stone **100-110 degrees** | `[CCP p828]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Gracey offset | 60-70 in text `[p794]`; 60 in table `[p795]`; 70 in sharpening `[p829]` | 60-70 in text `[p344]`; 60 in table `[p345]`; 70 in MCQ key `[p349]` | Conflict inside both |
+| Ultrasonic frequency | 20,000-45,000 cps `[p800]` | 20,000-45,000 `[p346]`; 18,000-50,000 `[p346, p359]` | Conflict inside ECP |
+| Sonic frequency | 2000-6500 cps `[p800]` | 2,500-6,500 `[p346]` | Conflict kept |
+| Sickle below the margin | Small 204SD a few mm; Nevi 2 several mm `[p791]` | Not more than 1 mm `[p343]` | Conflict kept |
+| Insertion angle | As close to 0 as possible `[p809]` | 0-40 degrees `[p356]` | Both kept |
+| Types of stroke | Three `[p810]` | Four, with placement `[p356]` | Both kept |
+| Pacemaker | Older types only `[p825]` | Contraindicated; all scalers in MCQ 13 `[p360-p362]` | Conflict kept |
+| Bacterial killing by ultrasonics | Not by vibration; possibly heat `[p824]` | Cavitation lyses the cell wall `[p359]` | Conflict kept |
+| Active length of tip | 10 mm or more vibrates, small part contacts `[p825]` | Entire length active `[p360]` | Both kept |
+| Air-powder contraindications | Adds hemodialysis, sodium-restricted diet, infectious disease `[p803]` | Respiratory illness, hypertension, electrolyte drugs `[p347]` | Both kept |
+| Surgical instruments | Not in this chapter | Described `[p347-p348]` | ECP only |
+| Sharpening technique, sextant positions | Described `[p819-p833]` | Not described | CCP only |"""
             }
         ],
         "comparisons": [],

@@ -1068,6 +1068,281 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Convenient, but plaque is not highlighted (CCP p783)."
             }
         ]
+    },
+    "nonsurg_ch51_instrument_classification_diagnostic": {
+        "title": "Periodontal Probes and Their Markings",
+        "types": [
+            {
+                "name": "Williams pattern",
+                "badge": "1, 2, 3, 5, 7, 8, 9, 10 mm",
+                "hemodynamics": "4 and 6 missing",
+                "summary": "Measures probing depth (CCP p790; ECP p341)."
+            },
+            {
+                "name": "UNC-15",
+                "badge": "Every mm to 15",
+                "hemodynamics": "Color at 5, 10, 15 mm",
+                "summary": "15 mm long (CCP p790; ECP p341)."
+            },
+            {
+                "name": "Marquis",
+                "badge": "3-mm sections",
+                "hemodynamics": "Color coded",
+                "summary": "Also described as a color-coded probe (CCP p790; ECP p341)."
+            },
+            {
+                "name": "Michigan O",
+                "badge": "3, 6, 8 mm",
+                "hemodynamics": "Plain markings",
+                "summary": "Also made with Williams markings (CCP p790; ECP p341)."
+            },
+            {
+                "name": "WHO",
+                "badge": "3.5, 8.5, 11.5 mm",
+                "hemodynamics": "Color 3.5-5.5 mm",
+                "summary": "0.5-mm ball at the tip (CCP p790; ECP p341)."
+            },
+            {
+                "name": "Nabers #2",
+                "badge": "3, 6, 9, 12 mm",
+                "hemodynamics": "Curved, blunt",
+                "summary": "For furcation areas (CCP p790)."
+            }
+        ]
+    },
+    "nonsurg_ch51_scalers_curettes": {
+        "title": "Choosing a Hand Instrument",
+        "types": [
+            {
+                "name": "Gracey 1-2, 3-4",
+                "badge": "Anterior teeth",
+                "hemodynamics": "One edge, offset blade",
+                "summary": "Area specific (CCP p794; ECP p344)."
+            },
+            {
+                "name": "Gracey 5-6",
+                "badge": "Anterior and premolars",
+                "hemodynamics": "One edge, offset blade",
+                "summary": "Area specific (CCP p794; ECP p344)."
+            },
+            {
+                "name": "Gracey 7-8, 9-10",
+                "badge": "Posterior facial and lingual",
+                "hemodynamics": "One edge, offset blade",
+                "summary": "No 9-10 in After Five or Mini Five sets (CCP p794-p796)."
+            },
+            {
+                "name": "Gracey 11-12",
+                "badge": "Posterior mesial",
+                "hemodynamics": "Modified as 15-16",
+                "summary": "15-16 has the 13-14 shank (CCP p795)."
+            },
+            {
+                "name": "Gracey 13-14",
+                "badge": "Posterior distal",
+                "hemodynamics": "Modified as 17-18",
+                "summary": "17-18 shank is 3 mm longer, blade 1 mm shorter (CCP p795)."
+            },
+            {
+                "name": "Sickle",
+                "badge": "Supragingival calculus",
+                "hemodynamics": "Pull stroke",
+                "summary": "Triangular section, pointed tip (CCP p790-p791)."
+            },
+            {
+                "name": "Hoe",
+                "badge": "Ledges or rings",
+                "hemodynamics": "Pull stroke",
+                "summary": "Two-point contact, 99-degree bend (CCP p798-p799)."
+            },
+            {
+                "name": "Chisel",
+                "badge": "Tight anterior proximal areas",
+                "hemodynamics": "Push motion",
+                "summary": "45-degree bevel (CCP p799; ECP p345)."
+            }
+        ]
+    },
+    "nonsurg_ch51_powered_polishing_surgical_instruments": {
+        "title": "Powered and Polishing Instruments",
+        "types": [
+            {
+                "name": "Magnetostrictive",
+                "badge": "20,000-45,000 cps",
+                "hemodynamics": "Elliptic, all sides",
+                "summary": "Generates heat and needs water cooling (CCP p800-p801)."
+            },
+            {
+                "name": "Piezoelectric",
+                "badge": "20,000-45,000 cps",
+                "hemodynamics": "Linear, two sides",
+                "summary": "Water cools frictional heat (CCP p800-p801)."
+            },
+            {
+                "name": "Sonic",
+                "badge": "2000-6500 cps",
+                "hemodynamics": "Compressed air",
+                "summary": "Less power than ultrasonic units (CCP p800)."
+            },
+            {
+                "name": "Dental endoscope",
+                "badge": "0.99 mm",
+                "hemodynamics": "x24 to x46",
+                "summary": "Sheath flushes the pocket (CCP p801-p802)."
+            },
+            {
+                "name": "EVA system",
+                "badge": "Diamond file",
+                "hemodynamics": "Reciprocating",
+                "summary": "Corrects overhanging proximal restorations (CCP p802-p803)."
+            },
+            {
+                "name": "Prophy-Jet",
+                "badge": "Air-powder",
+                "hemodynamics": "Sodium bicarbonate slurry",
+                "summary": "Extrinsic stain; avoid in respiratory illness (CCP p803)."
+            }
+        ]
+    },
+    "nonsurg_ch51_principles_instrumentation": {
+        "title": "Blade Angulation",
+        "types": [
+            {
+                "name": "Insertion",
+                "badge": "About 0 degrees",
+                "hemodynamics": "0-40 degrees in ECP",
+                "summary": "Face flush against the tooth (CCP p809; ECP p356)."
+            },
+            {
+                "name": "Scaling and root planing",
+                "badge": "45-90 degrees",
+                "hemodynamics": "Working range",
+                "summary": "Just less than 90 for heavy calculus (CCP p810)."
+            },
+            {
+                "name": "Too closed",
+                "badge": "Less than 45 degrees",
+                "hemodynamics": "Error",
+                "summary": "Burnishes calculus (CCP p810; ECP p356)."
+            },
+            {
+                "name": "Too open",
+                "badge": "More than 90 degrees",
+                "hemodynamics": "Curettage only",
+                "summary": "Engages the pocket lining (CCP p810; ECP p356)."
+            }
+        ]
+    },
+    "nonsurg_ch51_scaling_root_planing_technique": {
+        "title": "Evaluating Root Instrumentation",
+        "types": [
+            {
+                "name": "Immediately",
+                "badge": "Explorer, light, air",
+                "hemodynamics": "Hard and smooth",
+                "summary": "Smoothness is the best immediate sign (CCP p826)."
+            },
+            {
+                "name": "Before 2 weeks",
+                "badge": "Do not probe",
+                "hemodynamics": "Epithelium healing",
+                "summary": "Reepithelialization takes 1 to 2 weeks (CCP p826; ECP p358)."
+            },
+            {
+                "name": "After 2 weeks, bleeding",
+                "badge": "Residual deposits",
+                "hemodynamics": "or inadequate plaque control",
+                "summary": "Find the cause before planing again (CCP p826)."
+            },
+            {
+                "name": "After 2-4 weeks, healthy",
+                "badge": "No further planing",
+                "hemodynamics": "Slight roughness accepted",
+                "summary": "Avoids overinstrumentation (CCP p826)."
+            }
+        ]
+    },
+    "nonsurg_ch51_ultrasonic_scaling": {
+        "title": "Can This Patient Have Ultrasonic Scaling?",
+        "types": [
+            {
+                "name": "Older pacemaker",
+                "badge": "Avoid",
+                "hemodynamics": "Interference",
+                "summary": "Newer pacemakers can be treated safely (CCP p825); ECP lists all (p360)."
+            },
+            {
+                "name": "Communicable disease",
+                "badge": "Avoid",
+                "hemodynamics": "Aerosol spread",
+                "summary": "Includes disease transmitted by aerosol (CCP p825; ECP p360)."
+            },
+            {
+                "name": "Respiratory risk",
+                "badge": "Avoid",
+                "hemodynamics": "Immunosuppressed, chronic lung disease",
+                "summary": "Do not use ultrasonic or sonic devices (CCP p825; ECP p360)."
+            },
+            {
+                "name": "Titanium implant",
+                "badge": "No metal tip",
+                "hemodynamics": "Plastic-tipped insert",
+                "summary": "Metal etches or gouges titanium (CCP p825)."
+            },
+            {
+                "name": "Young child",
+                "badge": "Avoid (ECP)",
+                "hemodynamics": "Large pulp chambers",
+                "summary": "Heat and vibration may harm growing tissue (ECP p360)."
+            },
+            {
+                "name": "Necrotizing ulcerative gingivitis",
+                "badge": "Useful",
+                "hemodynamics": "Less trauma",
+                "summary": "Initial debridement in acute pain (CCP p825)."
+            }
+        ]
+    },
+    "nonsurg_ch51_instrument_sharpening": {
+        "title": "Sharpening Angles and Strokes",
+        "types": [
+            {
+                "name": "Curette, internal angle",
+                "badge": "70-80 degrees",
+                "hemodynamics": "Stone at 100-110 degrees",
+                "summary": "Finish with a down stroke (CCP p828-p829)."
+            },
+            {
+                "name": "Gracey",
+                "badge": "70-80 degrees",
+                "hemodynamics": "Outer edge only",
+                "summary": "Turn the stone to keep the curve (CCP p830)."
+            },
+            {
+                "name": "Sickle",
+                "badge": "70-80 degrees",
+                "hemodynamics": "Pull stroke to finish",
+                "summary": "Do not round the tip (CCP p831)."
+            },
+            {
+                "name": "Chisel",
+                "badge": "45 degrees",
+                "hemodynamics": "Push stroke",
+                "summary": "Whole bevel on the stone (CCP p831)."
+            },
+            {
+                "name": "Hoe, back-action chisel",
+                "badge": "45 degrees",
+                "hemodynamics": "Pull stroke",
+                "summary": "Otherwise as for the chisel (CCP p798, p831-p832)."
+            },
+            {
+                "name": "Gingivectomy knife",
+                "badge": "Back bevel only",
+                "hemodynamics": "Pull stroke",
+                "summary": "Around the entire edge (CCP p832)."
+            }
+        ]
     }
 }
 
@@ -2550,6 +2825,153 @@ COMPARISON_PAIRS = [
                 "10% or fewer; 0 ideal"
             ]
         ]
+    },
+    {
+        "id": "comp_gracey_universal_curette",
+        "title": "Gracey vs Universal Curette",
+        "table": [
+            [
+                "**Area**",
+                "Specific",
+                "All"
+            ],
+            [
+                "**Edges used**",
+                "One, outer",
+                "Both"
+            ],
+            [
+                "**Curvature**",
+                "Two planes",
+                "One plane"
+            ],
+            [
+                "**Blade to shank**",
+                "60-70 degrees",
+                "90 degrees"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sickle_curette",
+        "title": "Sickle Scaler vs Curette",
+        "table": [
+            [
+                "**Section**",
+                "Triangular",
+                "Semicircular"
+            ],
+            [
+                "**End**",
+                "Pointed tip",
+                "Rounded toe"
+            ],
+            [
+                "**Main use**",
+                "Supragingival",
+                "Subgingival, root planing"
+            ]
+        ]
+    },
+    {
+        "id": "comp_magnetostrictive_piezoelectric",
+        "title": "Magnetostrictive vs Piezoelectric Scaler",
+        "table": [
+            [
+                "**Motion**",
+                "Elliptic",
+                "Linear"
+            ],
+            [
+                "**Active sides**",
+                "All",
+                "Two"
+            ],
+            [
+                "**Tip heat**",
+                "Yes",
+                "Frictional only"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hand_ultrasonic_scaling",
+        "title": "Hand vs Ultrasonic Instruments",
+        "table": [
+            [
+                "**Tactile sense**",
+                "Superior",
+                "Poorer"
+            ],
+            [
+                "**Aerosol**",
+                "None",
+                "Contaminated"
+            ],
+            [
+                "**Time**",
+                "Longer",
+                "Shorter"
+            ]
+        ]
+    },
+    {
+        "id": "comp_scaling_root_planing",
+        "title": "Scaling vs Root Planing",
+        "table": [
+            [
+                "**Removes**",
+                "Plaque and calculus",
+                "Embedded calculus and portions of cementum"
+            ],
+            [
+                "**Stroke**",
+                "Short, powerful",
+                "Longer, lighter"
+            ],
+            [
+                "**Surface**",
+                "Crown and root",
+                "Root"
+            ]
+        ]
+    },
+    {
+        "id": "comp_cavitation_acoustic_streaming",
+        "title": "Cavitation vs Acoustic Streaming",
+        "table": [
+            [
+                "**Event**",
+                "Bubbles collapse",
+                "Continuous stream under pressure"
+            ],
+            [
+                "**Effect**",
+                "Lysis of cell wall",
+                "Acts on gram-negative rods"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sharpen_universal_gracey",
+        "title": "Sharpening Universal vs Gracey Curettes",
+        "table": [
+            [
+                "**Edges**",
+                "Both",
+                "Outer only"
+            ],
+            [
+                "**Stone path**",
+                "Straight",
+                "Turned along the curve"
+            ],
+            [
+                "**Stone to face**",
+                "100-110 degrees",
+                "100-110 degrees"
+            ]
+        ]
     }
 ]
 
@@ -2966,6 +3388,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Patient using a prescription mouth rinse twice daily.",
         "diagnosis": "Chlorhexidine staining.",
         "viva_pearl": "Reversible; altered taste is the other common effect (CCP p781)."
+    },
+    {
+        "id": "spot_nabers_probe",
+        "title": "Curved Blunt Instrument With Color Bands",
+        "clue": "Curved, calibrated working end with bands at 3, 6, 9 and 12 mm.",
+        "diagnosis": "Nabers probe, for furcation areas.",
+        "viva_pearl": "Named in the ECP MCQ key for measuring furcations (CCP p790; ECP p361)."
+    },
+    {
+        "id": "spot_gracey_wrong_edge",
+        "title": "Flat Shiny Face of the Blade Visible",
+        "clue": "Gracey curette adapted to a molar; the face of the blade can be seen.",
+        "diagnosis": "The wrong cutting edge has been selected.",
+        "viva_pearl": "With the correct outer edge only the back of the blade is visible (CCP p812)."
+    },
+    {
+        "id": "spot_hoe_scaler",
+        "title": "Blade Bent at 99 Degrees Touching the Root at Two Points",
+        "clue": "Bowed blade with a 45-degree bevel.",
+        "diagnosis": "Hoe scaler.",
+        "viva_pearl": "Pull stroke; two-point contact prevents nicking (CCP p798-p799; ECP p345)."
+    },
+    {
+        "id": "spot_dull_curette",
+        "title": "Bright Line Along the Edge of a Curette",
+        "clue": "Blade held under a light.",
+        "diagnosis": "Dull instrument with a rounded cutting edge.",
+        "viva_pearl": "A sharp edge has no surface to reflect light (CCP p827)."
+    },
+    {
+        "id": "spot_broken_tip_magnet",
+        "title": "Broken Tip Held by a Magnetized Instrument",
+        "clue": "Metal fragment lifted from a deep pocket.",
+        "diagnosis": "Schwartz Periotriever.",
+        "viva_pearl": "Long blade for pockets, contra-angled tip for furcations (CCP p797-p798)."
     }
 ]
 

@@ -3628,6 +3628,372 @@ _SCHEMATICS = {
 <text x="455" y="233" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Method</text>
 <text x="455" y="246" font-size="9.5" fill="#1e293b" text-anchor="middle">disclose; four surfaces; not occlusal</text>
 <text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Bleeding points index uses the same four surfaces: probe 1 mm, wait 30 seconds</text>
+</svg>""",
+    "nonsurg_ch51_instrument_classification_diagnostic": """<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="360" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Parts of an Instrument and Probe Markings (CCP p790; ECP p341)</text>
+<rect x="40" y="50" width="330" height="15" fill="#e2e8f0" stroke="#475569" stroke-width="1.3" rx="7"/>
+<path d="M370,54 L440,57 L470,72 L470,58 L445,50 L370,50 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+<path d="M462,60 L474,60 L470,96 L466,96 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<text x="205" y="80" font-size="10" fill="#0e7490" text-anchor="middle" font-weight="bold">Handle</text>
+<text x="415" y="78" font-size="10" fill="#0e7490" text-anchor="middle" font-weight="bold">Shank</text>
+<text x="484" y="88" font-size="10" fill="#b45309" text-anchor="start" font-weight="bold">Working end</text>
+<text x="62" y="118" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Williams</text>
+<path d="M56,130 L68,130 L65.5,318 L58.5,318 Z" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
+<line x1="55" y1="307" x2="69" y2="307" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="310" font-size="8" fill="#1e293b" text-anchor="start">1</text>
+<line x1="55" y1="296" x2="69" y2="296" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="299" font-size="8" fill="#1e293b" text-anchor="start">2</text>
+<line x1="55" y1="285" x2="69" y2="285" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="288" font-size="8" fill="#1e293b" text-anchor="start">3</text>
+<line x1="55" y1="263" x2="69" y2="263" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="266" font-size="8" fill="#1e293b" text-anchor="start">5</text>
+<line x1="55" y1="241" x2="69" y2="241" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="244" font-size="8" fill="#1e293b" text-anchor="start">7</text>
+<line x1="55" y1="230" x2="69" y2="230" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="233" font-size="8" fill="#1e293b" text-anchor="start">8</text>
+<line x1="55" y1="219" x2="69" y2="219" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="222" font-size="8" fill="#1e293b" text-anchor="start">9</text>
+<line x1="55" y1="208" x2="69" y2="208" stroke="#334155" stroke-width="1.1"/>
+<text x="73" y="211" font-size="8" fill="#1e293b" text-anchor="start">10</text>
+<text x="62" y="344" font-size="8.5" fill="#64748b" text-anchor="middle">4 and 6 missing</text>
+<text x="165" y="118" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">UNC-15</text>
+<path d="M159,130 L171,130 L168.5,318 L161.5,318 Z" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
+<rect x="160.4" y="263" width="9.2" height="11" fill="#1e293b" stroke="#1e293b" stroke-width="0.5" rx="0"/>
+<rect x="160.4" y="208" width="9.2" height="11" fill="#1e293b" stroke="#1e293b" stroke-width="0.5" rx="0"/>
+<rect x="160.4" y="153" width="9.2" height="11" fill="#1e293b" stroke="#1e293b" stroke-width="0.5" rx="0"/>
+<line x1="158" y1="307" x2="172" y2="307" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="296" x2="172" y2="296" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="285" x2="172" y2="285" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="274" x2="172" y2="274" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="263" x2="172" y2="263" stroke="#334155" stroke-width="1.1"/>
+<text x="176" y="266" font-size="8" fill="#1e293b" text-anchor="start">5</text>
+<line x1="158" y1="252" x2="172" y2="252" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="241" x2="172" y2="241" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="230" x2="172" y2="230" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="219" x2="172" y2="219" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="208" x2="172" y2="208" stroke="#334155" stroke-width="1.1"/>
+<text x="176" y="211" font-size="8" fill="#1e293b" text-anchor="start">10</text>
+<line x1="158" y1="197" x2="172" y2="197" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="186" x2="172" y2="186" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="175" x2="172" y2="175" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="164" x2="172" y2="164" stroke="#334155" stroke-width="1.1"/>
+<line x1="158" y1="153" x2="172" y2="153" stroke="#334155" stroke-width="1.1"/>
+<text x="176" y="156" font-size="8" fill="#1e293b" text-anchor="start">15</text>
+<text x="165" y="344" font-size="8.5" fill="#64748b" text-anchor="middle">color at 5, 10, 15</text>
+<text x="268" y="118" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Marquis</text>
+<path d="M262,130 L274,130 L271.5,318 L264.5,318 Z" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
+<rect x="263.4" y="252" width="9.2" height="33" fill="#1e293b" stroke="#1e293b" stroke-width="0.5" rx="0"/>
+<rect x="263.4" y="186" width="9.2" height="33" fill="#1e293b" stroke="#1e293b" stroke-width="0.5" rx="0"/>
+<line x1="261" y1="285" x2="275" y2="285" stroke="#334155" stroke-width="1.1"/>
+<text x="279" y="288" font-size="8" fill="#1e293b" text-anchor="start">3</text>
+<line x1="261" y1="252" x2="275" y2="252" stroke="#334155" stroke-width="1.1"/>
+<text x="279" y="255" font-size="8" fill="#1e293b" text-anchor="start">6</text>
+<line x1="261" y1="219" x2="275" y2="219" stroke="#334155" stroke-width="1.1"/>
+<text x="279" y="222" font-size="8" fill="#1e293b" text-anchor="start">9</text>
+<line x1="261" y1="186" x2="275" y2="186" stroke="#334155" stroke-width="1.1"/>
+<text x="279" y="189" font-size="8" fill="#1e293b" text-anchor="start">12</text>
+<text x="268" y="344" font-size="8.5" fill="#64748b" text-anchor="middle">3-mm sections</text>
+<text x="371" y="118" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Michigan O</text>
+<path d="M365,130 L377,130 L374.5,318 L367.5,318 Z" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
+<line x1="364" y1="285" x2="378" y2="285" stroke="#334155" stroke-width="1.1"/>
+<text x="382" y="288" font-size="8" fill="#1e293b" text-anchor="start">3</text>
+<line x1="364" y1="252" x2="378" y2="252" stroke="#334155" stroke-width="1.1"/>
+<text x="382" y="255" font-size="8" fill="#1e293b" text-anchor="start">6</text>
+<line x1="364" y1="230" x2="378" y2="230" stroke="#334155" stroke-width="1.1"/>
+<text x="382" y="233" font-size="8" fill="#1e293b" text-anchor="start">8</text>
+<text x="371" y="344" font-size="8.5" fill="#64748b" text-anchor="middle">3, 6, 8 mm</text>
+<text x="474" y="118" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">WHO</text>
+<path d="M468,130 L480,130 L477.5,318 L470.5,318 Z" fill="#f1f5f9" stroke="#475569" stroke-width="1.2"/>
+<rect x="469.4" y="257.5" width="9.2" height="22" fill="#1e293b" stroke="#1e293b" stroke-width="0.5" rx="0"/>
+<line x1="467" y1="279.5" x2="481" y2="279.5" stroke="#334155" stroke-width="1.1"/>
+<text x="485" y="282.5" font-size="8" fill="#1e293b" text-anchor="start">3.5</text>
+<line x1="467" y1="224.5" x2="481" y2="224.5" stroke="#334155" stroke-width="1.1"/>
+<text x="485" y="227.5" font-size="8" fill="#1e293b" text-anchor="start">8.5</text>
+<line x1="467" y1="191.5" x2="481" y2="191.5" stroke="#334155" stroke-width="1.1"/>
+<text x="485" y="194.5" font-size="8" fill="#1e293b" text-anchor="start">11.5</text>
+<circle cx="474" cy="320" r="5" fill="#475569" stroke="#334155" stroke-width="1.2"/>
+<text x="474" y="344" font-size="8.5" fill="#64748b" text-anchor="middle">0.5-mm ball tip</text>
+<text x="577" y="118" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Nabers #2</text>
+<path d="M528.6,291.1 L534.6,291.8 L540.6,292.0 L546.6,291.5 L552.5,290.5 L558.3,288.8 L563.9,286.6 L569.2,283.8 L574.3,280.5 L579.0,276.8 L583.2,272.5 L587.1,267.9 L590.4,262.9 L593.3,257.6 L595.6,252.0 L597.3,246.3 L598.4,240.4 L599.0,234.4 L598.9,228.3 L598.2,222.4 L597.0,216.5 L595.1,210.7 L592.7,205.2 L589.7,200.0 L586.3,195.1 L591,130" fill="none" stroke="#475569" stroke-width="6"/>
+<path d="M563.9,286.6 L567.9,284.6 L571.8,282.2 L575.5,279.6 L579.0,276.8 L582.2,273.6 L585.2,270.3 L588.0,266.7 L590.4,262.9" fill="none" stroke="#1e293b" stroke-width="7"/>
+<path d="M598.9,228.3 L598.4,223.8 L597.7,219.4 L596.5,215.0 L595.1,210.7 L593.4,206.6 L591.3,202.6 L588.9,198.7 L586.3,195.1" fill="none" stroke="#1e293b" stroke-width="7"/>
+<text x="569.273" y="301.427" font-size="8" fill="#1e293b" text-anchor="middle">3</text>
+<text x="601.573" y="272.598" font-size="8" fill="#1e293b" text-anchor="middle">6</text>
+<text x="611.864" y="230.543" font-size="8" fill="#1e293b" text-anchor="middle">9</text>
+<text x="596.525" y="190.057" font-size="8" fill="#1e293b" text-anchor="middle">12</text>
+<text x="577" y="344" font-size="8.5" fill="#64748b" text-anchor="middle">curved; furcations</text>
+</svg>""",
+    "nonsurg_ch51_scalers_curettes": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blade Designs Seen in Section (CCP p791-p794, p798; ECP p343-p345)</text>
+<rect x="14" y="40" width="144" height="250" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="86" y="58" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Sickle</text>
+<rect x="170" y="40" width="144" height="250" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="242" y="58" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Universal curette</text>
+<rect x="326" y="40" width="144" height="250" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="398" y="58" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Gracey curette</text>
+<rect x="482" y="40" width="144" height="250" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="554" y="58" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Hoe</text>
+<path d="M56,140 L116,140 L86,196 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.6"/>
+<line x1="56" y1="140" x2="116" y2="140" stroke="#0369a1" stroke-width="2.6"/>
+<rect x="82" y="74" width="8" height="66" fill="#e2e8f0" stroke="#475569" stroke-width="1.1" rx="0"/>
+<circle cx="56" cy="140" r="3.2" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="116" cy="140" r="3.2" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="86" y="222" font-size="9" fill="#1e293b" text-anchor="middle">Triangular</text>
+<text x="86" y="234" font-size="9" fill="#1e293b" text-anchor="middle">Two cutting edges</text>
+<text x="86" y="246" font-size="9" fill="#1e293b" text-anchor="middle">Pointed tip</text>
+<text x="86" y="258" font-size="9" fill="#1e293b" text-anchor="middle">Pull stroke</text>
+<text x="86" y="270" font-size="9" fill="#1e293b" text-anchor="middle">Mainly supragingival</text>
+<rect x="238" y="74" width="8" height="66" fill="#e2e8f0" stroke="#475569" stroke-width="1.1" rx="0"/>
+<path d="M211.0,140.0 L273.0,140.0 C273.0,184.0 211.0,184.0 211.0,140.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.6"/>
+<line x1="211" y1="140" x2="273" y2="140" stroke="#0369a1" stroke-width="2.6"/>
+<circle cx="211" cy="140" r="3.4" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="273" cy="140" r="3.4" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<rect x="394" y="74" width="8" height="66" fill="#e2e8f0" stroke="#475569" stroke-width="1.1" rx="0"/>
+<path d="M369.9,126.9 L426.1,153.1 C407.5,193.0 351.3,166.8 369.9,126.9 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.6"/>
+<line x1="369.904" y1="126.899" x2="426.096" y2="153.101" stroke="#0369a1" stroke-width="2.6"/>
+<circle cx="426.096" cy="153.101" r="3.4" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<path d="M246,124 L262,124 L262,138" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="266" y="118" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">90</text>
+<line x1="426.1" y1="153" x2="426.1" y2="84" stroke="#b45309" stroke-width="1.6" stroke-dasharray="5 3"/>
+<text x="431" y="82" font-size="8.5" fill="#b45309" text-anchor="start">tooth</text>
+<path d="M426.1,125 A28,28 0 0 0 400.7,141.3" fill="none" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="431" y="124" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">60-70</text>
+<text x="242" y="222" font-size="9" fill="#1e293b" text-anchor="middle">Face at 90 degrees to shank</text>
+<text x="242" y="234" font-size="9" fill="#1e293b" text-anchor="middle">Both edges used</text>
+<text x="242" y="246" font-size="9" fill="#1e293b" text-anchor="middle">Curved in one plane</text>
+<text x="242" y="258" font-size="9" fill="#1e293b" text-anchor="middle">All areas</text>
+<text x="398" y="222" font-size="9" fill="#1e293b" text-anchor="middle">Offset blade</text>
+<text x="398" y="234" font-size="9" fill="#1e293b" text-anchor="middle">Only the lower (outer)</text>
+<text x="398" y="246" font-size="9" fill="#1e293b" text-anchor="middle">edge used</text>
+<text x="398" y="258" font-size="9" fill="#1e293b" text-anchor="middle">Curved in two planes</text>
+<text x="398" y="270" font-size="9" fill="#1e293b" text-anchor="middle">Area specific</text>
+<path d="M566,74 L574,74 L574,150 L540,155 L543,146 L566,142 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<path d="M546,130 Q560,126 565,132" fill="none" stroke="#b91c1c" stroke-width="1.1"/>
+<text x="544" y="122" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">99</text>
+<path d="M496,74 L532,74 L532,162 L496,162 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<text x="514" y="122" font-size="9" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M514,207 Q554,177 594,207 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M526,176 L582,176 L582,196 Q554,176 526,196 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+<circle cx="527" cy="198" r="3" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="581" cy="198" r="3" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="554" y="226" font-size="9" fill="#1e293b" text-anchor="middle">Bevel 45 degrees</text>
+<text x="554" y="238" font-size="9" fill="#1e293b" text-anchor="middle">Two-point contact</text>
+<text x="554" y="250" font-size="9" fill="#1e293b" text-anchor="middle">Pull stroke</text>
+<text x="554" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Ledges or rings</text>
+<text x="320" y="312" font-size="9" fill="#64748b" text-anchor="middle">Red dots: working edges or contact points. Blue line: face of the blade.</text>
+</svg>""",
+    "nonsurg_ch51_powered_polishing_surgical_instruments": """<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="310" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tip Motion of Powered Scalers (CCP p800-p801; ECP p346)</text>
+<rect x="14" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="110" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">Magnetostrictive</text>
+<path d="M101,70 L119,70 L116,120 Q116,150 106,172 Q102,146 103,120 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<ellipse cx="106" cy="172" rx="30" ry="13" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<line x1="102" y1="185" x2="113" y2="184.6" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="113.0,184.6 106.5,182.0 106.7,187.7" fill="#b91c1c"/>
+<circle cx="60" cy="140" r="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="68" cy="158" r="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="154" cy="142" r="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="148" cy="126" r="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="162" cy="160" r="2.4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<text x="110" y="208" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Elliptic</text>
+<text x="110" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">20,000-45,000 cps</text>
+<text x="110" y="235" font-size="9" fill="#1e293b" text-anchor="middle">All sides active</text>
+<text x="110" y="247" font-size="9" fill="#1e293b" text-anchor="middle">Tip generates heat</text>
+<rect x="224" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="320" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">Piezoelectric</text>
+<path d="M311,70 L329,70 L326,120 Q326,150 316,172 Q312,146 313,120 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<line x1="316" y1="184" x2="280" y2="184" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="280.0,184.0 286.4,186.9 286.4,181.1" fill="#b91c1c"/>
+<line x1="316" y1="184" x2="352" y2="184" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="352.0,184.0 345.6,181.1 345.6,186.9" fill="#b91c1c"/>
+<circle cx="270" cy="140" r="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="278" cy="158" r="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="364" cy="142" r="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="358" cy="126" r="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="372" cy="160" r="2.4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<text x="320" y="208" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Linear, back and forth</text>
+<text x="320" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">20,000-45,000 cps</text>
+<text x="320" y="235" font-size="9" fill="#1e293b" text-anchor="middle">Two sides active</text>
+<text x="320" y="247" font-size="9" fill="#1e293b" text-anchor="middle">Only frictional heat</text>
+<rect x="434" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="530" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">Sonic</text>
+<path d="M521,70 L539,70 L536,120 Q536,150 526,172 Q522,146 523,120 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<ellipse cx="526" cy="172" rx="30" ry="13" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<line x1="522" y1="185" x2="533" y2="184.6" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="533.0,184.6 526.5,182.0 526.7,187.7" fill="#b91c1c"/>
+<circle cx="480" cy="140" r="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="488" cy="158" r="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="574" cy="142" r="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="568" cy="126" r="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="582" cy="160" r="2.4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<text x="530" y="208" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Elliptical or orbital</text>
+<text x="530" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">2000-6500 cps</text>
+<text x="530" y="235" font-size="9" fill="#1e293b" text-anchor="middle">Compressed-air line</text>
+<text x="530" y="247" font-size="9" fill="#1e293b" text-anchor="middle">Less power</text>
+<text x="320" y="274" font-size="9" fill="#64748b" text-anchor="middle">Blue circles: vacuum bubbles in the spray that collapse and release energy (cavitation)</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">ECP table: ultrasonic 18,000-50,000, sonic 2,500-6,500 cycles/second (p346)</text>
+</svg>""",
+    "nonsurg_ch51_principles_instrumentation": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blade Angulation Against the Root (CCP p809-p810; ECP p356)</text>
+<rect x="14" y="40" width="144" height="190" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="86" y="58" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">About 0 degrees</text>
+<rect x="28" y="72" width="34" height="104" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<text x="45" y="128" font-size="8.5" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M62.8,132.0 L64.9,92.1 C93.4,98.4 91.8,128.7 62.8,132.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="62.8" y1="132" x2="64.8934" y2="92.0548" stroke="#0369a1" stroke-width="2.4"/>
+<text x="86" y="200" font-size="9" fill="#1e293b" text-anchor="middle">Insertion</text>
+<text x="86" y="212" font-size="9" fill="#1e293b" text-anchor="middle">ECP: 0 to 40 degrees</text>
+<rect x="170" y="40" width="144" height="190" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="242" y="58" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">45 to 90 degrees</text>
+<rect x="184" y="72" width="34" height="104" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<text x="201" y="128" font-size="8.5" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M218.8,132.0 L256.8,119.6 C261.2,148.5 232.3,157.9 218.8,132.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="218.8" y1="132" x2="256.842" y2="119.639" stroke="#0369a1" stroke-width="2.4"/>
+<path d="M219.0,110.0 A22,22 0 0 1 239.9,125.2" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="242" y="200" font-size="9" fill="#1e293b" text-anchor="middle">Scaling and</text>
+<text x="242" y="212" font-size="9" fill="#1e293b" text-anchor="middle">root planing</text>
+<rect x="326" y="40" width="144" height="190" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="398" y="58" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Less than 45</text>
+<rect x="340" y="72" width="34" height="104" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<text x="357" y="128" font-size="8.5" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M374.8,132.0 L393.6,96.7 C416.8,114.4 402.5,141.3 374.8,132.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="374.8" y1="132" x2="393.579" y2="96.6821" stroke="#0369a1" stroke-width="2.4"/>
+<path d="M375.0,110.0 A22,22 0 0 1 385.3,112.6" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="398" y="200" font-size="9" fill="#1e293b" text-anchor="middle">Slides over and</text>
+<text x="398" y="212" font-size="9" fill="#1e293b" text-anchor="middle">burnishes calculus</text>
+<rect x="482" y="40" width="144" height="190" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="554" y="58" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">More than 90</text>
+<rect x="496" y="72" width="34" height="104" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<text x="513" y="128" font-size="8.5" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M530.8,132.0 L566.1,150.8 C548.4,174.0 521.5,159.7 530.8,132.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="530.8" y1="132" x2="566.118" y2="150.779" stroke="#0369a1" stroke-width="2.4"/>
+<path d="M531.0,110.0 A22,22 0 0 1 550.4,142.3" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="554" y="200" font-size="9" fill="#1e293b" text-anchor="middle">Wrong for scaling;</text>
+<text x="554" y="212" font-size="9" fill="#1e293b" text-anchor="middle">used for curettage</text>
+<text x="320" y="250" font-size="9" fill="#64748b" text-anchor="middle">Blue line: face of the blade. Angle measured between the face and the tooth surface, crown upward.</text>
+<text x="320" y="268" font-size="9" fill="#64748b" text-anchor="middle">Tilt the lower shank toward the tooth to close the angle, away from the tooth to open it</text>
+</svg>""",
+    "nonsurg_ch51_scaling_root_planing_technique": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subgingival Scaling in Three Steps (CCP p817-p818)</text>
+<rect x="14" y="40" width="192" height="224" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="110" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">A. Insert</text>
+<path d="M28,72 L90,72 Q100,96 88,116 L28,116 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<rect x="28" y="116" width="60" height="110" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<path d="M88,226 L88,206 Q106,204 114,196 L126,136 Q136,122 150,134 Q164,180 164,226 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<text x="58" y="90" font-size="8.5" fill="#1e293b" text-anchor="middle">Crown</text>
+<text x="58" y="180" font-size="8.5" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M88,140 L96,146 L98,158 L94,168 L88,178 Z" fill="#92400e" stroke="#78350f" stroke-width="1"/>
+<path d="M99.5,166.0 L99.5,148.0 C112.5,150.2 112.5,163.8 99.5,166.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="99.5" y1="166" x2="99.5" y2="148" stroke="#0369a1" stroke-width="2.4"/>
+<text x="110" y="242" font-size="9" fill="#1e293b" text-anchor="middle">Face flush with the root,</text>
+<text x="110" y="254" font-size="9" fill="#1e293b" text-anchor="middle">light exploratory stroke</text>
+<rect x="224" y="40" width="192" height="224" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="320" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">B. Set the angle</text>
+<path d="M238,72 L300,72 Q310,96 298,116 L238,116 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<rect x="238" y="116" width="60" height="110" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<path d="M298,226 L298,206 Q316,204 324,196 L336,136 Q346,122 360,134 Q374,180 374,226 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<text x="268" y="90" font-size="8.5" fill="#1e293b" text-anchor="middle">Crown</text>
+<text x="268" y="180" font-size="8.5" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M298,140 L306,146 L308,158 L304,168 L298,178 Z" fill="#92400e" stroke="#78350f" stroke-width="1"/>
+<path d="M299.0,190.0 L316.1,184.4 C318.1,197.4 305.1,201.7 299.0,190.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="299" y1="190" x2="316.119" y2="184.438" stroke="#0369a1" stroke-width="2.4"/>
+<text x="320" y="242" font-size="9" fill="#1e293b" text-anchor="middle">45 to 90 degrees at the</text>
+<text x="320" y="254" font-size="9" fill="#1e293b" text-anchor="middle">base of the pocket</text>
+<rect x="434" y="40" width="192" height="224" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="530" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">C. Activate</text>
+<path d="M448,72 L510,72 Q520,96 508,116 L448,116 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<rect x="448" y="116" width="60" height="110" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<path d="M508,226 L508,206 Q526,204 534,196 L546,136 Q556,122 570,134 Q584,180 584,226 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<text x="478" y="90" font-size="8.5" fill="#1e293b" text-anchor="middle">Crown</text>
+<text x="478" y="180" font-size="8.5" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M508,140 L516,146 L517,154 L508,157 Z" fill="#92400e" stroke="#78350f" stroke-width="1"/>
+<path d="M509.0,172.0 L526.1,166.4 C528.1,179.4 515.1,183.7 509.0,172.0 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+<line x1="509" y1="172" x2="526.119" y2="166.438" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="533" y1="164" x2="533" y2="138" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="533.0,138.0 530.1,144.4 535.9,144.4" fill="#b91c1c"/>
+<text x="530" y="242" font-size="9" fill="#1e293b" text-anchor="middle">Lateral pressure, short</text>
+<text x="530" y="254" font-size="9" fill="#1e293b" text-anchor="middle">coronal strokes</text>
+<text x="320" y="284" font-size="9" fill="#64748b" text-anchor="middle">Brown: calculus. It usually ends 0.2 to 1.0 mm above the bottom of the pocket (CCP p816).</text>
+<text x="320" y="302" font-size="9" fill="#64748b" text-anchor="middle">Overlap the strokes; then use longer, lighter root-planing strokes until smooth and hard</text>
+</svg>""",
+    "nonsurg_ch51_ultrasonic_scaling": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Adapting an Ultrasonic Tip (CCP p825-p826; ECP p360)</text>
+<rect x="14" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="110" y="58" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Correct: parallel</text>
+<rect x="36" y="72" width="50" height="140" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<text x="61" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M87.0,176.0 L87.0,76.0 L102.0,76.0 L92.0,176.0 Z" fill="#cbd5e1" stroke="#15803d" stroke-width="1.8"/>
+<line x1="118" y1="118" x2="118" y2="90" stroke="#0369a1" stroke-width="2"/>
+<polygon points="118.0,90.0 115.1,96.4 120.9,96.4" fill="#0369a1"/>
+<line x1="118" y1="134" x2="118" y2="162" stroke="#0369a1" stroke-width="2"/>
+<polygon points="118.0,162.0 120.9,155.6 115.1,155.6" fill="#0369a1"/>
+<circle cx="102" cy="176" r="2.6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="110" cy="188" r="2.6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="94" cy="190" r="2.6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="118" cy="178" r="2.6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<circle cx="104" cy="198" r="2.6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+<text x="128" y="190" font-size="8.5" fill="#0369a1" text-anchor="start">light mist</text>
+<text x="110" y="230" font-size="9" fill="#1e293b" text-anchor="middle">Side of the tip on the root</text>
+<text x="110" y="242" font-size="9" fill="#1e293b" text-anchor="middle">Light, overlapping strokes</text>
+<rect x="224" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="320" y="58" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">Limit: 15 degrees</text>
+<rect x="246" y="72" width="50" height="140" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<text x="271" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M297.0,176.0 L322.9,79.4 L337.4,83.3 L301.8,177.3 Z" fill="#cbd5e1" stroke="#b45309" stroke-width="1.8"/>
+<text x="320" y="230" font-size="9" fill="#1e293b" text-anchor="middle">No more than this, to avoid</text>
+<text x="320" y="242" font-size="9" fill="#1e293b" text-anchor="middle">etching or grooving</text>
+<rect x="434" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<text x="530" y="58" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Wrong: point contact</text>
+<rect x="456" y="72" width="50" height="140" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
+<text x="481" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Root</text>
+<path d="M507.0,176.0 L602.1,145.1 L606.7,159.4 L508.5,180.8 Z" fill="#cbd5e1" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="530" y="230" font-size="9" fill="#1e293b" text-anchor="middle">Gouging, roughening</text>
+<text x="530" y="242" font-size="9" fill="#1e293b" text-anchor="middle">and overheating</text>
+<text x="320" y="274" font-size="9" fill="#64748b" text-anchor="middle">Low power, constant motion, light touch; check often with an explorer</text>
+<text x="320" y="290" font-size="9" fill="#64748b" text-anchor="middle">The tip must touch the calculus to dislodge it</text>
+</svg>""",
+    "nonsurg_ch51_instrument_sharpening": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sharpening a Curette: Angles and Test of Sharpness (CCP p827-p828)</text>
+<rect x="14" y="40" width="390" height="240" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+<path d="M274.8,57.3 L223.1,250.5 L246.3,256.7 L298.0,63.5 Z" fill="#fed7aa" stroke="#b45309" stroke-width="1.6"/>
+<path d="M110,150 L250,150 L235.5,204.1 Q200,232 180,232 Q160,232 124.5,204.1 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.6"/>
+<line x1="110" y1="150" x2="250" y2="150" stroke="#0369a1" stroke-width="3"/>
+<path d="M212,150 A38,38 0 0 1 259.8,113.3" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+<path d="M216,150 A34,34 0 0 0 241.2,182.8" fill="none" stroke="#15803d" stroke-width="1.8"/>
+<text x="160" y="120" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">100 to 110 degrees</text>
+<text x="166" y="176" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">70 to 80 degrees</text>
+<text x="320" y="100" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">Stone</text>
+<text x="100" y="142" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Face, parallel to the floor</text>
+<text x="150" y="254" font-size="9.5" fill="#1e293b" text-anchor="middle">Curette blade in section</text>
+<line x1="330" y1="128" x2="317" y2="176" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="317.0,176.0 321.4,170.6 315.9,169.1" fill="#b91c1c"/>
+<text x="362" y="150" font-size="9" fill="#1e293b" text-anchor="middle">Finish with</text>
+<text x="362" y="162" font-size="9" fill="#1e293b" text-anchor="middle">a down</text>
+<text x="362" y="174" font-size="9" fill="#1e293b" text-anchor="middle">stroke</text>
+<rect x="416" y="40" width="210" height="114" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="521" y="58" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Sharp edge</text>
+<path d="M446,84 L520,84 L502,136 L446,136 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<text x="576" y="92" font-size="9" fill="#1e293b" text-anchor="middle">fine line;</text>
+<text x="576" y="104" font-size="9" fill="#1e293b" text-anchor="middle">no light</text>
+<text x="576" y="116" font-size="9" fill="#1e293b" text-anchor="middle">reflected;</text>
+<text x="576" y="128" font-size="9" fill="#1e293b" text-anchor="middle">bites stick</text>
+<rect x="416" y="166" width="210" height="114" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="521" y="184" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Dull edge</text>
+<path d="M446,210 L502,210 Q518,212 512,230 L502,262 L446,262 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+<text x="576" y="226" font-size="9" fill="#1e293b" text-anchor="middle">rounded;</text>
+<text x="576" y="238" font-size="9" fill="#1e293b" text-anchor="middle">bright line;</text>
+<text x="576" y="250" font-size="9" fill="#1e293b" text-anchor="middle">slides on</text>
+<text x="576" y="262" font-size="9" fill="#1e293b" text-anchor="middle">stick</text>
+<line x1="538" y1="196" x2="518" y2="210" stroke="#ca8a04" stroke-width="2"/>
+<polygon points="518.0,210.0 524.9,208.7 521.6,204.0" fill="#ca8a04"/>
+<text x="320" y="302" font-size="9" fill="#64748b" text-anchor="middle">Oil for natural stones, water for synthetic stones</text>
 </svg>"""
 }
 
@@ -7582,6 +7948,356 @@ FLASHCARDS = {
         {
             "q": "Home care time in complex cases?",
             "a": "30 minutes [CCP p784]."
+        }
+    ],
+    "nonsurg_ch51_instrument_classification_diagnostic": [
+        {
+            "q": "Three parts of an instrument?",
+            "a": "Handle, shank, working end [CCP p790; ECP p340]."
+        },
+        {
+            "q": "Purpose of a probe?",
+            "a": "Locate, measure and mark pockets [CCP p789]."
+        },
+        {
+            "q": "Purpose of an explorer?",
+            "a": "Locate calculus and caries, check root smoothness [CCP p789-p790]."
+        },
+        {
+            "q": "Williams marks missing?",
+            "a": "4 and 6 mm [ECP p341]."
+        },
+        {
+            "q": "UNC-15 color bands?",
+            "a": "5, 10 and 15 mm [CCP p790]."
+        },
+        {
+            "q": "Marquis sections?",
+            "a": "3 mm [CCP p790]."
+        },
+        {
+            "q": "WHO ball tip?",
+            "a": "0.5 mm [CCP p790; ECP p341]."
+        },
+        {
+            "q": "WHO color band?",
+            "a": "3.5 to 5.5 mm [CCP p790]."
+        },
+        {
+            "q": "Furcation probe?",
+            "a": "Nabers [CCP p790]."
+        },
+        {
+            "q": "Usual steel?",
+            "a": "Stainless steel [CCP p790]."
+        },
+        {
+            "q": "NIDCR precision?",
+            "a": "0.1 mm [ECP p343]."
+        },
+        {
+            "q": "Perioscan principle?",
+            "a": "Ultrasonic, acoustic [ECP p343]."
+        }
+    ],
+    "nonsurg_ch51_scalers_curettes": [
+        {
+            "q": "Sickle cross section?",
+            "a": "Triangular [CCP p791; ECP p343]."
+        },
+        {
+            "q": "Curette cross section?",
+            "a": "Semicircular, convex base [CCP p792; ECP p344]."
+        },
+        {
+            "q": "Universal blade angle?",
+            "a": "90 degrees [CCP p792]."
+        },
+        {
+            "q": "Gracey offset?",
+            "a": "60 to 70 degrees [CCP p794; ECP p344]."
+        },
+        {
+            "q": "Edge used on a Gracey?",
+            "a": "Larger, outer curve [CCP p812]."
+        },
+        {
+            "q": "Gracey 11-12?",
+            "a": "Posterior mesial [CCP p794]."
+        },
+        {
+            "q": "Gracey 13-14?",
+            "a": "Posterior distal [CCP p794]."
+        },
+        {
+            "q": "After Five shank?",
+            "a": "3 mm longer [CCP p795]."
+        },
+        {
+            "q": "Mini Five blade?",
+            "a": "Half the length [CCP p795]."
+        },
+        {
+            "q": "Langer curette?",
+            "a": "Gracey shank, universal blade [CCP p797]."
+        },
+        {
+            "q": "Hoe bend and bevel?",
+            "a": "99 and 45 degrees [CCP p798]."
+        },
+        {
+            "q": "Push instrument?",
+            "a": "Chisel [CCP p799; ECP p345]."
+        }
+    ],
+    "nonsurg_ch51_powered_polishing_surgical_instruments": [
+        {
+            "q": "Elliptic tip motion?",
+            "a": "Magnetostrictive [CCP p800]."
+        },
+        {
+            "q": "Linear tip motion?",
+            "a": "Piezoelectric [CCP p800]."
+        },
+        {
+            "q": "Ultrasonic frequency?",
+            "a": "20,000-45,000 cps [CCP p800; ECP p346]."
+        },
+        {
+            "q": "Sonic frequency?",
+            "a": "2000-6500 cps [CCP p800]."
+        },
+        {
+            "q": "Sonic power source?",
+            "a": "Compressed air [CCP p800]."
+        },
+        {
+            "q": "Cavitation?",
+            "a": "Vacuum bubbles collapse and release energy [CCP p801]."
+        },
+        {
+            "q": "Endoscope diameter?",
+            "a": "0.99 mm [CCP p801]."
+        },
+        {
+            "q": "Endoscope magnification?",
+            "a": "x24 to x46 [CCP p802]."
+        },
+        {
+            "q": "EVA is for?",
+            "a": "Overhanging proximal restorations [CCP p802]."
+        },
+        {
+            "q": "Bristle brush limit?",
+            "a": "Crown only [CCP p803]."
+        },
+        {
+            "q": "Prophy-Jet powder?",
+            "a": "Sodium bicarbonate [CCP p803]."
+        },
+        {
+            "q": "Castroviejo is a?",
+            "a": "Needle holder [ECP p348]."
+        }
+    ],
+    "nonsurg_ch51_principles_instrumentation": [
+        {
+            "q": "Stabilization depends on?",
+            "a": "Grasp and finger rest [CCP p806]."
+        },
+        {
+            "q": "Best grasp?",
+            "a": "Modified pen [CCP p806]."
+        },
+        {
+            "q": "Finger for the rest?",
+            "a": "Fourth (ring) [CCP p807]."
+        },
+        {
+            "q": "Built-up fulcrum?",
+            "a": "Middle and fourth fingers as one unit [CCP p807]."
+        },
+        {
+            "q": "Same arch, other side?",
+            "a": "Cross-arch rest [CCP p807]."
+        },
+        {
+            "q": "Palm up uses?",
+            "a": "Backs of the middle and fourth fingers [CCP p808]."
+        },
+        {
+            "q": "Palm down is on?",
+            "a": "Left side of the face [CCP p808]."
+        },
+        {
+            "q": "Insertion angle?",
+            "a": "Near 0 degrees [CCP p809]."
+        },
+        {
+            "q": "Scaling angle?",
+            "a": "45 to 90 degrees [CCP p810]."
+        },
+        {
+            "q": "Curettage angle?",
+            "a": "More than 90 degrees [CCP p810]."
+        },
+        {
+            "q": "Length adapted at once?",
+            "a": "1 or 2 mm [CCP p809]."
+        },
+        {
+            "q": "Extra stroke in ECP?",
+            "a": "Placement stroke [ECP p356]."
+        }
+    ],
+    "nonsurg_ch51_scaling_root_planing_technique": [
+        {
+            "q": "Define scaling.",
+            "a": "Removal of plaque and calculus from supragingival and subgingival tooth surfaces [CCP p814]."
+        },
+        {
+            "q": "Define root planing.",
+            "a": "Removal of residual embedded calculus and portions of cementum to give a smooth, hard, clean surface [CCP p814]."
+        },
+        {
+            "q": "Objective?",
+            "a": "Restore gingival health [CCP p814]."
+        },
+        {
+            "q": "Enough for enamel?",
+            "a": "Scaling alone [CCP p816]."
+        },
+        {
+            "q": "Endotoxin depth?",
+            "a": "Superficial [CCP p816]."
+        },
+        {
+            "q": "Calculus to pocket base?",
+            "a": "0.2 to 1.0 mm [CCP p816]."
+        },
+        {
+            "q": "Preferred subgingival instrument?",
+            "a": "Curette [CCP p817; ECP p358]."
+        },
+        {
+            "q": "Instrumentation zone?",
+            "a": "Where calculus or altered cementum is found [CCP p818]."
+        },
+        {
+            "q": "Washboard root?",
+            "a": "Short, choppy heavy strokes [CCP p818]."
+        },
+        {
+            "q": "Ditched root?",
+            "a": "Long, heavy strokes [CCP p818]."
+        },
+        {
+            "q": "Earliest evaluation?",
+            "a": "2 weeks [CCP p826; ECP p358]."
+        },
+        {
+            "q": "Ultimate evaluation?",
+            "a": "Tissue response [CCP p826; ECP p358]."
+        }
+    ],
+    "nonsurg_ch51_ultrasonic_scaling": [
+        {
+            "q": "Benefits of lavage?",
+            "a": "Flushing, cavitation, acoustic streaming [ECP p359]."
+        },
+        {
+            "q": "Starting power?",
+            "a": "Low [CCP p826]."
+        },
+        {
+            "q": "Maximum tip angle?",
+            "a": "15 degrees [CCP p826]."
+        },
+        {
+            "q": "Flush waterlines?",
+            "a": "2 minutes [CCP p826]."
+        },
+        {
+            "q": "Preprocedural rinse?",
+            "a": "0.12% chlorhexidine, 1 minute [CCP p825-p826]."
+        },
+        {
+            "q": "Rinse lasts?",
+            "a": "About 1 hour [CCP p825]."
+        },
+        {
+            "q": "Aerosol lingers?",
+            "a": "30 minutes or longer [CCP p825]."
+        },
+        {
+            "q": "Implant tip?",
+            "a": "Plastic-tipped, not metal [CCP p825]."
+        },
+        {
+            "q": "Pacemaker rule?",
+            "a": "Avoid with older types [CCP p825]; contraindicated [ECP p360]."
+        },
+        {
+            "q": "Coolant flow?",
+            "a": "14-23 mL/min [ECP p362]."
+        },
+        {
+            "q": "Low water risk?",
+            "a": "Pulp trauma [ECP p360]."
+        },
+        {
+            "q": "Best in which furcations?",
+            "a": "Class II and III [CCP p824]."
+        }
+    ],
+    "nonsurg_ch51_instrument_sharpening": [
+        {
+            "q": "Cutting edge is?",
+            "a": "Junction of two blade surfaces [CCP p827]."
+        },
+        {
+            "q": "Dull edge under light?",
+            "a": "Bright line [CCP p827]."
+        },
+        {
+            "q": "Touch test?",
+            "a": "Acrylic test stick [CCP p827]."
+        },
+        {
+            "q": "Internal angle?",
+            "a": "70-80 degrees [CCP p828; ECP p348]."
+        },
+        {
+            "q": "Stone to face?",
+            "a": "100-110 degrees [CCP p828]."
+        },
+        {
+            "q": "Natural stones?",
+            "a": "India, Arkansas [CCP p827]."
+        },
+        {
+            "q": "Synthetic stones?",
+            "a": "Carborundum, ruby, ceramic [CCP p827]."
+        },
+        {
+            "q": "Oil or water?",
+            "a": "Oil natural, water synthetic [CCP p828]."
+        },
+        {
+            "q": "Wire edge avoided by?",
+            "a": "Final stroke toward the edge [CCP p828]."
+        },
+        {
+            "q": "Gracey edge sharpened?",
+            "a": "Outer only [CCP p830]."
+        },
+        {
+            "q": "Chisel stroke?",
+            "a": "Push [CCP p831]."
+        },
+        {
+            "q": "Hoe stroke?",
+            "a": "Pull [CCP p832]."
         }
     ]
 }
