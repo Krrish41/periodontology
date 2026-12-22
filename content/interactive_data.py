@@ -589,6 +589,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Socket healing unaffected in CCP (p136); healing capacity reduced in ECP (p64)."
             }
         ]
+    },
+    "class_ch07_classification_systems_aap_1999": {
+        "title": "AAP 1999 Classification of Periodontal Diseases and Conditions",
+        "types": [
+            {
+                "name": "Gingival diseases",
+                "badge": "Group 1",
+                "hemodynamics": "Plaque-induced; non-plaque-induced",
+                "summary": "May occur with no attachment loss or with stable loss (CCP p141)."
+            },
+            {
+                "name": "Chronic periodontitis",
+                "badge": "Group 2",
+                "hemodynamics": "Localized; generalized",
+                "summary": "Under or over 30% of sites; graded by clinical attachment loss (CCP p141; ECP p72)."
+            },
+            {
+                "name": "Aggressive periodontitis",
+                "badge": "Group 3",
+                "hemodynamics": "Localized; generalized",
+                "summary": "Formerly early-onset periodontitis (CCP p145; ECP p74)."
+            },
+            {
+                "name": "Periodontitis as a manifestation of systemic diseases",
+                "badge": "Group 4",
+                "hemodynamics": "Hematologic; genetic; not otherwise specified",
+                "summary": "Neutropenia, leukemia, Down syndrome, Papillon-Lefevre syndrome and others (CCP p146; ECP p72)."
+            },
+            {
+                "name": "Necrotizing periodontal diseases",
+                "badge": "Group 5",
+                "hemodynamics": "NUG; NUP",
+                "summary": "Tissue necrosis is the primary feature (CCP p147)."
+            },
+            {
+                "name": "Abscesses of the periodontium",
+                "badge": "Group 6",
+                "hemodynamics": "Gingival; periodontal; pericoronal",
+                "summary": "Classified by tissue of origin (CCP p147; ECP p72)."
+            },
+            {
+                "name": "Periodontitis associated with endodontic lesions",
+                "badge": "Group 7",
+                "hemodynamics": "Endodontic-periodontal; periodontal-endodontic; combined",
+                "summary": "Classified by sequence (CCP p147)."
+            },
+            {
+                "name": "Developmental or acquired deformities and conditions",
+                "badge": "Group 8",
+                "hemodynamics": "Tooth-related; mucogingival; occlusal trauma",
+                "summary": "Four subdivisions (CCP p148; ECP p72-p73)."
+            }
+        ]
+    },
+    "class_ch07_gingival_diseases_classification": {
+        "title": "Dental Plaque-Induced Gingival Diseases",
+        "types": [
+            {
+                "name": "Associated with plaque only",
+                "badge": "Group I",
+                "hemodynamics": "With or without local factors",
+                "summary": "Interaction of plaque biofilm and host (CCP p141-p142)."
+            },
+            {
+                "name": "Modified by systemic factors",
+                "badge": "Group II",
+                "hemodynamics": "Endocrine; blood dyscrasias",
+                "summary": "Puberty, menstrual cycle, pregnancy, diabetes; leukemia (CCP p142)."
+            },
+            {
+                "name": "Modified by medications",
+                "badge": "Group III",
+                "hemodynamics": "Enlargement; gingivitis",
+                "summary": "Phenytoin, cyclosporine, calcium channel blockers, oral contraceptives (CCP p142-p143)."
+            },
+            {
+                "name": "Modified by malnutrition",
+                "badge": "Group IV",
+                "hemodynamics": "Vitamin C deficiency",
+                "summary": "Bright-red, swollen, bleeding gingiva (CCP p143)."
+            }
+        ]
     }
 }
 
@@ -1785,6 +1867,74 @@ COMPARISON_PAIRS = [
                 "Major determinant"
             ]
         ]
+    },
+    {
+        "id": "comp_1989_1999",
+        "title": "AAP 1989 vs AAP 1999 Classification",
+        "table": [
+            [
+                "**Slow form**",
+                "Adult periodontitis",
+                "Chronic periodontitis"
+            ],
+            [
+                "**Rapid form**",
+                "Early-onset periodontitis",
+                "Aggressive periodontitis"
+            ],
+            [
+                "**Refractory**",
+                "Separate form",
+                "Not a separate entity"
+            ],
+            [
+                "**Gingival disease**",
+                "Absent",
+                "Separate section"
+            ]
+        ]
+    },
+    {
+        "id": "comp_plaque_nonplaque",
+        "title": "Plaque-Induced vs Non-Plaque-Induced Gingival Disease",
+        "table": [
+            [
+                "**Frequency**",
+                "Most common",
+                "Rare"
+            ],
+            [
+                "**Groups**",
+                "Four",
+                "Eight"
+            ],
+            [
+                "**Example**",
+                "Pregnancy gingivitis",
+                "Herpetic gingivostomatitis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_endo_perio",
+        "title": "Endodontic-Periodontal vs Periodontal-Endodontic Lesion",
+        "table": [
+            [
+                "**First event**",
+                "Pulpal necrosis",
+                "Periodontal pocket"
+            ],
+            [
+                "**Route**",
+                "Ligament or accessory canal",
+                "Accessory canal or apical foramen"
+            ],
+            [
+                "**Treatment (ECP)**",
+                "Endodontic alone",
+                "Endodontic and periodontal, or extraction"
+            ]
+        ]
     }
 ]
 
@@ -2131,6 +2281,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "72-year-old, marked incisal wear, gingival margin migrated coronally with the teeth, no periodontitis.",
         "diagnosis": "Overeruption with coronal migration of the gingiva; increased attached gingiva.",
         "viva_pearl": "Recession is not inevitable with age (CCP p135)."
+    },
+    {
+        "id": "spot_palatogingival_groove",
+        "title": "Groove on the Palatal of a Maxillary Incisor",
+        "clue": "Developmental groove running from the cingulum onto the root with a localized pocket.",
+        "diagnosis": "Palatogingival groove: a tooth anatomic factor.",
+        "viva_pearl": "Seen in 8.5% of individuals (CCP p148)."
+    },
+    {
+        "id": "spot_deep_pocket_apex",
+        "title": "Localized Deep Pocket to the Apex",
+        "clue": "Single deep pocket extending to the apex of a tooth with a periapical lesion.",
+        "diagnosis": "Endodontic-periodontal lesion.",
+        "viva_pearl": "Control the endodontic infection first (CCP p147)."
     }
 ]
 

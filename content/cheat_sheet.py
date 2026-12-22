@@ -586,6 +586,30 @@ CHAPTERS = [
 | PDL width | Function: unopposed less, overloaded more `[p135]` | Fewer teeth more; weak muscles less `[p64]` | Both kept |
 | Epithelial cell rests | Decreased `[p135]` | Not given | CCP only |
 | Mast cells | Not given | Increased `[p64]` | ECP only |"""
+            },
+            {
+                "title": "23. Classification, Ch 7 AAP 1999: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Current classification | AAP International Workshop **1999**, **8** groups | `[CCP p140-p141; ECP p70]` |
+| Earlier systems | **1988, 1989, Genco 1990, Ranney 1993, European 1993** | `[ECP p69-p70]` |
+| Age line in the 1989 system | **35 years** (arbitrary) | `[CCP p144]` |
+| Extent | Localized **under 30%**, generalized **over 30%** of sites | `[CCP p141; ECP p72]` |
+| Severity (CAL) | Slight **1-2**, moderate **3-4**, severe **5 mm** and above | `[CCP p141]` |
+| Gingival disease groups | Plaque-induced **4**; non-plaque-induced **8** | `[CCP p142]` |
+| NUP with HIV | CD4+ below 200: **20.8 times**; predictive value **95.1%**; death in 24 months **72.9%** | `[CCP p147]` |
+| Cervical enamel projections | Mandibular **15-24%**, maxillary **9-25%** of molars | `[CCP p147]` |
+| Palatogingival groove | **8.5%** of individuals | `[CCP p148]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Severe attachment loss | **5 mm or more** `[p141, p146]` | **More than 5 mm** `[p72]` | Conflict kept; ECP p280 gives 7 mm or more |
+| Generalized extent | Over 30% `[p141, p146]`; 30% or more `[p536]` | Over 30% `[p72]` | Difference inside CCP |
+| Year of the workshop | 1999 in text `[p140]`; **1994** in the Science Transfer box `[p141]` | 1999 `[p70]` | Conflict inside CCP |
+| Endodontic lesions | Three types `[p141]` | "Combined periodontic-endodontic lesions" only `[p72]` | CCP fuller |
+| Abnormal color | Under gingival excess `[p148]` | Separate item `[p73]` | Both kept |
+| Refractory, juvenile periodontitis | Dropped `[p145]` | Still in Table 4.2 `[p73]`; dropped `[p74]` | Conflict inside ECP |
+| 1988, Genco, Ranney systems | Not given | Given `[p69-p70]` | ECP only |"""
             }
         ],
         "comparisons": [],

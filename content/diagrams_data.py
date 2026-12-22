@@ -2768,6 +2768,212 @@ _SCHEMATICS = {
 <text x="481.0" y="232" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Odds ratio for poor hygiene 20.52</text>
 <text x="481.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">attachment and bone loss</text>
 <text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Response to treatment and implant success do not differ with age (CCP p134, p137; ECP p65)</text>
+</svg>""",
+    "class_ch07_classification_systems_aap_1999": """<svg viewBox="0 0 640 326" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="326" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">AAP International Workshop 1999: Eight Groups (CCP p141; ECP p70-p74)</text>
+<rect x="210" y="36" width="220" height="30" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">AAP Classification 1999</text>
+<rect x="14" y="90" width="147" height="96" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="87.5" y="106" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">1. Gingival diseases</text>
+<text x="87.5" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle">plaque-induced</text>
+<text x="87.5" y="132" font-size="8.5" fill="#1e293b" text-anchor="middle">non-plaque-induced</text>
+<text x="87.5" y="144" font-size="8.5" fill="#1e293b" text-anchor="middle">(new section in 1999)</text>
+<rect x="169" y="90" width="147" height="96" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="242.5" y="106" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">2. Chronic</text>
+<text x="242.5" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle">localized under 30% of sites</text>
+<text x="242.5" y="132" font-size="8.5" fill="#1e293b" text-anchor="middle">generalized over 30%</text>
+<text x="242.5" y="144" font-size="8.5" fill="#1e293b" text-anchor="middle">slight, moderate, severe</text>
+<text x="242.5" y="156" font-size="8.5" fill="#1e293b" text-anchor="middle">(formerly adult)</text>
+<rect x="324" y="90" width="147" height="96" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="397.5" y="106" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">3. Aggressive</text>
+<text x="397.5" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle">localized (LJP)</text>
+<text x="397.5" y="132" font-size="8.5" fill="#1e293b" text-anchor="middle">generalized (GJP, RPP)</text>
+<text x="397.5" y="144" font-size="8.5" fill="#1e293b" text-anchor="middle">(formerly early onset)</text>
+<rect x="479" y="90" width="147" height="96" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="552.5" y="106" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">4. Systemic disease</text>
+<text x="552.5" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle">hematologic</text>
+<text x="552.5" y="132" font-size="8.5" fill="#1e293b" text-anchor="middle">genetic</text>
+<text x="552.5" y="144" font-size="8.5" fill="#1e293b" text-anchor="middle">not otherwise specified</text>
+<rect x="14" y="200" width="147" height="100" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="87.5" y="216" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">5. Necrotizing</text>
+<text x="87.5" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">NUG</text>
+<text x="87.5" y="242" font-size="8.5" fill="#1e293b" text-anchor="middle">NUP</text>
+<rect x="169" y="200" width="147" height="100" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="242.5" y="216" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">6. Abscesses</text>
+<text x="242.5" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">gingival</text>
+<text x="242.5" y="242" font-size="8.5" fill="#1e293b" text-anchor="middle">periodontal</text>
+<text x="242.5" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">pericoronal</text>
+<rect x="324" y="200" width="147" height="100" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="397.5" y="216" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">7. Endodontic</text>
+<text x="397.5" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">endodontic-periodontal</text>
+<text x="397.5" y="242" font-size="8.5" fill="#1e293b" text-anchor="middle">periodontal-endodontic</text>
+<text x="397.5" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">combined</text>
+<rect x="479" y="200" width="147" height="100" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="552.5" y="216" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">8. Deformities</text>
+<text x="552.5" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">tooth-related factors</text>
+<text x="552.5" y="242" font-size="8.5" fill="#1e293b" text-anchor="middle">mucogingival: teeth</text>
+<text x="552.5" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">mucogingival: ridges</text>
+<text x="552.5" y="266" font-size="8.5" fill="#1e293b" text-anchor="middle">occlusal trauma</text>
+<line x1="320" y1="66" x2="87" y2="90" stroke="#475569" stroke-width="1.6"/>
+<polygon points="87,90 93.6,92.3 93.0,86.4" fill="#475569"/>
+<line x1="320" y1="66" x2="242" y2="90" stroke="#475569" stroke-width="1.6"/>
+<polygon points="242,90 248.9,91.0 247.2,85.3" fill="#475569"/>
+<line x1="320" y1="66" x2="397" y2="90" stroke="#475569" stroke-width="1.6"/>
+<polygon points="397,90 391.8,85.3 390.1,91.0" fill="#475569"/>
+<line x1="320" y1="66" x2="552" y2="90" stroke="#475569" stroke-width="1.6"/>
+<polygon points="552,90 546.0,86.4 545.4,92.3" fill="#475569"/>
+<text x="320" y="318" font-size="9" fill="#64748b" text-anchor="middle">Adult became chronic; early onset became aggressive; refractory was dropped (ECP p74)</text>
+</svg>""",
+    "class_ch07_gingival_diseases_classification": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Classification of Gingival Diseases (CCP p142; ECP p70-p72)</text>
+<rect x="220" y="36" width="200" height="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Gingival diseases</text>
+<line x1="270" y1="64" x2="150" y2="82" stroke="#475569" stroke-width="1.6"/>
+<polygon points="150,82 156.7,84.0 155.8,78.1" fill="#475569"/>
+<line x1="370" y1="64" x2="470" y2="82" stroke="#475569" stroke-width="1.6"/>
+<polygon points="470,82 464.3,77.9 463.2,83.8" fill="#475569"/>
+<rect x="14" y="82" width="270" height="30" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="149.0" y="98" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Dental plaque-induced (4 groups)</text>
+<rect x="300" y="82" width="326" height="30" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="463.0" y="98" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Non-plaque-induced (8 groups)</text>
+<rect x="14" y="120" width="270" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="149.0" y="136" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">I. Plaque only</text>
+<text x="149.0" y="150" font-size="8.5" fill="#1e293b" text-anchor="middle">with or without local contributing factors</text>
+<rect x="14" y="164" width="270" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="149.0" y="180" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">II. Systemic factors</text>
+<text x="149.0" y="194" font-size="8.5" fill="#1e293b" text-anchor="middle">endocrine; blood dyscrasias (leukemia)</text>
+<rect x="14" y="208" width="270" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="149.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">III. Medications</text>
+<text x="149.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">enlargement; contraceptive gingivitis</text>
+<rect x="14" y="252" width="270" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="149.0" y="268" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">IV. Malnutrition</text>
+<text x="149.0" y="282" font-size="8.5" fill="#1e293b" text-anchor="middle">ascorbic acid deficiency</text>
+<rect x="300" y="120" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="380.0" y="136" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">I. Bacterial</text>
+<text x="380.0" y="150" font-size="8.5" fill="#1e293b" text-anchor="middle">gonococcus, T. pallidum</text>
+<rect x="466" y="120" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="546.0" y="136" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">II. Viral</text>
+<text x="546.0" y="150" font-size="8.5" fill="#1e293b" text-anchor="middle">herpesviruses</text>
+<rect x="300" y="164" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="380.0" y="180" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">III. Fungal</text>
+<text x="380.0" y="194" font-size="8.5" fill="#1e293b" text-anchor="middle">Candida, linear erythema</text>
+<rect x="466" y="164" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="546.0" y="180" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">IV. Genetic</text>
+<text x="546.0" y="194" font-size="8.5" fill="#1e293b" text-anchor="middle">gingival fibromatosis</text>
+<rect x="300" y="208" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="380.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">V. Systemic</text>
+<text x="380.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">mucocutaneous; allergic</text>
+<rect x="466" y="208" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="546.0" y="224" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">VI. Traumatic</text>
+<text x="546.0" y="238" font-size="8.5" fill="#1e293b" text-anchor="middle">chemical, physical, thermal</text>
+<rect x="300" y="252" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="380.0" y="268" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">VII. Foreign body</text>
+<text x="380.0" y="282" font-size="8.5" fill="#1e293b" text-anchor="middle">amalgam tattoo</text>
+<rect x="466" y="252" width="160" height="38" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="546.0" y="268" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">VIII. Unspecified</text>
+<text x="546.0" y="282" font-size="8.5" fill="#1e293b" text-anchor="middle">not otherwise specified</text>
+<text x="320" y="312" font-size="9" fill="#64748b" text-anchor="middle">Plaque-induced disease may occur on a reduced but stable periodontium</text>
+</svg>""",
+    "class_ch07_periodontitis_necrotizing_classification": """<svg viewBox="0 0 640 346" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="346" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Diagnostic Pathway in the 1999 System (CCP p140-p147)</text>
+<rect x="14" y="40" width="190" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="56" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Inflamed gingiva</text>
+<text x="109.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">measure attachment level</text>
+<line x1="204" y1="60" x2="240" y2="60" stroke="#475569" stroke-width="1.6"/>
+<polygon points="240,60 233.7,57.0 233.7,63.0" fill="#475569"/>
+<rect x="240" y="40" width="180" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="330.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Tissue necrosis?</text>
+<line x1="420" y1="60" x2="456" y2="60" stroke="#475569" stroke-width="1.6"/>
+<polygon points="456,60 449.7,57.0 449.7,63.0" fill="#475569"/>
+<text x="438" y="54" font-size="8.5" fill="#1e293b" text-anchor="middle">yes</text>
+<rect x="456" y="40" width="170" height="40" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="541.0" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">NUG, or NUP</text>
+<text x="541.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">NUP if attachment lost</text>
+<line x1="330" y1="80" x2="330" y2="100" stroke="#475569" stroke-width="1.6"/>
+<polygon points="330,100 333.0,93.7 327.0,93.7" fill="#475569"/>
+<text x="344" y="94" font-size="8.5" fill="#1e293b" text-anchor="middle">no</text>
+<rect x="240" y="100" width="180" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="330.0" y="116" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Progressing</text>
+<text x="330.0" y="130" font-size="8.5" fill="#1e293b" text-anchor="middle">attachment loss?</text>
+<line x1="240" y1="120" x2="204" y2="120" stroke="#475569" stroke-width="1.6"/>
+<polygon points="204,120 210.3,123.0 210.3,117.0" fill="#475569"/>
+<text x="222" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">no</text>
+<rect x="14" y="100" width="190" height="40" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="109.0" y="116" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Gingival disease</text>
+<text x="109.0" y="130" font-size="8.5" fill="#1e293b" text-anchor="middle">loss absent, or old and stable</text>
+<line x1="330" y1="140" x2="330" y2="160" stroke="#475569" stroke-width="1.6"/>
+<polygon points="330,160 333.0,153.7 327.0,153.7" fill="#475569"/>
+<text x="346" y="154" font-size="8.5" fill="#1e293b" text-anchor="middle">yes</text>
+<rect x="240" y="160" width="180" height="52" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="330.0" y="176" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Systemic disease</text>
+<text x="330.0" y="190" font-size="8.5" fill="#1e293b" text-anchor="middle">the major factor, without</text>
+<text x="330.0" y="202" font-size="8.5" fill="#1e293b" text-anchor="middle">large deposits?</text>
+<line x1="420" y1="186" x2="456" y2="186" stroke="#475569" stroke-width="1.6"/>
+<polygon points="456,186 449.7,183.0 449.7,189.0" fill="#475569"/>
+<text x="438" y="180" font-size="8.5" fill="#1e293b" text-anchor="middle">yes</text>
+<rect x="456" y="160" width="170" height="52" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="541.0" y="176" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Periodontitis as a</text>
+<text x="541.0" y="190" font-size="8.5" fill="#1e293b" text-anchor="middle">manifestation of</text>
+<text x="541.0" y="202" font-size="8.5" fill="#1e293b" text-anchor="middle">systemic diseases</text>
+<line x1="330" y1="212" x2="330" y2="234" stroke="#475569" stroke-width="1.6"/>
+<polygon points="330,234 333.0,227.7 327.0,227.7" fill="#475569"/>
+<text x="344" y="226" font-size="8.5" fill="#1e293b" text-anchor="middle">no</text>
+<rect x="190" y="234" width="280" height="34" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="330.0" y="250" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Destruction consistent with deposits?</text>
+<line x1="250" y1="268" x2="170" y2="294" stroke="#475569" stroke-width="1.6"/>
+<polygon points="170,294 176.9,294.9 175.1,289.2" fill="#475569"/>
+<line x1="410" y1="268" x2="480" y2="294" stroke="#475569" stroke-width="1.6"/>
+<polygon points="480,294 475.1,289.0 473.0,294.6" fill="#475569"/>
+<text x="184" y="280" font-size="8.5" fill="#1e293b" text-anchor="middle">yes</text>
+<text x="486" y="280" font-size="8.5" fill="#1e293b" text-anchor="middle">no, rapid</text>
+<rect x="60" y="294" width="220" height="30" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="170.0" y="310" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Chronic periodontitis</text>
+<rect x="370" y="294" width="220" height="30" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="480.0" y="310" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Aggressive periodontitis</text>
+<text x="320" y="338" font-size="9" fill="#64748b" text-anchor="middle">Original flowchart built from the CCP criteria; progressing attachment loss separates periodontitis from gingival disease</text>
+</svg>""",
+    "class_ch07_abscess_endo_deformities": """<svg viewBox="0 0 640 312" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="312" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Endodontic and Periodontal Lesions by Sequence (CCP p147)</text>
+<text x="110" y="50" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Endodontic-periodontal</text>
+<text x="320" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Periodontal-endodontic</text>
+<text x="530" y="50" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Combined</text>
+<rect x="40" y="60" width="140" height="180" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
+<path d="M48,118 L172,118 L172,232 L48,232 Z" fill="#e7e5e4" stroke="#a8a29e"/>
+<rect x="86" y="68" width="48" height="38" fill="#fff" stroke="#475569" stroke-width="1.4" rx="7"/>
+<polygon points="89,106 131,106 118,206 102,206" fill="#fde68a" stroke="#b45309"/>
+<polygon points="105,84 115,84 112,204 108,204" fill="#fca5a5" stroke="#b91c1c" stroke-width="0.8"/>
+<circle cx="110" cy="212" r="14" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<path d="M124,206 Q140,170 136,124" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="136,116 131,126 141,126" fill="#b91c1c"/>
+<rect x="250" y="60" width="140" height="180" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
+<path d="M258,118 L382,118 L382,232 L258,232 Z" fill="#e7e5e4" stroke="#a8a29e"/>
+<rect x="296" y="68" width="48" height="38" fill="#fff" stroke="#475569" stroke-width="1.4" rx="7"/>
+<polygon points="299,106 341,106 328,206 312,206" fill="#fde68a" stroke="#b45309"/>
+<polygon points="315,84 325,84 322,204 318,204" fill="#fca5a5" stroke="#b91c1c" stroke-width="0.8"/>
+<path d="M342,110 L352,110 L334,170 L329,164 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.4"/>
+<line x1="332" y1="158" x2="322" y2="158" stroke="#475569" stroke-width="1.6"/>
+<polygon points="322,158 328.3,161.0 328.3,155.0" fill="#475569"/>
+<rect x="460" y="60" width="140" height="180" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
+<path d="M468,118 L592,118 L592,232 L468,232 Z" fill="#e7e5e4" stroke="#a8a29e"/>
+<rect x="506" y="68" width="48" height="38" fill="#fff" stroke="#475569" stroke-width="1.4" rx="7"/>
+<polygon points="509,106 551,106 538,206 522,206" fill="#fde68a" stroke="#b45309"/>
+<polygon points="525,84 535,84 532,204 528,204" fill="#fca5a5" stroke="#b91c1c" stroke-width="0.8"/>
+<circle cx="530" cy="212" r="14" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<path d="M552,110 L564,110 L546,214 L538,200 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.4"/>
+<text x="110" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">pulpal necrosis first; drains</text>
+<text x="110" y="266" font-size="8.5" fill="#1e293b" text-anchor="middle">through the ligament: deep</text>
+<text x="110" y="278" font-size="8.5" fill="#1e293b" text-anchor="middle">pocket to the apex</text>
+<text x="320" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">pocket first; spreads by</text>
+<text x="320" y="266" font-size="8.5" fill="#1e293b" text-anchor="middle">accessory canal or apical</text>
+<text x="320" y="278" font-size="8.5" fill="#1e293b" text-anchor="middle">foramen to the pulp</text>
+<text x="530" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">separate pulpal and pocket</text>
+<text x="530" y="266" font-size="8.5" fill="#1e293b" text-anchor="middle">infections merge: intrabony</text>
+<text x="530" y="278" font-size="8.5" fill="#1e293b" text-anchor="middle">defect</text>
+<text x="320" y="304" font-size="9" fill="#64748b" text-anchor="middle">Control the endodontic infection before definitive periodontal treatment</text>
 </svg>"""
 }
 
@@ -5772,6 +5978,206 @@ FLASHCARDS = {
         {
             "q": "Does age change the response to periodontal treatment?",
             "a": "No difference for nonsurgical or surgical treatment [CCP p137; ECP p65]."
+        }
+    ],
+    "class_ch07_classification_systems_aap_1999": [
+        {
+            "q": "Why classify periodontal diseases?",
+            "a": "To help diagnosis, prognosis and treatment planning, and to organize and communicate knowledge [CCP p139; ECP p69]."
+        },
+        {
+            "q": "Which classification is current in these books?",
+            "a": "The 1999 International Workshop for the Classification of the Periodontal Diseases, organized by the AAP [CCP p140; ECP p70]."
+        },
+        {
+            "q": "Name the eight groups.",
+            "a": "Gingival diseases, chronic periodontitis, aggressive periodontitis, periodontitis as a manifestation of systemic diseases, necrotizing diseases, abscesses, periodontitis with endodontic lesions, developmental or acquired deformities [CCP p141]."
+        },
+        {
+            "q": "Forms in the 1989 AAP system?",
+            "a": "Adult, early-onset, associated with systemic disease, necrotizing ulcerative, refractory [CCP p144; ECP p69-p70]."
+        },
+        {
+            "q": "Forms in the European Workshop 1993?",
+            "a": "Adult, early-onset, necrotizing [CCP p144; ECP p70]."
+        },
+        {
+            "q": "Year of Genco's classification?",
+            "a": "1990 [ECP p70, p74]."
+        },
+        {
+            "q": "Groups in Genco's classification?",
+            "a": "Periodontitis in adults, in juveniles, with systemic involvement, and miscellaneous conditions [ECP p70]."
+        },
+        {
+            "q": "Four shortcomings of earlier systems?",
+            "a": "Overlap, no gingival component, emphasis on age and rate, unclear criteria [ECP p70]."
+        },
+        {
+            "q": "Why was 'adult' changed to 'chronic'?",
+            "a": "Chronic destruction can occur before age 35, so age is not a valid criterion [CCP p145]."
+        },
+        {
+            "q": "Why was refractory periodontitis dropped?",
+            "a": "Little evidence that it is a distinct entity; causes of continued loss are poorly defined [CCP p145]."
+        },
+        {
+            "q": "What replaced early onset periodontitis?",
+            "a": "Aggressive periodontitis [CCP p145; ECP p74]."
+        },
+        {
+            "q": "Define localized and generalized extent.",
+            "a": "Less than 30% and more than 30% of sites [CCP p141; ECP p72]."
+        }
+    ],
+    "class_ch07_gingival_diseases_classification": [
+        {
+            "q": "What is the most common gingival disease?",
+            "a": "Gingivitis associated with dental plaque [CCP p140]."
+        },
+        {
+            "q": "Can gingivitis occur where there was attachment loss?",
+            "a": "Yes, if the previous loss is stable and not progressing [CCP p140-p141; ECP p70-p71]."
+        },
+        {
+            "q": "What records are needed for that diagnosis?",
+            "a": "Longitudinal records including clinical attachment levels [CCP p141]."
+        },
+        {
+            "q": "Four groups of plaque-induced gingival disease?",
+            "a": "Plaque only, modified by systemic factors, by medications, by malnutrition [CCP p142; ECP p71]."
+        },
+        {
+            "q": "Endocrine-associated gingivitis?",
+            "a": "Puberty, menstrual cycle, pregnancy, diabetes mellitus [CCP p142; ECP p71]."
+        },
+        {
+            "q": "Why is pregnancy gingivitis notable?",
+            "a": "Inflammation may increase even with low levels of plaque [CCP p142]."
+        },
+        {
+            "q": "Drugs causing gingival enlargement?",
+            "a": "Phenytoin, cyclosporine and calcium channel blockers such as nifedipine, verapamil and diltiazem [CCP p142; ECP p71]."
+        },
+        {
+            "q": "Is contraceptive-associated enlargement reversible?",
+            "a": "It may be reversed by stopping the drug [CCP p143]."
+        },
+        {
+            "q": "Gingival picture of scurvy?",
+            "a": "Bright-red, swollen, bleeding gingiva [CCP p143]."
+        },
+        {
+            "q": "Name the three specific bacterial causes.",
+            "a": "Neisseria gonorrhoeae, Treponema pallidum, Streptococcus species [CCP p142; ECP p71]."
+        },
+        {
+            "q": "What precedes streptococcal gingivitis?",
+            "a": "Tonsillitis, with group A beta-hemolytic streptococci [CCP p143]."
+        },
+        {
+            "q": "Herpesvirus lesions listed?",
+            "a": "Primary herpetic gingivostomatitis, recurrent oral herpes, varicella zoster [CCP p142; ECP p71]."
+        }
+    ],
+    "class_ch07_periodontitis_necrotizing_classification": [
+        {
+            "q": "Define periodontitis.",
+            "a": "An inflammatory disease of the supporting tissues of the teeth caused by specific microorganisms or groups of them, resulting in progressive destruction of the periodontal ligament and alveolar bone with pocket formation, recession, or both [CCP p143-p144]."
+        },
+        {
+            "q": "What separates periodontitis from gingivitis?",
+            "a": "Clinically detectable attachment loss [CCP p144]."
+        },
+        {
+            "q": "Why measure attachment level and not only pocket depth?",
+            "a": "Recession may mask progression [CCP p144]."
+        },
+        {
+            "q": "Most common form of periodontitis?",
+            "a": "Chronic periodontitis [CCP p145]."
+        },
+        {
+            "q": "Is chronic periodontitis limited to adults?",
+            "a": "No, it can occur in children [CCP p145-p146]."
+        },
+        {
+            "q": "Three primary differences of aggressive periodontitis?",
+            "a": "Rapid progression in a healthy person, no large deposits, family history [CCP p145]."
+        },
+        {
+            "q": "Which mediators do hyperresponsive macrophages produce?",
+            "a": "Prostaglandin E2 and interleukin-1 [CCP p146]."
+        },
+        {
+            "q": "Antibody response in localized and generalized aggressive forms?",
+            "a": "Robust and poor respectively [CCP p146]."
+        },
+        {
+            "q": "Teeth involved in the generalized aggressive form?",
+            "a": "At least three teeth other than first molars and incisors [CCP p146]."
+        },
+        {
+            "q": "Name four genetic disorders with periodontitis.",
+            "a": "Down, Papillon-Lefevre, Chediak-Higashi and Cohen syndromes; also neutropenias, leukocyte adhesion deficiency and hypophosphatasia [CCP p146; ECP p72]."
+        },
+        {
+            "q": "Hematologic disorders listed?",
+            "a": "Acquired neutropenia and leukemias [CCP p146; ECP p72]."
+        },
+        {
+            "q": "Diagnosis in a diabetic with heavy calculus and periodontitis?",
+            "a": "Chronic periodontitis modified by diabetes mellitus [CCP p145]."
+        }
+    ],
+    "class_ch07_abscess_endo_deformities": [
+        {
+            "q": "Define periodontal abscess.",
+            "a": "A localized purulent infection of periodontal tissues, classified by its tissue of origin [CCP p147]."
+        },
+        {
+            "q": "Classify abscesses of the periodontium.",
+            "a": "Gingival, periodontal and pericoronal [CCP p141; ECP p72]."
+        },
+        {
+            "q": "Basis for classifying endodontic-periodontal lesions?",
+            "a": "Disease process sequence [CCP p147]."
+        },
+        {
+            "q": "Clinical sign of an endodontic-periodontal lesion?",
+            "a": "Localized deep pocket extending to the apex [CCP p147]."
+        },
+        {
+            "q": "How can pocket infection reach the pulp?",
+            "a": "Through accessory canals or the apical foramen, and via dentinal tubules [CCP p147]."
+        },
+        {
+            "q": "What is treated first?",
+            "a": "The endodontic infection [CCP p147]."
+        },
+        {
+            "q": "What may be needed if the lesion is primarily periodontal?",
+            "a": "Endodontic and periodontal therapy or extraction [ECP p73]."
+        },
+        {
+            "q": "Four subgroups of tooth-related factors?",
+            "a": "Tooth anatomic factors, restorations or appliances, root fractures, cervical root resorption and cemental tears [CCP p148; ECP p72]."
+        },
+        {
+            "q": "Frequency of cervical enamel projections?",
+            "a": "15% to 24% of mandibular and 9% to 25% of maxillary molars [CCP p147]."
+        },
+        {
+            "q": "Where are palatogingival grooves found?",
+            "a": "Primarily maxillary incisors, in 8.5% of individuals [CCP p148]."
+        },
+        {
+            "q": "How do open contacts cause bone loss?",
+            "a": "Most probably through food impaction [CCP p148]."
+        },
+        {
+            "q": "What happens when a restoration invades the biologic width?",
+            "a": "Inflammation, attachment and bone loss, and a new attachment at a more apical level [CCP p148]."
         }
     ]
 }
