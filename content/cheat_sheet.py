@@ -756,6 +756,28 @@ CHAPTERS = [
 | Azithromycin | 500 mg, 4-7 days `[p840]`; loading dose then 250 mg `[p845]` | Not described | Conflict inside CCP |
 | Subantimicrobial product | Periostat `[p846]` | MCQ 4 key Atridox `[p521]` | Probable slip in ECP |
 | Generations, contraindications, interactions | Not described | Described `[p515-p519]` | ECP only |"""
+            },
+            {
+                "title": "29. Nonsurgical Therapy, Ch 53 Host Modulation: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Severe periodontitis | **8-15%** of adults, pockets **6 mm** or more | `[CCP p853]` |
+| SDD | **20 mg twice daily, 3 months, maximum 9** | `[CCP p855, p861]` |
+| Collagenase fall, 3 months | **47.3%** against **29.1%** | `[CCP p858]` |
+| IL-1 beta and MMP-9 fall | **50-61%** | `[CCP p860]` |
+| Pockets of 7 mm or more at 1 month | **2.52** against **1.25 mm** | `[CCP p861]` |
+| Plaque score: good, poor | Below **15%**; above **40%** | `[CCP p863]` |
+| Ketorolac rinse | PGE2 down by about **half** in 6 months | `[CCP p855]` |
+| Chemically modified tetracyclines | **10** made, **9** inhibit MMPs | `[ECP p182]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Matrix metalloproteinases | Zinc-dependent `[p857]` | Zinc and calcium dependent `[p181]` | Both quoted |
+| TNF-alpha | Proinflammatory `[p858, p865]` | Anti-inflammatory in Table 15.1, proinflammatory in text `[p181]` | Conflict inside ECP |
+| Bisphosphonates in humans | Better bone density `[p855]`, minor changes `[p856]` | Minimal clinical effect `[p183]` | Both kept |
+| Classification of agents | By route `[p854-p855]` | Preventing destruction or promoting healing `[p182]` | Both given |
+| SDD trials table | Table 53-1 `[p859]` blank in the PDF | Not described | Unreadable, nothing added |
+| Protocol and algorithm | Described `[p861-p863]` | Not described | CCP only |"""
             }
         ],
         "comparisons": [],

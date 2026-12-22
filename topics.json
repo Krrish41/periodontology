@@ -1862,18 +1862,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 55,
-    "readingTime": "55 min read",
+    "id": "host-modulation-therapy-definition-rationale-classification-systemic-local-emerging-agents",
+    "title": "Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 99,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/host-modulation-therapy-definition-rationale-classification-systemic-local-emerging-agents",
+    "order": 99,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "host-modulation-therapy-definition-rationale-classification-systemic-local-emerging-agents"
+    ]
+  },
+  {
+    "id": "subantimicrobial-dose-doxycycline-matrix-metalloproteinases-mechanisms-of-action-clinical-evidence",
+    "title": "Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 100,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/subantimicrobial-dose-doxycycline-matrix-metalloproteinases-mechanisms-of-action-clinical-evidence",
+    "order": 100,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "subantimicrobial-dose-doxycycline-matrix-metalloproteinases-mechanisms-of-action-clinical-evidence"
+    ]
+  },
+  {
+    "id": "host-modulation-in-comprehensive-periodontal-management-prescribing-sdd-sequencing-treatment-algorithm",
+    "title": "Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 101,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/host-modulation-in-comprehensive-periodontal-management-prescribing-sdd-sequencing-treatment-algorithm",
+    "order": 101,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "host-modulation-in-comprehensive-periodontal-management-prescribing-sdd-sequencing-treatment-algorithm"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 56,
+    "readingTime": "56 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 102,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 99,
+    "order": 102,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

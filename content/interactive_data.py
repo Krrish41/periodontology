@@ -1489,6 +1489,111 @@ CLASSIFICATION_PRESETS = {
                 "summary": "May enhance the anticollagenase effect (CCP p847)."
             }
         ]
+    },
+    "nonsurg_ch53_host_modulation_agents": {
+        "title": "Classification of Host Modulatory Agents",
+        "types": [
+            {
+                "name": "Immune and inflammatory response",
+                "badge": "Prevents destruction",
+                "hemodynamics": "Cytokine antagonists",
+                "summary": "IL-1 and TNF-alpha antagonists, nitric oxide synthase inhibitors, vaccines (ECP p182)."
+            },
+            {
+                "name": "Matrix metalloproteinase inhibitors",
+                "badge": "Prevents destruction",
+                "hemodynamics": "SDD, CMTs",
+                "summary": "SDD is the only approved systemic agent (CCP p855; ECP p182)."
+            },
+            {
+                "name": "Arachidonic acid metabolites",
+                "badge": "Prevents destruction",
+                "hemodynamics": "NSAIDs",
+                "summary": "Rebound effect; not indicated (CCP p854-p855)."
+            },
+            {
+                "name": "Bone metabolism",
+                "badge": "Prevents destruction",
+                "hemodynamics": "Bisphosphonates",
+                "summary": "Risk of avascular necrosis of the jaws (CCP p855)."
+            },
+            {
+                "name": "Proresolution mediators",
+                "badge": "Promotes healing",
+                "hemodynamics": "Lipoxins, resolvins, protectins",
+                "summary": "Upregulate protective responses (ECP p182)."
+            },
+            {
+                "name": "Enamel matrix derivative, growth factors",
+                "badge": "Promotes healing",
+                "hemodynamics": "Emdogain, PDGF, BMPs",
+                "summary": "Emdogain is the only approved local agent (CCP p855)."
+            }
+        ]
+    },
+    "nonsurg_ch53_sdd_mechanism_evidence": {
+        "title": "Evidence for SDD by Duration and Group",
+        "types": [
+            {
+                "name": "1 month",
+                "badge": "Insufficient",
+                "hemodynamics": "Rebound",
+                "summary": "Collagenase returned to placebo levels (CCP p858)."
+            },
+            {
+                "name": "3 months",
+                "badge": "Effective",
+                "hemodynamics": "47.3% less collagenase",
+                "summary": "No rebound after stopping (CCP p858)."
+            },
+            {
+                "name": "9 months",
+                "badge": "Five-center trial",
+                "hemodynamics": "Gains kept 3 months",
+                "summary": "Prevented disease progression (CCP p858-p860)."
+            },
+            {
+                "name": "Genotype-positive patients",
+                "badge": "Ryan et al.",
+                "hemodynamics": "50% to 61%",
+                "summary": "Fall in IL-1 beta and MMP-9 (CCP p860)."
+            },
+            {
+                "name": "Smokers",
+                "badge": "Hierarchic response",
+                "hemodynamics": "Like nonsmokers on placebo",
+                "summary": "Benefit even in a resistant group (CCP p861)."
+            }
+        ]
+    },
+    "nonsurg_ch53_sdd_clinical_protocol": {
+        "title": "Response to Initial Therapy with SDD",
+        "types": [
+            {
+                "name": "Good response",
+                "badge": "Plaque below 15%",
+                "hemodynamics": "Maintenance",
+                "summary": "Most sites below 5 mm, minimal bleeding (CCP p863)."
+            },
+            {
+                "name": "Moderate response",
+                "badge": "Plaque 15% to 40%",
+                "hemodynamics": "3 more months of SDD",
+                "summary": "Isolated sites above 5 mm persist (CCP p863)."
+            },
+            {
+                "name": "Poor response",
+                "badge": "Plaque above 40%",
+                "hemodynamics": "Full-mouth root planing",
+                "summary": "Generalized pockets above 5 mm (CCP p863)."
+            },
+            {
+                "name": "Moderate or poor after more treatment",
+                "badge": "Hygiene decides",
+                "hemodynamics": "Surgery or maintenance",
+                "summary": "No surgery without real hygiene improvement (CCP p863)."
+            }
+        ]
     }
 }
 
@@ -3314,6 +3419,120 @@ COMPARISON_PAIRS = [
                 "Periostat"
             ]
         ]
+    },
+    {
+        "id": "comp_cox_1_vs_cox_2",
+        "title": "COX-1 vs COX-2",
+        "table": [
+            [
+                "**Feature**",
+                "**COX-1**",
+                "**COX-2**"
+            ],
+            [
+                "**Expression**",
+                "Constitutive",
+                "Induced by cytokines, growth factors, lipopolysaccharide"
+            ],
+            [
+                "**Function**",
+                "Antithrombogenic and cytoprotective",
+                "Inflammatory prostaglandins"
+            ],
+            [
+                "**Inhibition**",
+                "Ulceration and impaired hemostasis",
+                "Reduced inflammation"
+            ],
+            [
+                "**Inhibitors (ECP)**",
+                "Indomethacin, naproxen, flurbiprofen",
+                "Rofecoxib"
+            ]
+        ]
+    },
+    {
+        "id": "comp_antimicrobial_vs_host_modulatory_therapy",
+        "title": "Antimicrobial vs Host Modulatory Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Antimicrobial therapy**",
+                "**Host modulatory therapy**"
+            ],
+            [
+                "**Target**",
+                "Bacterial challenge",
+                "Host response"
+            ],
+            [
+                "**Examples**",
+                "Root planing, local or systemic antibiotics",
+                "SDD, Emdogain"
+            ],
+            [
+                "**Limitation**",
+                "Recolonization, resistance",
+                "Not a substitute for plaque control"
+            ]
+        ]
+    },
+    {
+        "id": "comp_one_month_vs_three_month_sdd_regimen",
+        "title": "One-Month vs Three-Month SDD Regimen",
+        "table": [
+            [
+                "**Feature**",
+                "**1 month**",
+                "**3 months**"
+            ],
+            [
+                "**Collagenase during therapy**",
+                "Reduced",
+                "Reduced by 47.3%"
+            ],
+            [
+                "**After stopping**",
+                "Rapid rebound to placebo levels",
+                "No rebound to baseline"
+            ],
+            [
+                "**Verdict**",
+                "Insufficient",
+                "Minimum effective course"
+            ]
+        ]
+    },
+    {
+        "id": "comp_local_antibiotic_vs_sdd",
+        "title": "Local Antibiotic vs SDD",
+        "table": [
+            [
+                "**Feature**",
+                "**Local antibiotic**",
+                "**SDD**"
+            ],
+            [
+                "**Route**",
+                "Into the pocket",
+                "Systemic, 20 mg twice daily"
+            ],
+            [
+                "**Action**",
+                "Antibacterial concentration at the site",
+                "Host response modulation"
+            ],
+            [
+                "**Sites**",
+                "Specific residual pockets",
+                "Whole dentition"
+            ],
+            [
+                "**Together**",
+                "Complementary",
+                "Complementary"
+            ]
+        ]
     }
 ]
 
@@ -3793,6 +4012,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Microspheres delivered into a pocket after root planing.",
         "diagnosis": "Minocycline microspheres (Arestin).",
         "viva_pearl": "2% minocycline, bioresorbable (CCP p848)."
+    },
+    {
+        "id": "spot_sdd_smoker_case",
+        "title": "Firm Pink Gingiva Three Months After Root Planing",
+        "clue": "A smoker with 5 to 8 mm pockets now shows shrinkage and better tissue quality.",
+        "diagnosis": "Response to root planing with subantimicrobial-dose doxycycline.",
+        "viva_pearl": "Improved although smoking continued (CCP p864)."
+    },
+    {
+        "id": "spot_nsaid_rebound",
+        "title": "Bone Loss Accelerates After a Tablet Is Stopped",
+        "clue": "Patient on a long-term daily antiinflammatory drug stops it; bone loss resumes or speeds up.",
+        "diagnosis": "Rebound effect of NSAIDs.",
+        "viva_pearl": "One reason NSAIDs are not indicated as host modulators (CCP p854-p855)."
+    },
+    {
+        "id": "spot_bisphosphonate_necrosis",
+        "title": "Exposed Necrotic Bone at an Extraction Site",
+        "clue": "Patient treated for bone disease has a nonhealing socket.",
+        "diagnosis": "Avascular necrosis of the jaw after bisphosphonate therapy.",
+        "viva_pearl": "Long-term use is questioned for this reason (CCP p855-p856)."
     }
 ]
 

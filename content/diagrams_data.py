@@ -4151,6 +4151,182 @@ _SCHEMATICS = {
 <path d="M88,166 L104,154" fill="none" stroke="#b91c1c" stroke-width="3"/>
 <text x="320" y="274" font-size="9" fill="#1e293b" text-anchor="middle">Doxycycline 20 mg twice daily blocks collagenase, a separate target downstream</text>
 <text x="320" y="300" font-size="9" fill="#64748b" text-anchor="middle">NSAIDs inhibit cyclooxygenase; the lipoxygenase branch stays open</text>
+</svg>""",
+    "nonsurg_ch53_host_modulation_agents": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Targets of Host Modulation in Periodontitis (ECP p184; CCP p865)</text>
+<rect x="12" y="130" width="96" height="56" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="60.0" y="145" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Dental plaque</text>
+<text x="60.0" y="157" font-size="8.5" fill="#1e293b" text-anchor="middle">antigens, LPS,</text>
+<text x="60.0" y="168.5" font-size="8.5" fill="#1e293b" text-anchor="middle">virulence factors</text>
+<line x1="110" y1="158" x2="134" y2="158" stroke="#475569" stroke-width="1.6"/>
+<polygon points="134.0,158.0 127.6,155.1 127.6,160.9" fill="#475569"/>
+<rect x="136" y="140" width="70" height="36" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="171.0" y="155" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Host cell</text>
+<line x1="208" y1="150" x2="240" y2="92" stroke="#475569" stroke-width="1.6"/>
+<polygon points="240.0,92.0 234.4,96.2 239.4,99.0" fill="#475569"/>
+<line x1="208" y1="158" x2="240" y2="158" stroke="#475569" stroke-width="1.6"/>
+<polygon points="240.0,158.0 233.6,155.1 233.6,160.9" fill="#475569"/>
+<line x1="208" y1="166" x2="240" y2="226" stroke="#475569" stroke-width="1.6"/>
+<polygon points="240.0,226.0 239.5,219.0 234.5,221.7" fill="#475569"/>
+<rect x="242" y="72" width="120" height="36" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="302.0" y="87" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Prostaglandins</text>
+<text x="302.0" y="99" font-size="8.5" fill="#1e293b" text-anchor="middle">PGE2</text>
+<rect x="242" y="140" width="120" height="36" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="302.0" y="155" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Cytokines</text>
+<text x="302.0" y="167" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1, IL-6, TNF</text>
+<rect x="242" y="210" width="120" height="36" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="302.0" y="225" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">MMPs</text>
+<text x="302.0" y="237" font-size="8.5" fill="#1e293b" text-anchor="middle">MMP-8, MMP-9</text>
+<line x1="364" y1="90" x2="398" y2="90" stroke="#475569" stroke-width="1.6"/>
+<polygon points="398.0,90.0 391.6,87.1 391.6,92.9" fill="#475569"/>
+<line x1="364" y1="158" x2="398" y2="214" stroke="#475569" stroke-width="1.6"/>
+<polygon points="398.0,214.0 397.1,207.1 392.2,210.0" fill="#475569"/>
+<line x1="364" y1="228" x2="398" y2="228" stroke="#475569" stroke-width="1.6"/>
+<polygon points="398.0,228.0 391.6,225.1 391.6,230.9" fill="#475569"/>
+<rect x="400" y="72" width="104" height="36" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="452.0" y="87" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Osteoclasts</text>
+<line x1="452" y1="110" x2="452" y2="136" stroke="#475569" stroke-width="1.6"/>
+<polygon points="452.0,136.0 454.9,129.6 449.1,129.6" fill="#475569"/>
+<rect x="400" y="138" width="104" height="36" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="452.0" y="153" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bone resorption</text>
+<line x1="452" y1="176" x2="452" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="452.0,206.0 454.9,199.6 449.1,199.6" fill="#475569"/>
+<rect x="400" y="208" width="104" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="452.0" y="223" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Connective tissue</text>
+<text x="452.0" y="235" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">breakdown</text>
+<line x1="506" y1="156" x2="532" y2="156" stroke="#475569" stroke-width="1.6"/>
+<polygon points="532.0,156.0 525.6,153.1 525.6,158.9" fill="#475569"/>
+<line x1="506" y1="228" x2="532" y2="228" stroke="#475569" stroke-width="1.6"/>
+<polygon points="532.0,228.0 525.6,225.1 525.6,230.9" fill="#475569"/>
+<rect x="534" y="132" width="98" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="583.0" y="147" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pockets and</text>
+<text x="583.0" y="159" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">attachment loss</text>
+<rect x="534" y="210" width="98" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="583.0" y="225" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Mobility, loss</text>
+<text x="60" y="104" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Antimicrobials</text>
+<line x1="60" y1="108" x2="60" y2="128" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="60.0,128.0 62.9,121.6 57.1,121.6" fill="#15803d"/>
+<text x="302" y="46" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">NSAIDs</text>
+<line x1="302" y1="50" x2="302" y2="70" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="302.0,70.0 304.9,63.6 299.1,63.6" fill="#15803d"/>
+<text x="302" y="198" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Anticytokine drugs</text>
+<line x1="302" y1="190" x2="302" y2="178" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="302.0,178.0 299.1,184.4 304.9,184.4" fill="#15803d"/>
+<text x="302" y="276" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">SDD and CMTs</text>
+<line x1="302" y1="266" x2="302" y2="248" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="302.0,248.0 299.1,254.4 304.9,254.4" fill="#15803d"/>
+<text x="452" y="46" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Bisphosphonates</text>
+<line x1="452" y1="50" x2="452" y2="70" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="452.0,70.0 454.9,63.6 449.1,63.6" fill="#15803d"/>
+<text x="320" y="310" font-size="9" fill="#64748b" text-anchor="middle">Green: therapy at each target. Only SDD is approved as a systemic host modulator for periodontitis</text>
+</svg>""",
+    "nonsurg_ch53_sdd_mechanism_evidence": """<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="310" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pleiotropic Actions of Doxycycline (CCP p858)</text>
+<path d="M20,50 L150,50 Q146,110 96,128 L70,134 L70,290 L20,290 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<text x="48" y="86" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Tooth</text>
+<path d="M70,290 L72,140 Q100,146 124,116 Q140,98 158,108 Q206,140 214,290 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M72,140 Q100,146 124,116 Q140,98 158,108 Q206,140 214,290" fill="none" stroke="#be123c" stroke-width="7"/>
+<path d="M100,290 L112,206 Q124,186 138,206 L158,290 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<circle cx="122" cy="216" r="4" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="130" cy="236" r="4" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="118" cy="252" r="4" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="138" cy="262" r="4" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="126" cy="278" r="4" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+<rect x="260" y="42" width="366" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="443.0" y="57" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Epithelium</text>
+<text x="443.0" y="69" font-size="8.5" fill="#1e293b" text-anchor="middle">Inhibits production of epithelial-derived MMPs</text>
+<line x1="258" y1="62" x2="112" y2="130" stroke="#475569" stroke-width="1.6"/>
+<circle cx="110" cy="131" r="3" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+<rect x="260" y="94" width="366" height="110" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="443.0" y="109" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Connective tissue</text>
+<text x="443.0" y="121" font-size="8.5" fill="#1e293b" text-anchor="middle">Direct inhibition of active MMPs by calcium and zinc chelation</text>
+<text x="443.0" y="132.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Blocks oxidative activation of latent MMPs</text>
+<text x="443.0" y="144.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Lowers IL-1, IL-6, TNF-alpha and PGE2</text>
+<text x="443.0" y="155.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Scavenges reactive oxygen species; protects alpha-1 proteinase inhibitor</text>
+<text x="443.0" y="167.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Stimulates fibroblast collagen production</text>
+<line x1="258" y1="148" x2="170" y2="172" stroke="#475569" stroke-width="1.6"/>
+<circle cx="168" cy="173" r="3" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+<rect x="260" y="216" width="366" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="443.0" y="231" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="443.0" y="243" font-size="8.5" fill="#1e293b" text-anchor="middle">Reduces osteoclast activity and blocks osteoclast MMPs</text>
+<text x="443.0" y="254.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Stimulates osteoblast activity and bone formation</text>
+<line x1="258" y1="244" x2="132" y2="228" stroke="#475569" stroke-width="1.6"/>
+<circle cx="130" cy="228" r="3" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+<text x="320" y="300" font-size="9" fill="#64748b" text-anchor="middle">20 mg twice daily: enzyme inhibition without antibacterial effect</text>
+</svg>""",
+    "nonsurg_ch53_sdd_clinical_protocol": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Algorithm for SDD in Periodontal Management (CCP p863)</text>
+<rect x="220" y="36" width="200" height="24" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="51" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Examination and diagnosis</text>
+<line x1="270" y1="61" x2="130" y2="76" stroke="#475569" stroke-width="1.6"/>
+<polygon points="130.0,76.0 136.7,78.2 136.1,72.5" fill="#475569"/>
+<line x1="320" y1="61" x2="320" y2="76" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,76.0 322.9,69.6 317.1,69.6" fill="#475569"/>
+<line x1="370" y1="61" x2="510" y2="76" stroke="#475569" stroke-width="1.6"/>
+<polygon points="510.0,76.0 503.9,72.5 503.3,78.2" fill="#475569"/>
+<rect x="30" y="78" width="190" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="125.0" y="93" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Antibacterial therapy</text>
+<text x="125.0" y="105" font-size="8.5" fill="#1e293b" text-anchor="middle">Hygiene instruction, root planing</text>
+<text x="125.0" y="116.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Full-mouth disinfection, chlorhexidine</text>
+<rect x="235" y="78" width="170" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="93" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Host modulation</text>
+<text x="320.0" y="105" font-size="8.5" fill="#1e293b" text-anchor="middle">SDD 20 mg twice daily</text>
+<text x="320.0" y="116.5" font-size="8.5" fill="#1e293b" text-anchor="middle">for 3 months</text>
+<rect x="420" y="78" width="190" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="515.0" y="93" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Risk factors</text>
+<text x="515.0" y="105" font-size="8.5" fill="#1e293b" text-anchor="middle">Smoking cessation, diabetes</text>
+<text x="515.0" y="116.5" font-size="8.5" fill="#1e293b" text-anchor="middle">control, local factors</text>
+<line x1="125" y1="131" x2="250" y2="148" stroke="#475569" stroke-width="1.6"/>
+<polygon points="250.0,148.0 244.1,144.3 243.3,150.0" fill="#475569"/>
+<line x1="320" y1="131" x2="320" y2="148" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,148.0 322.9,141.6 317.1,141.6" fill="#475569"/>
+<line x1="515" y1="131" x2="390" y2="148" stroke="#475569" stroke-width="1.6"/>
+<polygon points="390.0,148.0 396.7,150.0 395.9,144.3" fill="#475569"/>
+<rect x="220" y="150" width="200" height="24" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="165" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Assess at 3 months</text>
+<line x1="250" y1="175" x2="125" y2="194" stroke="#475569" stroke-width="1.6"/>
+<polygon points="125.0,194.0 131.7,195.9 130.9,190.2" fill="#475569"/>
+<line x1="320" y1="175" x2="320" y2="194" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,194.0 322.9,187.6 317.1,187.6" fill="#475569"/>
+<line x1="390" y1="175" x2="515" y2="194" stroke="#475569" stroke-width="1.6"/>
+<polygon points="515.0,194.0 509.1,190.2 508.3,195.9" fill="#475569"/>
+<rect x="30" y="196" width="190" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="125.0" y="211" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Good: plaque below 15%</text>
+<text x="125.0" y="223" font-size="8.5" fill="#1e293b" text-anchor="middle">Most sites below 5 mm</text>
+<text x="125.0" y="234.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Minimal bleeding</text>
+<rect x="235" y="196" width="170" height="50" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="211" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Moderate: 15% to 40%</text>
+<text x="320.0" y="223" font-size="8.5" fill="#1e293b" text-anchor="middle">Isolated sites above 5 mm</text>
+<text x="320.0" y="234.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Isolated bleeding</text>
+<rect x="420" y="196" width="190" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="515.0" y="211" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Poor: plaque above 40%</text>
+<text x="515.0" y="223" font-size="8.5" fill="#1e293b" text-anchor="middle">Generalized above 5 mm</text>
+<text x="515.0" y="234.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Generalized bleeding</text>
+<line x1="320" y1="247" x2="320" y2="264" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,264.0 322.9,257.6 317.1,257.6" fill="#475569"/>
+<line x1="515" y1="247" x2="515" y2="264" stroke="#475569" stroke-width="1.6"/>
+<polygon points="515.0,264.0 517.9,257.6 512.1,257.6" fill="#475569"/>
+<rect x="235" y="266" width="170" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="281" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Add</text>
+<text x="320.0" y="293" font-size="8.5" fill="#1e293b" text-anchor="middle">Root planing, 3 months SDD</text>
+<text x="320.0" y="304.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Local agents, localized surgery</text>
+<rect x="420" y="266" width="190" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="515.0" y="281" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Add</text>
+<text x="515.0" y="293" font-size="8.5" fill="#1e293b" text-anchor="middle">Full-mouth ultrasonics, SDD</text>
+<text x="515.0" y="304.5" font-size="8.5" fill="#1e293b" text-anchor="middle">or surgery if hygiene improves</text>
+<line x1="125" y1="247" x2="125" y2="330" stroke="#475569" stroke-width="1.6"/>
+<polygon points="125.0,330.0 127.9,323.6 122.1,323.6" fill="#475569"/>
+<line x1="320" y1="321" x2="222" y2="350" stroke="#475569" stroke-width="1.6"/>
+<polygon points="222.0,350.0 228.9,350.9 227.3,345.4" fill="#475569"/>
+<line x1="515" y1="321" x2="222" y2="358" stroke="#475569" stroke-width="1.6"/>
+<polygon points="222.0,358.0 228.7,360.0 228.0,354.4" fill="#475569"/>
+<rect x="30" y="332" width="190" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="125.0" y="347" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Long-term maintenance</text>
+<text x="125.0" y="359" font-size="8.5" fill="#1e293b" text-anchor="middle">Every 3 months; levels annually</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">SDD: 3 months, maximum 9 months of continuous dosing; never used alone</text>
 </svg>"""
 }
 
@@ -8679,6 +8855,180 @@ FLASHCARDS = {
         {
             "q": "Is the effect of flurbiprofen lasting?",
             "a": "No, bone loss returned to the baseline rate after stopping [CCP p847]."
+        }
+    ],
+    "nonsurg_ch53_host_modulation_agents": [
+        {
+            "q": "Define host modulatory therapy.",
+            "a": "A treatment concept that aims to reduce tissue destruction and stabilize or regenerate the periodontium by downregulating destructive and upregulating protective host responses [CCP p854; ECP p180]."
+        },
+        {
+            "q": "What causes most of the destruction in periodontitis?",
+            "a": "The host immune-inflammatory response to plaque [CCP p853]."
+        },
+        {
+            "q": "How common is severe periodontitis?",
+            "a": "About 8% to 15% of adults in Western countries [CCP p853]."
+        },
+        {
+            "q": "Name the four targets of host modulation.",
+            "a": "Immune and inflammatory response, matrix metalloproteinases, arachidonic acid metabolites and bone metabolism [ECP p180]."
+        },
+        {
+            "q": "How are host modulatory agents classified?",
+            "a": "Agents preventing destruction and agents promoting resolution and healing [ECP p182]."
+        },
+        {
+            "q": "What does PGE2 do?",
+            "a": "Upregulates osteoclastic bone resorption and inhibits fibroblast function [CCP p854]."
+        },
+        {
+            "q": "What is the rebound effect?",
+            "a": "Return to, or acceleration of, the earlier rate of bone loss when NSAIDs are stopped [CCP p854]."
+        },
+        {
+            "q": "Why were selective COX-2 inhibitors abandoned?",
+            "a": "Life-threatening adverse effects [CCP p855]."
+        },
+        {
+            "q": "Which topical NSAID halted bone loss?",
+            "a": "Ketorolac mouth rinse [CCP p855]."
+        },
+        {
+            "q": "How do bisphosphonates act?",
+            "a": "They inhibit bone resorption by disrupting osteoclast activity [CCP p855]."
+        },
+        {
+            "q": "Serious complication of bisphosphonates in dentistry?",
+            "a": "Avascular necrosis of the jaws, especially after extraction [CCP p855]."
+        },
+        {
+            "q": "Which systemic host modulator is approved for periodontitis?",
+            "a": "Subantimicrobial-dose doxycycline [CCP p855]."
+        },
+        {
+            "q": "Which local agent is approved?",
+            "a": "Emdogain, used during surgery [CCP p855; ECP p182]."
+        },
+        {
+            "q": "What are chemically modified tetracyclines?",
+            "a": "Tetracyclines with antibiotic properties removed but anticollagenase effect retained [CCP p864]."
+        }
+    ],
+    "nonsurg_ch53_sdd_mechanism_evidence": [
+        {
+            "q": "What are matrix metalloproteinases?",
+            "a": "Zinc-dependent enzymes that degrade extracellular matrix, including collagen [CCP p857]."
+        },
+        {
+            "q": "Which ones predominate in periodontitis?",
+            "a": "MMP-8 and MMP-9 from polymorphonuclear leukocytes [CCP p857]."
+        },
+        {
+            "q": "Which collagen do they attack?",
+            "a": "Type I, the most abundant in gingiva and ligament [CCP p857]."
+        },
+        {
+            "q": "Are bacterial or host enzymes mainly responsible?",
+            "a": "Endogenous host MMPs [ECP p181]."
+        },
+        {
+            "q": "How does doxycycline inhibit active MMPs?",
+            "a": "By chelating calcium and zinc [CCP p858]."
+        },
+        {
+            "q": "Which cytokines does it downregulate?",
+            "a": "IL-1, IL-6 and TNF-alpha, and also PGE2 [CCP p858]."
+        },
+        {
+            "q": "Its effect on bone?",
+            "a": "Less osteoclast activity and more osteoblast activity [CCP p858]."
+        },
+        {
+            "q": "Which tetracycline is the best collagenase inhibitor?",
+            "a": "Doxycycline [CCP p857]."
+        },
+        {
+            "q": "Why is a 1-month course insufficient?",
+            "a": "Collagenase rebounds rapidly after stopping [CCP p858]."
+        },
+        {
+            "q": "What fall in collagenase follows 3 months of SDD?",
+            "a": "47.3% against 29.1% with placebo [CCP p858]."
+        },
+        {
+            "q": "What is ICTP?",
+            "a": "Carboxy terminal peptide of type I collagen, a bone collagen breakdown product [CCP p858]."
+        },
+        {
+            "q": "Which gene is involved in the periodontitis-associated genotype?",
+            "a": "The interleukin-1 gene cluster [CCP p860]."
+        },
+        {
+            "q": "Does SDD help smokers?",
+            "a": "Yes, they respond about as well as nonsmokers given root planing alone [CCP p861]."
+        },
+        {
+            "q": "Does SDD change the oral flora?",
+            "a": "No difference in composition or resistance has been shown [CCP p857]."
+        }
+    ],
+    "nonsurg_ch53_sdd_clinical_protocol": [
+        {
+            "q": "Name the three complementary strategies.",
+            "a": "Reduction of bacterial burden, host response modulation and risk factor modification [CCP p857]."
+        },
+        {
+            "q": "Can SDD be used alone?",
+            "a": "No, it is an adjunct to scaling and root planing [CCP p856]."
+        },
+        {
+            "q": "When is SDD started?",
+            "a": "With the first episode of scaling and root planing [CCP p861]."
+        },
+        {
+            "q": "For how long is it given?",
+            "a": "3 months, up to a maximum of 9 months [CCP p861]."
+        },
+        {
+            "q": "Give the contraindications.",
+            "a": "Tetracycline allergy, pregnancy, lactation and age under 12 years [CCP p861]."
+        },
+        {
+            "q": "In which conditions is it not used?",
+            "a": "Gingivitis, periodontal abscess and when an antibiotic is indicated [CCP p861]."
+        },
+        {
+            "q": "What must it not be taken with?",
+            "a": "Calcium supplements [CCP p856]."
+        },
+        {
+            "q": "Which other drug may it affect?",
+            "a": "Oral contraceptives may be less effective [CCP p861]."
+        },
+        {
+            "q": "Why is recall every 3 months?",
+            "a": "It matches the time reported for recolonization of treated pockets [CCP p862]."
+        },
+        {
+            "q": "What is a good response?",
+            "a": "Plaque score below 15%, most sites below 5 mm and minimal bleeding [CCP p863]."
+        },
+        {
+            "q": "What defines a poor response?",
+            "a": "Plaque score above 40% with generalized pockets above 5 mm and bleeding [CCP p863]."
+        },
+        {
+            "q": "Who should not have surgery after a poor response?",
+            "a": "Patients with no real improvement in oral hygiene [CCP p863]."
+        },
+        {
+            "q": "Result of combining SDD with Atridox?",
+            "a": "More than 2 mm improvement compared with root planing alone [CCP p862]."
+        },
+        {
+            "q": "How do tissues look after SDD with root planing?",
+            "a": "Pinker, firmer, more resilient and less inflamed [CCP p862]."
         }
     ]
 }
