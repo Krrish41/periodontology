@@ -9291,6 +9291,126 @@ _SCHEMATICS = {
 <text x="475.0" y="337.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Estrogens, androgens</text>
 <text x="475.0" y="348.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Calcitonin, cyclosporin</text>
 <text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Bisphosphonates promote osteoclast apoptosis; modified tetracyclines spare the matrix (CCP p309)</text>
+</svg>""",
+    "etio_ch16_host_response_balance": """<svg viewBox="0 0 640 344" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="344" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The Periodontal Balance (after CCP p318)</text>
+<rect x="40" y="236" width="560" height="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.2" rx="3"/>
+<path d="M320,250 L292,312 L348,312 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.4"/>
+<rect x="44" y="44" width="262" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="175.0" y="62.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Risk factors</text>
+<text x="175.0" y="74.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Genetics, smoking, diabetes</text>
+<rect x="44" y="90" width="262" height="52" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="175.0" y="108.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Destructive mediators in excess</text>
+<text x="175.0" y="120.5" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1, IL-6, PGE2</text>
+<text x="175.0" y="132.0" font-size="8.5" fill="#1e293b" text-anchor="middle">TNF-alpha, MMPs</text>
+<rect x="44" y="148" width="262" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="175.0" y="166.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Host response</text>
+<text x="175.0" y="178.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Underactive or overactive</text>
+<rect x="44" y="194" width="128" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="108.0" y="212.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Poor hygiene</text>
+<text x="108.0" y="224.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Poor compliance</text>
+<rect x="178" y="194" width="128" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="242.0" y="212.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bioburden</text>
+<text x="242.0" y="224.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Subgingival bacteria</text>
+<rect x="334" y="44" width="262" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="465.0" y="62.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Fewer risk factors</text>
+<text x="465.0" y="74.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Cessation, control of diabetes</text>
+<rect x="334" y="90" width="262" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="465.0" y="108.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Protective mediators</text>
+<text x="465.0" y="120.5" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-4, IL-10</text>
+<text x="465.0" y="132.0" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1ra, TIMPs</text>
+<rect x="334" y="148" width="262" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="465.0" y="166.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Host modulatory therapy</text>
+<text x="465.0" y="178.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Resolution of inflammation</text>
+<rect x="334" y="194" width="262" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="465.0" y="212.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Lower bacterial challenge</text>
+<text x="465.0" y="224.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Hygiene, root planing, surgery, antimicrobials</text>
+<path d="M70,254 q-20,30 14,48" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="78" y1="298" x2="90" y2="304" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="90.0,304.0 85.6,298.6 83.0,303.7" fill="#b91c1c"/>
+<text x="150" y="310" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">DISEASE</text>
+<path d="M570,254 q20,30 -14,48" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<line x1="562" y1="298" x2="550" y2="304" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="550.0,304.0 557.0,303.7 554.4,298.6" fill="#15803d"/>
+<text x="490" y="310" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">HEALTH</text>
+<text x="320" y="334" font-size="9" fill="#64748b" text-anchor="middle">Bacteria are essential for periodontitis but not sufficient: a susceptible host is also needed</text>
+</svg>""",
+    "etio_ch16_hmt_risk_systemic": """<svg viewBox="0 0 640 368" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="368" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where Adjuncts Interrupt the Cascade (after CCP p319)</text>
+<rect x="14" y="150" width="104" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="66.0" y="173.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Bacterial</text>
+<text x="66.0" y="185.2" font-size="8.5" fill="#1e293b" text-anchor="middle">products</text>
+<line x1="119" y1="175" x2="138" y2="175" stroke="#475569" stroke-width="1.6"/>
+<polygon points="138.0,175.0 131.6,172.1 131.6,177.9" fill="#475569"/>
+<rect x="140" y="150" width="84" height="50" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="182.0" y="179.0" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Host cells</text>
+<line x1="226" y1="166" x2="258" y2="130" stroke="#475569" stroke-width="1.6"/>
+<polygon points="258.0,130.0 251.6,132.9 255.9,136.7" fill="#475569"/>
+<line x1="226" y1="175" x2="258" y2="175" stroke="#475569" stroke-width="1.6"/>
+<polygon points="258.0,175.0 251.6,172.1 251.6,177.9" fill="#475569"/>
+<line x1="226" y1="184" x2="258" y2="222" stroke="#475569" stroke-width="1.6"/>
+<polygon points="258.0,222.0 256.1,215.3 251.7,218.9" fill="#475569"/>
+<rect x="260" y="106" width="116" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="318.0" y="123.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Prostaglandins</text>
+<text x="318.0" y="135.2" font-size="8.5" fill="#1e293b" text-anchor="middle">PGE2</text>
+<rect x="260" y="156" width="116" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="318.0" y="173.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cytokines</text>
+<text x="318.0" y="185.2" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1, IL-6, TNF</text>
+<rect x="260" y="206" width="116" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="318.0" y="223.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">MMPs</text>
+<text x="318.0" y="235.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Collagenases</text>
+<line x1="378" y1="124" x2="406" y2="124" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="406.0,124.0 399.6,121.1 399.6,126.9" fill="#b91c1c"/>
+<line x1="378" y1="170" x2="406" y2="136" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="406.0,136.0 399.7,139.1 404.1,142.7" fill="#b91c1c"/>
+<line x1="378" y1="225" x2="406" y2="225" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="406.0,225.0 399.6,222.1 399.6,227.9" fill="#b91c1c"/>
+<line x1="378" y1="212" x2="412" y2="146" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="412.0,146.0 406.5,150.4 411.6,153.0" fill="#b91c1c"/>
+<rect x="408" y="106" width="100" height="38" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="458.0" y="129.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Osteoclasts</text>
+<line x1="458" y1="146" x2="458" y2="160" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="458.0,160.0 460.9,153.6 455.1,153.6" fill="#b45309"/>
+<rect x="408" y="162" width="100" height="38" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="458.0" y="179.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="458.0" y="191.2" font-size="8.5" fill="#1e293b" text-anchor="middle">resorbed</text>
+<rect x="408" y="206" width="100" height="38" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="458.0" y="223.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Collagen</text>
+<text x="458.0" y="235.2" font-size="8.5" fill="#1e293b" text-anchor="middle">broken down</text>
+<line x1="510" y1="180" x2="528" y2="180" stroke="#475569" stroke-width="1.6"/>
+<polygon points="528.0,180.0 521.6,177.1 521.6,182.9" fill="#475569"/>
+<line x1="510" y1="222" x2="528" y2="204" stroke="#475569" stroke-width="1.6"/>
+<polygon points="528.0,204.0 521.5,206.5 525.5,210.5" fill="#475569"/>
+<rect x="530" y="150" width="98" height="72" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="579.0" y="172.8" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Clinical</text>
+<text x="579.0" y="184.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Pockets, CAL</text>
+<text x="579.0" y="196.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Mobility</text>
+<text x="579.0" y="207.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Tooth loss</text>
+<rect x="14" y="60" width="104" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="66.0" y="84.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Antimicrobials</text>
+<line x1="66" y1="102" x2="66" y2="148" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="66.0,148.0 68.9,141.6 63.1,141.6" fill="#15803d"/>
+<rect x="240" y="44" width="156" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="318.0" y="66.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">NSAIDs, doxycycline</text>
+<line x1="318" y1="82" x2="318" y2="104" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="318.0,104.0 320.9,97.6 315.1,97.6" fill="#15803d"/>
+<rect x="404" y="44" width="220" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="514.0" y="66.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Bisphosphonates, doxycycline</text>
+<line x1="458" y1="82" x2="458" y2="104" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="458.0,104.0 460.9,97.6 455.1,97.6" fill="#15803d"/>
+<rect x="240" y="272" width="156" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="318.0" y="294.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Low-dose doxycycline</text>
+<line x1="318" y1="270" x2="318" y2="246" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="318.0,246.0 315.1,252.4 320.9,252.4" fill="#15803d"/>
+<line x1="14" y1="326" x2="118" y2="326" stroke="#334155" stroke-width="1.4"/>
+<text x="66" y="340" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Bacterial part</text>
+<line x1="140" y1="326" x2="508" y2="326" stroke="#334155" stroke-width="1.4"/>
+<text x="324" y="340" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Host response part</text>
+<line x1="530" y1="326" x2="628" y2="326" stroke="#334155" stroke-width="1.4"/>
+<text x="579" y="340" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Sequelae</text>
+<text x="320" y="358" font-size="9" fill="#64748b" text-anchor="middle">All are added to scaling, root planing and surgery; none replaces them</text>
 </svg>"""
 }
 
@@ -19761,6 +19881,130 @@ FLASHCARDS = {
         {
             "q": "How do anti-integrins act?",
             "a": "They block initial osteoclast adhesion to the matrix [CCP p309]."
+        }
+    ],
+    "etio_ch16_host_response_balance": [
+        {
+            "q": "Define modulation.",
+            "a": "The alteration of function or status in response to a stimulus or an altered chemical or physical environment [CCP p315]."
+        },
+        {
+            "q": "Who introduced host modulation to dentistry?",
+            "a": "Williams in 1990 and Golub and colleagues in 1992 [CCP p315]."
+        },
+        {
+            "q": "Who is Riggs' disease named after?",
+            "a": "Riggs, who presented his periodontal treatment in London in 1881 [CCP p315]."
+        },
+        {
+            "q": "What did Celsus advise?",
+            "a": "Vinegar for gingival disorders, about 30 BC [CCP p315]."
+        },
+        {
+            "q": "What did C.M. Carr develop?",
+            "a": "Scalers for subgingival deposits and root planing [CCP p316]."
+        },
+        {
+            "q": "Which concept did William Hunter introduce?",
+            "a": "That chronic oral infection causes certain systemic diseases [CCP p316]."
+        },
+        {
+            "q": "When did research turn to bacterial-host interactions?",
+            "a": "1985 [CCP p316]."
+        },
+        {
+            "q": "Are bacteria enough to cause periodontitis?",
+            "a": "No, they are essential but insufficient; a susceptible host is required [CCP p318]."
+        },
+        {
+            "q": "What is unique about the junctional epithelium?",
+            "a": "It ends on a nonliving surface, the tooth [CCP p316]."
+        },
+        {
+            "q": "Which cells predominate in early gingival inflammation?",
+            "a": "Neutrophils [CCP p316]."
+        },
+        {
+            "q": "How do neutrophils kill bacteria?",
+            "a": "Intracellularly after phagocytosis and extracellularly by enzymes and oxygen radicals [CCP p316]."
+        },
+        {
+            "q": "What is the positive-feedback loop?",
+            "a": "Cytokines stimulate fibroblasts to make more PGE2, interleukins, TNF-alpha and MMPs [CCP p317]."
+        },
+        {
+            "q": "Name the protective mediators.",
+            "a": "IL-4, IL-10, IL-1 receptor antagonist and TIMPs [CCP p318]."
+        },
+        {
+            "q": "What are the targets of host modulation?",
+            "a": "MMPs, cytokines, prostanoids and osteoclasts [CCP p317-p318]."
+        },
+        {
+            "q": "What tips the balance to disease?",
+            "a": "Risk factors, excess destructive mediators, abnormal host response, poor compliance and subgingival bacteria [CCP p318]."
+        }
+    ],
+    "etio_ch16_hmt_risk_systemic": [
+        {
+            "q": "What does adjunctive therapy mean?",
+            "a": "Given in addition to conventional therapy, not in place of it [CCP p318-p319]."
+        },
+        {
+            "q": "Name the two approaches to host modulation.",
+            "a": "Tetracycline-related MMP inhibition and agents limiting prostanoids and cytokines [CCP p320]."
+        },
+        {
+            "q": "Where do NSAIDs act?",
+            "a": "On prostaglandin production [CCP p319]."
+        },
+        {
+            "q": "Where do bisphosphonates act?",
+            "a": "On osteoclasts [CCP p319]."
+        },
+        {
+            "q": "At which steps is low-dose doxycycline shown?",
+            "a": "Prostaglandins, MMPs and osteoclasts [CCP p319]."
+        },
+        {
+            "q": "What is ICTP?",
+            "a": "A pyridinoline-containing cross-linked peptide of type I collagen, a marker of bone and connective tissue breakdown [CCP p320]."
+        },
+        {
+            "q": "Did root planing lower crevicular IL-1 beta?",
+            "a": "Not in the study of Al Shammari [CCP p320]."
+        },
+        {
+            "q": "Name drugs that are periodontal risk factors.",
+            "a": "Calcium channel blockers, dilantin, cyclosporin and drugs causing dry mouth [CCP p319]."
+        },
+        {
+            "q": "Which risk factor cannot be changed?",
+            "a": "Genetic susceptibility [CCP p320]."
+        },
+        {
+            "q": "How may periodontitis affect distant organs?",
+            "a": "Through transient bacteremia and endotoxemia that provoke mediators [CCP p320]."
+        },
+        {
+            "q": "What is the heart risk quoted?",
+            "a": "Fatal heart attack almost twice and stroke three times as likely [CCP p321]."
+        },
+        {
+            "q": "How might tetracyclines protect arteries?",
+            "a": "By blocking collagenase and stabilizing the collagen cap of plaques [CCP p321]."
+        },
+        {
+            "q": "Which complication of diabetes is periodontitis?",
+            "a": "The sixth long-term complication [CCP p321]."
+        },
+        {
+            "q": "What do MMPs do in labor?",
+            "a": "They act in cervical effacement and dilation and in rupture of membranes [CCP p321]."
+        },
+        {
+            "q": "How many treated patients relapse?",
+            "a": "17% to 28% develop refractory or recurrent periodontitis [CCP p321]."
         }
     ]
 }

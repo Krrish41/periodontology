@@ -1310,6 +1310,25 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Cementoblast RANKL under LPS | Listed as a mediator `[p304]` | Decreased `[p304]` | Table against text |
 | TGF-beta and GM-CSF | Proinflammatory `[p306]` | Antiinflammatory `[p306]` | In both lists |
 | Systemic agent in diabetics | "MMP administration" `[p309]` | MMP inhibitors `[p309]` | Probable misprint |"""
+            },
+            {
+                "title": "54. Etiology, Ch 16 Host Modulation Concept: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Riggs, London | **1881** | `[CCP p315]` |
+| Williams; Golub | **1990; 1992** | `[CCP p315]` |
+| Host-bacteria research focus | **1985** | `[CCP p316]` |
+| Protective mediators | IL-4, IL-10, IL-1ra, TIMPs | `[CCP p318]` |
+| Fatal heart attack; stroke | Almost **2 times; 3 times** | `[CCP p321]` |
+| Severe periodontitis | **14%** at 45 to 54, **23%** at 54 to 74 | `[CCP p321]` |
+| Refractory or recurrent | **17% to 28%** of treated patients | `[CCP p321]` |
+
+| Topic | **CCP Reference** | Other view | Note |
+|---|---|---|---|
+| PST test | Periodontal screening test `[p319]` | Periodontitis susceptibility trait test `[ECP p330]` | Both kept |
+| Severe periodontitis | 14% and 23% by age `[p321]` | 8% to 15% of Western adults `[CCP p853]` | Different surveys |
+| IL-1 beta after root planing | No change `[p320]` | Decreases after therapy `[CCP p307]` | Conflict inside CCP |
+| Adjunct on prostaglandins | NSAIDs and low-dose doxycycline `[p319]` | See the drugs in Ch 53 | Figure 16-3 |"""
             }
         ],
         "comparisons": [],

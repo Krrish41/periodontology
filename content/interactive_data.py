@@ -5326,6 +5326,76 @@ CLASSIFICATION_PRESETS = {
                 "summary": "First contact blocked (CCP p309)."
             }
         ]
+    },
+    "etio_ch16_host_response_balance": {
+        "title": "The Periodontal Balance",
+        "types": [
+            {
+                "name": "Risk factors",
+                "badge": "Toward disease",
+                "hemodynamics": "Genetics, smoking, diabetes",
+                "summary": "Reduce where possible (CCP p318)."
+            },
+            {
+                "name": "Destructive mediators",
+                "badge": "Toward disease",
+                "hemodynamics": "IL-1, IL-6, PGE2, TNF-alpha, MMPs",
+                "summary": "Overproduced (CCP p318)."
+            },
+            {
+                "name": "Subgingival bioburden",
+                "badge": "Toward disease",
+                "hemodynamics": "Poor plaque control",
+                "summary": "Starts the process (CCP p318)."
+            },
+            {
+                "name": "Protective mediators",
+                "badge": "Toward health",
+                "hemodynamics": "IL-4, IL-10, IL-1ra, TIMPs",
+                "summary": "Keep the response in check (CCP p318)."
+            },
+            {
+                "name": "Treatment",
+                "badge": "Toward health",
+                "hemodynamics": "Hygiene, root planing, HMT",
+                "summary": "Lowers challenge and response (CCP p318)."
+            }
+        ]
+    },
+    "etio_ch16_hmt_risk_systemic": {
+        "title": "Risk Factors and Their Management",
+        "types": [
+            {
+                "name": "Smoking",
+                "badge": "Hard to change",
+                "hemodynamics": "Record frequency",
+                "summary": "Cessation (CCP p319)."
+            },
+            {
+                "name": "Diabetes",
+                "badge": "Systemic",
+                "hemodynamics": "Duration and control",
+                "summary": "Work with the physician (CCP p319)."
+            },
+            {
+                "name": "Heredity",
+                "badge": "Unchangeable",
+                "hemodynamics": "Family history, PST",
+                "summary": "Chemotherapeutics (CCP p319)."
+            },
+            {
+                "name": "Medications",
+                "badge": "Acquired",
+                "hemodynamics": "Dilantin, cyclosporin",
+                "summary": "Change with the physician (CCP p319)."
+            },
+            {
+                "name": "Faulty dentistry",
+                "badge": "Local",
+                "hemodynamics": "Overhangs",
+                "summary": "Corrective dentistry (CCP p319)."
+            }
+        ]
     }
 }
 
@@ -11902,6 +11972,63 @@ COMPARISON_PAIRS = [
                 "Appears to dampen it"
             ]
         ]
+    },
+    {
+        "id": "comp_destructive_vs_protective_host_mediators",
+        "title": "Destructive vs Protective Host Mediators",
+        "table": [
+            [
+                "**Feature**",
+                "**Destructive**",
+                "**Protective**"
+            ],
+            [
+                "**Cytokines**",
+                "IL-1, IL-6, TNF-alpha",
+                "IL-4, IL-10, IL-1ra"
+            ],
+            [
+                "**Enzymes or inhibitors**",
+                "MMPs",
+                "TIMPs"
+            ],
+            [
+                "**Prostanoid**",
+                "PGE2",
+                "Not listed"
+            ],
+            [
+                "**In excess**",
+                "Connective tissue and bone loss",
+                "Response kept in check"
+            ],
+            [
+                "**Aim of therapy**",
+                "Reduce",
+                "Raise or mimic"
+            ]
+        ]
+    },
+    {
+        "id": "comp_modifiable_vs_nonmodifiable_periodontal_risk_factors",
+        "title": "Modifiable vs Nonmodifiable Periodontal Risk Factors",
+        "table": [
+            [
+                "**Feature**",
+                "**Can be changed**",
+                "**Hard or impossible to change**"
+            ],
+            [
+                "**Examples**",
+                "Oral hygiene, faulty restorations, medication",
+                "Genetic susceptibility; smoking and diabetes often"
+            ],
+            [
+                "**Management**",
+                "Correct the factor",
+                "Host modulation, frequent visits"
+            ]
+        ]
     }
 ]
 
@@ -12934,6 +13061,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "It carries RANK.",
         "diagnosis": "Active osteoclast.",
         "viva_pearl": "Needs RANKL and M-CSF; blocked by OPG (CCP p308)."
+    },
+    {
+        "id": "spot_periodontal_seesaw",
+        "title": "Beam on a Pivot Labelled Disease and Health",
+        "clue": "IL-1ra and TIMPs lie on one side.",
+        "diagnosis": "The periodontal balance.",
+        "viva_pearl": "Protective mediators tip toward health (CCP p318)."
+    },
+    {
+        "id": "spot_ictp_report",
+        "title": "Crevicular Fluid Report Naming ICTP",
+        "clue": "The level is unchanged after root planing.",
+        "diagnosis": "Marker of type I collagen breakdown.",
+        "viva_pearl": "Mechanical therapy alone may not lower it (CCP p320)."
     }
 ]
 
