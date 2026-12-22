@@ -5852,6 +5852,275 @@ _SCHEMATICS = {
 <text x="472" y="408" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">4. Gradualized margin</text>
 <text x="320.0" y="444" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Steps 1 and 2: osteoplasty. Steps 3 and 4: ostectomy</text>
 <text x="320.0" y="460" font-size="9" fill="#64748b" text-anchor="middle">Not every step is needed, but the order is always kept (CCP p996)</text>
+</svg>""",
+    "surg_ch67_new_attachment_evaluation": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Outcomes of Reconstructive Therapy (after CCP p1008-p1009)</text>
+<path d="M18,44 L58,44 Q70,66 64,88 L18,88 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M18,88 L64,88 L52,234 L18,234 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M68,84 Q84,76 98,102 L116,234 L54,234 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M58,176 L100,130 L112,234 L54,234 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M67,88 L59,170" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<text x="70" y="254" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Pocket before</text>
+<text x="70" y="269.0" font-size="8" fill="#1e293b" text-anchor="middle">Epithelium lines the pocket</text>
+<text x="70" y="280.5" font-size="8" fill="#1e293b" text-anchor="middle">beside an angular defect</text>
+<path d="M144,44 L184,44 Q196,66 190,88 L144,88 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M144,88 L190,88 L178,234 L144,234 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M194,84 Q210,76 224,102 L242,234 L180,234 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M192,132 L226,128 L238,234 L185,234 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M193,88 L191,120" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<line x1="185.0" y1="140" x2="194.0" y2="136" stroke="#15803d" stroke-width="1.6"/>
+<line x1="183.8" y1="158" x2="192.8" y2="154" stroke="#15803d" stroke-width="1.6"/>
+<line x1="182.6" y1="176" x2="191.6" y2="172" stroke="#15803d" stroke-width="1.6"/>
+<line x1="181.4" y1="194" x2="190.4" y2="190" stroke="#15803d" stroke-width="1.6"/>
+<line x1="180.2" y1="212" x2="189.2" y2="208" stroke="#15803d" stroke-width="1.6"/>
+<text x="196" y="254" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">New attachment</text>
+<text x="196" y="269.0" font-size="8" fill="#1e293b" text-anchor="middle">New bone, ligament and</text>
+<text x="196" y="280.5" font-size="8" fill="#1e293b" text-anchor="middle">cementum; short junction</text>
+<path d="M270,44 L310,44 Q322,66 316,88 L270,88 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M270,88 L316,88 L304,234 L270,234 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M320,84 Q336,76 350,102 L368,234 L306,234 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M318,132 L352,128 L364,234 L311,234 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M319,88 L311,194" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<text x="322" y="254" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Long junctional</text>
+<text x="322" y="269.0" font-size="8" fill="#1e293b" text-anchor="middle">Bone may fill, but epithelium</text>
+<text x="322" y="280.5" font-size="8" fill="#1e293b" text-anchor="middle">lies along the root</text>
+<path d="M396,44 L436,44 Q448,66 442,88 L396,88 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M396,88 L442,88 L430,234 L396,234 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M446,84 Q462,76 476,102 L494,234 L432,234 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M434,132 L478,128 L490,234 L430,234 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M445,88 L443,124" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<path d="M439,144 Q416,160 437,176 Z" fill="#e7e5e4" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="448" y="254" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Resorption, ankylosis</text>
+<text x="448" y="269.0" font-size="8" fill="#1e293b" text-anchor="middle">Bone joins the root;</text>
+<text x="448" y="280.5" font-size="8" fill="#1e293b" text-anchor="middle">root is resorbed</text>
+<path d="M522,44 L562,44 Q574,66 568,88 L522,88 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M522,88 L568,88 L556,234 L522,234 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M572,84 Q588,76 602,102 L620,234 L558,234 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M562,176 L604,130 L616,234 L558,234 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M571,88 L563,170" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<text x="574" y="254" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Recurrence</text>
+<text x="574" y="269.0" font-size="8" fill="#1e293b" text-anchor="middle">Pocket re-forms</text>
+<rect x="120" y="298" width="400" height="34" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="313" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Only histology can tell new attachment from a long junctional epithelium</text>
+<text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Purple: epithelium. Gray: bone. Green lines: new ligament fibers. Recession is a further outcome</text>
+</svg>""",
+    "surg_ch67_nongraft_gtr": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Principle of Guided Tissue Regeneration (after CCP p1012-p1013; ECP p423-p424)</text>
+<path d="M70,50 L160,50 Q176,82 166,112 L66,112 Q56,82 70,50 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M66,112 L166,112 L146,330 L86,330 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M156,250 L214,176 L262,172 L262,340 L150,340 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M168,104 Q196,92 232,124 L292,170 L292,340 L262,340 L262,172 Q240,132 182,122 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M166,122 Q206,132 236,162 L258,182" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<path d="M170,102 Q200,90 236,122" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<line x1="196" y1="108" x2="185.7" y2="121.3" stroke="#b91c1c" stroke-width="2"/>
+<path d="M182,126 L188.4,123.4 L182.9,119.1 Z" fill="#b91c1c"/>
+<path d="M172,134 l14,-10 M172,124 l14,10" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="158" y1="240" x2="162.5" y2="182.0" stroke="#15803d" stroke-width="2.4"/>
+<path d="M163,176 L159.0,181.7 L166.0,182.3 Z" fill="#15803d"/>
+<line x1="192" y1="222" x2="183.3" y2="181.9" stroke="#15803d" stroke-width="2.4"/>
+<path d="M182,176 L179.9,182.6 L186.7,181.1 Z" fill="#15803d"/>
+<line x1="327" y1="71" x2="236" y2="118" stroke="#64748b" stroke-width="0.9"/>
+<text x="330" y="74" font-size="8.5" fill="#6d28d9" text-anchor="start" font-weight="bold">Gingival epithelium: fast, excluded</text>
+<line x1="327" y1="101" x2="262" y2="142" stroke="#64748b" stroke-width="0.9"/>
+<text x="330" y="104" font-size="8.5" fill="#be185d" text-anchor="start" font-weight="bold">Gingival connective tissue: excluded</text>
+<line x1="327" y1="131" x2="252" y2="176" stroke="#64748b" stroke-width="0.9"/>
+<text x="330" y="134" font-size="8.5" fill="#1d4ed8" text-anchor="start" font-weight="bold">Barrier membrane over the defect</text>
+<line x1="327" y1="161" x2="182" y2="196" stroke="#64748b" stroke-width="0.9"/>
+<text x="330" y="164" font-size="8.5" fill="#15803d" text-anchor="start" font-weight="bold">Ligament and bone cells repopulate the root</text>
+<rect x="330" y="180" width="296" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="195" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Membrane size</text>
+<text x="478.0" y="207.5" font-size="8.5" fill="#1e293b" text-anchor="middle">CCP: 3-4 mm apical, 2-3 mm lateral to the defect;</text>
+<text x="478.0" y="219.0" font-size="8.5" fill="#1e293b" text-anchor="middle">occlusal border 2 mm apical to the CEJ</text>
+<text x="478.0" y="230.5" font-size="8.5" fill="#1e293b" text-anchor="middle">ECP: 2-3 mm beyond the defect on all sides</text>
+<rect x="330" y="256" width="296" height="78" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="271" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Technique</text>
+<text x="478.0" y="283.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Flap: 2 teeth anterior, 1 tooth distal</text>
+<text x="478.0" y="295.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Sling suture for the membrane</text>
+<text x="478.0" y="306.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Flap covers it, original or slightly coronal level</text>
+<text x="478.0" y="318.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Remove ePTFE at 5 weeks with a gentle tug</text>
+<text x="320.0" y="366" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Only periodontal ligament cells can regenerate the attachment apparatus</text>
+<text x="320.0" y="382" font-size="9" fill="#64748b" text-anchor="middle">Yellow: root. Gray: bone. Pink: flap. Green arrows: wanted cells</text>
+</svg>""",
+    "surg_ch67_root_biomodification": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Surface Before and After Citric Acid (after CCP p1014; ECP p425)</text>
+<rect x="24" y="100" width="286" height="130" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<rect x="24" y="88" width="286" height="14" fill="#a8a29e" stroke="#57534e" stroke-width="1"/>
+<path d="M50,102 L50,230 M60,102 L60,230" fill="none" stroke="#a16207" stroke-width="1.1"/>
+<path d="M96,102 L96,230 M106,102 L106,230" fill="none" stroke="#a16207" stroke-width="1.1"/>
+<path d="M142,102 L142,230 M152,102 L152,230" fill="none" stroke="#a16207" stroke-width="1.1"/>
+<path d="M188,102 L188,230 M198,102 L198,230" fill="none" stroke="#a16207" stroke-width="1.1"/>
+<path d="M234,102 L234,230 M244,102 L244,230" fill="none" stroke="#a16207" stroke-width="1.1"/>
+<path d="M280,102 L280,230 M290,102 L290,230" fill="none" stroke="#a16207" stroke-width="1.1"/>
+<text x="167" y="80" font-size="9" fill="#57534e" text-anchor="middle" font-weight="bold">Smear layer of microcrystalline debris</text>
+<text x="167" y="58" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Root planed only</text>
+<rect x="330" y="100" width="286" height="130" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M347,100 Q356,112 356,126 L356,230 L366,230 L366,126 Q366,112 375,100 Z" fill="#f8fafc" stroke="#a16207" stroke-width="1.1"/>
+<path d="M349,100 Q358,114 358,128 L358,160 L364,160 L364,128 Q364,114 373,100 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.8"/>
+<path d="M378,100 q4,-14 8,-2 q4,-16 8,2" fill="none" stroke="#be185d" stroke-width="1.8"/>
+<path d="M393,100 Q402,112 402,126 L402,230 L412,230 L412,126 Q412,112 421,100 Z" fill="#f8fafc" stroke="#a16207" stroke-width="1.1"/>
+<path d="M395,100 Q404,114 404,128 L404,160 L410,160 L410,128 Q410,114 419,100 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.8"/>
+<path d="M424,100 q4,-14 8,-2 q4,-16 8,2" fill="none" stroke="#be185d" stroke-width="1.8"/>
+<path d="M439,100 Q448,112 448,126 L448,230 L458,230 L458,126 Q458,112 467,100 Z" fill="#f8fafc" stroke="#a16207" stroke-width="1.1"/>
+<path d="M441,100 Q450,114 450,128 L450,160 L456,160 L456,128 Q456,114 465,100 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.8"/>
+<path d="M470,100 q4,-14 8,-2 q4,-16 8,2" fill="none" stroke="#be185d" stroke-width="1.8"/>
+<path d="M485,100 Q494,112 494,126 L494,230 L504,230 L504,126 Q504,112 513,100 Z" fill="#f8fafc" stroke="#a16207" stroke-width="1.1"/>
+<path d="M487,100 Q496,114 496,128 L496,160 L502,160 L502,128 Q502,114 511,100 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.8"/>
+<path d="M516,100 q4,-14 8,-2 q4,-16 8,2" fill="none" stroke="#be185d" stroke-width="1.8"/>
+<path d="M531,100 Q540,112 540,126 L540,230 L550,230 L550,126 Q550,112 559,100 Z" fill="#f8fafc" stroke="#a16207" stroke-width="1.1"/>
+<path d="M533,100 Q542,114 542,128 L542,160 L548,160 L548,128 Q548,114 557,100 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.8"/>
+<path d="M562,100 q4,-14 8,-2 q4,-16 8,2" fill="none" stroke="#be185d" stroke-width="1.8"/>
+<path d="M577,100 Q586,112 586,126 L586,230 L596,230 L596,126 Q596,112 605,100 Z" fill="#f8fafc" stroke="#a16207" stroke-width="1.1"/>
+<path d="M579,100 Q588,114 588,128 L588,160 L594,160 L594,128 Q594,114 603,100 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.8"/>
+<path d="M608,100 q4,-14 8,-2 q4,-16 8,2" fill="none" stroke="#be185d" stroke-width="1.8"/>
+<line x1="330" y1="128" x2="616" y2="128" stroke="#15803d" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="473" y="80" font-size="9" fill="#be185d" text-anchor="middle" font-weight="bold">Exposed collagen splices with flap or graft</text>
+<text x="473" y="58" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Citric acid, pH 1.0</text>
+<rect x="24" y="242" width="286" height="64" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="167.0" y="257" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Problem</text>
+<text x="167.0" y="269.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Tubules closed, collagen hidden,</text>
+<text x="167.0" y="281.0" font-size="8.5" fill="#1e293b" text-anchor="middle">endotoxin and bacteria may remain</text>
+<text x="167.0" y="292.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Epithelium can migrate along the root</text>
+<rect x="330" y="242" width="286" height="64" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="473.0" y="257" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Effect</text>
+<text x="473.0" y="269.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Funnel-shaped tubules (blunderbuss effect)</text>
+<text x="473.0" y="281.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Cementum pins grow into the tubules</text>
+<text x="473.0" y="292.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibrin links to collagen; epithelium is held back</text>
+<text x="320.0" y="346" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Apply 2-5 min (CCP) or 2-3 min (ECP), then rinse with water</text>
+<text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Dashed line: demineralized zone, 4 micrometers deep. No effect on unplaned roots</text>
+</svg>""",
+    "surg_ch67_bone_grafts_autografts": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone Grafts: Sources and Mechanisms (after CCP p1016; ECP p426-p427)</text>
+<rect x="250" y="36" width="140" height="23" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="51" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Graft materials</text>
+<line x1="320" y1="60" x2="92.0" y2="81.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M86,82 L92.3,84.9 L91.6,78.0 Z" fill="#475569"/>
+<rect x="12" y="84" width="148" height="78" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="86.0" y="99" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Autograft</text>
+<text x="86.0" y="111.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Same individual</text>
+<text x="86.0" y="123.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Oral: ridges, tori, sockets,</text>
+<text x="86.0" y="134.5" font-size="8.5" fill="#1e293b" text-anchor="middle">tuberosity, coagulum, blend</text>
+<text x="86.0" y="146.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Extraoral: iliac crest</text>
+<line x1="320" y1="60" x2="247.8" y2="80.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M242,82 L248.7,83.7 L246.8,77.0 Z" fill="#475569"/>
+<rect x="168" y="84" width="148" height="78" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="242.0" y="99" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Allograft</text>
+<text x="242.0" y="111.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Same species</text>
+<text x="242.0" y="123.0" font-size="8.5" fill="#1e293b" text-anchor="middle">FDBA</text>
+<text x="242.0" y="134.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Demineralized FDBA</text>
+<text x="242.0" y="146.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Fresh frozen bone</text>
+<line x1="320" y1="60" x2="392.2" y2="80.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M398,82 L393.2,77.0 L391.3,83.7 Z" fill="#475569"/>
+<rect x="324" y="84" width="148" height="78" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="398.0" y="99" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Xenograft</text>
+<text x="398.0" y="111.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Different species</text>
+<text x="398.0" y="123.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Bovine bone (Bio-Oss)</text>
+<text x="398.0" y="134.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Coralline calcium</text>
+<text x="398.0" y="146.0" font-size="8.5" fill="#1e293b" text-anchor="middle">carbonate</text>
+<line x1="320" y1="60" x2="548.0" y2="81.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M554,82 L548.4,78.0 L547.7,84.9 Z" fill="#475569"/>
+<rect x="480" y="84" width="148" height="78" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="554.0" y="99" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Alloplast</text>
+<text x="554.0" y="111.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Inert, synthetic</text>
+<text x="554.0" y="123.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Hydroxyapatite, TCP</text>
+<text x="554.0" y="134.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Bioactive glass, HTR</text>
+<text x="554.0" y="146.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaster of Paris</text>
+<text x="320" y="186" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How the graft makes bone</text>
+<rect x="14" y="196" width="198" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="113.0" y="211" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Osteogenesis</text>
+<text x="113.0" y="223.5" font-size="8.5" fill="#1e293b" text-anchor="middle">CELLS in the graft form bone</text>
+<text x="113.0" y="235.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Living autograft</text>
+<rect x="48" y="268" width="130" height="66" fill="#f1f5f9" stroke="#94a3b8" rx="4"/>
+<circle cx="68" cy="310" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="90" cy="290" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="112" cy="310" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="134" cy="290" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="156" cy="310" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2"/>
+<text x="113" y="348" font-size="8.5" fill="#1e293b" text-anchor="middle">Graft cells</text>
+<rect x="220" y="196" width="198" height="60" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="319.0" y="211" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Osteoinduction</text>
+<text x="319.0" y="223.5" font-size="8.5" fill="#1e293b" text-anchor="middle">MOLECULES (BMPs) turn</text>
+<text x="319.0" y="235.0" font-size="8.5" fill="#1e293b" text-anchor="middle">neighboring cells into osteoblasts</text>
+<text x="319.0" y="246.5" font-size="8.5" fill="#1e293b" text-anchor="middle">DFDBA</text>
+<rect x="254" y="268" width="130" height="66" fill="#f1f5f9" stroke="#94a3b8" rx="4"/>
+<path d="M270,288 l5,-5 l5,5 l-5,5 Z" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<path d="M278,296 l5,-5 l5,5 l-5,5 Z" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<path d="M286,304 l5,-5 l5,5 l-5,5 Z" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<path d="M294,312 l5,-5 l5,5 l-5,5 Z" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="312" y1="302" x2="332.0" y2="302.0" stroke="#1d4ed8" stroke-width="1.6"/>
+<path d="M338,302 L332.0,298.5 L332.0,305.5 Z" fill="#1d4ed8"/>
+<circle cx="356" cy="302" r="11" fill="#dbeafe" stroke="#0369a1" stroke-width="1.2"/>
+<text x="319" y="348" font-size="8.5" fill="#1e293b" text-anchor="middle">BMP acts on host cell</text>
+<rect x="426" y="196" width="198" height="60" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="211" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Osteoconduction</text>
+<text x="525.0" y="223.5" font-size="8.5" fill="#1e293b" text-anchor="middle">SCAFFOLD for outside cells</text>
+<text x="525.0" y="235.0" font-size="8.5" fill="#1e293b" text-anchor="middle">FDBA, Bio-Oss, all alloplasts</text>
+<rect x="460" y="268" width="130" height="66" fill="#f1f5f9" stroke="#94a3b8" rx="4"/>
+<line x1="474" y1="274" x2="474" y2="328" stroke="#6d28d9" stroke-width="2"/>
+<line x1="468" y1="280" x2="582" y2="280" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="506" y1="274" x2="506" y2="328" stroke="#6d28d9" stroke-width="2"/>
+<line x1="468" y1="294" x2="582" y2="294" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="538" y1="274" x2="538" y2="328" stroke="#6d28d9" stroke-width="2"/>
+<line x1="468" y1="308" x2="582" y2="308" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="570" y1="274" x2="570" y2="328" stroke="#6d28d9" stroke-width="2"/>
+<line x1="468" y1="322" x2="582" y2="322" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="438" y1="302" x2="480.0" y2="302.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M486,302 L480.0,298.5 L480.0,305.5 Z" fill="#475569"/>
+<text x="525" y="348" font-size="8.5" fill="#1e293b" text-anchor="middle">Host cells enter the lattice</text>
+<text x="320.0" y="374" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">No single material is ideal</text>
+<text x="320.0" y="390" font-size="9" fill="#64748b" text-anchor="middle">Isograft: from an identical twin (ECP p427)</text>
+</svg>""",
+    "surg_ch67_allografts_alloplasts_combined": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Clinical Decision Tree of Froum et al. (after CCP p1022-p1023)</text>
+<path d="M54,50 L90,50 L94,84 L50,84 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M50,84 L94,84 L84,196 L60,196 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M80,176 L86,176 L106,98 L174,98 L174,206 L76,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="93" y1="90" x2="84.5" y2="172" stroke="#0e7490" stroke-width="3.4"/>
+<rect x="14" y="214" width="200" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="229" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Deep, well contained</text>
+<text x="114.0" y="241.5" font-size="9" fill="#1e293b" text-anchor="middle">EMD alone</text>
+<text x="114.0" y="253.0" font-size="9" fill="#1e293b" text-anchor="middle">with a coronally advanced flap</text>
+<text x="114.0" y="264.5" font-size="9" fill="#1e293b" text-anchor="middle">if necessary</text>
+<path d="M262,50 L298,50 L302,84 L258,84 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M258,84 L302,84 L292,196 L268,196 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M288,170 L294,170 L350,124 L382,120 L382,206 L284,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="301" y1="90" x2="293" y2="166" stroke="#0e7490" stroke-width="3.4"/>
+<circle cx="306" cy="150" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="313" cy="147" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="320" cy="144" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="327" cy="141" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="304" cy="142" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="311" cy="139" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="318" cy="136" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<rect x="222" y="214" width="200" height="76" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="322.0" y="229" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Moderate to deep, noncontained</text>
+<text x="322.0" y="241.5" font-size="9" fill="#1e293b" text-anchor="middle">EMD + graft</text>
+<text x="322.0" y="253.0" font-size="9" fill="#1e293b" text-anchor="middle">with a coronally advanced flap</text>
+<text x="322.0" y="264.5" font-size="9" fill="#1e293b" text-anchor="middle">if necessary</text>
+<path d="M470,50 L506,50 L510,84 L466,84 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M466,84 L510,84 L500,196 L476,196 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M498,160 L504,160 L526,144 L590,144 L590,206 L492,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="509" y1="90" x2="503" y2="156" stroke="#0e7490" stroke-width="3.4"/>
+<circle cx="514" cy="136" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="521" cy="133" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="528" cy="130" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="535" cy="127" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="512" cy="128" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="519" cy="125" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="526" cy="122" r="2.6" fill="#fde68a" stroke="#b45309" stroke-width="0.8"/>
+<path d="M510,100 Q540,104 564,142" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="430" y="214" width="200" height="76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="530.0" y="229" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Supracrestal, shallow vertical part</text>
+<text x="530.0" y="241.5" font-size="9" fill="#1e293b" text-anchor="middle">EMD + graft + barrier</text>
+<text x="530.0" y="253.0" font-size="9" fill="#1e293b" text-anchor="middle">with a coronally advanced flap</text>
+<text x="530.0" y="264.5" font-size="9" fill="#1e293b" text-anchor="middle">as part of the plan</text>
+<rect x="14" y="300" width="612" height="34" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="315" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Better fill: deeper lesion, more walls, good flap coverage, smaller angle to the long axis</text>
+<text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Teal: enamel matrix derivative on the root. Dots: graft. Blue: barrier. Gray: bone</text>
 </svg>"""
 }
 
@@ -12718,6 +12987,448 @@ FLASHCARDS = {
         {
             "q": "How long has osteoblastic activity been seen after surgery?",
             "a": "Even after 1 year [ECP p421]."
+        }
+    ],
+    "surg_ch67_new_attachment_evaluation": [
+        {
+            "q": "Define new attachment.",
+            "a": "The embedding of new periodontal ligament fibers into new cementum and the attachment of the gingival epithelium to the tooth surface previously denuded by disease [ECP p587]."
+        },
+        {
+            "q": "What is reattachment?",
+            "a": "Repair in areas of the root not previously exposed to the pocket [ECP p592]."
+        },
+        {
+            "q": "Define regeneration.",
+            "a": "The growth and differentiation of new cells and intercellular substances to form new tissue and parts [ECP p592]."
+        },
+        {
+            "q": "Define repair.",
+            "a": "Healing of a wound by tissue that does not fully restore the architecture or function of the part [ECP p592]."
+        },
+        {
+            "q": "What is the ideal outcome of therapy?",
+            "a": "New attachment with periodontal regeneration [CCP p1008]."
+        },
+        {
+            "q": "Name four other outcomes.",
+            "a": "Long junctional epithelium, ankylosis with root resorption, recession and recurrence of the pocket [CCP p1008]."
+        },
+        {
+            "q": "Can bone fill occur with a long junctional epithelium?",
+            "a": "Yes [CCP p1008]."
+        },
+        {
+            "q": "Name the four methods of evaluation.",
+            "a": "Clinical, radiographic, surgical reentry and histologic [CCP p1008; ECP p422]."
+        },
+        {
+            "q": "Why is attachment level better than pocket depth?",
+            "a": "Depth changes when the gingival margin moves [CCP p1008]."
+        },
+        {
+            "q": "What is the calculated probing error?",
+            "a": "1.2 mm, by Fowler et al. [CCP p1008]."
+        },
+        {
+            "q": "Where does the probe stop in an untreated pocket?",
+            "a": "At the first intact attached collagen fibers [CCP p1009]."
+        },
+        {
+            "q": "Which probing is as accurate as reentry?",
+            "a": "Bone probing under anesthesia [CCP p1008]."
+        },
+        {
+            "q": "What standardizes the probe direction?",
+            "a": "A grooved acrylic stent [CCP p1009-p1010]."
+        },
+        {
+            "q": "Give two shortcomings of reentry.",
+            "a": "A second operation, and it does not show the type of attachment [CCP p1010; ECP p422]."
+        },
+        {
+            "q": "Which method shows the type of attachment?",
+            "a": "Histologic analysis only [CCP p1010; ECP p422]."
+        },
+        {
+            "q": "Why is a notch cut on the root?",
+            "a": "To mark the pocket base, because healing below it is not new attachment [CCP p1011; ECP p422]."
+        },
+        {
+            "q": "Which notch landmark is better?",
+            "a": "The bottom of the calculus [CCP p1011; ECP p422]."
+        },
+        {
+            "q": "Which radiographic method was most accurate?",
+            "a": "The linear-CADIA method [CCP p1010]."
+        },
+        {
+            "q": "How much pocket reduction is reported for interdental lesions?",
+            "a": "Up to 4 mm [CCP p1025]."
+        },
+        {
+            "q": "How long are the gains maintained?",
+            "a": "3 to 5 years with regular maintenance [CCP p1025]."
+        }
+    ],
+    "surg_ch67_nongraft_gtr": [
+        {
+            "q": "Name three groups of reconstructive techniques.",
+            "a": "Nongraft-associated, graft-associated and combined [CCP p1011; ECP p422]."
+        },
+        {
+            "q": "In which defects can new attachment occur without a graft?",
+            "a": "Three-wall defects and periodontal abscesses [CCP p1011; ECP p422]."
+        },
+        {
+            "q": "How does the speed of destruction affect new attachment?",
+            "a": "It is more likely after rapid destruction [CCP p1011; ECP p423]."
+        },
+        {
+            "q": "Why must pocket epithelium be removed?",
+            "a": "It prevents apposition of connective tissue to cementum [CCP p1012]."
+        },
+        {
+            "q": "How reliable is curettage for this?",
+            "a": "As much as 50% of the epithelium may persist [CCP p1012]."
+        },
+        {
+            "q": "Name four chemical agents once used.",
+            "a": "Sodium sulfide, phenol camphor, Antiformin and sodium hypochlorite [CCP p1012; ECP p423]."
+        },
+        {
+            "q": "What is ENAP?",
+            "a": "An internal bevel excision of the pocket lining without raising a flap [CCP p1012]."
+        },
+        {
+            "q": "What is root submergence?",
+            "a": "Crown amputation with the root covered by the flap, to exclude epithelium [CCP p1012]."
+        },
+        {
+            "q": "State the biologic principle of GTR.",
+            "a": "Only periodontal ligament cells can regenerate the attachment apparatus, so epithelium and gingival connective tissue are excluded [CCP p1012; ECP p423]."
+        },
+        {
+            "q": "Whose studies led to GTR?",
+            "a": "Nyman, Lindhe, Karring and Gottlow [CCP p1012]."
+        },
+        {
+            "q": "Name the three generations of membranes.",
+            "a": "Nonresorbable, resorbable, and resorbable bioactive with growth factors [ECP p423-p424]."
+        },
+        {
+            "q": "Why is ePTFE inert?",
+            "a": "Its carbon chain is protected by a dense sheath of fluorine atoms [ECP p424]."
+        },
+        {
+            "q": "Give four indications of GTR.",
+            "a": "Narrow two- or three-wall defects, circumferential defects, class II furcations and recession [ECP p424]."
+        },
+        {
+            "q": "What minimum defect depth does GTR need?",
+            "a": "4 mm; shallower is a contraindication [ECP p424]."
+        },
+        {
+            "q": "How far must the flap extend?",
+            "a": "Two teeth anteriorly and one tooth distally [CCP p1013; ECP p424]."
+        },
+        {
+            "q": "How far does the membrane extend beyond the defect?",
+            "a": "CCP 3 to 4 mm apically and 2 to 3 mm laterally; ECP 2 to 3 mm on all sides [CCP p1013; ECP p424]."
+        },
+        {
+            "q": "Where is the occlusal border of the membrane?",
+            "a": "2 mm apical to the cementoenamel junction [CCP p1013]."
+        },
+        {
+            "q": "When is the ePTFE membrane removed?",
+            "a": "5 weeks after surgery, with a gentle tug [CCP p1013; ECP p425]."
+        },
+        {
+            "q": "Which suture holds the membrane?",
+            "a": "A sling suture [CCP p1013; ECP p424]."
+        },
+        {
+            "q": "Which resorbable membrane is generally preferred in CCP?",
+            "a": "BioGuide, a bilayer porcine collagen [CCP p1013]."
+        },
+        {
+            "q": "What is the Cargile membrane?",
+            "a": "A membrane from the cecum of an ox [CCP p1013]."
+        },
+        {
+            "q": "How is space kept under a membrane?",
+            "a": "With a titanium-reinforced ePTFE membrane [CCP p1013]."
+        },
+        {
+            "q": "Where was GTR ineffective?",
+            "a": "In upper molar furcations [CCP p1012]."
+        }
+    ],
+    "surg_ch67_root_biomodification": [
+        {
+            "q": "What is root biomodification?",
+            "a": "Conditioning the root surface to favor attachment of new connective tissue fibers [CCP p1013; ECP p425]."
+        },
+        {
+            "q": "Name three agents.",
+            "a": "Citric acid, fibronectin and tetracycline [CCP p1013; ECP p425]."
+        },
+        {
+            "q": "What is the pH and time for citric acid?",
+            "a": "pH 1.0 for 2 to 5 minutes in CCP and 2 to 3 minutes in ECP [CCP p1014; ECP p425]."
+        },
+        {
+            "q": "How deep is the zone demineralized by citric acid?",
+            "a": "4 micrometers [CCP p1014]."
+        },
+        {
+            "q": "Does citric acid act on unplaned roots?",
+            "a": "No effect [CCP p1014]."
+        },
+        {
+            "q": "What is the blunderbuss effect?",
+            "a": "Widened dentinal tubules in which cementum forms pins [ECP p425-p426]."
+        },
+        {
+            "q": "What is collagen splicing?",
+            "a": "Exposed root collagen joining the collagen of a graft or flap [ECP p425]."
+        },
+        {
+            "q": "Who reported the actions of citric acid in 1975?",
+            "a": "Register and Burdick [ECP p425]."
+        },
+        {
+            "q": "What are the human results with citric acid?",
+            "a": "Contradictory [CCP p1014]."
+        },
+        {
+            "q": "What is fibronectin?",
+            "a": "The glycoprotein that fibroblasts require to attach to root surfaces [CCP p1014]."
+        },
+        {
+            "q": "How does tetracycline help?",
+            "a": "It binds fibronectin and favors fibroblasts over epithelial cells in vitro [CCP p1014]."
+        },
+        {
+            "q": "Which cells secrete growth factors?",
+            "a": "Macrophages, endothelial cells, fibroblasts and platelets [CCP p1014; ECP p426]."
+        },
+        {
+            "q": "Name four growth factors.",
+            "a": "PDGF, IGF, FGF and TGF [CCP p1014; ECP p426]."
+        },
+        {
+            "q": "Autocrine versus paracrine?",
+            "a": "Autocrine acts on the producing cell, paracrine on other cells [CCP p1014]."
+        },
+        {
+            "q": "To which superfamily do BMPs belong?",
+            "a": "The TGF-beta superfamily [ECP p426]."
+        },
+        {
+            "q": "What is Emdogain?",
+            "a": "An enamel matrix protein derivative from developing porcine teeth [CCP p1015; ECP p426]."
+        },
+        {
+            "q": "What percentage of it is amelogenin?",
+            "a": "90% [CCP p1015]."
+        },
+        {
+            "q": "What does amelogenin induce?",
+            "a": "Acellular cementum [CCP p1014; ECP p426]."
+        },
+        {
+            "q": "Which root conditioner is preferred before Emdogain?",
+            "a": "24% EDTA at pH 6.7 for 15 seconds [CCP p1015]."
+        },
+        {
+            "q": "Which antibiotic follows Emdogain?",
+            "a": "Doxycycline 100 mg daily for 10 to 21 days [CCP p1015]."
+        },
+        {
+            "q": "Is enamel matrix derivative osteoinductive?",
+            "a": "No, it is osteopromotive [CCP p1016]."
+        },
+        {
+            "q": "Name the tissue engineering triad.",
+            "a": "Scaffold, signaling and cells [ECP p426]."
+        }
+    ],
+    "surg_ch67_bone_grafts_autografts": [
+        {
+            "q": "Define a graft.",
+            "a": "A viable tissue or organ that after removal from the donor site is implanted within the host tissue, which is then repaired, restored and remodeled [ECP p426]."
+        },
+        {
+            "q": "What is an autograft?",
+            "a": "Tissue moved to a new position in the same individual [CCP p1016; ECP p427]."
+        },
+        {
+            "q": "What is an allograft?",
+            "a": "A transfer between individuals of the same species with nonidentical genes [CCP p1016; ECP p427]."
+        },
+        {
+            "q": "What is a xenograft?",
+            "a": "A graft from a different species [CCP p1016; ECP p426]."
+        },
+        {
+            "q": "What is an alloplast?",
+            "a": "A graft of inert synthetic material [ECP p427]."
+        },
+        {
+            "q": "Define osteoinduction.",
+            "a": "A chemical process by which molecules in the graft (BMPs) convert neighboring cells into osteoblasts [CCP p1016]."
+        },
+        {
+            "q": "Define osteoconduction.",
+            "a": "A physical effect by which the graft matrix is a scaffold for outside cells to form new bone [CCP p1016]."
+        },
+        {
+            "q": "What is contact inhibition?",
+            "a": "The graft material prevents apical proliferation of the epithelium [ECP p427]."
+        },
+        {
+            "q": "List Schallhorn's considerations.",
+            "a": "Biologic acceptability, predictability, clinical feasibility, minimal operative hazards, minimal postoperative sequelae and patient acceptance [CCP p1016]."
+        },
+        {
+            "q": "Which flap is best for grafting?",
+            "a": "The papilla preservation flap [CCP p1016; ECP p427]."
+        },
+        {
+            "q": "Who first used bone grafts for periodontal defects?",
+            "a": "Hegedus in 1923 [CCP p1016]."
+        },
+        {
+            "q": "Who revived the method in 1965?",
+            "a": "Nabers and O'Leary [CCP p1016]."
+        },
+        {
+            "q": "What is osseous coagulum?",
+            "a": "A mixture of bone dust and blood, described by Robinson [CCP p1016]."
+        },
+        {
+            "q": "Which bur and speed are used for it?",
+            "a": "Carbide bur #6 or #8 at 5000 to 30,000 rpm [CCP p1016]."
+        },
+        {
+            "q": "Why are small particles used?",
+            "a": "More surface area for cells and vessels [CCP p1016; ECP p428]."
+        },
+        {
+            "q": "What is the main drawback of osseous coagulum?",
+            "a": "Low predictability and too little material for large defects [CCP p1017; ECP p428]."
+        },
+        {
+            "q": "How is bone blend made?",
+            "a": "Triturated in an autoclaved capsule with a pestle and saline for 60 seconds [ECP p428]."
+        },
+        {
+            "q": "How long should a socket heal before harvesting?",
+            "a": "8 to 12 weeks [CCP p1017; ECP p429]."
+        },
+        {
+            "q": "What is bone swaging?",
+            "a": "Pushing adjacent edentulous bone against the root without fracturing its base [CCP p1017; ECP p429]."
+        },
+        {
+            "q": "Why were iliac grafts abandoned?",
+            "a": "Infection, exfoliation, sequestration, root resorption and recurrence of the defect [CCP p1018; ECP p429]."
+        },
+        {
+            "q": "Which type of bone forms after a successful osseous fill?",
+            "a": "Bundle bone, by the printed key [ECP p430]."
+        }
+    ],
+    "surg_ch67_allografts_alloplasts_combined": [
+        {
+            "q": "What does DFDBA stand for?",
+            "a": "Decalcified or demineralized freeze-dried bone allograft [CCP p1019; ECP p429]."
+        },
+        {
+            "q": "Why is DFDBA osteoinductive?",
+            "a": "Demineralization exposes bone morphogenetic proteins [CCP p1019; ECP p429]."
+        },
+        {
+            "q": "Is FDBA osteoinductive?",
+            "a": "No, it is osteoconductive [CCP p1019; ECP p429]."
+        },
+        {
+            "q": "Which acid demineralizes the bone?",
+            "a": "Cold, diluted hydrochloric acid [CCP p1019]."
+        },
+        {
+            "q": "What is the particle size of bone allografts?",
+            "a": "250 to 750 micrometers [CCP p1019]."
+        },
+        {
+            "q": "What is the calculated HIV risk?",
+            "a": "1 in 1 to 8 million [CCP p1019]."
+        },
+        {
+            "q": "Within what time is donor bone taken?",
+            "a": "Within 12 hours of death [CCP p1019]."
+        },
+        {
+            "q": "Which gives more fill, cortical or cancellous DFDBA?",
+            "a": "Cortical, 2.4 mm versus 1.38 mm [CCP p1019]."
+        },
+        {
+            "q": "What is osteogenin?",
+            "a": "BMP3, a bone-inductive protein from human bone matrix [CCP p1020; ECP p429]."
+        },
+        {
+            "q": "What is Bio-Oss?",
+            "a": "An osteoconductive, porous, anorganic bovine bone mineral [CCP p1020]."
+        },
+        {
+            "q": "What is Kiel bone?",
+            "a": "Calf or ox bone denatured with 20% hydrogen peroxide [CCP p1020]."
+        },
+        {
+            "q": "On what do the books differ about xenografts?",
+            "a": "ECP says they are no longer used; CCP reports success with Bio-Oss [CCP p1020; ECP p429]."
+        },
+        {
+            "q": "What is the calcium-to-phosphate ratio of hydroxyapatite?",
+            "a": "1.67 [CCP p1022]."
+        },
+        {
+            "q": "And of tricalcium phosphate?",
+            "a": "1.5 [CCP p1022]."
+        },
+        {
+            "q": "Give the particle sizes of bioactive glass.",
+            "a": "90 to 170 micrometers for PerioGlas and 300 to 355 micrometers for BioGran [CCP p1022; ECP p430]."
+        },
+        {
+            "q": "How fast does plaster of Paris resorb?",
+            "a": "Completely in 1 to 2 weeks [CCP p1022]."
+        },
+        {
+            "q": "What is HTR polymer?",
+            "a": "A nonresorbable composite of polymethylmethacrylate and polyhydroxyethylmethacrylate [CCP p1022]."
+        },
+        {
+            "q": "Are calcium phosphates osteoinductive?",
+            "a": "No, osteoconductive only [CCP p1022; ECP p430]."
+        },
+        {
+            "q": "How does the angle of the defect affect the result?",
+            "a": "The smaller the angle to the tooth axis, the better the chance of success [CCP p1022; ECP p425]."
+        },
+        {
+            "q": "What does Froum advise for a deep, well-contained defect?",
+            "a": "Enamel matrix derivative alone, with a coronally advanced flap if necessary [CCP p1022]."
+        },
+        {
+            "q": "And for a supracrestal defect with a shallow vertical part?",
+            "a": "EMD, graft and barrier membrane with a coronally advanced flap [CCP p1023]."
+        },
+        {
+            "q": "Who described the classic combined technique in 1988?",
+            "a": "Schallhorn and McClain [CCP p1022]."
         }
     ]
 }

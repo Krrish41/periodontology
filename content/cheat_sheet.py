@@ -1029,6 +1029,36 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Furcations treated by steps 1 and 2 | Class I and early class II `[p997]` | Grade I and grade II `[p421]` | Both kept |
 | Crater depth best for resection | 1-3 mm in the text `[p994]`; 1-2 mm in the Science Transfer box `[p1004]` | "Shallow crater formations" `[p420]` | Differs inside CCP |
 | Thick bony margins | Treated almost entirely by osteoplasty `[p997]` | Listed under ostectomy `[p419]` and under vertical grooving `[p421]` | Differs inside ECP |"""
+            },
+            {
+                "title": "43. Surgical Therapy, Ch 67 Reconstructive Periodontal Surgery: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Probing error | **1.2 mm** (Fowler et al.) | `[CCP p1008]` |
+| GTR flap extension | **2 teeth** anterior, **1 tooth** distal | `[CCP p1013; ECP p424]` |
+| ePTFE removal | **5 weeks** | `[CCP p1013; ECP p425]` |
+| Citric acid zone | **4 micrometers** deep, pH **1.0** | `[CCP p1014]` |
+| EDTA before Emdogain | **24%**, pH **6.7**, **15 seconds** | `[CCP p1015]` |
+| Doxycycline after Emdogain | **100 mg daily, 10 to 21 days** | `[CCP p1015]` |
+| Emdogain (Froum et al.) | Depth **-4.94 mm**, attachment **+4.26 mm**, fill **3.83 mm** | `[CCP p1015]` |
+| Osseous coagulum bur | **#6 or #8**, **5000-30,000 rpm** | `[CCP p1016]` |
+| Allograft particles | **250-750 micrometers** | `[CCP p1019]` |
+| HIV risk, allograft | **1 in 1 to 8 million** | `[CCP p1019]` |
+| Ca:P ratio | HA **1.67**, TCP **1.5** | `[CCP p1022]` |
+| Bioactive glass | **90-170** (PerioGlas), **300-355** micrometers (BioGran) | `[CCP p1022; ECP p430]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Membrane extension | 3-4 mm apical, 2-3 mm lateral `[p1013]` | 2-3 mm on all sides `[p424]` | Both kept |
+| Citric acid time | 2 to 5 minutes `[p1014]` | 2-3 minutes `[p425]` | Both kept |
+| Curettage | As much as 50% of the epithelium persists `[p1012]` | Only 50% can be removed `[p423]` | Both kept |
+| Coronally displaced flap | A way to prevent epithelial migration `[p1012]` | A way to remove epithelium `[p423]` | Both kept |
+| Osteoinduction | Chemical process by BMPs `[p1016]` | Promotes cementogenesis, osteogenesis and new ligament `[p427]` | Quote both |
+| FDBA fill | Over 50% in 67% of defects `[p1019]` | Average 50% `[p429]` | Both kept |
+| Xenografts | Bio-Oss in successful use `[p1020]` | "not used any longer" `[p429]` | Direct conflict |
+| Emdogain vehicle | Polypropylene liquid `[p1015]` | Propylene liquid `[p426]` | As printed |
+| GTR contraindication | Not given | Thickness of attached gingiva "< 5 mm" `[p424]` | Probable misprint |
+| Alloplastic graft, glossary | Not given | One entry repeats the allograft definition `[p574]` | Misprint |"""
             }
         ],
         "comparisons": [],

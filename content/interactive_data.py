@@ -3070,6 +3070,205 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Spares bone on neighboring teeth (CCP p1002-p1003)."
             }
         ]
+    },
+    "surg_ch67_new_attachment_evaluation": {
+        "title": "Healing Terms and Evaluation",
+        "types": [
+            {
+                "name": "New attachment",
+                "badge": "Diseased root",
+                "hemodynamics": "New fibers, new cementum",
+                "summary": "On a surface previously denuded by disease (ECP p587)."
+            },
+            {
+                "name": "Reattachment",
+                "badge": "Healthy root",
+                "hemodynamics": "Not exposed to a pocket",
+                "summary": "After surgical detachment or cemental tears (ECP p592)."
+            },
+            {
+                "name": "Regeneration",
+                "badge": "Full",
+                "hemodynamics": "New tissue and parts",
+                "summary": "Growth and differentiation of new cells (ECP p592)."
+            },
+            {
+                "name": "Repair",
+                "badge": "Scar",
+                "hemodynamics": "Partial",
+                "summary": "Architecture or function not fully restored (ECP p592)."
+            },
+            {
+                "name": "Surgical reentry",
+                "badge": "Bone only",
+                "hemodynamics": "Second operation",
+                "summary": "Does not show the type of attachment (CCP p1010; ECP p422)."
+            },
+            {
+                "name": "Histology",
+                "badge": "Proof",
+                "hemodynamics": "Tooth removed",
+                "summary": "The only method that shows attachment type (CCP p1010; ECP p422)."
+            }
+        ]
+    },
+    "surg_ch67_nongraft_gtr": {
+        "title": "Barrier Membranes and Nongraft Methods",
+        "types": [
+            {
+                "name": "First generation",
+                "badge": "Nonresorbable",
+                "hemodynamics": "ePTFE, Millipore",
+                "summary": "Needs removal at about 5 weeks (ECP p423-p425; CCP p1013)."
+            },
+            {
+                "name": "Second generation",
+                "badge": "Resorbable",
+                "hemodynamics": "Collagen, polylactide",
+                "summary": "No second surgery (ECP p423-p424)."
+            },
+            {
+                "name": "Third generation",
+                "badge": "Bioactive",
+                "hemodynamics": "Growth factors added",
+                "summary": "Resorbable membranes that carry growth factors (ECP p424)."
+            },
+            {
+                "name": "ENAP",
+                "badge": "Epithelium removed",
+                "hemodynamics": "No flap",
+                "summary": "Internal bevel excision (CCP p1012; ECP p423)."
+            },
+            {
+                "name": "Coronally displaced flap",
+                "badge": "Epithelium delayed",
+                "hemodynamics": "Lower molar furcations",
+                "summary": "Increases the distance to the healing area (CCP p1012)."
+            },
+            {
+                "name": "Titanium-reinforced ePTFE",
+                "badge": "Space kept",
+                "hemodynamics": "Does not collapse",
+                "summary": "Protects the clot (CCP p1013)."
+            }
+        ]
+    },
+    "surg_ch67_root_biomodification": {
+        "title": "Agents That Prepare the Root or Direct Healing",
+        "types": [
+            {
+                "name": "Citric acid",
+                "badge": "Conditioner",
+                "hemodynamics": "pH 1.0",
+                "summary": "2-5 min in CCP, 2-3 min in ECP (CCP p1014; ECP p425)."
+            },
+            {
+                "name": "EDTA",
+                "badge": "Conditioner",
+                "hemodynamics": "24%, pH 6.7, 15 s",
+                "summary": "Preferred before Emdogain (CCP p1015)."
+            },
+            {
+                "name": "Tetracycline",
+                "badge": "Conditioner",
+                "hemodynamics": "Binds fibronectin",
+                "summary": "Favors fibroblasts in vitro (CCP p1014)."
+            },
+            {
+                "name": "Fibronectin",
+                "badge": "Glycoprotein",
+                "hemodynamics": "Cell attachment",
+                "summary": "Needed by fibroblasts to attach (CCP p1014)."
+            },
+            {
+                "name": "Growth factors",
+                "badge": "Polypeptides",
+                "hemodynamics": "PDGF, IGF, FGF, TGF, BMP",
+                "summary": "Regulate wound healing (CCP p1014; ECP p426)."
+            },
+            {
+                "name": "Emdogain",
+                "badge": "Enamel matrix",
+                "hemodynamics": "90% amelogenin",
+                "summary": "Induces acellular cementum (CCP p1014-p1015; ECP p426)."
+            }
+        ]
+    },
+    "surg_ch67_bone_grafts_autografts": {
+        "title": "Autograft Techniques",
+        "types": [
+            {
+                "name": "Osseous coagulum",
+                "badge": "Bone dust and blood",
+                "hemodynamics": "Bur #6 or #8",
+                "summary": "Robinson; easy but low predictability (CCP p1016-p1017; ECP p428)."
+            },
+            {
+                "name": "Bone blend",
+                "badge": "Capsule and pestle",
+                "hemodynamics": "60 seconds",
+                "summary": "Bone from a predetermined site (CCP p1017; ECP p428)."
+            },
+            {
+                "name": "Cancellous marrow",
+                "badge": "Tuberosity, ridge, socket",
+                "hemodynamics": "Socket 8-12 weeks",
+                "summary": "Use the apical part of the socket (CCP p1017; ECP p429)."
+            },
+            {
+                "name": "Bone swaging",
+                "badge": "Pushed bone",
+                "hemodynamics": "Edentulous area",
+                "summary": "Base must not fracture (CCP p1017; ECP p429)."
+            },
+            {
+                "name": "Iliac autograft",
+                "badge": "Extraoral",
+                "hemodynamics": "Abandoned",
+                "summary": "Root resorption and morbidity (CCP p1017-p1018; ECP p429)."
+            }
+        ]
+    },
+    "surg_ch67_allografts_alloplasts_combined": {
+        "title": "Allografts, Xenografts and Alloplasts",
+        "types": [
+            {
+                "name": "FDBA",
+                "badge": "Allograft",
+                "hemodynamics": "Osteoconductive",
+                "summary": "Fill above 50% in 67% of defects (CCP p1019)."
+            },
+            {
+                "name": "DFDBA",
+                "badge": "Allograft",
+                "hemodynamics": "Osteoinductive",
+                "summary": "BMPs exposed by demineralization (CCP p1019; ECP p429)."
+            },
+            {
+                "name": "Bio-Oss",
+                "badge": "Xenograft",
+                "hemodynamics": "Osteoconductive",
+                "summary": "Porous anorganic bovine bone (CCP p1020)."
+            },
+            {
+                "name": "Hydroxyapatite",
+                "badge": "Alloplast",
+                "hemodynamics": "Ca:P 1.67",
+                "summary": "Generally nonresorbable (CCP p1022; ECP p430)."
+            },
+            {
+                "name": "Tricalcium phosphate",
+                "badge": "Alloplast",
+                "hemodynamics": "Ca:P 1.5",
+                "summary": "Partially resorbable (CCP p1022; ECP p430)."
+            },
+            {
+                "name": "Bioactive glass",
+                "badge": "Alloplast",
+                "hemodynamics": "90-170 or 300-355 micrometers",
+                "summary": "PerioGlas and BioGran (CCP p1022; ECP p430)."
+            }
+        ]
     }
 }
 
@@ -6825,6 +7024,332 @@ COMPARISON_PAIRS = [
                 "Take care if bone is thin"
             ]
         ]
+    },
+    {
+        "id": "comp_regeneration_vs_repair_vs_new_attachment_vs_reattachment",
+        "title": "Regeneration vs Repair vs New Attachment vs Reattachment",
+        "table": [
+            [
+                "**Feature**",
+                "**Regeneration**",
+                "**Repair**",
+                "**New attachment**",
+                "**Reattachment**"
+            ],
+            [
+                "**What forms**",
+                "New tissue and parts like the original",
+                "Scar; architecture not fully restored",
+                "New ligament fibers in new cementum",
+                "Reunion of detached tissue"
+            ],
+            [
+                "**Root surface**",
+                "Not specified",
+                "Sulcus at the level of the old pocket base",
+                "Previously denuded by disease",
+                "Not previously exposed to the pocket"
+            ],
+            [
+                "**Example**",
+                "New bone, cementum and ligament",
+                "Normal sulcus re-formed at the same level",
+                "After reconstructive surgery",
+                "After surgical detachment or cemental tear"
+            ]
+        ]
+    },
+    {
+        "id": "comp_four_methods_of_evaluating_reconstruction",
+        "title": "Four Methods of Evaluating Reconstruction",
+        "table": [
+            [
+                "**Feature**",
+                "**Clinical**",
+                "**Radiographic**",
+                "**Reentry**",
+                "**Histologic**"
+            ],
+            [
+                "**Shows**",
+                "Depth, attachment level, bone level",
+                "Bone beside the tooth",
+                "Bone crest directly",
+                "Type of attachment"
+            ],
+            [
+                "**Main limit**",
+                "1.2 mm error; angulation",
+                "Not the entire topography",
+                "Second operation",
+                "Tooth must be removed"
+            ],
+            [
+                "**Aid**",
+                "Grooved stent; bone probing",
+                "Subtraction, linear-CADIA",
+                "Models from impressions",
+                "Notch on the root"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nonresorbable_vs_resorbable_membranes",
+        "title": "Nonresorbable vs Resorbable Membranes",
+        "table": [
+            [
+                "**Feature**",
+                "**Nonresorbable (first generation)**",
+                "**Resorbable (second generation)**"
+            ],
+            [
+                "**Examples**",
+                "ePTFE, dPTFE, Millipore",
+                "Collagen, polylactide, polyglycolide"
+            ],
+            [
+                "**Second surgery**",
+                "Needed",
+                "Not needed"
+            ],
+            [
+                "**Control of duration**",
+                "Clinician removes it at about 5 weeks",
+                "No control over biodegradation"
+            ],
+            [
+                "**If infected**",
+                "Can be removed",
+                "Hard to retrieve"
+            ],
+            [
+                "**Patient acceptance**",
+                "Lower",
+                "Higher"
+            ]
+        ]
+    },
+    {
+        "id": "comp_enap_vs_modified_widman_flap",
+        "title": "ENAP vs Modified Widman Flap",
+        "table": [
+            [
+                "**Feature**",
+                "**ENAP**",
+                "**Modified Widman flap**"
+            ],
+            [
+                "**First incision**",
+                "Internal bevel",
+                "Internal bevel"
+            ],
+            [
+                "**Flap elevated**",
+                "No",
+                "Yes"
+            ],
+            [
+                "**Exposure**",
+                "Limited",
+                "Better"
+            ],
+            [
+                "**Epithelium**",
+                "Removed with the excised tissue",
+                "Removed with the internal bevel incision"
+            ]
+        ]
+    },
+    {
+        "id": "comp_citric_acid_vs_tetracycline_vs_fibronectin_on_the_root",
+        "title": "Citric Acid vs Tetracycline vs Fibronectin on the Root",
+        "table": [
+            [
+                "**Feature**",
+                "**Citric acid**",
+                "**Tetracycline**",
+                "**Fibronectin**"
+            ],
+            [
+                "**Nature**",
+                "Acid, pH 1.0",
+                "Antibiotic",
+                "Glycoprotein"
+            ],
+            [
+                "**Main action**",
+                "Demineralizes; exposes collagen",
+                "Binds fibronectin; favors fibroblasts",
+                "Needed for fibroblast attachment"
+            ],
+            [
+                "**Smear layer**",
+                "Removed",
+                "Amorphous layer removed",
+                "Not described"
+            ],
+            [
+                "**Human results**",
+                "Contradictory",
+                "Trend only; better alone",
+                "No added benefit shown"
+            ]
+        ]
+    },
+    {
+        "id": "comp_citric_acid_vs_edta_before_emdogain",
+        "title": "Citric Acid vs EDTA Before Emdogain",
+        "table": [
+            [
+                "**Feature**",
+                "**Citric acid**",
+                "**EDTA**"
+            ],
+            [
+                "**Strength**",
+                "pH 1.0",
+                "24%, pH 6.7"
+            ],
+            [
+                "**Time**",
+                "2-5 min (CCP), 2-3 min (ECP) as a separate treatment",
+                "15 seconds"
+            ],
+            [
+                "**Choice before Emdogain**",
+                "Acceptable",
+                "Preferred"
+            ]
+        ]
+    },
+    {
+        "id": "comp_osteogenesis_vs_osteoinduction_vs_osteoconduction",
+        "title": "Osteogenesis vs Osteoinduction vs Osteoconduction",
+        "table": [
+            [
+                "**Feature**",
+                "**Osteogenesis**",
+                "**Osteoinduction**",
+                "**Osteoconduction**"
+            ],
+            [
+                "**Agent**",
+                "Living cells in the graft",
+                "Molecules in the graft (BMPs)",
+                "Matrix of the graft"
+            ],
+            [
+                "**Nature**",
+                "Cellular",
+                "Chemical process",
+                "Physical effect"
+            ],
+            [
+                "**What happens**",
+                "Graft cells form bone",
+                "Neighboring cells become osteoblasts",
+                "Outside cells grow into the scaffold"
+            ],
+            [
+                "**Example**",
+                "Fresh autograft",
+                "DFDBA",
+                "FDBA, alloplasts, Bio-Oss"
+            ]
+        ]
+    },
+    {
+        "id": "comp_osseous_coagulum_vs_bone_blend",
+        "title": "Osseous Coagulum vs Bone Blend",
+        "table": [
+            [
+                "**Feature**",
+                "**Osseous coagulum**",
+                "**Bone blend**"
+            ],
+            [
+                "**Material**",
+                "Bone dust and blood",
+                "Bone chips triturated with saline"
+            ],
+            [
+                "**Instrument**",
+                "Carbide bur #6 or #8",
+                "Chisel or rongeur; capsule and pestle"
+            ],
+            [
+                "**Aspiration**",
+                "Cannot be used",
+                "Possible"
+            ],
+            [
+                "**Quality of bone**",
+                "Unknown",
+                "From a predetermined site"
+            ]
+        ]
+    },
+    {
+        "id": "comp_fdba_vs_dfdba",
+        "title": "FDBA vs DFDBA",
+        "table": [
+            [
+                "**Feature**",
+                "**FDBA**",
+                "**DFDBA**"
+            ],
+            [
+                "**Mineral**",
+                "Kept",
+                "Removed with cold dilute hydrochloric acid"
+            ],
+            [
+                "**Action**",
+                "Osteoconductive",
+                "Osteoinductive"
+            ],
+            [
+                "**BMPs**",
+                "Not exposed",
+                "Exposed"
+            ],
+            [
+                "**Osteogenic potential**",
+                "Lower",
+                "Higher; preferred"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hydroxyapatite_vs_tricalcium_phosphate",
+        "title": "Hydroxyapatite vs Tricalcium Phosphate",
+        "table": [
+            [
+                "**Feature**",
+                "**Hydroxyapatite**",
+                "**Tricalcium phosphate**"
+            ],
+            [
+                "**Calcium-to-phosphate ratio**",
+                "1.67",
+                "1.5"
+            ],
+            [
+                "**Resorption**",
+                "Generally nonresorbable",
+                "At least partially resorbable"
+            ],
+            [
+                "**Mineral form**",
+                "Similar to bone",
+                "Beta-whitlockite"
+            ],
+            [
+                "**Action**",
+                "Osteoconductive",
+                "Osteoconductive"
+            ]
+        ]
     }
 ]
 
@@ -7591,6 +8116,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Hand instruments laid out for work on interproximal and marginal bone.",
         "diagnosis": "Hand instruments for ostectomy.",
         "viva_pearl": "More precise and safer than rotary instruments for supporting bone (CCP p996; ECP p420)."
+    },
+    {
+        "id": "spot_eptfe_membrane",
+        "title": "White Sheet Tied Around a Molar Under the Flap",
+        "clue": "Held by a sling suture, extending past the bony defect.",
+        "diagnosis": "ePTFE barrier membrane for guided tissue regeneration.",
+        "viva_pearl": "Nonresorbable; remove with a gentle tug at 5 weeks (CCP p1013; ECP p425)."
+    },
+    {
+        "id": "spot_osseous_coagulum_dish",
+        "title": "Bone Dust Mixed with Blood in a Dappen Dish",
+        "clue": "Collected with a #6 or #8 carbide bur from an exostosis.",
+        "diagnosis": "Osseous coagulum (autograft).",
+        "viva_pearl": "Described by Robinson; aspiration cannot be used while collecting (CCP p1016-p1017; ECP p428)."
+    },
+    {
+        "id": "spot_emdogain_syringe",
+        "title": "Viscous Gel Placed on a Root by Syringe",
+        "clue": "Applied after EDTA conditioning and a saline rinse.",
+        "diagnosis": "Enamel matrix derivative (Emdogain).",
+        "viva_pearl": "90% amelogenin; induces acellular cementum (CCP p1014-p1015; ECP p426)."
     }
 ]
 

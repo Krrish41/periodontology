@@ -2603,18 +2603,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 71,
-    "readingTime": "71 min read",
+    "id": "new-attachment-periodontal-regeneration-definitions-outcomes-and-evaluation",
+    "title": "New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation",
+    "category": "Surgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 138,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/new-attachment-periodontal-regeneration-definitions-outcomes-and-evaluation",
+    "order": 138,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "new-attachment-periodontal-regeneration-definitions-outcomes-and-evaluation"
+    ]
+  },
+  {
+    "id": "nongraft-new-attachment-epithelial-removal-guided-tissue-regeneration-clot-stabilization",
+    "title": "Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization",
+    "category": "Surgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 139,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/nongraft-new-attachment-epithelial-removal-guided-tissue-regeneration-clot-stabilization",
+    "order": 139,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "nongraft-new-attachment-epithelial-removal-guided-tissue-regeneration-clot-stabilization"
+    ]
+  },
+  {
+    "id": "root-biomodification-growth-factors-enamel-matrix-proteins",
+    "title": "Root Biomodification, Growth Factors & Enamel Matrix Proteins",
+    "category": "Surgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 140,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/root-biomodification-growth-factors-enamel-matrix-proteins",
+    "order": 140,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "root-biomodification-growth-factors-enamel-matrix-proteins"
+    ]
+  },
+  {
+    "id": "bone-grafts-in-periodontics-terminology-classification-autografts",
+    "title": "Bone Grafts in Periodontics: Terminology, Classification & Autografts",
+    "category": "Surgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 141,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/bone-grafts-in-periodontics-terminology-classification-autografts",
+    "order": 141,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "bone-grafts-in-periodontics-terminology-classification-autografts"
+    ]
+  },
+  {
+    "id": "allografts-xenografts-nonbone-materials-combined-techniques",
+    "title": "Allografts, Xenografts, Nonbone Materials & Combined Techniques",
+    "category": "Surgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 142,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/allografts-xenografts-nonbone-materials-combined-techniques",
+    "order": 142,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "allografts-xenografts-nonbone-materials-combined-techniques"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 73,
+    "readingTime": "73 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 143,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 138,
+    "order": 143,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
