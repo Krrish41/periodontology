@@ -1343,6 +1343,152 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Around the entire edge (CCP p832)."
             }
         ]
+    },
+    "nonsurg_ch52_chemotherapeutic_principles": {
+        "title": "Generations of Antimicrobial Agents and Key Terms",
+        "types": [
+            {
+                "name": "First generation",
+                "badge": "20-50% plaque reduction",
+                "hemodynamics": "4 to 6 times daily",
+                "summary": "Poor substantivity: quaternary ammonium compounds, sanguinarine (ECP p515)."
+            },
+            {
+                "name": "Second generation",
+                "badge": "70-90% plaque reduction",
+                "hemodynamics": "Twice daily",
+                "summary": "Slow release: chlorhexidine, triclosan combinations (ECP p515)."
+            },
+            {
+                "name": "Third generation",
+                "badge": "Specific organisms",
+                "hemodynamics": "Delmopinol",
+                "summary": "Alters cohesive and adhesive properties of films (ECP p515)."
+            },
+            {
+                "name": "Antiinfective agent",
+                "badge": "Reduces bacteria",
+                "hemodynamics": "CCP definition",
+                "summary": "Works by reducing the number of bacteria present (CCP p839)."
+            },
+            {
+                "name": "Antiseptic",
+                "badge": "Living surfaces",
+                "hemodynamics": "Topical or subgingival",
+                "summary": "Destroys microorganisms or inhibits reproduction (CCP p839)."
+            },
+            {
+                "name": "Disinfectant",
+                "badge": "Inanimate surfaces",
+                "hemodynamics": "Subcategory of antiseptic",
+                "summary": "Generally applied to inanimate surfaces (CCP p839)."
+            }
+        ]
+    },
+    "nonsurg_ch52_systemic_antibiotics": {
+        "title": "Systemic Antibiotics in Periodontal Therapy",
+        "types": [
+            {
+                "name": "Tetracyclines",
+                "badge": "Bacteriostatic",
+                "hemodynamics": "2-10 times serum level",
+                "summary": "Localized aggressive periodontitis; anticollagenase (CCP p842-p843)."
+            },
+            {
+                "name": "Metronidazole",
+                "badge": "Bactericidal",
+                "hemodynamics": "Anaerobes",
+                "summary": "NUG and refractory disease; avoid alcohol and warfarin (CCP p843-p844)."
+            },
+            {
+                "name": "Amoxicillin, Augmentin",
+                "badge": "Bactericidal",
+                "hemodynamics": "Cell wall",
+                "summary": "Augmentin resists penicillinase (CCP p844)."
+            },
+            {
+                "name": "Clindamycin",
+                "badge": "Penicillin allergy",
+                "hemodynamics": "Anaerobes",
+                "summary": "Risk of pseudomembranous colitis (CCP p844)."
+            },
+            {
+                "name": "Ciprofloxacin",
+                "badge": "Quinolone",
+                "hemodynamics": "Gram-negative rods",
+                "summary": "All strains of A. actinomycetemcomitans (CCP p845)."
+            },
+            {
+                "name": "Azithromycin",
+                "badge": "Azalide macrolide",
+                "hemodynamics": "7-10 days in tissue",
+                "summary": "Delivered to inflamed sites by phagocytes (CCP p845)."
+            }
+        ]
+    },
+    "nonsurg_ch52_local_drug_delivery": {
+        "title": "Local Drug Delivery Products",
+        "types": [
+            {
+                "name": "Actisite",
+                "badge": "Tetracycline fiber",
+                "hemodynamics": "10 days",
+                "summary": "0.5 mm fiber, 12.7 mg per 9 inches, removed (CCP p848)."
+            },
+            {
+                "name": "Atridox",
+                "badge": "Doxycycline 10%",
+                "hemodynamics": "Gel in syringe",
+                "summary": "Accepted by the American Dental Association (CCP p848)."
+            },
+            {
+                "name": "Arestin",
+                "badge": "Minocycline 2%",
+                "hemodynamics": "Microspheres",
+                "summary": "Pockets of 6 mm or greater gained attachment (CCP p848)."
+            },
+            {
+                "name": "Elyzol",
+                "badge": "Metronidazole 25%",
+                "hemodynamics": "Oil-based gel",
+                "summary": "Two applications one week apart (CCP p849)."
+            },
+            {
+                "name": "PerioChip",
+                "badge": "Chlorhexidine 2.5 mg",
+                "hemodynamics": "7-10 days",
+                "summary": "4.0 x 5.0 x 0.35 mm gelatin chip (CCP p849)."
+            }
+        ]
+    },
+    "nonsurg_ch52_sdd_nsaids": {
+        "title": "Host-Directed Drugs in Chapter 52",
+        "types": [
+            {
+                "name": "Doxycycline hyclate",
+                "badge": "20 mg twice daily",
+                "hemodynamics": "Collagenase inhibitor",
+                "summary": "No antibacterial effect, no resistance (CCP p846)."
+            },
+            {
+                "name": "Flurbiprofen",
+                "badge": "NSAID",
+                "hemodynamics": "Cyclooxygenase inhibitor",
+                "summary": "Bone loss inhibited, effect lost on stopping (CCP p847)."
+            },
+            {
+                "name": "Other NSAIDs studied",
+                "badge": "Ibuprofen, naproxen",
+                "hemodynamics": "Mefenamic acid",
+                "summary": "Interfere with arachidonic acid metabolism (CCP p847)."
+            },
+            {
+                "name": "Doxycycline with flurbiprofen",
+                "badge": "Combination",
+                "hemodynamics": "Investigational",
+                "summary": "May enhance the anticollagenase effect (CCP p847)."
+            }
+        ]
     }
 }
 
@@ -2972,6 +3118,202 @@ COMPARISON_PAIRS = [
                 "100-110 degrees"
             ]
         ]
+    },
+    {
+        "id": "comp_antiseptic_vs_antibiotic",
+        "title": "Antiseptic vs Antibiotic",
+        "table": [
+            [
+                "**Feature**",
+                "**Antiseptic**",
+                "**Antibiotic**"
+            ],
+            [
+                "**Origin**",
+                "Chemical antimicrobial agent",
+                "Natural, semisynthetic or synthetic (CCP); from microorganisms (ECP)"
+            ],
+            [
+                "**Applied**",
+                "Topically or subgingivally",
+                "Systemically or locally"
+            ],
+            [
+                "**Spectrum**",
+                "Destroys microorganisms, inhibits reproduction or metabolism",
+                "Selective microorganisms at low concentration"
+            ],
+            [
+                "**Example**",
+                "Chlorhexidine",
+                "Doxycycline"
+            ]
+        ]
+    },
+    {
+        "id": "comp_systemic_vs_local_administration_of_antimicrobials",
+        "title": "Systemic vs Local Administration of Antimicrobials",
+        "table": [
+            [
+                "**Feature**",
+                "**Systemic**",
+                "**Local**"
+            ],
+            [
+                "**Tissue-invading bacteria**",
+                "Reached",
+                "Extrapocket sites unaffected"
+            ],
+            [
+                "**Sites**",
+                "Multiple, simultaneously",
+                "Few localized sites"
+            ],
+            [
+                "**Concentration in the pocket**",
+                "Lower",
+                "Greater, with reduced dose"
+            ],
+            [
+                "**Side effects**",
+                "Gastrointestinal upset, resistance, interactions",
+                "Systemic effects reduced; superinfection or hypersensitivity possible"
+            ],
+            [
+                "**Compliance**",
+                "Depends on the patient",
+                "Independent, if professionally placed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tetracycline_vs_metronidazole",
+        "title": "Tetracycline vs Metronidazole",
+        "table": [
+            [
+                "**Feature**",
+                "**Tetracycline**",
+                "**Metronidazole**"
+            ],
+            [
+                "**Action**",
+                "Bacteriostatic",
+                "Bactericidal to anaerobes"
+            ],
+            [
+                "**Main target**",
+                "A. actinomycetemcomitans; gram positive more than gram negative",
+                "P. gingivalis, P. intermedia, spirochetes"
+            ],
+            [
+                "**Main use**",
+                "Localized aggressive periodontitis",
+                "NUG, refractory periodontitis (combined)"
+            ],
+            [
+                "**Extra property**",
+                "Anticollagenase, inhibits bone resorption",
+                "None described"
+            ],
+            [
+                "**Warning**",
+                "Pregnancy, food and antacids",
+                "Alcohol, warfarin, lithium"
+            ]
+        ]
+    },
+    {
+        "id": "comp_amoxicillin_vs_augmentin",
+        "title": "Amoxicillin vs Augmentin",
+        "table": [
+            [
+                "**Feature**",
+                "**Amoxicillin**",
+                "**Augmentin**"
+            ],
+            [
+                "**Content**",
+                "Amoxicillin",
+                "Amoxicillin with clavulanate potassium"
+            ],
+            [
+                "**Penicillinase**",
+                "Susceptible",
+                "Resistant"
+            ],
+            [
+                "**Dose**",
+                "500 mg three times daily, 8 days (CCP) or 1 week (ECP)",
+                "375 mg three times or 625 mg twice daily, 1 week"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tetracycline_fiber_vs_chlorhexidine_chip",
+        "title": "Tetracycline Fiber vs Chlorhexidine Chip",
+        "table": [
+            [
+                "**Feature**",
+                "**Tetracycline fiber**",
+                "**Chlorhexidine chip**"
+            ],
+            [
+                "**Agent**",
+                "Antibiotic, 12.7 mg per 9 inches",
+                "Antiseptic, 2.5 mg"
+            ],
+            [
+                "**Carrier**",
+                "Ethylene/vinyl acetate",
+                "Hydrolyzed gelatin with glutaraldehyde"
+            ],
+            [
+                "**Level in crevicular fluid**",
+                "Over 1300 micrograms/ml, 10 days",
+                "Over 100 micrograms/ml, at least 7 days"
+            ],
+            [
+                "**Removal**",
+                "Second visit at 10 days",
+                "None; degrades in 7 to 10 days"
+            ],
+            [
+                "**Problem**",
+                "10 minutes or more per tooth; candidiasis",
+                "Slight pain and swelling in 24 hours"
+            ]
+        ]
+    },
+    {
+        "id": "comp_antimicrobial_vs_subantimicrobial_doxycycline",
+        "title": "Antimicrobial vs Subantimicrobial Doxycycline",
+        "table": [
+            [
+                "**Feature**",
+                "**Antimicrobial dose**",
+                "**Subantimicrobial dose**"
+            ],
+            [
+                "**Dose**",
+                "100 mg twice on day 1, then 100 mg daily",
+                "20 mg twice daily"
+            ],
+            [
+                "**Target**",
+                "Bacteria",
+                "Host collagenase"
+            ],
+            [
+                "**Resistance**",
+                "Possible",
+                "Not seen"
+            ],
+            [
+                "**Product**",
+                "Generic doxycycline",
+                "Periostat"
+            ]
+        ]
     }
 ]
 
@@ -3423,6 +3765,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Metal fragment lifted from a deep pocket.",
         "diagnosis": "Schwartz Periotriever.",
         "viva_pearl": "Long blade for pockets, contra-angled tip for furcations (CCP p797-p798)."
+    },
+    {
+        "id": "spot_paper_point_sampling",
+        "title": "Paper Point in a Deep Pocket",
+        "clue": "Endodontic paper point placed subgingivally before any instrumentation.",
+        "diagnosis": "Microbial plaque sampling.",
+        "viva_pearl": "Deepest pockets, supragingival plaque removed first, reduced transfer fluid (CCP p841)."
+    },
+    {
+        "id": "spot_tetracycline_fiber",
+        "title": "Fiber Packed Around a Tooth",
+        "clue": "A 0.5-mm cord layered into the pocket.",
+        "diagnosis": "Tetracycline-containing fiber (Actisite).",
+        "viva_pearl": "Over 1300 micrograms/ml for 10 days, then removed (CCP p848)."
+    },
+    {
+        "id": "spot_periochip",
+        "title": "Small Rectangular Chip Held in Forceps",
+        "clue": "Thin rectangular chip, 4.0 x 5.0 x 0.35 mm, for a 5 to 8 mm pocket.",
+        "diagnosis": "Chlorhexidine chip (PerioChip).",
+        "viva_pearl": "2.5 mg chlorhexidine gluconate; biodegrades in 7 to 10 days (CCP p849)."
+    },
+    {
+        "id": "spot_arestin_syringe",
+        "title": "Dry Powder Expressed From a Subgingival Tip",
+        "clue": "Microspheres delivered into a pocket after root planing.",
+        "diagnosis": "Minocycline microspheres (Arestin).",
+        "viva_pearl": "2% minocycline, bioresorbable (CCP p848)."
     }
 ]
 

@@ -3994,6 +3994,163 @@ _SCHEMATICS = {
 <line x1="538" y1="196" x2="518" y2="210" stroke="#ca8a04" stroke-width="2"/>
 <polygon points="518.0,210.0 524.9,208.7 521.6,204.0" fill="#ca8a04"/>
 <text x="320" y="302" font-size="9" fill="#64748b" text-anchor="middle">Oil for natural stones, water for synthetic stones</text>
+</svg>""",
+    "nonsurg_ch52_chemotherapeutic_principles": """<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="270" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sequencing of Antimicrobial Agents (CCP p842)</text>
+<rect x="14" y="46" width="116" height="120" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="72.0" y="61" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Diagnosis</text>
+<text x="72.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Medically related,</text>
+<text x="72.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">aggressive, refractory</text>
+<text x="72.0" y="96.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Evaluation</text>
+<text x="72.0" y="107.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Medical history</text>
+<text x="72.0" y="119.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque sampling</text>
+<rect x="144" y="46" width="140" height="120" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="214.0" y="61" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Up to day 0</text>
+<text x="214.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling, root planing</text>
+<text x="214.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Subgingival agents</text>
+<text x="214.0" y="96.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Betadine irrigation</text>
+<text x="214.0" y="107.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Oral hygiene</text>
+<text x="214.0" y="119.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Periodontal surgery</text>
+<rect x="290" y="46" width="120" height="120" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="350.0" y="61" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">From day 0</text>
+<text x="350.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">8-day antibiotics</text>
+<text x="350.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">if lab recommends</text>
+<text x="350.0" y="96.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Home irrigation</text>
+<text x="350.0" y="107.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorhexidine rinse</text>
+<text x="350.0" y="119.0" font-size="8.5" fill="#1e293b" text-anchor="middle">for 2 weeks</text>
+<rect x="424" y="46" width="96" height="120" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="61" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Reevaluation</text>
+<text x="472.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Response</text>
+<text x="472.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Oral hygiene</text>
+<text x="472.0" y="96.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque sampling</text>
+<text x="472.0" y="107.5" font-size="8.5" fill="#1e293b" text-anchor="middle">as indicated</text>
+<rect x="534" y="46" width="94" height="120" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="581.0" y="61" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Supportive</text>
+<text x="581.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Evaluation</text>
+<text x="581.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">History</text>
+<text x="581.0" y="96.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling, planing</text>
+<text x="581.0" y="107.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Sampling as</text>
+<text x="581.0" y="119.0" font-size="8.5" fill="#1e293b" text-anchor="middle">indicated</text>
+<line x1="14" y1="192" x2="622" y2="192" stroke="#475569" stroke-width="1.6"/>
+<polygon points="622.0,192.0 615.6,189.1 615.6,194.9" fill="#475569"/>
+<line x1="287" y1="170" x2="287" y2="206" stroke="#475569" stroke-width="1.6"/>
+<text x="287" y="220" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Day 0</text>
+<text x="287" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">debridement complete</text>
+<line x1="472" y1="186" x2="472" y2="206" stroke="#475569" stroke-width="1.6"/>
+<text x="472" y="220" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">6 to 8 weeks</text>
+<line x1="581" y1="186" x2="581" y2="206" stroke="#475569" stroke-width="1.6"/>
+<text x="581" y="220" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Every 3-4 months</text>
+<text x="320" y="260" font-size="9" fill="#64748b" text-anchor="middle">Antibiotics are an adjunct: biofilm is disrupted first (up to 500 times the dose is needed otherwise)</text>
+</svg>""",
+    "nonsurg_ch52_systemic_antibiotics": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sites of Action of Periodontal Antibiotics (CCP p843-p845)</text>
+<rect x="200" y="70" width="240" height="140" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="60"/>
+<rect x="210" y="80" width="220" height="120" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="52"/>
+<path d="M270,120 q12,-16 24,0 t24,0 t24,0 t24,0" fill="none" stroke="#6d28d9" stroke-width="2.4"/>
+<path d="M270,128 q12,-16 24,0 t24,0 t24,0 t24,0" fill="none" stroke="#a78bfa" stroke-width="2.4"/>
+<text x="320" y="150" font-size="9" fill="#6d28d9" text-anchor="middle" font-weight="bold">DNA</text>
+<circle cx="280" cy="176" r="9" fill="#fecdd3" stroke="#475569" stroke-width="1.2"/>
+<circle cx="280" cy="165" r="6" fill="#fecdd3" stroke="#475569" stroke-width="1.2"/>
+<text x="312" y="180" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">50S</text>
+<rect x="16" y="60" width="156" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="94.0" y="75" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Penicillins (cidal)</text>
+<text x="94.0" y="87" font-size="8.5" fill="#1e293b" text-anchor="middle">Inhibit cell wall production</text>
+<text x="94.0" y="98.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Amoxicillin, Augmentin</text>
+<line x1="174" y1="92" x2="206" y2="108" stroke="#475569" stroke-width="1.6"/>
+<polygon points="206.0,108.0 201.6,102.6 199.0,107.7" fill="#475569"/>
+<rect x="468" y="60" width="156" height="58" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="546.0" y="75" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Metronidazole (cidal)</text>
+<text x="546.0" y="87" font-size="8.5" fill="#1e293b" text-anchor="middle">Disrupts DNA synthesis</text>
+<text x="546.0" y="98.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Anaerobes</text>
+<line x1="466" y1="92" x2="372" y2="120" stroke="#475569" stroke-width="1.6"/>
+<polygon points="372.0,120.0 378.9,120.9 377.3,115.4" fill="#475569"/>
+<rect x="16" y="172" width="156" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="94.0" y="187" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Macrolides</text>
+<text x="94.0" y="199" font-size="8.5" fill="#1e293b" text-anchor="middle">Bind 50S ribosomal subunit</text>
+<text x="94.0" y="210.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Static or cidal</text>
+<line x1="174" y1="196" x2="268" y2="178" stroke="#475569" stroke-width="1.6"/>
+<polygon points="268.0,178.0 261.2,176.4 262.3,182.0" fill="#475569"/>
+<rect x="468" y="150" width="156" height="92" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="546.0" y="165" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Tetracyclines (static)</text>
+<text x="546.0" y="177" font-size="8.5" fill="#1e293b" text-anchor="middle">Rapidly dividing bacteria</text>
+<text x="546.0" y="188.5" font-size="8.5" fill="#1e293b" text-anchor="middle">2 to 10 times serum level</text>
+<text x="546.0" y="200.0" font-size="8.5" fill="#1e293b" text-anchor="middle">in the crevice</text>
+<text x="546.0" y="211.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Anticollagenase effect</text>
+<text x="320" y="232" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bacterial cell</text>
+<text x="320" y="256" font-size="9" fill="#1e293b" text-anchor="middle">Ciprofloxacin: all strains of A. actinomycetemcomitans</text>
+<text x="320" y="280" font-size="9" fill="#64748b" text-anchor="middle">Static and cidal drugs are given serially, not in combination</text>
+</svg>""",
+    "nonsurg_ch52_local_drug_delivery": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Local Delivery Devices in the Periodontal Pocket (CCP p847-p849)</text>
+<rect x="30" y="150" width="160" height="96" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M70,100 L110,100 L102,236 Q90,246 78,236 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M64,100 L64,62 Q90,48 116,62 L116,100 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M190,130 L142,108 Q130,104 128,116 L108,186 L124,186 L190,186 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M30,130 L54,112 Q68,104 71,120 L73,160 L30,160 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M108,116 q12,4 4,12 t2,12 t0,12 t2,12 t0,12" fill="none" stroke="#0369a1" stroke-width="3"/>
+<text x="110" y="264" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Tetracycline fiber</text>
+<text x="110" y="277" font-size="8.5" fill="#1e293b" text-anchor="middle">12.7 mg per 9 inches, 0.5 mm</text>
+<text x="110" y="289" font-size="8.5" fill="#1e293b" text-anchor="middle">10 days, then removed</text>
+<rect x="240" y="150" width="160" height="96" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M280,100 L320,100 L312,236 Q300,246 288,236 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M274,100 L274,62 Q300,48 326,62 L326,100 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M400,130 L352,108 Q340,104 338,116 L318,186 L334,186 L400,186 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M240,130 L264,112 Q278,104 281,120 L283,160 L240,160 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M320,114 L336,114 L320,184 L316,184 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1.4"/>
+<path d="M326,112 L368,48" fill="none" stroke="#475569" stroke-width="4"/>
+<rect x="362" y="34" width="12" height="18" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="320" y="264" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Gel or microspheres</text>
+<text x="320" y="277" font-size="8.5" fill="#1e293b" text-anchor="middle">Doxycycline 10%, minocycline 2%</text>
+<text x="320" y="289" font-size="8.5" fill="#1e293b" text-anchor="middle">Metronidazole 25%: degrade</text>
+<rect x="450" y="150" width="160" height="96" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M490,100 L530,100 L522,236 Q510,246 498,236 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M484,100 L484,62 Q510,48 536,62 L536,100 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M610,130 L562,108 Q550,104 548,116 L528,186 L544,186 L610,186 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M450,130 L474,112 Q488,104 491,120 L493,160 L450,160 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M529,132 L538,132 L533,168 L524,168 Z" fill="#fdba74" stroke="#b45309" stroke-width="1.4"/>
+<text x="530" y="264" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Chlorhexidine chip</text>
+<text x="530" y="277" font-size="8.5" fill="#1e293b" text-anchor="middle">2.5 mg; 4.0 x 5.0 x 0.35 mm</text>
+<text x="530" y="289" font-size="8.5" fill="#1e293b" text-anchor="middle">Degrades in 7 to 10 days</text>
+<text x="320" y="310" font-size="9" fill="#64748b" text-anchor="middle">Only the fiber needs a second visit for removal</text>
+</svg>""",
+    "nonsurg_ch52_sdd_nsaids": """<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="310" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Arachidonic Acid Pathway and Host Modulation (CCP p846; ECP p518)</text>
+<rect x="220" y="40" width="200" height="28" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="55" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Membrane phospholipid</text>
+<line x1="320" y1="69" x2="320" y2="92" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,92.0 322.9,85.6 317.1,85.6" fill="#475569"/>
+<text x="330" y="84" font-size="9" fill="#475569" text-anchor="start">Phospholipase A2</text>
+<rect x="230" y="94" width="180" height="28" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="109" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Arachidonic acid</text>
+<line x1="270" y1="123" x2="170" y2="152" stroke="#475569" stroke-width="1.6"/>
+<polygon points="170.0,152.0 176.9,153.0 175.3,147.5" fill="#475569"/>
+<line x1="370" y1="123" x2="470" y2="152" stroke="#475569" stroke-width="1.6"/>
+<polygon points="470.0,152.0 464.7,147.5 463.1,153.0" fill="#475569"/>
+<rect x="80" y="154" width="180" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="170.0" y="169" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Cyclooxygenase</text>
+<rect x="380" y="154" width="180" height="28" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="470.0" y="169" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Lipoxygenase</text>
+<line x1="170" y1="183" x2="170" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="170.0,206.0 172.9,199.6 167.1,199.6" fill="#475569"/>
+<line x1="470" y1="183" x2="470" y2="206" stroke="#475569" stroke-width="1.6"/>
+<polygon points="470.0,206.0 472.9,199.6 467.1,199.6" fill="#475569"/>
+<rect x="60" y="208" width="220" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="170.0" y="223" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Prostaglandins (D, E, F)</text>
+<text x="170.0" y="235" font-size="8.5" fill="#1e293b" text-anchor="middle">Thromboxane, prostacyclin</text>
+<rect x="360" y="208" width="220" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="470.0" y="223" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Leukotrienes</text>
+<text x="470.0" y="235" font-size="8.5" fill="#1e293b" text-anchor="middle">Hydroxyeicosatetraenoic acids</text>
+<rect x="10" y="104" width="96" height="34" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="58.0" y="119" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">NSAIDs</text>
+<text x="58.0" y="131" font-size="8.5" fill="#1e293b" text-anchor="middle">flurbiprofen</text>
+<line x1="58" y1="139" x2="96" y2="160" stroke="#b91c1c" stroke-width="2.4"/>
+<path d="M88,166 L104,154" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<text x="320" y="274" font-size="9" fill="#1e293b" text-anchor="middle">Doxycycline 20 mg twice daily blocks collagenase, a separate target downstream</text>
+<text x="320" y="300" font-size="9" fill="#64748b" text-anchor="middle">NSAIDs inhibit cyclooxygenase; the lipoxygenase branch stays open</text>
 </svg>"""
 }
 
@@ -8298,6 +8455,230 @@ FLASHCARDS = {
         {
             "q": "Hoe stroke?",
             "a": "Pull [CCP p832]."
+        }
+    ],
+    "nonsurg_ch52_chemotherapeutic_principles": [
+        {
+            "q": "Define a chemotherapeutic agent.",
+            "a": "A general term for a chemical substance that provides a clinical therapeutic benefit [CCP p839]."
+        },
+        {
+            "q": "What is an antiinfective agent?",
+            "a": "A chemotherapeutic agent that works by reducing the number of bacteria present [CCP p839]."
+        },
+        {
+            "q": "How does a disinfectant differ from an antiseptic?",
+            "a": "It is a subcategory generally applied to inanimate surfaces [CCP p839]."
+        },
+        {
+            "q": "How much stronger must an antibiotic be against biofilm?",
+            "a": "Perhaps 500 times the usual therapeutic dose [CCP p838]."
+        },
+        {
+            "q": "What is indirect bone loss?",
+            "a": "Loss caused by the host's own immunologic response rather than by bacteria and their products [CCP p838]."
+        },
+        {
+            "q": "Give an agent with a dual mechanism of action.",
+            "a": "Tetracyclines, especially doxycycline: antibacterial and anticollagenase [CCP p839]."
+        },
+        {
+            "q": "List the features of an ideal periodontal antibiotic.",
+            "a": "Specific for periodontal pathogens, allogenic, nontoxic, substantive, not in general use and inexpensive [CCP p840; ECP p516]."
+        },
+        {
+            "q": "Commonest adverse reaction to systemic antibiotics?",
+            "a": "Gastrointestinal upset [CCP p840]."
+        },
+        {
+            "q": "How is a plaque sample taken?",
+            "a": "Before instrumentation, supragingival plaque is removed and a paper point is placed in the deepest pocket, then into reduced transfer fluid [CCP p841]."
+        },
+        {
+            "q": "When is microbial testing indicated?",
+            "a": "Aggressive periodontitis, disease refractory to mechanical therapy and periodontitis with systemic conditions [CCP p841]."
+        },
+        {
+            "q": "Can systemic antibiotics be used alone?",
+            "a": "No, evidence is insufficient; they are adjuncts to comprehensive therapy [CCP p841]."
+        },
+        {
+            "q": "When does the antibiotic course start, and for how long?",
+            "a": "At completion of root debridement, for 8 days [CCP p842]."
+        },
+        {
+            "q": "When is the case reevaluated after antimicrobial therapy?",
+            "a": "At 6 to 8 weeks [CCP p842]."
+        },
+        {
+            "q": "Which antibiotics gave the least attachment improvement?",
+            "a": "Spiramycin and penicillin [CCP p842]."
+        }
+    ],
+    "nonsurg_ch52_systemic_antibiotics": [
+        {
+            "q": "Why are tetracyclines useful in periodontal disease?",
+            "a": "They concentrate in the crevice at 2 to 10 times the serum level, inhibit A. actinomycetemcomitans and are anticollagenase [CCP p842-p843]."
+        },
+        {
+            "q": "Are tetracyclines static or cidal?",
+            "a": "Bacteriostatic [CCP p843; ECP p516]."
+        },
+        {
+            "q": "What is the antiinfective dose of doxycycline?",
+            "a": "100 mg twice on the first day, then 100 mg once daily [CCP p843; ECP p517]."
+        },
+        {
+            "q": "Why not take tetracycline with food?",
+            "a": "It chelates calcium, magnesium and aluminium and is poorly absorbed [ECP p516]."
+        },
+        {
+            "q": "Characteristic side effect of minocycline?",
+            "a": "Reversible vertigo [CCP p843; ECP p517]."
+        },
+        {
+            "q": "Why is tetracycline contraindicated in pregnancy?",
+            "a": "Staining of deciduous teeth and impaired bone growth [ECP p517]."
+        },
+        {
+            "q": "How does metronidazole act?",
+            "a": "It is believed to disrupt DNA synthesis in anaerobes [CCP p843]."
+        },
+        {
+            "q": "Most common metronidazole regimen?",
+            "a": "250 mg three times daily for 7 days in CCP; 200 mg four times or 400 mg three times daily for 1 week in ECP [CCP p843; ECP p517]."
+        },
+        {
+            "q": "What is the Antabuse effect?",
+            "a": "Severe cramps, nausea and vomiting when alcohol is taken with metronidazole [CCP p844]."
+        },
+        {
+            "q": "Which drugs should not be combined with metronidazole?",
+            "a": "Warfarin and lithium [CCP p844]."
+        },
+        {
+            "q": "What does clavulanate add to amoxicillin?",
+            "a": "Resistance to penicillinase [CCP p844]."
+        },
+        {
+            "q": "How many patients may be allergic to penicillin?",
+            "a": "Up to 10% [CCP p844]."
+        },
+        {
+            "q": "Which antibiotic is effective against all strains of A. actinomycetemcomitans?",
+            "a": "Ciprofloxacin [CCP p845; ECP p518]."
+        },
+        {
+            "q": "Serious side effect of clindamycin?",
+            "a": "Pseudomembranous colitis [CCP p844; ECP p518]."
+        }
+    ],
+    "nonsurg_ch52_local_drug_delivery": [
+        {
+            "q": "What is the aim of local drug delivery?",
+            "a": "To direct antimicrobials to the infection site and keep an effective level for long enough without major side effects [ECP p518]."
+        },
+        {
+            "q": "Classify controlled-release systems.",
+            "a": "Reservoirs without and with a rate-controlling system, effective for 24 hours and more than 24 hours [ECP p519]."
+        },
+        {
+            "q": "Give three indications.",
+            "a": "Localized nonresponding sites, failing implants and periodontal abscess [ECP p519]."
+        },
+        {
+            "q": "Give three contraindications.",
+            "a": "Allergy, pregnancy or lactation, and children under 12 years [ECP p519]."
+        },
+        {
+            "q": "Describe the tetracycline fiber.",
+            "a": "Ethylene/vinyl acetate copolymer, 0.5 mm in diameter, 12.7 mg tetracycline per 9 inches [CCP p848]."
+        },
+        {
+            "q": "What concentration does it maintain?",
+            "a": "More than 1300 micrograms/ml for 10 days [CCP p848]."
+        },
+        {
+            "q": "What does systemic tetracycline achieve in crevicular fluid?",
+            "a": "Only 4 to 8 micrograms/ml [CCP p848]."
+        },
+        {
+            "q": "Disadvantages of the fiber?",
+            "a": "Long placement time, learning curve, second visit for removal and occasional candidiasis [CCP p848]."
+        },
+        {
+            "q": "What is Atridox?",
+            "a": "10% doxycycline gel in a syringe [CCP p848]."
+        },
+        {
+            "q": "What is Arestin?",
+            "a": "2% minocycline in bioresorbable microspheres [CCP p848]."
+        },
+        {
+            "q": "How does metronidazole gel set in the pocket?",
+            "a": "Body heat liquefies it, then it forms crystals on contact with water [CCP p849]."
+        },
+        {
+            "q": "What activates metronidazole-benzoate?",
+            "a": "Esterases in crevicular fluid [CCP p849]."
+        },
+        {
+            "q": "Size and content of the PerioChip?",
+            "a": "4.0 x 5.0 x 0.35 mm with 2.5 mg chlorhexidine gluconate [CCP p849]."
+        },
+        {
+            "q": "Why is no removal visit needed for the chip?",
+            "a": "It biodegrades in 7 to 10 days [CCP p849]."
+        }
+    ],
+    "nonsurg_ch52_sdd_nsaids": [
+        {
+            "q": "What is the subantimicrobial dose of doxycycline?",
+            "a": "20 mg twice daily [CCP p846]."
+        },
+        {
+            "q": "How does it act?",
+            "a": "It suppresses collagenase, particularly that of polymorphonuclear leukocytes [CCP p846]."
+        },
+        {
+            "q": "Why does resistance not develop?",
+            "a": "The dose is too low to affect bacteria [CCP p846]."
+        },
+        {
+            "q": "What is its trade name?",
+            "a": "Periostat [CCP p846]."
+        },
+        {
+            "q": "Improvement in attachment in 4 to 6 mm pockets?",
+            "a": "About 50% [CCP p846]."
+        },
+        {
+            "q": "And in pockets of 7 mm or more?",
+            "a": "34% [CCP p846]."
+        },
+        {
+            "q": "Which enzyme frees arachidonic acid?",
+            "a": "Phospholipase A2 [CCP p846; ECP p518]."
+        },
+        {
+            "q": "Name the cyclooxygenase products.",
+            "a": "Prostaglandins, thromboxanes and prostacyclin [CCP p846]."
+        },
+        {
+            "q": "Name the lipoxygenase products.",
+            "a": "Leukotrienes and hydroxyeicosatetraenoic acids [CCP p846]."
+        },
+        {
+            "q": "Which NSAIDs have been studied?",
+            "a": "Flurbiprofen, ibuprofen, mefenamic acid and naproxen [CCP p847; ECP p518]."
+        },
+        {
+            "q": "Three actions of flurbiprofen?",
+            "a": "Less leukocyte migration, vascular permeability and platelet aggregation [CCP p847; ECP p518]."
+        },
+        {
+            "q": "Is the effect of flurbiprofen lasting?",
+            "a": "No, bone loss returned to the baseline rate after stopping [CCP p847]."
         }
     ]
 }

@@ -1786,18 +1786,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 52,
-    "readingTime": "52 min read",
+    "id": "chemotherapeutic-agents-definitions-classification-rationale-guidelines-for-systemic-antibiotics",
+    "title": "Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 13,
+    "readingTime": "13 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 95,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/chemotherapeutic-agents-definitions-classification-rationale-guidelines-for-systemic-antibiotics",
+    "order": 95,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "chemotherapeutic-agents-definitions-classification-rationale-guidelines-for-systemic-antibiotics"
+    ]
+  },
+  {
+    "id": "systemic-antibiotics-in-periodontal-therapy-individual-drugs-regimens-serial-combination-therapy",
+    "title": "Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 13,
+    "readingTime": "13 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 96,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/systemic-antibiotics-in-periodontal-therapy-individual-drugs-regimens-serial-combination-therapy",
+    "order": 96,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "systemic-antibiotics-in-periodontal-therapy-individual-drugs-regimens-serial-combination-therapy"
+    ]
+  },
+  {
+    "id": "local-drug-delivery-in-periodontics-indications-classification-products-clinical-evidence",
+    "title": "Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 97,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/local-drug-delivery-in-periodontics-indications-classification-products-clinical-evidence",
+    "order": 97,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "local-drug-delivery-in-periodontics-indications-classification-products-clinical-evidence"
+    ]
+  },
+  {
+    "id": "doxycycline-hyclate-subantimicrobial-dose-nonsteroidal-antiinflammatory-drugs-as-adjuncts",
+    "title": "Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 98,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/doxycycline-hyclate-subantimicrobial-dose-nonsteroidal-antiinflammatory-drugs-as-adjuncts",
+    "order": 98,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "doxycycline-hyclate-subantimicrobial-dose-nonsteroidal-antiinflammatory-drugs-as-adjuncts"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 55,
+    "readingTime": "55 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 99,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 95,
+    "order": 99,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

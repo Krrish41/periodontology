@@ -728,6 +728,34 @@ CHAPTERS = [
 | Air-powder contraindications | Adds hemodialysis, sodium-restricted diet, infectious disease `[p803]` | Respiratory illness, hypertension, electrolyte drugs `[p347]` | Both kept |
 | Surgical instruments | Not in this chapter | Described `[p347-p348]` | ECP only |
 | Sharpening technique, sextant positions | Described `[p819-p833]` | Not described | CCP only |"""
+            },
+            {
+                "title": "28. Nonsurgical Therapy, Ch 52 Chemotherapeutic Agents: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Dose against biofilm | **500 times** the usual | `[CCP p838]` |
+| Antibiotic sequence | Day 0 for **8 days**; reevaluate **6-8 weeks**; support every **3-4 months** | `[CCP p842]` |
+| Tetracycline in crevice | **2-10 times** serum | `[CCP p843; ECP p516]` |
+| Doxycycline | **100 mg x 2** on day 1, then **100 mg** daily; host dose **20 mg x 2** | `[CCP p843]` |
+| Amoxicillin | **500 mg x 3**, 8 days | `[CCP p840, p844]` |
+| Metronidazole + amoxicillin | **250 mg each x 3**, 8 days | `[CCP p840]` |
+| Metronidazole + ciprofloxacin | **500 mg each x 2**, 8 days | `[CCP p840]` |
+| Azithromycin | **500 mg**, then **250 mg** for 5 days | `[CCP p845]` |
+| Augmentin | **375 mg x 3** or **625 mg x 2**, 1 week | `[ECP p518]` |
+| Tetracycline fiber | **0.5 mm; 12.7 mg/9 inches; 10 days** | `[CCP p848; ECP p521]` |
+| PerioChip | **4.0 x 5.0 x 0.35 mm; 2.5 mg** | `[CCP p849; ECP p521]` |
+| Chip with scaling | **0.95** against **0.65 mm** | `[CCP p850]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Antibiotic, definition | Natural, semisynthetic or synthetic `[p839]` | Produced by or obtained from microorganisms `[p515]` | Both quoted |
+| Minocycline | 200 mg/day, 1 week `[p843]` | 200 mg twice a day, 1 week `[p517]` | Conflict kept |
+| Metronidazole | 250 mg x 3, 7 days `[p843]`; 500 mg x 3, 8 days `[p840]` | 200 mg x 4 or 400 mg x 3, 1 week `[p517]` | Conflict, also inside CCP |
+| Clindamycin | 300 mg x 3, 10 days `[p840]`; 300 mg x 2, 8 days or 150 mg x 4, 10 days `[p844]` | No dose | Conflict inside CCP |
+| Colitis | Higher with cephalosporins and ampicillin `[p844]` | Clindamycin more often than others `[p518]` | Conflict kept |
+| Azithromycin | 500 mg, 4-7 days `[p840]`; loading dose then 250 mg `[p845]` | Not described | Conflict inside CCP |
+| Subantimicrobial product | Periostat `[p846]` | MCQ 4 key Atridox `[p521]` | Probable slip in ECP |
+| Generations, contraindications, interactions | Not described | Described `[p515-p519]` | ECP only |"""
             }
         ],
         "comparisons": [],
