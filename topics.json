@@ -1007,18 +1007,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 36,
-    "readingTime": "36 min read",
+    "id": "hiv-infection-aids-for-the-periodontist-pathogenesis-transmission-epidemiology-cdc-classification-diagnostic-tests-haart",
+    "title": "HIV Infection & AIDS for the Periodontist: Pathogenesis, Transmission, Epidemiology, CDC Classification, Diagnostic Tests & HAART",
+    "category": "Periodontal Diseases",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 54,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/hiv-infection-aids-for-the-periodontist-pathogenesis-transmission-epidemiology-cdc-classification-diagnostic-tests-haart",
+    "order": 54,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "hiv-infection-aids-for-the-periodontist-pathogenesis-transmission-epidemiology-cdc-classification-diagnostic-tests-haart"
+    ]
+  },
+  {
+    "id": "oral-manifestations-of-hiv-lesion-groups-oral-candidiasis-types-diagnosis-antifungal-regimens-oral-hairy-leukoplakia",
+    "title": "Oral Manifestations of HIV: Lesion Groups, Oral Candidiasis (Types, Diagnosis, Antifungal Regimens) & Oral Hairy Leukoplakia",
+    "category": "Periodontal Diseases",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 55,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/oral-manifestations-of-hiv-lesion-groups-oral-candidiasis-types-diagnosis-antifungal-regimens-oral-hairy-leukoplakia",
+    "order": 55,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "oral-manifestations-of-hiv-lesion-groups-oral-candidiasis-types-diagnosis-antifungal-regimens-oral-hairy-leukoplakia"
+    ]
+  },
+  {
+    "id": "kaposi-s-sarcoma-non-hodgkin-s-lymphoma-bacillary-epithelioid-angiomatosis-oral-hyperpigmentation-in-hiv",
+    "title": "Kaposi's Sarcoma, Non-Hodgkin's Lymphoma, Bacillary (Epithelioid) Angiomatosis & Oral Hyperpigmentation in HIV",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 56,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/kaposi-s-sarcoma-non-hodgkin-s-lymphoma-bacillary-epithelioid-angiomatosis-oral-hyperpigmentation-in-hiv",
+    "order": 56,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "kaposi-s-sarcoma-non-hodgkin-s-lymphoma-bacillary-epithelioid-angiomatosis-oral-hyperpigmentation-in-hiv"
+    ]
+  },
+  {
+    "id": "atypical-oral-ulcers-in-hiv-herpetic-aphthous-cmv-neutropenic-dental-treatment-complications-adverse-drug-effects",
+    "title": "Atypical Oral Ulcers in HIV (Herpetic, Aphthous, CMV, Neutropenic), Dental Treatment Complications & Adverse Drug Effects",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 57,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/atypical-oral-ulcers-in-hiv-herpetic-aphthous-cmv-neutropenic-dental-treatment-complications-adverse-drug-effects",
+    "order": 57,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "atypical-oral-ulcers-in-hiv-herpetic-aphthous-cmv-neutropenic-dental-treatment-complications-adverse-drug-effects"
+    ]
+  },
+  {
+    "id": "gingival-periodontal-diseases-in-hiv-linear-gingival-erythema-nug-nup-necrotizing-ulcerative-stomatitis-chronic-periodontitis",
+    "title": "Gingival & Periodontal Diseases in HIV: Linear Gingival Erythema, NUG, NUP, Necrotizing Ulcerative Stomatitis & Chronic Periodontitis",
+    "category": "Periodontal Diseases",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 58,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingival-periodontal-diseases-in-hiv-linear-gingival-erythema-nug-nup-necrotizing-ulcerative-stomatitis-chronic-periodontitis",
+    "order": 58,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "gingival-periodontal-diseases-in-hiv-linear-gingival-erythema-nug-nup-necrotizing-ulcerative-stomatitis-chronic-periodontitis"
+    ]
+  },
+  {
+    "id": "periodontal-treatment-protocol-for-the-hiv-positive-patient-health-status-infection-control-goals-maintenance-psychologic-factors",
+    "title": "Periodontal Treatment Protocol for the HIV-Positive Patient: Health Status, Infection Control, Goals, Maintenance & Psychologic Factors",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 59,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontal-treatment-protocol-for-the-hiv-positive-patient-health-status-infection-control-goals-maintenance-psychologic-factors",
+    "order": 59,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "periodontal-treatment-protocol-for-the-hiv-positive-patient-health-status-infection-control-goals-maintenance-psychologic-factors"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 38,
+    "readingTime": "38 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 60,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 54,
+    "order": 60,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

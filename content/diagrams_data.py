@@ -2144,6 +2144,254 @@ _SCHEMATICS = {
 <text x="570" y="66" font-size="8.5" fill="#1e293b" text-anchor="middle">chlorhexidine gel,</text>
 <text x="570" y="78" font-size="8.5" fill="#1e293b" text-anchor="middle">1 minute</text>
 <text x="320" y="318" font-size="9" fill="#64748b" text-anchor="middle">Other options: local drug delivery, host modulation, photodynamic therapy (ECP p288)</text>
+</svg>""",
+    "perio_ch34_hiv_aids_classification": """<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="310" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Course of HIV Infection and CDC Categories (CCP p555; ECP p299)</text>
+<rect x="14" y="36" width="612" height="156" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<path d="M70,50 L70,170 L610,170" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M70,100 L610,100 M70,136 L610,136" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="64" y="103" font-size="8.5" fill="#1e293b" text-anchor="end">500</text>
+<text x="64" y="139" font-size="8.5" fill="#1e293b" text-anchor="end">200</text>
+<text x="74" y="48" font-size="8.5" fill="#1e293b" text-anchor="start">CD4 cells/mm3</text>
+<path d="M72,62 L112,94 L150,76 C300,82 380,112 460,136 S560,160 606,164" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<text x="110" y="184" font-size="8.5" fill="#1e293b" text-anchor="middle">acute illness</text>
+<text x="210" y="184" font-size="8.5" fill="#1e293b" text-anchor="middle">seroconversion</text>
+<text x="350" y="184" font-size="8.5" fill="#1e293b" text-anchor="middle">asymptomatic, up to 15 years or more</text>
+<text x="550" y="184" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">AIDS</text>
+<rect x="14" y="202" width="196" height="84" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="112.0" y="218" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Category A</text>
+<text x="112.0" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">acute or asymptomatic</text>
+<text x="112.0" y="244" font-size="8.5" fill="#1e293b" text-anchor="middle">generalized lymphadenopathy</text>
+<text x="112.0" y="256" font-size="8.5" fill="#1e293b" text-anchor="middle">malaise, fatigue,</text>
+<text x="112.0" y="268" font-size="8.5" fill="#1e293b" text-anchor="middle">low-grade fever</text>
+<rect x="222" y="202" width="196" height="84" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="218" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Category B</text>
+<text x="320.0" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">candidiasis, herpes zoster,</text>
+<text x="320.0" y="244" font-size="8.5" fill="#1e293b" text-anchor="middle">hairy leukoplakia,</text>
+<text x="320.0" y="256" font-size="8.5" fill="#1e293b" text-anchor="middle">thrombocytopenia, fever,</text>
+<text x="320.0" y="268" font-size="8.5" fill="#1e293b" text-anchor="middle">diarrhea, weight loss</text>
+<rect x="430" y="202" width="196" height="84" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="528.0" y="218" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Category C</text>
+<text x="528.0" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">outright AIDS:</text>
+<text x="528.0" y="244" font-size="8.5" fill="#1e293b" text-anchor="middle">life-threatening conditions</text>
+<text x="528.0" y="256" font-size="8.5" fill="#1e293b" text-anchor="middle">or CD4+ below</text>
+<text x="528.0" y="268" font-size="8.5" fill="#1e293b" text-anchor="middle">200 cells/mm3</text>
+<text x="320" y="302" font-size="9" fill="#64748b" text-anchor="middle">Schematic curve, not to scale; patients do not always pass through the stages in order (CCP p555)</text>
+</svg>""",
+    "perio_ch34_candidiasis_hairy_leukoplakia": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hairy Leukoplakia and the Four Types of Oral Candidiasis (CCP p556-p560)</text>
+<rect x="14" y="36" width="230" height="236" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="129" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Oral hairy leukoplakia</text>
+<path d="M74,70 L184,70 C196,120 190,196 129,216 C68,196 62,120 74,70 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.6"/>
+<path d="M129,76 L129,190" stroke="#b91c1c" stroke-width="1.2"/>
+<path d="M72,92 l16,2 M170,94 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M73,103 l16,2 M169,105 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M72,114 l16,2 M170,116 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M73,125 l16,2 M169,127 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M72,136 l16,2 M170,138 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M73,147 l16,2 M169,149 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M72,158 l16,2 M170,160 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M73,169 l16,2 M169,171 l16,-2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<text x="129" y="232" font-size="8.5" fill="#1e293b" text-anchor="middle">lateral borders, often bilateral</text>
+<text x="129" y="245" font-size="8.5" fill="#1e293b" text-anchor="middle">corrugated; does not rub off</text>
+<text x="129" y="258" font-size="8.5" fill="#1e293b" text-anchor="middle">EBV (CCP); HPV printed in ECP</text>
+<rect x="256" y="36" width="180" height="112" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="346.0" y="52" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Pseudomembranous</text>
+<text x="346.0" y="66" font-size="8.5" fill="#1e293b" text-anchor="middle">yellow-white, curdlike</text>
+<text x="346.0" y="78" font-size="8.5" fill="#1e293b" text-anchor="middle">scrapes off readily</text>
+<text x="346.0" y="90" font-size="8.5" fill="#1e293b" text-anchor="middle">palate, buccal and</text>
+<text x="346.0" y="102" font-size="8.5" fill="#1e293b" text-anchor="middle">labial mucosa</text>
+<rect x="446" y="36" width="180" height="112" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="536.0" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Erythematous</text>
+<text x="536.0" y="66" font-size="8.5" fill="#1e293b" text-anchor="middle">red patches</text>
+<text x="536.0" y="78" font-size="8.5" fill="#1e293b" text-anchor="middle">depapillated tongue</text>
+<text x="536.0" y="90" font-size="8.5" fill="#1e293b" text-anchor="middle">on gingiva mimics</text>
+<text x="536.0" y="102" font-size="8.5" fill="#1e293b" text-anchor="middle">desquamative gingivitis</text>
+<rect x="256" y="160" width="180" height="112" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="346.0" y="176" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Hyperplastic</text>
+<text x="346.0" y="190" font-size="8.5" fill="#1e293b" text-anchor="middle">least common</text>
+<text x="346.0" y="202" font-size="8.5" fill="#1e293b" text-anchor="middle">buccal mucosa, tongue</text>
+<text x="346.0" y="214" font-size="8.5" fill="#1e293b" text-anchor="middle">resists removal</text>
+<text x="346.0" y="226" font-size="8.5" fill="#1e293b" text-anchor="middle">may need systemic drugs</text>
+<rect x="446" y="160" width="180" height="112" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="536.0" y="176" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Angular cheilitis</text>
+<text x="536.0" y="190" font-size="8.5" fill="#1e293b" text-anchor="middle">lip commissures</text>
+<text x="536.0" y="202" font-size="8.5" fill="#1e293b" text-anchor="middle">erythema, crusting,</text>
+<text x="536.0" y="214" font-size="8.5" fill="#1e293b" text-anchor="middle">fissuring</text>
+<text x="536.0" y="226" font-size="8.5" fill="#1e293b" text-anchor="middle">ointment tid or qid</text>
+<text x="320" y="288" font-size="9" fill="#64748b" text-anchor="middle">Candidiasis occurs in about 90% of AIDS patients (CCP p556)</text>
+</svg>""",
+    "perio_ch34_kaposi_bacillary_pigmentation": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Kaposi's Sarcoma versus Bacillary Angiomatosis (CCP p563-p564)</text>
+<rect x="14" y="36" width="300" height="146" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<rect x="326" y="36" width="300" height="146" fill="#eff6ff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="164" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Kaposi's sarcoma</text>
+<text x="476" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Bacillary angiomatosis</text>
+<ellipse cx="50" cy="84" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(-35 50 84)"/><ellipse cx="80" cy="116" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(2 80 116)"/><ellipse cx="110" cy="148" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(-31 110 148)"/><ellipse cx="140" cy="84" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(6 140 84)"/><ellipse cx="170" cy="116" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(-27 170 116)"/><ellipse cx="200" cy="148" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(10 200 148)"/><ellipse cx="230" cy="84" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(-23 230 84)"/><ellipse cx="260" cy="116" rx="13" ry="2.6" fill="#7c3aed" transform="rotate(14 260 116)"/>
+<path d="M60,68 q24,-10 44,8 q-6,18 -30,12 q-20,-2 -14,-20 Z M200,110 q30,-14 50,6 q-8,22 -34,14 q-22,-4 -16,-20 Z" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="150" cy="104" r="2.6" fill="#dc2626"/><circle cx="133" cy="116" r="2.6" fill="#dc2626"/><circle cx="181" cy="85" r="2.6" fill="#dc2626"/><circle cx="131" cy="74" r="2.6" fill="#dc2626"/><circle cx="122" cy="117" r="2.6" fill="#dc2626"/><circle cx="190" cy="103" r="2.6" fill="#dc2626"/><circle cx="127" cy="94" r="2.6" fill="#dc2626"/><circle cx="186" cy="134" r="2.6" fill="#dc2626"/><circle cx="166" cy="101" r="2.6" fill="#dc2626"/><circle cx="142" cy="79" r="2.6" fill="#dc2626"/><circle cx="153" cy="93" r="2.6" fill="#dc2626"/><circle cx="123" cy="148" r="2.6" fill="#dc2626"/><circle cx="153" cy="100" r="2.6" fill="#dc2626"/><circle cx="144" cy="87" r="2.6" fill="#dc2626"/><circle cx="159" cy="103" r="2.6" fill="#dc2626"/><circle cx="167" cy="77" r="2.6" fill="#dc2626"/>
+<circle cx="148" cy="149" r="3.4" fill="#1d4ed8"/><circle cx="83" cy="151" r="3.4" fill="#1d4ed8"/><circle cx="89" cy="146" r="3.4" fill="#1d4ed8"/><circle cx="71" cy="135" r="3.4" fill="#1d4ed8"/><circle cx="71" cy="145" r="3.4" fill="#1d4ed8"/><circle cx="75" cy="132" r="3.4" fill="#1d4ed8"/><circle cx="144" cy="147" r="3.4" fill="#1d4ed8"/><circle cx="147" cy="139" r="3.4" fill="#1d4ed8"/><circle cx="40" cy="139" r="3.4" fill="#1d4ed8"/>
+<text x="164" y="174" font-size="8.5" fill="#1e293b" text-anchor="middle">atypical channels, spindle cells, red cells, plasma cells</text>
+<circle cx="390" cy="92" r="15" fill="#ffffff" stroke="#0369a1" stroke-width="2"/><circle cx="390" cy="72" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="408" cy="83" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="408" cy="102" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="390" cy="112" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="372" cy="102" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="372" cy="83" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="476" cy="116" r="15" fill="#ffffff" stroke="#0369a1" stroke-width="2"/><circle cx="476" cy="96" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="494" cy="107" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="494" cy="126" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="476" cy="136" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="458" cy="126" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="458" cy="107" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="562" cy="92" r="15" fill="#ffffff" stroke="#0369a1" stroke-width="2"/><circle cx="562" cy="72" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="580" cy="83" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="580" cy="102" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="562" cy="112" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="544" cy="102" r="5.5" fill="#93c5fd" stroke="#0369a1"/><circle cx="544" cy="83" r="5.5" fill="#93c5fd" stroke="#0369a1"/>
+<circle cx="423" cy="146" r="1.8" fill="#1e293b"/><circle cx="389" cy="151" r="1.8" fill="#1e293b"/><circle cx="415" cy="130" r="1.8" fill="#1e293b"/><circle cx="402" cy="137" r="1.8" fill="#1e293b"/><circle cx="426" cy="133" r="1.8" fill="#1e293b"/><circle cx="405" cy="138" r="1.8" fill="#1e293b"/><circle cx="370" cy="131" r="1.8" fill="#1e293b"/><circle cx="389" cy="132" r="1.8" fill="#1e293b"/><circle cx="355" cy="126" r="1.8" fill="#1e293b"/><circle cx="355" cy="138" r="1.8" fill="#1e293b"/><circle cx="430" cy="132" r="1.8" fill="#1e293b"/><circle cx="416" cy="141" r="1.8" fill="#1e293b"/>
+<circle cx="602" cy="139" r="1.8" fill="#1e293b"/><circle cx="563" cy="128" r="1.8" fill="#1e293b"/><circle cx="545" cy="126" r="1.8" fill="#1e293b"/><circle cx="572" cy="130" r="1.8" fill="#1e293b"/><circle cx="601" cy="144" r="1.8" fill="#1e293b"/><circle cx="576" cy="132" r="1.8" fill="#1e293b"/><circle cx="543" cy="135" r="1.8" fill="#1e293b"/><circle cx="575" cy="147" r="1.8" fill="#1e293b"/><circle cx="595" cy="134" r="1.8" fill="#1e293b"/><circle cx="601" cy="141" r="1.8" fill="#1e293b"/><circle cx="545" cy="152" r="1.8" fill="#1e293b"/><circle cx="561" cy="127" r="1.8" fill="#1e293b"/>
+<text x="476" y="174" font-size="8.5" fill="#1e293b" text-anchor="middle">plump epithelioid vessel cells, acute cells, organisms</text>
+<rect x="14" y="192" width="300" height="84" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="208" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Neoplasm; HHV-8 associated</text>
+<text x="164.0" y="222" font-size="8.5" fill="#1e293b" text-anchor="middle">palate and gingiva; brown, blue or purple</text>
+<text x="164.0" y="234" font-size="8.5" fill="#1e293b" text-anchor="middle">signifies AIDS in an HIV-positive person</text>
+<text x="164.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">vinblastine 0.1 mg/cm2, laser, radiation,</text>
+<text x="164.0" y="258" font-size="8.5" fill="#1e293b" text-anchor="middle">antiretroviral drugs</text>
+<rect x="326" y="192" width="300" height="84" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="208" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Infection; rickettsia-like organisms</text>
+<text x="476.0" y="222" font-size="8.5" fill="#1e293b" text-anchor="middle">red, purple or blue edematous gingiva</text>
+<text x="476.0" y="234" font-size="8.5" fill="#1e293b" text-anchor="middle">may destroy ligament and bone</text>
+<text x="476.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">silver stain or electron microscopy</text>
+<text x="476.0" y="258" font-size="8.5" fill="#1e293b" text-anchor="middle">erythromycin or doxycycline</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Clinically alike: biopsy decides (CCP p564). Schematic histology.</text>
+</svg>""",
+    "perio_ch34_ulcers_drug_effects": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Approach to an Atypical Oral Ulcer in HIV (CCP p565-p567)</text>
+<rect x="170" y="38" width="300" height="38" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="54" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Atypical or nonhealing ulcer</text>
+<text x="320.0" y="68" font-size="8.5" fill="#1e293b" text-anchor="middle">may need biopsy, microbial culture or both</text>
+<line x1="230" y1="76" x2="70" y2="102" stroke="#475569" stroke-width="1.6"/>
+<polygon points="70,102 76.7,104.0 75.7,98.0" fill="#475569"/>
+<line x1="280" y1="76" x2="195" y2="102" stroke="#475569" stroke-width="1.6"/>
+<polygon points="195,102 201.9,103.1 200.1,97.2" fill="#475569"/>
+<line x1="320" y1="76" x2="320" y2="102" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,102 323.0,95.7 317.0,95.7" fill="#475569"/>
+<line x1="360" y1="76" x2="445" y2="102" stroke="#475569" stroke-width="1.6"/>
+<polygon points="445,102 439.9,97.2 438.1,103.1" fill="#475569"/>
+<line x1="410" y1="76" x2="570" y2="102" stroke="#475569" stroke-width="1.6"/>
+<polygon points="570,102 564.3,98.0 563.3,104.0" fill="#475569"/>
+<rect x="14" y="104" width="116" height="112" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="72.0" y="120" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Viral</text>
+<text x="72.0" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">HSV, EBV, CMV</text>
+<text x="72.0" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">acyclovir</text>
+<text x="72.0" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">200 to 800 mg</text>
+<text x="72.0" y="170" font-size="8.5" fill="#1e293b" text-anchor="middle">5 times daily,</text>
+<text x="72.0" y="182" font-size="8.5" fill="#1e293b" text-anchor="middle">10 days or more</text>
+<rect x="138" y="104" width="116" height="112" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="196.0" y="120" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Aphthous</text>
+<text x="196.0" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">fluocinonide gel</text>
+<text x="196.0" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">3 to 6 times daily</text>
+<text x="196.0" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">with antifungal;</text>
+<text x="196.0" y="170" font-size="8.5" fill="#1e293b" text-anchor="middle">prednisone if</text>
+<text x="196.0" y="182" font-size="8.5" fill="#1e293b" text-anchor="middle">resistant</text>
+<rect x="262" y="104" width="116" height="112" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="120" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Bacterial</text>
+<text x="320.0" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">Klebsiella,</text>
+<text x="320.0" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">Enterobacter,</text>
+<text x="320.0" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">E. coli: specific</text>
+<text x="320.0" y="170" font-size="8.5" fill="#1e293b" text-anchor="middle">antibiotic with</text>
+<text x="320.0" y="182" font-size="8.5" fill="#1e293b" text-anchor="middle">physician</text>
+<rect x="386" y="104" width="116" height="112" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="444.0" y="120" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Neutropenic</text>
+<text x="444.0" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">HIV or drugs</text>
+<text x="444.0" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">(zidovudine,</text>
+<text x="444.0" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">ganciclovir)</text>
+<text x="444.0" y="170" font-size="8.5" fill="#1e293b" text-anchor="middle">G-CSF</text>
+<text x="444.0" y="182" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<rect x="510" y="104" width="116" height="112" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="568.0" y="120" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Neoplastic</text>
+<text x="568.0" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">lymphoma,</text>
+<text x="568.0" y="146" font-size="8.5" fill="#1e293b" text-anchor="middle">Kaposi's,</text>
+<text x="568.0" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">carcinoma:</text>
+<text x="568.0" y="170" font-size="8.5" fill="#1e293b" text-anchor="middle">biopsy</text>
+<text x="568.0" y="182" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<rect x="80" y="228" width="480" height="36" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="244" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Mucocutaneous herpes for more than 1 month</text>
+<text x="320.0" y="258" font-size="8.5" fill="#1e293b" text-anchor="middle">is diagnostic of AIDS in an HIV-infected person</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Topical steroids predispose to candidiasis: add prophylactic antifungals (CCP p566)</text>
+</svg>""",
+    "perio_ch34_gingival_periodontal_diseases_hiv": """<svg viewBox="0 0 640 312" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="312" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Spectrum of HIV-Associated Gingival and Periodontal Disease (CCP p567-p570; ECP p298)</text>
+<rect x="14" y="36" width="146" height="150" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="6"/>
+<rect x="42" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="42,92 80,92 72,166 50,166" fill="#fde68a" stroke="#b45309"/><rect x="94" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="94,92 132,92 124,166 102,166" fill="#fde68a" stroke="#b45309"/>
+<path d="M18,108 L40,108 Q61,130 78,116 Q87,76 96,116 Q113,130 134,108 L156,108 L156,182 L18,182 Z" fill="#fda4af" stroke="#dc2626" stroke-width="1" fill-opacity="0.85"/><path d="M18,108 L40,108 Q61,130 78,116 Q87,76 96,116 Q113,130 134,108 L156,108" fill="none" stroke="#dc2626" stroke-width="6"/>
+<text x="87" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">LGE</text>
+<rect x="169" y="36" width="146" height="150" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="6"/>
+<rect x="197" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="197,92 235,92 227,166 205,166" fill="#fde68a" stroke="#b45309"/><rect x="249" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="249,92 287,92 279,166 257,166" fill="#fde68a" stroke="#b45309"/>
+<path d="M173,108 L195,108 Q216,130 233,116 Q242,106 251,116 Q268,130 289,108 L311,108 L311,182 L173,182 Z" fill="#fda4af" stroke="#dc2626" stroke-width="1.4" fill-opacity="0.85"/>
+<ellipse cx="242" cy="112" rx="10" ry="6" fill="#d6d3a5" stroke="#78716c"/>
+<text x="242" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">NUG</text>
+<rect x="324" y="36" width="146" height="150" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="6"/>
+<path d="M328,138 L374,138 L397,166 L420,138 L466,138 L466,182 L328,182 Z" fill="#e2e8f0" stroke="#64748b"/>
+<rect x="352" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="352,92 390,92 382,166 360,166" fill="#fde68a" stroke="#b45309"/><rect x="404" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="404,92 442,92 434,166 412,166" fill="#fde68a" stroke="#b45309"/>
+<path d="M328,130 L350,130 Q371,152 388,138 Q397,176 406,138 Q423,152 444,130 L466,130 L466,182 L328,182 Z" fill="#fda4af" stroke="#dc2626" stroke-width="1.4" fill-opacity="0.85"/>
+<ellipse cx="397" cy="158" rx="11" ry="7" fill="#d6d3a5" stroke="#78716c"/>
+<text x="397" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">NUP</text>
+<rect x="480" y="36" width="146" height="150" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="6"/>
+<path d="M484,138 L530,138 L553,166 L576,138 L622,138 L622,182 L484,182 Z" fill="#e2e8f0" stroke="#64748b"/>
+<rect x="508" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="508,92 546,92 538,166 516,166" fill="#fde68a" stroke="#b45309"/><rect x="560" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="560,92 598,92 590,166 568,166" fill="#fde68a" stroke="#b45309"/>
+<path d="M484,130 L506,130 Q527,152 544,138 Q553,176 562,138 Q579,152 600,130 L622,130 L622,182 L484,182 Z" fill="#fda4af" stroke="#dc2626" stroke-width="1.4" fill-opacity="0.85"/>
+<path d="M510,150 q40,-14 84,2 q8,20 -14,26 q-40,6 -66,-4 q-12,-14 -4,-24 Z" fill="#57534e" stroke="#1c1917"/><rect x="538" y="156" width="28" height="12" fill="#f5f5f4" stroke="#44403c" rx="3"/>
+<text x="553" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">NUS</text>
+<rect x="14" y="194" width="146" height="72" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="87.0" y="210" font-size="8.5" fill="#1e293b" text-anchor="middle">red marginal line</text>
+<text x="87.0" y="222" font-size="8.5" fill="#1e293b" text-anchor="middle">no ulcer, no loss</text>
+<text x="87.0" y="234" font-size="8.5" fill="#1e293b" text-anchor="middle">not matched to plaque</text>
+<text x="87.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">Candida possible</text>
+<rect x="169" y="194" width="146" height="72" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="242.0" y="210" font-size="8.5" fill="#1e293b" text-anchor="middle">necrotic papilla tips</text>
+<text x="242.0" y="222" font-size="8.5" fill="#1e293b" text-anchor="middle">sudden, painful</text>
+<text x="242.0" y="234" font-size="8.5" fill="#1e293b" text-anchor="middle">soft tissue only</text>
+<text x="242.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">no peroxide rinses</text>
+<rect x="324" y="194" width="146" height="72" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="397.0" y="210" font-size="8.5" fill="#1e293b" text-anchor="middle">crater, exposed bone</text>
+<text x="397.0" y="222" font-size="8.5" fill="#1e293b" text-anchor="middle">no deep pocket</text>
+<text x="397.0" y="234" font-size="8.5" fill="#1e293b" text-anchor="middle">CD4+ below 200</text>
+<text x="397.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">metronidazole</text>
+<rect x="480" y="194" width="146" height="72" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="553.0" y="210" font-size="8.5" fill="#1e293b" text-anchor="middle">beyond the gingiva</text>
+<text x="553.0" y="222" font-size="8.5" fill="#1e293b" text-anchor="middle">bone sequestrum</text>
+<text x="553.0" y="234" font-size="8.5" fill="#1e293b" text-anchor="middle">like noma</text>
+<text x="553.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">remove dead bone</text>
+<line x1="20" y1="280" x2="620" y2="280" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="620,280 613.7,277.0 613.7,283.0" fill="#b91c1c"/>
+<text x="320" y="293" font-size="8.5" fill="#1e293b" text-anchor="middle">increasing severity (one form need not lead to the next)</text>
+<text x="320" y="304" font-size="9" fill="#64748b" text-anchor="middle">Schematic panels, not to scale</text>
+</svg>""",
+    "perio_ch34_treatment_protocol_hiv": """<svg viewBox="0 0 640 316" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="316" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Treatment Protocol in HIV (CCP p571-p572)</text>
+<rect x="14" y="38" width="300" height="74" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Health status</text>
+<text x="164.0" y="68" font-size="8.5" fill="#1e293b" text-anchor="middle">CD4+ level and viral load, with trends</text>
+<text x="164.0" y="80" font-size="8.5" fill="#1e293b" text-anchor="middle">hepatitis, neutropenia, platelets, drugs</text>
+<text x="164.0" y="92" font-size="8.5" fill="#1e293b" text-anchor="middle">consult the physician</text>
+<rect x="326" y="38" width="300" height="74" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="54" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">2. Infection control</text>
+<text x="476.0" y="68" font-size="8.5" fill="#1e293b" text-anchor="middle">ADA and CDC guidance</text>
+<text x="476.0" y="80" font-size="8.5" fill="#1e293b" text-anchor="middle">universal precautions for every patient</text>
+<line x1="314" y1="74" x2="326" y2="74" stroke="#475569" stroke-width="1.6"/>
+<polygon points="326,74 319.7,71.0 319.7,77.0" fill="#475569"/>
+<line x1="476" y1="112" x2="476" y2="126" stroke="#475569" stroke-width="1.6"/>
+<polygon points="476,126 479.0,119.7 473.0,119.7" fill="#475569"/>
+<rect x="326" y="126" width="300" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="142" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">3. Control acute and mucosal disease</text>
+<text x="476.0" y="156" font-size="8.5" fill="#1e293b" text-anchor="middle">acute infections, candidiasis, ulcers</text>
+<text x="476.0" y="168" font-size="8.5" fill="#1e293b" text-anchor="middle">oral hygiene instruction</text>
+<line x1="326" y1="156" x2="314" y2="156" stroke="#475569" stroke-width="1.6"/>
+<polygon points="314,156 320.3,159.0 320.3,153.0" fill="#475569"/>
+<rect x="14" y="126" width="300" height="60" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="142" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">4. Conservative nonsurgical therapy</text>
+<text x="164.0" y="156" font-size="8.5" fill="#1e293b" text-anchor="middle">suitable for virtually all</text>
+<text x="164.0" y="168" font-size="8.5" fill="#1e293b" text-anchor="middle">HIV-positive patients</text>
+<line x1="164" y1="186" x2="164" y2="200" stroke="#475569" stroke-width="1.6"/>
+<polygon points="164,200 167.0,193.7 161.0,193.7" fill="#475569"/>
+<rect x="14" y="200" width="300" height="60" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="216" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">5. Elective surgery or implants</text>
+<text x="164.0" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">if general health and hygiene allow;</text>
+<text x="164.0" y="242" font-size="8.5" fill="#1e293b" text-anchor="middle">informed consent, medical consultation</text>
+<line x1="314" y1="230" x2="326" y2="230" stroke="#475569" stroke-width="1.6"/>
+<polygon points="326,230 319.7,227.0 319.7,233.0" fill="#475569"/>
+<rect x="326" y="200" width="300" height="60" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="216" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">6. Maintenance</text>
+<text x="476.0" y="230" font-size="8.5" fill="#1e293b" text-anchor="middle">recall every 2 to 3 months</text>
+<text x="476.0" y="242" font-size="8.5" fill="#1e293b" text-anchor="middle">systemic antibiotics with caution</text>
+<rect x="14" y="268" width="612" height="24" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="284" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Throughout: confidentiality, a calm setting, counseling</text>
+<text x="320" y="308" font-size="9" fill="#64748b" text-anchor="middle">HIV status alone does not call for special precautions (CCP p567)</text>
 </svg>"""
 }
 
@@ -4462,6 +4710,242 @@ FLASHCARDS = {
         {
             "q": "Prognosis?",
             "a": "No longer considered poor [ECP p288]."
+        }
+    ],
+    "perio_ch34_hiv_aids_classification": [
+        {
+            "q": "AIDS laboratory definition?",
+            "a": "T4 below 200/mm3 or below 14% [CCP p554; ECP p297]."
+        },
+        {
+            "q": "HIV receptor?",
+            "a": "CD4 [CCP p553]."
+        },
+        {
+            "q": "Category A?",
+            "a": "Acute, asymptomatic, lymphadenopathy [CCP p555]."
+        },
+        {
+            "q": "Category B?",
+            "a": "Symptomatic: candidiasis, zoster, hairy leukoplakia [CCP p555]."
+        },
+        {
+            "q": "Category C?",
+            "a": "Outright AIDS, CD4+ below 200 [CCP p555]."
+        },
+        {
+            "q": "Laboratory categories?",
+            "a": "500 or more; 200 to 499; below 200 [ECP p299]."
+        },
+        {
+            "q": "Screening test?",
+            "a": "ELISA [ECP p300]."
+        },
+        {
+            "q": "Confirmatory tests?",
+            "a": "Western blot, polymerase chain reaction [ECP p300]."
+        },
+        {
+            "q": "Seroconversion?",
+            "a": "3 to 8 weeks after the acute phase [CCP p555]."
+        },
+        {
+            "q": "HAART?",
+            "a": "Three or more drugs with a protease inhibitor or NNRTI [ECP p300]."
+        }
+    ],
+    "perio_ch34_candidiasis_hairy_leukoplakia": [
+        {
+            "q": "Commonest oral lesion in HIV?",
+            "a": "Candidiasis [CCP p556]."
+        },
+        {
+            "q": "Four types?",
+            "a": "Pseudomembranous, erythematous, hyperplastic, angular cheilitis [CCP p556]."
+        },
+        {
+            "q": "Relapse?",
+            "a": "30% in 4 weeks, 60% to 80% in 3 months [CCP p558]."
+        },
+        {
+            "q": "Esophageal candidiasis?",
+            "a": "Systemic therapy is mandatory [CCP p559]."
+        },
+        {
+            "q": "Clotrimazole?",
+            "a": "10 mg, 3 to 5 tablets daily, 7 to 14 days [CCP p558]."
+        },
+        {
+            "q": "Fluconazole tablets?",
+            "a": "200 mg first, then 100 mg daily, 7 to 14 days [CCP p558]."
+        },
+        {
+            "q": "Ketoconazole limit?",
+            "a": "Not if AST exceeds 2.5 times normal [CCP p560]."
+        },
+        {
+            "q": "Hairy leukoplakia virus?",
+            "a": "EBV (CCP p560); ECP prints HPV (p299)."
+        },
+        {
+            "q": "Rubs off?",
+            "a": "Thrush yes; hairy leukoplakia no [CCP p556, p560]."
+        },
+        {
+            "q": "Hairy leukoplakia before HAART?",
+            "a": "83% had AIDS within 31 months [CCP p560]."
+        }
+    ],
+    "perio_ch34_kaposi_bacillary_pigmentation": [
+        {
+            "q": "Commonest oral malignancy in AIDS?",
+            "a": "Kaposi's sarcoma [CCP p561]."
+        },
+        {
+            "q": "Virus?",
+            "a": "HHV-8 [CCP p562]."
+        },
+        {
+            "q": "Oral sites?",
+            "a": "Palate and gingiva [CCP p562]."
+        },
+        {
+            "q": "Histology?",
+            "a": "Endothelial and spindle cells, hemorrhage, plasma cells [CCP p563]."
+        },
+        {
+            "q": "Vinblastine?",
+            "a": "0.1 mg/cm2 at 2-week intervals [CCP p563]."
+        },
+        {
+            "q": "Alternative?",
+            "a": "3% sodium tetradecyl sulfate [CCP p564]."
+        },
+        {
+            "q": "Bacillary angiomatosis cause?",
+            "a": "Rickettsia-like organisms [CCP p564]."
+        },
+        {
+            "q": "Its treatment?",
+            "a": "Erythromycin or doxycycline [CCP p564]."
+        },
+        {
+            "q": "Pigmenting drugs?",
+            "a": "Zidovudine, ketoconazole, clofazimine [CCP p565]."
+        }
+    ],
+    "perio_ch34_ulcers_drug_effects": [
+        {
+            "q": "Herpes and AIDS?",
+            "a": "Longer than 1 month is diagnostic [CCP p565]."
+        },
+        {
+            "q": "Acyclovir?",
+            "a": "200 to 800 mg five times daily, at least 10 days [CCP p566]."
+        },
+        {
+            "q": "Resistant virus?",
+            "a": "Foscarnet, ganciclovir, valacyclovir [CCP p566]."
+        },
+        {
+            "q": "Fluocinonide?",
+            "a": "Three to six times daily with antifungal cover [CCP p566]."
+        },
+        {
+            "q": "Neutropenic ulcers?",
+            "a": "G-CSF [CCP p565]."
+        },
+        {
+            "q": "Resistant aphthae?",
+            "a": "Prednisone 40 to 60 mg daily [CCP p566]."
+        },
+        {
+            "q": "Special precautions for HIV alone?",
+            "a": "Not necessary [CCP p567]."
+        },
+        {
+            "q": "Didanosine?",
+            "a": "Erythema multiforme [CCP p567]."
+        },
+        {
+            "q": "Lipodystrophy?",
+            "a": "Gaunt face, abdominal fat, buffalo hump [CCP p567]."
+        }
+    ],
+    "perio_ch34_gingival_periodontal_diseases_hiv": [
+        {
+            "q": "LGE?",
+            "a": "Persistent linear bleeding erythema, no attachment loss [CCP p567; ECP p298]."
+        },
+        {
+            "q": "Fungus in LGE?",
+            "a": "Candida dubliniensis [CCP p568]."
+        },
+        {
+            "q": "Persistent LGE?",
+            "a": "Systemic fluconazole 7 to 10 days [CCP p568]."
+        },
+        {
+            "q": "Prefix HIV dropped?",
+            "a": "Over-descriptive; confidentiality problems [ECP p298]."
+        },
+        {
+            "q": "Peroxide rinses?",
+            "a": "Especially contraindicated in the immunocompromised [CCP p568]."
+        },
+        {
+            "q": "NUP and CD4+?",
+            "a": "Below 200 cells/mm3 [ECP p298]."
+        },
+        {
+            "q": "Metronidazole in NUP?",
+            "a": "250 mg: two at once, then one four times daily, 5 to 7 days [CCP p569]."
+        },
+        {
+            "q": "NUS resembles?",
+            "a": "Noma, cancrum oris [CCP p569; ECP p299]."
+        },
+        {
+            "q": "Chronic periodontitis in HIV?",
+            "a": "Mostly similar to the general population [CCP p570]."
+        },
+        {
+            "q": "Riley et al.?",
+            "a": "2 of 200 had NUP [CCP p569]."
+        }
+    ],
+    "perio_ch34_treatment_protocol_hiv": [
+        {
+            "q": "First laboratory questions?",
+            "a": "CD4+ level and viral load [CCP p571]."
+        },
+        {
+            "q": "Infection control?",
+            "a": "Universal precautions, ADA and CDC [CCP p572]."
+        },
+        {
+            "q": "Nonsurgical therapy for?",
+            "a": "Virtually all HIV-positive patients [CCP p572]."
+        },
+        {
+            "q": "Recall?",
+            "a": "2 to 3 months (CCP p572); 3 to 6 months once stable (ECP p300)."
+        },
+        {
+            "q": "Extraction after NUP?",
+            "a": "Not automatic [CCP p572]."
+        },
+        {
+            "q": "HIV testing needs?",
+            "a": "Counseling and usually written consent [CCP p572]."
+        },
+        {
+            "q": "Goals of dental therapy?",
+            "a": "Oral health, comfort and function [CCP p572]."
+        },
+        {
+            "q": "Psychologic issues?",
+            "a": "Dementia, depression, anxiety, anger [CCP p572]."
         }
     ]
 }

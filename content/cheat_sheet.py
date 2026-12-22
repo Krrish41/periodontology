@@ -487,6 +487,33 @@ CHAPTERS = [
 | Tetracycline length | -- | At least a week `[p288]`; 14 days in MCQ 8 `[p291]` | Conflict inside ECP |
 | HLA A9, B15 | Associated `[p550]` | Not given | CCP only |
 | Treatment | Chapter 46, later batch | Full section `[p288]` | ECP only here |"""
+            },
+            {
+                "title": "18. Periodontal Disease, Ch 34 HIV Infection and the Periodontium: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| AIDS definition | T4 **below 200/mm3** or **below 14%**; **25** clinical conditions | `[CCP p554; ECP p297]` |
+| Laboratory categories | **500 or more**; **200 to 499**; **below 200** | `[ECP p299]` |
+| Seroconversion | **3 to 8 weeks** after an acute phase of up to 2 weeks | `[CCP p555]` |
+| Candidiasis | About **90%** of AIDS patients; **85% to 95%** C. albicans | `[CCP p556]` |
+| Candidiasis relapse | **30%** in 4 weeks; **60% to 80%** in 3 months | `[CCP p558]` |
+| Hairy leukoplakia | **83%** had AIDS within **31 months** (before effective therapy) | `[CCP p560]` |
+| Kaposi's sarcoma | **7000-fold** risk; **71%** oral; male to female **20:1** | `[CCP p562-p563]` |
+| Vinblastine | **0.1 mg/cm2** of 0.2 mg/ml, every 2 weeks; **70% of 82** lesions | `[CCP p563]` |
+| Acyclovir | **200 to 800 mg** five times daily, at least **10 days** | `[CCP p566]` |
+| Persistent LGE | Fluconazole **7 to 10 days** | `[CCP p568]` |
+| Metronidazole in NUP | **250 mg**: two at once, then one qid, **5 to 7 days** | `[CCP p569]` |
+| Riley et al. | 200 patients: 85 healthy, 59 gingivitis, 54 periodontitis, 2 NUP | `[CCP p569]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Virus of hairy leukoplakia | Epstein-Barr virus; HPV was the original belief `[p560]` | Human papillomavirus `[p299]` | Conflict kept |
+| Systemic antifungal of choice | Ketoconazole may be `[p560]` | Fluconazole 200 mg most preferred `[p300]` | Conflict kept |
+| Fluconazole dose | 200 mg, then 100 mg daily `[p558]` | 200 mg once and twice daily `[p300]` | Conflict kept |
+| Recall | 2 to 3 months `[p568, p572]` | 4 weeks until stable, then 3 to 6 months `[p300]` | Conflict kept |
+| LGE extent | Localized or generalized `[p568]` | Generally all teeth `[p298]` | Differs |
+| Name | Linear gingival erythema `[p567]` | Linear gingivitis, also LGE `[p298-p299]` | Same lesion |
+| Klein et al. | Gingivitis 70%, moderate 27%, severe 27% as printed `[p570]` | -- | Adds to more than 100% |"""
             }
         ],
         "comparisons": [],

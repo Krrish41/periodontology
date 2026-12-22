@@ -386,6 +386,87 @@ CLASSIFICATION_PRESETS = {
                 "summary": "May inhibit neutrophil chemotaxis (ECP p288)."
             }
         ]
+    },
+    "perio_ch34_hiv_aids_classification": {
+        "title": "CDC Classification of HIV Infection (1993)",
+        "types": [
+            {
+                "name": "Category A",
+                "badge": "Acute or asymptomatic",
+                "hemodynamics": "Laboratory 1: 500 or more CD4/mm3",
+                "summary": "Persistent generalized lymphadenopathy, malaise, fatigue, low-grade fever (CCP p555; ECP p299)."
+            },
+            {
+                "name": "Category B",
+                "badge": "Symptomatic",
+                "hemodynamics": "Laboratory 2: 200 to 499 CD4/mm3",
+                "summary": "Candidiasis, herpes zoster, hairy leukoplakia, thrombocytopenia (CCP p555; ECP p299)."
+            },
+            {
+                "name": "Category C",
+                "badge": "Outright AIDS",
+                "hemodynamics": "Laboratory 3: below 200 CD4/mm3",
+                "summary": "Life-threatening conditions; clinical letters and laboratory numbers are separate scales (CCP p555; ECP p299)."
+            }
+        ]
+    },
+    "perio_ch34_candidiasis_hairy_leukoplakia": {
+        "title": "Clinical Types of Oral Candidiasis",
+        "types": [
+            {
+                "name": "Pseudomembranous",
+                "badge": "Thrush",
+                "hemodynamics": "Scrapes off",
+                "summary": "Yellow-white curdlike lesions (CCP p556)."
+            },
+            {
+                "name": "Erythematous",
+                "badge": "Red patches",
+                "hemodynamics": "May mimic desquamative gingivitis",
+                "summary": "Buccal or palatal mucosa, depapillated tongue (CCP p556-p557)."
+            },
+            {
+                "name": "Hyperplastic",
+                "badge": "Least common",
+                "hemodynamics": "Resists removal",
+                "summary": "Buccal mucosa and tongue (CCP p557)."
+            },
+            {
+                "name": "Angular cheilitis",
+                "badge": "Commissures",
+                "hemodynamics": "Crusting, fissuring",
+                "summary": "Erythematous lip corners (CCP p557)."
+            }
+        ]
+    },
+    "perio_ch34_gingival_periodontal_diseases_hiv": {
+        "title": "Periodontal Diseases Associated with HIV",
+        "types": [
+            {
+                "name": "Linear gingival erythema",
+                "badge": "Formerly HIV-G",
+                "hemodynamics": "No attachment loss",
+                "summary": "Red marginal line not proportional to plaque (ECP p298)."
+            },
+            {
+                "name": "Necrotizing ulcerative gingivitis",
+                "badge": "Formerly HIV-NG",
+                "hemodynamics": "Soft tissue only",
+                "summary": "Necrosis of papilla tips and margins (ECP p298)."
+            },
+            {
+                "name": "Necrotizing ulcerative periodontitis",
+                "badge": "Formerly HIV-P",
+                "hemodynamics": "CD4+ below 200",
+                "summary": "Craters, exposed bone, no deep pockets (CCP p569; ECP p298)."
+            },
+            {
+                "name": "Necrotizing stomatitis",
+                "badge": "Like noma",
+                "hemodynamics": "Severe CD4 suppression",
+                "summary": "Soft tissue and bone necrosis with sequestration (CCP p569; ECP p299)."
+            }
+        ]
     }
 }
 
@@ -1340,6 +1421,80 @@ COMPARISON_PAIRS = [
                 "Stationary"
             ]
         ]
+    },
+    {
+        "id": "comp_candidiasis_ohl",
+        "title": "Pseudomembranous Candidiasis vs Oral Hairy Leukoplakia",
+        "table": [
+            [
+                "**Site**",
+                "Palate, buccal and labial mucosa",
+                "Lateral tongue borders"
+            ],
+            [
+                "**Rubs off**",
+                "Yes",
+                "No"
+            ],
+            [
+                "**Agent**",
+                "Candida albicans mostly",
+                "EBV (CCP); HPV (ECP)"
+            ],
+            [
+                "**Treatment**",
+                "Antifungals",
+                "Usually none; HIV drugs, acyclovir"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ks_ba",
+        "title": "Kaposi's Sarcoma vs Bacillary Angiomatosis",
+        "table": [
+            [
+                "**Nature**",
+                "Vascular neoplasm",
+                "Infectious vascular proliferation"
+            ],
+            [
+                "**Agent**",
+                "HHV-8 associated",
+                "Rickettsia-like organisms"
+            ],
+            [
+                "**Treatment**",
+                "Vinblastine, laser, radiation",
+                "Erythromycin or doxycycline"
+            ]
+        ]
+    },
+    {
+        "id": "comp_lge_nug_nup_nus",
+        "title": "LGE vs NUG vs NUP vs NUS",
+        "table": [
+            [
+                "**Necrosis**",
+                "None",
+                "Papilla and margin",
+                "Papilla, margin, bone",
+                "Beyond the gingiva"
+            ],
+            [
+                "**Attachment loss**",
+                "None",
+                "Soft tissue only",
+                "Rapid",
+                "Extensive"
+            ],
+            [
+                "**Key treatment**",
+                "Scaling, irrigation, fluconazole if persistent",
+                "Gentle debridement, chlorhexidine",
+                "Debridement, irrigation, metronidazole",
+                "Metronidazole, bone removal"
+            ]
+        ]
     }
 ]
 
@@ -1630,6 +1785,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Ulcerated, spontaneously bleeding tissue with suppuration and generalized bone loss under age 30.",
         "diagnosis": "Generalized aggressive periodontitis in the destructive stage.",
         "viva_pearl": "In quiescence the tissue is pink although deep pockets remain (CCP p549)."
+    },
+    {
+        "id": "spot_lge",
+        "title": "Red Marginal Line in a Clean Mouth",
+        "clue": "Linear erythema with punctate spread and easy bleeding, little plaque, no ulceration or attachment loss.",
+        "diagnosis": "Linear gingival erythema.",
+        "viva_pearl": "If it persists after therapy, suspect Candida (CCP p568)."
+    },
+    {
+        "id": "spot_ohl",
+        "title": "Corrugated White Tongue Borders",
+        "clue": "Bilateral vertical white striations on the lateral tongue that do not rub off.",
+        "diagnosis": "Oral hairy leukoplakia.",
+        "viva_pearl": "Biopsy suggestive of it should dictate HIV testing (CCP p560)."
+    },
+    {
+        "id": "spot_ks_palate",
+        "title": "Purple Macules on the Palate",
+        "clue": "Painless brown, blue or purple macules or nodules on palate and gingiva.",
+        "diagnosis": "Kaposi's sarcoma.",
+        "viva_pearl": "Exclude bacillary angiomatosis by biopsy (CCP p563-p564)."
     }
 ]
 
