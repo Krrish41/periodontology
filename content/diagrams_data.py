@@ -1422,6 +1422,215 @@ _SCHEMATICS = {
 <text x="414" y="230" font-size="8.5" fill="#64748b">Drifting is not pathologic migration:</text>
 <text x="414" y="243" font-size="8" fill="#64748b">no periodontal destruction (CCP p516)</text>
 <text x="320" y="272" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale: the weakened periodontium is the abnormality, not necessarily the force (CCP p516)</text>
+</svg>""",
+    "perio_ch30_masticatory_system_tmj_centric_relation": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Sagittal Section of the TMJ and Muscles (CCP p520-p521 Figures 30-1, 30-2)</text>
+<rect x="14" y="36" width="400" height="248" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<path d="M60,60 L150,60 Q190,60 215,84 Q240,106 300,106 L380,106 L380,72 L300,72 L300,60 L400,60 L400,50 L60,50 Z" fill="#e2e8f0" stroke="#64748b"/>
+<path d="M150,60 Q190,60 215,84 Q240,106 300,106" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="110" y="76" font-size="8.5" fill="#334155" text-anchor="middle">articular fossa</text>
+<text x="330" y="94" font-size="8.5" fill="#334155" text-anchor="middle">articular eminence (posterior slope)</text>
+<path d="M170,128 Q200,112 232,128 Q252,142 266,170 Q232,152 200,154 Q176,152 170,128 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="218" y="143" font-size="8" fill="#92400e" text-anchor="middle">biconcave disc</text>
+<line x1="150" y1="116" x2="290" y2="116" stroke="#0369a1" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="140" y="112" font-size="7.5" fill="#0369a1" text-anchor="end">superior cavity</text>
+<text x="140" y="164" font-size="7.5" fill="#0369a1" text-anchor="end">inferior cavity</text>
+<ellipse cx="226" cy="190" rx="38" ry="30" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="226" y="194" font-size="9" fill="#92400e" text-anchor="middle" font-weight="bold">condyle head</text>
+<path d="M170,128 L150,172 L180,200 L188,190" fill="#fecaca" stroke="#b91c1c"/>
+<text x="130" y="180" font-size="8" fill="#b91c1c" text-anchor="end">retrodiscal tissue</text>
+<text x="130" y="192" font-size="7.5" fill="#b91c1c" text-anchor="end">(vascular, elastic)</text>
+<path d="M188,200 L176,236 L196,236 L206,218" fill="#cbd5e1" stroke="#64748b"/>
+<text x="168" y="250" font-size="7.5" fill="#334155" text-anchor="end">discal ligament to posterior condyle</text>
+<line x1="330" y1="150" x2="262" y2="148" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="266,143 256,148 266,154" fill="#15803d"/>
+<text x="334" y="147" font-size="8.5" fill="#15803d" font-weight="bold">superior lateral pterygoid</text>
+<text x="334" y="159" font-size="7.5" fill="#15803d">(disc and condyle; with elevators)</text>
+<line x1="330" y1="198" x2="262" y2="196" stroke="#7c3aed" stroke-width="2.4"/>
+<polygon points="266,191 256,196 266,202" fill="#7c3aed"/>
+<text x="334" y="196" font-size="8.5" fill="#7c3aed" font-weight="bold">inferior lateral pterygoid</text>
+<text x="334" y="208" font-size="7.5" fill="#7c3aed">(depresses, protrudes)</text>
+<line x1="226" y1="220" x2="226" y2="270" stroke="#334155" stroke-width="5"/>
+<text x="238" y="268" font-size="8" fill="#334155">ramus</text>
+<circle cx="214" cy="190" r="3" fill="#b91c1c"/>
+<text x="360" y="250" font-size="7.5" fill="#b91c1c">red dot: medial pole, hinge axis</text>
+<rect x="426" y="36" width="200" height="248" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="526" y="54" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Muscles of mastication</text>
+<text x="436" y="76" font-size="8.5" fill="#1e293b" font-weight="bold">Elevators</text>
+<text x="436" y="90" font-size="8" fill="#1e293b">Masseter (deep: stabilizes condyle)</text>
+<text x="436" y="103" font-size="8" fill="#1e293b">Medial pterygoid (support at angle)</text>
+<text x="436" y="116" font-size="8" fill="#1e293b">Temporalis (posterior: retrudes)</text>
+<text x="436" y="140" font-size="8.5" fill="#1e293b" font-weight="bold">Depressor and protruder</text>
+<text x="436" y="154" font-size="8" fill="#1e293b">Inferior lateral pterygoid</text>
+<text x="436" y="178" font-size="8.5" fill="#1e293b" font-weight="bold">Brace</text>
+<text x="436" y="192" font-size="8" fill="#1e293b">Superior lateral pterygoid</text>
+<text x="436" y="216" font-size="8.5" fill="#1e293b" font-weight="bold">Nerve supply</text>
+<text x="436" y="230" font-size="8" fill="#1e293b">Trigeminal (motor, sensory)</text>
+<text x="436" y="256" font-size="8" fill="#64748b">Centric relation: condyles most</text>
+<text x="436" y="268" font-size="8" fill="#64748b">superior against the eminence</text>
+<text x="320" y="296" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale (CCP p520-p522)</text>
+</svg>""",
+    "perio_ch30_biomechanics_dysfunction_deterioration": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Rotation, Translation and Disc Displacement (CCP p523-p525 Figures 30-5 to 30-7)</text>
+<rect x="14" y="36" width="200" height="124" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="114" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">A  Rotation (inferior space)</text>
+<path d="M30,70 Q80,70 110,86 L190,86" fill="none" stroke="#64748b" stroke-width="2"/>
+<ellipse cx="96" cy="108" rx="22" ry="16" fill="#fef3c7" stroke="#b45309"/>
+<path d="M76,92 Q96,84 118,92" fill="#fde68a" stroke="#b45309"/>
+<path d="M82,114 A14,14 0 1 0 110,114" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="110,110 114,118 106,118" fill="#b91c1c"/>
+<text x="114" y="148" font-size="8" fill="#334155" text-anchor="middle">to about 25 mm opening (20 to 25 mm)</text>
+<rect x="224" y="36" width="200" height="124" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="324" y="52" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">B  Translation (superior space)</text>
+<path d="M240,70 Q290,70 320,86 L400,100" fill="none" stroke="#64748b" stroke-width="2"/>
+<ellipse cx="360" cy="116" rx="22" ry="16" fill="#fef3c7" stroke="#b45309"/>
+<path d="M340,102 Q360,94 382,104" fill="#fde68a" stroke="#b45309"/>
+<line x1="300" y1="112" x2="338" y2="116" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="334,111 344,116 334,121" fill="#15803d"/>
+<text x="324" y="148" font-size="8" fill="#334155" text-anchor="middle">disc and condyle move forward, down</text>
+<rect x="434" y="36" width="192" height="124" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="530" y="52" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">C  Combined</text>
+<path d="M448,70 Q496,70 526,86 L612,106" fill="none" stroke="#64748b" stroke-width="2"/>
+<ellipse cx="566" cy="122" rx="22" ry="16" fill="#fef3c7" stroke="#b45309"/>
+<path d="M546,106 Q566,98 590,110" fill="#fde68a" stroke="#b45309"/>
+<path d="M552,130 A14,14 0 1 0 580,130" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<text x="530" y="152" font-size="8" fill="#334155" text-anchor="middle">rotation axis moves down the eminence</text>
+<rect x="14" y="170" width="200" height="106" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="114" y="186" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Normal: disc over condyle</text>
+<ellipse cx="114" cy="226" rx="26" ry="18" fill="#fef3c7" stroke="#b45309"/>
+<path d="M88,208 Q114,194 142,208" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="114" y="262" font-size="8" fill="#334155" text-anchor="middle">loaded on the avascular central disc</text>
+<rect x="224" y="170" width="200" height="106" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="324" y="186" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Reciprocal click</text>
+<ellipse cx="330" cy="228" rx="26" ry="18" fill="#fef3c7" stroke="#b45309"/>
+<path d="M356,206 Q372,214 366,232" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+<text x="324" y="254" font-size="8" fill="#334155" text-anchor="middle">disc anterior at closure; condyle moves</text>
+<text x="324" y="266" font-size="8" fill="#334155" text-anchor="middle">onto it on opening (click), off on closing</text>
+<rect x="434" y="170" width="192" height="106" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="530" y="186" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Closed lock</text>
+<ellipse cx="530" cy="226" rx="26" ry="18" fill="#fef3c7" stroke="#b45309"/>
+<path d="M556,198 Q584,210 570,238" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="530" y="256" font-size="8" fill="#334155" text-anchor="middle">disc stays anterior, no reduction;</text>
+<text x="530" y="268" font-size="8" fill="#334155" text-anchor="middle">opening limited, disc misshapen</text>
+<text x="320" y="291" font-size="9" fill="#64748b" text-anchor="middle">Displacement is most often anterior and medial (CCP p524); schematic, not to scale</text>
+</svg>""",
+    "perio_ch30_orofacial_pain_differential_diagnosis": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Differential Diagnosis of Orofacial Pain (CCP p526 Box 30-1)</text>
+<rect x="250" y="36" width="140" height="26" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320" y="53" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Orofacial pain</text>
+<line x1="320" y1="62" x2="320" y2="76" stroke="#334155"/>
+<line x1="68" y1="76" x2="572" y2="76" stroke="#334155"/>
+<line x1="68" y1="76" x2="68" y2="90" stroke="#334155"/>
+<line x1="164" y1="76" x2="164" y2="90" stroke="#334155"/>
+<line x1="260" y1="76" x2="260" y2="90" stroke="#334155"/>
+<line x1="356" y1="76" x2="356" y2="90" stroke="#334155"/>
+<line x1="452" y1="76" x2="452" y2="90" stroke="#334155"/>
+<line x1="548" y1="76" x2="548" y2="90" stroke="#334155"/>
+<rect x="14" y="90" width="108" height="78" fill="#ffffff" stroke="#64748b" stroke-width="1.6" rx="6"/>
+<text x="68" y="105" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="bold">Intracranial</text>
+<text x="68" y="119" font-size="7.5" fill="#1e293b" text-anchor="middle">neoplasm, aneurysm,</text>
+<text x="68" y="130" font-size="7.5" fill="#1e293b" text-anchor="middle">abscess, hemorrhage,</text>
+<text x="68" y="141" font-size="7.5" fill="#1e293b" text-anchor="middle">hematoma, edema</text>
+<rect x="122" y="90" width="84" height="78" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="164" y="105" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Primary headache</text>
+<text x="164" y="119" font-size="7.5" fill="#1e293b" text-anchor="middle">migraine, cluster,</text>
+<text x="164" y="130" font-size="7.5" fill="#1e293b" text-anchor="middle">hemicrania, arteritis,</text>
+<text x="164" y="141" font-size="7.5" fill="#1e293b" text-anchor="middle">tension-type</text>
+<rect x="214" y="90" width="92" height="78" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="260" y="105" font-size="9.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">Neurogenic</text>
+<text x="260" y="119" font-size="7.5" fill="#1e293b" text-anchor="middle">paroxysmal neuralgias;</text>
+<text x="260" y="130" font-size="7.5" fill="#1e293b" text-anchor="middle">deafferentation pain;</text>
+<text x="260" y="141" font-size="7.5" fill="#1e293b" text-anchor="middle">sympathetic pain</text>
+<rect x="314" y="90" width="84" height="78" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="356" y="105" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Intraoral</text>
+<text x="356" y="119" font-size="7.5" fill="#1e293b" text-anchor="middle">pulp, periodontium,</text>
+<text x="356" y="130" font-size="7.5" fill="#1e293b" text-anchor="middle">mucogingival tissues,</text>
+<text x="356" y="141" font-size="7.5" fill="#1e293b" text-anchor="middle">tongue</text>
+<rect x="406" y="90" width="92" height="78" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="452" y="105" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">TMD</text>
+<text x="452" y="119" font-size="7.5" fill="#1e293b" text-anchor="middle">masticatory muscle,</text>
+<text x="452" y="130" font-size="7.5" fill="#1e293b" text-anchor="middle">TMJ, associated</text>
+<text x="452" y="141" font-size="7.5" fill="#1e293b" text-anchor="middle">structures</text>
+<rect x="506" y="90" width="120" height="78" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="566" y="105" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Associated, Axis II</text>
+<text x="566" y="119" font-size="7.5" fill="#1e293b" text-anchor="middle">ears, eyes, nose, sinuses,</text>
+<text x="566" y="130" font-size="7.5" fill="#1e293b" text-anchor="middle">throat, nodes, glands, neck;</text>
+<text x="566" y="141" font-size="7.5" fill="#1e293b" text-anchor="middle">somatoform, psychogenic</text>
+
+<line x1="452" y1="168" x2="452" y2="184" stroke="#334155"/>
+<rect x="236" y="184" width="388" height="86" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="430" y="200" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Muscle disorders (American Academy of Orofacial Pain)</text>
+<text x="430" y="216" font-size="8" fill="#1e293b" text-anchor="middle">Myofascial pain: taut band, pain often referred</text>
+<text x="430" y="228" font-size="8" fill="#1e293b" text-anchor="middle">Myositis: trauma or infection, pain with movement</text>
+<text x="430" y="240" font-size="8" fill="#1e293b" text-anchor="middle">Myospasm: sustained contraction, sudden occlusal change</text>
+<text x="430" y="252" font-size="8" fill="#1e293b" text-anchor="middle">Local myalgia: ischemia or fatigue; myofibrotic contracture: painless</text>
+<rect x="14" y="184" width="210" height="86" fill="#ffffff" stroke="#64748b" stroke-width="1.6" rx="6"/>
+<text x="119" y="200" font-size="9.5" fill="#334155" text-anchor="middle" font-weight="bold">Referral and modulation</text>
+<text x="119" y="216" font-size="8" fill="#1e293b" text-anchor="middle">Cranial nerves: same side</text>
+<text x="119" y="228" font-size="8" fill="#1e293b" text-anchor="middle">Skeletal nerves: can cross sides</text>
+<text x="119" y="240" font-size="8" fill="#1e293b" text-anchor="middle">Both refer centrally or superiorly</text>
+<text x="119" y="252" font-size="8" fill="#1e293b" text-anchor="middle">Muscle pain can refer to teeth</text>
+<text x="320" y="291" font-size="9" fill="#64748b" text-anchor="middle">22% of 45,700 US households had orofacial pain in 6 months (CCP p525)</text>
+</svg>""",
+    "perio_ch30_comprehensive_evaluation_diagnosis": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Evaluation of the Masticatory System (CCP p526-p529)</text>
+<rect x="14" y="40" width="140" height="96" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="84" y="55" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1  History (Box 30-2)</text>
+<text x="84" y="69" font-size="7.5" fill="#1e293b" text-anchor="middle">open-ended interview</text>
+<text x="84" y="80" font-size="7.5" fill="#1e293b" text-anchor="middle">jaw pain, locking, noise,</text>
+<text x="84" y="91" font-size="7.5" fill="#1e293b" text-anchor="middle">earache, headache, trauma,</text>
+<text x="84" y="102" font-size="7.5" fill="#1e293b" text-anchor="middle">habits, posture, sleep</text>
+<rect x="170" y="40" width="160" height="96" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="250" y="55" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">2  Seven-part examination</text>
+<text x="250" y="69" font-size="7.5" fill="#1e293b" text-anchor="middle">range of motion</text>
+<text x="250" y="80" font-size="7.5" fill="#1e293b" text-anchor="middle">auscultation, palpation</text>
+<text x="250" y="91" font-size="7.5" fill="#1e293b" text-anchor="middle">load testing, muscles</text>
+<text x="250" y="102" font-size="7.5" fill="#1e293b" text-anchor="middle">soft tissue, teeth, occlusion</text>
+<rect x="346" y="40" width="140" height="96" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="416" y="55" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">3  Range of motion</text>
+<text x="416" y="69" font-size="7.5" fill="#1e293b" text-anchor="middle">opening about 50 mm</text>
+<text x="416" y="80" font-size="7.5" fill="#1e293b" text-anchor="middle">under 40 mm limited</text>
+<text x="416" y="91" font-size="7.5" fill="#1e293b" text-anchor="middle">lateral about 9 mm</text>
+<text x="416" y="102" font-size="7.5" fill="#1e293b" text-anchor="middle">protrusion 7 mm</text>
+<rect x="502" y="40" width="124" height="96" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+<text x="564" y="55" font-size="9.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">4  Load testing</text>
+<text x="564" y="69" font-size="7.5" fill="#1e293b" text-anchor="middle">supine, bimanual</text>
+<text x="564" y="80" font-size="7.5" fill="#1e293b" text-anchor="middle">fingers at notch</text>
+<text x="564" y="91" font-size="7.5" fill="#1e293b" text-anchor="middle">thumbs at mentum</text>
+<text x="564" y="102" font-size="7.5" fill="#1e293b" text-anchor="middle">comfortable if healthy</text>
+
+<line x1="154" y1="88" x2="168" y2="88" stroke="#334155" stroke-width="1.6"/>
+<line x1="330" y1="88" x2="344" y2="88" stroke="#334155" stroke-width="1.6"/>
+<line x1="486" y1="88" x2="500" y2="88" stroke="#334155" stroke-width="1.6"/>
+<line x1="564" y1="136" x2="564" y2="154" stroke="#334155" stroke-width="1.6"/>
+<line x1="564" y1="154" x2="76" y2="154" stroke="#334155" stroke-width="1.6"/>
+<line x1="76" y1="154" x2="76" y2="164" stroke="#334155" stroke-width="1.6"/>
+<rect x="14" y="164" width="190" height="92" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="109" y="179" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">5  Occlusal analysis</text>
+<text x="109" y="193" font-size="7.5" fill="#1e293b" text-anchor="middle">tooth mobility, marking paper,</text>
+<text x="109" y="204" font-size="7.5" fill="#1e293b" text-anchor="middle">mounted models (facebow, wafer)</text>
+<text x="109" y="215" font-size="7.5" fill="#1e293b" text-anchor="middle">first contact in centric relation</text>
+<text x="109" y="226" font-size="7.5" fill="#1e293b" text-anchor="middle">record accommodation</text>
+<rect x="214" y="164" width="190" height="92" fill="#ffffff" stroke="#64748b" stroke-width="1.6" rx="6"/>
+<text x="309" y="179" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="bold">6  Deprogramming</text>
+<text x="309" y="193" font-size="7.5" fill="#1e293b" text-anchor="middle">cotton rolls 5 to 15 minutes</text>
+<text x="309" y="204" font-size="7.5" fill="#1e293b" text-anchor="middle">anterior bite stop</text>
+<text x="309" y="215" font-size="7.5" fill="#1e293b" text-anchor="middle">muscle relaxation appliance</text>
+<text x="309" y="226" font-size="7.5" fill="#1e293b" text-anchor="middle">(posterior disclusion)</text>
+<rect x="414" y="164" width="212" height="92" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
+<text x="520" y="179" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">7  Imaging and decision</text>
+<text x="520" y="193" font-size="7.5" fill="#1e293b" text-anchor="middle">MRI: disc; CT: bone</text>
+<text x="520" y="204" font-size="7.5" fill="#1e293b" text-anchor="middle">panoramic: screening only</text>
+<text x="520" y="215" font-size="7.5" fill="#1e293b" text-anchor="middle">include all sources, exclude</text>
+<text x="520" y="226" font-size="7.5" fill="#1e293b" text-anchor="middle">least likely first</text>
+
+<line x1="204" y1="210" x2="212" y2="210" stroke="#334155" stroke-width="1.6"/>
+<line x1="404" y1="210" x2="412" y2="210" stroke="#334155" stroke-width="1.6"/>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Document trauma and disharmony for trend analysis at every maintenance visit (CCP p529)</text>
 </svg>"""
 }
 
@@ -3122,6 +3331,190 @@ FLASHCARDS = {
         {
             "q": "After pocket elimination?",
             "a": "Teeth may return, or be pulled toward the lesser destruction [CCP p517]."
+        }
+    ],
+    "perio_ch30_masticatory_system_tmj_centric_relation": [
+        {
+            "q": "What is the masticatory system?",
+            "a": "TMJs, muscles, teeth in occlusion, and their nerve and blood supply [CCP p520]."
+        },
+        {
+            "q": "Why is the TMJ a compound joint?",
+            "a": "The articular disc gives two joint cavities [CCP p520]."
+        },
+        {
+            "q": "Which movements does the TMJ allow?",
+            "a": "Hinging (rotation) and gliding (translation) [CCP p520]."
+        },
+        {
+            "q": "Which muscles elevate the mandible?",
+            "a": "Masseter, internal pterygoid, much of temporalis [CCP p521]."
+        },
+        {
+            "q": "Two lateral pterygoid heads?",
+            "a": "Inferior depresses and protrudes; superior braces the condyle anteromedially with the elevators [CCP p521]."
+        },
+        {
+            "q": "Nerve supply?",
+            "a": "Trigeminal, motor and sensory [CCP p521]."
+        },
+        {
+            "q": "PDL and proprioception?",
+            "a": "Little evidence of proprioceptive organs; mechanoreceptors give pressure perception [CCP p521]."
+        },
+        {
+            "q": "Define centric relation.",
+            "a": "Both condyle-disc assemblies most superior in the glenoid fossa against the eminence slope [CCP p522]."
+        },
+        {
+            "q": "Hinge axis?",
+            "a": "Through the medial poles of the condyles [CCP p522]."
+        },
+        {
+            "q": "Verification of centric relation?",
+            "a": "Bimanual manipulation loading both TMJs with teeth apart [CCP p522]."
+        },
+        {
+            "q": "Orthopedic instability?",
+            "a": "Elevator contraction needed to reach maximal intercuspation, unseating a condyle [CCP p522]."
+        }
+    ],
+    "perio_ch30_biomechanics_dysfunction_deterioration": [
+        {
+            "q": "Pure rotation limit?",
+            "a": "About 25 mm of opening (20 to 25 mm between anterior teeth) [CCP p523]."
+        },
+        {
+            "q": "Where do rotation and translation occur?",
+            "a": "Rotation in the inferior space; translation in the superior space [CCP p523]."
+        },
+        {
+            "q": "Acute trauma example?",
+            "a": "Accident, blow to the face, long dental appointment [CCP p523]."
+        },
+        {
+            "q": "Chronic trauma?",
+            "a": "Repeatedly exceeds the tolerance of the structure [CCP p523]."
+        },
+        {
+            "q": "Bruxism versus clenching?",
+            "a": "Grinding versus firm holding together; clenching is more often associated with disorders [CCP p524]."
+        },
+        {
+            "q": "Internal derangement?",
+            "a": "Disruption of condyle, disc and articular surface relationship [CCP p524]."
+        },
+        {
+            "q": "Usual direction of disc displacement?",
+            "a": "Anterior and medial [CCP p524]."
+        },
+        {
+            "q": "Reciprocal click?",
+            "a": "Disc reduces on opening and clicks again on closing [CCP p524]."
+        },
+        {
+            "q": "Closed lock?",
+            "a": "Disc displacement without reduction [CCP p524]."
+        },
+        {
+            "q": "Source of TMJ pain?",
+            "a": "Loaded vascular retrodiscal tissues [CCP p524]."
+        },
+        {
+            "q": "Agents in degeneration?",
+            "a": "Free radicals, catabolic enzymes, neuropeptides, estrogen, cytokines, prostaglandins [CCP p525]."
+        },
+        {
+            "q": "Open lock?",
+            "a": "Condyles beyond the eminentia with discs trapped posteriorly [CCP p525]."
+        }
+    ],
+    "perio_ch30_orofacial_pain_differential_diagnosis": [
+        {
+            "q": "Most frequent origin of TMJ-area pain?",
+            "a": "Muscular [CCP p525]."
+        },
+        {
+            "q": "Prevalence of orofacial pain?",
+            "a": "22% of 45,700 households in 6 months [CCP p525]."
+        },
+        {
+            "q": "Dental pain must be separated from?",
+            "a": "Heart attack, sinus pain, myofascial pain [CCP p525]."
+        },
+        {
+            "q": "Who compiled Box 30-1?",
+            "a": "American Academy of Orofacial Pain [CCP p526]."
+        },
+        {
+            "q": "Five muscle disorders?",
+            "a": "Myofascial pain, myositis, myospasm, local myalgia, myofibrotic contracture [CCP p526]."
+        },
+        {
+            "q": "Virtually diagnostic of myofascial pain?",
+            "a": "Taut band of muscle or fascia with referred pain [CCP p526]."
+        },
+        {
+            "q": "Painless muscle disorder?",
+            "a": "Myofibrotic contracture [CCP p526]."
+        },
+        {
+            "q": "Referral by cranial nerves?",
+            "a": "Same side; skeletal nerve referral can cross [CCP p526]."
+        },
+        {
+            "q": "Otolaryngologic symptoms?",
+            "a": "Deafness, tinnitus, vertigo [CCP p526]."
+        },
+        {
+            "q": "Systemic predisposers?",
+            "a": "Sleep disorders, fibromyalgia, depression, hypothyroidism, PTSD and others [CCP p526]."
+        }
+    ],
+    "perio_ch30_comprehensive_evaluation_diagnosis": [
+        {
+            "q": "Normal maximal opening?",
+            "a": "About 50 mm; under 40 mm suggests limitation [CCP p527]."
+        },
+        {
+            "q": "Lateral excursion and protrusion?",
+            "a": "About 9 mm and 7 mm [CCP p527]."
+        },
+        {
+            "q": "Deviation on opening suggests?",
+            "a": "Intracapsular disorder or muscle incoordination [CCP p527]."
+        },
+        {
+            "q": "Auscultation tools?",
+            "a": "Stethoscope or Doppler [CCP p527]."
+        },
+        {
+            "q": "Load testing hand position?",
+            "a": "Middle fingers at the notch anterior to the angle, thumbs at the mental region; patient supine [CCP p528]."
+        },
+        {
+            "q": "Why is healthy loading comfortable?",
+            "a": "Avascular fibrous discs are interposed [CCP p528]."
+        },
+        {
+            "q": "Trigger point identification?",
+            "a": "Taut band; diagnostic local anesthetic injection [CCP p528]."
+        },
+        {
+            "q": "Cotton roll deprogramming?",
+            "a": "5 to 15 minutes between anterior teeth [CCP p529]."
+        },
+        {
+            "q": "Best imaging for disc and bone?",
+            "a": "MRI for soft tissue, CT for hard tissue [CCP p529]."
+        },
+        {
+            "q": "Panoramic radiograph role?",
+            "a": "Screening only [CCP p529]."
+        },
+        {
+            "q": "Diagnostic strategy?",
+            "a": "Include all sources, exclude the least likely first [CCP p529]."
         }
     ]
 }

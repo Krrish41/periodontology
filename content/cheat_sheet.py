@@ -384,6 +384,30 @@ CHAPTERS = [
 | Treatment | Evaluate and treat as part of overall therapy `[p509]` | Six options listed `[p141]` | ECP fuller |
 | MCQ 4 key | Mobility is the most common sign `[p514]` | Printed key reads (c) resorption of ridge `[p143]` | Conflict recorded |
 | CCP Figure 29-9 | Graph day labels illegible in the extraction `[p512]` | -- | Unsure |"""
+            },
+            {
+                "title": "14. Periodontal Disease, Ch 30 Masticatory System Disorders: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Pure rotation before translation | Up to about **25 mm** (anterior teeth **20 to 25 mm** apart) | `[CCP p523]` |
+| Average maximal opening | About **50 mm**; **under 40 mm** = limited | `[CCP p527]` |
+| Lateral excursion | About **9 mm** | `[CCP p527]` |
+| Protrusion | Typically **7 mm** | `[CCP p527]` |
+| Cotton roll deprogramming | **5 to 15 minutes** between anterior teeth | `[CCP p529]` |
+| Orofacial pain survey | **22%** of **45,700** US households in **6 months** | `[CCP p525]` |
+| Joint cavities | **Two** (superior and inferior); rotation inferior, translation superior | `[CCP p520, p523]` |
+| Box 30-1 headings | Seven (intracranial, primary headache, neurogenic, intraoral, TMD, associated structures, Axis II) | `[CCP p526]` |
+| Muscle disorders | Five: myofascial pain, myositis, myospasm, local myalgia, myofibrotic contracture | `[CCP p526]` |
+| Examination components | **Seven** | `[CCP p527]` |
+| Imaging | MRI soft tissue; CT hard tissue; panoramic screening only | `[CCP p529]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Masticatory system disorders (whole chapter) | Full chapter, `[p520-p529]` | No matching chapter | CCP only |
+| TMJ topics elsewhere | Also taught in Oral Surgery (TMJ disorders) and Oral Medicine and Radiology (TMJ) | -- | Adapt the TMJ diagrams to the periodontal angle |
+| Box 30-2 item numbers | Numbers lost in the extraction; items 7 and 8 run together `[p527]` | -- | Unsure |
+| Science Transfer, first line | Garbled in the extraction `[p527]` | -- | Unsure |
+| Printed typos | "Palpitation" and "trapezeius" in the printed text `[p527-p528]` | -- | Noted |"""
             }
         ],
         "comparisons": [],

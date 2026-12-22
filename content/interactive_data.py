@@ -212,6 +212,35 @@ CLASSIFICATION_PRESETS = {
                             "summary": "Angular defects without pockets, loose teeth, more vessels; resorption and formation return to normal (CCP p511; ECP p138)."
                     }
             ]
+    },
+    "perio_ch30_biomechanics_dysfunction_deterioration": {
+            "title": "Disc and Condyle States in the TMJ",
+            "types": [
+                    {
+                            "name": "Reciprocal click",
+                            "badge": "Reduces",
+                            "hemodynamics": "Disc anterior at closure, reduced on opening",
+                            "summary": "Click on opening and again on closing as the condyle moves onto and off the disc (CCP p524)."
+                    },
+                    {
+                            "name": "Closed lock",
+                            "badge": "No reduction",
+                            "hemodynamics": "Disc stays anterior; retrodiscal tissue loaded",
+                            "summary": "Disc displacement without reduction; limited opening and pain; history of sounds (CCP p524-p525)."
+                    },
+                    {
+                            "name": "Adherence",
+                            "badge": "Poor lubrication",
+                            "hemodynamics": "Synovial lubrication lost",
+                            "summary": "Disc stuck to condyle limits rotation; disc fixed to fossa blocks forward movement in translation (CCP p525)."
+                    },
+                    {
+                            "name": "Subluxation and open lock",
+                            "badge": "Hypermobility",
+                            "hemodynamics": "Condyle beyond the eminentia",
+                            "summary": "Self-reduction often possible; if discs are trapped posteriorly the mandible is locked open (CCP p525)."
+                    }
+            ]
     }
 }
 
@@ -953,6 +982,42 @@ COMPARISON_PAIRS = [
             ["**Typical trigger**", "Unreplaced missing teeth", "Weakened support with force imbalance"],
             ["**Direction**", "Mesial; premolars distal", "Any direction, with mobility and rotation"]
         ]
+    },
+    {
+        "id": "comp_reciprocal_click_closed_lock",
+        "title": "Reciprocal Click vs Closed Lock",
+        "table": [
+            ["**On opening**", "Disc reduces onto the condyle with a click", "Disc stays anterior: no reduction"],
+            ["**Opening range**", "Click at some stage of opening", "Limited; disc misshapen in translation"],
+            ["**Sounds**", "Click on opening and closing", "History of sounds; may be silent"]
+        ]
+    },
+    {
+        "id": "comp_bruxism_clenching",
+        "title": "Bruxism vs Clenching",
+        "table": [
+            ["**Definition**", "Grinding of the teeth", "Holding the teeth firmly together with significant force"],
+            ["**Sign**", "Excessive tooth wear", "Distinguished from grinding"],
+            ["**Association with disorders**", "Less often", "Seems more often"]
+        ]
+    },
+    {
+        "id": "comp_muscle_disorders_mastication",
+        "title": "Myofascial Pain vs Myospasm vs Myofibrotic Contracture",
+        "table": [
+            ["**Cause**", "Taut band, trigger point", "Sustained involuntary contraction", "Fibrosis after prolonged limited movement"],
+            ["**Pain**", "Yes, often referred", "Yes, with dramatic shortening", "Painless"],
+            ["**Mandibular movement**", "Variable", "Greatly limited; sudden occlusal change", "Limited"]
+        ]
+    },
+    {
+        "id": "comp_mri_ct_panoramic_tmj",
+        "title": "MRI vs CT vs Panoramic Radiography of the TMJ",
+        "table": [
+            ["**Best for**", "Soft tissue, articular disc", "Hard tissue: condyle, temporal bone", "General relationships, gross anatomy"],
+            ["**Use**", "Difficult or strategic diagnoses", "Difficult or strategic diagnoses", "Screening only"],
+            ["**Availability**", "Specialized", "Specialized", "Most readily available"]
+        ]
     }
 ]
 
@@ -1180,6 +1245,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Tilted second and third molars, distal premolars, lingual lower incisors, deep overbite, diastemata.",
         "diagnosis": "Pathologic migration after failure to replace the first molar.",
         "viva_pearl": "Contact disturbance leads to food impaction, pockets, bone loss and mobility (CCP p516-p517)."
+    },
+    {
+        "id": "spot_perio_tmj_click",
+        "title": "Click on Opening and Closing of the Jaw",
+        "clue": "Joint sound on opening, and again on closing; no locking.",
+        "diagnosis": "Reciprocal click: anterior disc displacement that reduces on opening.",
+        "viva_pearl": "Disc displaces most often anteromedially; closed lock is displacement without reduction (CCP p524)."
+    },
+    {
+        "id": "spot_perio_taut_band",
+        "title": "Taut Tender Band in the Masseter Referring Pain to a Tooth",
+        "clue": "Palpation reveals a taut band; pain is reproduced at a tooth with no dental cause.",
+        "diagnosis": "Regional myofascial pain (trigger point myalgia).",
+        "viva_pearl": "Diagnostic local anesthetic injection identifies trigger point pain and referral (CCP p526, p528)."
+    },
+    {
+        "id": "spot_perio_open_lock",
+        "title": "Patient Cannot Close After a Wide Yawn",
+        "clue": "Condyles lie beyond the eminentia; discs trapped posteriorly.",
+        "diagnosis": "Hypermobility with the mandible locked open.",
+        "viva_pearl": "Subluxation often self-reduces; the combined steepness of disc and eminentia prevents reduction here (CCP p525)."
     }
 ]
 
