@@ -5077,6 +5077,85 @@ _SCHEMATICS = {
 <text x="320" y="272" font-size="9.5" fill="#0f766e" text-anchor="middle" font-weight="bold">Back-action chisel: pull.  Straight chisel (Ochsenbein, Wiedelstadt): push</text>
 <text x="320" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Blades are discarded after one use</text>
 <text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Red: cutting edges. Shapes are schematic</text>
+</svg>""",
+    "surg_ch61_mandible_maxilla": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Danger Zones of the Jaws in Periodontal Surgery (after CCP p942-p945)</text>
+<text x="180" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Mandible, facial view</text>
+<text x="490" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Palate, occlusal view</text>
+<path d="M40,80 Q54,66 74,84 L92,160 L330,160 Q346,180 336,226 Q322,246 280,244 L120,244 Q60,236 48,180 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<rect x="104" y="128" width="38" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="146" y="128" width="38" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="188" y="128" width="36" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="228" y="128" width="22" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="253" y="128" width="22" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="278" y="128" width="18" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="299" y="128" width="15" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="317" y="128" width="13" height="32" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<path d="M66,116 Q84,186 130,200 L238,212" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<path d="M238,212 L320,216" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4,3"/>
+<path d="M238,212 Q250,212 246,200" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="245" cy="198" r="5" fill="#334155" stroke="#0f172a" stroke-width="1.2"/>
+<path d="M80,108 Q100,164 206,176" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="6,3"/>
+<line x1="117" y1="267" x2="126" y2="200" stroke="#64748b" stroke-width="0.9"/>
+<text x="120" y="270" font-size="9" fill="#b91c1c" text-anchor="start">Mandibular canal: nearest to apices at the third molar</text>
+<line x1="342" y1="285" x2="250" y2="201" stroke="#64748b" stroke-width="0.9"/>
+<text x="345" y="288" font-size="9" fill="#1e293b" text-anchor="start">Mental foramen</text>
+<line x1="17" y1="285" x2="96" y2="150" stroke="#64748b" stroke-width="0.9"/>
+<text x="20" y="288" font-size="9" fill="#0f766e" text-anchor="start">External oblique ridge: bony shelf</text>
+<path d="M400,230 Q398,90 490,72 Q582,90 580,230 L556,230 Q556,120 490,102 Q424,120 424,230 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M424,230 Q424,120 490,102 Q556,120 556,230 Q490,246 424,230 Z" fill="#fff7ed" stroke="#b45309" stroke-width="1.4"/>
+<circle cx="490" cy="116" r="5" fill="#fde68a" stroke="#475569" stroke-width="1.2"/>
+<circle cx="438" cy="212" r="5" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<circle cx="542" cy="212" r="5" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<path d="M438,212 Q436,160 450,156" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M542,212 Q544,160 530,156" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<text x="490" y="134" font-size="8.5" fill="#1e293b" text-anchor="middle">Incisive canal:</text>
+<text x="490" y="145" font-size="8.5" fill="#1e293b" text-anchor="middle">small vessels</text>
+<text x="490" y="190" font-size="8.5" fill="#b91c1c" text-anchor="middle">Greater palatine vessels:</text>
+<text x="490" y="201" font-size="8.5" fill="#b91c1c" text-anchor="middle">profuse bleeding</text>
+<text x="490" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Foramen: 3 to 4 mm in front of the posterior border</text>
+<text x="320" y="316" font-size="9.5" fill="#0f766e" text-anchor="middle" font-weight="bold">Keep at least 2 mm between the mandibular nerve and an implant apex (CCP p948)</text>
+<text x="320.0" y="340" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale</text>
+</svg>""",
+    "surg_ch61_anatomic_spaces": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Frontal Section at the First Molar, One Side (after CCP p947)</text>
+<path d="M60,60 L330,60 Q352,64 356,96 L356,300 Q340,340 250,346 L60,346 Z" fill="#fff7ed" stroke="#b45309" stroke-width="1.4"/>
+<path d="M60,80 L200,80 Q236,84 240,108 L268,108 L270,70 L60,70 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="214" cy="97" r="5" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<rect x="240" y="108" width="30" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<rect x="240" y="146" width="30" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="6"/>
+<path d="M238,180 L272,180 Q286,220 276,270 Q262,290 248,272 Q236,230 238,180 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="262" cy="236" r="6" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<path d="M60,110 Q180,96 210,150 Q214,196 160,212 L60,216 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<text x="116" y="160" font-size="10" fill="#1e293b" text-anchor="middle">Tongue</text>
+<path d="M240,222 Q170,262 60,268" fill="none" stroke="#7c2d12" stroke-width="6"/>
+<path d="M218,196 Q190,204 186,222 Q206,232 228,218 Z" fill="#d9f99d" stroke="#4d7c0f" stroke-width="1.4"/>
+<circle cx="172" cy="226" r="4" fill="#facc15" stroke="#a16207" stroke-width="1.2"/>
+<circle cx="150" cy="236" r="4" fill="#facc15" stroke="#a16207" stroke-width="1.2"/>
+<path d="M236,246 Q196,268 190,292 Q216,312 246,296 Z" fill="#d9f99d" stroke="#4d7c0f" stroke-width="1.4"/>
+<path d="M294,104 Q306,180 292,240" fill="none" stroke="#7c2d12" stroke-width="6"/>
+<circle cx="100" cy="296" r="14" fill="#fecaca" stroke="#7c2d12" stroke-width="1.2"/>
+<line x1="381" y1="81" x2="219" y2="97" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="84" font-size="9" fill="#1e293b" text-anchor="start">Greater palatine vessels and nerve</text>
+<line x1="381" y1="119" x2="300" y2="140" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="122" font-size="9" fill="#1e293b" text-anchor="start">Buccinator; buccal space lies lateral to it</text>
+<line x1="381" y1="157" x2="268" y2="236" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="160" font-size="9" fill="#1e293b" text-anchor="start">Mandibular canal</text>
+<line x1="381" y1="195" x2="222" y2="208" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="198" font-size="9" fill="#1e293b" text-anchor="start">Sublingual gland in the sublingual space</text>
+<line x1="381" y1="223" x2="176" y2="228" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="226" font-size="9" fill="#1e293b" text-anchor="start">Lingual and hypoglossal nerves</text>
+<line x1="381" y1="251" x2="214" y2="240" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="254" font-size="9" fill="#7c2d12" text-anchor="start">Mylohyoid: the dividing line</text>
+<line x1="381" y1="279" x2="240" y2="284" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="282" font-size="9" fill="#1e293b" text-anchor="start">Submandibular gland and space</text>
+<line x1="381" y1="307" x2="113" y2="300" stroke="#64748b" stroke-width="0.9"/>
+<text x="384" y="310" font-size="9" fill="#1e293b" text-anchor="start">Anterior belly of the digastric (submental)</text>
+<text x="500" y="340" font-size="9" fill="#0f766e" text-anchor="middle" font-weight="bold">Above the mylohyoid: sublingual space</text>
+<text x="500" y="354" font-size="9" fill="#0f766e" text-anchor="middle" font-weight="bold">Below it: submandibular and submental spaces</text>
+<text x="320.0" y="390" font-size="9" fill="#64748b" text-anchor="middle">Ludwig's angina: submandibular infection reaching the sublingual and submental spaces</text>
 </svg>"""
 }
 
@@ -10765,6 +10844,122 @@ FLASHCARDS = {
         {
             "q": "Which needleholder suits delicate work?",
             "a": "Castroviejo [CCP p940]."
+        }
+    ],
+    "surg_ch61_mandible_maxilla": [
+        {
+            "q": "Where is the mandibular canal closest to the tooth apices?",
+            "a": "In the third molar area [CCP p942]."
+        },
+        {
+            "q": "Into what does the mandibular canal divide?",
+            "a": "The incisive canal and the mental canal, in the premolar area [CCP p942]."
+        },
+        {
+            "q": "Which way does the mental foramen open?",
+            "a": "Upward and distally [CCP p942]."
+        },
+        {
+            "q": "Effect of mental nerve injury?",
+            "a": "Paresthesia of the lip that recovers slowly [CCP p943]."
+        },
+        {
+            "q": "Branches of the mental nerve?",
+            "a": "Three: one to the chin and two to the lower lip and labial alveolar mucosa [CCP p942]."
+        },
+        {
+            "q": "Where is the lingual nerve most at risk?",
+            "a": "In the third molar area, where it is close to the mucosal surface [CCP p943]."
+        },
+        {
+            "q": "Significance of the external oblique ridge?",
+            "a": "Its bony shelf makes resective osseous therapy difficult or impossible [CCP p943]."
+        },
+        {
+            "q": "What occupies the retromolar triangle?",
+            "a": "Glandular and adipose tissue under unattached, nonkeratinized mucosa [CCP p944]."
+        },
+        {
+            "q": "When can a mandibular distal wedge be done?",
+            "a": "Only when a band of attached gingiva exists distal to the last molar [CCP p944]."
+        },
+        {
+            "q": "What separates the sublingual and submandibular spaces?",
+            "a": "The mylohyoid muscle [CCP p944]."
+        },
+        {
+            "q": "Name the four processes of the maxilla.",
+            "a": "Alveolar, palatine, zygomatic and frontal [CCP p944]."
+        },
+        {
+            "q": "Location of the greater palatine foramen?",
+            "a": "3 to 4 mm anterior to the posterior border of the hard palate [CCP p944]."
+        },
+        {
+            "q": "Is it serious to cut the incisive canal vessels?",
+            "a": "No, they are small and of little consequence [CCP p944]."
+        },
+        {
+            "q": "Average size of the maxillary sinus?",
+            "a": "30 mm anteroposteriorly and vertically, 25 mm faciomedially [CCP p945]."
+        }
+    ],
+    "surg_ch61_anatomic_spaces": [
+        {
+            "q": "What do anatomic spaces contain?",
+            "a": "Loose connective tissue that is easily distended by fluid and infection [CCP p946]."
+        },
+        {
+            "q": "Boundaries of the canine fossa?",
+            "a": "Quadratus labii superioris above, orbicularis oris in front and buccinator behind [CCP p946]."
+        },
+        {
+            "q": "Sign of canine fossa infection?",
+            "a": "Swelling of the upper lip and eyelids with loss of the nasolabial fold [CCP p946]."
+        },
+        {
+            "q": "Where is the buccal space?",
+            "a": "Between the buccinator and masseter muscles [CCP p946]."
+        },
+        {
+            "q": "Where can a buccal space infection spread?",
+            "a": "To the temporal or submandibular space [CCP p946]."
+        },
+        {
+            "q": "Contents of the masticator space?",
+            "a": "Masseter, pterygoids, temporalis tendon, ramus and posterior body of the mandible [CCP p946]."
+        },
+        {
+            "q": "Cardinal sign of masticator space infection?",
+            "a": "Severe trismus with pain [CCP p946]."
+        },
+        {
+            "q": "Which ducts lie in the sublingual space?",
+            "a": "The duct of the sublingual gland and Wharton's duct [CCP p947]."
+        },
+        {
+            "q": "Medial boundary of the sublingual space?",
+            "a": "Geniohyoid and genioglossus muscles [CCP p947]."
+        },
+        {
+            "q": "Source of submental space infection?",
+            "a": "Mandibular anterior teeth [CCP p947]."
+        },
+        {
+            "q": "Which muscle belly crosses the submental space?",
+            "a": "The anterior belly of the digastric [CCP p947]."
+        },
+        {
+            "q": "Source of submandibular space infection?",
+            "a": "Molar or premolar area [CCP p948]."
+        },
+        {
+            "q": "What is Ludwig's angina?",
+            "a": "A severe infection of the submandibular space that may extend to the sublingual and submental spaces [CCP p948]."
+        },
+        {
+            "q": "How does Ludwig's angina kill?",
+            "a": "Asphyxiation from edema of the neck and glottis [CCP p948]."
         }
     ]
 }

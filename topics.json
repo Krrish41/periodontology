@@ -2242,18 +2242,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 64,
-    "readingTime": "64 min read",
+    "id": "surgical-anatomy-of-the-periodontium-landmarks-of-the-mandible-and-maxilla-tori-muscle-attachments",
+    "title": "Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 119,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/surgical-anatomy-of-the-periodontium-landmarks-of-the-mandible-and-maxilla-tori-muscle-attachments",
+    "order": 119,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "surgical-anatomy-of-the-periodontium-landmarks-of-the-mandible-and-maxilla-tori-muscle-attachments"
+    ]
+  },
+  {
+    "id": "anatomic-spaces-near-the-periodontal-surgical-field-boundaries-contents-signs-of-infection-ludwig-s-angina",
+    "title": "Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 120,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/anatomic-spaces-near-the-periodontal-surgical-field-boundaries-contents-signs-of-infection-ludwig-s-angina",
+    "order": 120,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "anatomic-spaces-near-the-periodontal-surgical-field-boundaries-contents-signs-of-infection-ludwig-s-angina"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 65,
+    "readingTime": "65 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 121,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 119,
+    "order": 121,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

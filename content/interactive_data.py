@@ -2291,6 +2291,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "For precise suturing (CCP p940)."
             }
         ]
+    },
+    "surg_ch61_mandible_maxilla": {
+        "title": "Landmarks and Their Surgical Risk",
+        "types": [
+            {
+                "name": "Mandibular canal",
+                "badge": "Inferior alveolar nerve",
+                "hemodynamics": "Third molar closest",
+                "summary": "Keep 2 mm clear of implants (CCP p942, p948)."
+            },
+            {
+                "name": "Mental foramen",
+                "badge": "Premolar apices",
+                "hemodynamics": "Opens up and distally",
+                "summary": "Injury gives lip paresthesia (CCP p942-p943)."
+            },
+            {
+                "name": "Lingual nerve",
+                "badge": "Third molar",
+                "hemodynamics": "Superficial",
+                "summary": "At risk in split flaps and releasing incisions (CCP p943)."
+            },
+            {
+                "name": "External oblique ridge",
+                "badge": "Bony shelf",
+                "hemodynamics": "Molars",
+                "summary": "Resective osseous surgery is limited (CCP p943)."
+            },
+            {
+                "name": "Greater palatine foramen",
+                "badge": "3 to 4 mm",
+                "hemodynamics": "Profuse bleeding",
+                "summary": "Avoid in palatal flaps and donor sites (CCP p944)."
+            },
+            {
+                "name": "Maxillary sinus",
+                "badge": "30 x 30 x 25 mm",
+                "hemodynamics": "Thin floor",
+                "summary": "Avoid oroantral communication (CCP p945)."
+            }
+        ]
+    },
+    "surg_ch61_anatomic_spaces": {
+        "title": "Anatomic Spaces: Key Sign of Infection",
+        "types": [
+            {
+                "name": "Canine fossa",
+                "badge": "Eye closes",
+                "hemodynamics": "Upper lip, eyelids",
+                "summary": "Nasolabial fold obliterated (CCP p946)."
+            },
+            {
+                "name": "Buccal",
+                "badge": "Cheek swelling",
+                "hemodynamics": "Buccinator to masseter",
+                "summary": "Spreads to temporal or submandibular space (CCP p946)."
+            },
+            {
+                "name": "Masticator",
+                "badge": "Trismus",
+                "hemodynamics": "Muscles of mastication",
+                "summary": "Deep abscess may show no swelling (CCP p946)."
+            },
+            {
+                "name": "Sublingual",
+                "badge": "Floor of mouth raised",
+                "hemodynamics": "Above mylohyoid",
+                "summary": "Little facial swelling (CCP p947)."
+            },
+            {
+                "name": "Submental",
+                "badge": "Below the chin",
+                "hemodynamics": "Mandibular anterior teeth",
+                "summary": "More dangerous as it moves back (CCP p947)."
+            },
+            {
+                "name": "Submandibular",
+                "badge": "Submandibular line lost",
+                "hemodynamics": "Molars and premolars",
+                "summary": "Ludwig's angina if severe (CCP p948)."
+            }
+        ]
     }
 }
 
@@ -5127,6 +5209,100 @@ COMPARISON_PAIRS = [
                 "Needs pressure first; cannot stop flowing blood"
             ]
         ]
+    },
+    {
+        "id": "comp_incisive_canal_vs_greater_palatine_foramen",
+        "title": "Incisive Canal vs Greater Palatine Foramen",
+        "table": [
+            [
+                "**Feature**",
+                "**Incisive canal**",
+                "**Greater palatine foramen**"
+            ],
+            [
+                "**Site**",
+                "Midline, anterior palate",
+                "3 to 4 mm anterior to the posterior border of the hard palate"
+            ],
+            [
+                "**Contents**",
+                "Nasopalatine nerve and vessels",
+                "Greater palatine nerve and vessels"
+            ],
+            [
+                "**If cut**",
+                "Little consequence",
+                "Profuse hemorrhage"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mental_nerve_vs_lingual_nerve_in_periodontal_surgery",
+        "title": "Mental Nerve vs Lingual Nerve in Periodontal Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Mental nerve**",
+                "**Lingual nerve**"
+            ],
+            [
+                "**Danger area**",
+                "Premolars, buccal",
+                "Third molar, lingual"
+            ],
+            [
+                "**Injured by**",
+                "Implants and mucogingival surgery",
+                "Injections, extractions, partial-thickness flaps, releasing incisions"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sublingual_vs_submandibular_space",
+        "title": "Sublingual vs Submandibular Space",
+        "table": [
+            [
+                "**Feature**",
+                "**Sublingual**",
+                "**Submandibular**"
+            ],
+            [
+                "**Relation to mylohyoid**",
+                "Above",
+                "Below"
+            ],
+            [
+                "**Main contents**",
+                "Sublingual gland, Wharton's duct, lingual and hypoglossal nerves",
+                "Submandibular gland, lymph nodes"
+            ],
+            [
+                "**Infection**",
+                "Raised floor of mouth, little facial swelling",
+                "Submandibular line obliterated"
+            ]
+        ]
+    },
+    {
+        "id": "comp_buccal_vs_masticator_space_infection",
+        "title": "Buccal vs Masticator Space Infection",
+        "table": [
+            [
+                "**Feature**",
+                "**Buccal**",
+                "**Masticator**"
+            ],
+            [
+                "**Site**",
+                "Between buccinator and masseter",
+                "Around the ramus, with the muscles of mastication"
+            ],
+            [
+                "**Main sign**",
+                "Cheek swelling",
+                "Severe trismus and pain"
+            ]
+        ]
     }
 ]
 
@@ -5774,6 +5950,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Semicircular indentation, cutting edges in opposite directions.",
         "diagnosis": "Ochsenbein chisels.",
         "viva_pearl": "Used with a push motion around the tooth (CCP p939)."
+    },
+    {
+        "id": "spot_mental_foramen",
+        "title": "Opening Below the Premolar Apices",
+        "clue": "Buccal foramen facing upward and distally.",
+        "diagnosis": "Mental foramen.",
+        "viva_pearl": "Injury to its nerve causes slow-recovering lip paresthesia (CCP p942-p943)."
+    },
+    {
+        "id": "spot_palatal_torus",
+        "title": "Bony Swelling in the Midline of the Palate",
+        "clue": "Hard, symptomless, midline.",
+        "diagnosis": "Palatal torus.",
+        "viva_pearl": "A normal variation; remove only if it hinders plaque control (CCP p945-p946)."
+    },
+    {
+        "id": "spot_ludwigs_angina",
+        "title": "Hard, Raised Floor of the Mouth with Neck Swelling",
+        "clue": "Difficulty swallowing and breathing.",
+        "diagnosis": "Ludwig's angina.",
+        "viva_pearl": "Asphyxiation may follow edema of the neck and glottis (CCP p948)."
     }
 ]
 

@@ -917,6 +917,18 @@ CHAPTERS = [
 | Persistent bleeding | Pressure, electrosurgery, electrocautery `[p934]` | Adds sutures `[p386]` | Both kept |
 | Coe-Pak fungicide | Lorothidol `[p931]` | Lorothiodol `[p379]` | Spelling |
 | Asbestos and tannic acid | Only says Coe-Pak has no asbestos `[p931]` | Lung disease, liver damage `[p379]` | ECP only |"""
+            },
+            {
+                "title": "37. Surgical Therapy, Ch 61 Surgical Anatomy: Numbers & Names",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Greater palatine foramen | **3-4 mm** anterior to the posterior border of the hard palate | `[CCP p944]` |
+| Maxillary sinus | **30 mm** anteroposterior and vertical, **25 mm** faciomedial | `[CCP p945]` |
+| Nerve to implant apex | At least **2 mm** | `[CCP p948]` |
+| Mental foramen | Halfway between lower border and alveolar margin | `[CCP p942]` |
+| Mental nerve | **Three** branches | `[CCP p942]` |
+
+- **ECP Reference** has no matching chapter, so there is no conflict to record."""
             }
         ],
         "comparisons": [],
