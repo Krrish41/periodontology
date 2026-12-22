@@ -1388,6 +1388,33 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Origin of the theory | William Hunter, 1900 `[p353]` | W. D. Miller and Hunter `[p169]` | Both kept |
 | TNF-alpha and PGE2 paragraph | Under pregnancy `[p363]` | Printed under stroke `[p173]` | ECP misplaced |
 | CHD causality | Unclear `[p356]` | Studies "support the concept" of a risk factor `[p170]` | CCP also prints this sentence |"""
+            },
+            {
+                "title": "57. Periodontal Medicine, Ch 19 Oral Malodor: Numbers, Tests & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Incidence | Up to **50%**; chronic at least **25%** | `[CCP p370]`, `[ECP p156]` |
+| Social limit | **75 ppb** | `[CCP p370]` |
+| Halimeter | **100 ppb** or lower normal; **300 to 400** malodor | `[CCP p375]` |
+| Tongue dorsum | **25 cm2**; coating **6 times** in periodontitis | `[CCP p372]` |
+| Gut causes | Under **1%** | `[CCP p373]` |
+| Sulfur gas at ovulation | **2 to 4 times** | `[CCP p373]` |
+| Avoid fragrance, garlic, alcohol, smoking | **12 hours** | `[CCP p375]` |
+| After antibiotics | Wait **2 weeks** | `[ECP p158]` |
+| Tooth and tongue brushing | **73%**; teeth alone **30%** | `[CCP p378]` |
+| Chlorhexidine 0.2% | **43%** less gas | `[CCP p378]` |
+| Hydrogen peroxide 3% | **90%** for **8 hours** | `[CCP p379]` |
+| Halita | Chlorhexidine 0.05%, CPC 0.05%, zinc lactate 0.14% | `[CCP p379; ECP p160]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Oral origin | 85% `[p370, p378]` | At least 90% `[p157]` | Both kept |
+| Organoleptic scale | 0 to 5 `[p374]` | 1 to 5 `[p158]` | Say which scale you use |
+| Halitophobia | Imaginary breath odor `[p371]` | Belief that persists after treatment `[p157]` | Both kept |
+| Preparation | 4 hours fasting for Halimeter `[p375]` | 2 hours without eating for tests `[p158]` | Both kept |
+| Halimeter and mercaptan | Measures both sulfides `[p375]` | Mercaptan not easily recorded `[p158]` | Differs |
+| Kidney odor | Ammonium-like `[p373]`; fish `[p375]` | Fish `[p157]` | Differs inside CCP |
+| Odor power | Text: others need 25 to 100 times `[p373]` | Not stated | CCP Table 19-1 gives butyrate 10, skatole 8 `[p374]` |"""
             }
         ],
         "comparisons": [],

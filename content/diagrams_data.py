@@ -10142,6 +10142,256 @@ _SCHEMATICS = {
 <text x="537.0" y="269.2" font-size="8.5" fill="#1e293b" text-anchor="middle">neutrophil enzymes destroy</text>
 <text x="537.0" y="280.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Evidence insufficient</text>
 <text x="320" y="364" font-size="9" fill="#64748b" text-anchor="middle">Decontaminating the oropharynx works; the gut alone does not</text>
+</svg>""",
+    "sys_ch19_halitosis_classification_pathogenesis": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Protein to Bad Breath (after CCP p371, ECP p157)</text>
+<rect x="16" y="46" width="140" height="56" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="86.0" y="66.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Proteins</text>
+<text x="86.0" y="78.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Saliva, food, shed cells</text>
+<text x="86.0" y="90.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood, crevicular fluid</text>
+<line x1="158" y1="74" x2="178" y2="74" stroke="#475569" stroke-width="1.6"/>
+<polygon points="178.0,74.0 171.6,71.1 171.6,76.9" fill="#475569"/>
+<rect x="180" y="46" width="130" height="56" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="245.0" y="72.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Peptides</text>
+<text x="245.0" y="84.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Proteolysis</text>
+<line x1="312" y1="74" x2="332" y2="74" stroke="#475569" stroke-width="1.6"/>
+<polygon points="332.0,74.0 325.6,71.1 325.6,76.9" fill="#475569"/>
+<rect x="334" y="46" width="130" height="56" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="399.0" y="72.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Amino acids</text>
+<text x="399.0" y="84.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Hydrolysis</text>
+<line x1="466" y1="74" x2="486" y2="74" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="486.0,74.0 479.6,71.1 479.6,76.9" fill="#b91c1c"/>
+<rect x="488" y="46" width="138" height="56" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="557.0" y="72.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Malodorous gas</text>
+<text x="557.0" y="84.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Aminolysis</text>
+<text x="320" y="124" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Driven by gram-negative anaerobes in pockets and on the tongue</text>
+<rect x="60" y="138" width="130" height="30" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<text x="125" y="157" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Cysteine</text>
+<line x1="196" y1="156" x2="436" y2="156" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="436.0,156.0 429.6,153.1 429.6,158.9" fill="#b91c1c"/>
+<text x="316" y="150" font-size="9.5" fill="#1e293b" text-anchor="middle">Cysteine desulfhydrase</text>
+<rect x="442" y="138" width="140" height="30" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.2" rx="6"/>
+<text x="512" y="157" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Hydrogen sulfide</text>
+<rect x="60" y="178" width="130" height="30" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<text x="125" y="197" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Methionine</text>
+<line x1="196" y1="196" x2="436" y2="196" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="436.0,196.0 429.6,193.1 429.6,198.9" fill="#b91c1c"/>
+<text x="316" y="190" font-size="9.5" fill="#1e293b" text-anchor="middle">Methionine gamma-lyase</text>
+<rect x="442" y="178" width="140" height="30" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.2" rx="6"/>
+<text x="512" y="197" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Methylmercaptan</text>
+<rect x="60" y="218" width="130" height="30" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<text x="125" y="237" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Tryptophan</text>
+<line x1="196" y1="236" x2="436" y2="236" stroke="#6d28d9" stroke-width="2"/>
+<polygon points="436.0,236.0 429.6,233.1 429.6,238.9" fill="#6d28d9"/>
+<text x="316" y="230" font-size="9.5" fill="#1e293b" text-anchor="middle">Tryptophanase</text>
+<rect x="442" y="218" width="140" height="30" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="6"/>
+<text x="512" y="237" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Indole</text>
+<rect x="60" y="258" width="130" height="30" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="6"/>
+<text x="125" y="277" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Lysine</text>
+<line x1="196" y1="276" x2="436" y2="276" stroke="#6d28d9" stroke-width="2"/>
+<polygon points="436.0,276.0 429.6,273.1 429.6,278.9" fill="#6d28d9"/>
+<text x="316" y="270" font-size="9.5" fill="#1e293b" text-anchor="middle">Lysine decarboxylase</text>
+<rect x="442" y="258" width="140" height="30" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="6"/>
+<text x="512" y="277" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Cadaverine</text>
+<rect x="16" y="306" width="196" height="56" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="326.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Genuine halitosis</text>
+<text x="114.0" y="338.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Physiologic</text>
+<text x="114.0" y="350.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Pathologic: oral, extraoral</text>
+<rect x="222" y="306" width="196" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="326.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Pseudohalitosis</text>
+<text x="320.0" y="338.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Others smell nothing</text>
+<text x="320.0" y="350.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Counseling and hygiene</text>
+<rect x="428" y="306" width="196" height="56" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="326.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Halitophobia</text>
+<text x="526.0" y="338.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Belief stays after treatment</text>
+<text x="526.0" y="350.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Psychologic help</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Sulfur gases also include dimethylsulfide</text>
+</svg>""",
+    "sys_ch19_causes_of_malodor": """<svg viewBox="0 0 640 398" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="398" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where the Smell Comes From (after CCP p370-p375, ECP p157-p158)</text>
+<path d="M250,58 Q320,24 366,70 Q384,104 366,130 L380,146 L360,150 L356,170 L330,174 L332,200 L424,222 L436,366 L196,366 L206,222 L282,200 L282,170 Q236,130 250,58 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.6"/>
+<path d="M302,134 L362,142 L358,152 L302,150 Z" fill="#f472b6" stroke="#be123c" stroke-width="1.4"/>
+<ellipse cx="350" cy="112" rx="12" ry="7" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<path d="M296,152 L308,152 L308,226 L296,226 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<path d="M296,226 Q246,222 240,284 L292,284 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M308,226 Q360,222 368,284 L312,284 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<text x="268" y="264" font-size="9" fill="#1e293b" text-anchor="middle">Lung</text>
+<text x="338" y="264" font-size="9" fill="#1e293b" text-anchor="middle">Lung</text>
+<path d="M232,292 Q270,284 306,296 Q290,322 240,318 Z" fill="#92400e" stroke="#451a03" stroke-width="1.4"/>
+<text x="268" y="308" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">Liver</text>
+<path d="M330,292 Q376,290 372,320 Q340,336 322,312 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<text x="350" y="314" font-size="9" fill="#1e293b" text-anchor="middle">Stomach</text>
+<ellipse cx="262" cy="342" rx="12" ry="16" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<ellipse cx="370" cy="344" rx="12" ry="16" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<text x="316" y="346" font-size="9" fill="#1e293b" text-anchor="middle">Kidneys</text>
+<rect x="14" y="44" width="190" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="109.0" y="69.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Mouth: 85% to 90%</text>
+<text x="109.0" y="81.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Tongue coating, pockets</text>
+<text x="109.0" y="93.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Caries, wounds, dentures</text>
+<text x="109.0" y="104.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Dry mouth: rotten eggs</text>
+<line x1="206" y1="86" x2="314" y2="142" stroke="#b91c1c" stroke-width="1.4"/>
+<rect x="14" y="136" width="178" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="103.0" y="155.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Lungs</text>
+<text x="103.0" y="167.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Bronchitis, bronchiectasis</text>
+<text x="103.0" y="179.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Carcinoma, tuberculosis</text>
+<line x1="194" y1="172" x2="262" y2="236" stroke="#6d28d9" stroke-width="1.4"/>
+<rect x="14" y="204" width="172" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="100.0" y="223.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Liver</text>
+<text x="100.0" y="235.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Sweet, "dead mice"</text>
+<text x="100.0" y="247.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Ammonium, fatty acids</text>
+<line x1="188" y1="240" x2="244" y2="296" stroke="#b45309" stroke-width="1.4"/>
+<rect x="14" y="272" width="168" height="66" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="98.0" y="291.8" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Kidney</text>
+<text x="98.0" y="303.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Fish or ammonium</text>
+<text x="98.0" y="315.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Trimethylaminuria: fish</text>
+<text x="98.0" y="326.8" font-size="8.5" fill="#1e293b" text-anchor="middle">(enzyme defect)</text>
+<line x1="184" y1="316" x2="250" y2="338" stroke="#0b3a5b" stroke-width="1.4"/>
+<rect x="446" y="44" width="180" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="63.8" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Nose and throat</text>
+<text x="536.0" y="75.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Sinusitis, postnasal drip</text>
+<text x="536.0" y="87.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Ozena, tonsilloliths</text>
+<text x="536.0" y="98.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Foreign body</text>
+<line x1="444" y1="88" x2="362" y2="110" stroke="#0369a1" stroke-width="1.4"/>
+<rect x="446" y="126" width="180" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="145.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Diabetes</text>
+<text x="536.0" y="157.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Ketones</text>
+<text x="536.0" y="169.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Rotten apples, acetone</text>
+<rect x="446" y="196" width="180" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="215.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Gut: under 1%</text>
+<text x="536.0" y="227.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Zenker diverticulum</text>
+<text x="536.0" y="239.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Hernia, reflux</text>
+<text x="536.0" y="250.8" font-size="8.5" fill="#1e293b" text-anchor="middle">H. pylori: no proof</text>
+<line x1="444" y1="240" x2="374" y2="300" stroke="#b45309" stroke-width="1.4"/>
+<rect x="446" y="278" width="180" height="66" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="297.8" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Hormones and drugs</text>
+<text x="536.0" y="309.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Ovulation: 2 to 4 times</text>
+<text x="536.0" y="321.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Metronidazole</text>
+<text x="536.0" y="332.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Arsenic: rotten onions</text>
+<text x="320" y="388" font-size="9" fill="#64748b" text-anchor="middle">Compare the smell of mouth and nose first</text>
+</svg>""",
+    "sys_ch19_diagnosis_of_malodor": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Smelling and Measuring (after CCP p374-p375, ECP p158-p159)</text>
+<path d="M40,66 Q120,28 168,80 Q188,116 170,146 L188,168 L164,174 L168,184 L150,190 L160,204 L148,214 Q138,232 106,226 L104,262 L30,262 Q20,140 40,66 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.6"/>
+<circle cx="142" cy="118" r="4" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
+<path d="M124,184 Q148,176 164,186 Q148,198 124,196 Z" fill="#f472b6" stroke="#be123c" stroke-width="1.4"/>
+<line x1="192" y1="168" x2="222" y2="140" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="222.0,140.0 215.4,142.3 219.3,146.4" fill="#0369a1"/>
+<line x1="172" y1="180" x2="222" y2="180" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="222.0,180.0 215.6,177.1 215.6,182.9" fill="#b91c1c"/>
+<line x1="172" y1="188" x2="222" y2="214" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="222.0,214.0 217.6,208.5 215.0,213.6" fill="#15803d"/>
+<line x1="158" y1="200" x2="222" y2="250" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="222.0,250.0 218.7,243.8 215.2,248.3" fill="#6d28d9"/>
+<rect x="226" y="44" width="182" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="317.0" y="60.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Rules</text>
+<text x="317.0" y="72.5" font-size="8.5" fill="#1e293b" text-anchor="middle">12 hours: no garlic, alcohol,</text>
+<text x="317.0" y="84.0" font-size="8.5" fill="#1e293b" text-anchor="middle">smoking or fragrance</text>
+<rect x="226" y="104" width="182" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="317.0" y="124.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Nasal breath</text>
+<text x="317.0" y="136.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Only this smells: sinus</text>
+<rect x="226" y="156" width="182" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="317.0" y="180.0" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1. Open mouth, no breathing</text>
+<rect x="226" y="202" width="182" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="317.0" y="220.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">2. Start and end of breath</text>
+<text x="317.0" y="232.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Mouth first, lungs last</text>
+<rect x="226" y="248" width="182" height="40" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="317.0" y="266.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. Tongue scraping</text>
+<text x="317.0" y="278.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Show it to the confidant</text>
+<rect x="424" y="44" width="202" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="62.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Halimeter</text>
+<text x="525.0" y="74.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Sulfides together, in ppb</text>
+<text x="525.0" y="86.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Normal: 100 or lower</text>
+<rect x="424" y="104" width="202" height="52" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="122.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gas chromatography</text>
+<text x="525.0" y="134.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Each gas separately</text>
+<text x="525.0" y="146.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Helps in nonoral causes</text>
+<rect x="424" y="164" width="202" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="182.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">BANA test</text>
+<text x="525.0" y="194.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Trypsin-like enzyme</text>
+<text x="525.0" y="206.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Color change: positive</text>
+<rect x="424" y="224" width="202" height="64" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="242.8" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Other tests</text>
+<text x="525.0" y="254.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Diamond probe: sulfur sensor</text>
+<text x="525.0" y="266.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Chemiluminescence: mercury</text>
+<text x="525.0" y="277.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Saliva incubation, 37 C, 3 hours</text>
+<rect x="16" y="304" width="98" height="40" fill="#f0fdf4" stroke="#475569" stroke-width="1.2" rx="6"/>
+<text x="65" y="320" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">0</text>
+<text x="65" y="335" font-size="9" fill="#1e293b" text-anchor="middle">None</text>
+<rect x="118" y="304" width="98" height="40" fill="#ecfccb" stroke="#475569" stroke-width="1.2" rx="6"/>
+<text x="167" y="320" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">1</text>
+<text x="167" y="335" font-size="9" fill="#1e293b" text-anchor="middle">Barely noticeable</text>
+<rect x="220" y="304" width="98" height="40" fill="#fef9c3" stroke="#475569" stroke-width="1.2" rx="6"/>
+<text x="269" y="320" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">2</text>
+<text x="269" y="335" font-size="9" fill="#1e293b" text-anchor="middle">Slight</text>
+<rect x="322" y="304" width="98" height="40" fill="#fed7aa" stroke="#475569" stroke-width="1.2" rx="6"/>
+<text x="371" y="320" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">3</text>
+<text x="371" y="335" font-size="9" fill="#1e293b" text-anchor="middle">Moderate</text>
+<rect x="424" y="304" width="98" height="40" fill="#fecaca" stroke="#475569" stroke-width="1.2" rx="6"/>
+<text x="473" y="320" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">4</text>
+<text x="473" y="335" font-size="9" fill="#1e293b" text-anchor="middle">Strong</text>
+<rect x="526" y="304" width="98" height="40" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="6"/>
+<text x="575" y="320" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">5</text>
+<text x="575" y="335" font-size="9" fill="#1e293b" text-anchor="middle">Extremely foul</text>
+<text x="320" y="362" font-size="9" fill="#64748b" text-anchor="middle">Organoleptic scale of CCP p374; the ECP scale runs from 1 to 5</text>
+</svg>""",
+    "sys_ch19_treatment_of_malodor": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Ways to Treat Oral Malodor (after CCP p377-p380, ECP p159-p160)</text>
+<path d="M250,196 Q250,96 320,92 Q390,96 390,196 Q386,246 320,250 Q254,246 250,196 Z" fill="#f472b6" stroke="#9d174d" stroke-width="1.8"/>
+<path d="M264,150 Q268,102 320,100 Q372,102 376,150 Q320,170 264,150 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<text x="320" y="126" font-size="10" fill="#78350f" text-anchor="middle" font-weight="bold">Coating</text>
+<text x="320" y="142" font-size="9" fill="#1e293b" text-anchor="middle">Bacteria, cells, food</text>
+<line x1="320" y1="172" x2="320" y2="240" stroke="#9d174d" stroke-width="1.4"/>
+<text x="284" y="212" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Tongue</text>
+<line x1="368" y1="60" x2="342" y2="112" stroke="#475569" stroke-width="4"/>
+<path d="M326,108 Q342,122 358,114" fill="none" stroke="#475569" stroke-width="5"/>
+<text x="384" y="56" font-size="9" fill="#1e293b" text-anchor="start">Scraper</text>
+<rect x="14" y="44" width="216" height="92" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="122.0" y="71.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">1. Mechanical</text>
+<text x="122.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Tooth and tongue brushing: 73%</text>
+<text x="122.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Teeth only: 30%</text>
+<text x="122.0" y="106.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Full-mouth disinfection: to 90%</text>
+<text x="122.0" y="117.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental cleaning</text>
+<line x1="232" y1="104" x2="262" y2="128" stroke="#15803d" stroke-width="2"/>
+<polygon points="262.0,128.0 258.8,121.8 255.2,126.2" fill="#15803d"/>
+<rect x="428" y="44" width="198" height="92" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="527.0" y="71.0" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">2. Chemical</text>
+<text x="527.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorhexidine 0.2%: 43%</text>
+<text x="527.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Peroxide 3%: 90%, 8 hours</text>
+<text x="527.0" y="106.0" font-size="8.5" fill="#1e293b" text-anchor="middle">CPC, triclosan, oils,</text>
+<text x="527.0" y="117.5" font-size="8.5" fill="#1e293b" text-anchor="middle">chlorine dioxide</text>
+<line x1="426" y1="116" x2="380" y2="136" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="380.0,136.0 387.0,136.1 384.7,130.8" fill="#b91c1c"/>
+<rect x="14" y="156" width="216" height="92" fill="#eff6ff" stroke="#0369a1" stroke-width="1.2" rx="6"/>
+<text x="122" y="174" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Conversion</text>
+<circle cx="60" cy="206" r="15" fill="#bfdbfe" stroke="#0369a1" stroke-width="1.2"/>
+<text x="60" y="210" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Zn++</text>
+<text x="86" y="210" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="bold">+</text>
+<circle cx="110" cy="206" r="13" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+<text x="110" y="210" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">S--</text>
+<line x1="128" y1="206" x2="148" y2="206" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="148.0,206.0 141.6,203.1 141.6,208.9" fill="#0369a1"/>
+<text x="188" y="203" font-size="9" fill="#1e293b" text-anchor="middle">Nonvolatile</text>
+<text x="188" y="215" font-size="9" fill="#1e293b" text-anchor="middle">no smell</text>
+<text x="122" y="240" font-size="9" fill="#1e293b" text-anchor="middle">Zinc chloride: about 80%, 3 hours</text>
+<rect x="428" y="156" width="198" height="92" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="527.0" y="183.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">4. Masking</text>
+<text x="527.0" y="195.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Mint: short term only</text>
+<text x="527.0" y="206.5" font-size="8.5" fill="#1e293b" text-anchor="middle">More saliva dissolves gas</text>
+<text x="527.0" y="218.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Low pH: orange juice</text>
+<text x="527.0" y="229.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Not a cure</text>
+<rect x="14" y="266" width="300" height="56" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="164.0" y="286.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Halita: chemical and conversion together</text>
+<text x="164.0" y="298.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorhexidine 0.05%, CPC 0.05%</text>
+<text x="164.0" y="310.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Zinc lactate 0.14%, no alcohol</text>
+<rect x="326" y="266" width="300" height="56" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="476.0" y="286.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">If the odor persists</text>
+<text x="476.0" y="298.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Look for tonsil, lung, gut</text>
+<text x="476.0" y="310.0" font-size="8.5" fill="#1e293b" text-anchor="middle">or metabolic disease</text>
+<text x="320" y="340" font-size="9" fill="#64748b" text-anchor="middle">Percentages are reductions in sulfur gas; full-mouth disinfection is by organoleptic rating</text>
 </svg>"""
 }
 
@@ -21504,6 +21754,274 @@ FLASHCARDS = {
         {
             "q": "Can oral hygiene prevent pneumonia?",
             "a": "Yes, in high-risk hospital patients, in at least five trials [CCP p366]."
+        }
+    ],
+    "sys_ch19_halitosis_classification_pathogenesis": [
+        {
+            "q": "Define halitosis.",
+            "a": "Noticeably unpleasant odor exhaled in breathing [ECP p156]."
+        },
+        {
+            "q": "How does oral malodor differ from halitosis?",
+            "a": "Oral malodor arises only from the oral cavity [CCP p370; ECP p156]."
+        },
+        {
+            "q": "What is fetor oris?",
+            "a": "A synonym of halitosis [ECP p156]."
+        },
+        {
+            "q": "What causes morning breath?",
+            "a": "Less salivary flow and more putrefaction at night [CCP p370]."
+        },
+        {
+            "q": "Name the three classes by patient criteria.",
+            "a": "Genuine halitosis, pseudohalitosis and halitophobia [ECP p157]."
+        },
+        {
+            "q": "What is pseudohalitosis?",
+            "a": "A complaint of odor that others do not perceive [ECP p157]."
+        },
+        {
+            "q": "What is halitophobia?",
+            "a": "Persisting belief in halitosis after treatment; CCP uses it for imaginary odor [ECP p157; CCP p371]."
+        },
+        {
+            "q": "What percentage of halitosis is oral?",
+            "a": "85% in CCP and at least 90% in ECP [CCP p370; ECP p157]."
+        },
+        {
+            "q": "Who first discovered the volatile sulfides?",
+            "a": "Tonzetich [CCP p371]."
+        },
+        {
+            "q": "Name the three key sulfur gases.",
+            "a": "Hydrogen sulfide, methylmercaptan and dimethylsulfide [CCP p371; ECP p158]."
+        },
+        {
+            "q": "Which amino acid gives hydrogen sulfide?",
+            "a": "Cysteine [CCP p371]."
+        },
+        {
+            "q": "Which amino acid gives methylmercaptan?",
+            "a": "Methionine [CCP p371]."
+        },
+        {
+            "q": "Which enzyme forms cadaverine?",
+            "a": "Lysine decarboxylase [CCP p371]."
+        },
+        {
+            "q": "What is the social limit for sulfur compounds?",
+            "a": "75 parts per billion [CCP p370]."
+        },
+        {
+            "q": "Which bacteria are responsible?",
+            "a": "Gram-negative anaerobes with proteolytic activity [CCP p371]."
+        }
+    ],
+    "sys_ch19_causes_of_malodor": [
+        {
+            "q": "What are the main intraoral causes?",
+            "a": "Tongue coating, gingivitis and periodontitis [CCP p370]."
+        },
+        {
+            "q": "Why is the tongue important?",
+            "a": "Its papillae and crypts hold food, cells and bacteria [CCP p372]."
+        },
+        {
+            "q": "What is the area of the tongue dorsum?",
+            "a": "25 square centimeters [CCP p372]."
+        },
+        {
+            "q": "How does periodontitis affect tongue coating?",
+            "a": "It is six times more prevalent [CCP p372]."
+        },
+        {
+            "q": "How do sulfur compounds harm the periodontium?",
+            "a": "They increase epithelial permeability and methylmercaptan raises collagenase, IL-1 and cathepsin B [CCP p372]."
+        },
+        {
+            "q": "Why do they matter in implant surgery?",
+            "a": "They impede wound healing [CCP p372]."
+        },
+        {
+            "q": "Is the stomach a common cause?",
+            "a": "No, under 1% of cases [CCP p373]."
+        },
+        {
+            "q": "What is Zenker's diverticulum?",
+            "a": "An esophageal hernia that collects food, not separated from the mouth by a sphincter [CCP p373]."
+        },
+        {
+            "q": "What is ozena?",
+            "a": "Atrophic nasal mucosa with crusts caused by Klebsiella ozenae [CCP p372]."
+        },
+        {
+            "q": "What are tonsilloliths?",
+            "a": "Calculus formed in the crypts of the tonsils [CCP p372]."
+        },
+        {
+            "q": "What does a smell of rotten apples mean?",
+            "a": "Ketones of uncontrolled diabetes [CCP p375; ECP p157]."
+        },
+        {
+            "q": "What does a fishy odor mean?",
+            "a": "Kidney insufficiency or trimethylaminuria [CCP p373, p375; ECP p157]."
+        },
+        {
+            "q": "What does a sweet odor suggest?",
+            "a": "Liver insufficiency [CCP p375; ECP p157, p160-p161]."
+        },
+        {
+            "q": "Which antimicrobial can cause malodor?",
+            "a": "Metronidazole [CCP p373]."
+        },
+        {
+            "q": "When do sulfur compounds rise in women?",
+            "a": "About ovulation and in the perimenstrual period, two to four times [CCP p373]."
+        },
+        {
+            "q": "Why do dentures smell?",
+            "a": "The porous fitting surface retains bacteria, yeasts and debris [CCP p371]."
+        }
+    ],
+    "sys_ch19_diagnosis_of_malodor": [
+        {
+            "q": "What is the gold standard for halitosis?",
+            "a": "Organoleptic rating by a trained judge [CCP p374; ECP p160-p161]."
+        },
+        {
+            "q": "What is the CCP scale?",
+            "a": "0 no odor to 5 extremely foul odor [CCP p374]."
+        },
+        {
+            "q": "How does the ECP scale differ?",
+            "a": "It runs from 1, absence of odor, to 5 [ECP p158]."
+        },
+        {
+            "q": "What must patient and judge avoid?",
+            "a": "Fragrance, smoking, alcohol and garlic for 12 hours [CCP p375]."
+        },
+        {
+            "q": "Name the four samples smelled.",
+            "a": "Oral cavity, expired breath, tongue scraping and nasal breath [CCP p375]."
+        },
+        {
+            "q": "What if only nasal breath smells?",
+            "a": "Suspect a nasal or paranasal cause [CCP p375]."
+        },
+        {
+            "q": "What does a Halimeter measure?",
+            "a": "Hydrogen sulfide and methylmercaptan without separating them [CCP p375]."
+        },
+        {
+            "q": "What Halimeter reading is normal?",
+            "a": "100 ppb or lower [CCP p375]."
+        },
+        {
+            "q": "Why does the Halimeter correlate poorly with smell?",
+            "a": "It misses nonsulfur gases such as putrescine and cadaverine [CCP p375]."
+        },
+        {
+            "q": "What does BANA stand for?",
+            "a": "Benzoyl-DL-arginine-naphthylamide [ECP p158]."
+        },
+        {
+            "q": "Which bacteria give a positive BANA test?",
+            "a": "P. gingivalis, T. denticola and B. forsythus [ECP p158]."
+        },
+        {
+            "q": "Which enzyme does BANA detect?",
+            "a": "A trypsin-like enzyme [ECP p161]."
+        },
+        {
+            "q": "What is the Diamond probe?",
+            "a": "A Michigan O type probe with a sulfur sensor [ECP p159]."
+        },
+        {
+            "q": "What is the principle of chemiluminescence?",
+            "a": "Sulfur compounds react with a mercury compound and fluoresce [ECP p159]."
+        },
+        {
+            "q": "What is the wrist-lick test?",
+            "a": "The patient licks the wrist, lets it dry and smells it [CCP p374]."
+        },
+        {
+            "q": "Why not smell breath in cupped hands?",
+            "a": "Odor of skin and soap interferes [CCP p374]."
+        },
+        {
+            "q": "Which molecules have the lowest threshold?",
+            "a": "Skatole and methylmercaptan [CCP p373]."
+        },
+        {
+            "q": "What is anosmia?",
+            "a": "Lost or impaired smelling capacity, which disqualifies a judge [CCP p374]."
+        }
+    ],
+    "sys_ch19_treatment_of_malodor": [
+        {
+            "q": "Name the four treatment strategies.",
+            "a": "Mechanical reduction, chemical reduction, conversion to nonvolatile form and masking [CCP p377]."
+        },
+        {
+            "q": "How do you separate oral from nonoral origin?",
+            "a": "Compare the smell from the mouth and the nose [ECP p159]."
+        },
+        {
+            "q": "Which part of the tongue needs most cleaning?",
+            "a": "The posterior part, which has the most coating [CCP p378]."
+        },
+        {
+            "q": "How well do tooth and tongue brushing work?",
+            "a": "73% less sulfur gas for up to 1 hour, against 30% for teeth alone [CCP p378]."
+        },
+        {
+            "q": "What is the effect of one-stage full-mouth disinfection?",
+            "a": "Up to 90% lower organoleptic malodor [CCP p378]."
+        },
+        {
+            "q": "What is the effect of 0.2% chlorhexidine?",
+            "a": "43% less sulfur gas and over 50% better odor ratings [CCP p378]."
+        },
+        {
+            "q": "Give the composition of Halita.",
+            "a": "0.05% chlorhexidine, 0.05% cetylpyridinium chloride and 0.14% zinc lactate without alcohol [CCP p379; ECP p160]."
+        },
+        {
+            "q": "How does zinc act?",
+            "a": "It binds sulfur radicals so that the gas is not expressed [CCP p379; ECP p160]."
+        },
+        {
+            "q": "Why is zinc preferred to copper or mercury?",
+            "a": "It is relatively nontoxic, noncumulative and does not discolor [CCP p379]."
+        },
+        {
+            "q": "How long does 3% hydrogen peroxide act?",
+            "a": "90% less sulfur gas for 8 hours [CCP p379]."
+        },
+        {
+            "q": "How does chlorine dioxide work?",
+            "a": "It oxidizes sulfur gases and the amino acids methionine and cysteine [CCP p379]."
+        },
+        {
+            "q": "What is the cysteine challenge test?",
+            "a": "A cysteine rinse that raises hydrogen sulfide to prove an oral origin [CCP p378]."
+        },
+        {
+            "q": "How does the oil-water rinse work?",
+            "a": "Microorganisms adhere to oil droplets, helped by CPC [CCP p379]."
+        },
+        {
+            "q": "Why does orange juice help?",
+            "a": "Low pH increases the solubility of sulfur compounds for a short time [CCP p380]."
+        },
+        {
+            "q": "What does tea catechin do?",
+            "a": "It converts methylmercaptan into a nonvolatile product [CCP p379]."
+        },
+        {
+            "q": "Is masking a cure?",
+            "a": "No, its effect is short term [CCP p380]."
         }
     ]
 }

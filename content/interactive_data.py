@@ -5804,6 +5804,152 @@ CLASSIFICATION_PRESETS = {
                 "summary": "20% to 50% die (CCP p365)."
             }
         ]
+    },
+    "sys_ch19_halitosis_classification_pathogenesis": {
+        "title": "Types of Halitosis",
+        "types": [
+            {
+                "name": "Physiologic",
+                "badge": "Genuine",
+                "hemodynamics": "Foods, morning breath",
+                "summary": "No disease (CCP p370; ECP p157)."
+            },
+            {
+                "name": "Pathologic oral",
+                "badge": "Genuine",
+                "hemodynamics": "Tongue, pockets",
+                "summary": "85% to 90% (CCP p370; ECP p157)."
+            },
+            {
+                "name": "Pathologic extraoral",
+                "badge": "Genuine",
+                "hemodynamics": "Sinus, lung, metabolism",
+                "summary": "Refer (ECP p157, p159)."
+            },
+            {
+                "name": "Pseudohalitosis",
+                "badge": "Not perceived",
+                "hemodynamics": "Patient complains",
+                "summary": "Counseling (ECP p157)."
+            },
+            {
+                "name": "Halitophobia",
+                "badge": "Belief persists",
+                "hemodynamics": "After treatment",
+                "summary": "Psychologic help (ECP p157; CCP p371)."
+            }
+        ]
+    },
+    "sys_ch19_causes_of_malodor": {
+        "title": "Characteristic Odors",
+        "types": [
+            {
+                "name": "Rotten eggs",
+                "badge": "Sulfur gases",
+                "hemodynamics": "Oral cause",
+                "summary": "Volatile sulfur compounds (CCP p375)."
+            },
+            {
+                "name": "Rotten apples",
+                "badge": "Ketones",
+                "hemodynamics": "Diabetes",
+                "summary": "Uncontrolled (CCP p375; ECP p157)."
+            },
+            {
+                "name": "Dead mice, sweet",
+                "badge": "Aliphatic acids",
+                "hemodynamics": "Liver insufficiency",
+                "summary": "Also sulfur gases (CCP p375)."
+            },
+            {
+                "name": "Fish",
+                "badge": "Trimethylamine",
+                "hemodynamics": "Kidney or trimethylaminuria",
+                "summary": "Rare enzyme defect (CCP p373, p375)."
+            },
+            {
+                "name": "Acid, sweet",
+                "badge": "Not stated",
+                "hemodynamics": "Acute rheumatic fever",
+                "summary": "Table 11.1 (ECP p157)."
+            }
+        ]
+    },
+    "sys_ch19_diagnosis_of_malodor": {
+        "title": "Tests for Malodor",
+        "types": [
+            {
+                "name": "Organoleptic",
+                "badge": "Gold standard",
+                "hemodynamics": "Trained judge",
+                "summary": "Scale 0 to 5 (CCP p374)."
+            },
+            {
+                "name": "Halimeter",
+                "badge": "Sulfides together",
+                "hemodynamics": "100 ppb or lower is normal",
+                "summary": "Alcohol disturbs it (CCP p375; ECP p158)."
+            },
+            {
+                "name": "Gas chromatography",
+                "badge": "Each gas",
+                "hemodynamics": "Nonoral causes",
+                "summary": "OralChroma is portable (CCP p375)."
+            },
+            {
+                "name": "BANA",
+                "badge": "Trypsin-like enzyme",
+                "hemodynamics": "Color change",
+                "summary": "Three anaerobes (ECP p158-p159)."
+            },
+            {
+                "name": "Chemiluminescence",
+                "badge": "Mercury compound",
+                "hemodynamics": "Fluorescence",
+                "summary": "Very sensitive (ECP p159)."
+            },
+            {
+                "name": "Diamond probe",
+                "badge": "Sulfur sensor",
+                "hemodynamics": "Pocket or tongue",
+                "summary": "Michigan O tip (ECP p159)."
+            }
+        ]
+    },
+    "sys_ch19_treatment_of_malodor": {
+        "title": "Treatment and Its Effect",
+        "types": [
+            {
+                "name": "Tooth and tongue brushing",
+                "badge": "Mechanical",
+                "hemodynamics": "73% less gas",
+                "summary": "Up to 1 hour (CCP p378)."
+            },
+            {
+                "name": "Full-mouth disinfection",
+                "badge": "Mechanical, chemical",
+                "hemodynamics": "Up to 90%",
+                "summary": "Organoleptic (CCP p378)."
+            },
+            {
+                "name": "Chlorhexidine 0.2%",
+                "badge": "Chemical",
+                "hemodynamics": "43% less gas",
+                "summary": "High substantivity (CCP p378)."
+            },
+            {
+                "name": "Zinc chloride",
+                "badge": "Conversion",
+                "hemodynamics": "About 80%",
+                "summary": "3 hours (CCP p379)."
+            },
+            {
+                "name": "Mint lozenge",
+                "badge": "Masking",
+                "hemodynamics": "Short term",
+                "summary": "No cure (CCP p380)."
+            }
+        ]
     }
 }
 
@@ -12934,6 +13080,134 @@ COMPARISON_PAIRS = [
                 "Oxidative and hydrolytic enzymes"
             ]
         ]
+    },
+    {
+        "id": "comp_genuine_halitosis_vs_pseudohalitosis_vs_halitophobia",
+        "title": "Genuine Halitosis vs Pseudohalitosis vs Halitophobia",
+        "table": [
+            [
+                "**Feature**",
+                "**Genuine halitosis**",
+                "**Pseudohalitosis**",
+                "**Halitophobia**"
+            ],
+            [
+                "**Odor noticed by others**",
+                "Yes",
+                "No",
+                "No longer, after treatment"
+            ],
+            [
+                "**Patient's belief**",
+                "Correct",
+                "Complains stubbornly",
+                "Persists after treatment"
+            ],
+            [
+                "**Management**",
+                "Treat the cause",
+                "Counseling, simple hygiene",
+                "Psychologist or psychiatrist (CCP)"
+            ]
+        ]
+    },
+    {
+        "id": "comp_intraoral_vs_extraoral_malodor",
+        "title": "Intraoral vs Extraoral Malodor",
+        "table": [
+            [
+                "**Feature**",
+                "**Intraoral**",
+                "**Extraoral**"
+            ],
+            [
+                "**Share**",
+                "85% (CCP); at least 90% (ECP)",
+                "The minority; 10% (ECP)"
+            ],
+            [
+                "**Main sources**",
+                "Tongue coating, pockets",
+                "Sinus, tonsils, lungs, metabolism"
+            ],
+            [
+                "**Main gases**",
+                "Volatile sulfur compounds",
+                "Ketones, ammonium, trimethylamine"
+            ],
+            [
+                "**Who treats**",
+                "Dentist or periodontist",
+                "Concerned specialist"
+            ]
+        ]
+    },
+    {
+        "id": "comp_organoleptic_rating_vs_halimeter_vs_gas_chromatography",
+        "title": "Organoleptic Rating vs Halimeter vs Gas Chromatography",
+        "table": [
+            [
+                "**Feature**",
+                "**Organoleptic**",
+                "**Halimeter**",
+                "**Gas chromatography**"
+            ],
+            [
+                "**Detects**",
+                "All odors",
+                "Sulfides, not separated",
+                "Each volatile compound"
+            ],
+            [
+                "**Objective**",
+                "No, judge dependent",
+                "Yes, in ppb",
+                "Yes, most detailed"
+            ],
+            [
+                "**Availability**",
+                "Any clinic",
+                "Portable",
+                "Centers; OralChroma is portable"
+            ],
+            [
+                "**Main weakness**",
+                "Needs a tested judge, repeated visits",
+                "Misses diamines; alcohol interferes",
+                "Elaborate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_chlorhexidine_vs_zinc_rinses_for_malodor",
+        "title": "Chlorhexidine vs Zinc Rinses for Malodor",
+        "table": [
+            [
+                "**Feature**",
+                "**Chlorhexidine**",
+                "**Zinc salts**"
+            ],
+            [
+                "**Action**",
+                "Kills bacteria by membrane disruption",
+                "Binds sulfur, gas becomes nonvolatile"
+            ],
+            [
+                "**Effect on sulfur gas**",
+                "43% lower (0.2%)",
+                "About 80% lower for 3 hours"
+            ],
+            [
+                "**Special merit**",
+                "High substantivity",
+                "Nontoxic, noncumulative, no discoloration"
+            ],
+            [
+                "**Together**",
+                "Synergistic in Halita",
+                "Synergistic in Halita"
+            ]
+        ]
     }
 ]
 
@@ -14064,6 +14338,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "A lung infection starts after some days.",
         "diagnosis": "Hospital-acquired pneumonia from aspirated respiratory pathogens.",
         "viva_pearl": "Brushing and rinses lower the risk (CCP p366)."
+    },
+    {
+        "id": "spot_coated_tongue",
+        "title": "Thick White-Brown Coating on the Back of the Tongue",
+        "clue": "The patient complains of a smell of rotten eggs.",
+        "diagnosis": "Tongue coating producing volatile sulfur compounds.",
+        "viva_pearl": "Clean gently, as far back as possible (CCP p372, p378)."
+    },
+    {
+        "id": "spot_halimeter",
+        "title": "Box With a Digital Reading and a Drinking Straw",
+        "clue": "The number is in parts per billion.",
+        "diagnosis": "Halimeter, a portable sulfide monitor.",
+        "viva_pearl": "100 ppb or lower means no malodor (CCP p375)."
+    },
+    {
+        "id": "spot_bana_card",
+        "title": "Saliva on a Test Compound That Changes Color",
+        "clue": "It looks for an enzyme, not a gas.",
+        "diagnosis": "Positive BANA test.",
+        "viva_pearl": "P. gingivalis, T. denticola, B. forsythus (ECP p158-p159)."
+    },
+    {
+        "id": "spot_wrist_lick",
+        "title": "Patient Licks the Wrist and Waits",
+        "clue": "It is then smelled when dry.",
+        "diagnosis": "Self-test of saliva odor.",
+        "viva_pearl": "Better than cupped hands (CCP p374)."
+    },
+    {
+        "id": "spot_sulfur_probe",
+        "title": "Periodontal Probe Wired to a Control Unit",
+        "clue": "The tip responds to sulfides in the pocket.",
+        "diagnosis": "Diamond probe (Perio 2000).",
+        "viva_pearl": "Can be placed on the tongue too (ECP p159)."
     }
 ]
 
