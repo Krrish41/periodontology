@@ -770,6 +770,94 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Loose, drifted, dull, depressible (CCP p160)."
             }
         ]
+    },
+    "nonsurg_ch49_phase_i_objectives_sequence": {
+        "title": "Seven Steps of Phase I Therapy",
+        "types": [
+            {
+                "name": "Limited plaque control instruction",
+                "badge": "Step 1",
+                "hemodynamics": "First appointment",
+                "summary": "Toothbrush only, on smooth and regular surfaces (CCP p764)."
+            },
+            {
+                "name": "Supragingival calculus removal",
+                "badge": "Step 2",
+                "hemodynamics": "Scalers, curettes, ultrasonics",
+                "summary": "Clears the way for restorations and hygiene (CCP p764)."
+            },
+            {
+                "name": "Recontour restorations and crowns",
+                "badge": "Step 3",
+                "hemodynamics": "Burs or diamond-coated files",
+                "summary": "Miniflap may be needed for subgingival overhangs (CCP p765)."
+            },
+            {
+                "name": "Obturation of carious lesions",
+                "badge": "Step 4",
+                "hemodynamics": "Final or temporary",
+                "summary": "Caries is an infection and a bacterial reservoir (CCP p765)."
+            },
+            {
+                "name": "Comprehensive plaque control",
+                "badge": "Step 5",
+                "hemodynamics": "Brush, floss, other aids",
+                "summary": "All supragingival areas (CCP p765)."
+            },
+            {
+                "name": "Subgingival root treatment",
+                "badge": "Step 6",
+                "hemodynamics": "Scaling and root planing",
+                "summary": "Smooth, regular contours on all surfaces (CCP p765)."
+            },
+            {
+                "name": "Tissue reevaluation",
+                "badge": "Step 7",
+                "hemodynamics": "Pockets reprobed",
+                "summary": "Decides whether surgery is indicated (CCP p765)."
+            }
+        ]
+    },
+    "nonsurg_ch49_phase_i_healing_referral": {
+        "title": "Factors in the Decision to Refer",
+        "types": [
+            {
+                "name": "5-mm standard",
+                "badge": "Main guideline",
+                "hemodynamics": "5 mm or greater",
+                "summary": "Attachment loss at reevaluation; about half the support remains (CCP p766)."
+            },
+            {
+                "name": "Extent and root length",
+                "badge": "Factors 1 and 2",
+                "hemodynamics": "Short roots worse",
+                "summary": "Deep localized loss suggests reconstructive techniques (CCP p766)."
+            },
+            {
+                "name": "Hypermobility",
+                "badge": "Factor 3",
+                "hemodynamics": "Guarded prognosis",
+                "summary": "Suggests a more guarded prognosis (CCP p766)."
+            },
+            {
+                "name": "Difficult instrumentation",
+                "badge": "Factor 4",
+                "hemodynamics": "Deep pockets, furcations",
+                "summary": "Makes scaling and root planing much harder (CCP p766)."
+            },
+            {
+                "name": "Restorative work, age",
+                "badge": "Factors 5 and 6",
+                "hemodynamics": "Young: more aggressive",
+                "summary": "Prognosis matters before extensive restorations (CCP p766-p767)."
+            },
+            {
+                "name": "No resolution",
+                "badge": "Factor 7",
+                "hemodynamics": "Inflammation persists",
+                "summary": "Further therapy may be necessary (CCP p767)."
+            }
+        ]
     }
 }
 
@@ -2097,6 +2185,27 @@ COMPARISON_PAIRS = [
                 "0 to 6"
             ]
         ]
+    },
+    {
+        "id": "comp_limited_comprehensive_plaque_instruction",
+        "title": "Limited vs Comprehensive Plaque Control Instruction",
+        "table": [
+            [
+                "**Step**",
+                "1, first appointment",
+                "5, after calculus, restorations and caries"
+            ],
+            [
+                "**Aids**",
+                "Toothbrush only",
+                "Brush, floss and other aids"
+            ],
+            [
+                "**Surfaces**",
+                "Smooth and regular",
+                "All supragingival areas"
+            ]
+        ]
     }
 ]
 
@@ -2471,6 +2580,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Markings at 2, 4, 6, 8, 10 and 12 mm.",
         "diagnosis": "NIDR probe.",
         "viva_pearl": "Inserted 2 mm and swept for the gingival bleeding assessment (CCP p156)."
+    },
+    {
+        "id": "spot_overhanging_amalgam_bleeding",
+        "title": "Overhanging Amalgam With Profuse Bleeding",
+        "clue": "Rough, overcontoured proximal amalgam on a maxillary first molar; gentle probing gives extreme bleeding.",
+        "diagnosis": "Plaque-retentive overhang with severe local inflammation.",
+        "viva_pearl": "Correct it in step 3 of Phase I therapy; maximal healing is impossible while it remains (CCP p765-p766)."
+    },
+    {
+        "id": "spot_five_mm_standard",
+        "title": "Probe Reading 5 mm From the CEJ at Reevaluation",
+        "clue": "Attachment loss of 5 mm, four weeks after scaling and root planing.",
+        "diagnosis": "Candidate for referral by the 5-mm standard.",
+        "viva_pearl": "Root about 13 mm, crest 2 mm below the pocket base, so about half the support remains (CCP p766)."
     }
 ]
 

@@ -3246,6 +3246,87 @@ _SCHEMATICS = {
 <rect x="350" y="262" width="12" height="10" fill="#93c5fd" stroke="#475569" stroke-width="1.2" rx="0"/>
 <text x="384" y="271" font-size="9" fill="#1e293b" text-anchor="middle">White</text>
 <text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Percentage of adolescents; attachment loss over 3 mm</text>
+</svg>""",
+    "nonsurg_ch49_phase_i_objectives_sequence": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sequence of Procedures in Phase I Therapy (CCP p764-p765)</text>
+<rect x="20" y="44" width="134" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="87" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Limited plaque</text>
+<text x="87" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">control instruction:</text>
+<text x="87" y="83.5" font-size="8.5" fill="#1e293b" text-anchor="middle">toothbrush only</text>
+<line x1="155" y1="75" x2="172" y2="75" stroke="#475569" stroke-width="1.6"/>
+<polygon points="172.0,75.0 165.6,72.1 165.6,77.9" fill="#475569"/>
+<rect x="174" y="44" width="134" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="241" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Supragingival</text>
+<text x="241" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">calculus removal</text>
+<line x1="309" y1="75" x2="326" y2="75" stroke="#475569" stroke-width="1.6"/>
+<polygon points="326.0,75.0 319.6,72.1 319.6,77.9" fill="#475569"/>
+<rect x="328" y="44" width="134" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="395" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Recontour</text>
+<text x="395" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">defective restorations</text>
+<text x="395" y="83.5" font-size="8.5" fill="#1e293b" text-anchor="middle">and crowns</text>
+<line x1="463" y1="75" x2="480" y2="75" stroke="#475569" stroke-width="1.6"/>
+<polygon points="480.0,75.0 473.6,72.1 473.6,77.9" fill="#475569"/>
+<rect x="482" y="44" width="134" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="549" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Obturate caries</text>
+<text x="549" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">final or temporary</text>
+<text x="549" y="83.5" font-size="8.5" fill="#1e293b" text-anchor="middle">restoration</text>
+<line x1="549" y1="107" x2="549" y2="128" stroke="#475569" stroke-width="1.6"/>
+<polygon points="549.0,128.0 551.9,121.6 546.1,121.6" fill="#475569"/>
+<rect x="174" y="130" width="134" height="62" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="241" y="145" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">7. Reevaluation</text>
+<text x="241" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">reprobe pockets</text>
+<text x="241" y="169.5" font-size="8.5" fill="#1e293b" text-anchor="middle">about 4 weeks</text>
+<line x1="326" y1="161" x2="310" y2="161" stroke="#475569" stroke-width="1.6"/>
+<polygon points="310.0,161.0 316.4,163.9 316.4,158.1" fill="#475569"/>
+<rect x="328" y="130" width="134" height="62" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="395" y="145" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">6. Subgingival</text>
+<text x="395" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">calculus removal and</text>
+<text x="395" y="169.5" font-size="8.5" fill="#1e293b" text-anchor="middle">root planing</text>
+<line x1="480" y1="161" x2="464" y2="161" stroke="#475569" stroke-width="1.6"/>
+<polygon points="464.0,161.0 470.4,163.9 470.4,158.1" fill="#475569"/>
+<rect x="482" y="130" width="134" height="62" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="549" y="145" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">5. Comprehensive</text>
+<text x="549" y="158" font-size="8.5" fill="#1e293b" text-anchor="middle">plaque control: brush,</text>
+<text x="549" y="169.5" font-size="8.5" fill="#1e293b" text-anchor="middle">floss, other aids</text>
+<line x1="215" y1="193" x2="130" y2="218" stroke="#475569" stroke-width="1.6"/>
+<polygon points="130.0,218.0 136.9,218.9 135.3,213.5" fill="#475569"/>
+<line x1="260" y1="193" x2="330" y2="218" stroke="#475569" stroke-width="1.6"/>
+<polygon points="330.0,218.0 324.9,213.2 323.0,218.5" fill="#475569"/>
+<rect x="30" y="220" width="200" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="130" y="235" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Healthy tissue</text>
+<text x="130" y="248" font-size="8.5" fill="#1e293b" text-anchor="middle">maintenance</text>
+<rect x="250" y="220" width="330" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="415" y="235" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pocket persists, plaque control good, no overt inflammation</text>
+<text x="415" y="248" font-size="8.5" fill="#1e293b" text-anchor="middle">surgical phase (Phase II)</text>
+<text x="320" y="288" font-size="9" fill="#64748b" text-anchor="middle">Floss waits until calculus and overhangs are removed (step 1 to step 5)</text>
+</svg>""",
+    "nonsurg_ch49_phase_i_healing_referral": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The 5-mm Standard for Referral (CCP p766)</text>
+<rect x="150" y="186" width="300" height="114" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4" rx="3"/>
+<rect x="272" y="44" width="56" height="44" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="9"/>
+<path d="M275,88 L325,88 L309,270 L291,270 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<text x="158" y="180" font-size="9" fill="#6d28d9" text-anchor="start" font-weight="bold">Alveolar crest</text>
+<line x1="240" y1="88" x2="360" y2="88" stroke="#0369a1" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="234" y="91" font-size="9" fill="#0369a1" text-anchor="end" font-weight="bold">CEJ</text>
+<line x1="240" y1="158" x2="360" y2="158" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="234" y="161" font-size="9" fill="#b91c1c" text-anchor="end" font-weight="bold">Pocket base</text>
+<line x1="346" y1="92" x2="346" y2="156" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="346.0,156.0 348.9,149.6 343.1,149.6" fill="#b91c1c"/>
+<text x="354" y="126" font-size="9" fill="#b91c1c" text-anchor="start" font-weight="bold">5 mm attachment loss</text>
+<line x1="346" y1="160" x2="346" y2="184" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="346.0,184.0 348.9,177.6 343.1,177.6" fill="#6d28d9"/>
+<text x="354" y="176" font-size="9" fill="#6d28d9" text-anchor="start" font-weight="bold">2 mm to the crest</text>
+<line x1="490" y1="88" x2="490" y2="270" stroke="#475569" stroke-width="1.4"/>
+<line x1="484" y1="88" x2="496" y2="88" stroke="#475569" stroke-width="1.4"/>
+<line x1="484" y1="270" x2="496" y2="270" stroke="#475569" stroke-width="1.4"/>
+<text x="502" y="176" font-size="9" fill="#1e293b" text-anchor="start">Root about</text>
+<text x="502" y="188" font-size="9" fill="#1e293b" text-anchor="start">13 mm</text>
+<text x="212" y="236" font-size="9" fill="#1e293b" text-anchor="middle">Only about half</text>
+<text x="212" y="248" font-size="9" fill="#1e293b" text-anchor="middle">the root support</text>
+<text x="212" y="260" font-size="9" fill="#1e293b" text-anchor="middle">remains</text>
+<text x="320" y="313" font-size="9" fill="#64748b" text-anchor="middle">5 mm or greater at reevaluation: consider referral</text>
 </svg>"""
 }
 
@@ -6800,6 +6881,106 @@ FLASHCARDS = {
         {
             "q": "In which group is it commoner?",
             "a": "African Americans, 2.05% against 0.14% in whites [CCP p168]."
+        }
+    ],
+    "nonsurg_ch49_phase_i_objectives_sequence": [
+        {
+            "q": "What is Phase I therapy?",
+            "a": "The first step in the chronologic sequence of procedures that constitute periodontal treatment [CCP p762]."
+        },
+        {
+            "q": "Its objective?",
+            "a": "To alter or eliminate the microbial etiology and contributing factors [CCP p762]."
+        },
+        {
+            "q": "Four synonyms?",
+            "a": "Initial, nonsurgical, cause-related, etiotropic phase [CCP p762]."
+        },
+        {
+            "q": "Specific aim for every patient?",
+            "a": "Effective plaque control [CCP p762]."
+        },
+        {
+            "q": "Step 1?",
+            "a": "Limited plaque control instruction, toothbrush only [CCP p764]."
+        },
+        {
+            "q": "Step 2?",
+            "a": "Supragingival removal of calculus [CCP p764]."
+        },
+        {
+            "q": "Step 3?",
+            "a": "Recontouring defective restorations and crowns [CCP p765]."
+        },
+        {
+            "q": "Step 4?",
+            "a": "Obturation of carious lesions [CCP p765]."
+        },
+        {
+            "q": "Step 5?",
+            "a": "Comprehensive plaque control instruction [CCP p765]."
+        },
+        {
+            "q": "Step 6?",
+            "a": "Subgingival root treatment [CCP p765]."
+        },
+        {
+            "q": "Step 7?",
+            "a": "Tissue reevaluation [CCP p765]."
+        },
+        {
+            "q": "What is disinfection treatment?",
+            "a": "Root planing in one long or two consecutive-day appointments with antimicrobials [CCP p764]."
+        }
+    ],
+    "nonsurg_ch49_phase_i_healing_referral": [
+        {
+            "q": "Reduction in bleeding after scaling and root planing?",
+            "a": "Up to 80% [CCP p765]."
+        },
+        {
+            "q": "Mean probing depth reduction?",
+            "a": "2 to 3 mm [CCP p765]."
+        },
+        {
+            "q": "Reduction in pockets of 4 mm or more?",
+            "a": "52% to 80% [CCP p765]."
+        },
+        {
+            "q": "How does the pocket heal?",
+            "a": "By a long junctional epithelium [CCP p765]."
+        },
+        {
+            "q": "When does the epithelium reappear?",
+            "a": "1 to 2 weeks [CCP p765; ECP p358]."
+        },
+        {
+            "q": "When is reevaluation done?",
+            "a": "About 4 weeks [CCP p765]; not before 2 weeks [ECP p358]."
+        },
+        {
+            "q": "Two sequelae to warn about?",
+            "a": "Root hypersensitivity and gingival recession [CCP p765]."
+        },
+        {
+            "q": "State the 5-mm standard.",
+            "a": "Attachment loss of 5 mm or greater at reevaluation, consider referral [CCP p766]."
+        },
+        {
+            "q": "Typical root length used in the rule?",
+            "a": "About 13 mm [CCP p766]."
+        },
+        {
+            "q": "Distance from pocket base to crest?",
+            "a": "About 2 mm [CCP p766]."
+        },
+        {
+            "q": "Depths with limited success even for specialists?",
+            "a": "9 mm or greater [CCP p767]."
+        },
+        {
+            "q": "Why refer a young patient with extensive loss?",
+            "a": "The disease is likely to be more aggressive [CCP p767]."
         }
     ]
 }

@@ -1501,18 +1501,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 46,
-    "readingTime": "46 min read",
+    "id": "phase-i-periodontal-therapy-objectives-rationale-treatment-sessions-sequence-of-procedures",
+    "title": "Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 80,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/phase-i-periodontal-therapy-objectives-rationale-treatment-sessions-sequence-of-procedures",
+    "order": 80,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "phase-i-periodontal-therapy-objectives-rationale-treatment-sessions-sequence-of-procedures"
+    ]
+  },
+  {
+    "id": "phase-i-periodontal-therapy-results-healing-reevaluation-decision-to-refer-for-specialist-treatment",
+    "title": "Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 81,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/phase-i-periodontal-therapy-results-healing-reevaluation-decision-to-refer-for-specialist-treatment",
+    "order": 81,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "phase-i-periodontal-therapy-results-healing-reevaluation-decision-to-refer-for-specialist-treatment"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 47,
+    "readingTime": "47 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 82,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 80,
+    "order": 82,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

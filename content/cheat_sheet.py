@@ -643,6 +643,24 @@ CHAPTERS = [
 | Table 8-2 | Lines shifted between columns `[p158]` | -- | Check the page |
 | Plaque, calculus, mobility, CPITN indices | Not described | Described `[p81-p86]` | ECP only |
 | Diagnostic tests, risk, surveys | Described `[p152-p169]` | Not described | CCP only |"""
+            },
+            {
+                "title": "25. Nonsurgical Therapy, Ch 49 Phase I Therapy: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Steps in Phase I therapy | **7** | `[CCP p764-p765]` |
+| Disinfection approach | One long visit or **2** on consecutive days | `[CCP p764, p767]` |
+| Bleeding on probing | Up to **80%** reduction | `[CCP p765]` |
+| Mean probing depth | Reduced by **2-3 mm** | `[CCP p765]` |
+| Pockets 4 mm or deeper | Reduced by **52-80%** | `[CCP p765]` |
+| Epithelium reappears; inflammation reduced | **1-2 weeks**; **3-4 weeks** | `[CCP p765]` |
+| 5-mm standard | Root **13 mm**, crest **2 mm** below pocket base, half the support left | `[CCP p766]` |
+| Specialist success | **6-8 mm** good; **9 mm** or more limited | `[CCP p767]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Reevaluation | About **4 weeks** `[p765]` | Not earlier than **2 weeks**, longer before deciding on surgery `[p358]` | Conflict kept |
+| Phase I therapy as a chapter | Chapter 49 | No chapter; scaling and root planing keyed as initial treatment `[p350]` | CCP fuller |"""
             }
         ],
         "comparisons": [],
