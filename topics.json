@@ -2337,18 +2337,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 66,
-    "readingTime": "66 min read",
+    "id": "treatment-of-drug-associated-gingival-enlargement-drug-substitution-plaque-control-gingivectomy-flap",
+    "title": "Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 124,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/treatment-of-drug-associated-gingival-enlargement-drug-substitution-plaque-control-gingivectomy-flap",
+    "order": 124,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "treatment-of-drug-associated-gingival-enlargement-drug-substitution-plaque-control-gingivectomy-flap"
+    ]
+  },
+  {
+    "id": "treatment-of-inflammatory-leukemic-pregnancy-pubertal-gingival-enlargement-and-recurrence",
+    "title": "Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 125,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/treatment-of-inflammatory-leukemic-pregnancy-pubertal-gingival-enlargement-and-recurrence",
+    "order": 125,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "treatment-of-inflammatory-leukemic-pregnancy-pubertal-gingival-enlargement-and-recurrence"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 67,
+    "readingTime": "67 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 126,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 124,
+    "order": 126,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

@@ -5260,6 +5260,110 @@ _SCHEMATICS = {
 <text x="566.0" y="224.5" font-size="8.5" fill="#1e293b" text-anchor="middle">bleeding points</text>
 <text x="320" y="280" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Superficial work only: never near bone, never on the root, not with a poorly shielded pacemaker</text>
 <text x="320.0" y="310" font-size="9" fill="#64748b" text-anchor="middle">Keep the tip moving; electrode shapes are schematic</text>
+</svg>""",
+    "surg_ch63_drug_enlargement_treatment": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Drug-Associated Enlargement: Stepwise Treatment (after CCP p960-p961)</text>
+<rect x="200" y="40" width="240" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="55" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Nonsurgical care</text>
+<text x="320.0" y="67.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Drug substitution with the physician</text>
+<text x="320.0" y="78.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Hygiene, chlorhexidine, scaling</text>
+<text x="320.0" y="90.0" font-size="8.5" fill="#1e293b" text-anchor="middle">and root planing, recalls</text>
+<line x1="320" y1="102" x2="320" y2="122" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,122.0 322.9,115.6 317.1,115.6" fill="#475569"/>
+<rect x="220" y="124" width="200" height="34" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="139" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">2. Reevaluate</text>
+<text x="320.0" y="151.0" font-size="8.5" fill="#1e293b" text-anchor="middle">6 to 12 months after a new drug</text>
+<line x1="220" y1="141" x2="162" y2="168" stroke="#475569" stroke-width="1.6"/>
+<polygon points="162.0,168.0 169.0,168.0 166.5,162.7" fill="#475569"/>
+<line x1="420" y1="141" x2="478" y2="168" stroke="#475569" stroke-width="1.6"/>
+<polygon points="478.0,168.0 473.5,162.7 471.0,168.0" fill="#475569"/>
+<rect x="40" y="170" width="170" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="125.0" y="185" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Regresses</text>
+<text x="125.0" y="197.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Maintain hygiene</text>
+<text x="125.0" y="208.5" font-size="8.5" fill="#1e293b" text-anchor="middle">and recalls</text>
+<rect x="430" y="170" width="170" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="515.0" y="185" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Persists</text>
+<text x="515.0" y="197.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Surgery is</text>
+<text x="515.0" y="208.5" font-size="8.5" fill="#1e293b" text-anchor="middle">indicated</text>
+<line x1="430" y1="205" x2="330" y2="236" stroke="#475569" stroke-width="1.6"/>
+<polygon points="330.0,236.0 336.9,236.9 335.2,231.3" fill="#475569"/>
+<line x1="515" y1="216" x2="515" y2="236" stroke="#475569" stroke-width="1.6"/>
+<polygon points="515.0,236.0 517.9,229.6 512.1,229.6" fill="#475569"/>
+<rect x="220" y="238" width="190" height="74" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="315.0" y="253" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Gingivectomy</text>
+<text x="315.0" y="265.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Up to six teeth</text>
+<text x="315.0" y="276.5" font-size="8.5" fill="#1e293b" text-anchor="middle">No attachment loss</text>
+<text x="315.0" y="288.0" font-size="8.5" fill="#1e293b" text-anchor="middle">At least 3 mm keratinized</text>
+<text x="315.0" y="299.5" font-size="8.5" fill="#1e293b" text-anchor="middle">tissue remains</text>
+<rect x="424" y="238" width="190" height="74" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="519.0" y="253" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Periodontal flap</text>
+<text x="519.0" y="265.0" font-size="8.5" fill="#1e293b" text-anchor="middle">More than six teeth</text>
+<text x="519.0" y="276.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Osseous defects</text>
+<text x="519.0" y="288.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Limited keratinized</text>
+<text x="519.0" y="299.5" font-size="8.5" fill="#1e293b" text-anchor="middle">tissue</text>
+<line x1="315" y1="312" x2="315" y2="332" stroke="#475569" stroke-width="1.6"/>
+<polygon points="315.0,332.0 317.9,325.6 312.1,325.6" fill="#475569"/>
+<line x1="515" y1="312" x2="515" y2="332" stroke="#475569" stroke-width="1.6"/>
+<polygon points="515.0,332.0 517.9,325.6 512.1,325.6" fill="#475569"/>
+<line x1="120" y1="216" x2="120" y2="332" stroke="#475569" stroke-width="1.6"/>
+<polygon points="120.0,332.0 122.9,325.6 117.1,325.6" fill="#475569"/>
+<rect x="40" y="334" width="574" height="38" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="327.0" y="349" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">3. Maintenance</text>
+<text x="327.0" y="361.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Hygiene, chlorhexidine, recalls, night bite guard; repeat surgery if needed</text>
+<text x="320.0" y="390" font-size="9" fill="#64748b" text-anchor="middle">Never stop or change the drug without the physician</text>
+</svg>""",
+    "surg_ch63_other_enlargements_recurrence": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Other Enlargements: Treatment and Recurrence (after CCP p958, p963-p965)</text>
+<rect x="14" y="42" width="118" height="100" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="73.0" y="57" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Inflammatory</text>
+<text x="73.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Soft: scale and</text>
+<text x="73.0" y="80.5" font-size="8.5" fill="#1e293b" text-anchor="middle">root plane</text>
+<text x="73.0" y="92.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibrotic: excise</text>
+<text x="73.0" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">or raise a flap</text>
+<rect x="138" y="42" width="118" height="100" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="197.0" y="57" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Tumorlike</text>
+<text x="197.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scale beneath</text>
+<text x="197.0" y="80.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Cut at the base</text>
+<text x="197.0" y="92.0" font-size="8.5" fill="#1e293b" text-anchor="middle">#12 blade</text>
+<text x="197.0" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Pack 1 week</text>
+<rect x="262" y="42" width="118" height="100" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="321.0" y="57" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Leukemic</text>
+<text x="321.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood tests first</text>
+<text x="321.0" y="80.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Small areas</text>
+<text x="321.0" y="92.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Topical anesthesia</text>
+<text x="321.0" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Antibiotic cover</text>
+<rect x="386" y="42" width="118" height="100" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="445.0" y="57" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Pregnancy</text>
+<text x="445.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Remove irritants</text>
+<text x="445.0" y="80.5" font-size="8.5" fill="#1e293b" text-anchor="middle">early; excise if</text>
+<text x="445.0" y="92.0" font-size="8.5" fill="#1e293b" text-anchor="middle">it hinders chewing</text>
+<text x="445.0" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">or disfigures</text>
+<rect x="510" y="42" width="118" height="100" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="569.0" y="57" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Puberty</text>
+<text x="569.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scale, curette</text>
+<text x="569.0" y="80.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque control</text>
+<text x="569.0" y="92.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Surgery only</text>
+<text x="569.0" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">if severe</text>
+<text x="320" y="172" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">When it comes back, ask when</text>
+<line x1="40" y1="200" x2="600" y2="200" stroke="#475569" stroke-width="2.4"/>
+<circle cx="110" cy="200" r="6" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<circle cx="320" cy="200" r="6" fill="#b45309" stroke="#7c2d12" stroke-width="1.2"/>
+<circle cx="530" cy="200" r="6" fill="#0369a1" stroke="#0c4a6e" stroke-width="1.2"/>
+<rect x="20" y="218" width="180" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="110.0" y="233" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Immediately</text>
+<text x="110.0" y="245.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Irritants left behind:</text>
+<text x="110.0" y="256.5" font-size="8.5" fill="#1e293b" text-anchor="middle">food impaction, overhangs</text>
+<rect x="230" y="218" width="180" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="233" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">During healing</text>
+<text x="320.0" y="245.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Red beadlike masses:</text>
+<text x="320.0" y="256.5" font-size="8.5" fill="#1e293b" text-anchor="middle">calculus fragment on the root</text>
+<rect x="440" y="218" width="180" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="530.0" y="233" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">After healing</text>
+<text x="530.0" y="245.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Inadequate plaque</text>
+<text x="530.0" y="256.5" font-size="8.5" fill="#1e293b" text-anchor="middle">control by the patient</text>
+<text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Familial, hereditary and idiopathic types recur even when all irritants are removed</text>
 </svg>"""
 }
 
@@ -11238,6 +11342,122 @@ FLASHCARDS = {
         {
             "q": "Chemicals used for gingivectomy?",
             "a": "5% paraformaldehyde or potassium hydroxide [CCP p955; ECP p399]."
+        }
+    ],
+    "surg_ch63_drug_enlargement_treatment": [
+        {
+            "q": "Which three drug groups cause gingival enlargement?",
+            "a": "Anticonvulsants, calcium channel blockers and cyclosporine [CCP p959]."
+        },
+        {
+            "q": "What are the two components of drug-associated enlargement?",
+            "a": "Fibrotic, caused by the drug, and inflammatory, caused by plaque [CCP p959]."
+        },
+        {
+            "q": "What is the first step in treatment?",
+            "a": "Consider discontinuing or changing the drug with the physician [CCP p960]."
+        },
+        {
+            "q": "How long do you wait after drug substitution before surgery?",
+            "a": "6 to 12 months [CCP p960]."
+        },
+        {
+            "q": "Name alternatives to phenytoin.",
+            "a": "Carbamazepine and valproic acid [CCP p960]."
+        },
+        {
+            "q": "What is the prevalence of enlargement with nifedipine?",
+            "a": "Up to 44% [CCP p960]."
+        },
+        {
+            "q": "What is the prevalence with diltiazem and verapamil?",
+            "a": "20% and 4% [CCP p960]."
+        },
+        {
+            "q": "Which drug can replace cyclosporine?",
+            "a": "Tacrolimus [CCP p960]."
+        },
+        {
+            "q": "Which antibiotic may reduce cyclosporine enlargement?",
+            "a": "Azithromycin [CCP p960]."
+        },
+        {
+            "q": "When is gingivectomy chosen?",
+            "a": "Up to six teeth, no attachment loss, at least 3 mm of keratinized tissue remaining [CCP p960]."
+        },
+        {
+            "q": "When is a flap chosen?",
+            "a": "More than six teeth, attachment loss with osseous defects, or mucogingival risk [CCP p960]."
+        },
+        {
+            "q": "Where does the flap incision start?",
+            "a": "At least 3 mm coronal to the mucogingival junction [CCP p960]."
+        },
+        {
+            "q": "Which blade makes the initial flap incision?",
+            "a": "A #15 Bard-Parker blade [CCP p960]."
+        },
+        {
+            "q": "Which knife cuts the base of the papilla?",
+            "a": "The Orban knife [CCP p960]."
+        }
+    ],
+    "surg_ch63_other_enlargements_recurrence": [
+        {
+            "q": "How is soft, edematous enlargement treated?",
+            "a": "Scaling and root planing, if deposits can be reached [CCP p958]."
+        },
+        {
+            "q": "When does chronic inflammatory enlargement need surgery?",
+            "a": "When it is fibrotic and does not shrink, or when it obscures deposits [CCP p958]."
+        },
+        {
+            "q": "Why is gingivectomy preferred for soft, friable tissue?",
+            "a": "A flap needs firmer tissue [CCP p958]."
+        },
+        {
+            "q": "When is a flap preferred in inflammatory enlargement?",
+            "a": "When gingivectomy would remove all the attached gingiva [CCP p958]."
+        },
+        {
+            "q": "Which blade separates a tumorlike enlargement?",
+            "a": "A #12 Bard-Parker blade [CCP p958]."
+        },
+        {
+            "q": "In which leukemia is gingival enlargement uncommon?",
+            "a": "Chronic leukemia [CCP p963]."
+        },
+        {
+            "q": "Which tests come before treating leukemic enlargement?",
+            "a": "Bleeding time, clotting time and platelet count [CCP p963]."
+        },
+        {
+            "q": "Which acute gingival disease often complicates leukemic enlargement?",
+            "a": "Acute necrotizing ulcerative gingivitis [CCP p963]."
+        },
+        {
+            "q": "Which anesthesia is used for scaling in leukemia?",
+            "a": "Topical anesthesia [CCP p963]."
+        },
+        {
+            "q": "When are antibiotics given in leukemic enlargement?",
+            "a": "The evening before and for 48 hours after each treatment [CCP p964]."
+        },
+        {
+            "q": "Why are treatments confined to a small area in leukemia?",
+            "a": "To make bleeding easier to control [CCP p964]."
+        },
+        {
+            "q": "When should pregnancy enlargement be treated?",
+            "a": "As soon as it is detected, though not necessarily by surgery [CCP p964]."
+        },
+        {
+            "q": "When is it excised during pregnancy?",
+            "a": "If it interferes with mastication or causes disfigurement the patient wants removed [CCP p964]."
+        },
+        {
+            "q": "What happens to it after pregnancy?",
+            "a": "It shrinks but usually does not disappear [CCP p964]."
         }
     ]
 }

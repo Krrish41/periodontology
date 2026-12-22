@@ -952,6 +952,21 @@ CHAPTERS = [
 | Current status of curettage | Indications very limited `[p950]` | No justifiable application, 1989 workshop `[p391]` | Both kept |
 | Gingivectomy definition | Excision of the gingiva `[p952]` | Excision of the pocket wall `[p393]` | Both kept |
 | Suprabony pockets | Wall fibrous and firm `[p952]` | Fibrous or edematous enlargement `[p393]` | Both kept |"""
+            },
+            {
+                "title": "39. Surgical Therapy, Ch 63 Treatment of Gingival Enlargement: Numbers & Rules",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Wait after drug substitution | **6-12 months** before surgery | `[CCP p960]` |
+| Prevalence of enlargement | Nifedipine up to **44%**, diltiazem **20%**, verapamil **4%** | `[CCP p960]` |
+| Gingivectomy limit | Up to **six teeth**, at least **3 mm** keratinized tissue left | `[CCP p960]` |
+| Flap incision | At least **3 mm** coronal to the mucogingival junction | `[CCP p960]` |
+| Chlorhexidine after the flap | **2-4 weeks** | `[CCP p960]` |
+| Recurrence | As early as **3-6 months**; results last at least **12 months** | `[CCP p962]` |
+| Antibiotics in leukemia | Evening before and **48 hours** after | `[CCP p964]` |
+| Pack after tumorlike excision | **1 week** | `[CCP p958]` |
+
+The **ECP Reference** has no matching chapter in this batch, so no conflict arises here."""
             }
         ],
         "comparisons": [],

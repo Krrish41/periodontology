@@ -2496,6 +2496,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Depth cannot be controlled (CCP p955; ECP p399)."
             }
         ]
+    },
+    "surg_ch63_drug_enlargement_treatment": {
+        "title": "Drug Enlargement: Decisions and Alternatives",
+        "types": [
+            {
+                "name": "Phenytoin",
+                "badge": "Anticonvulsant",
+                "hemodynamics": "Substitute",
+                "summary": "Carbamazepine or valproic acid (CCP p960)."
+            },
+            {
+                "name": "Nifedipine",
+                "badge": "Up to 44%",
+                "hemodynamics": "Substitute",
+                "summary": "Diltiazem 20%, verapamil 4%, or another class (CCP p960)."
+            },
+            {
+                "name": "Cyclosporine",
+                "badge": "Immunosuppressant",
+                "hemodynamics": "Substitute",
+                "summary": "Tacrolimus; azithromycin may reduce severity (CCP p960)."
+            },
+            {
+                "name": "Gingivectomy",
+                "badge": "Up to six teeth",
+                "hemodynamics": "No attachment loss",
+                "summary": "At least 3 mm of keratinized tissue remains (CCP p960)."
+            },
+            {
+                "name": "Flap",
+                "badge": "More than six teeth",
+                "hemodynamics": "Osseous defects",
+                "summary": "Primary closure and earlier home care (CCP p960, p962)."
+            },
+            {
+                "name": "Maintenance",
+                "badge": "3 to 6 months",
+                "hemodynamics": "Recurrence risk",
+                "summary": "Hygiene, chlorhexidine, recalls, night bite guard (CCP p961-p962)."
+            }
+        ]
+    },
+    "surg_ch63_other_enlargements_recurrence": {
+        "title": "Treatment by Type of Enlargement",
+        "types": [
+            {
+                "name": "Chronic inflammatory",
+                "badge": "Soft or fibrotic",
+                "hemodynamics": "Local cause",
+                "summary": "Scale if soft; gingivectomy or flap if fibrotic (CCP p958)."
+            },
+            {
+                "name": "Tumorlike inflammatory",
+                "badge": "Mass",
+                "hemodynamics": "Local cause",
+                "summary": "Excise at the base with a #12 blade (CCP p958)."
+            },
+            {
+                "name": "Leukemic",
+                "badge": "Acute or subacute",
+                "hemodynamics": "Bleeding risk",
+                "summary": "Hematologist, staged scaling, antibiotic cover (CCP p963-p964)."
+            },
+            {
+                "name": "Pregnancy",
+                "badge": "Hormonal",
+                "hemodynamics": "Shrinks later",
+                "summary": "Remove irritants early; excise for function or esthetics (CCP p964)."
+            },
+            {
+                "name": "Puberty",
+                "badge": "Hormonal",
+                "hemodynamics": "Recurs",
+                "summary": "Scaling, curettage, plaque control (CCP p964)."
+            },
+            {
+                "name": "Hereditary or idiopathic",
+                "badge": "Noninflammatory",
+                "hemodynamics": "Recurs",
+                "summary": "Prevent secondary inflammation (CCP p965)."
+            }
+        ]
     }
 }
 
@@ -5581,6 +5663,83 @@ COMPARISON_PAIRS = [
                 "Not recommended"
             ]
         ]
+    },
+    {
+        "id": "comp_gingivectomy_vs_flap_for_gingival_enlargement",
+        "title": "Gingivectomy vs Flap for Gingival Enlargement",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingivectomy**",
+                "**Periodontal flap**"
+            ],
+            [
+                "**Teeth involved**",
+                "Up to six",
+                "More than six"
+            ],
+            [
+                "**Attachment loss, bone defects**",
+                "Absent",
+                "Present"
+            ],
+            [
+                "**Keratinized tissue left**",
+                "At least 3 mm",
+                "Can be limited"
+            ],
+            [
+                "**Bevel**",
+                "External",
+                "Internal, scalloped"
+            ],
+            [
+                "**Bleeding and discomfort**",
+                "More",
+                "Less"
+            ],
+            [
+                "**Difficulty**",
+                "Simple, quick",
+                "More demanding"
+            ]
+        ]
+    },
+    {
+        "id": "comp_leukemic_vs_pregnancy_enlargement_treatment",
+        "title": "Leukemic vs Pregnancy Enlargement: Treatment",
+        "table": [
+            [
+                "**Feature**",
+                "**Leukemic**",
+                "**Pregnancy**"
+            ],
+            [
+                "**Consult**",
+                "Hematologist",
+                "Not stated in this chapter"
+            ],
+            [
+                "**First step**",
+                "Control acute gingival involvement",
+                "Remove all local irritants early"
+            ],
+            [
+                "**Main treatment**",
+                "Staged scaling under topical anesthesia, small areas",
+                "Scaling and curettage; excision if tumorlike"
+            ],
+            [
+                "**Antibiotics**",
+                "Evening before and 48 hours after",
+                "Not stated in this chapter"
+            ],
+            [
+                "**Outcome**",
+                "Inflammatory component controlled",
+                "Shrinks after pregnancy, usually does not disappear"
+            ]
+        ]
     }
 ]
 
@@ -6270,6 +6429,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Internal bevel from the free margin to below the pocket.",
         "diagnosis": "Excisional new attachment procedure.",
         "viva_pearl": "U.S. Naval Dental Corps; keeps attached root fibers (CCP p951)."
+    },
+    {
+        "id": "spot_drug_enlargement_transplant",
+        "title": "Firm Overgrowth in a Kidney Transplant Patient",
+        "clue": "Taking cyclosporine and nifedipine, more than six teeth involved.",
+        "diagnosis": "Combined drug-associated gingival enlargement.",
+        "viva_pearl": "Flap is preferred over a large area (CCP p960, p963)."
+    },
+    {
+        "id": "spot_beadlike_masses",
+        "title": "Red Beadlike Masses on a Healing Gingival Wound",
+        "clue": "Granulomatous tissue some days after surgery.",
+        "diagnosis": "Calculus fragment left on the root.",
+        "viva_pearl": "Remove the tissue, then scale and plane (CCP p964)."
     }
 ]
 
