@@ -2742,6 +2742,211 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Bone repair peaks at 3 to 4 weeks (CCP p976)."
             }
         ]
+    },
+    "surg_ch65_modified_widman_flap": {
+        "title": "Three Flap Techniques Compared",
+        "types": [
+            {
+                "name": "Modified Widman",
+                "badge": "Lining removed",
+                "hemodynamics": "0.5-1 mm",
+                "summary": "Access without planned pocket reduction (CCP p977-p978)."
+            },
+            {
+                "name": "Undisplaced",
+                "badge": "Wall removed",
+                "hemodynamics": "At the pocket base",
+                "summary": "Internal bevel gingivectomy (CCP p980; ECP p405)."
+            },
+            {
+                "name": "Apically displaced",
+                "badge": "Wall moved",
+                "hemodynamics": "0.5-1 mm",
+                "summary": "Pocket gone, attached gingiva wider (CCP p977)."
+            },
+            {
+                "name": "Morris",
+                "badge": "1965",
+                "hemodynamics": "History",
+                "summary": "Unrepositioned mucoperiosteal flap (CCP p978)."
+            },
+            {
+                "name": "Ramfjord and Nissle",
+                "badge": "1974",
+                "hemodynamics": "History",
+                "summary": "Modified Widman flap; 7-year comparison (CCP p978, p980)."
+            },
+            {
+                "name": "Landmarks",
+                "badge": "Decision",
+                "hemodynamics": "Two",
+                "summary": "Pocket depth and mucogingival junction (CCP p977)."
+            }
+        ]
+    },
+    "surg_ch65_undisplaced_palatal_flap": {
+        "title": "Undisplaced and Palatal Flap Steps",
+        "types": [
+            {
+                "name": "Mark",
+                "badge": "Step 1",
+                "hemodynamics": "Bleeding point",
+                "summary": "Shows the pocket bottom on the outer gingiva (CCP p980)."
+            },
+            {
+                "name": "Bevel",
+                "badge": "Step 2",
+                "hemodynamics": "Scalloped",
+                "summary": "Thicker tissue, more apical end point; thin now (CCP p980)."
+            },
+            {
+                "name": "Release the wedge",
+                "badge": "Steps 3-6",
+                "hemodynamics": "Crevicular, interdental",
+                "summary": "Curette removes the triangular wedge (CCP p982)."
+            },
+            {
+                "name": "Seat",
+                "badge": "Step 8",
+                "hemodynamics": "Root-bone junction",
+                "summary": "Rescallop and trim if it does not fit (CCP p982)."
+            },
+            {
+                "name": "Suture",
+                "badge": "Step 9",
+                "hemodynamics": "Continuous sling",
+                "summary": "ECP also allows interrupted (CCP p982; ECP p412)."
+            },
+            {
+                "name": "Palate",
+                "badge": "Special",
+                "hemodynamics": "Inelastic",
+                "summary": "No displacement, no split flap (CCP p982; ECP p412)."
+            }
+        ]
+    },
+    "surg_ch65_apically_displaced_flap": {
+        "title": "Apically Displaced Flap: Five Steps",
+        "types": [
+            {
+                "name": "Step 1",
+                "badge": "Internal bevel",
+                "hemodynamics": "About 1 mm",
+                "summary": "Unrelated to pocket depth (CCP p983)."
+            },
+            {
+                "name": "Step 2",
+                "badge": "Crevicular, interdental",
+                "hemodynamics": "Wedge out",
+                "summary": "The freed wedge of tissue is removed (CCP p983; ECP p413)."
+            },
+            {
+                "name": "Step 3",
+                "badge": "Vertical",
+                "hemodynamics": "Past the junction",
+                "summary": "Full or split elevation (CCP p983; ECP p413)."
+            },
+            {
+                "name": "Step 4",
+                "badge": "Debride, displace",
+                "hemodynamics": "Tooth-bone junction",
+                "summary": "Osseous surgery if needed (CCP p983; ECP p413)."
+            },
+            {
+                "name": "Step 5",
+                "badge": "Suture",
+                "hemodynamics": "Sling or periosteal",
+                "summary": "Dry foil under the dressing (CCP p983)."
+            },
+            {
+                "name": "Aftercare",
+                "badge": "1 week",
+                "hemodynamics": "Repack",
+                "summary": "Then chlorhexidine 2 or 3 weeks (CCP p983)."
+            }
+        ]
+    },
+    "surg_ch65_reconstructive_flaps": {
+        "title": "Reconstructive Flap Design",
+        "types": [
+            {
+                "name": "Papilla preservation",
+                "badge": "Design of choice",
+                "hemodynamics": "Adequate space",
+                "summary": "Entire papilla covers the lesion (CCP p985)."
+            },
+            {
+                "name": "Conventional",
+                "badge": "Alternative",
+                "hemodynamics": "Narrow space",
+                "summary": "Crevicular incisions only (CCP p985)."
+            },
+            {
+                "name": "Semilunar incision",
+                "badge": "5 mm",
+                "hemodynamics": "Palatal or lingual",
+                "summary": "Dips apically from the line angles (CCP p985; ECP p405)."
+            },
+            {
+                "name": "Orban knife",
+                "badge": "Half to two-thirds",
+                "hemodynamics": "Papilla base",
+                "summary": "Frees the papilla for lifting (CCP p985)."
+            },
+            {
+                "name": "Thickness",
+                "badge": "Keep thick",
+                "hemodynamics": "No thinning",
+                "summary": "Prevents exposure of graft or membrane (CCP p985)."
+            },
+            {
+                "name": "Outcome",
+                "badge": "Least recession",
+                "hemodynamics": "Least resorption",
+                "summary": "Compared with other flaps (CCP p988)."
+            }
+        ]
+    },
+    "surg_ch65_distal_molar_surgery": {
+        "title": "Distal Molar Surgery Decisions",
+        "types": [
+            {
+                "name": "Gingivectomy",
+                "badge": "Direct",
+                "hemodynamics": "No osseous lesion",
+                "summary": "Needs adequate attached gingiva (CCP p985)."
+            },
+            {
+                "name": "Flap",
+                "badge": "Primary closure",
+                "hemodynamics": "Bone access",
+                "summary": "Less traumatic afterward (CCP p985)."
+            },
+            {
+                "name": "Parallel incisions",
+                "badge": "Two",
+                "hemodynamics": "Depth sets width",
+                "summary": "Deeper pocket, wider apart (CCP p986; ECP p414)."
+            },
+            {
+                "name": "Transversal incision",
+                "badge": "Distal end",
+                "hemodynamics": "Rectangle",
+                "summary": "Frees a long rectangular piece (CCP p986; ECP p414)."
+            },
+            {
+                "name": "Maxilla",
+                "badge": "Midline",
+                "hemodynamics": "Tuberosity",
+                "summary": "More fibrous attached gingiva (CCP p985, p988)."
+            },
+            {
+                "name": "Mandible",
+                "badge": "Follow attached gingiva",
+                "hemodynamics": "Retromolar pad",
+                "summary": "Distolingual or distofacial (CCP p988-p989)."
+            }
+        ]
     }
 }
 
@@ -6101,6 +6306,187 @@ COMPARISON_PAIRS = [
                 "Marginal bone is lost"
             ]
         ]
+    },
+    {
+        "id": "comp_modified_widman_vs_undisplaced_vs_apically_displaced_flap",
+        "title": "Modified Widman vs Undisplaced vs Apically Displaced Flap",
+        "table": [
+            [
+                "**Feature**",
+                "**Modified Widman**",
+                "**Undisplaced**",
+                "**Apically displaced**"
+            ],
+            [
+                "**Pocket wall**",
+                "Kept; lining removed",
+                "Removed",
+                "Kept and moved apically"
+            ],
+            [
+                "**First incision**",
+                "0.5-1 mm from the margin",
+                "Near the projected pocket base",
+                "0.5-1 mm, close to the tooth"
+            ],
+            [
+                "**Pocket depth**",
+                "Shrinkage only",
+                "Reduced or eliminated",
+                "Eliminated"
+            ],
+            [
+                "**Attached gingiva**",
+                "Not a goal",
+                "Needs enough beforehand",
+                "Widened"
+            ],
+            [
+                "**Vertical incisions**",
+                "Usually not needed",
+                "Usually not needed",
+                "Needed, past the mucogingival junction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingivectomy_vs_undisplaced_flap",
+        "title": "Gingivectomy vs Undisplaced Flap",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingivectomy**",
+                "**Undisplaced flap**"
+            ],
+            [
+                "**Pocket wall**",
+                "Removed",
+                "Removed"
+            ],
+            [
+                "**Bevel**",
+                "External",
+                "Internal"
+            ],
+            [
+                "**Access to bone**",
+                "None; bone stays covered",
+                "Flap raised, bone seen"
+            ],
+            [
+                "**Healing**",
+                "Secondary intention, open wound",
+                "Primary closure"
+            ],
+            [
+                "**Attached gingiva**",
+                "Must be adequate",
+                "Must be adequate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_full_vs_split_thickness_apically_displaced_flap",
+        "title": "Full- vs Split-Thickness Apically Displaced Flap",
+        "table": [
+            [
+                "**Feature**",
+                "**Full thickness**",
+                "**Split thickness**"
+            ],
+            [
+                "**Elevation**",
+                "Blunt, periosteal elevator",
+                "Sharp, Bard-Parker knife"
+            ],
+            [
+                "**Left on bone**",
+                "Nothing",
+                "Connective tissue and periosteum"
+            ],
+            [
+                "**Suture**",
+                "Sling around the tooth",
+                "Loop, or loop and anchor, to periosteum"
+            ],
+            [
+                "**Demands**",
+                "Less",
+                "More precision, time and tissue thickness"
+            ],
+            [
+                "**Position**",
+                "Less exact",
+                "More accurate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_resective_vs_reconstructive_flap_handling",
+        "title": "Resective vs Reconstructive Flap Handling",
+        "table": [
+            [
+                "**Feature**",
+                "**Resective**",
+                "**Reconstructive**"
+            ],
+            [
+                "**Thickness**",
+                "Thinned",
+                "Kept as thick as possible"
+            ],
+            [
+                "**First incision**",
+                "Internal bevel",
+                "Crevicular only"
+            ],
+            [
+                "**Papilla**",
+                "Split and scalloped",
+                "Kept whole if space allows"
+            ],
+            [
+                "**Aim**",
+                "Flap edge at the root-bone junction",
+                "Cover the graft or membrane"
+            ]
+        ]
+    },
+    {
+        "id": "comp_maxillary_vs_mandibular_distal_molar_surgery",
+        "title": "Maxillary vs Mandibular Distal Molar Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Maxillary**",
+                "**Mandibular**"
+            ],
+            [
+                "**Area**",
+                "Tuberosity",
+                "Retromolar pad"
+            ],
+            [
+                "**Attached gingiva**",
+                "More, fibrous",
+                "Less, may be distolingual or distofacial"
+            ],
+            [
+                "**Limiting anatomy**",
+                "Abruptly ascending tuberosity",
+                "Ascending ramus"
+            ],
+            [
+                "**Direction of incisions**",
+                "Midline of the tuberosity",
+                "Toward the greatest attached gingiva"
+            ],
+            [
+                "**Difficulty**",
+                "Usually simpler",
+                "Harder"
+            ]
+        ]
     }
 ]
 
@@ -6832,6 +7218,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Interdental suture with thread lying between buccal and lingual flaps.",
         "diagnosis": "Figure-eight suture.",
         "viva_pearl": "Used when flaps are not in close apposition (CCP p972)."
+    },
+    {
+        "id": "spot_modified_widman_1974",
+        "title": "Flap Returned to Its Original Position with Interrupted Sutures",
+        "clue": "Incision within 1 mm of the margin, no vertical cuts, interproximal bone covered.",
+        "diagnosis": "Modified Widman flap.",
+        "viva_pearl": "Ramfjord and Nissle, 1974 (CCP p978; ECP p405)."
+    },
+    {
+        "id": "spot_semilunar_papilla",
+        "title": "Semilunar Cut on the Palatal Side of a Papilla",
+        "clue": "Papilla reflected whole with the facial flap.",
+        "diagnosis": "Papilla preservation flap.",
+        "viva_pearl": "At least 5 mm from the papilla crest (CCP p985; ECP p405)."
+    },
+    {
+        "id": "spot_distal_wedge",
+        "title": "Two Parallel Incisions Behind the Last Molar",
+        "clue": "Incisions joined by a short transversal cut over the tuberosity.",
+        "diagnosis": "Distal molar surgery.",
+        "viva_pearl": "The deeper the pocket, the wider apart they are (CCP p986; ECP p414)."
     }
 ]
 

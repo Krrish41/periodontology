@@ -988,6 +988,28 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Full-thickness flap, mucogingival use | Can be displaced `[p966]` | "Impossible" in Table 41.1 `[p402]` | Conflict |
 | Epithelial healing | Attached 1 week, complete 1 month `[p975-p976]` | Same text; MCQ 8 key 4 weeks `[p417]` | Agrees with 1 month |
 | Suture knot | Flap without tension `[p971]` | Not too tight `[p378]`; MCQ 3 option (a) is also false `[p388]` | Key is (d) |"""
+            },
+            {
+                "title": "41. Surgical Therapy, Ch 65 The Flap Technique for Pocket Therapy: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Modified Widman, first incision | **0.5-1 mm** in the steps; no more than **1-2 mm** in the overview | `[CCP p978; ECP p405, p408]` |
+| Apically displaced, first incision | **0.5-1 mm**; about **1 mm** in the steps | `[CCP p978, p983; ECP p408, p413]` |
+| Undisplaced, first incision | Just **coronal to the projected pocket base** | `[CCP p978; ECP p408]` |
+| History | Morris **1965**; Ramfjord and Nissle **1974** | `[CCP p978; ECP p405]` |
+| Comparison study | Up to **7 years** | `[CCP p980]` |
+| Mucogingival junction study | **18 years**, no permanent relocation | `[CCP p977]` |
+| Semilunar incision | At least **5 mm** from the papilla crest | `[CCP p985; ECP p405]` |
+| Papilla base severed | **Half to two-thirds** | `[CCP p985]` |
+| Apically displaced aftercare | Pack off **1 week**, repack 1 week, chlorhexidine **2-3 weeks** | `[CCP p983]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Final position, apical flap | Tooth-bone junction `[p978]` | Same in text `[p408, p413]`; MCQ 5 key: 2 mm apical to the crest `[p417]` | Key disagrees with text |
+| Bone in modified Widman | Not corrected unless it prevents adaptation `[p980]` | Not corrected `[p405]` | Both kept |
+| Undisplaced flap suture | Continuous sling `[p982]` | Continuous sling or interrupted `[p412]` | Both kept |
+| Tuberosity blade | #12B `[p988]` | No. 12 `[p414]` | Both kept |
+| Third incision, modified Widman | Curette or interproximal knife `[p980]` | Orban knife `[p405]` | Both kept |"""
             }
         ],
         "comparisons": [],

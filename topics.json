@@ -2451,18 +2451,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 69,
-    "readingTime": "69 min read",
+    "id": "modified-widman-flap-choosing-a-flap-technique-for-pocket-therapy",
+    "title": "Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 130,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/modified-widman-flap-choosing-a-flap-technique-for-pocket-therapy",
+    "order": 130,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "modified-widman-flap-choosing-a-flap-technique-for-pocket-therapy"
+    ]
+  },
+  {
+    "id": "undisplaced-flap-palatal-flap-technique-step-by-step",
+    "title": "Undisplaced Flap & Palatal Flap: Technique Step by Step",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 131,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/undisplaced-flap-palatal-flap-technique-step-by-step",
+    "order": 131,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "undisplaced-flap-palatal-flap-technique-step-by-step"
+    ]
+  },
+  {
+    "id": "apically-displaced-flap-purpose-technique-aftercare",
+    "title": "Apically Displaced Flap: Purpose, Technique & Aftercare",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 132,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/apically-displaced-flap-purpose-technique-aftercare",
+    "order": 132,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "apically-displaced-flap-purpose-technique-aftercare"
+    ]
+  },
+  {
+    "id": "flaps-for-reconstructive-surgery-papilla-preservation-flap-conventional-crevicular-flap",
+    "title": "Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 133,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/flaps-for-reconstructive-surgery-papilla-preservation-flap-conventional-crevicular-flap",
+    "order": 133,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "flaps-for-reconstructive-surgery-papilla-preservation-flap-conventional-crevicular-flap"
+    ]
+  },
+  {
+    "id": "distal-molar-surgery-maxillary-tuberosity-mandibular-retromolar-pad",
+    "title": "Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 134,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/distal-molar-surgery-maxillary-tuberosity-mandibular-retromolar-pad",
+    "order": 134,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "distal-molar-surgery-maxillary-tuberosity-mandibular-retromolar-pad"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 70,
+    "readingTime": "70 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 135,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 130,
+    "order": 135,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

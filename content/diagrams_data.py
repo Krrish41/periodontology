@@ -5547,6 +5547,189 @@ _SCHEMATICS = {
 <polygon points="428.0,231.0 421.6,228.1 421.6,233.9" fill="#475569"/>
 <text x="320" y="290" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Interdental cancellous bone is fully restored; thin radicular bone loses marginal height</text>
 <text x="320.0" y="330" font-size="9" fill="#64748b" text-anchor="middle">Boxes are in time order; spacing is not to scale</text>
+</svg>""",
+    "surg_ch65_modified_widman_flap": """<svg viewBox="0 0 640 370" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="370" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">First Incision of the Three Pocket Flaps (after CCP p978; ECP p403, p408)</text>
+<path d="M80,66 L132,66 Q146,92 138,114 L80,114 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M80,114 L138,114 L126,316 L80,316 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M148,96 Q162,74 184,106 Q216,170 222,316 L126,316 L132,214 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M132,246 Q152,232 172,252 L186,316 L127,316 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M151,92 Q152,170 134,240" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+<path d="M208,186 L166,258" fill="none" stroke="#b91c1c" stroke-width="2.6"/>
+<path d="M147,102 Q144,176 130,240" fill="none" stroke="#15803d" stroke-width="2.6"/>
+<circle cx="152" cy="86" r="9" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="152" y="89" font-size="9" fill="#1d4ed8" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="220" cy="180" r="9" fill="#ffffff" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="220" y="183" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="118" cy="128" r="9" fill="#ffffff" stroke="#15803d" stroke-width="1.2"/>
+<text x="118" y="131" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">3</text>
+<line x1="127" y1="128" x2="146" y2="132" stroke="#15803d" stroke-width="1"/>
+<line x1="131" y1="210" x2="214" y2="210" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="233" y1="221" x2="214" y2="211" stroke="#64748b" stroke-width="0.9"/>
+<text x="236" y="224" font-size="8.5" fill="#1e293b" text-anchor="start">Pocket base</text>
+<rect x="320" y="44" width="300" height="80" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="470.0" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Modified Widman</text>
+<text x="470.0" y="71.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Starts 0.5-1 mm from the margin (overview: 1-2 mm)</text>
+<text x="470.0" y="82.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Removes the lining; keeps the wall</text>
+<text x="470.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Flap goes back to its original position</text>
+<text x="470.0" y="105.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Access, not pocket reduction</text>
+<rect x="320" y="134" width="300" height="80" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="470.0" y="149" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">2. Undisplaced</text>
+<text x="470.0" y="161.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Starts just coronal to the projected pocket base</text>
+<text x="470.0" y="172.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Removes the pocket wall</text>
+<text x="470.0" y="184.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Internal bevel gingivectomy</text>
+<text x="470.0" y="195.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Needs enough attached gingiva</text>
+<rect x="320" y="224" width="300" height="80" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="470.0" y="239" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">3. Apically displaced</text>
+<text x="470.0" y="251.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Starts 0.5-1 mm, as close to the tooth as possible</text>
+<text x="470.0" y="262.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Keeps the wall and moves it apically</text>
+<text x="470.0" y="274.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Pocket base need not be marked</text>
+<text x="470.0" y="285.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Widens attached gingiva</text>
+<text x="320" y="338" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Decide by pocket depth and the position of the mucogingival junction</text>
+<text x="320.0" y="360" font-size="9" fill="#64748b" text-anchor="middle">Yellow: root. Gray: bone. Pink: gingiva</text>
+</svg>""",
+    "surg_ch65_undisplaced_palatal_flap": """<svg viewBox="0 0 640 370" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="370" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Undisplaced Flap and Thick Palatal Flap (after CCP p980, p982; ECP p413)</text>
+<text x="160" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Undisplaced flap</text>
+<path d="M60,66 L112,66 Q126,92 118,114 L60,114 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M60,114 L118,114 L106,316 L60,316 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M128,96 Q142,74 164,106 Q196,170 202,316 L106,316 L112,214 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M112,246 Q132,232 152,252 L166,316 L107,316 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<circle cx="191" cy="200" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+<line x1="186" y1="180" x2="158" y2="280" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="211" y1="167" x2="183" y2="192" stroke="#64748b" stroke-width="0.9"/>
+<text x="214" y="170" font-size="9" fill="#1d4ed8" text-anchor="start">Internal bevel at</text>
+<text x="214" y="182" font-size="9" fill="#1d4ed8" text-anchor="start">the pocket base</text>
+<line x1="211" y1="211" x2="196" y2="201" stroke="#64748b" stroke-width="0.9"/>
+<text x="214" y="214" font-size="9" fill="#b91c1c" text-anchor="start">Bleeding point</text>
+<line x1="211" y1="259" x2="159" y2="276" stroke="#64748b" stroke-width="0.9"/>
+<text x="214" y="262" font-size="9" fill="#1e293b" text-anchor="start">Ends apical to</text>
+<text x="214" y="274" font-size="9" fill="#1e293b" text-anchor="start">the crest</text>
+<text x="160" y="334" font-size="9" fill="#1e293b" text-anchor="middle">The thicker the tissue, the more apical the end</text>
+<text x="480" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Thick palate: two incisions</text>
+<path d="M360,66 L412,66 Q426,92 418,114 L360,114 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M360,114 L418,114 L406,316 L360,316 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M428,96 Q450,74 490,110 Q536,180 590,250 L590,316 L406,316 L412,214 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M412,246 Q432,236 456,262 Q490,300 550,316 L407,316 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="548" y1="194" x2="414" y2="204" stroke="#b91c1c" stroke-width="2.6"/>
+<path d="M540,196 Q500,230 484,290" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+<circle cx="560" cy="190" r="9" fill="#ffffff" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="560" y="193" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="524" cy="236" r="9" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+<text x="524" y="239" font-size="9" fill="#1d4ed8" text-anchor="middle" font-weight="bold">2</text>
+<text x="480" y="334" font-size="9" fill="#1e293b" text-anchor="middle">1. Horizontal gingivectomy cut. 2. Internal bevel to bone</text>
+<text x="320.0" y="360" font-size="9" fill="#64748b" text-anchor="middle">Palatal tissue cannot be displaced or split; thin it before full reflection</text>
+</svg>""",
+    "surg_ch65_apically_displaced_flap": """<svg viewBox="0 0 640 370" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="370" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Apically Displaced Flap, Before and After (after CCP p978, p983; ECP p413)</text>
+<text x="150" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Before</text>
+<path d="M60,66 L112,66 Q126,92 118,114 L60,114 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M60,114 L118,114 L106,316 L60,316 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M128,96 Q142,74 164,106 Q196,170 202,316 L106,316 L112,214 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M112,246 Q132,232 152,252 L166,316 L107,316 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<path d="M131,92 Q130,170 114,240" fill="none" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="213" y1="101" x2="133" y2="112" stroke="#64748b" stroke-width="0.9"/>
+<text x="216" y="104" font-size="9" fill="#1d4ed8" text-anchor="start">First incision, about 1 mm</text>
+<text x="216" y="116" font-size="9" fill="#1d4ed8" text-anchor="start">from the gingival crest</text>
+<line x1="192" y1="268" x2="210" y2="268" stroke="#6d28d9" stroke-width="2.4"/>
+<text x="214" y="271" font-size="9" fill="#6d28d9" text-anchor="start">Mucogingival junction</text>
+<line x1="208" y1="210" x2="208" y2="262" stroke="#0f766e" stroke-width="3"/>
+<text x="214" y="236" font-size="9" fill="#0f766e" text-anchor="start">Attached gingiva: narrow</text>
+<line x1="322" y1="180" x2="356" y2="180" stroke="#475569" stroke-width="2.6"/>
+<polygon points="356.0,180.0 349.6,177.1 349.6,182.9" fill="#475569"/>
+<text x="470" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">After</text>
+<path d="M380,66 L432,66 Q446,92 438,114 L380,114 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M380,114 L438,114 L426,316 L380,316 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M432,238 Q462,220 484,246 Q512,280 520,316 L486,316 L472,252 Q452,232 432,246 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M432,246 Q452,232 472,252 L486,316 L427,316 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<line x1="509" y1="211" x2="464" y2="232" stroke="#64748b" stroke-width="0.9"/>
+<text x="512" y="214" font-size="9" fill="#1e293b" text-anchor="start">Margin at the</text>
+<text x="512" y="226" font-size="9" fill="#1e293b" text-anchor="start">tooth-bone junction</text>
+<line x1="516" y1="304" x2="536" y2="304" stroke="#6d28d9" stroke-width="2.4"/>
+<text x="540" y="307" font-size="9" fill="#6d28d9" text-anchor="start">Junction, apical</text>
+<line x1="530" y1="242" x2="530" y2="298" stroke="#0f766e" stroke-width="3"/>
+<text x="537" y="268" font-size="9" fill="#0f766e" text-anchor="start">Attached gingiva:</text>
+<text x="537" y="280" font-size="9" fill="#0f766e" text-anchor="start">wider</text>
+<text x="320" y="338" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Vertical incisions pass the mucogingival junction. Pocket gone, attached gingiva gained</text>
+<text x="320.0" y="360" font-size="9" fill="#64748b" text-anchor="middle">At 18 years the mucogingival junction showed no permanent relocation (CCP p977)</text>
+</svg>""",
+    "surg_ch65_reconstructive_flaps": """<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="360" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Papilla Preservation Flap, Palatal View (after CCP p985; ECP p405, p408)</text>
+<path d="M40,270 L40,120 Q52,110 60,110 Q72,185 100,190 Q168,188 180,110 Q192,188 240,190 Q288,188 300,110 Q312,188 360,190 Q388,185 400,110 Q408,110 420,120 L420,270 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M66,70 Q120,50 174,70 Q180,110 168,150 Q150,188 120,190 Q90,188 72,150 Q60,110 66,70 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M186,70 Q240,50 294,70 Q300,110 288,150 Q270,188 240,190 Q210,188 192,150 Q180,110 186,70 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M306,70 Q360,50 414,70 Q420,110 408,150 Q390,188 360,190 Q330,188 312,150 Q300,110 306,70 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M78,162 Q96,190 120,190 Q144,190 162,162" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M198,162 Q216,190 240,190 Q264,190 282,162" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M318,162 Q336,190 360,190 Q384,190 402,162" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<path d="M162,162 Q180,254 198,162" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<path d="M282,162 Q300,254 318,162" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<line x1="180" y1="118" x2="180" y2="206" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="174" y1="118" x2="186" y2="118" stroke="#475569" stroke-width="1.4"/>
+<text x="180" y="226" font-size="9" fill="#475569" text-anchor="middle">at least 5 mm</text>
+<line x1="303" y1="247" x2="304" y2="208" stroke="#64748b" stroke-width="0.9"/>
+<text x="300" y="250" font-size="9" fill="#b91c1c" text-anchor="middle">Semilunar incision</text>
+<line x1="103" y1="247" x2="110" y2="190" stroke="#64748b" stroke-width="0.9"/>
+<text x="100" y="250" font-size="9" fill="#1d4ed8" text-anchor="middle">Crevicular incision</text>
+<rect x="436" y="56" width="190" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="71" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Crevicular</text>
+<text x="531.0" y="83.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Around each tooth; no cut</text>
+<text x="531.0" y="94.5" font-size="8.5" fill="#1e293b" text-anchor="middle">across the papilla</text>
+<rect x="436" y="122" width="190" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="137" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">2. Semilunar</text>
+<text x="531.0" y="149.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Palatal or lingual side,</text>
+<text x="531.0" y="160.5" font-size="8.5" fill="#1e293b" text-anchor="middle">dips apically from line angles</text>
+<rect x="436" y="188" width="190" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="203" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">3. Orban knife</text>
+<text x="531.0" y="215.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Severs half to two-thirds</text>
+<text x="531.0" y="226.5" font-size="8.5" fill="#1e293b" text-anchor="middle">of the papilla base</text>
+<rect x="436" y="254" width="190" height="58" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="269" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">4. Reflect</text>
+<text x="531.0" y="281.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Papilla stays with the facial</text>
+<text x="531.0" y="292.5" font-size="8.5" fill="#1e293b" text-anchor="middle">flap; do not thin</text>
+<text x="230" y="300" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Needs adequate interdental space. If very narrow:</text>
+<text x="230" y="314" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">conventional flap with crevicular incisions only</text>
+<text x="320.0" y="350" font-size="9" fill="#64748b" text-anchor="middle">Aim: cover the graft or membrane with the most tissue</text>
+</svg>""",
+    "surg_ch65_distal_molar_surgery": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Distal Molar Surgery, Occlusal View (after CCP p985-p989; ECP p414)</text>
+<text x="160" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Maxilla: tuberosity</text>
+<path d="M24,92 L200,92 Q300,96 300,155 Q300,214 200,218 L24,218 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<rect x="36" y="116" width="74" height="78" rx="20" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M54,155.0 L92,155.0 M73.0,136 L73.0,174" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="114" y="116" width="74" height="78" rx="20" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M132,155.0 L170,155.0 M151.0,136 L151.0,174" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="189" y1="146" x2="268" y2="146" stroke="#1d4ed8" stroke-width="2.8"/>
+<line x1="189" y1="166" x2="268" y2="166" stroke="#1d4ed8" stroke-width="2.8"/>
+<line x1="268" y1="142" x2="268" y2="170" stroke="#b91c1c" stroke-width="2.8"/>
+<text x="160" y="238" font-size="9" fill="#1e293b" text-anchor="middle">Two parallel incisions at the midline,</text>
+<text x="160" y="250" font-size="9" fill="#1e293b" text-anchor="middle">then a transversal cut (red)</text>
+<text x="480" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Mandible: retromolar pad</text>
+<path d="M344,92 L520,92 Q600,84 610,130 Q606,214 520,218 L344,218 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<rect x="356" y="116" width="74" height="78" rx="20" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M374,155.0 L412,155.0 M393.0,136 L393.0,174" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="434" y="116" width="74" height="78" rx="20" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M452,155.0 L490,155.0 M471.0,136 L471.0,174" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M512,100 Q580,92 596,122 Q576,140 510,146 Z" fill="#f9a8d4" stroke="#9d174d" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="508" y1="138" x2="572" y2="108" stroke="#1d4ed8" stroke-width="2.8"/>
+<line x1="508" y1="156" x2="584" y2="122" stroke="#1d4ed8" stroke-width="2.8"/>
+<text x="480" y="238" font-size="9" fill="#1e293b" text-anchor="middle">Follow the most attached gingiva (dark area),</text>
+<text x="480" y="250" font-size="9" fill="#1e293b" text-anchor="middle">distofacial here, or distolingual</text>
+<rect x="20" y="266" width="190" height="46" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="281" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Deeper pocket</text>
+<text x="115.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Place the incisions wider apart</text>
+<rect x="225" y="266" width="190" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="281" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Stay in attached gingiva</text>
+<text x="320.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Mucosa bleeds, hard to manage</text>
+<rect x="430" y="266" width="190" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="281" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Closure</text>
+<text x="525.0" y="293.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Edges meet without overlap</text>
+<text x="320.0" y="340" font-size="9" fill="#64748b" text-anchor="middle">Schematic occlusal views; anchor suture closes the wedge (CCP p973)</text>
 </svg>"""
 }
 
@@ -11873,6 +12056,284 @@ FLASHCARDS = {
         {
             "q": "What has the greatest impact on flap success?",
             "a": "Postoperative plaque control [ECP p417]."
+        }
+    ],
+    "surg_ch65_modified_widman_flap": [
+        {
+            "q": "Name the three flap techniques for pocket therapy.",
+            "a": "Modified Widman, undisplaced and apically displaced flap [CCP p977; ECP p405]."
+        },
+        {
+            "q": "Which two landmarks decide the technique?",
+            "a": "Pocket depth and location of the mucogingival junction [CCP p977]."
+        },
+        {
+            "q": "What is the aim of the modified Widman flap?",
+            "a": "To expose the root for instrumentation and remove the pocket lining [CCP p977; ECP p408]."
+        },
+        {
+            "q": "Does it aim to reduce pocket depth?",
+            "a": "No, only shrinkage during healing reduces it [CCP p977; ECP p408]."
+        },
+        {
+            "q": "Who presented the modified Widman flap, and when?",
+            "a": "Ramfjord and Nissle in 1974 [CCP p978; ECP p405]."
+        },
+        {
+            "q": "What did Morris call it in 1965?",
+            "a": "The unrepositioned mucoperiosteal flap [CCP p978]."
+        },
+        {
+            "q": "Where does its first incision start?",
+            "a": "0.5 to 1 mm from the gingival margin [CCP p978; ECP p405]."
+        },
+        {
+            "q": "Are vertical incisions needed in it?",
+            "a": "Usually not [CCP p978; ECP p405]."
+        },
+        {
+            "q": "When is bone corrected in the modified Widman flap?",
+            "a": "Only if it prevents good tissue adaptation to the necks of the teeth [CCP p980]."
+        },
+        {
+            "q": "Which suture closes it?",
+            "a": "Interrupted direct sutures [CCP p980; ECP p405]."
+        },
+        {
+            "q": "Which ointment covers the sutures?",
+            "a": "Tetracycline ointment [CCP p980]."
+        },
+        {
+            "q": "How long was the Ramfjord and Nissle study?",
+            "a": "Up to 7 years [CCP p980]."
+        },
+        {
+            "q": "Which method kept the attachment level higher?",
+            "a": "The Widman flap [CCP p980]."
+        },
+        {
+            "q": "How does flap therapy change the flora?",
+            "a": "To a more aerobic, less pathogenic one [CCP p988]."
+        }
+    ],
+    "surg_ch65_undisplaced_palatal_flap": [
+        {
+            "q": "What is the undisplaced flap also called?",
+            "a": "Internal bevel gingivectomy [CCP p980; ECP p405]."
+        },
+        {
+            "q": "Which two procedures surgically remove the pocket wall?",
+            "a": "The undisplaced flap and gingivectomy [CCP p980]."
+        },
+        {
+            "q": "What must be checked before an undisplaced flap?",
+            "a": "That enough attached gingiva will remain [CCP p980; ECP p405]."
+        },
+        {
+            "q": "How is the pocket bottom marked?",
+            "a": "By a bleeding point on the outer gingiva [CCP p980; ECP p405-p408]."
+        },
+        {
+            "q": "How does tissue thickness affect the incision?",
+            "a": "The thicker the tissue, the more apical its end point [CCP p980; ECP p408]."
+        },
+        {
+            "q": "What happens if the first incision is too close to the tooth?",
+            "a": "The pocket wall is not eliminated and a pocket may re-form [CCP p978]."
+        },
+        {
+            "q": "Where should the flap edge rest?",
+            "a": "On the root-bone junction [CCP p982; ECP p412]."
+        },
+        {
+            "q": "Which suture secures the undisplaced flap?",
+            "a": "A continuous sling suture; ECP also allows interrupted [CCP p982; ECP p412]."
+        },
+        {
+            "q": "Why can the palatal flap not be displaced?",
+            "a": "Its tissue is all attached, keratinized and inelastic [CCP p982; ECP p412]."
+        },
+        {
+            "q": "Can a split-thickness palatal flap be made?",
+            "a": "No [CCP p982; ECP p412]."
+        },
+        {
+            "q": "What is done if palatal tissue is thick?",
+            "a": "A horizontal gingivectomy incision, then an internal bevel [CCP p982; ECP p413]."
+        },
+        {
+            "q": "Why is the palatal scallop narrow apically?",
+            "a": "The palatal root tapers apically [CCP p982; ECP p413]."
+        },
+        {
+            "q": "When should the palatal flap be thinned?",
+            "a": "Before complete reflection [CCP p982; ECP p413]."
+        },
+        {
+            "q": "Why keep palatal vertical incisions short?",
+            "a": "To avoid the numerous palatal vessels [CCP p983]."
+        }
+    ],
+    "surg_ch65_apically_displaced_flap": [
+        {
+            "q": "What are the two purposes of the apically displaced flap?",
+            "a": "Pocket eradication and widening of the attached gingiva [CCP p983; ECP p413]."
+        },
+        {
+            "q": "What happens to the pocket wall?",
+            "a": "It is preserved, moved apically and becomes attached gingiva [CCP p977; ECP p408]."
+        },
+        {
+            "q": "Where is the first incision?",
+            "a": "About 1 mm from the crest of the gingiva [CCP p983; ECP p413]."
+        },
+        {
+            "q": "Why is the pocket bottom not marked?",
+            "a": "The incision is unrelated to pocket depth [CCP p983]."
+        },
+        {
+            "q": "How far do vertical incisions extend?",
+            "a": "Beyond the mucogingival junction [CCP p983; ECP p413]."
+        },
+        {
+            "q": "Why must they pass the mucogingival junction?",
+            "a": "To give the flap mobility for apical displacement [CCP p983]."
+        },
+        {
+            "q": "Where is the flap finally placed?",
+            "a": "Approximately at the tooth-bone junction [CCP p978; ECP p413]."
+        },
+        {
+            "q": "What does the ECP question key say about its best position?",
+            "a": "2 mm apical to the alveolar crest [ECP p417]."
+        },
+        {
+            "q": "How is a full-thickness apical flap sutured?",
+            "a": "By a sling suture around the tooth [CCP p983]."
+        },
+        {
+            "q": "How is a split-thickness apical flap sutured?",
+            "a": "To the periosteum [CCP p983]."
+        },
+        {
+            "q": "Why is dry foil placed over the flap?",
+            "a": "To keep the pack from getting under the flap [CCP p983]."
+        },
+        {
+            "q": "When are the dressing and sutures removed?",
+            "a": "After 1 week [CCP p983]."
+        },
+        {
+            "q": "What did the 18-year study show?",
+            "a": "No permanent relocation of the mucogingival junction [CCP p977]."
+        },
+        {
+            "q": "Which flap needs more precision, full or split thickness?",
+            "a": "Split thickness [CCP p983]."
+        }
+    ],
+    "surg_ch65_reconstructive_flaps": [
+        {
+            "q": "What is the flap of choice for reconstructive surgery?",
+            "a": "The papilla preservation flap [CCP p985]."
+        },
+        {
+            "q": "What does it need?",
+            "a": "Adequate interdental space [CCP p985]."
+        },
+        {
+            "q": "What is used if the interdental space is very narrow?",
+            "a": "A conventional flap with only crevicular incisions [CCP p985]."
+        },
+        {
+            "q": "Into which flap is the papilla usually included?",
+            "a": "The facial flap [CCP p985; ECP p405]."
+        },
+        {
+            "q": "How far is the semilunar incision from the papilla crest?",
+            "a": "At least 5 mm [CCP p985; ECP p405]."
+        },
+        {
+            "q": "How much of the papilla base does the Orban knife sever?",
+            "a": "Half to two-thirds [CCP p985]."
+        },
+        {
+            "q": "Are reconstructive flaps thinned?",
+            "a": "No [CCP p985]."
+        },
+        {
+            "q": "Why are they kept thick?",
+            "a": "To avoid margin necrosis that exposes the graft or membrane [CCP p985]."
+        },
+        {
+            "q": "Which blade is used in the conventional reconstructive flap?",
+            "a": "A #12 blade [CCP p985]."
+        },
+        {
+            "q": "Where is the papilla split in the conventional flap?",
+            "a": "Below the contact point [CCP p985]."
+        },
+        {
+            "q": "Give two ECP indications for papilla preservation.",
+            "a": "Esthetic concern and bone regeneration [ECP p403]."
+        },
+        {
+            "q": "Which flap technique causes the least recession?",
+            "a": "Papilla preservation [CCP p988]."
+        }
+    ],
+    "surg_ch65_distal_molar_surgery": [
+        {
+            "q": "What tissue complicates distal pockets?",
+            "a": "Bulbous tuberosity tissue or a prominent retromolar pad [CCP p985]."
+        },
+        {
+            "q": "When can gingivectomy treat a distal pocket?",
+            "a": "With adequate attached gingiva and no osseous lesion [CCP p985]."
+        },
+        {
+            "q": "Who described the distal procedures?",
+            "a": "Robinson and Braden [CCP p985]."
+        },
+        {
+            "q": "Name the four factors that locate the incision.",
+            "a": "Access, attached gingiva, pocket depth and distal distance [CCP p985]."
+        },
+        {
+            "q": "Why is the maxilla usually simpler?",
+            "a": "The tuberosity has more fibrous attached gingiva [CCP p985]."
+        },
+        {
+            "q": "How does pocket depth affect the parallel incisions?",
+            "a": "The deeper the pocket, the greater the distance between them [CCP p986; ECP p414]."
+        },
+        {
+            "q": "What does the transversal incision do?",
+            "a": "Frees a long rectangular piece of tissue [CCP p986; ECP p414]."
+        },
+        {
+            "q": "Where are tuberosity incisions usually made?",
+            "a": "At the midline of the tuberosity [CCP p988]."
+        },
+        {
+            "q": "Which blade is used on the tuberosity?",
+            "a": "#12B in CCP, No. 12 in ECP [CCP p988; ECP p414]."
+        },
+        {
+            "q": "Why stay in attached gingiva?",
+            "a": "Bleeding and flap management are problems in alveolar mucosa [CCP p988]."
+        },
+        {
+            "q": "How are mandibular incisions directed?",
+            "a": "Toward the greatest attached gingiva, distolingually or distofacially [CCP p988-p989; ECP p414]."
+        },
+        {
+            "q": "What limits distal surgery in the mandible?",
+            "a": "The ascending ramus [CCP p988]."
+        },
+        {
+            "q": "Where is flap surgery most difficult?",
+            "a": "Distal to the second molars [ECP p416]."
         }
     ]
 }
