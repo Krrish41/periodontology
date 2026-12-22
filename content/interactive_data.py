@@ -4823,6 +4823,281 @@ CLASSIFICATION_PRESETS = {
                 "summary": "No circulating antibody (ECP p131)."
             }
         ]
+    },
+    "etio_ch13_virulence_adherence_invasion": {
+        "title": "Adhesins and Entry",
+        "types": [
+            {
+                "name": "Fimbriae",
+                "badge": "A. viscosus",
+                "hemodynamics": "Proline-rich protein",
+                "summary": "Attachment to the saliva-coated tooth (CCP p269-p270)."
+            },
+            {
+                "name": "Fimbriae",
+                "badge": "P. gingivalis",
+                "hemodynamics": "Galactosyl residues",
+                "summary": "Attachment to epithelial cells (CCP p270)."
+            },
+            {
+                "name": "Coaggregation",
+                "badge": "A. viscosus",
+                "hemodynamics": "S. sanguis",
+                "summary": "Attachment to preexisting plaque (CCP p269; ECP p163)."
+            },
+            {
+                "name": "Membrane protein",
+                "badge": "P. gingivalis",
+                "hemodynamics": "Fibrinogen, fibronectin",
+                "summary": "Attachment to connective tissue (CCP p270)."
+            },
+            {
+                "name": "Ulcer route",
+                "badge": "Between cells",
+                "hemodynamics": "Many forms",
+                "summary": "Through sulcular or pocket epithelium (CCP p269)."
+            },
+            {
+                "name": "Direct route",
+                "badge": "Into cells",
+                "hemodynamics": "Four named species",
+                "summary": "Significance still not clear (CCP p269)."
+            }
+        ]
+    },
+    "etio_ch13_evasion_tissue_damage": {
+        "title": "Bacterial Weapons",
+        "types": [
+            {
+                "name": "Leukotoxin",
+                "badge": "Exotoxin",
+                "hemodynamics": "Kills neutrophils",
+                "summary": "A. actinomycetemcomitans (ECP p163-p164)."
+            },
+            {
+                "name": "Endotoxin",
+                "badge": "Outer membrane",
+                "hemodynamics": "Bone resorption",
+                "summary": "All gram-negative bacteria (ECP p163)."
+            },
+            {
+                "name": "IgA, IgG proteases",
+                "badge": "Evasion",
+                "hemodynamics": "Antibody degraded",
+                "summary": "P. gingivalis, P. intermedia and others (CCP p273)."
+            },
+            {
+                "name": "Distending toxin",
+                "badge": "Lymphocyte",
+                "hemodynamics": "Cell cycle arrest",
+                "summary": "A. actinomycetemcomitans (CCP p273)."
+            },
+            {
+                "name": "Hyaluronidase",
+                "badge": "Permeability",
+                "hemodynamics": "Epithelium moves apically",
+                "summary": "High in pockets (ECP p163)."
+            },
+            {
+                "name": "Peptidoglycan",
+                "badge": "Cell wall",
+                "hemodynamics": "Complement",
+                "summary": "Macrophage prostaglandin and collagenases (ECP p163)."
+            }
+        ]
+    },
+    "etio_ch13_innate_neutrophil_control": {
+        "title": "Neutrophil Disorders",
+        "types": [
+            {
+                "name": "Neutropenia",
+                "badge": "Low count",
+                "hemodynamics": "Severe disease",
+                "summary": "Cyclic form: below 1500/mm3 (CCP p276-p277)."
+            },
+            {
+                "name": "Chediak-Higashi",
+                "badge": "LYST gene",
+                "hemodynamics": "Megabodies",
+                "summary": "Oral ulceration too (CCP p276)."
+            },
+            {
+                "name": "Papillon-Lefevre",
+                "badge": "Cathepsin C gene",
+                "hemodynamics": "Multiple defects",
+                "summary": "May involve both dentitions (CCP p276)."
+            },
+            {
+                "name": "LAD-1",
+                "badge": "CD18 lacking",
+                "hemodynamics": "Migration, phagocytosis",
+                "summary": "Homozygous individuals (CCP p276)."
+            },
+            {
+                "name": "LAD-2",
+                "badge": "CD15 lacking",
+                "hemodynamics": "Selectin binding",
+                "summary": "Young age (CCP p276)."
+            }
+        ]
+    },
+    "etio_ch13_tissue_destruction_mediators": {
+        "title": "Destructive Mediators",
+        "types": [
+            {
+                "name": "MMP-8",
+                "badge": "Neutrophil",
+                "hemodynamics": "Collagenase",
+                "summary": "Raised in chronic periodontitis (CCP p278, p282)."
+            },
+            {
+                "name": "MMP-1",
+                "badge": "Resident cells",
+                "hemodynamics": "Collagenase",
+                "summary": "Predominant in the localized aggressive form (CCP p278, p284)."
+            },
+            {
+                "name": "Elastase",
+                "badge": "Neutrophil",
+                "hemodynamics": "Active loss",
+                "summary": "Possible marker of progression (CCP p279)."
+            },
+            {
+                "name": "IL-1",
+                "badge": "Macrophage",
+                "hemodynamics": "Potent",
+                "summary": "Osteoclast stimulation (CCP p279)."
+            },
+            {
+                "name": "TNF-alpha",
+                "badge": "Macrophage",
+                "hemodynamics": "Less potent",
+                "summary": "Similar effects on osteoclasts (CCP p279)."
+            },
+            {
+                "name": "IL-6",
+                "badge": "Lymphocytes, fibroblasts",
+                "hemodynamics": "Osteoclast formation",
+                "summary": "High at poorly responding sites (CCP p279; ECP p166)."
+            },
+            {
+                "name": "PGE2",
+                "badge": "COX-2",
+                "hemodynamics": "MMP, bone",
+                "summary": "Macrophages and fibroblasts (CCP p279; ECP p166)."
+            }
+        ]
+    },
+    "etio_ch13_healing_processes": {
+        "title": "Healing Factors",
+        "types": [
+            {
+                "name": "IL-1ra",
+                "badge": "Macrophage",
+                "hemodynamics": "Shutdown",
+                "summary": "Blocks osteoclast activation as well (CCP p280)."
+            },
+            {
+                "name": "TGF-beta",
+                "badge": "Propeptide",
+                "hemodynamics": "Needs acid",
+                "summary": "Stimulates osteoblasts, inhibits osteoclasts (CCP p280)."
+            },
+            {
+                "name": "PDGF",
+                "badge": "Five isoforms",
+                "hemodynamics": "Fibroblast, osteoblast",
+                "summary": "Protein synthesis (CCP p280)."
+            },
+            {
+                "name": "VEGF",
+                "badge": "Glycoprotein",
+                "hemodynamics": "Endothelium",
+                "summary": "Angiogenesis (CCP p280)."
+            },
+            {
+                "name": "Interferon-gamma",
+                "badge": "NK, Th1, macrophage",
+                "hemodynamics": "Osteoclast",
+                "summary": "Inhibits activation (CCP p280)."
+            },
+            {
+                "name": "IGF-I",
+                "badge": "With PDGF",
+                "hemodynamics": "Regeneration",
+                "summary": "New bone and cementum in primates (CCP p280)."
+            }
+        ]
+    },
+    "etio_ch13_health_gingivitis_chronic": {
+        "title": "Disease States",
+        "types": [
+            {
+                "name": "Health",
+                "badge": "Gram-positive",
+                "hemodynamics": "Lymphocytes few",
+                "summary": "Low serum antibody (CCP p280-p281)."
+            },
+            {
+                "name": "Gingivitis",
+                "badge": "Gram-negative shift",
+                "hemodynamics": "T, then B cells",
+                "summary": "Reversible (CCP p281)."
+            },
+            {
+                "name": "Pregnancy gingivitis",
+                "badge": "P. intermedia",
+                "hemodynamics": "Hormones",
+                "summary": "Resolves postpartum (CCP p281)."
+            },
+            {
+                "name": "Chronic periodontitis",
+                "badge": "Several species",
+                "hemodynamics": "MMP-8",
+                "summary": "Alternative complement pathway (CCP p282)."
+            },
+            {
+                "name": "Refractory periodontitis",
+                "badge": "S. intermedius and others",
+                "hemodynamics": "Smoking",
+                "summary": "No response to treatment (CCP p283)."
+            }
+        ]
+    },
+    "etio_ch13_aggressive_necrotizing_abscess": {
+        "title": "Aggressive and Acute Disease",
+        "types": [
+            {
+                "name": "Localized aggressive",
+                "badge": "A. actinomycetemcomitans",
+                "hemodynamics": "IgG2, MMP-1",
+                "summary": "First molars and incisors (CCP p283-p284)."
+            },
+            {
+                "name": "Generalized aggressive",
+                "badge": "P. gingivalis and others",
+                "hemodynamics": "Weak antibody",
+                "summary": "Neutrophil or monocyte defects (CCP p283-p285)."
+            },
+            {
+                "name": "NUG",
+                "badge": "Spirochetes",
+                "hemodynamics": "Necrosis, pain, bleeding",
+                "summary": "Punched-out papillae (CCP p285)."
+            },
+            {
+                "name": "NUP",
+                "badge": "As NUG",
+                "hemodynamics": "Attachment loss",
+                "summary": "Rapid with HIV infection (CCP p285)."
+            },
+            {
+                "name": "Abscess",
+                "badge": "P. intermedia, F. nucleatum",
+                "hemodynamics": "Purulent",
+                "summary": "Also from an impacted foreign object (CCP p285)."
+            }
+        ]
     }
 }
 
@@ -10727,6 +11002,373 @@ COMPARISON_PAIRS = [
                 "Not described"
             ]
         ]
+    },
+    {
+        "id": "comp_virulence_factors_of_p_gingivalis_vs_a_actinomycet",
+        "title": "Virulence Factors of P. gingivalis vs A. actinomycetemcomitans",
+        "table": [
+            [
+                "**Feature**",
+                "**P. gingivalis**",
+                "**A. actinomycetemcomitans**"
+            ],
+            [
+                "**Attachment**",
+                "Fimbriae",
+                "Adhesins, fimbriae, membrane vesicles"
+            ],
+            [
+                "**Collagenase**",
+                "Present",
+                "Present"
+            ],
+            [
+                "**Against neutrophils**",
+                "Capsule resists phagocytosis",
+                "Leukotoxin kills; chemotaxis inhibitor"
+            ],
+            [
+                "**Against complement and antibody**",
+                "Proteases degrade both",
+                "Fc binding protein; factors that inhibit IgG and IgM production"
+            ],
+            [
+                "**Endotoxin**",
+                "Activates cytokines",
+                "Bone resorption"
+            ],
+            [
+                "**Special factor**",
+                "Gingipains",
+                "Bacteriocin; cytotoxin"
+            ]
+        ]
+    },
+    {
+        "id": "comp_exotoxin_vs_endotoxin_in_periodontal_disease",
+        "title": "Exotoxin vs Endotoxin in Periodontal Disease",
+        "table": [
+            [
+                "**Feature**",
+                "**Exotoxin (leukotoxin)**",
+                "**Endotoxin**"
+            ],
+            [
+                "**Producer**",
+                "A. actinomycetemcomitans",
+                "All gram-negative bacteria"
+            ],
+            [
+                "**Nature**",
+                "Toxin produced by the organism",
+                "Lipooligosaccharide or lipopolysaccharide of the outer membrane"
+            ],
+            [
+                "**Main target**",
+                "Neutrophils",
+                "Tissues directly, and host responses"
+            ],
+            [
+                "**Effect**",
+                "May enable evasion of host defense",
+                "Leukopenia, factor XII, complement, Shwartzman phenomenon, bone resorption"
+            ]
+        ]
+    },
+    {
+        "id": "comp_leukocyte_adhesion_deficiency_type_1_vs_type_2",
+        "title": "Leukocyte Adhesion Deficiency Type 1 vs Type 2",
+        "table": [
+            [
+                "**Feature**",
+                "**LAD-1**",
+                "**LAD-2**"
+            ],
+            [
+                "**Missing molecule**",
+                "Integrin beta-2 subunit (CD18)",
+                "Selectin ligand (CD15)"
+            ],
+            [
+                "**Defect**",
+                "Impaired migration and phagocytosis",
+                "Impaired transendothelial migration"
+            ],
+            [
+                "**Periodontal picture**",
+                "Aggressive periodontitis at an early age, both dentitions",
+                "Aggressive periodontitis at a young age"
+            ],
+            [
+                "**Note**",
+                "Homozygous for the defective gene",
+                "Binding to P- and E-selectins fails"
+            ]
+        ]
+    },
+    {
+        "id": "comp_role_of_neutrophils_vs_chronic_inflammatory_cells",
+        "title": "Role of Neutrophils vs Chronic Inflammatory Cells",
+        "table": [
+            [
+                "**Feature**",
+                "**Neutrophils**",
+                "**Macrophages and lymphocytes**"
+            ],
+            [
+                "**Site**",
+                "Crevice and junctional epithelium",
+                "Subjacent connective tissue"
+            ],
+            [
+                "**Protects**",
+                "Local tissues",
+                "The entire host"
+            ],
+            [
+                "**Main work**",
+                "Phagocytosis and killing",
+                "Orchestrate adaptive responses, repair and opsonic antibody"
+            ],
+            [
+                "**Price**",
+                "Release of tissue-degrading enzymes",
+                "Sacrifice of local tissues"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mmp_8_vs_mmp_1",
+        "title": "MMP-8 vs MMP-1",
+        "table": [
+            [
+                "**Feature**",
+                "**MMP-8**",
+                "**MMP-1**"
+            ],
+            [
+                "**Class**",
+                "Collagenase",
+                "Collagenase"
+            ],
+            [
+                "**Predominant in**",
+                "Chronic periodontitis",
+                "Localized aggressive periodontitis"
+            ],
+            [
+                "**TIMP-1 level**",
+                "Not elevated",
+                "Elevated"
+            ],
+            [
+                "**Reference**",
+                "CCP p278, p282",
+                "CCP p278, p284"
+            ]
+        ]
+    },
+    {
+        "id": "comp_il_1_vs_tnf_alpha_in_periodontal_destruction",
+        "title": "IL-1 vs TNF-alpha in Periodontal Destruction",
+        "table": [
+            [
+                "**Feature**",
+                "**IL-1**",
+                "**TNF-alpha**"
+            ],
+            [
+                "**Main source**",
+                "Activated macrophages or lymphocytes",
+                "Activated macrophages"
+            ],
+            [
+                "**Forms in the family**",
+                "IL-1 alpha and IL-1 beta",
+                "TNF-alpha and TNF-beta"
+            ],
+            [
+                "**Osteoclast stimulation**",
+                "Potent",
+                "Similar but much less potent"
+            ],
+            [
+                "**Proteinase induction**",
+                "Yes",
+                "Yes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periodontal_regeneration_vs_repair_host_response_v",
+        "title": "Periodontal Regeneration vs Repair: Host Response View",
+        "table": [
+            [
+                "**Feature**",
+                "**Regeneration**",
+                "**Repair**"
+            ],
+            [
+                "**New tissue**",
+                "Identical to the original",
+                "Another tissue, such as fibrous connective tissue"
+            ],
+            [
+                "**Function**",
+                "Same as the original",
+                "May not be the same"
+            ],
+            [
+                "**In the periodontium**",
+                "Limited capacity",
+                "Overlapping phases of shutdown, angiogenesis and fibrogenesis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_traumatic_wound_vs_postinflammatory_periodontal_he",
+        "title": "Traumatic Wound vs Postinflammatory Periodontal Healing",
+        "table": [
+            [
+                "**Feature**",
+                "**Traumatic or surgical wound**",
+                "**Periodontal healing in disease**"
+            ],
+            [
+                "**Clot**",
+                "Platelet-rich matrix",
+                "Not normally produced"
+            ],
+            [
+                "**Signals from**",
+                "Platelet-derived cytokines",
+                "Cells other than platelets, mainly leukocytes"
+            ],
+            [
+                "**Setting**",
+                "Part of the immediate and acute response",
+                "Postinflammatory"
+            ]
+        ]
+    },
+    {
+        "id": "comp_experimental_vs_naturally_occurring_gingivitis",
+        "title": "Experimental vs Naturally Occurring Gingivitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Experimental gingivitis**",
+                "**Naturally occurring gingivitis**"
+            ],
+            [
+                "**Start**",
+                "Abstinence from oral hygiene; soft diet in animals",
+                "Occurs naturally with plaque"
+            ],
+            [
+                "**Flora**",
+                "Increasing gram-negative anaerobes",
+                "About equal gram-positive facultative and gram-negative anaerobic"
+            ],
+            [
+                "**Shift to gram-negatives**",
+                "Smaller",
+                "Greater"
+            ]
+        ]
+    },
+    {
+        "id": "comp_microbiology_and_immunology_gingivitis_vs_chronic_",
+        "title": "Microbiology and Immunology: Gingivitis vs Chronic Periodontitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingivitis**",
+                "**Chronic periodontitis**"
+            ],
+            [
+                "**Attachment and bone loss**",
+                "Absent",
+                "Present"
+            ],
+            [
+                "**Collagen loss in tissue**",
+                "Present histologically",
+                "Net loss with attachment"
+            ],
+            [
+                "**Crevicular collagenase**",
+                "Lower",
+                "As much as sixfold greater"
+            ],
+            [
+                "**Outcome of plaque removal**",
+                "Reversible",
+                "Majority managed by conventional treatment"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pathogenesis_of_chronic_vs_localized_aggressive_pe",
+        "title": "Pathogenesis of Chronic vs Localized Aggressive Periodontitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Chronic periodontitis**",
+                "**Localized aggressive periodontitis**"
+            ],
+            [
+                "**Rate**",
+                "Slow to moderate, with possible rapid periods",
+                "Rapid"
+            ],
+            [
+                "**Deposits**",
+                "Consistent with destruction",
+                "Often inconsistent with destruction"
+            ],
+            [
+                "**Bacteria**",
+                "Variable pattern of several species",
+                "Predominantly A. actinomycetemcomitans"
+            ],
+            [
+                "**Collagenase**",
+                "MMP-8; TIMP-1 not raised",
+                "MMP-1; TIMP-1 raised"
+            ],
+            [
+                "**Host feature**",
+                "Variable response; systemic and environmental modifiers",
+                "Neutrophil chemotaxis defect in about 75%; IgG2"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nug_vs_nup_microbial_and_host_view",
+        "title": "NUG vs NUP: Microbial and Host View",
+        "table": [
+            [
+                "**Feature**",
+                "**NUG**",
+                "**NUP**"
+            ],
+            [
+                "**Attachment and bone loss**",
+                "Absent",
+                "Present"
+            ],
+            [
+                "**Etiologic factors**",
+                "P. intermedia, Fusobacterium, spirochetes; host compromise",
+                "Similar to NUG"
+            ],
+            [
+                "**In immunosuppression**",
+                "A predisposing factor",
+                "Rapid, extensive necrosis of tissue and bone"
+            ]
+        ]
     }
 ]
 
@@ -11689,6 +12331,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "The arms bind antigen and the tail binds complement.",
         "diagnosis": "Immunoglobulin.",
         "viva_pearl": "Arms Fab, tail Fc (ECP p131)."
+    },
+    {
+        "id": "spot_cyclic_neutropenia_child",
+        "title": "Severe Gingival Inflammation and Recession in a Child of 7",
+        "clue": "Blood neutrophils fall below 1500/mm3 in cycles.",
+        "diagnosis": "Cyclic neutropenia.",
+        "viva_pearl": "Reduced number of circulating neutrophils (CCP p277)."
+    },
+    {
+        "id": "spot_megabodies_neutrophil",
+        "title": "Neutrophil With Giant Fused Granules",
+        "clue": "The patient has oral ulceration and aggressive periodontitis.",
+        "diagnosis": "Chediak-Higashi syndrome.",
+        "viva_pearl": "Mutation of the LYST gene (CCP p276)."
+    },
+    {
+        "id": "spot_punched_out_papillae",
+        "title": "Punched-Out Interdental Papillae",
+        "clue": "Pain and bleeding in a stressed patient.",
+        "diagnosis": "Necrotizing ulcerative gingivitis.",
+        "viva_pearl": "Spirochetes infiltrate in advance of the necrosis (CCP p285)."
+    },
+    {
+        "id": "spot_lap_molar_incisor",
+        "title": "Bone Loss at First Molars and Incisors in an Adolescent",
+        "clue": "The patient is healthy and a sibling is affected.",
+        "diagnosis": "Localized aggressive periodontitis.",
+        "viva_pearl": "A. actinomycetemcomitans in up to 97% of patients (CCP p283)."
     }
 ]
 

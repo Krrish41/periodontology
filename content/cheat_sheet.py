@@ -1232,6 +1232,32 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | C3 level | 1.6 mg/ml `[p254]`; 1.2-1.3 `[p255]` | Not stated | Conflict inside CCP |
 | NK cell size | 15 micrometers or more `[p253]`; 8-15 `[p250]` | Not stated | Conflict inside CCP |
 | Oral species | More than 500 `[p175]` | Over 300 `[p121]`; about 400 `[p98]` | All kept |"""
+            },
+            {
+                "title": "51. Etiology, Ch 13 Host-Microbe Interaction: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Crevicular complement | **3%** of serum in health; C3 to **25%**, C4 to **85%** | `[CCP p275]` |
+| Neutrophils crossing junctional epithelium | **1% to 2%** daily | `[CCP p276]` |
+| Cyclic neutropenia | Below **1500/mm3** | `[CCP p277]` |
+| IL-1 and TNF antagonists | **80%** fewer cells, **60%** less bone loss | `[CCP p279]` |
+| PDGF | **5** isoforms | `[CCP p280]` |
+| Collagenase, chronic periodontitis | Up to **sixfold** gingivitis | `[CCP p282]` |
+| Antibody after therapy | Back to baseline by **8 to 12 months** | `[CCP p282]` |
+| IL-1 genotype | Odds ratio **5 to 7**; IL-1 beta up **2 to 4** times | `[CCP p283]` |
+| A. actinomycetemcomitans isolated | LAP **97%**, adult **21%**, healthy **17%** | `[CCP p283]` |
+| LJP incidence | **0.1% to 2.3%** | `[CCP p283]` |
+| Neutrophil defect in LAP | **75%**; GP110 lower by **40%** | `[CCP p284]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Endotoxin name | LPS `[p273]` | LOS, "previously termed" LPS `[p163]` | Both kept |
+| TGF-beta and bone | Inhibits osteoclast formation `[p280]` | Listed as a bone-resorbing agent `[p164]` | Conflict kept |
+| Bacterial collagenase | Not a major factor in progression `[p279]` | Listed among enzymes that contribute `[p163]` | Emphasis differs |
+| First colonizer on the tooth | A. viscosus and P. gingivalis `[p269]` | A. viscosus `[p163]` | Both kept |
+| Phagocytosis receptor and opsonin | iC3b through CR3, IgG `[p277]` | Not stated in this chapter | See Ch 12 |
+| IL-10 | Depresses inflammation `[p280]` | B cells to plasma cells; lowers monocyte response `[p166]` | Agree in part |
+| IgG2 | Dominant antibody in LAP `[p284]` | Not stated | See Ch 12 for the opsonin conflict |"""
             }
         ],
         "comparisons": [],

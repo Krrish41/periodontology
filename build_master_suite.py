@@ -46,6 +46,7 @@ from content.etio_microbiology_plaque import CHAPTERS as c_etio09
 from content.etio_calculus_predisposing_factors import CHAPTERS as c_etio10
 from content.etio_genetic_factors import CHAPTERS as c_etio11
 from content.etio_immunity_inflammation import CHAPTERS as c_etio12
+from content.etio_host_microbe_interaction import CHAPTERS as c_etio13
 from content.ging_defense_mechanisms import CHAPTERS as c_ging20
 from content.ging_gingival_inflammation import CHAPTERS as c_ging21
 from content.ging_clinical_features_gingivitis import CHAPTERS as c_ging22
@@ -88,7 +89,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_norm06 + c_class01 + c_class02 + c_class03 + c_class07 + c_class08 + c_etio09 + c_etio10 + c_etio11 + c_etio12 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_perio31 + c_perio32 + c_perio33 + c_perio34 + c_nonsurg49 + c_nonsurg50 + c_nonsurg51 + c_nonsurg52 + c_nonsurg53 + c_nonsurg54 + c_nonsurg55 + c_nonsurg56 + c_nonsurg57 + c_nonsurg58 + c_surg59 + c_surg60 + c_surg61 + c_surg62 + c_surg63 + c_surg64 + c_surg65 + c_surg66 + c_surg67 + c_surg68 + c_surg69 + c_surg70 + c_cheat
+ALL_CHAPTERS = c1 + c_norm06 + c_class01 + c_class02 + c_class03 + c_class07 + c_class08 + c_etio09 + c_etio10 + c_etio11 + c_etio12 + c_etio13 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_perio31 + c_perio32 + c_perio33 + c_perio34 + c_nonsurg49 + c_nonsurg50 + c_nonsurg51 + c_nonsurg52 + c_nonsurg53 + c_nonsurg54 + c_nonsurg55 + c_nonsurg56 + c_nonsurg57 + c_nonsurg58 + c_surg59 + c_surg60 + c_surg61 + c_surg62 + c_surg63 + c_surg64 + c_surg65 + c_surg66 + c_surg67 + c_surg68 + c_surg69 + c_surg70 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

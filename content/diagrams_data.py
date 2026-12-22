@@ -8426,6 +8426,493 @@ _SCHEMATICS = {
 <text x="476.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Macrophage and lymphocyte factors</text>
 <text x="476.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">activate fibroblasts</text>
 <text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">IgG is the predominant antibody to plaque and in the sulcular fluid</text>
+</svg>""",
+    "etio_ch13_virulence_adherence_invasion": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Colonization and Invasion of the Pocket (after CCP p269-p271; ECP p163)</text>
+<path d="M20,44 L150,44 L146,330 L20,330 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="70" y="190" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
+<path d="M148,60 Q178,70 172,120 Q176,190 160,240 L147,262 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="116" y="123" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Plaque</text>
+<line x1="134" y1="120" x2="154" y2="120" stroke="#7f1d1d" stroke-width="1.2"/>
+<polygon points="154.0,120.0 147.6,117.1 147.6,122.9" fill="#7f1d1d"/>
+<path d="M250,70 Q216,80 214,120 L206,176 L236,176 L250,120 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/>
+<path d="M204,214 L186,300 L172,328 L212,328 L232,214 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/>
+<path d="M250,70 L392,70 L392,330 L212,330 L232,214 L236,176 L250,120 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
+<rect x="262" y="286" width="128" height="44" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
+<text x="326" y="312" font-size="9" fill="#713f12" text-anchor="middle" font-weight="bold">Alveolar bone</text>
+<path d="M202,196 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M222,200 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M246,190 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M262,212 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M280,236 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M284,264 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M318,262 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M196,286 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="202" cy="284" r="11" fill="none" stroke="#7f1d1d" stroke-width="1.2"/>
+<line x1="190" y1="196" x2="300" y2="226" stroke="#b91c1c" stroke-width="1.4"/>
+<polygon points="300.0,226.0 294.6,221.6 293.1,227.1" fill="#b91c1c"/>
+<line x1="186" y1="310" x2="196" y2="150" stroke="#0369a1" stroke-width="2"/>
+<polygon points="196.0,150.0 192.8,156.2 198.5,156.6" fill="#0369a1"/>
+<rect x="410" y="44" width="214" height="64" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Three surfaces to attach</text>
+<text x="517.0" y="71" font-size="8.5" fill="#1e293b" text-anchor="middle">Saliva-coated tooth or root</text>
+<text x="517.0" y="82.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Tissue cells</text>
+<text x="517.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Preexisting plaque</text>
+<rect x="410" y="118" width="214" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="133" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">2. Ulcerated epithelium</text>
+<text x="517.0" y="145" font-size="8.5" fill="#1e293b" text-anchor="middle">Bacteria pass between cells</text>
+<rect x="410" y="180" width="214" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="195" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. Inside host cells</text>
+<text x="517.0" y="207" font-size="8.5" fill="#1e293b" text-anchor="middle">Direct penetration</text>
+<rect x="410" y="242" width="214" height="92" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="517.0" y="257" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">4. Tissue reservoir</text>
+<text x="517.0" y="269" font-size="8.5" fill="#1e293b" text-anchor="middle">Close to alveolar bone</text>
+<text x="517.0" y="280.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Reseeds the pocket after scaling</text>
+<text x="517.0" y="292.0" font-size="8.5" fill="#1e293b" text-anchor="middle">May explain bursts of activity</text>
+<line x1="408" y1="140" x2="240" y2="192" stroke="#b45309" stroke-width="1.1"/>
+<polygon points="240.0,192.0 246.9,192.8 245.3,187.4" fill="#b45309"/>
+<line x1="408" y1="206" x2="216" y2="282" stroke="#6d28d9" stroke-width="1.1"/>
+<polygon points="216.0,282.0 223.0,282.3 220.9,277.0" fill="#6d28d9"/>
+<line x1="408" y1="270" x2="300" y2="250" stroke="#b91c1c" stroke-width="1.1"/>
+<polygon points="300.0,250.0 305.8,254.0 306.8,248.4" fill="#b91c1c"/>
+<text x="30" y="352" font-size="9" fill="#0369a1" text-anchor="start" font-weight="bold">Blue arrow: crevicular fluid flows outward, so bacteria must attach</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Direct invaders: A. actinomycetemcomitans, P. gingivalis, F. nucleatum, T. denticola</text>
+</svg>""",
+    "etio_ch13_evasion_tissue_damage": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Direct and Indirect Bacterial Damage (after CCP p272-p274; ECP p162-p163)</text>
+<rect x="250" y="46" width="140" height="52" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2" rx="26"/>
+<rect x="258" y="54" width="124" height="36" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2" rx="18"/>
+<text x="320" y="69" font-size="9" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Gram-negative</text>
+<text x="320" y="81" font-size="9" fill="#7f1d1d" text-anchor="middle" font-weight="bold">bacterium</text>
+<text x="398" y="58" font-size="9" fill="#7f1d1d" text-anchor="start">Outer membrane holds</text>
+<text x="398" y="70" font-size="9" fill="#7f1d1d" text-anchor="start">endotoxin (LPS, LOS)</text>
+<line x1="262" y1="98" x2="190" y2="118" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="190.0,118.0 196.9,119.0 195.4,113.5" fill="#b91c1c"/>
+<line x1="378" y1="98" x2="450" y2="118" stroke="#6d28d9" stroke-width="2"/>
+<polygon points="450.0,118.0 444.6,113.5 443.1,119.0" fill="#6d28d9"/>
+<rect x="20" y="120" width="280" height="30" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="135" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">DIRECT</text>
+<rect x="340" y="120" width="280" height="30" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="135" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">INDIRECT, THROUGH THE HOST</text>
+<rect x="20" y="158" width="136" height="78" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="88.0" y="173" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Enzymes</text>
+<text x="88.0" y="185" font-size="8.5" fill="#1e293b" text-anchor="middle">Collagenase</text>
+<text x="88.0" y="196.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Trypsinlike enzyme</text>
+<text x="88.0" y="208.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Hyaluronidase</text>
+<text x="88.0" y="219.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Phospholipase A</text>
+<rect x="164" y="158" width="136" height="78" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="232.0" y="173" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Metabolites</text>
+<text x="232.0" y="185" font-size="8.5" fill="#1e293b" text-anchor="middle">Butyric, propionic acid</text>
+<text x="232.0" y="196.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Ammonia, indole</text>
+<text x="232.0" y="208.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Volatile sulfur</text>
+<text x="232.0" y="219.5" font-size="8.5" fill="#1e293b" text-anchor="middle">compounds</text>
+<rect x="20" y="244" width="280" height="54" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="259" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Evasion</text>
+<text x="160.0" y="271" font-size="8.5" fill="#1e293b" text-anchor="middle">Leukotoxin; IgG, IgA proteases; capsule</text>
+<text x="160.0" y="282.5" font-size="8.5" fill="#1e293b" text-anchor="middle">P. gingivalis blocks IL-8</text>
+<path d="M352,196 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M352,214 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<text x="344" y="234" font-size="9" fill="#7f1d1d" text-anchor="start">Endotoxin</text>
+<line x1="372" y1="202" x2="400" y2="202" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="400.0,202.0 393.6,199.1 393.6,204.9" fill="#6d28d9"/>
+<circle cx="428" cy="202" r="24" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="428.0" cy="199.12" r="12.0" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+<text x="428" y="240" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Macrophage</text>
+<line x1="456" y1="202" x2="484" y2="202" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="484.0,202.0 477.6,199.1 477.6,204.9" fill="#6d28d9"/>
+<rect x="488" y="164" width="132" height="76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="554.0" y="179" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Released</text>
+<text x="554.0" y="191" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1</text>
+<text x="554.0" y="202.5" font-size="8.5" fill="#1e293b" text-anchor="middle">TNF</text>
+<text x="554.0" y="214.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Prostaglandin E2</text>
+<rect x="340" y="248" width="280" height="50" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="263" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Also induced</text>
+<text x="480.0" y="275" font-size="8.5" fill="#1e293b" text-anchor="middle">Host elastase and matrix metalloproteinases</text>
+<line x1="160" y1="300" x2="260" y2="322" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="260.0,322.0 254.4,317.8 253.1,323.4" fill="#b91c1c"/>
+<line x1="480" y1="300" x2="380" y2="322" stroke="#6d28d9" stroke-width="2"/>
+<polygon points="380.0,322.0 386.9,323.4 385.6,317.8" fill="#6d28d9"/>
+<rect x="180" y="324" width="280" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="339" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Loss of collagen, attachment and bone</text>
+<text x="320.0" y="351" font-size="8.5" fill="#1e293b" text-anchor="middle">Host cells make enzymes like the bacterial ones</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Leukotoxin is an exotoxin; endotoxin is part of the outer membrane</text>
+</svg>""",
+    "etio_ch13_innate_neutrophil_control": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Host-Bacterial Interaction in the Periodontium (after CCP p274-p276)</text>
+<path d="M16,44 L96,44 L92,340 L16,340 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<text x="52" y="200" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
+<path d="M95,56 Q122,70 116,130 L104,176 L94,176 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="108" y="48" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Plaque</text>
+<path d="M190,70 Q150,76 142,120 L94,262 L94,286 L126,270 L172,150 L190,120 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/>
+<path d="M190,70 L440,70 L440,340 L93,340 L94,286 L126,270 L172,150 L190,120 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
+<rect x="110" y="300" width="250" height="40" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
+<text x="196" y="326" font-size="9" fill="#713f12" text-anchor="middle" font-weight="bold">Alveolar bone</text>
+<rect x="404" y="96" width="26" height="190" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2" rx="10"/>
+<text x="417" y="90" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Vessel</text>
+<circle cx="417" cy="130" r="11" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="410.18" cy="128.68" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="417.0" cy="131.98" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="423.82" cy="128.68" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="360" cy="136" r="12" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="352.56" cy="134.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="360.0" cy="138.16" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="367.44" cy="134.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="290" cy="146" r="12" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="282.56" cy="144.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="290.0" cy="148.16" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="297.44" cy="144.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="220" cy="154" r="12" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="212.56" cy="152.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="220.0" cy="156.16" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="227.44" cy="152.56" r="3.84" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="148" cy="156" r="11" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="141.18" cy="154.68" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="148.0" cy="157.98" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="154.82" cy="154.68" r="3.52" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="122" cy="164" r="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="116.42" cy="162.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="122.0" cy="165.62" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="127.58" cy="162.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<line x1="402" y1="132" x2="376" y2="135" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="376.0,135.0 382.7,137.1 382.0,131.4" fill="#4338ca"/>
+<line x1="346" y1="138" x2="306" y2="144" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="306.0,144.0 312.7,145.9 311.9,140.2" fill="#4338ca"/>
+<line x1="276" y1="147" x2="236" y2="152" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="236.0,152.0 242.7,154.0 242.0,148.4" fill="#4338ca"/>
+<line x1="206" y1="155" x2="162" y2="156" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="162.0,156.0 168.5,158.7 168.3,153.0" fill="#4338ca"/>
+<text x="196" y="112" font-size="8.5" fill="#9d174d" text-anchor="start" font-weight="bold">IL-8 and ICAM-1 rise</text>
+<text x="196" y="124" font-size="8.5" fill="#9d174d" text-anchor="start">toward the surface</text>
+<text x="312" y="172" font-size="8.5" fill="#4338ca" text-anchor="middle" font-weight="bold">Neutrophils, 1-2% daily</text>
+<circle cx="200" cy="222" r="20" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="200.0" cy="219.6" r="10.0" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+<text x="200" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Macrophage</text>
+<circle cx="366" cy="212" r="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="366.0" cy="210.56" r="6.0" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<path d="M340,228 L340,216 L333,207 M340,216 L347,207" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<text x="352" y="240" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Plasma cell, local antibody</text>
+<line x1="222" y1="232" x2="276" y2="264" stroke="#b91c1c" stroke-width="1.8"/>
+<polygon points="276.0,264.0 272.0,258.3 269.0,263.2" fill="#b91c1c"/>
+<text x="270" y="204" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">IL-1, TNF-alpha,</text>
+<text x="270" y="216" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">PGE2</text>
+<circle cx="300" cy="288" r="19" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="282.33" cy="285.72" r="6.08" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="294.11" cy="291.42" r="6.08" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="305.89" cy="285.72" r="6.08" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="317.67" cy="291.42" r="6.08" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="376" y="292" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Osteoclast</text>
+<rect x="452" y="44" width="172" height="76" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="538.0" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Innate factors</text>
+<text x="538.0" y="71" font-size="8.5" fill="#1e293b" text-anchor="middle">C3a, C5a: mast cells</text>
+<text x="538.0" y="82.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Endothelium: selectins</text>
+<text x="538.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Inflammation begins</text>
+<rect x="452" y="130" width="172" height="76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="538.0" y="145" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">2. Neutrophils</text>
+<text x="538.0" y="157" font-size="8.5" fill="#1e293b" text-anchor="middle">Guard crevice and</text>
+<text x="538.0" y="168.5" font-size="8.5" fill="#1e293b" text-anchor="middle">junctional epithelium</text>
+<text x="538.0" y="180.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Phagocytosis and killing</text>
+<rect x="452" y="216" width="172" height="88" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="538.0" y="231" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">3. Chronic cells</text>
+<text x="538.0" y="243" font-size="8.5" fill="#1e293b" text-anchor="middle">Protect the entire host</text>
+<text x="538.0" y="254.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Dendritic cell to lymph</text>
+<text x="538.0" y="266.0" font-size="8.5" fill="#1e293b" text-anchor="middle">node: serum IgG</text>
+<text x="538.0" y="277.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Sacrifice local tissue</text>
+<rect x="110" y="350" width="514" height="34" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="367.0" y="365" font-size="9" fill="#0e7490" text-anchor="middle" font-weight="bold">Complement in crevicular fluid: 3% of serum in health; C3 to 25%, C4 to 85% when inflamed</text>
+</svg>""",
+    "etio_ch13_tissue_destruction_mediators": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Mediators of Bone and Collagen Loss (after CCP p275, p278-p279)</text>
+<path d="M30,96 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M34,114 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M30,132 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<text x="44" y="156" font-size="9" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Bacterial LPS</text>
+<line x1="56" y1="112" x2="96" y2="112" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="96.0,112.0 89.6,109.1 89.6,114.9" fill="#b91c1c"/>
+<circle cx="130" cy="112" r="30" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="130.0" cy="108.4" r="15.0" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+<text x="130" y="158" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Macrophage</text>
+<line x1="164" y1="100" x2="226" y2="70" stroke="#475569" stroke-width="1.6"/>
+<polygon points="226.0,70.0 219.0,70.2 221.5,75.4" fill="#475569"/>
+<line x1="166" y1="112" x2="226" y2="112" stroke="#475569" stroke-width="1.6"/>
+<polygon points="226.0,112.0 219.6,109.1 219.6,114.9" fill="#475569"/>
+<line x1="164" y1="124" x2="226" y2="154" stroke="#475569" stroke-width="1.6"/>
+<polygon points="226.0,154.0 221.5,148.6 219.0,153.8" fill="#475569"/>
+<rect x="230" y="50" width="130" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="295.0" y="65" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">IL-1</text>
+<text x="295.0" y="77" font-size="8" fill="#1e293b" text-anchor="middle">Potent on osteoclasts</text>
+<rect x="230" y="94" width="130" height="34" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="295.0" y="109" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">TNF-alpha</text>
+<text x="295.0" y="121" font-size="8" fill="#1e293b" text-anchor="middle">Similar, less potent</text>
+<rect x="230" y="138" width="130" height="34" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="295.0" y="153" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">PGE2</text>
+<text x="295.0" y="165" font-size="8" fill="#1e293b" text-anchor="middle">Made by COX-2</text>
+<line x1="362" y1="68" x2="436" y2="96" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="436.0,96.0 431.0,91.1 429.0,96.4" fill="#b91c1c"/>
+<line x1="362" y1="112" x2="436" y2="112" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="436.0,112.0 429.6,109.1 429.6,114.9" fill="#b45309"/>
+<line x1="362" y1="154" x2="436" y2="126" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="436.0,126.0 429.0,125.6 431.0,130.9" fill="#6d28d9"/>
+<rect x="400" y="140" width="220" height="44" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
+<circle cx="470" cy="118" r="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="445.82" cy="114.88" r="8.32" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="461.94" cy="122.68" r="8.32" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="478.06" cy="114.88" r="8.32" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="494.18" cy="122.68" r="8.32" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="544" y="112" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Osteoclast</text>
+<text x="544" y="166" font-size="9.5" fill="#713f12" text-anchor="middle" font-weight="bold">Bone resorption</text>
+<line x1="295" y1="174" x2="235" y2="208" stroke="#475569" stroke-width="1.6"/>
+<polygon points="235.0,208.0 242.0,207.3 239.2,202.4" fill="#475569"/>
+<path d="M176,220 Q204,207 232,220 Q204,233 176,220 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.4"/><circle cx="204" cy="220" r="4.5" fill="#0f766e" stroke="#0f766e" stroke-width="1.2"/>
+<text x="204" y="246" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Fibroblast</text>
+<line x1="204" y1="250" x2="204" y2="270" stroke="#0f766e" stroke-width="1.6"/>
+<polygon points="204.0,270.0 206.9,263.6 201.1,263.6" fill="#0f766e"/>
+<rect x="150" y="272" width="108" height="30" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="204.0" y="287" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">MMP-1</text>
+<circle cx="60" cy="220" r="20" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="47.6" cy="217.6" r="6.4" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="60.0" cy="223.6" r="6.4" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="72.4" cy="217.6" r="6.4" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<text x="60" y="252" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Neutrophil</text>
+<line x1="60" y1="256" x2="60" y2="270" stroke="#4338ca" stroke-width="1.6"/>
+<polygon points="60.0,270.0 62.9,263.6 57.1,263.6" fill="#4338ca"/>
+<rect x="20" y="272" width="108" height="30" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="74.0" y="287" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">MMP-8, elastase</text>
+<line x1="74" y1="304" x2="110" y2="326" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110.0,326.0 106.0,320.2 103.1,325.1" fill="#475569"/>
+<line x1="200" y1="304" x2="164" y2="326" stroke="#475569" stroke-width="1.6"/>
+<polygon points="164.0,326.0 170.9,325.1 168.0,320.2" fill="#475569"/>
+<path d="M24,336 q24,-9 48,0 t48,0 t48,0 t48,0 t20,-3" fill="none" stroke="#be185d" stroke-width="3"/>
+<path d="M24,346 q24,-9 48,0 t48,0 t48,0 t48,0 t20,-3" fill="none" stroke="#be185d" stroke-width="3"/>
+<path d="M24,356 q24,-9 48,0 t48,0 t48,0 t48,0 t20,-3" fill="none" stroke="#be185d" stroke-width="3"/>
+<text x="140" y="376" font-size="9.5" fill="#9d174d" text-anchor="middle" font-weight="bold">Collagen breakdown</text>
+<rect x="300" y="214" width="320" height="72" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="460.0" y="229" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Brakes</text>
+<text x="460.0" y="241" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1ra: sits on the IL-1 receptor without a signal</text>
+<text x="460.0" y="252.5" font-size="8.5" fill="#1e293b" text-anchor="middle">TIMPs and alpha-macroglobulins: inactivate MMPs</text>
+<text x="460.0" y="264.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Alpha-1-proteinase inhibitor: elastase, cathepsin G</text>
+<rect x="300" y="296" width="320" height="78" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="460.0" y="311" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Evidence and drugs</text>
+<text x="460.0" y="323" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1 and TNF antagonists: 80% fewer cells, 60% less loss</text>
+<text x="460.0" y="334.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Tetracyclines appear to inactivate neutrophil MMP</text>
+<text x="460.0" y="346.0" font-size="8.5" fill="#1e293b" text-anchor="middle">NSAID: less bone loss than placebo</text>
+<text x="460.0" y="357.5" font-size="8.5" fill="#1e293b" text-anchor="middle">T. denticola protease activates latent MMP</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">MMPs are secreted latent and must be activated</text>
+</svg>""",
+    "etio_ch13_healing_processes": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing After Periodontal Inflammation (after CCP p280)</text>
+<path d="M20,150 Q110,30 230,150 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+<path d="M190,150 Q310,30 430,150 Z" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.4"/>
+<path d="M390,150 Q510,30 620,150 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.4"/>
+<text x="118" y="112" font-size="10" fill="#1e3a8a" text-anchor="middle" font-weight="bold">1. Shutdown</text>
+<text x="118" y="126" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1ra, TGF-beta</text>
+<text x="118" y="138" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-4, IL-10, IL-11</text>
+<text x="310" y="112" font-size="10" fill="#7f1d1d" text-anchor="middle" font-weight="bold">2. Angiogenesis</text>
+<text x="310" y="126" font-size="8.5" fill="#1e293b" text-anchor="middle">VEGF: endothelium</text>
+<text x="508" y="112" font-size="10" fill="#115e59" text-anchor="middle" font-weight="bold">3. Fibrogenesis</text>
+<text x="508" y="126" font-size="8.5" fill="#1e293b" text-anchor="middle">PDGF, TGF-beta, bFGF</text>
+<text x="508" y="138" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibroblasts, collagen</text>
+<line x1="20" y1="162" x2="620" y2="162" stroke="#475569" stroke-width="1.8"/>
+<polygon points="620.0,162.0 613.6,159.1 613.6,164.9" fill="#475569"/>
+<text x="320" y="176" font-size="9" fill="#475569" text-anchor="middle">Overlapping phases in time</text>
+<rect x="60" y="276" width="520" height="50" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
+<text x="320" y="312" font-size="10" fill="#713f12" text-anchor="middle" font-weight="bold">Alveolar bone (matrix holds TGF-beta)</text>
+<circle cx="170" cy="254" r="24" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="147.68" cy="251.12" r="7.68" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="162.56" cy="258.32" r="7.68" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="177.44" cy="251.12" r="7.68" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="192.32" cy="258.32" r="7.68" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="92" y="246" font-size="9" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Osteoclast</text>
+<rect x="214" y="196" width="150" height="62" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="289.0" y="211" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Blocked by</text>
+<text x="289.0" y="223" font-size="8.5" fill="#1e293b" text-anchor="middle">TGF-beta</text>
+<text x="289.0" y="234.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Interferon-gamma, IL-1ra</text>
+<path d="M212,236 L198,244 M194,237 L202,251" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="418" y="256" width="20" height="20" fill="#a7f3d0" stroke="#047857" stroke-width="1.2" rx="4"/>
+<rect x="442" y="256" width="20" height="20" fill="#a7f3d0" stroke="#047857" stroke-width="1.2" rx="4"/>
+<rect x="466" y="256" width="20" height="20" fill="#a7f3d0" stroke="#047857" stroke-width="1.2" rx="4"/>
+<rect x="490" y="256" width="20" height="20" fill="#a7f3d0" stroke="#047857" stroke-width="1.2" rx="4"/>
+<rect x="514" y="256" width="20" height="20" fill="#a7f3d0" stroke="#047857" stroke-width="1.2" rx="4"/>
+<text x="478" y="250" font-size="9" fill="#065f46" text-anchor="middle" font-weight="bold">Osteoblasts</text>
+<rect x="386" y="190" width="184" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="478.0" y="205" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Driven by</text>
+<text x="478.0" y="217" font-size="8.5" fill="#1e293b" text-anchor="middle">IGF-I and PDGF</text>
+<line x1="400" y1="231" x2="424" y2="254" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="424.0,254.0 421.4,247.5 417.4,251.6" fill="#15803d"/>
+<rect x="20" y="336" width="296" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="351" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Regeneration</text>
+<text x="168.0" y="363" font-size="8.5" fill="#1e293b" text-anchor="middle">New identical tissue, same function</text>
+<rect x="324" y="336" width="296" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="351" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Repair</text>
+<text x="472.0" y="363" font-size="8.5" fill="#1e293b" text-anchor="middle">Another tissue, may not function the same</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Healing is postinflammatory: no massive platelet-rich clot</text>
+</svg>""",
+    "etio_ch13_health_gingivitis_chronic": """<svg viewBox="0 0 640 408" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="408" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Health to Chronic Periodontitis (after CCP p280-p282)</text>
+<rect x="14" y="40" width="196" height="216" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="6"/>
+<text x="112" y="56" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Health</text>
+<path d="M22,66 L72,66 L68,248 L22,248 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M106,84 Q80,92 72,116 L69,248 L204,248 L204,84 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
+<rect x="86" y="186" width="114" height="62" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
+<path d="M72,92 l12,-4" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<circle cx="134" cy="130" r="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="134.0" cy="128.92" r="4.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="94" cy="140" r="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="89.04" cy="139.04" r="2.56" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="94.0" cy="141.44" r="2.56" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="98.96" cy="139.04" r="2.56" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<text x="146" y="154" font-size="8.5" fill="#1e293b" text-anchor="middle">Few lymphocytes</text>
+<rect x="222" y="40" width="196" height="216" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="6"/>
+<text x="320" y="56" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Gingivitis</text>
+<path d="M230,66 L280,66 L276,248 L230,248 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M318,72 Q294,76 288,100 L278,130 L277,248 L412,248 L412,72 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
+<rect x="294" y="186" width="114" height="62" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
+<path d="M278,84 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M280,96 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M278,108 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="300" cy="126" r="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="294.42" cy="124.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="300.0" cy="127.62" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="305.58" cy="124.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="314" cy="104" r="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="308.42" cy="102.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="314.0" cy="105.62" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="319.58" cy="102.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="346" cy="100" r="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="346.0" cy="98.92" r="4.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="368" cy="112" r="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="368.0" cy="110.92" r="4.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="346" cy="132" r="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="346.0" cy="130.8" r="5.0" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="378" cy="140" r="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="378.0" cy="138.8" r="5.0" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<text x="354" y="164" font-size="8.5" fill="#1e293b" text-anchor="middle">T, then B, plasma</text>
+<rect x="430" y="40" width="196" height="216" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="6"/>
+<text x="528" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Chronic periodontitis</text>
+<path d="M438,66 L488,66 L484,248 L438,248 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
+<path d="M530,78 Q508,84 504,110 L487,196 L485,248 L620,248 L620,78 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
+<rect x="502" y="218" width="114" height="30" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
+<path d="M488,92 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M490,108 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M488,124 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M488,140 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M487,156 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<circle cx="514" cy="150" r="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="508.42" cy="148.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="514.0" cy="151.62" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="519.58" cy="148.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="522" cy="122" r="9" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="516.42" cy="120.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="522.0" cy="123.62" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="527.58" cy="120.92" r="2.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="554" cy="112" r="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="554.0" cy="110.8" r="5.0" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="578" cy="124" r="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="578.0" cy="122.8" r="5.0" fill="#166534" stroke="#15803d" stroke-width="1.2"/>
+<circle cx="552" cy="146" r="13" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="552.0" cy="144.44" r="6.5" fill="#d97706" stroke="#b45309" stroke-width="1.2"/>
+<circle cx="592" cy="150" r="9" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="592.0" cy="148.92" r="4.5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.2"/>
+<circle cx="560" cy="206" r="13" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="547.91" cy="204.44" r="4.16" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="555.97" cy="208.34" r="4.16" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="564.03" cy="204.44" r="4.16" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<circle cx="572.09" cy="208.34" r="4.16" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="568" y="184" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">MMP-8, IL-1, PGE2</text>
+<rect x="14" y="264" width="196" height="104" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="112.0" y="279" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Flora and state</text>
+<text x="112.0" y="291" font-size="8.5" fill="#1e293b" text-anchor="middle">Gram-positive facultative:</text>
+<text x="112.0" y="302.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Actinomyces, Streptococcus</text>
+<text x="112.0" y="314.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Low serum antibody</text>
+<text x="112.0" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Epithelial shedding, fluid flow</text>
+<rect x="222" y="264" width="196" height="104" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="279" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Flora and state</text>
+<text x="320.0" y="291" font-size="8.5" fill="#1e293b" text-anchor="middle">More gram-negative anaerobes</text>
+<text x="320.0" y="302.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Some collagen loss</text>
+<text x="320.0" y="314.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Attachment kept, bone kept</text>
+<text x="320.0" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Reversible</text>
+<rect x="430" y="264" width="196" height="104" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="528.0" y="279" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Flora and state</text>
+<text x="528.0" y="291" font-size="8.5" fill="#1e293b" text-anchor="middle">P. gingivalis, T. forsythia,</text>
+<text x="528.0" y="302.5" font-size="8.5" fill="#1e293b" text-anchor="middle">T. denticola and others</text>
+<text x="528.0" y="314.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Alternative complement pathway</text>
+<text x="528.0" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Collagenase up to sixfold</text>
+<text x="528.0" y="337.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Attachment and bone lost</text>
+<text x="320" y="398" font-size="9" fill="#64748b" text-anchor="middle">Host factors that modify risk: diabetes, HIV, smoking, stress, IL-1 genotype</text>
+</svg>""",
+    "etio_ch13_aggressive_necrotizing_abscess": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathogenesis of Localized Aggressive Periodontitis (after CCP p283-p285)</text>
+<rect x="20" y="44" width="180" height="92" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="110.0" y="59" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">A. actinomycetemcomitans</text>
+<text x="110.0" y="71" font-size="8.5" fill="#1e293b" text-anchor="middle">In up to 97% of patients</text>
+<text x="110.0" y="82.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Leukotoxin</text>
+<text x="110.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Immunosuppressive factor</text>
+<text x="110.0" y="105.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Invades gingival tissue</text>
+<path d="M26,148 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M48,150 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<path d="M70,148 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
+<line x1="202" y1="90" x2="246" y2="90" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="246.0,90.0 239.6,87.1 239.6,92.9" fill="#b91c1c"/>
+<circle cx="290" cy="92" r="34" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="268.92" cy="87.92" r="10.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="290.0" cy="98.12" r="10.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<circle cx="311.08" cy="87.92" r="10.88" fill="#818cf8" stroke="#4338ca" stroke-width="1.2"/>
+<path d="M290,58 l0,-9" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M324,92 l9,0" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M266,116 l-7,7" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="290" y="142" font-size="9" fill="#4338ca" text-anchor="middle" font-weight="bold">Neutrophil: few receptors</text>
+<rect x="380" y="44" width="240" height="92" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="500.0" y="59" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Defect in about 75%</text>
+<text x="500.0" y="71" font-size="8.5" fill="#1e293b" text-anchor="middle">G-protein coupled receptors reduced</text>
+<text x="500.0" y="82.5" font-size="8.5" fill="#1e293b" text-anchor="middle">GP110 deficient by 40%</text>
+<text x="500.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Poor chemotaxis: C5a, FMLP, LTB4</text>
+<text x="500.0" y="105.5" font-size="8.5" fill="#1e293b" text-anchor="middle">25% look the same without it</text>
+<line x1="290" y1="150" x2="290" y2="172" stroke="#475569" stroke-width="1.6"/>
+<polygon points="290.0,172.0 292.9,165.6 287.1,165.6" fill="#475569"/>
+<rect x="200" y="174" width="180" height="36" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="290.0" y="189" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bacteria persist</text>
+<text x="290.0" y="201" font-size="8.5" fill="#1e293b" text-anchor="middle">Tissue reservoir</text>
+<line x1="200" y1="196" x2="150" y2="222" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="150.0,222.0 157.0,221.6 154.4,216.5" fill="#b91c1c"/>
+<line x1="380" y1="196" x2="440" y2="222" stroke="#15803d" stroke-width="2"/>
+<polygon points="440.0,222.0 435.3,216.8 433.0,222.1" fill="#15803d"/>
+<rect x="20" y="224" width="270" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="155.0" y="239" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Weak control</text>
+<text x="155.0" y="251" font-size="8.5" fill="#1e293b" text-anchor="middle">MMP-1 raised; PGE2 and IL-1 raised</text>
+<rect x="350" y="224" width="270" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="239" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Strong IgG2 response</text>
+<text x="485.0" y="251" font-size="8.5" fill="#1e293b" text-anchor="middle">Opsonization with complement; may limit loss</text>
+<path d="M330,252 L330,240 L323,231 M330,240 L337,231" fill="none" stroke="#15803d" stroke-width="2.4"/>
+<line x1="150" y1="266" x2="150" y2="284" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="150.0,284.0 152.9,277.6 147.1,277.6" fill="#b91c1c"/>
+<path d="M24,300 q15.0,-10 30,0 l-3,24 q-12.0,6 -24,0 Z" fill="#fca5a5" stroke="#b45309" stroke-width="1.4"/>
+<path d="M56,300 q10.0,-10 20,0 l-3,24 q-7.0,6 -14,0 Z" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<path d="M78,300 q10.0,-10 20,0 l-3,24 q-7.0,6 -14,0 Z" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<path d="M100,300 q9.0,-10 18,0 l-3,24 q-6.0,6 -12,0 Z" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<path d="M122,300 q9.0,-10 18,0 l-3,24 q-6.0,6 -12,0 Z" fill="#fca5a5" stroke="#b45309" stroke-width="1.4"/>
+<path d="M142,300 q9.0,-10 18,0 l-3,24 q-6.0,6 -12,0 Z" fill="#fca5a5" stroke="#b45309" stroke-width="1.4"/>
+<path d="M162,300 q9.0,-10 18,0 l-3,24 q-6.0,6 -12,0 Z" fill="#fca5a5" stroke="#b45309" stroke-width="1.4"/>
+<path d="M182,300 q9.0,-10 18,0 l-3,24 q-6.0,6 -12,0 Z" fill="#fca5a5" stroke="#b45309" stroke-width="1.4"/>
+<path d="M204,300 q9.0,-10 18,0 l-3,24 q-6.0,6 -12,0 Z" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<path d="M226,300 q10.0,-10 20,0 l-3,24 q-7.0,6 -14,0 Z" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<path d="M248,300 q10.0,-10 20,0 l-3,24 q-7.0,6 -14,0 Z" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+<path d="M270,300 q15.0,-10 30,0 l-3,24 q-12.0,6 -24,0 Z" fill="#fca5a5" stroke="#b45309" stroke-width="1.4"/>
+<path d="M20,342 L24,362 L54,362 L62,340 L112,340 L122,358 L200,358 L210,340 L260,340 L270,362 L302,362 L306,342 L306,378 L20,378 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.4"/>
+<text x="163" y="374" font-size="9" fill="#713f12" text-anchor="middle" font-weight="bold">Bone lost at first molars and incisors</text>
+<rect x="350" y="284" width="270" height="92" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="299" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Contrast: necrotizing disease and abscess</text>
+<text x="485.0" y="311" font-size="8.5" fill="#1e293b" text-anchor="middle">NUG: spirochetes ahead of the necrosis</text>
+<text x="485.0" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">NUG and NUP: P. intermedia, Fusobacterium</text>
+<text x="485.0" y="334.0" font-size="8.5" fill="#1e293b" text-anchor="middle">NUP adds attachment and bone loss</text>
+<text x="485.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Abscess: P. intermedia, F. nucleatum,</text>
+<text x="485.0" y="357.0" font-size="8.5" fill="#1e293b" text-anchor="middle">P. gingivalis</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Shaded teeth: first molars and incisors</text>
 </svg>"""
 }
 
@@ -18094,6 +18581,412 @@ FLASHCARDS = {
         {
             "q": "What is the immune finding in localized juvenile periodontitis?",
             "a": "Neutrophil chemotactic defect with raised antibody to A. actinomycetemcomitans [ECP p133]."
+        }
+    ],
+    "etio_ch13_virulence_adherence_invasion": [
+        {
+            "q": "Define virulence factors.",
+            "a": "The properties of a microorganism that enable it to cause disease [CCP p269; ECP p162]."
+        },
+        {
+            "q": "Name the two groups of virulence properties.",
+            "a": "Factors to colonize and invade, and factors to cause tissue damage directly or indirectly [CCP p269]."
+        },
+        {
+            "q": "Why is adherence a virulence factor?",
+            "a": "Unattached bacteria are displaced by the flow of crevicular fluid [CCP p269; ECP p163]."
+        },
+        {
+            "q": "Name the three surfaces available for attachment.",
+            "a": "Tooth or root, tissues and preexisting plaque mass [CCP p269; ECP p163]."
+        },
+        {
+            "q": "What is coaggregation?",
+            "a": "Adherence between different bacterial strains [CCP p269; ECP p163]."
+        },
+        {
+            "q": "Give the classic example of coaggregation.",
+            "a": "A. viscosus with Streptococcus sanguis [CCP p269; ECP p163]."
+        },
+        {
+            "q": "To what does A. viscosus bind on the tooth?",
+            "a": "Proline-rich proteins of the saliva-coated surface [CCP p269; ECP p163]."
+        },
+        {
+            "q": "How do bacteria enter the tissues?",
+            "a": "Through epithelial ulcerations and intercellular spaces, or by direct penetration of cells [CCP p269]."
+        },
+        {
+            "q": "Name four species that invade host cells directly.",
+            "a": "A. actinomycetemcomitans, P. gingivalis, F. nucleatum and T. denticola [CCP p269]."
+        },
+        {
+            "q": "In which disease was bacterial invasion recognized for years?",
+            "a": "Necrotizing ulcerative gingivitis [CCP p269; ECP p163]."
+        },
+        {
+            "q": "Why does tissue invasion matter for treatment?",
+            "a": "Tissue bacteria act as a reservoir for recolonization, so debridement alone is insufficient [CCP p271]."
+        },
+        {
+            "q": "Which tissue is most directly challenged by plaque?",
+            "a": "The junctional epithelium [ECP p162]."
+        },
+        {
+            "q": "Name two toxic acids from plaque.",
+            "a": "Butyric acid and propionic acid [ECP p162]."
+        },
+        {
+            "q": "What are gingipains?",
+            "a": "Trypsin-like proteases of P. gingivalis [ECP p164]."
+        }
+    ],
+    "etio_ch13_evasion_tissue_damage": [
+        {
+            "q": "What are endotoxins?",
+            "a": "Lipooligosaccharide, formerly called lipopolysaccharide, in the outer membrane of all gram-negative bacteria [ECP p163]."
+        },
+        {
+            "q": "Name four effects of endotoxin.",
+            "a": "Leukopenia, activation of factor XII, alternative complement activation and bone resorption [ECP p163]."
+        },
+        {
+            "q": "What is the localized Shwartzman phenomenon?",
+            "a": "Tissue necrosis after two or more exposures to endotoxin [ECP p163]."
+        },
+        {
+            "q": "What is leukotoxin?",
+            "a": "An exotoxin of A. actinomycetemcomitans toxic to human neutrophils [ECP p163]."
+        },
+        {
+            "q": "Which two toxins does A. actinomycetemcomitans produce?",
+            "a": "Leukotoxin and cytolethal distending toxin [CCP p272]."
+        },
+        {
+            "q": "How does cytolethal distending toxin act?",
+            "a": "It arrests the lymphocyte cell cycle [CCP p273]."
+        },
+        {
+            "q": "Which organisms degrade IgA and IgG?",
+            "a": "P. gingivalis, P. intermedia, P. melaninogenica and Capnocytophaga species [CCP p273]."
+        },
+        {
+            "q": "How does P. gingivalis blunt neutrophil recruitment?",
+            "a": "It inhibits IL-8 production by epithelial cells [CCP p272]."
+        },
+        {
+            "q": "Which organism inhibits superoxide production?",
+            "a": "T. denticola [CCP p273]."
+        },
+        {
+            "q": "Which two species induce apoptosis of lymphocytes?",
+            "a": "T. forsythia and F. nucleatum [CCP p272]."
+        },
+        {
+            "q": "Which bacteria produce collagenase?",
+            "a": "P. gingivalis and A. actinomycetemcomitans [CCP p273; ECP p163]."
+        },
+        {
+            "q": "What does hyaluronidase do in the gingiva?",
+            "a": "It alters permeability and allows apical proliferation of the junctional epithelium [ECP p163]."
+        },
+        {
+            "q": "Which organism produces arylsulfatase?",
+            "a": "C. rectus [CCP p273]."
+        },
+        {
+            "q": "What does peptidoglycan do?",
+            "a": "Activates complement, helps bone resorption and stimulates macrophages to make prostaglandin and collagenases [ECP p163]."
+        }
+    ],
+    "etio_ch13_innate_neutrophil_control": [
+        {
+            "q": "State the three parts of the immunologic paradigm.",
+            "a": "Innate factors initiate inflammation, neutrophils control the crevicular microbiota, and chronic cells protect the entire host [CCP p274]."
+        },
+        {
+            "q": "How do C3a and C5a cause vascular changes?",
+            "a": "Indirectly, by degranulating mast cells [CCP p274]."
+        },
+        {
+            "q": "What is the complement level in crevicular fluid in health?",
+            "a": "About 3% of that in serum [CCP p275]."
+        },
+        {
+            "q": "To what levels can C3 and C4 rise?",
+            "a": "25% and 85% of serum [CCP p275]."
+        },
+        {
+            "q": "What proportion of neutrophils crosses the junctional epithelium daily?",
+            "a": "About 1% to 2% [CCP p276]."
+        },
+        {
+            "q": "Which two molecules form the gradient for neutrophils?",
+            "a": "Membrane-bound ICAM-1 and soluble IL-8 [CCP p276]."
+        },
+        {
+            "q": "Which neutrophil adhesins bind ICAM-1?",
+            "a": "LFA-1 and Mac-1 [CCP p276]."
+        },
+        {
+            "q": "What is periodontain?",
+            "a": "An alpha-1-proteinase inhibitor of human neutrophil elastase made by P. gingivalis [CCP p276]."
+        },
+        {
+            "q": "What does lipoxin A4 do?",
+            "a": "It reduces the inflammation induced by TNF-alpha [CCP p276]."
+        },
+        {
+            "q": "Define opsonization.",
+            "a": "The coating of particles such as bacteria with host proteins that facilitate phagocytosis [CCP p276]."
+        },
+        {
+            "q": "Which antibody isotype is essential to phagocytose A. actinomycetemcomitans?",
+            "a": "Specific IgG [CCP p277-p278]."
+        },
+        {
+            "q": "What does scaling and root planing do to antibody?",
+            "a": "It stimulates antibody production against P. gingivalis and A. actinomycetemcomitans [CCP p277]."
+        },
+        {
+            "q": "Which molecule is missing in LAD-1?",
+            "a": "The integrin beta-2 subunit, CD18 [CCP p276]."
+        },
+        {
+            "q": "Which molecule is missing in LAD-2?",
+            "a": "CD15, the ligand for P- and E-selectins [CCP p276]."
+        }
+    ],
+    "etio_ch13_tissue_destruction_mediators": [
+        {
+            "q": "What is the fundamental event from gingivitis to periodontitis?",
+            "a": "Loss of soft tissue attachment to the tooth and subsequent loss of alveolar bone [CCP p278]."
+        },
+        {
+            "q": "Name three groups of host mediators of destruction.",
+            "a": "Proteinases, cytokines and prostaglandins [CCP p278]."
+        },
+        {
+            "q": "What are matrix metalloproteinases?",
+            "a": "A family of proteolytic enzymes that degrade extracellular matrix molecules such as collagen, gelatin and elastin [CCP p278]."
+        },
+        {
+            "q": "Where does MMP-8 come from?",
+            "a": "Infiltrating neutrophils [CCP p278]."
+        },
+        {
+            "q": "Where does MMP-1 come from?",
+            "a": "Resident cells such as fibroblasts, macrophages and epithelial cells [CCP p278]."
+        },
+        {
+            "q": "What inactivates MMPs?",
+            "a": "Alpha-macroglobulins and tissue inhibitors of MMPs [CCP p279]."
+        },
+        {
+            "q": "Which drug group appears to inactivate neutrophil MMP?",
+            "a": "Tetracyclines [CCP p279]."
+        },
+        {
+            "q": "Which bacterial enzyme activates MMPs?",
+            "a": "The chymotrypsin-like protease of T. denticola [CCP p279]."
+        },
+        {
+            "q": "What does the word cytokine mean?",
+            "a": "Cell protein; a molecule that transmits signals from one cell to another [ECP p166]."
+        },
+        {
+            "q": "Which three cytokines are central in tissue destruction?",
+            "a": "IL-1, IL-6 and TNF [CCP p279]."
+        },
+        {
+            "q": "What was osteoclast-activating factor?",
+            "a": "Mainly IL-1 alpha and IL-1 beta [CCP p279]."
+        },
+        {
+            "q": "What did IL-1 and TNF antagonists achieve in primates?",
+            "a": "80% fewer inflammatory cells and 60% less bone loss [CCP p279]."
+        },
+        {
+            "q": "Which enzyme generates the PGE2 of inflammation?",
+            "a": "Cyclooxygenase-2 [CCP p279]."
+        },
+        {
+            "q": "Which cells mainly produce PGE2 in the periodontium?",
+            "a": "Macrophages and fibroblasts [CCP p279; ECP p166]."
+        }
+    ],
+    "etio_ch13_healing_processes": [
+        {
+            "q": "Define regeneration.",
+            "a": "Replacement of tissues with new, identical tissues that function the same as the original [CCP p280]."
+        },
+        {
+            "q": "Define repair.",
+            "a": "Replacement of one tissue with another, such as fibrous connective tissue, which may not function the same [CCP p280]."
+        },
+        {
+            "q": "Name the phases of periodontal repair.",
+            "a": "Inflammation shutdown, angiogenesis and fibrogenesis [CCP p280]."
+        },
+        {
+            "q": "Why is periodontal healing called postinflammatory?",
+            "a": "The infection does not normally produce the platelet-rich clot of a traumatic wound [CCP p280]."
+        },
+        {
+            "q": "Name two antiinflammatory signals from leukocytes.",
+            "a": "IL-1 receptor antagonist and TGF-beta [CCP p280]."
+        },
+        {
+            "q": "Which interleukins depress inflammation?",
+            "a": "IL-4, IL-10 and IL-11 [CCP p280]."
+        },
+        {
+            "q": "What is the source of IL-1ra in inflamed periodontal tissue?",
+            "a": "Macrophages [CCP p280]."
+        },
+        {
+            "q": "Name the isoforms of PDGF.",
+            "a": "AA, AB, BB, CC and DD [CCP p280]."
+        },
+        {
+            "q": "What does PDGF do?",
+            "a": "It activates fibroblasts and osteoblasts and induces protein synthesis [CCP p280]."
+        },
+        {
+            "q": "What is VEGF important for?",
+            "a": "Endothelial proliferation [CCP p280]."
+        },
+        {
+            "q": "What condition activates TGF-beta?",
+            "a": "An acidic one [CCP p280]."
+        },
+        {
+            "q": "Which cells does TGF-beta inhibit?",
+            "a": "Osteoclasts, epithelial cells and most immune cells [CCP p280]."
+        },
+        {
+            "q": "Which interferon inhibits osteoclasts?",
+            "a": "Interferon-gamma [CCP p280]."
+        },
+        {
+            "q": "Which two growth factors combined enhance regeneration in primates?",
+            "a": "IGF-I and PDGF [CCP p280]."
+        }
+    ],
+    "etio_ch13_health_gingivitis_chronic": [
+        {
+            "q": "Which bacteria predominate in gingival health?",
+            "a": "Gram-positive facultative species, mainly Actinomyces and Streptococcus [CCP p280]."
+        },
+        {
+            "q": "Is healthy gingiva free of inflammatory cells?",
+            "a": "No, it usually holds some chronic cells, generally lymphocytes [CCP p281]."
+        },
+        {
+            "q": "How is experimental gingivitis induced in humans?",
+            "a": "By abstinence from oral hygiene measures [CCP p281]."
+        },
+        {
+            "q": "What two facts did experimental gingivitis prove?",
+            "a": "Plaque invariably causes gingivitis, and gingivitis is reversible on plaque removal [CCP p281]."
+        },
+        {
+            "q": "Name the three stages of Page and Schroeder in gingivitis.",
+            "a": "Initial, early and established lesions [CCP p281]."
+        },
+        {
+            "q": "Which lymphocyte dominates the early infiltrate?",
+            "a": "The T cell [CCP p281]."
+        },
+        {
+            "q": "Why does P. intermedia increase in pregnancy?",
+            "a": "It can substitute progesterone or estradiol for vitamin K as a growth factor [CCP p281]."
+        },
+        {
+            "q": "Which three species fall with successful treatment?",
+            "a": "P. gingivalis, T. forsythia and T. denticola [CCP p281]."
+        },
+        {
+            "q": "Which complement pathway predominates in chronic periodontitis?",
+            "a": "The alternative pathway [CCP p282]."
+        },
+        {
+            "q": "How much greater is collagenase activity than in gingivitis?",
+            "a": "As much as sixfold [CCP p282]."
+        },
+        {
+            "q": "What happens to antibody levels after therapy?",
+            "a": "They rise at first and return to pretreatment levels by 8 to 12 months [CCP p282]."
+        },
+        {
+            "q": "Name four modifiers of susceptibility.",
+            "a": "Diabetes, HIV infection, smoking and stress [CCP p282]."
+        },
+        {
+            "q": "What odds ratio is linked with the composite IL-1 genotype?",
+            "a": "About 5 to 7 for moderate to severe periodontitis [CCP p283]."
+        },
+        {
+            "q": "How does the +3953 allele change IL-1 beta?",
+            "a": "It is associated with a twofold to fourfold increase in production [CCP p283]."
+        }
+    ],
+    "etio_ch13_aggressive_necrotizing_abscess": [
+        {
+            "q": "What are the consistent features of aggressive periodontitis?",
+            "a": "Rapid attachment and bone loss, an otherwise healthy patient and a familial pattern [CCP p283]."
+        },
+        {
+            "q": "What was localized aggressive periodontitis first called?",
+            "a": "Periodontosis, then localized juvenile periodontitis [CCP p283]."
+        },
+        {
+            "q": "Which teeth are affected in the localized form?",
+            "a": "Incisors and first molars [CCP p283]."
+        },
+        {
+            "q": "What is the incidence of localized juvenile periodontitis?",
+            "a": "0.1% to 2.3% of juveniles and adolescents [CCP p283]."
+        },
+        {
+            "q": "How often is A. actinomycetemcomitans isolated in localized disease?",
+            "a": "In up to 97% of patients [CCP p283]."
+        },
+        {
+            "q": "Which serotype of A. actinomycetemcomitans is most common?",
+            "a": "Serotype b, followed by serotype a [CCP p283]."
+        },
+        {
+            "q": "What marks strains that make much leukotoxin?",
+            "a": "A deletion in the promoter region of the leukotoxin gene [CCP p284]."
+        },
+        {
+            "q": "What proportion of localized cases has a neutrophil defect?",
+            "a": "About 75% [CCP p284]."
+        },
+        {
+            "q": "What is GP110?",
+            "a": "A 110-kilodalton neutrophil membrane glycoprotein, 40% deficient in the defect [CCP p284]."
+        },
+        {
+            "q": "Why is it called a global membrane receptor defect?",
+            "a": "All G-protein coupled receptors have diminished surface expression [CCP p284]."
+        },
+        {
+            "q": "Which antibody isotype dominates in localized disease?",
+            "a": "IgG2 [CCP p284]."
+        },
+        {
+            "q": "Which collagenase predominates in localized aggressive periodontitis?",
+            "a": "MMP-1 [CCP p284]."
+        },
+        {
+            "q": "How often does family transmission of A. actinomycetemcomitans occur?",
+            "a": "In about one third of families studied [CCP p284]."
+        },
+        {
+            "q": "Name the essential components of NUG.",
+            "a": "Interdental gingival necrosis, pain and bleeding [CCP p285]."
         }
     ]
 }
