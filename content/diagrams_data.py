@@ -2697,6 +2697,77 @@ _SCHEMATICS = {
 <polygon points="486,231 479.7,228.0 479.7,234.0" fill="#475569"/>
 <text x="388" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">treated by patient preference: missing teeth, cosmetic bonding</text>
 <text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">The decision to intervene is the third step; no treatment is always an option to weigh</text>
+</svg>""",
+    "norm_ch06_age_changes_periodontium": """<svg viewBox="0 0 640 312" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="312" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingival Margin, Tooth Eruption and Attached Gingiva with Age (CCP p134)</text>
+<rect x="30" y="128" width="68" height="104" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="6"/>
+<rect x="30" y="188" width="68" height="44" fill="#f87171" stroke="#991b1b" stroke-width="1"/>
+<polygon points="49,142 79,142 73,232 55,232" fill="#fde68a" stroke="#b45309"/>
+<rect x="44" y="62" width="40" height="80" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="5"/>
+<text x="64" y="84" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">A</text>
+<text x="64" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Normal: margin 1 to 2 mm</text>
+<text x="64" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">above the CEJ</text>
+<rect x="162" y="128" width="68" height="104" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="6"/>
+<rect x="162" y="188" width="68" height="44" fill="#f87171" stroke="#991b1b" stroke-width="1"/>
+<polygon points="181,116 211,116 205,232 187,232" fill="#fde68a" stroke="#b45309"/>
+<rect x="176" y="62" width="40" height="54" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="5"/>
+<text x="196" y="84" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">B</text>
+<text x="196" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Wear and eruption; margin</text>
+<text x="196" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">stays: recession, same width</text>
+<rect x="296" y="102" width="68" height="130" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="6"/>
+<rect x="296" y="188" width="68" height="44" fill="#f87171" stroke="#991b1b" stroke-width="1"/>
+<polygon points="315,116 345,116 339,232 321,232" fill="#fde68a" stroke="#b45309"/>
+<rect x="310" y="62" width="40" height="54" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="5"/>
+<text x="330" y="84" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">C</text>
+<text x="330" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">Wear and eruption; margin</text>
+<text x="330" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">moves up: wider gingiva</text>
+<rect x="428" y="160" width="68" height="72" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="6"/>
+<rect x="428" y="188" width="68" height="44" fill="#f87171" stroke="#991b1b" stroke-width="1"/>
+<polygon points="447,142 477,142 471,232 453,232" fill="#fde68a" stroke="#b45309"/>
+<rect x="442" y="62" width="40" height="80" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="5"/>
+<text x="462" y="84" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">D</text>
+<text x="462" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">No wear; margin moves</text>
+<text x="462" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">down: recession, narrower</text>
+<line x1="14" y1="62" x2="510" y2="62" stroke="#475569" stroke-width="1.1" stroke-dasharray="4 3"/><text x="516" y="65" font-size="8.5" fill="#475569" text-anchor="start">Occlusal plane</text>
+<line x1="14" y1="128" x2="510" y2="128" stroke="#be123c" stroke-width="1.1" stroke-dasharray="4 3"/><text x="516" y="127" font-size="8.5" fill="#be123c" text-anchor="start">Original gingival margin</text>
+<line x1="14" y1="142" x2="510" y2="142" stroke="#0369a1" stroke-width="1.1" stroke-dasharray="4 3"/><text x="516" y="148" font-size="8.5" fill="#0369a1" text-anchor="start">Original CEJ</text>
+<line x1="14" y1="188" x2="510" y2="188" stroke="#991b1b" stroke-width="1.1" stroke-dasharray="4 3"/><text x="516" y="191" font-size="8.5" fill="#991b1b" text-anchor="start">Mucogingival junction</text>
+<text x="320" y="304" font-size="9" fill="#64748b" text-anchor="middle">Attached gingiva: approximately mucogingival junction to gingival margin; lower dark band = alveolar mucosa</text>
+</svg>""",
+    "norm_ch06_aging_disease_treatment": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Aging Is a Background Factor, Not a True Risk Factor (CCP p136-p137; ECP p64)</text>
+<rect x="14" y="40" width="290" height="34" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="159.0" y="56" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Aging</text>
+<rect x="336" y="40" width="290" height="34" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="481.0" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">True determinants of severity</text>
+<line x1="159" y1="74" x2="159" y2="90" stroke="#475569" stroke-width="1.6"/>
+<polygon points="159,90 162.0,83.7 156.0,83.7" fill="#475569"/>
+<line x1="481" y1="74" x2="481" y2="90" stroke="#475569" stroke-width="1.6"/>
+<polygon points="481,90 484.0,83.7 478.0,83.7" fill="#475569"/>
+<rect x="14" y="90" width="290" height="104" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="159.0" y="106" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Biologic changes</text>
+<text x="159.0" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle">thinner epithelium, coarser connective tissue</text>
+<text x="159.0" y="132" font-size="8.5" fill="#1e293b" text-anchor="middle">more plaque surface if roots are exposed</text>
+<text x="159.0" y="144" font-size="8.5" fill="#1e293b" text-anchor="middle">T, B and NK cell changes; PMNs unchanged</text>
+<text x="159.0" y="156" font-size="8.5" fill="#1e293b" text-anchor="middle">greater gingivitis response at 65 to 80 years</text>
+<rect x="336" y="90" width="290" height="104" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="481.0" y="106" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Exposure and susceptibility</text>
+<text x="481.0" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle">bacterial plaque and poor oral hygiene</text>
+<text x="481.0" y="132" font-size="8.5" fill="#1e293b" text-anchor="middle">smoking</text>
+<text x="481.0" y="144" font-size="8.5" fill="#1e293b" text-anchor="middle">genetic susceptibility</text>
+<line x1="159" y1="194" x2="159" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="159,216 162.0,209.7 156.0,209.7" fill="#475569"/>
+<line x1="481" y1="194" x2="481" y2="216" stroke="#475569" stroke-width="1.6"/>
+<polygon points="481,216 484.0,209.7 478.0,209.7" fill="#475569"/>
+<rect x="14" y="216" width="290" height="50" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="159.0" y="232" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Odds ratio for periodontitis 1.24</text>
+<text x="159.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">small, clinically insignificant</text>
+<rect x="336" y="216" width="290" height="50" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="481.0" y="232" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Odds ratio for poor hygiene 20.52</text>
+<text x="481.0" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">attachment and bone loss</text>
+<text x="320" y="282" font-size="9" fill="#64748b" text-anchor="middle">Response to treatment and implant success do not differ with age (CCP p134, p137; ECP p65)</text>
 </svg>"""
 }
 
@@ -5601,6 +5672,106 @@ FLASHCARDS = {
         {
             "q": "Is partial edentulism a disease?",
             "a": "No, it is not a pathologic entity; replacement is elective [CCP p81]."
+        }
+    ],
+    "norm_ch06_age_changes_periodontium": [
+        {
+            "q": "What happens to gingival keratinization with age?",
+            "a": "It decreases [CCP p133; ECP p64]."
+        },
+        {
+            "q": "Significance of a thinner, less keratinized epithelium?",
+            "a": "Greater permeability to bacterial antigens, less resistance to functional trauma, or both [CCP p133]."
+        },
+        {
+            "q": "What happens to rete pegs?",
+            "a": "They flatten [CCP p133-p134]."
+        },
+        {
+            "q": "Describe the gingival connective tissue in old age.",
+            "a": "Coarser and denser [CCP p135; ECP p64]."
+        },
+        {
+            "q": "How does gingival collagen change?",
+            "a": "More insoluble, stronger, with a higher denaturing temperature; content rises although synthesis falls [CCP p135]."
+        },
+        {
+            "q": "Does the attached gingiva widen or narrow with age?",
+            "a": "It widens [CCP p134; ECP p64]."
+        },
+        {
+            "q": "Is recession a normal part of aging?",
+            "a": "No, it reflects cumulative inflammation or trauma [CCP p134-p135]."
+        },
+        {
+            "q": "How do PDL fibroblasts and elastic fibers change?",
+            "a": "Fibroblasts decrease and elastic fibers increase [CCP p135; ECP p64]."
+        },
+        {
+            "q": "When does PDL width decrease?",
+            "a": "When the tooth is unopposed [CCP p135]; with weak musculature and deposition of cementum and bone [ECP p64]."
+        },
+        {
+            "q": "How much wider can cementum become?",
+            "a": "5 to 10 times, mainly apically and lingually [CCP p136]."
+        },
+        {
+            "q": "Why does the cementum surface become irregular?",
+            "a": "Accumulated resorption bays, since cementum has limited capacity for remodeling [CCP p136]."
+        },
+        {
+            "q": "Is socket healing affected by age?",
+            "a": "Apparently not in CCP [CCP p136]; ECP lists reduced healing capacity [ECP p64]."
+        }
+    ],
+    "norm_ch06_aging_disease_treatment": [
+        {
+            "q": "Is age a true risk factor for periodontitis?",
+            "a": "No, it is a background or associated factor [CCP p137; ECP p64]."
+        },
+        {
+            "q": "Compare the odds ratios of poor oral hygiene and age.",
+            "a": "20.52 versus 1.24 [CCP p137]."
+        },
+        {
+            "q": "Define risk factor.",
+            "a": "An exposure or factor that increases the probability that the disease will occur [CCP p137]."
+        },
+        {
+            "q": "Why may plaque increase with age?",
+            "a": "Recession increases hard tissue surface, and exposed root is a different substrate from enamel [CCP p136]."
+        },
+        {
+            "q": "Which organisms may shift with age?",
+            "a": "Greater role for P. gingivalis and lesser role for A. actinomycetemcomitans [CCP p136; ECP p64]."
+        },
+        {
+            "q": "Which subgingival organisms increased in older adults in one study?",
+            "a": "Enteric rods and pseudomonads [CCP p136]."
+        },
+        {
+            "q": "What is immunosenescence?",
+            "a": "The effect of aging on the immune response [CCP p136]."
+        },
+        {
+            "q": "Which defense cells are not altered by age?",
+            "a": "Polymorphonuclear cells and macrophages [CCP p136]."
+        },
+        {
+            "q": "What does experimental gingivitis show in older subjects?",
+            "a": "Larger infiltrate, more crevicular fluid and a higher gingival index [CCP p136]."
+        },
+        {
+            "q": "What does 'long in the tooth' really reflect?",
+            "a": "Cumulative exposure to periodontitis, toothbrush trauma and iatrogenic damage [CCP p136-p137]."
+        },
+        {
+            "q": "What did the Japanese study of those aged 70 or more find?",
+            "a": "75% had a site with 3 mm or more loss in 2 years, linked to smoking and baseline attachment level of 6 mm or more [CCP p137]."
+        },
+        {
+            "q": "Does age change the response to periodontal treatment?",
+            "a": "No difference for nonsurgical or surgical treatment [CCP p137; ECP p65]."
         }
     ]
 }

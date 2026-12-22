@@ -554,6 +554,41 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Smoking, previous attachment loss, diabetes or AIDS, pathogenic bacteria and genetic risks (CCP p79)."
             }
         ]
+    },
+    "norm_ch06_age_changes_periodontium": {
+        "title": "Age Changes by Tissue",
+        "types": [
+            {
+                "name": "Gingival epithelium",
+                "badge": "Tissue 1",
+                "hemodynamics": "Thinner, less keratinized",
+                "summary": "Flattened rete pegs and altered cell density; some studies show no change (CCP p133-p134; ECP p64)."
+            },
+            {
+                "name": "Gingival connective tissue",
+                "badge": "Tissue 2",
+                "hemodynamics": "Coarser and denser",
+                "summary": "More stable collagen, less cellular, more mast cells (CCP p135; ECP p64)."
+            },
+            {
+                "name": "Periodontal ligament",
+                "badge": "Tissue 3",
+                "hemodynamics": "Fewer fibroblasts, more elastic fibers",
+                "summary": "Width varies with function (CCP p135; ECP p64)."
+            },
+            {
+                "name": "Cementum",
+                "badge": "Tissue 4",
+                "hemodynamics": "5 to 10 times wider",
+                "summary": "Greater apically and lingually; irregular surface (CCP p136)."
+            },
+            {
+                "name": "Alveolar bone",
+                "badge": "Tissue 5",
+                "hemodynamics": "Irregular periodontal surface",
+                "summary": "Socket healing unaffected in CCP (p136); healing capacity reduced in ECP (p64)."
+            }
+        ]
     }
 }
 
@@ -1713,6 +1748,43 @@ COMPARISON_PAIRS = [
                 "Long-term outcomes weighed"
             ]
         ]
+    },
+    {
+        "id": "comp_young_old_periodontium",
+        "title": "Young vs Older Periodontal Patient",
+        "table": [
+            [
+                "**Gingivitis response**",
+                "Less",
+                "Greater"
+            ],
+            [
+                "**Treatment response**",
+                "Same",
+                "Same"
+            ],
+            [
+                "**Maintenance compliance**",
+                "Lower",
+                "Greater"
+            ]
+        ]
+    },
+    {
+        "id": "comp_age_hygiene_risk",
+        "title": "Age vs Poor Oral Hygiene as Factors",
+        "table": [
+            [
+                "**Odds ratio**",
+                "1.24",
+                "20.52"
+            ],
+            [
+                "**Status**",
+                "Background or associated factor",
+                "Major determinant"
+            ]
+        ]
     }
 ]
 
@@ -2052,6 +2124,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Mobile lower second bicuspid with a 5 to 6 mm pocket and vertical defect; all other sites 3 mm or less.",
         "diagnosis": "Root fracture (working diagnosis), not periodontal disease.",
         "viva_pearl": "Weigh evidence and experience against patient preference before extraction (CCP p81)."
+    },
+    {
+        "id": "spot_worn_incisors_no_recession",
+        "title": "Worn Lower Incisors without Recession",
+        "clue": "72-year-old, marked incisal wear, gingival margin migrated coronally with the teeth, no periodontitis.",
+        "diagnosis": "Overeruption with coronal migration of the gingiva; increased attached gingiva.",
+        "viva_pearl": "Recession is not inevitable with age (CCP p135)."
     }
 ]
 

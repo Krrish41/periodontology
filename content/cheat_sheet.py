@@ -566,6 +566,26 @@ CHAPTERS = [
 |---|---|---|---|
 | Whole chapter | Chapter 3 | No matching chapter | CCP only |
 | Best evidence for diagnosis | SR of controlled trials in Ch 1 `[p57]`; cross-sectional studies in Ch 3 `[p82]` | -- | Difference inside CCP |"""
+            },
+            {
+                "title": "22. Normal Periodontium, Ch 6 Aging: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Cementum width | Increases **5 to 10 times** | `[CCP p136]` |
+| Odds ratio for periodontitis | Poor hygiene **20.52**; age **1.24** | `[CCP p137]` |
+| Older group in experimental gingivitis | **65 to 80 years**; 3 weeks without hygiene | `[CCP p136]` |
+| Untreated Japanese group aged 70 or more | **75%** (296 of 394) lost **3 mm or more** at a site in 2 years | `[CCP p137]` |
+| Bone graft donors over **50 years** | Less osteogenic potential | `[CCP p136]` |
+| Normal gingival margin | **1 to 2 mm** above the CEJ | `[CCP p134]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Bone healing | Socket healing unaffected by age `[p136]` | Healing capacity reduced `[p64]` | Conflict kept |
+| Osteoporosis | Age is a risk factor, not causative; separate from aging `[p136]` | Listed as an age change `[p63-p64]` | Conflict kept |
+| Collagen | Greater content in gingiva of older animals `[p135]` | Collagen fibers of the PDL decreased `[p64]` | Different tissues; both kept |
+| PDL width | Function: unopposed less, overloaded more `[p135]` | Fewer teeth more; weak muscles less `[p64]` | Both kept |
+| Epithelial cell rests | Decreased `[p135]` | Not given | CCP only |
+| Mast cells | Not given | Increased `[p64]` | ECP only |"""
             }
         ],
         "comparisons": [],
