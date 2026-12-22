@@ -1676,6 +1676,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Electromagnetic interference with pacing (CCP p873)."
             }
         ]
+    },
+    "nonsurg_ch55_irrigation_principles": {
+        "title": "Oral Irrigation at a Glance",
+        "types": [
+            {
+                "name": "Professional irrigation",
+                "badge": "70-95% of depth",
+                "hemodynamics": "Blunt cannula 1-3 mm",
+                "summary": "Little added benefit over root planing (CCP p876-p877)."
+            },
+            {
+                "name": "Supragingival home",
+                "badge": "About 50%",
+                "hemodynamics": "Standard jet tip",
+                "summary": "Full-mouth use at or coronal to the margin (CCP p879)."
+            },
+            {
+                "name": "Subgingival home",
+                "badge": "90% to 6 mm, 64% deeper",
+                "hemodynamics": "Soft site-specific tip",
+                "summary": "Deep pocket, furcation, implant, bridge (CCP p879)."
+            },
+            {
+                "name": "Penetration",
+                "badge": "Factor 1",
+                "hemodynamics": "Calculus blocks",
+                "summary": "Must reach the base of the pocket (CCP p876)."
+            },
+            {
+                "name": "Concentration",
+                "badge": "Factor 2",
+                "hemodynamics": "Biofilm resists",
+                "summary": "50 to 5000 times more is needed (CCP p877)."
+            },
+            {
+                "name": "Duration",
+                "badge": "Factor 3",
+                "hemodynamics": "Half-life 13 minutes",
+                "summary": "Crevicular fluid washes the agent out (CCP p877)."
+            }
+        ]
+    },
+    "nonsurg_ch55_home_irrigation_outcomes": {
+        "title": "Home Irrigation: Outcomes and Patients",
+        "types": [
+            {
+                "name": "Gingivitis",
+                "badge": "52% against 30%",
+                "hemodynamics": "Water with brushing",
+                "summary": "Compared with brushing alone (CCP p880)."
+            },
+            {
+                "name": "Bleeding",
+                "badge": "Water better than rinse",
+                "hemodynamics": "Flemmig et al.",
+                "summary": "Irrigation beat 0.12% chlorhexidine rinsing (CCP p881)."
+            },
+            {
+                "name": "Host mediators",
+                "badge": "IL-1 beta, PGE2 down",
+                "hemodynamics": "IL-10 up",
+                "summary": "Seen after 14 days of water (CCP p881)."
+            },
+            {
+                "name": "Implants",
+                "badge": "Soft subgingival tip",
+                "hemodynamics": "0.06% chlorhexidine",
+                "summary": "Jet tip not studied (CCP p881)."
+            },
+            {
+                "name": "Orthodontic patients",
+                "badge": "80% and 60%",
+                "hemodynamics": "Aerobes, lactobacilli",
+                "summary": "Better than brushing and rinsing (CCP p881)."
+            },
+            {
+                "name": "Diabetes",
+                "badge": "12-week study",
+                "hemodynamics": "Twice daily water",
+                "summary": "Less inflammation and serum mediators (CCP p881)."
+            }
+        ]
     }
 }
 
@@ -3713,6 +3795,89 @@ COMPARISON_PAIRS = [
                 "Avoid"
             ]
         ]
+    },
+    {
+        "id": "comp_professional_vs_home_irrigation",
+        "title": "Professional vs Home Irrigation",
+        "table": [
+            [
+                "**Feature**",
+                "**Professional**",
+                "**Home**"
+            ],
+            [
+                "**When**",
+                "Therapy phase, once or a few times",
+                "Daily, maintenance phase"
+            ],
+            [
+                "**Instrument**",
+                "Blunt cannula, 1 to 3 mm into the pocket",
+                "Pulsating irrigator with jet or soft tip"
+            ],
+            [
+                "**Penetration**",
+                "70% to 95%",
+                "50% jet tip; 64% to 90% subgingival tip"
+            ],
+            [
+                "**Benefit**",
+                "None or minimal beyond root planing",
+                "Less gingivitis, bleeding and pathogens"
+            ]
+        ]
+    },
+    {
+        "id": "comp_standard_jet_tip_vs_subgingival_tip",
+        "title": "Standard Jet Tip vs Subgingival Tip",
+        "table": [
+            [
+                "**Feature**",
+                "**Standard jet tip**",
+                "**Subgingival tip**"
+            ],
+            [
+                "**Position**",
+                "At or coronal to the margin",
+                "Slightly below the margin"
+            ],
+            [
+                "**Penetration**",
+                "About 50%",
+                "90% to 6 mm; 64% deeper"
+            ],
+            [
+                "**Use**",
+                "Full mouth",
+                "Deep pocket, furcation, implant, bridge"
+            ]
+        ]
+    },
+    {
+        "id": "comp_irrigation_vs_rinsing_with_chlorhexidine",
+        "title": "Irrigation vs Rinsing With Chlorhexidine",
+        "table": [
+            [
+                "**Feature**",
+                "**Irrigation 0.06%**",
+                "**Rinsing 0.12%**"
+            ],
+            [
+                "**Marginal bleeding reduction**",
+                "46.5%",
+                "26.4%"
+            ],
+            [
+                "**Bleeding on probing reduction**",
+                "35.4%",
+                "15%"
+            ],
+            [
+                "**Subgingival pathogens**",
+                "Reduced (0.04% in Chaves et al.)",
+                "Not reduced"
+            ]
+        ]
     }
 ]
 
@@ -4234,6 +4399,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Knobs labeled water, tuning and power.",
         "diagnosis": "Manual-tuned ultrasonic unit.",
         "viva_pearl": "The tuning knob lets the clinician set the frequency (CCP p869)."
+    },
+    {
+        "id": "spot_side_port_cannula",
+        "title": "Blunt Cannula With an Opening on Its Side",
+        "clue": "Placed 1 to 3 mm into a pocket on a syringe.",
+        "diagnosis": "Side-port cannula for professional irrigation.",
+        "viva_pearl": "Lowest ejection-site pressure, same penetration as an end port (CCP p876)."
+    },
+    {
+        "id": "spot_subgingival_rubber_tip",
+        "title": "Soft Tapered Tip on a Pulsating Irrigator",
+        "clue": "Placed slightly below the margin around an implant.",
+        "diagnosis": "Site-specific subgingival irrigation tip.",
+        "viva_pearl": "Reaches up to 90% of a 6-mm pocket (CCP p879, p882)."
+    },
+    {
+        "id": "spot_jet_tip_impact_zone",
+        "title": "Water Jet Striking the Tooth at the Margin",
+        "clue": "Spray at the contact point with fluid entering the sulcus.",
+        "diagnosis": "Impact and flushing zones of a standard jet tip.",
+        "viva_pearl": "1200 pulsations per minute; about 50% penetration (CCP p878-p879)."
     }
 ]
 

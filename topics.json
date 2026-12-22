@@ -1957,18 +1957,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 57,
-    "readingTime": "57 min read",
+    "id": "supragingival-subgingival-irrigation-professional-and-home-delivery-devices-mechanism-safety",
+    "title": "Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 104,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/supragingival-subgingival-irrigation-professional-and-home-delivery-devices-mechanism-safety",
+    "order": 104,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "supragingival-subgingival-irrigation-professional-and-home-delivery-devices-mechanism-safety"
+    ]
+  },
+  {
+    "id": "home-irrigation-clinical-outcomes-host-modulation-irrigants-patients-with-special-considerations",
+    "title": "Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 105,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/home-irrigation-clinical-outcomes-host-modulation-irrigants-patients-with-special-considerations",
+    "order": 105,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "home-irrigation-clinical-outcomes-host-modulation-irrigants-patients-with-special-considerations"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 58,
+    "readingTime": "58 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 106,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 104,
+    "order": 106,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

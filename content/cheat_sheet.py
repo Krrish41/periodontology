@@ -797,6 +797,28 @@ CHAPTERS = [
 | Pacemaker | Avoid magnetostrictive; sonic had no effect `[p873]`; older types only `[p825]` | All three types in MCQ 13 `[p361-p362]` | Conflict kept |
 | Killing of pathogens | Studies disagree `[p870]` | Cavitation lyses the cell wall `[p359]` | Both kept |
 | Fulcrum | Extraoral `[p873]` | Not stated for this chapter | CCP only |"""
+            },
+            {
+                "title": "31. Nonsurgical Therapy, Ch 55 Irrigation: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Cannula | **1-3 mm** into the pocket; reaches **70-95%** | `[CCP p876]` |
+| Biofilm resistance | **50-5000 times** | `[CCP p877]` |
+| Half-life in the pocket | **13 minutes** | `[CCP p877]` |
+| Home device | **1200 pulsations/min; 50-90 psi** | `[CCP p878]` |
+| Penetration | Jet **50%**; soft tip **90%** to 6 mm, **64%** deeper | `[CCP p879]` |
+| Bacteremia | Irrigation **7-50%**; brushing **38.5%**; delayed flossing **86%** | `[CCP p880]` |
+| Gingivitis | **52%** against **30%** | `[CCP p880]` |
+| Depth reduction | **0.1-0.4 mm** | `[CCP p881]` |
+| Dilutions (water : chlorhexidine) | 0.06% **1:1**; 0.04% **2:1**; 0.02% **5:1** | `[CCP p882]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Biofilm factor | 50-5000 times `[p877]`; 500 times `[p838]` | Not described | Both CCP figures kept |
+| Subgingival home penetration | 90% and 64% `[p879]`; half the pocket, up to 7 mm `[p780]` | 90% of 6 mm for the marginal device `[p520]` | Conflict inside CCP |
+| Supragingival penetration | About 50% of depth `[p879]` | Maximum 4-5 mm `[p520]` | Both kept |
+| Endocarditis risk | No clear answer, consult `[p880]`; avoid subgingival `[p780]` | Not described | Conflict inside CCP |
+| Professional irrigation | No or minimal benefit `[p877]` | Little, if any, benefit `[p520]` | Agree |"""
             }
         ],
         "comparisons": [],

@@ -4415,6 +4415,86 @@ _SCHEMATICS = {
 <text x="513.0" y="203" font-size="8.5" fill="#1e293b" text-anchor="middle">By assistant or attached to the scaler</text>
 <text x="513" y="246" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Infectious disease: hand scalers only</text>
 <text x="320" y="280" font-size="9" fill="#64748b" text-anchor="middle">Clinical outcomes of hand and power instruments are similar</text>
+</svg>""",
+    "nonsurg_ch55_irrigation_principles": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Supragingival and Subgingival Irrigation Tips (CCP p878-p879)</text>
+<rect x="40" y="190" width="200" height="90" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M90,116 L150,116 L140,280 L100,280 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M84,116 Q74,84 88,58 Q120,44 152,58 Q166,84 156,116 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M240,150 L186,128 Q172,122 170,136 L147,222 L164,222 L240,222 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M40,150 L74,130 Q88,122 91,138 L94,196 L40,196 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M250,92 L190,98 L190,110 L250,114 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+<path d="M188,104 L170,102" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="165" cy="96" r="5" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="166" cy="108" r="6" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="163" cy="119" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="162" cy="132" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="160" cy="146" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="157" cy="160" r="3" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="155" cy="172" r="3" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="262" y="78" font-size="9" fill="#0369a1" text-anchor="start" font-weight="bold">Impact zone</text>
+<line x1="260" y1="80" x2="176" y2="98" stroke="#0369a1" stroke-width="1.2"/>
+<polygon points="176.0,98.0 182.8,99.5 181.7,93.9" fill="#0369a1"/>
+<text x="262" y="142" font-size="9" fill="#0369a1" text-anchor="start" font-weight="bold">Flushing zone</text>
+<line x1="260" y1="140" x2="168" y2="144" stroke="#0369a1" stroke-width="1.2"/>
+<polygon points="168.0,144.0 174.5,146.6 174.3,140.9" fill="#0369a1"/>
+<text x="120" y="298" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Standard jet tip: at or coronal to the margin</text>
+<text x="120" y="311" font-size="9" fill="#1e293b" text-anchor="middle">Reaches about 50% of the pocket</text>
+<rect x="370" y="190" width="200" height="90" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M420,116 L480,116 L470,280 L430,280 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M414,116 Q404,84 418,58 Q450,44 482,58 Q496,84 486,116 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M570,150 L516,128 Q502,122 500,136 L477,222 L494,222 L570,222 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M370,150 L404,130 Q418,122 421,138 L424,196 L370,196 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M560,44 L584,54 L530,118 L516,110 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+<path d="M517,111 L528,117 L494,146 Z" fill="#5eead4" stroke="#0e7490" stroke-width="1.4"/>
+<circle cx="492" cy="154" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="490" cy="166" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="487" cy="178" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="484" cy="190" r="4" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="481" cy="202" r="3" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<circle cx="479" cy="212" r="3" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<text x="450" y="298" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Soft subgingival tip: slightly below the margin</text>
+<text x="450" y="311" font-size="9" fill="#1e293b" text-anchor="middle">Up to 90% to 6 mm; 64% in deeper pockets</text>
+<text x="320" y="330" font-size="9" fill="#64748b" text-anchor="middle">1200 pulsations per minute at 50 to 90 psi; names refer to tip placement</text>
+</svg>""",
+    "nonsurg_ch55_home_irrigation_outcomes": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Reduction in Bleeding Sites and Chlorhexidine Dilutions (CCP p881-p882)</text>
+<line x1="46" y1="230" x2="370" y2="230" stroke="#475569" stroke-width="1.6"/>
+<rect x="60" y="71.9" width="38" height="158.1" fill="#fdba74" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="79" y="65.9" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">46.5%</text>
+<rect x="104" y="95.4" width="38" height="134.6" fill="#7dd3fc" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="123" y="89.4" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">39.6%</text>
+<rect x="148" y="140.2" width="38" height="89.8" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="167" y="134.2" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">26.4%</text>
+<text x="123" y="246" font-size="9.5" fill="#1e293b" text-anchor="middle">Marginal bleeding</text>
+<rect x="225" y="109.6" width="38" height="120.4" fill="#fdba74" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="244" y="103.6" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">35.4%</text>
+<rect x="269" y="148.4" width="38" height="81.6" fill="#7dd3fc" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="288" y="142.4" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">24%</text>
+<rect x="313" y="179.0" width="38" height="51.0" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="332" y="173.0" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">15%</text>
+<text x="288" y="246" font-size="9.5" fill="#1e293b" text-anchor="middle">Bleeding on probing</text>
+<rect x="50" y="258" width="12" height="10" fill="#fdba74" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="66" y="267" font-size="8.5" fill="#1e293b" text-anchor="start">0.06% chlorhexidine irrigation</text>
+<rect x="200" y="258" width="12" height="10" fill="#7dd3fc" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="216" y="267" font-size="8.5" fill="#1e293b" text-anchor="start">Water irrigation</text>
+<rect x="292" y="258" width="12" height="10" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" rx="0"/>
+<text x="308" y="267" font-size="8.5" fill="#1e293b" text-anchor="start">0.12% rinse</text>
+<text x="510" y="58" font-size="10" fill="#0e7490" text-anchor="middle" font-weight="bold">From 0.12% chlorhexidine</text>
+<rect x="400" y="68" width="220" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="83" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">0.06%</text>
+<text x="510.0" y="95" font-size="8.5" fill="#1e293b" text-anchor="middle">1 part water + 1 part chlorhexidine</text>
+<rect x="400" y="122" width="220" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="137" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">0.04%</text>
+<text x="510.0" y="149" font-size="8.5" fill="#1e293b" text-anchor="middle">2 parts water + 1 part chlorhexidine</text>
+<rect x="400" y="176" width="220" height="44" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="191" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">0.02%</text>
+<text x="510.0" y="203" font-size="8.5" fill="#1e293b" text-anchor="middle">5 parts water + 1 part chlorhexidine</text>
+<text x="510" y="240" font-size="9" fill="#1e293b" text-anchor="middle">Water and essential oil also have evidence</text>
+<text x="510" y="254" font-size="9" fill="#b91c1c" text-anchor="middle">Bleach may corrode the unit</text>
+<text x="320" y="290" font-size="9" fill="#64748b" text-anchor="middle">Flemmig et al.: irrigation with water was better than rinsing with chlorhexidine</text>
 </svg>"""
 }
 
@@ -9233,6 +9313,122 @@ FLASHCARDS = {
         {
             "q": "Do power scalers damage hearing or hand nerves?",
             "a": "No direct proof exists [CCP p873]."
+        }
+    ],
+    "nonsurg_ch55_irrigation_principles": [
+        {
+            "q": "What are the two modalities of oral irrigation?",
+            "a": "Professionally delivered and home irrigation [CCP p876, p882]."
+        },
+        {
+            "q": "Three factors in the efficacy of chairside irrigation?",
+            "a": "Penetration, concentration and duration [CCP p876]."
+        },
+        {
+            "q": "How far is the cannula placed?",
+            "a": "1 to 3 mm into the pocket [CCP p876]."
+        },
+        {
+            "q": "What proportion of the pocket does it reach?",
+            "a": "70% to 95% [CCP p876]."
+        },
+        {
+            "q": "Advantage of a side-port cannula?",
+            "a": "Lowest ejection-site pressure [CCP p876]."
+        },
+        {
+            "q": "How much more antimicrobial does biofilm need?",
+            "a": "50 to 5000 times the concentration for planktonic bacteria [CCP p877]."
+        },
+        {
+            "q": "Half-life of a solution in the pocket?",
+            "a": "About 13 minutes [CCP p877]."
+        },
+        {
+            "q": "Does chairside irrigation improve root planing?",
+            "a": "Little or no added benefit [CCP p877; ECP p520]."
+        },
+        {
+            "q": "What did chlorhexidine disinfection improve?",
+            "a": "Healing time and pain, not the clinical result [CCP p877]."
+        },
+        {
+            "q": "Which features of an irrigator are critical?",
+            "a": "Pulsation and pressure [CCP p877]."
+        },
+        {
+            "q": "Best studied setting?",
+            "a": "1200 pulsations per minute at 50 to 90 psi [CCP p878]."
+        },
+        {
+            "q": "Name the two hydrokinetic zones.",
+            "a": "Impact zone and flushing zone [CCP p878]."
+        },
+        {
+            "q": "How deep does a standard jet tip irrigate?",
+            "a": "About 50% of the pocket depth [CCP p879]."
+        },
+        {
+            "q": "And the soft subgingival tip?",
+            "a": "Up to 90% in pockets of 6 mm or less, 64% in deeper pockets [CCP p879]."
+        }
+    ],
+    "nonsurg_ch55_home_irrigation_outcomes": [
+        {
+            "q": "Does home irrigation reduce the plaque index?",
+            "a": "Results are mixed with water; chlorhexidine generally reduces it [CCP p880]."
+        },
+        {
+            "q": "Why may bleeding fall without a fall in plaque index?",
+            "a": "Indices measure plaque mass, not quality, and irrigation also affects pathogens and host mediators [CCP p880-p881]."
+        },
+        {
+            "q": "Effect on gingivitis in the 1960s study?",
+            "a": "52% reduction with irrigation against 30% with brushing alone [CCP p880]."
+        },
+        {
+            "q": "Is water irrigation better than a chlorhexidine rinse?",
+            "a": "Yes, for marginal bleeding and bleeding on probing [CCP p881]."
+        },
+        {
+            "q": "Effect on probing depth?",
+            "a": "Only 0.1 to 0.4 mm, not clinically significant [CCP p881]."
+        },
+        {
+            "q": "Which mediators change with irrigation?",
+            "a": "IL-1 beta and PGE2 fall and IL-10 rises [CCP p881]."
+        },
+        {
+            "q": "What correlated with less bleeding?",
+            "a": "The fall in IL-1 beta, not in plaque [CCP p881]."
+        },
+        {
+            "q": "Up to what depth do bacteria change?",
+            "a": "Up to 6 mm [CCP p881]."
+        },
+        {
+            "q": "Which tip is used around implants?",
+            "a": "The soft, site-specific subgingival tip [CCP p881]."
+        },
+        {
+            "q": "How is 0.06% chlorhexidine made from 0.12%?",
+            "a": "One part water to one part chlorhexidine [CCP p882]."
+        },
+        {
+            "q": "How is 0.02% made?",
+            "a": "Five parts water to one part chlorhexidine [CCP p882]."
+        },
+        {
+            "q": "Why is bleach not used in an irrigator?",
+            "a": "It may corrode the unit and has little evidence of superiority over water [CCP p882]."
+        },
+        {
+            "q": "Compliance with home irrigation?",
+            "a": "91.5% in one study [CCP p882]."
+        },
+        {
+            "q": "Benefit in adolescents with orthodontic appliances?",
+            "a": "80% more effective on aerobic flora and 60% on lactobacilli than brushing and rinsing [CCP p881]."
         }
     ]
 }
