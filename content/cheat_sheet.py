@@ -459,6 +459,34 @@ CHAPTERS = [
 | Flora in HIV NUP | Murray versus Cobb `[p543]` | Not discussed | Conflict inside CCP |
 | Refractory periodontitis | Not in this chapter | Full section `[p293-p294]` | ECP only |
 | Printed unit, organism | -- | Neutrophils "/mL" `[p296]`; "Staphylococcus intermedius" `[p294]` | Recorded as printed |"""
+            },
+            {
+                "title": "17. Periodontal Disease, Ch 33 Aggressive Periodontitis: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Aggressive periodontitis, age | Usually **under 30** | `[CCP p546; ECP p289]` |
+| LAP rate | **3 to 4 times** faster than chronic | `[CCP p547; ECP p286]` |
+| LAP prevalence | **Under 1%**, about **0.2%**; **0.1%** Finland, Switzerland, England; **0.53%** U.S. | `[CCP p549]` |
+| Black male vs female teenagers | **2.9 times** | `[CCP p549]` |
+| GAP prevalence | **0.13%** U.S.; **8%** rapid progression in Sri Lanka (**0.1 to 1.0 mm** a year) | `[CCP p549]` |
+| Page et al. | **25% to 60%** bone destruction in **9 weeks** | `[CCP p549]` |
+| A. actinomycetemcomitans in LAP | About **90%** | `[CCP p549]` |
+| Neutrophil dysfunction, GP110 | **75%** of LAP patients; **40%** deficiency | `[ECP p289]` |
+| Tetracycline | **250 mg qid**: at least a week (current); **14 days every 8 weeks** (Genco) | `[ECP p288]` |
+| Doxycycline | **100 mg/day** | `[ECP p288]` |
+| Full mouth disinfection | SRP in **2 sessions, 24 hours**; **1% chlorhexidine gel, 1 minute** on tongue | `[ECP p288]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Workshop rejecting periodontosis | **1966** `[p546]` | **1996** `[p285]` | Conflict kept |
+| Gottlieb 1928 | Deep cementopathia `[p546]` | Cementopathia `[p284]` | Wording differs |
+| Wannenmacher 1938 | Parodontitis marginalis progressiva `[p546]` | Periodontitis marginalis progressiva `[p285]` | Wording differs |
+| GAP age | Under 30, may be older `[p549]` | Puberty to 35 `[p289]`; also under 30 `[p289]` | Conflict kept |
+| Plaque in GAP | Often small amounts `[p549]` | Minimal in text `[p288]`; abundant in Table 26.2 `[p290]` | Conflict inside ECP |
+| Sex in GAP | Male teenagers more often (U.S.) `[p549]` | No sex discrimination `[p289]` | Conflict kept |
+| Tetracycline length | -- | At least a week `[p288]`; 14 days in MCQ 8 `[p291]` | Conflict inside ECP |
+| HLA A9, B15 | Associated `[p550]` | Not given | CCP only |
+| Treatment | Chapter 46, later batch | Full section `[p288]` | ECP only here |"""
             }
         ],
         "comparisons": [],

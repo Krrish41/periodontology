@@ -334,6 +334,58 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Acute proliferative gingiva at primary eruption (ECP p296)."
             }
         ]
+    },
+    "perio_ch33_localized_aggressive_periodontitis": {
+        "title": "Aggressive Periodontitis: Forms and Former Names",
+        "types": [
+            {
+                "name": "Localized aggressive periodontitis",
+                "badge": "Formerly LJP",
+                "hemodynamics": "Onset about puberty",
+                "summary": "First molars and incisors; no more than two other teeth (CCP p546-p547)."
+            },
+            {
+                "name": "Generalized aggressive periodontitis",
+                "badge": "Formerly GJP and RPP",
+                "hemodynamics": "Usually under 30 years",
+                "summary": "At least three permanent teeth other than first molars and incisors (CCP p546, p549)."
+            }
+        ]
+    },
+    "perio_ch33_risk_factors_aggressive": {
+        "title": "Virulence Factors of A. actinomycetemcomitans (ECP Table 26.1)",
+        "types": [
+            {
+                "name": "Leukotoxin",
+                "badge": "Cell killing",
+                "hemodynamics": "PMNs and macrophages",
+                "summary": "Destroys polymorphonuclear leukocytes and macrophages (ECP p288)."
+            },
+            {
+                "name": "Endotoxin",
+                "badge": "Mediators",
+                "hemodynamics": "Prostaglandins, interleukins, TNF-alpha",
+                "summary": "Activates host cells to secrete inflammatory mediators (ECP p288)."
+            },
+            {
+                "name": "Bacteriocin",
+                "badge": "Antibody",
+                "hemodynamics": "IgG and IgM",
+                "summary": "May inhibit IgG and IgM production (ECP p288)."
+            },
+            {
+                "name": "Collagenase",
+                "badge": "Matrix",
+                "hemodynamics": "Collagen",
+                "summary": "Causes degradation of collagen (ECP p288)."
+            },
+            {
+                "name": "Chemotactic inhibition factors",
+                "badge": "Migration",
+                "hemodynamics": "Neutrophils",
+                "summary": "May inhibit neutrophil chemotaxis (ECP p288)."
+            }
+        ]
     }
 }
 
@@ -1215,6 +1267,79 @@ COMPARISON_PAIRS = [
                 "NUG"
             ]
         ]
+    },
+    {
+        "id": "comp_lap_gap",
+        "title": "Localized vs Generalized Aggressive Periodontitis",
+        "table": [
+            [
+                "**Onset**",
+                "Circumpubertal",
+                "Mostly under 30 years"
+            ],
+            [
+                "**Organism**",
+                "A. actinomycetemcomitans",
+                "P. gingivalis"
+            ],
+            [
+                "**Antibody**",
+                "Robust",
+                "Poor"
+            ],
+            [
+                "**Teeth**",
+                "First molars and incisors",
+                "At least three others"
+            ],
+            [
+                "**Course**",
+                "Rapid and severe",
+                "Episodic"
+            ]
+        ]
+    },
+    {
+        "id": "comp_lap_chronic",
+        "title": "Localized Aggressive vs Chronic Periodontitis",
+        "table": [
+            [
+                "**Onset**",
+                "About puberty",
+                "Usually significant in the mid-30s or later"
+            ],
+            [
+                "**Rate**",
+                "Three to four times faster",
+                "Slow"
+            ],
+            [
+                "**Local factors**",
+                "Minimal",
+                "Abundant plaque and calculus"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gap_gingival_response",
+        "title": "Two Gingival Responses in GAP",
+        "table": [
+            [
+                "**Color**",
+                "Fiery red",
+                "Pink"
+            ],
+            [
+                "**Stage**",
+                "Destructive",
+                "Quiescent"
+            ],
+            [
+                "**Bone**",
+                "Actively lost",
+                "Stationary"
+            ]
+        ]
     }
 ]
 
@@ -1491,6 +1616,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Hyperkeratosis of palms, soles, knees and elbows; primary teeth lost by 5 or 6 years.",
         "diagnosis": "Papillon-Lefevre syndrome.",
         "viva_pearl": "Autosomal recessive; triad with calcification of dura (ECP p295)."
+    },
+    {
+        "id": "spot_lap_arc",
+        "title": "Arc-Shaped Bone Loss at the First Molar",
+        "clue": "Teenager with vertical loss from the distal of the second premolar to the mesial of the second molar, on both sides.",
+        "diagnosis": "Localized aggressive periodontitis.",
+        "viva_pearl": "Bilateral symmetry gives the mirror-image pattern (ECP p286)."
+    },
+    {
+        "id": "spot_gap_fiery",
+        "title": "Fiery Red Proliferating Gingiva in a Young Adult",
+        "clue": "Ulcerated, spontaneously bleeding tissue with suppuration and generalized bone loss under age 30.",
+        "diagnosis": "Generalized aggressive periodontitis in the destructive stage.",
+        "viva_pearl": "In quiescence the tissue is pink although deep pockets remain (CCP p549)."
     }
 ]
 

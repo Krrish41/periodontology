@@ -1890,6 +1890,260 @@ _SCHEMATICS = {
 <text x="528.0" y="248" font-size="8.5" fill="#1e293b" text-anchor="middle">acute proliferative gingiva,</text>
 <text x="528.0" y="260" font-size="8.5" fill="#1e293b" text-anchor="middle">respiratory infections</text>
 <text x="320" y="288" font-size="9" fill="#64748b" text-anchor="middle">ECP groups all six under defective neutrophils (ECP p294)</text>
+</svg>""",
+    "perio_ch33_localized_aggressive_periodontitis": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Localized Aggressive Periodontitis: Arc-Shaped Bone Loss (CCP p547-p548; ECP p286)</text>
+<rect x="14" y="36" width="380" height="236" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="204" y="54" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Radiographic pattern at the first molar</text>
+<path d="M24,118 L96,118 Q196,262 296,118 L384,118 L384,262 L24,262 Z" fill="#e2e8f0" stroke="#64748b"/>
+<rect x="66" y="68" width="40" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="66,98 106,98 98,198 74,198" fill="#fde68a" stroke="#b45309"/>
+<rect x="146" y="68" width="100" height="34" fill="#fef3c7" stroke="#b45309" rx="7"/><path d="M146,102 L246,102 L236,200 L214,200 L196,128 L178,200 L156,200 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="286" y="68" width="84" height="34" fill="#fef3c7" stroke="#b45309" rx="7"/><path d="M286,102 L370,102 L360,190 L342,190 L328,126 L314,190 L296,190 Z" fill="#fde68a" stroke="#b45309"/>
+<path d="M104,121 Q196,254 292,121" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="86" y="88" font-size="8.5" fill="#1e293b" text-anchor="middle">PM2</text>
+<text x="196" y="89" font-size="8.5" fill="#1e293b" text-anchor="middle">M1</text>
+<text x="328" y="89" font-size="8.5" fill="#1e293b" text-anchor="middle">M2</text>
+<text x="204" y="240" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">arc from distal of PM2 to mesial of M2</text>
+<text x="204" y="254" font-size="8" fill="#1e293b" text-anchor="middle">wide vertical defect; often a bilateral mirror image</text>
+<rect x="406" y="36" width="220" height="112" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="516.0" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Distribution</text>
+<text x="516.0" y="66" font-size="8.5" fill="#1e293b" text-anchor="middle">first molars and incisors</text>
+<text x="516.0" y="78" font-size="8.5" fill="#1e293b" text-anchor="middle">at least two permanent teeth,</text>
+<text x="516.0" y="90" font-size="8.5" fill="#1e293b" text-anchor="middle">one of them a first molar</text>
+<text x="516.0" y="102" font-size="8.5" fill="#1e293b" text-anchor="middle">no more than two other teeth</text>
+<text x="516.0" y="114" font-size="8.5" fill="#1e293b" text-anchor="middle">onset about puberty</text>
+<rect x="406" y="158" width="220" height="114" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="516.0" y="174" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Clinical clues</text>
+<text x="516.0" y="188" font-size="8.5" fill="#1e293b" text-anchor="middle">little inflammation, little plaque</text>
+<text x="516.0" y="200" font-size="8.5" fill="#1e293b" text-anchor="middle">deep pockets; 3 to 4 times faster</text>
+<text x="516.0" y="212" font-size="8.5" fill="#1e293b" text-anchor="middle">maxillary incisors migrate</text>
+<text x="516.0" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">distolabially, diastema</text>
+<text x="516.0" y="236" font-size="8.5" fill="#1e293b" text-anchor="middle">robust serum antibody</text>
+<text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale</text>
+</svg>""",
+    "perio_ch33_generalized_aggressive_periodontitis": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Localized versus Generalized Aggressive Periodontitis (CCP p547-p549; ECP p290)</text>
+<rect x="14" y="36" width="300" height="180" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<rect x="326" y="36" width="300" height="180" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="164" y="131" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Localized (LAP)</text>
+<text x="476" y="131" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Generalized (GAP)</text>
+<circle cx="69.5" cy="111.1" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="69.5" y="114.1" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<circle cx="73.1" cy="97.7" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="73.1" y="100.7" font-size="8" fill="#475569" text-anchor="middle">7</text>
+<circle cx="80.2" cy="85.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="80.2" y="88.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="90.6" cy="73.6" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="90.6" y="76.6" font-size="8" fill="#475569" text-anchor="middle">5</text>
+<circle cx="103.7" cy="63.9" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="103.7" y="66.9" font-size="8" fill="#475569" text-anchor="middle">4</text>
+<circle cx="119.2" cy="56.3" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="119.2" y="59.3" font-size="8" fill="#475569" text-anchor="middle">3</text>
+<circle cx="136.4" cy="51.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="136.4" y="54.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="154.7" cy="48.3" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="154.7" y="51.3" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="173.3" cy="48.3" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="173.3" y="51.3" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="191.6" cy="51.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="191.6" y="54.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="208.8" cy="56.3" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="208.8" y="59.3" font-size="8" fill="#475569" text-anchor="middle">3</text>
+<circle cx="224.3" cy="63.9" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="224.3" y="66.9" font-size="8" fill="#475569" text-anchor="middle">4</text>
+<circle cx="237.4" cy="73.6" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="237.4" y="76.6" font-size="8" fill="#475569" text-anchor="middle">5</text>
+<circle cx="247.8" cy="85.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="247.8" y="88.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="254.9" cy="97.7" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="254.9" y="100.7" font-size="8" fill="#475569" text-anchor="middle">7</text>
+<circle cx="258.5" cy="111.1" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="258.5" y="114.1" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<circle cx="69.5" cy="142.9" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="69.5" y="145.9" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<circle cx="73.1" cy="156.3" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="73.1" y="159.3" font-size="8" fill="#475569" text-anchor="middle">7</text>
+<circle cx="80.2" cy="169.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="80.2" y="172.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="90.6" cy="180.4" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="90.6" y="183.4" font-size="8" fill="#475569" text-anchor="middle">5</text>
+<circle cx="103.7" cy="190.1" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="103.7" y="193.1" font-size="8" fill="#475569" text-anchor="middle">4</text>
+<circle cx="119.2" cy="197.7" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="119.2" y="200.7" font-size="8" fill="#475569" text-anchor="middle">3</text>
+<circle cx="136.4" cy="203.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="136.4" y="206.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="154.7" cy="205.7" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="154.7" y="208.7" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="173.3" cy="205.7" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="173.3" y="208.7" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="191.6" cy="203.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="191.6" y="206.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="208.8" cy="197.7" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="208.8" y="200.7" font-size="8" fill="#475569" text-anchor="middle">3</text>
+<circle cx="224.3" cy="190.1" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="224.3" y="193.1" font-size="8" fill="#475569" text-anchor="middle">4</text>
+<circle cx="237.4" cy="180.4" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="237.4" y="183.4" font-size="8" fill="#475569" text-anchor="middle">5</text>
+<circle cx="247.8" cy="169.0" r="9" fill="#0369a1" stroke="#475569"/>
+<text x="247.8" y="172.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="254.9" cy="156.3" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="254.9" y="159.3" font-size="8" fill="#475569" text-anchor="middle">7</text>
+<circle cx="258.5" cy="142.9" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="258.5" y="145.9" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<circle cx="381.5" cy="111.1" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="381.5" y="114.1" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<circle cx="385.1" cy="97.7" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="385.1" y="100.7" font-size="8" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="392.2" cy="85.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="392.2" y="88.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="402.6" cy="73.6" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="402.6" y="76.6" font-size="8" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="415.7" cy="63.9" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="415.7" y="66.9" font-size="8" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="431.2" cy="56.3" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="431.2" y="59.3" font-size="8" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="448.4" cy="51.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="448.4" y="54.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="466.7" cy="48.3" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="466.7" y="51.3" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="485.3" cy="48.3" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="485.3" y="51.3" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="503.6" cy="51.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="503.6" y="54.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="520.8" cy="56.3" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="520.8" y="59.3" font-size="8" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="536.3" cy="63.9" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="536.3" y="66.9" font-size="8" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="549.4" cy="73.6" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="549.4" y="76.6" font-size="8" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="559.8" cy="85.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="559.8" y="88.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="566.9" cy="97.7" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="566.9" y="100.7" font-size="8" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="570.5" cy="111.1" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="570.5" y="114.1" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<circle cx="381.5" cy="142.9" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="381.5" y="145.9" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<circle cx="385.1" cy="156.3" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="385.1" y="159.3" font-size="8" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="392.2" cy="169.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="392.2" y="172.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="402.6" cy="180.4" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="402.6" y="183.4" font-size="8" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="415.7" cy="190.1" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="415.7" y="193.1" font-size="8" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="431.2" cy="197.7" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="431.2" y="200.7" font-size="8" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="448.4" cy="203.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="448.4" y="206.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="466.7" cy="205.7" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="466.7" y="208.7" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="485.3" cy="205.7" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="485.3" y="208.7" font-size="8" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="503.6" cy="203.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="503.6" y="206.0" font-size="8" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="520.8" cy="197.7" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="520.8" y="200.7" font-size="8" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="536.3" cy="190.1" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="536.3" y="193.1" font-size="8" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="549.4" cy="180.4" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="549.4" y="183.4" font-size="8" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="559.8" cy="169.0" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="559.8" y="172.0" font-size="8" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="566.9" cy="156.3" r="9" fill="#b91c1c" stroke="#475569"/>
+<text x="566.9" y="159.3" font-size="8" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="570.5" cy="142.9" r="9" fill="#ffffff" stroke="#475569"/>
+<text x="570.5" y="145.9" font-size="8" fill="#475569" text-anchor="middle">8</text>
+<rect x="14" y="224" width="300" height="82" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="164.0" y="240" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Circumpubertal</text>
+<text x="164.0" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">mainly A. actinomycetemcomitans</text>
+<text x="164.0" y="266" font-size="8.5" fill="#1e293b" text-anchor="middle">robust antibody; strong familial aggregation</text>
+<text x="164.0" y="278" font-size="8.5" fill="#1e293b" text-anchor="middle">at most two teeth other than first molars</text>
+<text x="164.0" y="290" font-size="8.5" fill="#1e293b" text-anchor="middle">and incisors</text>
+<rect x="326" y="224" width="300" height="82" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="476.0" y="240" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Mostly under 30 years</text>
+<text x="476.0" y="254" font-size="8.5" fill="#1e293b" text-anchor="middle">mainly P. gingivalis (ECP); episodic</text>
+<text x="476.0" y="266" font-size="8.5" fill="#1e293b" text-anchor="middle">poor antibody response</text>
+<text x="476.0" y="278" font-size="8.5" fill="#1e293b" text-anchor="middle">at least three teeth other than first molars</text>
+<text x="476.0" y="290" font-size="8.5" fill="#1e293b" text-anchor="middle">and incisors</text>
+<text x="320" y="322" font-size="9" fill="#64748b" text-anchor="middle">Numbers are tooth positions from the midline; shaded teeth are affected</text>
+</svg>""",
+    "perio_ch33_risk_factors_aggressive": """<svg viewBox="0 0 640 312" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="312" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathogenesis of Aggressive Periodontitis (CCP p549-p551; ECP p288-p290)</text>
+<rect x="14" y="40" width="296" height="64" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
+<text x="162.0" y="56" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Genetic predisposition</text>
+<text x="162.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">major gene, autosomal dominant (U.S. families)</text>
+<text x="162.0" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">HLA A9 and B15; heterogeneity between groups</text>
+<rect x="330" y="40" width="296" height="64" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="478.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">A. actinomycetemcomitans</text>
+<text x="478.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">about 90% of LAP lesions</text>
+<text x="478.0" y="82" font-size="8.5" fill="#1e293b" text-anchor="middle">leukotoxin, endotoxin, collagenase, bacteriocin</text>
+<line x1="162" y1="104" x2="162" y2="124" stroke="#475569" stroke-width="1.6"/>
+<polygon points="162,124 165.0,117.7 159.0,117.7" fill="#475569"/>
+<line x1="478" y1="104" x2="478" y2="124" stroke="#475569" stroke-width="1.6"/>
+<polygon points="478,124 481.0,117.7 475.0,117.7" fill="#475569"/>
+<rect x="14" y="124" width="296" height="64" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="162.0" y="140" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Host defects</text>
+<text x="162.0" y="154" font-size="8.5" fill="#1e293b" text-anchor="middle">PMN chemotaxis and killing impaired (75% of LAP)</text>
+<text x="162.0" y="166" font-size="8.5" fill="#1e293b" text-anchor="middle">monocytes overproduce PGE2</text>
+<rect x="330" y="124" width="296" height="64" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="478.0" y="140" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Tissue invasion</text>
+<text x="478.0" y="154" font-size="8.5" fill="#1e293b" text-anchor="middle">connective tissue up to the bone surface</text>
+<text x="478.0" y="166" font-size="8.5" fill="#1e293b" text-anchor="middle">with Capnocytophaga, Mycoplasma, spirochetes</text>
+<line x1="162" y1="188" x2="250" y2="214" stroke="#475569" stroke-width="1.6"/>
+<polygon points="250,214 244.8,209.3 243.1,215.1" fill="#475569"/>
+<line x1="478" y1="188" x2="390" y2="214" stroke="#475569" stroke-width="1.6"/>
+<polygon points="390,214 396.9,215.1 395.2,209.3" fill="#475569"/>
+<rect x="170" y="214" width="300" height="36" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="230" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Rapid attachment and bone loss</text>
+<text x="320.0" y="244" font-size="8.5" fill="#1e293b" text-anchor="middle">in a systemically healthy young patient</text>
+<rect x="14" y="258" width="296" height="32" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="162.0" y="274" font-size="8.5" fill="#1e293b" text-anchor="middle">Smoking: more teeth and attachment loss in GAP</text>
+<rect x="330" y="258" width="296" height="32" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="478.0" y="274" font-size="8.5" fill="#1e293b" text-anchor="middle">Strong IgG2 antibody limits spread in LAP</text>
+<text x="320" y="304" font-size="9" fill="#64748b" text-anchor="middle">The exact etiology is not known (CCP p547)</text>
+</svg>""",
+    "perio_ch33_treatment_aggressive": """<svg viewBox="0 0 640 326" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="326" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treatment of Aggressive Periodontitis (ECP p288)</text>
+<rect x="140" y="38" width="360" height="48" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Mechanical therapy and plaque control</text>
+<text x="320.0" y="68" font-size="8.5" fill="#1e293b" text-anchor="middle">full mouth SRP: two sessions within 24 hours</text>
+<line x1="320" y1="86" x2="320" y2="100" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,100 323.0,93.7 317.0,93.7" fill="#475569"/>
+<rect x="140" y="100" width="360" height="48" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="116" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">2. Systemic antibiotic with it</text>
+<text x="320.0" y="130" font-size="8.5" fill="#1e293b" text-anchor="middle">tetracycline 250 mg qid, at least a week; or doxycycline 100 mg/day</text>
+<line x1="320" y1="148" x2="320" y2="162" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320,162 323.0,155.7 317.0,155.7" fill="#475569"/>
+<rect x="140" y="162" width="360" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="178" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">3. Reassess the response</text>
+<line x1="230" y1="198" x2="160" y2="220" stroke="#475569" stroke-width="1.6"/>
+<polygon points="160,220 166.9,221.0 165.1,215.2" fill="#475569"/>
+<line x1="410" y1="198" x2="480" y2="220" stroke="#475569" stroke-width="1.6"/>
+<polygon points="480,220 474.9,215.2 473.1,221.0" fill="#475569"/>
+<rect x="14" y="220" width="296" height="48" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="162.0" y="236" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Surgery indicated</text>
+<text x="162.0" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">start the antibiotic about 1 hour before surgery</text>
+<rect x="330" y="220" width="296" height="48" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
+<text x="478.0" y="236" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Refractory case</text>
+<text x="478.0" y="250" font-size="8.5" fill="#1e293b" text-anchor="middle">amoxicillin with metronidazole</text>
+<line x1="160" y1="268" x2="230" y2="280" stroke="#475569" stroke-width="1.6"/>
+<polygon points="230,280 224.3,275.9 223.3,281.9" fill="#475569"/>
+<line x1="480" y1="268" x2="410" y2="280" stroke="#475569" stroke-width="1.6"/>
+<polygon points="410,280 416.7,281.9 415.7,275.9" fill="#475569"/>
+<rect x="140" y="280" width="360" height="24" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
+<text x="320.0" y="296" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">4. Frequent maintenance visits</text>
+<text x="70" y="60" font-size="8.5" fill="#1e293b" text-anchor="middle">chlorhexidine</text>
+<text x="70" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">rinses</text>
+<text x="570" y="54" font-size="8.5" fill="#1e293b" text-anchor="middle">tongue: 1%</text>
+<text x="570" y="66" font-size="8.5" fill="#1e293b" text-anchor="middle">chlorhexidine gel,</text>
+<text x="570" y="78" font-size="8.5" fill="#1e293b" text-anchor="middle">1 minute</text>
+<text x="320" y="318" font-size="9" fill="#64748b" text-anchor="middle">Other options: local drug delivery, host modulation, photodynamic therapy (ECP p288)</text>
 </svg>"""
 }
 
@@ -4056,6 +4310,158 @@ FLASHCARDS = {
         {
             "q": "LAD onset?",
             "a": "At eruption of the primary teeth [ECP p296]."
+        }
+    ],
+    "perio_ch33_localized_aggressive_periodontitis": [
+        {
+            "q": "LAP definition?",
+            "a": "First molar/incisor pattern, at least two permanent teeth, one a first molar, no more than two others [CCP p547]."
+        },
+        {
+            "q": "Former name?",
+            "a": "Localized juvenile periodontitis [CCP p546; ECP p284]."
+        },
+        {
+            "q": "Striking feature?",
+            "a": "Little inflammation despite deep pockets [CCP p547; ECP p286]."
+        },
+        {
+            "q": "Rate?",
+            "a": "Three to four times faster than chronic [CCP p547; ECP p286]."
+        },
+        {
+            "q": "Radiographic sign?",
+            "a": "Arc-shaped loss from distal of second premolar to mesial of second molar [CCP p548; ECP p286]."
+        },
+        {
+            "q": "Mirror image?",
+            "a": "Bilaterally symmetrical bone loss [ECP p286]."
+        },
+        {
+            "q": "Gottlieb 1928?",
+            "a": "Deep cementopathia [CCP p546]."
+        },
+        {
+            "q": "Periodontosis?",
+            "a": "Orban and Weinmann, 1942 [ECP p285]."
+        },
+        {
+            "q": "Prevalence?",
+            "a": "Less than 1%, about 0.2% [CCP p549]."
+        },
+        {
+            "q": "Incisor movement?",
+            "a": "Distolabial migration with diastema [CCP p547; ECP p286]."
+        }
+    ],
+    "perio_ch33_generalized_aggressive_periodontitis": [
+        {
+            "q": "GAP definition?",
+            "a": "Generalized interproximal attachment loss on at least three permanent teeth other than first molars and incisors [CCP p549; ECP p288]."
+        },
+        {
+            "q": "Antibody?",
+            "a": "Poor response [CCP p549; ECP p289]."
+        },
+        {
+            "q": "Two gingival responses?",
+            "a": "Fiery red inflamed, or pink with deep pockets [CCP p549; ECP p289]."
+        },
+        {
+            "q": "Course?",
+            "a": "Episodic [CCP p549; ECP p289]."
+        },
+        {
+            "q": "Systemic signs?",
+            "a": "Weight loss, depression, malaise [CCP p549; ECP p289]."
+        },
+        {
+            "q": "Page et al.?",
+            "a": "25% to 60% bone destruction in 9 weeks [CCP p549]."
+        },
+        {
+            "q": "U.S. prevalence?",
+            "a": "0.13% [CCP p549]."
+        },
+        {
+            "q": "Main organism in ECP?",
+            "a": "P. gingivalis [ECP p289]."
+        },
+        {
+            "q": "Former names?",
+            "a": "GJP and RPP [CCP p546; ECP p288]."
+        }
+    ],
+    "perio_ch33_risk_factors_aggressive": [
+        {
+            "q": "Primary pathogen of LAP?",
+            "a": "A. actinomycetemcomitans [CCP p549]."
+        },
+        {
+            "q": "Frequency in LAP lesions?",
+            "a": "About 90% [CCP p549]."
+        },
+        {
+            "q": "Leukotoxin?",
+            "a": "Destroys PMNs and macrophages [ECP p288]."
+        },
+        {
+            "q": "HLA types?",
+            "a": "A9 and B15 [CCP p550]."
+        },
+        {
+            "q": "Neutrophil dysfunction?",
+            "a": "About 75% of LAP patients [ECP p289]."
+        },
+        {
+            "q": "GP110?",
+            "a": "40% deficiency on neutrophils [ECP p289]."
+        },
+        {
+            "q": "Monocytes?",
+            "a": "Overproduce PGE2 to LPS [CCP p551]."
+        },
+        {
+            "q": "Inheritance?",
+            "a": "Autosomal dominant major gene in U.S. families [CCP p551]."
+        },
+        {
+            "q": "Smoking?",
+            "a": "More teeth and attachment loss in GAP [CCP p551; ECP p290]."
+        }
+    ],
+    "perio_ch33_treatment_aggressive": [
+        {
+            "q": "Current antibiotic?",
+            "a": "Tetracycline 250 mg qid for at least a week [ECP p288]."
+        },
+        {
+            "q": "Genco regimen?",
+            "a": "Tetracycline 250 mg qid 14 days every 8 weeks with SRP [ECP p288]."
+        },
+        {
+            "q": "Doxycycline?",
+            "a": "100 mg/day [ECP p288]."
+        },
+        {
+            "q": "Refractory?",
+            "a": "Amoxicillin with metronidazole [ECP p288]."
+        },
+        {
+            "q": "Before surgery?",
+            "a": "Antibiotic about 1 hour before [ECP p288]."
+        },
+        {
+            "q": "Full mouth disinfection?",
+            "a": "SRP in two sessions within 24 hours plus tongue, rinse and irrigation [ECP p288]."
+        },
+        {
+            "q": "Tongue?",
+            "a": "1% chlorhexidine gel for 1 minute [ECP p288]."
+        },
+        {
+            "q": "Prognosis?",
+            "a": "No longer considered poor [ECP p288]."
         }
     ]
 }

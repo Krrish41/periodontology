@@ -931,18 +931,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 34,
-    "readingTime": "34 min read",
+    "id": "localized-aggressive-periodontitis-localized-juvenile-periodontitis-history-definition-clinical-radiographic-microscopic-features-prevalence",
+    "title": "Localized Aggressive Periodontitis (Localized Juvenile Periodontitis): History, Definition, Clinical, Radiographic & Microscopic Features, Prevalence",
+    "category": "Periodontal Diseases",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 50,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/localized-aggressive-periodontitis-localized-juvenile-periodontitis-history-definition-clinical-radiographic-microscopic-features-prevalence",
+    "order": 50,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "localized-aggressive-periodontitis-localized-juvenile-periodontitis-history-definition-clinical-radiographic-microscopic-features-prevalence"
+    ]
+  },
+  {
+    "id": "generalized-aggressive-periodontitis-definition-two-gingival-responses-radiographic-findings-prevalence-comparison-with-lap",
+    "title": "Generalized Aggressive Periodontitis: Definition, Two Gingival Responses, Radiographic Findings, Prevalence & Comparison with LAP",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 51,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/generalized-aggressive-periodontitis-definition-two-gingival-responses-radiographic-findings-prevalence-comparison-with-lap",
+    "order": 51,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "generalized-aggressive-periodontitis-definition-two-gingival-responses-radiographic-findings-prevalence-comparison-with-lap"
+    ]
+  },
+  {
+    "id": "risk-factors-pathogenesis-of-aggressive-periodontitis-a-actinomycetemcomitans-immunologic-defects-genetics-smoking",
+    "title": "Risk Factors & Pathogenesis of Aggressive Periodontitis: A. actinomycetemcomitans, Immunologic Defects, Genetics & Smoking",
+    "category": "Periodontal Diseases",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 52,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/risk-factors-pathogenesis-of-aggressive-periodontitis-a-actinomycetemcomitans-immunologic-defects-genetics-smoking",
+    "order": 52,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "risk-factors-pathogenesis-of-aggressive-periodontitis-a-actinomycetemcomitans-immunologic-defects-genetics-smoking"
+    ]
+  },
+  {
+    "id": "treatment-of-aggressive-periodontitis-ecp-extraction-standard-therapy-antibiotics-current-approach-full-mouth-disinfection",
+    "title": "Treatment of Aggressive Periodontitis (ECP): Extraction, Standard Therapy, Antibiotics, Current Approach & Full Mouth Disinfection",
+    "category": "Periodontal Diseases",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 53,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/treatment-of-aggressive-periodontitis-ecp-extraction-standard-therapy-antibiotics-current-approach-full-mouth-disinfection",
+    "order": 53,
+    "tags": [
+      "Periodontal Diseases",
+      "perio",
+      "treatment-of-aggressive-periodontitis-ecp-extraction-standard-therapy-antibiotics-current-approach-full-mouth-disinfection"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 36,
+    "readingTime": "36 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 54,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 50,
+    "order": 54,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
