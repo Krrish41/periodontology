@@ -2166,18 +2166,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 63,
-    "readingTime": "63 min read",
+    "id": "general-principles-of-periodontal-surgery-patient-preparation-sedation-tissue-management-hemostasis-hospital-surgery",
+    "title": "General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery",
+    "category": "Surgical Therapy",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 115,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/general-principles-of-periodontal-surgery-patient-preparation-sedation-tissue-management-hemostasis-hospital-surgery",
+    "order": 115,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "general-principles-of-periodontal-surgery-patient-preparation-sedation-tissue-management-hemostasis-hospital-surgery"
+    ]
+  },
+  {
+    "id": "periodontal-dressings-packs-functions-types-composition-application-removal-postoperative-instructions",
+    "title": "Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions",
+    "category": "Surgical Therapy",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 116,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontal-dressings-packs-functions-types-composition-application-removal-postoperative-instructions",
+    "order": 116,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "periodontal-dressings-packs-functions-types-composition-application-removal-postoperative-instructions"
+    ]
+  },
+  {
+    "id": "complications-after-periodontal-surgery-management-of-postoperative-pain-root-hypersensitivity",
+    "title": "Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity",
+    "category": "Surgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 117,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/complications-after-periodontal-surgery-management-of-postoperative-pain-root-hypersensitivity",
+    "order": 117,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "complications-after-periodontal-surgery-management-of-postoperative-pain-root-hypersensitivity"
+    ]
+  },
+  {
+    "id": "periodontal-surgical-instruments-knives-blades-electrosurgery-elevators-chisels-forceps-needleholders",
+    "title": "Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders",
+    "category": "Surgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 118,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/periodontal-surgical-instruments-knives-blades-electrosurgery-elevators-chisels-forceps-needleholders",
+    "order": 118,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "periodontal-surgical-instruments-knives-blades-electrosurgery-elevators-chisels-forceps-needleholders"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 64,
+    "readingTime": "64 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 119,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 115,
+    "order": 119,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

@@ -892,6 +892,31 @@ CHAPTERS = [
 | Intrabony pockets as an indication | Distal of last molars `[p925]` | Nonaccessible areas `[p376]` | Both kept |
 | Contraindications | Not listed as such | Six listed `[p376]` | ECP only |
 | Implant surgery | Placement and site development `[p922]` | 1-stage and 2-stage `[p377]` | Both kept |"""
+            },
+            {
+                "title": "36. Surgical Therapy, Ch 60 General Principles: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Presurgical rinse | **0.12%** chlorhexidine | `[CCP p928]` |
+| Stop smoking after surgery | **3-4 weeks** minimum | `[CCP p928]` |
+| Diazepam, oral | **2-10 mg**; half-life **30-70 h** | `[CCP p929]` |
+| Gelatin sponge absorbed | **4-6 weeks**; oxidized cellulose **1-6 weeks** | `[CCP p930]` |
+| Coe-Pak | Tack lost **2-3 min**; workable **15-20 min** | `[CCP p931]` |
+| Pack duration | **1 week** | `[CCP p933; ECP p383]` |
+| Swelling or infection | Amoxicillin **500 mg** every 8 h for **1 week** | `[CCP p934; ECP p386]` |
+| Mobility below pretreatment level | By week **4** | `[CCP p934]` |
+| Severe pain | **4.6%** of 304 procedures | `[CCP p935]` |
+| Pain relief | Ibuprofen **600-800 mg** before surgery | `[CCP p935]` |
+| Electrosurgery | **1.5-7.5 MHz**; pauses of **5-10 s** | `[CCP p939]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Interval between surgeries | Biweekly or longer `[p937]` | Weekly or longer `[p387]` | Conflict |
+| Hospital indications | Adds hyperthyroidism, rheumatic fever `[p937]` | Heart disease, bleeding, steroids `[p387]` | Both kept |
+| Syncope position | Supine, legs elevated `[p928]` | Same, called "anti-Trendelenburg" `[p386]` | Wording |
+| Persistent bleeding | Pressure, electrosurgery, electrocautery `[p934]` | Adds sutures `[p386]` | Both kept |
+| Coe-Pak fungicide | Lorothidol `[p931]` | Lorothiodol `[p379]` | Spelling |
+| Asbestos and tannic acid | Only says Coe-Pak has no asbestos `[p931]` | Lung disease, liver damage `[p379]` | ECP only |"""
             }
         ],
         "comparisons": [],

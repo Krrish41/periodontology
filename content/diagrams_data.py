@@ -4901,6 +4901,182 @@ _SCHEMATICS = {
 <text x="555.0" y="258.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Flap with osseous</text>
 <text x="555.0" y="269.5" font-size="8.5" fill="#1e293b" text-anchor="middle">contouring</text>
 <text x="320.0" y="380" font-size="9" fill="#64748b" text-anchor="middle">Edematous gingival pockets are scaled; fibrotic ones need surgery</text>
+</svg>""",
+    "surg_ch60_general_principles": """<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="360" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Control of Bleeding During Periodontal Surgery (CCP p929-p930; ECP p386)</text>
+<rect x="200" y="42" width="240" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="57" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bleeding during surgery</text>
+<text x="320.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Aspirate, press with moist gauze</text>
+<line x1="230" y1="88" x2="110" y2="118" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110.0,118.0 116.9,119.3 115.5,113.6" fill="#475569"/>
+<line x1="320" y1="88" x2="320" y2="118" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,118.0 322.9,111.6 317.1,111.6" fill="#475569"/>
+<line x1="410" y1="88" x2="530" y2="118" stroke="#475569" stroke-width="1.6"/>
+<polygon points="530.0,118.0 524.5,113.6 523.1,119.3" fill="#475569"/>
+<rect x="20" y="120" width="190" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="135" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Medium or large vessel</text>
+<text x="115.0" y="147.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Find the point by pressure,</text>
+<text x="115.0" y="158.5" font-size="8.5" fill="#1e293b" text-anchor="middle">then suture around it</text>
+<rect x="225" y="120" width="190" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="135" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Capillaries</text>
+<text x="320.0" y="147.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Cold moist gauze for minutes;</text>
+<text x="320.0" y="158.5" font-size="8.5" fill="#1e293b" text-anchor="middle">vasoconstrictor (short lived)</text>
+<rect x="430" y="120" width="190" height="58" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="135" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Slow, constant oozing</text>
+<text x="525.0" y="147.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Topical hemostatic</text>
+<text x="525.0" y="158.5" font-size="8.5" fill="#1e293b" text-anchor="middle">agent</text>
+<line x1="525" y1="178" x2="525" y2="204" stroke="#475569" stroke-width="1.6"/>
+<polygon points="525.0,204.0 527.9,197.6 522.1,197.6" fill="#475569"/>
+<rect x="225" y="206" width="395" height="92" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="422.5" y="221" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Absorbable agents</text>
+<text x="422.5" y="233.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Gelatin sponge: 4 to 6 weeks; do not overpack</text>
+<text x="422.5" y="244.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Oxidized cellulose: apply dry; not on bone or as a surface dressing</text>
+<text x="422.5" y="256.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Oxidized regenerated cellulose: bactericidal; not in deep wounds</text>
+<text x="422.5" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Microfibrillar collagen: may delay healing</text>
+<text x="422.5" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Thrombin: topical only, never inject</text>
+<rect x="20" y="206" width="190" height="92" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="221" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Avoid these vessels</text>
+<text x="115.0" y="233.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Lingual artery</text>
+<text x="115.0" y="244.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Inferior alveolar artery</text>
+<text x="115.0" y="256.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Greater palatine artery</text>
+<text x="320" y="320" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Still bleeding? Think of platelets, coagulation defects, drugs and hypertension</text>
+<text x="320.0" y="350" font-size="9" fill="#64748b" text-anchor="middle">Do not rely on a vasoconstrictor when sending the patient home</text>
+</svg>""",
+    "surg_ch60_periodontal_dressings": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Placing the Periodontal Pack, Occlusal View (after CCP p932)</text>
+<rect x="70" y="120" width="60" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.3" rx="12"/>
+<rect x="134" y="120" width="60" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.3" rx="12"/>
+<rect x="198" y="120" width="44" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.3" rx="12"/>
+<rect x="246" y="120" width="44" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.3" rx="12"/>
+<rect x="294" y="120" width="36" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.3" rx="12"/>
+<path d="M334,108 L62,108 Q48,108 48,146 Q48,160 58,160 Q62,158 62,146 Q62,120 74,118 L334,118 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M334,186 L74,186 Q56,184 52,164 Q60,160 64,164 Q68,174 78,175 L334,175 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<line x1="132" y1="118" x2="132" y2="175" stroke="#be185d" stroke-width="4"/>
+<line x1="196" y1="118" x2="196" y2="175" stroke="#be185d" stroke-width="4"/>
+<line x1="244" y1="118" x2="244" y2="175" stroke="#be185d" stroke-width="4"/>
+<line x1="292" y1="118" x2="292" y2="175" stroke="#be185d" stroke-width="4"/>
+<line x1="107" y1="75" x2="90" y2="110" stroke="#64748b" stroke-width="0.9"/>
+<text x="110" y="78" font-size="9" fill="#1e293b" text-anchor="start">1. Facial strip, hooked around the last molar</text>
+<line x1="107" y1="219" x2="90" y2="184" stroke="#64748b" stroke-width="0.9"/>
+<text x="110" y="222" font-size="9" fill="#1e293b" text-anchor="start">2. Lingual strip, joined distally</text>
+<line x1="197" y1="247" x2="292" y2="174" stroke="#64748b" stroke-width="0.9"/>
+<text x="200" y="250" font-size="9" fill="#1e293b" text-anchor="start">3. Interproximal union by pressure</text>
+<text x="100" y="150" font-size="8.5" fill="#1e293b" text-anchor="middle">Last molar</text>
+<rect x="370" y="50" width="250" height="82" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="65" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Coe-Pak</text>
+<text x="495.0" y="77.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Equal lengths of base and accelerator</text>
+<text x="495.0" y="88.5" font-size="8.5" fill="#1e293b" text-anchor="middle">In water: loses tack in 2 to 3 minutes</text>
+<text x="495.0" y="100.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Workable for 15 to 20 minutes</text>
+<text x="495.0" y="111.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Two strips, length of the area</text>
+<rect x="370" y="144" width="250" height="70" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="159" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Check before the patient leaves</text>
+<text x="495.0" y="171.0" font-size="8.5" fill="#1e293b" text-anchor="middle">No overextension onto mucosa</text>
+<text x="495.0" y="182.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Off the occlusion</text>
+<text x="495.0" y="194.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Molded by tongue, cheeks and lips</text>
+<rect x="370" y="226" width="250" height="70" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="241" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Leave for 1 week</text>
+<text x="495.0" y="253.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Tin foil first after a split flap</text>
+<text x="495.0" y="264.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Remove with a surgical hoe</text>
+<text x="495.0" y="276.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Red beads mean calculus remains</text>
+<text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Retention is mechanical, by interlocking between the teeth</text>
+</svg>""",
+    "surg_ch60_complications_hypersensitivity": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Sensitivity: Hydrodynamic Mechanism and Its Control (CCP p935-p936)</text>
+<text x="165" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Open tubules: pain</text>
+<text x="475" y="52" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Occluded tubules: relief</text>
+<path d="M30,70 L300,70 L300,220 L30,220 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M30,220 L300,220 L300,262 L30,262 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.4"/>
+<rect x="60" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="68" y1="90" x2="68" y2="176" stroke="#1d4ed8" stroke-width="1.6"/>
+<polygon points="68.0,176.0 70.9,169.6 65.1,169.6" fill="#1d4ed8"/>
+<circle cx="68" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="68" y1="222" x2="68" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="108" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="116" y1="90" x2="116" y2="176" stroke="#1d4ed8" stroke-width="1.6"/>
+<polygon points="116.0,176.0 118.9,169.6 113.1,169.6" fill="#1d4ed8"/>
+<circle cx="116" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="116" y1="222" x2="116" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="156" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="164" y1="90" x2="164" y2="176" stroke="#1d4ed8" stroke-width="1.6"/>
+<polygon points="164.0,176.0 166.9,169.6 161.1,169.6" fill="#1d4ed8"/>
+<circle cx="164" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="164" y1="222" x2="164" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="204" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="212" y1="90" x2="212" y2="176" stroke="#1d4ed8" stroke-width="1.6"/>
+<polygon points="212.0,176.0 214.9,169.6 209.1,169.6" fill="#1d4ed8"/>
+<circle cx="212" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="212" y1="222" x2="212" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="252" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<line x1="260" y1="90" x2="260" y2="176" stroke="#1d4ed8" stroke-width="1.6"/>
+<polygon points="260.0,176.0 262.9,169.6 257.1,169.6" fill="#1d4ed8"/>
+<circle cx="260" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="260" y1="222" x2="260" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<path d="M340,70 L610,70 L610,220 L340,220 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M340,220 L610,220 L610,262 L340,262 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.4"/>
+<rect x="370" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="370" y="70" width="16" height="22" fill="#64748b" stroke="#334155" stroke-width="1"/>
+<circle cx="378" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="378" y1="222" x2="378" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="418" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="418" y="70" width="16" height="22" fill="#64748b" stroke="#334155" stroke-width="1"/>
+<circle cx="426" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="426" y1="222" x2="426" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="466" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="466" y="70" width="16" height="22" fill="#64748b" stroke="#334155" stroke-width="1"/>
+<circle cx="474" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="474" y1="222" x2="474" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="514" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="514" y="70" width="16" height="22" fill="#64748b" stroke="#334155" stroke-width="1"/>
+<circle cx="522" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="522" y1="222" x2="522" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<rect x="562" y="70" width="16" height="150" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<rect x="562" y="70" width="16" height="22" fill="#64748b" stroke="#334155" stroke-width="1"/>
+<circle cx="570" cy="226" r="7" fill="#e9d5ff" stroke="#6d28d9" stroke-width="1.2"/>
+<line x1="570" y1="222" x2="570" y2="198" stroke="#6d28d9" stroke-width="2"/>
+<text x="165" y="64" font-size="8.5" fill="#1e293b" text-anchor="middle">Cold, sweet, touch</text>
+<text x="475" y="64" font-size="8.5" fill="#1e293b" text-anchor="middle">Oxalate, fluoride, varnish or resin</text>
+<text x="165" y="252" font-size="8.5" fill="#1e293b" text-anchor="middle">Pulp with nerve endings</text>
+<text x="475" y="252" font-size="8.5" fill="#1e293b" text-anchor="middle">Pulp with nerve endings</text>
+<text x="165" y="280" font-size="9" fill="#1e293b" text-anchor="middle">Arrows: dentinal fluid is displaced and</text>
+<text x="165" y="292" font-size="9" fill="#1e293b" text-anchor="middle">stimulates the nerve endings</text>
+<text x="475" y="280" font-size="9" fill="#1e293b" text-anchor="middle">Gray plugs: crystals or coating reduce</text>
+<text x="475" y="292" font-size="9" fill="#1e293b" text-anchor="middle">the tubule opening and the fluid movement</text>
+<text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Direction of the arrows is schematic. Purple: odontoblast and its process</text>
+</svg>""",
+    "surg_ch60_surgical_instruments": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingivectomy Knives and Surgical Blades (after CCP p938)</text>
+<path d="M60,120 Q64,84 104,82 Q146,84 146,118 Q140,130 122,120 Q104,110 88,122 Q68,136 60,120 Z" fill="#e2e8f0" stroke="#b91c1c" stroke-width="2.2"/>
+<line x1="104" y1="116" x2="150" y2="190" stroke="#475569" stroke-width="5"/>
+<text x="104" y="214" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Kirkland knife</text>
+<text x="104" y="227" font-size="8.5" fill="#1e293b" text-anchor="middle">Kidney shaped; whole edge cuts</text>
+<text x="104" y="239" font-size="8.5" fill="#1e293b" text-anchor="middle">Gingivectomy</text>
+<path d="M262,66 L284,118 L262,140 L240,118 Z" fill="#e2e8f0" stroke="#b91c1c" stroke-width="2.2"/>
+<line x1="262" y1="140" x2="262" y2="194" stroke="#475569" stroke-width="5"/>
+<text x="262" y="214" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Orban knife</text>
+<text x="262" y="227" font-size="8.5" fill="#1e293b" text-anchor="middle">Spear shaped; both sides cut</text>
+<text x="262" y="239" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental tissue</text>
+<path d="M360,170 L360,104 Q360,74 392,74 Q376,88 378,108 L378,170 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+<path d="M360,120 L360,104 Q360,74 392,74 Q376,88 378,108 L378,120" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<text x="370" y="214" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">#12D</text>
+<text x="370" y="227" font-size="8.5" fill="#1e293b" text-anchor="middle">Beak shaped,</text>
+<text x="370" y="239" font-size="8.5" fill="#1e293b" text-anchor="middle">both sides cut</text>
+<path d="M452,170 L452,86 Q456,74 466,82 Q480,100 476,122 L472,170 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+<path d="M456,77 Q462,74 466,82 Q480,100 476,122" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<text x="464" y="214" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">#15</text>
+<text x="464" y="227" font-size="8.5" fill="#1e293b" text-anchor="middle">Thinning flaps,</text>
+<text x="464" y="239" font-size="8.5" fill="#1e293b" text-anchor="middle">general use</text>
+<path d="M552,170 L552,82 Q555,74 561,80 Q569,96 567,116 L565,170 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+<path d="M554,77 Q558,74 561,80 Q569,96 567,116" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<text x="560" y="214" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">#15C</text>
+<text x="560" y="227" font-size="8.5" fill="#1e293b" text-anchor="middle">Narrower: scalloped</text>
+<text x="560" y="239" font-size="8.5" fill="#1e293b" text-anchor="middle">initial incision</text>
+<text x="320" y="272" font-size="9.5" fill="#0f766e" text-anchor="middle" font-weight="bold">Back-action chisel: pull.  Straight chisel (Ochsenbein, Wiedelstadt): push</text>
+<text x="320" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Blades are discarded after one use</text>
+<text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">Red: cutting edges. Shapes are schematic</text>
 </svg>"""
 }
 
@@ -10357,6 +10533,238 @@ FLASHCARDS = {
         {
             "q": "First choice for anterior teeth?",
             "a": "Scaling and root planing [CCP p926]."
+        }
+    ],
+    "surg_ch60_general_principles": [
+        {
+            "q": "Give three benefits of Phase I therapy before surgery.",
+            "a": "It eliminates some lesions, firms the tissues and reduces the patient's fear [CCP p927; ECP p377]."
+        },
+        {
+            "q": "Are antibiotics routine for healthy surgical patients?",
+            "a": "Their value has not been clearly demonstrated [CCP p927-p928; ECP p377]."
+        },
+        {
+            "q": "Presurgical chlorhexidine?",
+            "a": "One rinse with 0.12% chlorhexidine gluconate [CCP p928]."
+        },
+        {
+            "q": "How long should smoking stop?",
+            "a": "A minimum of 3 to 4 weeks after the procedure [CCP p928]."
+        },
+        {
+            "q": "Most common emergency in periodontal surgery?",
+            "a": "Syncope [CCP p928]."
+        },
+        {
+            "q": "Position for syncope?",
+            "a": "Supine with the legs elevated [CCP p928; ECP p386]."
+        },
+        {
+            "q": "Which sedation can be titrated?",
+            "a": "Intravenous benzodiazepine; nitrous oxide is also adjustable [CCP p928-p929]."
+        },
+        {
+            "q": "Adult oral dose of diazepam?",
+            "a": "2 to 10 mg [CCP p929]."
+        },
+        {
+            "q": "Three rules of tissue management?",
+            "a": "Operate gently, observe the patient and use sharp instruments [CCP p929; ECP p378]."
+        },
+        {
+            "q": "When does surgical bleeding usually fall?",
+            "a": "After flap reflection and removal of granulation tissue [CCP p929; ECP p386]."
+        },
+        {
+            "q": "Which arteries are at risk?",
+            "a": "Lingual, inferior alveolar and greater palatine arteries [CCP p929]."
+        },
+        {
+            "q": "What is Gelfoam made from?",
+            "a": "Pork skin gelatin; it is absorbed in 4 to 6 weeks [CCP p930]."
+        },
+        {
+            "q": "Why should thrombin never be injected?",
+            "a": "It can cause serious, even fatal, intravascular coagulation [CCP p930]."
+        },
+        {
+            "q": "Which agent is bactericidal?",
+            "a": "Oxidized regenerated cellulose [CCP p930]."
+        }
+    ],
+    "surg_ch60_periodontal_dressings": [
+        {
+            "q": "Do periodontal packs heal the wound?",
+            "a": "No, they have no curative properties; they protect the tissue [CCP p931; ECP p386]."
+        },
+        {
+            "q": "Three functions of a pack?",
+            "a": "Less infection and hemorrhage, less surface trauma and less pain [CCP p931; ECP p379]."
+        },
+        {
+            "q": "Who developed Wondr-Pak and when?",
+            "a": "Ward, in 1923 [CCP p931]."
+        },
+        {
+            "q": "Basis of Coe-Pak?",
+            "a": "Reaction between a metallic oxide and fatty acids [CCP p931; ECP p379]."
+        },
+        {
+            "q": "Fungicide in Coe-Pak?",
+            "a": "Lorothidol [CCP p931; ECP p379]."
+        },
+        {
+            "q": "Bacteriostatic agent in Coe-Pak?",
+            "a": "Chlorothymol [CCP p931; ECP p379]."
+        },
+        {
+            "q": "Why were asbestos and tannic acid removed?",
+            "a": "They can cause lung disease and liver damage [ECP p379]."
+        },
+        {
+            "q": "Name a photocuring dressing.",
+            "a": "Barricaid [ECP p379]."
+        },
+        {
+            "q": "Why place Coe-Pak in water?",
+            "a": "It loses tackiness in 2 to 3 minutes and can then be handled [CCP p931; ECP p380]."
+        },
+        {
+            "q": "Working time of Coe-Pak?",
+            "a": "15 to 20 minutes [CCP p931]."
+        },
+        {
+            "q": "How is the pack retained?",
+            "a": "By interlocking in the interdental spaces and joining facial and lingual parts [CCP p931; ECP p379]."
+        },
+        {
+            "q": "How long is a pack worn?",
+            "a": "Usually 1 week [CCP p933; ECP p383]."
+        },
+        {
+            "q": "Instrument for removing the pack?",
+            "a": "A surgical hoe along the margin with gentle lateral pressure [CCP p934]."
+        },
+        {
+            "q": "What do red beadlike protuberances mean?",
+            "a": "Calculus was left behind [CCP p934; ECP p383]."
+        }
+    ],
+    "surg_ch60_complications_hypersensitivity": [
+        {
+            "q": "Four complications in the first postoperative week?",
+            "a": "Persistent bleeding, sensitivity to percussion, swelling and weakness [CCP p934]."
+        },
+        {
+            "q": "How is persistent bleeding managed?",
+            "a": "Remove the pack, find the bleeding points, stop them by pressure, sutures or electrocautery, then repack [CCP p934; ECP p386]."
+        },
+        {
+            "q": "Two causes of sensitivity to percussion?",
+            "a": "Inflammation of the periodontal ligament and excess pack on the occlusion [CCP p934; ECP p386]."
+        },
+        {
+            "q": "When does normal swelling subside?",
+            "a": "By the fourth postoperative day [CCP p934]."
+        },
+        {
+            "q": "Antibiotic for persistent swelling?",
+            "a": "Amoxicillin 500 mg every 8 hours for 1 week [CCP p934; ECP p386]."
+        },
+        {
+            "q": "Cause of the washed-out feeling?",
+            "a": "A systemic reaction to transient bacteremia [CCP p934; ECP p386]."
+        },
+        {
+            "q": "How is that weakness prevented?",
+            "a": "Amoxicillin 500 mg every 8 hours from 24 hours before until 5 days after the next procedure [CCP p934]."
+        },
+        {
+            "q": "What percentage of patients had severe pain?",
+            "a": "4.6% of 304 procedures [CCP p935]."
+        },
+        {
+            "q": "Which procedure is the most uncomfortable?",
+            "a": "Mucogingival, six times more than plastic gingival surgery [CCP p935]."
+        },
+        {
+            "q": "Common local cause of postoperative pain?",
+            "a": "Overextension of the pack beyond the mucogingival junction [CCP p935; ECP p386]."
+        },
+        {
+            "q": "Preoperative ibuprofen dose for pain control?",
+            "a": "600 to 800 mg [CCP p935]."
+        },
+        {
+            "q": "In whom is ibuprofen used with caution?",
+            "a": "Patients on medication for hypertension [CCP p935]."
+        },
+        {
+            "q": "Which stimulus most often triggers root sensitivity?",
+            "a": "Cold [CCP p935]."
+        },
+        {
+            "q": "State the hydrodynamic mechanism.",
+            "a": "Displacement of dentinal fluid stimulates pulpal nerve endings [CCP p935; ECP p387]."
+        }
+    ],
+    "surg_ch60_surgical_instruments": [
+        {
+            "q": "Which knife is used for gingivectomy?",
+            "a": "The Kirkland knife [CCP p938]."
+        },
+        {
+            "q": "Shape and cutting edge of the Kirkland knife?",
+            "a": "Kidney shaped, with the entire periphery cutting [CCP p938]."
+        },
+        {
+            "q": "Name two interdental knives.",
+            "a": "Orban #1-2 and Merrifield #1 to 4 [CCP p938]."
+        },
+        {
+            "q": "Use of the #12D blade?",
+            "a": "Narrow, restricted areas, with push and pull cuts [CCP p938]."
+        },
+        {
+            "q": "Which blade suits the initial scalloping incision?",
+            "a": "#15C [CCP p938]."
+        },
+        {
+            "q": "Frequency range of electrosurgery?",
+            "a": "1.5 to 7.5 million cycles per second [CCP p939]."
+        },
+        {
+            "q": "Basic rule of electrosurgery?",
+            "a": "Always keep the tip moving [CCP p939]."
+        },
+        {
+            "q": "Cooling interval in electrosurgery?",
+            "a": "5 to 10 seconds [CCP p939]."
+        },
+        {
+            "q": "Contraindication to electrosurgery?",
+            "a": "Noncompatible or poorly shielded cardiac pacemakers [CCP p939]."
+        },
+        {
+            "q": "Can electrocoagulation stop blood that is flowing?",
+            "a": "No, direct pressure must stop it first [CCP p939]."
+        },
+        {
+            "q": "Name two periosteal elevators.",
+            "a": "Woodson and Prichard [CCP p939]."
+        },
+        {
+            "q": "How is a back-action chisel used?",
+            "a": "With a pull motion [CCP p939]."
+        },
+        {
+            "q": "Feature of the Ochsenbein chisel?",
+            "a": "A semicircular indentation on both sides of the shank [CCP p939]."
+        },
+        {
+            "q": "Which needleholder suits delicate work?",
+            "a": "Castroviejo [CCP p940]."
         }
     ]
 }

@@ -2127,6 +2127,170 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Scaling, gingivectomy, undisplaced or apically displaced flap (CCP p925)."
             }
         ]
+    },
+    "surg_ch60_general_principles": {
+        "title": "Sedation and Hemostatic Agents",
+        "types": [
+            {
+                "name": "Nitrous oxide and oxygen",
+                "badge": "Mild anxiety",
+                "hemodynamics": "Inhalation",
+                "summary": "Quick onset, adjustable, rapid recovery; needs cooperation (CCP p928)."
+            },
+            {
+                "name": "Oral benzodiazepine",
+                "badge": "Mild to moderate",
+                "hemodynamics": "Oral",
+                "summary": "Diazepam 2-10 mg; level cannot be controlled (CCP p928-p929)."
+            },
+            {
+                "name": "Intravenous benzodiazepine",
+                "badge": "Moderate to severe",
+                "hemodynamics": "Titrated",
+                "summary": "Almost immediate onset; formal training needed (CCP p929)."
+            },
+            {
+                "name": "Gelatin sponge",
+                "badge": "4 to 6 weeks",
+                "hemodynamics": "Pork skin",
+                "summary": "Do not overpack (CCP p930)."
+            },
+            {
+                "name": "Oxidized regenerated cellulose",
+                "badge": "Bactericidal",
+                "hemodynamics": "Surface dressing allowed",
+                "summary": "Not in deep wounds (CCP p930)."
+            },
+            {
+                "name": "Thrombin",
+                "badge": "Topical only",
+                "hemodynamics": "Bovine derived",
+                "summary": "Never inject: fatal clotting (CCP p930)."
+            }
+        ]
+    },
+    "surg_ch60_periodontal_dressings": {
+        "title": "Types of Periodontal Pack",
+        "types": [
+            {
+                "name": "Wondr-Pak",
+                "badge": "Zinc oxide-eugenol",
+                "hemodynamics": "Ward, 1923",
+                "summary": "Powder and liquid; eugenol allergy possible (CCP p931; ECP p379)."
+            },
+            {
+                "name": "Coe-Pak",
+                "badge": "Noneugenol",
+                "hemodynamics": "Metallic oxide and fatty acids",
+                "summary": "Two tubes; most widely used in the United States (CCP p931)."
+            },
+            {
+                "name": "Other noneugenol packs",
+                "badge": "Zinc oxide based",
+                "hemodynamics": "ECP list",
+                "summary": "Periocare, Periopac, Perioputty, Vocopac (ECP p379)."
+            },
+            {
+                "name": "Barricaid",
+                "badge": "Photocuring",
+                "hemodynamics": "Others",
+                "summary": "Light-cured dressing (ECP p379)."
+            },
+            {
+                "name": "Cyanoacrylate",
+                "badge": "Others",
+                "hemodynamics": "Not in common use",
+                "summary": "Noneugenol dressing (CCP p931; ECP p379)."
+            },
+            {
+                "name": "Methacrylate gel",
+                "badge": "Tissue conditioner",
+                "hemodynamics": "Not in common use",
+                "summary": "Noneugenol dressing (CCP p931; ECP p379)."
+            }
+        ]
+    },
+    "surg_ch60_complications_hypersensitivity": {
+        "title": "Postoperative Problems and Their Control",
+        "types": [
+            {
+                "name": "Persistent bleeding",
+                "badge": "First week",
+                "hemodynamics": "Remove pack",
+                "summary": "Pressure, sutures or electrocautery, then repack (CCP p934; ECP p386)."
+            },
+            {
+                "name": "Percussion sensitivity",
+                "badge": "Ligament or pack",
+                "hemodynamics": "Relieve occlusion",
+                "summary": "Look for infection, missed calculus and excess pack (CCP p934)."
+            },
+            {
+                "name": "Swelling",
+                "badge": "First 2 days",
+                "hemodynamics": "Gone by day 4",
+                "summary": "If painful: amoxicillin 500 mg every 8 hours for 1 week (CCP p934)."
+            },
+            {
+                "name": "Weakness",
+                "badge": "24 hours",
+                "hemodynamics": "Transient bacteremia",
+                "summary": "Prevent with amoxicillin next time (CCP p934)."
+            },
+            {
+                "name": "Severe pain",
+                "badge": "4.6%",
+                "hemodynamics": "Emergency visit",
+                "summary": "Check for infection; antibiotics and analgesics (CCP p935)."
+            },
+            {
+                "name": "Root hypersensitivity",
+                "badge": "Hydrodynamic",
+                "hemodynamics": "Weeks",
+                "summary": "Plaque control and tubule-blocking agents (CCP p935-p936)."
+            }
+        ]
+    },
+    "surg_ch60_surgical_instruments": {
+        "title": "Surgical Instruments at a Glance",
+        "types": [
+            {
+                "name": "Kirkland knife",
+                "badge": "Kidney shaped",
+                "hemodynamics": "Gingivectomy",
+                "summary": "Whole periphery cuts (CCP p938)."
+            },
+            {
+                "name": "Orban knife",
+                "badge": "Spear shaped",
+                "hemodynamics": "Interdental",
+                "summary": "Cuts on both sides (CCP p938)."
+            },
+            {
+                "name": "Blades #12D, #15, #15C",
+                "badge": "Single use",
+                "hemodynamics": "Reach, thin, scallop",
+                "summary": "Three common blades (CCP p938)."
+            },
+            {
+                "name": "Electrosurgery",
+                "badge": "1.5-7.5 MHz",
+                "hemodynamics": "Keep moving",
+                "summary": "Avoid with poorly shielded pacemakers (CCP p939)."
+            },
+            {
+                "name": "Chisels",
+                "badge": "Pull or push",
+                "hemodynamics": "Bone",
+                "summary": "Back-action is pulled, Ochsenbein is pushed (CCP p939)."
+            },
+            {
+                "name": "Castroviejo needleholder",
+                "badge": "Delicate",
+                "hemodynamics": "Quick release",
+                "summary": "For precise suturing (CCP p940)."
+            }
+        ]
     }
 }
 
@@ -4756,6 +4920,213 @@ COMPARISON_PAIRS = [
                 "Common for craters"
             ]
         ]
+    },
+    {
+        "id": "comp_oxidized_cellulose_vs_oxidized_regenerated_cellulose",
+        "title": "Oxidized Cellulose vs Oxidized Regenerated Cellulose",
+        "table": [
+            [
+                "**Feature**",
+                "**Oxidized cellulose (Oxycel)**",
+                "**Oxidized regenerated cellulose (Surgicel)**"
+            ],
+            [
+                "**Form**",
+                "Modified surgical gauze, friable",
+                "Cloth or thin gauze, more uniform"
+            ],
+            [
+                "**Surface dressing**",
+                "No: inhibits epithelialization",
+                "Yes: does not impair epithelialization"
+            ],
+            [
+                "**Bone**",
+                "Do not place adjacent to bone",
+                "Not in deep wounds; may interfere with bone formation"
+            ],
+            [
+                "**Special property**",
+                "Forms an artificial clot",
+                "Bactericidal"
+            ]
+        ]
+    },
+    {
+        "id": "comp_office_vs_hospital_periodontal_surgery",
+        "title": "Office vs Hospital Periodontal Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Office**",
+                "**Hospital**"
+            ],
+            [
+                "**Extent**",
+                "Sextant or quadrant",
+                "Full mouth in one session"
+            ],
+            [
+                "**Anesthesia**",
+                "Local, with or without sedation",
+                "Local, or general plus local"
+            ],
+            [
+                "**Pack**",
+                "1 week per area, repeated",
+                "1 week in total"
+            ],
+            [
+                "**Indication**",
+                "Routine",
+                "Apprehension, convenience, protection"
+            ]
+        ]
+    },
+    {
+        "id": "comp_eugenol_vs_noneugenol_periodontal_packs",
+        "title": "Eugenol vs Noneugenol Periodontal Packs",
+        "table": [
+            [
+                "**Feature**",
+                "**Zinc oxide-eugenol**",
+                "**Noneugenol (Coe-Pak)**"
+            ],
+            [
+                "**Reaction**",
+                "Zinc oxide with eugenol",
+                "Metallic oxide with fatty acids"
+            ],
+            [
+                "**Supplied as**",
+                "Powder and liquid",
+                "Two tubes of paste"
+            ],
+            [
+                "**Allergy**",
+                "Eugenol: redness, burning",
+                "No eugenol or asbestos; rosin allergy reported"
+            ],
+            [
+                "**Fracture strength**",
+                "Lower",
+                "Better"
+            ],
+            [
+                "**Example**",
+                "Wondr-Pak",
+                "Coe-Pak, Periocare, Perioputty"
+            ]
+        ]
+    },
+    {
+        "id": "comp_postoperative_swelling_reaction_vs_needs_antibiotics",
+        "title": "Postoperative Swelling: Reaction vs Needs Antibiotics",
+        "table": [
+            [
+                "**Feature**",
+                "**Usual inflammatory reaction**",
+                "**Needs antibiotics**"
+            ],
+            [
+                "**Pain**",
+                "Soft and painless",
+                "Increased pain or worsening"
+            ],
+            [
+                "**Course**",
+                "First 2 days, gone by the fourth",
+                "Persists"
+            ],
+            [
+                "**Treatment**",
+                "None; keep the pack",
+                "Amoxicillin 500 mg every 8 hours for 1 week, moist heat"
+            ]
+        ]
+    },
+    {
+        "id": "comp_desensitizing_agents_home_vs_office",
+        "title": "Desensitizing Agents: Home vs Office",
+        "table": [
+            [
+                "**Feature**",
+                "**Used by the patient**",
+                "**Used in the office**"
+            ],
+            [
+                "**Agents**",
+                "Strontium chloride, potassium nitrate, sodium citrate",
+                "Oxalates, fluorides, varnishes, resins, bonding agents"
+            ],
+            [
+                "**Form**",
+                "Dentifrice",
+                "Solution, coating or restoration"
+            ],
+            [
+                "**Action**",
+                "Crystalline salts block tubules",
+                "Crystals or a coating block tubules"
+            ],
+            [
+                "**Limitation**",
+                "At least 2 weeks of continuous use",
+                "Often short lived; can be repeated"
+            ]
+        ]
+    },
+    {
+        "id": "comp_kirkland_vs_orban_knife",
+        "title": "Kirkland vs Orban Knife",
+        "table": [
+            [
+                "**Feature**",
+                "**Kirkland**",
+                "**Orban**"
+            ],
+            [
+                "**Shape**",
+                "Kidney",
+                "Spear"
+            ],
+            [
+                "**Cutting edge**",
+                "Entire periphery",
+                "Both sides of the blade"
+            ],
+            [
+                "**Use**",
+                "Gingivectomy",
+                "Interdental areas"
+            ]
+        ]
+    },
+    {
+        "id": "comp_electrosection_vs_electrocoagulation",
+        "title": "Electrosection vs Electrocoagulation",
+        "table": [
+            [
+                "**Feature**",
+                "**Electrosection**",
+                "**Electrocoagulation**"
+            ],
+            [
+                "**Use**",
+                "Incise, excise, plane",
+                "Control hemorrhage"
+            ],
+            [
+                "**Electrode**",
+                "Fine single wire or loop",
+                "Heavy and bulky"
+            ],
+            [
+                "**Limit**",
+                "Keep the tip moving",
+                "Needs pressure first; cannot stop flowing blood"
+            ]
+        ]
     }
 ]
 
@@ -5375,6 +5746,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "Three linked stages feeding each other.",
         "diagnosis": "Vicious cycle of the periodontal pocket.",
         "viva_pearl": "Broken by reducing depth so the patient can clean (CCP p922-p923)."
+    },
+    {
+        "id": "spot_coe_pak_tubes",
+        "title": "Two Tubes of Paste, Mixed and Dropped in Water",
+        "clue": "Equal lengths, one pink; rolled into two strips.",
+        "diagnosis": "Coe-Pak noneugenol periodontal dressing.",
+        "viva_pearl": "Loses tack in 2 to 3 minutes; worn for 1 week (CCP p931, p933)."
+    },
+    {
+        "id": "spot_red_beads_under_pack",
+        "title": "Red Beadlike Tissue at Pack Removal",
+        "clue": "Small red protuberances on a gingivectomy wound at 1 week.",
+        "diagnosis": "Granulation tissue over residual calculus.",
+        "viva_pearl": "Remove the calculus as well, or it recurs (CCP p934)."
+    },
+    {
+        "id": "spot_kirkland_knife",
+        "title": "Kidney-Shaped Double-Ended Knife",
+        "clue": "The whole periphery is sharp.",
+        "diagnosis": "Kirkland gingivectomy knife.",
+        "viva_pearl": "Interdental tissue is freed with the Orban knife (CCP p938)."
+    },
+    {
+        "id": "spot_ochsenbein_chisel",
+        "title": "Paired Chisels with a Notch on the Shank",
+        "clue": "Semicircular indentation, cutting edges in opposite directions.",
+        "diagnosis": "Ochsenbein chisels.",
+        "viva_pearl": "Used with a push motion around the tooth (CCP p939)."
     }
 ]
 
