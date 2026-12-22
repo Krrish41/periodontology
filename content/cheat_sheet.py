@@ -836,6 +836,26 @@ CHAPTERS = [
 | Timing | Inflammation controlled `[p893]` | Inflammation and pockets eliminated `[p504]` | Both kept |
 | Wear facets | May indicate parafunction `[p888]` | MCQ 5 key: not an indication of grinding `[p504]` | Key is a probable slip |
 | Night guard | Manages bruxism `[p891]` | Redistributes forces; "prevent bruxism" not the key `[p504]` | Both kept |"""
+            },
+            {
+                "title": "33. Nonsurgical Therapy, Ch 57 Orthodontic Adjunct: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Three-wall graft before movement | **3 to 6 months** | `[CCP p898]` |
+| Recall, leveling or furcations | **2 to 3 months** | `[CCP p899-p900]` |
+| Stabilization | At least **6 months** | `[CCP p898, p905, p908]` |
+| Hemisected root separation | **7 or 8 mm** | `[CCP p902]` |
+| Implant before use as anchor | **4 to 6 months** | `[CCP p902]` |
+| Root proximity | Separate **2 to 3 mm** | `[CCP p904]` |
+| Forced eruption | **4 mm** = 2.5 + 1.5 | `[CCP p905]` |
+| Papilla to contact | **1:1** | `[CCP p908]` |
+| Initial movement | **6-8 days** | `[ECP p508]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Osseous surgery | Craters and three-wall defects may be treated before `[p897-p898]` | Osseous reduction may be postponed to the end `[p507]` | Different emphasis |
+| Effects on roots, bands, bacteria | Not described | Root resorption, gingivitis, bacterial shift `[p507-p508]` | ECP only |
+| Bacterial counts near bands | Not described | Anaerobes listed as increased, then "facultative microorganisms/anaerobes" as decreased `[p508]` | Ambiguous as printed |"""
             }
         ],
         "comparisons": [],

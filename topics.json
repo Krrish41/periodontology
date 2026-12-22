@@ -2033,18 +2033,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 59,
-    "readingTime": "59 min read",
+    "id": "orthodontics-as-an-adjunct-to-periodontal-therapy-benefits-indications-timing-effects-on-the-periodontium",
+    "title": "Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 108,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/orthodontics-as-an-adjunct-to-periodontal-therapy-benefits-indications-timing-effects-on-the-periodontium",
+    "order": 108,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "orthodontics-as-an-adjunct-to-periodontal-therapy-benefits-indications-timing-effects-on-the-periodontium"
+    ]
+  },
+  {
+    "id": "orthodontic-management-of-osseous-defects-craters-three-wall-hemiseptal-defects-furcations-and-root-proximity",
+    "title": "Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 109,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/orthodontic-management-of-osseous-defects-craters-three-wall-hemiseptal-defects-furcations-and-root-proximity",
+    "order": 109,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "orthodontic-management-of-osseous-defects-craters-three-wall-hemiseptal-defects-furcations-and-root-proximity"
+    ]
+  },
+  {
+    "id": "forced-eruption-orthodontic-correction-of-gingival-discrepancies-uneven-margins-abrasion-and-open-embrasures",
+    "title": "Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 110,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/forced-eruption-orthodontic-correction-of-gingival-discrepancies-uneven-margins-abrasion-and-open-embrasures",
+    "order": 110,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "forced-eruption-orthodontic-correction-of-gingival-discrepancies-uneven-margins-abrasion-and-open-embrasures"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 61,
+    "readingTime": "61 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 111,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 108,
+    "order": 111,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

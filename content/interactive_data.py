@@ -1840,6 +1840,129 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Greater stabilizing effect (CCP p891)."
             }
         ]
+    },
+    "nonsurg_ch57_ortho_benefits_effects": {
+        "title": "Orthodontics and the Periodontium",
+        "types": [
+            {
+                "name": "Contraindication",
+                "badge": "Persistent disease",
+                "hemodynamics": "After phase I",
+                "summary": "The only contraindication (ECP p507)."
+            },
+            {
+                "name": "Strong force",
+                "badge": "Hyalinization",
+                "hemodynamics": "Movement delayed",
+                "summary": "Avascular, cell-free zone (ECP p508)."
+            },
+            {
+                "name": "Light force",
+                "badge": "Continuous movement",
+                "hemodynamics": "Preferred effect",
+                "summary": "Simultaneous resorption and formation (ECP p508)."
+            },
+            {
+                "name": "Bands, short term",
+                "badge": "Gingivitis",
+                "hemodynamics": "Hyperplasia",
+                "summary": "Mostly no attachment loss (ECP p507)."
+            },
+            {
+                "name": "Fiberotomy",
+                "badge": "Prevents relapse",
+                "hemodynamics": "Supracrestal",
+                "summary": "Circumferential supracrestal fibers (ECP p508)."
+            },
+            {
+                "name": "PAOO",
+                "badge": "Corticotomy and graft",
+                "hemodynamics": "Regional acceleration",
+                "summary": "Combined with orthodontic force (ECP p508)."
+            }
+        ]
+    },
+    "nonsurg_ch57_ortho_osseous_defects": {
+        "title": "Defect and What to Do",
+        "types": [
+            {
+                "name": "Osseous crater",
+                "badge": "Surgery",
+                "hemodynamics": "Before movement",
+                "summary": "Does not improve with orthodontics (CCP p897)."
+            },
+            {
+                "name": "Three-wall defect",
+                "badge": "Regenerate",
+                "hemodynamics": "Wait 3 to 6 months",
+                "summary": "Move only when stable (CCP p898)."
+            },
+            {
+                "name": "Hemiseptal defect",
+                "badge": "Orthodontics",
+                "hemodynamics": "Upright, erupt, intrude",
+                "summary": "No prior osseous surgery (CCP p898)."
+            },
+            {
+                "name": "Horizontal bone loss",
+                "badge": "Brackets by bone level",
+                "hemodynamics": "Reduce the crown",
+                "summary": "Improves crown-to-root ratio (CCP p900)."
+            },
+            {
+                "name": "Class III furcation",
+                "badge": "Hemisection or implant",
+                "hemodynamics": "Recall 2 to 3 months",
+                "summary": "Roots may be moved 7 or 8 mm apart (CCP p902)."
+            },
+            {
+                "name": "Root proximity",
+                "badge": "Separate 2 to 3 mm",
+                "hemodynamics": "Oblique brackets",
+                "summary": "Bone forms between the roots (CCP p904)."
+            }
+        ]
+    },
+    "nonsurg_ch57_forced_eruption_gingival": {
+        "title": "Eruption, Intrusion and Embrasures",
+        "types": [
+            {
+                "name": "Fracture at bone crest",
+                "badge": "Erupt 4 mm",
+                "hemodynamics": "2.5 + 1.5 mm",
+                "summary": "Biologic width and ferrule (CCP p905)."
+            },
+            {
+                "name": "Short tooth, deep sulcus",
+                "badge": "Gingivectomy",
+                "hemodynamics": "Step 2",
+                "summary": "Moves the margin apically (CCP p907)."
+            },
+            {
+                "name": "Thick, abraded edge",
+                "badge": "Intrude",
+                "hemodynamics": "Step 4",
+                "summary": "Then restore the edge (CCP p907)."
+            },
+            {
+                "name": "Divergent roots",
+                "badge": "Parallel the roots",
+                "hemodynamics": "Open embrasure",
+                "summary": "Reposition the brackets (CCP p910)."
+            },
+            {
+                "name": "Triangular crowns",
+                "badge": "Reshape contact",
+                "hemodynamics": "Open embrasure",
+                "summary": "Lengthened contact meets the papilla (CCP p910)."
+            },
+            {
+                "name": "After movement",
+                "badge": "Hold 6 months",
+                "hemodynamics": "Fiber reorientation",
+                "summary": "Prevents reintrusion or re-extrusion (CCP p905, p907)."
+            }
+        ]
     }
 }
 
@@ -4064,6 +4187,162 @@ COMPARISON_PAIRS = [
                 "Advanced therapy, grinding and splinting"
             ]
         ]
+    },
+    {
+        "id": "comp_pressure_side_vs_tension_side",
+        "title": "Pressure Side vs Tension Side",
+        "table": [
+            [
+                "**Feature**",
+                "**Pressure side**",
+                "**Tension side**"
+            ],
+            [
+                "**Ligament**",
+                "Compressed",
+                "Stretched"
+            ],
+            [
+                "**Bone**",
+                "Resorption",
+                "Formation"
+            ],
+            [
+                "**With heavy force**",
+                "Ischemia and hyalinization",
+                "Not described"
+            ]
+        ]
+    },
+    {
+        "id": "comp_short_term_vs_long_term_effects_of_orthodontic_ban",
+        "title": "Short-Term vs Long-Term Effects of Orthodontic Bands",
+        "table": [
+            [
+                "**Feature**",
+                "**Short term**",
+                "**Long term**"
+            ],
+            [
+                "**Gingiva**",
+                "Gingivitis and hyperplasia",
+                "Not described"
+            ],
+            [
+                "**Attachment**",
+                "Mostly no loss",
+                "Loss, or no effect"
+            ],
+            [
+                "**Root**",
+                "Not described",
+                "Resorption possible"
+            ]
+        ]
+    },
+    {
+        "id": "comp_osseous_crater_vs_hemiseptal_defect",
+        "title": "Osseous Crater vs Hemiseptal Defect",
+        "table": [
+            [
+                "**Feature**",
+                "**Osseous crater**",
+                "**Hemiseptal defect**"
+            ],
+            [
+                "**Walls**",
+                "Two",
+                "One or two"
+            ],
+            [
+                "**Typical site**",
+                "Interproximal",
+                "Tipped or supererupted tooth"
+            ],
+            [
+                "**Orthodontics**",
+                "Does not help",
+                "Usually eliminates it"
+            ],
+            [
+                "**Surgery**",
+                "Before orthodontics, if needed",
+                "Rarely needed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bracket_placement_healthy_vs_reduced_bone",
+        "title": "Bracket Placement: Healthy vs Reduced Bone",
+        "table": [
+            [
+                "**Feature**",
+                "**Healthy periodontium**",
+                "**Advanced horizontal bone loss**"
+            ],
+            [
+                "**Guide**",
+                "Incisal edges and marginal ridges",
+                "Bone level"
+            ],
+            [
+                "**Crown reduction**",
+                "Not described",
+                "Often considerable"
+            ],
+            [
+                "**Aim**",
+                "Level crowns and junctions",
+                "Better bone form and crown-to-root ratio"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rapid_vs_slow_eruption",
+        "title": "Rapid vs Slow Eruption",
+        "table": [
+            [
+                "**Feature**",
+                "**Rapid**",
+                "**Slow**"
+            ],
+            [
+                "**Bone**",
+                "Left behind temporarily",
+                "Follows the root"
+            ],
+            [
+                "**Procedure**",
+                "Circumferential fiberotomy",
+                "Crown lengthening"
+            ]
+        ]
+    },
+    {
+        "id": "comp_extrusion_vs_intrusion_of_an_incisor",
+        "title": "Extrusion vs Intrusion of an Incisor",
+        "table": [
+            [
+                "**Feature**",
+                "**Extrusion**",
+                "**Intrusion**"
+            ],
+            [
+                "**Gingival margin moves**",
+                "Coronally",
+                "Apically"
+            ],
+            [
+                "**Incisal edge**",
+                "Equilibrated",
+                "Restored"
+            ],
+            [
+                "**Used for**",
+                "Fractured root; longer central incisor",
+                "Abraded, overerupted incisor"
+            ]
+        ]
     }
 ]
 
@@ -4627,6 +4906,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Accelerated wear with muscle tenderness.",
         "diagnosis": "Attrition from bruxism.",
         "viva_pearl": "Managed with a stabilization appliance, not by grinding (CCP p887-p888, p893)."
+    },
+    {
+        "id": "spot_tipped_molar_hemiseptal",
+        "title": "Molar Tipped Mesially Into an Edentulous Space",
+        "clue": "Angular bone loss on the mesial side of the molar.",
+        "diagnosis": "Hemiseptal osseous defect.",
+        "viva_pearl": "Upright and erupt the tooth; avoid prior bone surgery (CCP p898-p899)."
+    },
+    {
+        "id": "spot_open_gingival_embrasure",
+        "title": "Dark Triangle Between the Central Incisors",
+        "clue": "Papilla does not fill the space after alignment.",
+        "diagnosis": "Open gingival embrasure.",
+        "viva_pearl": "Radiograph first: divergent roots or triangular crowns (CCP p908-p910; ECP p506)."
+    },
+    {
+        "id": "spot_hemisected_molar_coil_spring",
+        "title": "Two Separated Root Fragments With a Coil Spring",
+        "clue": "Mandibular molar with a former class III furcation.",
+        "diagnosis": "Orthodontic separation of hemisected roots.",
+        "viva_pearl": "About 7 or 8 mm can be opened (CCP p902)."
     }
 ]
 

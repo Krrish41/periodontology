@@ -65,12 +65,13 @@ from content.nonsurg_host_modulation import CHAPTERS as c_nonsurg53
 from content.nonsurg_sonic_ultrasonic import CHAPTERS as c_nonsurg54
 from content.nonsurg_irrigation import CHAPTERS as c_nonsurg55
 from content.nonsurg_occlusal_therapy import CHAPTERS as c_nonsurg56
+from content.nonsurg_orthodontic_adjunct import CHAPTERS as c_nonsurg57
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_norm06 + c_class01 + c_class02 + c_class03 + c_class07 + c_class08 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_perio31 + c_perio32 + c_perio33 + c_perio34 + c_nonsurg49 + c_nonsurg50 + c_nonsurg51 + c_nonsurg52 + c_nonsurg53 + c_nonsurg54 + c_nonsurg55 + c_nonsurg56 + c_cheat
+ALL_CHAPTERS = c1 + c_norm06 + c_class01 + c_class02 + c_class03 + c_class07 + c_class08 + c_ging20 + c_ging21 + c_ging22 + c_ging23 + c_ging24 + c_ging25 + c_ging26 + c_perio27 + c_perio28 + c_perio29 + c_perio30 + c_perio31 + c_perio32 + c_perio33 + c_perio34 + c_nonsurg49 + c_nonsurg50 + c_nonsurg51 + c_nonsurg52 + c_nonsurg53 + c_nonsurg54 + c_nonsurg55 + c_nonsurg56 + c_nonsurg57 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

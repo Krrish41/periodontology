@@ -4585,6 +4585,93 @@ _SCHEMATICS = {
 <text x="110.0" y="215.0" font-size="8.5" fill="#1e293b" text-anchor="middle">pain is clearly from</text>
 <text x="110.0" y="226.5" font-size="8.5" fill="#1e293b" text-anchor="middle">occlusal trauma</text>
 <text x="320" y="340" font-size="9" fill="#64748b" text-anchor="middle">Occlusal therapy is an adjunct; it does not treat the periodontal disease itself</text>
+</svg>""",
+    "nonsurg_ch57_ortho_benefits_effects": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pressure and Tension Sides in Tooth Movement (CCP p910; ECP p508)</text>
+<rect x="40" y="130" width="260" height="160" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M116,130 L224,130 L206,262 Q170,284 134,262 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M136,128 L214,128 L197,252 Q176,268 152,252 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M130,128 Q120,88 138,58 Q175,42 212,58 Q230,88 220,128 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<line x1="60" y1="84" x2="122" y2="84" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="122.0,84.0 115.6,81.1 115.6,86.9" fill="#b91c1c"/>
+<text x="88" y="74" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Force</text>
+<text x="258" y="170" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pressure side</text>
+<text x="258" y="184" font-size="9" fill="#1e293b" text-anchor="middle">Bone resorbs</text>
+<text x="80" y="170" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Tension side</text>
+<text x="80" y="184" font-size="9" fill="#1e293b" text-anchor="middle">Bone forms</text>
+<text x="170" y="304" font-size="9" fill="#1e293b" text-anchor="middle">Ligament narrowed on the pressure side, stretched on the other</text>
+<rect x="350" y="46" width="270" height="70" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="61" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Strong force</text>
+<text x="485.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Ligament crushed, ischemia, degeneration,</text>
+<text x="485.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">hyalinization</text>
+<text x="485.0" y="96.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Movement delayed</text>
+<rect x="350" y="128" width="270" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="143" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Moderate force</text>
+<text x="485.0" y="155" font-size="8.5" fill="#1e293b" text-anchor="middle">Ligament strangulated</text>
+<text x="485.0" y="166.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone resorption delayed</text>
+<rect x="350" y="198" width="270" height="58" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="213" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Light force</text>
+<text x="485.0" y="225" font-size="8.5" fill="#1e293b" text-anchor="middle">Ischemia; resorption and formation together</text>
+<text x="485.0" y="236.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Movement continuous</text>
+<text x="485" y="280" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Plaque with movement: angular bone defects</text>
+<text x="320" y="320" font-size="9" fill="#64748b" text-anchor="middle">Sustained tension forms bone; lack of tension resorbs it</text>
+</svg>""",
+    "nonsurg_ch57_ortho_osseous_defects": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Uprighting a Tipped Molar Levels a Hemiseptal Defect (CCP p898-p899)</text>
+<path d="M30,140 L118,140 L168,206 L190,150 L300,150 L300,270 L30,270 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<g transform="translate(74,122) rotate(0)"><path d="M-30,0 L30,0 L24,92 L10,92 L4,34 L-4,34 L-10,92 L-24,92 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><path d="M-34,0 Q-40,-34 -26,-44 Q-10,-36 0,-44 Q10,-36 26,-44 Q40,-34 34,0 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/></g>
+<g transform="translate(196,132) rotate(-24)"><path d="M-30,0 L30,0 L24,92 L10,92 L4,34 L-4,34 L-10,92 L-24,92 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><path d="M-34,0 Q-40,-34 -26,-44 Q-10,-36 0,-44 Q10,-36 26,-44 Q40,-34 34,0 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/></g>
+
+<text x="165" y="292" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Before: molar tipped mesially</text>
+<text x="165" y="305" font-size="9" fill="#1e293b" text-anchor="middle">Hemiseptal defect on its mesial side</text>
+<line x1="172" y1="56" x2="160" y2="176" stroke="#b91c1c" stroke-width="1.4"/>
+<polygon points="160.0,176.0 163.5,169.9 157.8,169.4" fill="#b91c1c"/>
+<text x="178" y="50" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Defect</text>
+<line x1="308" y1="170" x2="344" y2="170" stroke="#475569" stroke-width="1.6"/>
+<polygon points="344.0,170.0 337.6,167.1 337.6,172.9" fill="#475569"/>
+<path d="M350,140 L620,140 L620,270 L350,270 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
+<g transform="translate(394,122) rotate(0)"><path d="M-30,0 L30,0 L24,92 L10,92 L4,34 L-4,34 L-10,92 L-24,92 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><path d="M-34,0 Q-40,-34 -26,-44 Q-10,-36 0,-44 Q10,-36 26,-44 Q40,-34 34,0 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/></g>
+<g transform="translate(530,116) rotate(0)"><path d="M-30,0 L30,0 L24,92 L10,92 L4,34 L-4,34 L-10,92 L-24,92 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><path d="M-34,0 Q-40,-34 -26,-44 Q-10,-36 0,-44 Q10,-36 26,-44 Q40,-34 34,0 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/></g>
+<text x="485" y="292" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">After: upright, erupted and equilibrated</text>
+<text x="485" y="305" font-size="9" fill="#1e293b" text-anchor="middle">Bone level; stabilize for 6 months</text>
+<text x="320" y="320" font-size="9" fill="#64748b" text-anchor="middle">Mesial is to the left. If bone is already flat, do not level the marginal ridges</text>
+</svg>""",
+    "nonsurg_ch57_forced_eruption_gingival": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Forced Eruption of a Fractured Root (CCP p904-p905)</text>
+<rect x="40" y="150" width="170" height="150" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M105,150 L145,150 L137,274 Q125,286 113,274 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M40,150 L40,126 Q70,108 98,122 L104,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M210,150 L210,126 Q180,108 152,122 L146,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<text x="125" y="316" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Before: fracture at the bone crest</text>
+<line x1="222" y1="190" x2="262" y2="190" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="262.0,190.0 255.6,187.1 255.6,192.9" fill="#b91c1c"/>
+<text x="242" y="180" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Erupt</text>
+<rect x="280" y="150" width="170" height="150" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
+<path d="M345,78 L385,78 L377,202 Q365,214 353,202 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M280,150 L280,126 Q310,108 336,122 L344,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M450,150 L450,126 Q420,108 394,122 L386,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
+<path d="M345,105 L385,105" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M345,150 L385,150" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<text x="365" y="95" font-size="9.5" fill="#1d4ed8" text-anchor="middle" font-weight="bold">1.5</text>
+<text x="365" y="132" font-size="9.5" fill="#1d4ed8" text-anchor="middle" font-weight="bold">2.5</text>
+<text x="365" y="316" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">After: erupted 4 mm</text>
+<rect x="470" y="52" width="156" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="548.0" y="67" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1.5 mm</text>
+<text x="548.0" y="79" font-size="8.5" fill="#1e293b" text-anchor="middle">Ferrule for the</text>
+<text x="548.0" y="90.5" font-size="8.5" fill="#1e293b" text-anchor="middle">crown preparation</text>
+<rect x="470" y="120" width="156" height="58" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="548.0" y="135" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">2.5 mm</text>
+<text x="548.0" y="147" font-size="8.5" fill="#1e293b" text-anchor="middle">Avoids a biologic</text>
+<text x="548.0" y="158.5" font-size="8.5" fill="#1e293b" text-anchor="middle">width problem</text>
+<rect x="470" y="188" width="156" height="74" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="548.0" y="203" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Then</text>
+<text x="548.0" y="215" font-size="8.5" fill="#1e293b" text-anchor="middle">Stabilize: fibers need</text>
+<text x="548.0" y="226.5" font-size="8.5" fill="#1e293b" text-anchor="middle">about 6 months</text>
+<text x="548.0" y="238.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Check 1:1 root to crown</text>
+<text x="320" y="330" font-size="9" fill="#64748b" text-anchor="middle">Slow eruption brings bone along; rapid eruption leaves it behind temporarily</text>
 </svg>"""
 }
 
@@ -9635,6 +9722,180 @@ FLASHCARDS = {
         {
             "q": "Why trial adjustment on casts?",
             "a": "To determine how much alteration is needed [CCP p893]."
+        }
+    ],
+    "nonsurg_ch57_ortho_benefits_effects": [
+        {
+            "q": "Give six benefits of orthodontics in a periodontal patient.",
+            "a": "Cleaning access, better osseous defects, level gingival margins, forced eruption, closed embrasures and implant space [CCP p896-p897]."
+        },
+        {
+            "q": "Only contraindication to adjunctive orthodontics?",
+            "a": "Active disease persisting after phase I therapy [ECP p507]."
+        },
+        {
+            "q": "Why must inflammation be controlled first?",
+            "a": "Moving teeth in inflamed tissue shifts plaque subgingivally and speeds attachment loss [ECP p507]."
+        },
+        {
+            "q": "What happens on the pressure side?",
+            "a": "Bone resorption [CCP p910; ECP p508]."
+        },
+        {
+            "q": "What happens on the tension side?",
+            "a": "Bone formation [CCP p910; ECP p508]."
+        },
+        {
+            "q": "What is hyalinization?",
+            "a": "An avascular, cell-free zone in the compressed ligament [ECP p508]."
+        },
+        {
+            "q": "How is the hyalinized zone removed?",
+            "a": "Undermining resorption from marrow spaces and adjacent ligament and bone [ECP p508]."
+        },
+        {
+            "q": "How long is the initial movement?",
+            "a": "6-8 days [ECP p508]."
+        },
+        {
+            "q": "Which force gives continuous movement?",
+            "a": "Light force [ECP p508]."
+        },
+        {
+            "q": "Short-term effect of orthodontic bands?",
+            "a": "Gingivitis and gingival hyperplasia [ECP p507]."
+        },
+        {
+            "q": "Which bacteria increase around bands?",
+            "a": "Lactobacillus, motile organisms and Prevotella intermedia [ECP p508]."
+        },
+        {
+            "q": "What does circumferential supracrestal fiberotomy prevent?",
+            "a": "Relapse [ECP p508]."
+        },
+        {
+            "q": "What is PAOO?",
+            "a": "Selective corticotomy and particulate bone grafting combined with orthodontic force [ECP p508]."
+        },
+        {
+            "q": "On what phenomenon is PAOO based?",
+            "a": "Regional acceleratory phenomenon [ECP p508]."
+        }
+    ],
+    "nonsurg_ch57_ortho_osseous_defects": [
+        {
+            "q": "What is an osseous crater?",
+            "a": "An interproximal, two-wall defect that does not improve with orthodontics [CCP p897]."
+        },
+        {
+            "q": "When may a crater be maintained without surgery?",
+            "a": "When it is shallow, with a 4- to 5-mm pocket [CCP p897]."
+        },
+        {
+            "q": "How long after grafting a three-wall defect may teeth be moved?",
+            "a": "3 to 6 months, if stable [CCP p898]."
+        },
+        {
+            "q": "What is a hemiseptal defect?",
+            "a": "A one- or two-wall defect often seen at tipped or supererupted teeth [CCP p898]."
+        },
+        {
+            "q": "How is a hemiseptal defect at a tipped molar corrected?",
+            "a": "By uprighting and erupting the tooth [CCP p898]."
+        },
+        {
+            "q": "Is bone surgery done first for a hemiseptal defect?",
+            "a": "No, it would be injudicious if orthodontics is planned [CCP p898]."
+        },
+        {
+            "q": "Bone is flat but marginal ridges are uneven: what do you do?",
+            "a": "Equilibrate the crown and do not level the ridges [CCP p899]."
+        },
+        {
+            "q": "What guides bracket position in advanced bone loss?",
+            "a": "The bone level [CCP p900]."
+        },
+        {
+            "q": "Why grind a vital tooth gradually?",
+            "a": "So the pulp can form secondary dentin [CCP p900]."
+        },
+        {
+            "q": "Recall interval with a furcation defect?",
+            "a": "Every 2 to 3 months [CCP p900]."
+        },
+        {
+            "q": "How far can hemisected roots be separated?",
+            "a": "About 7 or 8 mm [CCP p902]."
+        },
+        {
+            "q": "When is hemisection done before orthodontics?",
+            "a": "When the roots are to be moved apart [CCP p902]."
+        },
+        {
+            "q": "How long must an implant heal before use as an anchor?",
+            "a": "4 to 6 months [CCP p902]."
+        },
+        {
+            "q": "How much root separation is adequate?",
+            "a": "2 to 3 mm [CCP p904]."
+        }
+    ],
+    "nonsurg_ch57_forced_eruption_gingival": [
+        {
+            "q": "How much is a tooth fractured at bone level erupted?",
+            "a": "4 mm: 2.5 mm for biologic width and 1.5 mm for ferrule [CCP p905]."
+        },
+        {
+            "q": "What root-to-crown ratio is needed after eruption?",
+            "a": "About 1:1 [CCP p905]."
+        },
+        {
+            "q": "How wide may the root canal be?",
+            "a": "Not more than one third of the root width [CCP p905]."
+        },
+        {
+            "q": "When is forced eruption not possible?",
+            "a": "When the fracture is 2 to 3 mm apical to the alveolar bone [CCP p905]."
+        },
+        {
+            "q": "What happens to bone in slow eruption?",
+            "a": "It follows the tooth [CCP p905]."
+        },
+        {
+            "q": "Which procedure stops bone following in rapid eruption?",
+            "a": "Circumferential fiberotomy [CCP p905]."
+        },
+        {
+            "q": "Why stabilize after eruption?",
+            "a": "Stretched fibers take about 6 months to reorient, and the root may reintrude [CCP p905]."
+        },
+        {
+            "q": "Where is the central incisor margin relative to the lateral and canine?",
+            "a": "Apical to the lateral and level with the canine [CCP p906]."
+        },
+        {
+            "q": "First step in assessing uneven margins?",
+            "a": "See whether they show when the patient smiles [CCP p906]."
+        },
+        {
+            "q": "When does gingivectomy correct a short tooth?",
+            "a": "When its sulcus is deeper than its neighbor [CCP p907]."
+        },
+        {
+            "q": "What suggests that an incisor is abraded and overerupted?",
+            "a": "A labiolingually thicker incisal edge [CCP p907]."
+        },
+        {
+            "q": "How many maxillary incisors can be intruded together?",
+            "a": "Up to four [CCP p908]."
+        },
+        {
+            "q": "When is crown lengthening contraindicated?",
+            "a": "With short, tapered roots [CCP p908]."
+        },
+        {
+            "q": "Three causes of open gingival embrasures?",
+            "a": "Tooth shape, root angulation and periodontal bone loss [CCP p908]."
         }
     ]
 }
