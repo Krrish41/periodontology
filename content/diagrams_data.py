@@ -4495,6 +4495,96 @@ _SCHEMATICS = {
 <text x="510" y="240" font-size="9" fill="#1e293b" text-anchor="middle">Water and essential oil also have evidence</text>
 <text x="510" y="254" font-size="9" fill="#b91c1c" text-anchor="middle">Bleach may corrode the unit</text>
 <text x="320" y="290" font-size="9" fill="#64748b" text-anchor="middle">Flemmig et al.: irrigation with water was better than rinsing with chlorhexidine</text>
+</svg>""",
+    "nonsurg_ch56_occlusal_evaluation": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stable Contacts in Maximum Intercuspation (after CCP p889-p890)</text>
+<path d="M110,40 L250,40 L256,96 Q250,140 226,150 Q204,140 190,118 Q170,136 150,176 Q122,168 106,96 Z" fill="#fff7ed" stroke="#b45309" stroke-width="1.4"/>
+<path d="M150,290 L290,290 L298,226 Q292,176 262,152 Q240,152 226,152 Q206,172 192,196 Q176,196 152,178 Q136,190 144,232 Z" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+<circle cx="228" cy="151" r="5" fill="#b91c1c" stroke="#475569" stroke-width="1.2"/>
+<circle cx="152" cy="177" r="5" fill="#b91c1c" stroke="#475569" stroke-width="1.2"/>
+<line x1="180" y1="66" x2="180" y2="108" stroke="#0f766e" stroke-width="1.6"/>
+<polygon points="180.0,108.0 182.9,101.6 177.1,101.6" fill="#0f766e"/>
+<line x1="224" y1="276" x2="224" y2="216" stroke="#0f766e" stroke-width="1.6"/>
+<polygon points="224.0,216.0 221.1,222.4 226.9,222.4" fill="#0f766e"/>
+<text x="180" y="57" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Maxillary molar</text>
+<text x="222" y="306" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Mandibular molar</text>
+<text x="262" y="56" font-size="9" fill="#0f766e" text-anchor="start">Force along</text>
+<text x="262" y="68" font-size="9" fill="#0f766e" text-anchor="start">the long axis</text>
+<text x="306" y="120" font-size="9" fill="#b91c1c" text-anchor="start" font-weight="bold">Contacts (red)</text>
+<text x="306" y="132" font-size="9" fill="#1e293b" text-anchor="start">on both cusps give</text>
+<text x="306" y="144" font-size="9" fill="#1e293b" text-anchor="start">cross-tooth stability</text>
+<line x1="302" y1="126" x2="236" y2="148" stroke="#b91c1c" stroke-width="1.2"/>
+<polygon points="236.0,148.0 243.0,148.7 241.2,143.3" fill="#b91c1c"/>
+<rect x="420" y="46" width="206" height="84" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="523.0" y="61" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Maximum intercuspation</text>
+<text x="523.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Light or absent anterior contacts</text>
+<text x="523.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Well-distributed posterior contacts</text>
+<text x="523.0" y="96.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Cross-tooth stabilization</text>
+<text x="523.0" y="107.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Forces along the long axis</text>
+<rect x="420" y="142" width="206" height="44" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="523.0" y="157" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Excursions</text>
+<text x="523.0" y="169" font-size="8.5" fill="#1e293b" text-anchor="middle">Smooth, without interferences</text>
+<rect x="420" y="198" width="206" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="523.0" y="213" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontium</text>
+<text x="523.0" y="225" font-size="8.5" fill="#1e293b" text-anchor="middle">No trauma from occlusion</text>
+<rect x="420" y="254" width="206" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="523.0" y="269" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Patient</text>
+<text x="523.0" y="281" font-size="8.5" fill="#1e293b" text-anchor="middle">Favorable response to form, function</text>
+<text x="320" y="330" font-size="9" fill="#64748b" text-anchor="middle">Requirements for occlusal stability, Box 56-3. Proximal view, schematic</text>
+</svg>""",
+    "nonsurg_ch56_occlusal_therapy": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sequence of Occlusal Therapy (CCP p890, p893-p894; ECP p503-p504)</text>
+<rect x="30" y="46" width="180" height="58" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="120.0" y="61" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">1. Initial therapy</text>
+<text x="120.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Home care, scaling,</text>
+<text x="120.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">root planing</text>
+<line x1="210" y1="75" x2="236" y2="75" stroke="#475569" stroke-width="1.6"/>
+<polygon points="236.0,75.0 229.6,72.1 229.6,77.9" fill="#475569"/>
+<rect x="238" y="46" width="180" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="328.0" y="61" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Heal, then reevaluate</text>
+<text x="328.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Is there residual</text>
+<text x="328.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">mobility?</text>
+<line x1="418" y1="75" x2="444" y2="75" stroke="#475569" stroke-width="1.6"/>
+<polygon points="444.0,75.0 437.6,72.1 437.6,77.9" fill="#475569"/>
+<rect x="446" y="46" width="180" height="58" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="61" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. Find the cause</text>
+<text x="536.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Adverse loading or only</text>
+<text x="536.0" y="84.5" font-size="8.5" fill="#1e293b" text-anchor="middle">decreased support?</text>
+<line x1="500" y1="104" x2="400" y2="140" stroke="#475569" stroke-width="1.6"/>
+<polygon points="400.0,140.0 407.0,140.5 405.0,135.1" fill="#475569"/>
+<line x1="570" y1="104" x2="570" y2="140" stroke="#475569" stroke-width="1.6"/>
+<polygon points="570.0,140.0 572.9,133.6 567.1,133.6" fill="#475569"/>
+<rect x="446" y="142" width="180" height="58" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="157" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Decreased support only</text>
+<text x="536.0" y="169" font-size="8.5" fill="#1e293b" text-anchor="middle">No occlusal adjustment</text>
+<text x="536.0" y="180.5" font-size="8.5" fill="#1e293b" text-anchor="middle">on this ground alone</text>
+<rect x="214" y="142" width="204" height="58" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="316.0" y="157" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">4. Interocclusal appliance</text>
+<text x="316.0" y="169" font-size="8.5" fill="#1e293b" text-anchor="middle">Reversible: teeth tighten,</text>
+<text x="316.0" y="180.5" font-size="8.5" fill="#1e293b" text-anchor="middle">muscles relax</text>
+<line x1="316" y1="200" x2="316" y2="226" stroke="#475569" stroke-width="1.6"/>
+<polygon points="316.0,226.0 318.9,219.6 313.1,219.6" fill="#475569"/>
+<rect x="214" y="228" width="204" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="316.0" y="243" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">5. Trial on mounted casts</text>
+<text x="316.0" y="255" font-size="8.5" fill="#1e293b" text-anchor="middle">Informed consent and</text>
+<text x="316.0" y="266.5" font-size="8.5" fill="#1e293b" text-anchor="middle">restorative plan</text>
+<line x1="418" y1="257" x2="444" y2="257" stroke="#475569" stroke-width="1.6"/>
+<polygon points="444.0,257.0 437.6,254.1 437.6,259.9" fill="#475569"/>
+<rect x="446" y="228" width="180" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="243" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">6. Coronoplasty</text>
+<text x="536.0" y="255" font-size="8.5" fill="#1e293b" text-anchor="middle">Irreversible; several</text>
+<text x="536.0" y="266.5" font-size="8.5" fill="#1e293b" text-anchor="middle">visits if teeth are mobile</text>
+<rect x="30" y="142" width="160" height="144" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="110.0" y="157" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Do not use grinding</text>
+<text x="110.0" y="169" font-size="8.5" fill="#1e293b" text-anchor="middle">To prevent TMD</text>
+<text x="110.0" y="180.5" font-size="8.5" fill="#1e293b" text-anchor="middle">To treat bruxism</text>
+<text x="110.0" y="192.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Before inflammation</text>
+<text x="110.0" y="203.5" font-size="8.5" fill="#1e293b" text-anchor="middle">is controlled, unless</text>
+<text x="110.0" y="215.0" font-size="8.5" fill="#1e293b" text-anchor="middle">pain is clearly from</text>
+<text x="110.0" y="226.5" font-size="8.5" fill="#1e293b" text-anchor="middle">occlusal trauma</text>
+<text x="320" y="340" font-size="9" fill="#64748b" text-anchor="middle">Occlusal therapy is an adjunct; it does not treat the periodontal disease itself</text>
 </svg>"""
 }
 
@@ -9429,6 +9519,122 @@ FLASHCARDS = {
         {
             "q": "Benefit in adolescents with orthodontic appliances?",
             "a": "80% more effective on aerobic flora and 60% on lactobacilli than brushing and rinsing [CCP p881]."
+        }
+    ],
+    "nonsurg_ch56_occlusal_evaluation": [
+        {
+            "q": "Define occlusion.",
+            "a": "The functional relationship between the components of the masticatory system: teeth, supporting tissues, neuromuscular system, joints and craniofacial skeleton [CCP p885; ECP p502]."
+        },
+        {
+            "q": "Synonyms of maximum intercuspation?",
+            "a": "Centric occlusion and intercuspal position [CCP p886]."
+        },
+        {
+            "q": "Where are the condyles in centric relation?",
+            "a": "Most superior in the glenoid fossa, against the slope of the articular eminence [CCP p886]."
+        },
+        {
+            "q": "Which is the working side?",
+            "a": "The side of the mandible moving away from the midline [CCP p886]."
+        },
+        {
+            "q": "What is disclusion?",
+            "a": "Separation of the other teeth by the guiding teeth in excursions [CCP p886]."
+        },
+        {
+            "q": "What is an interference?",
+            "a": "A contact that prevents the remaining occlusal surfaces from achieving stable contact [CCP p886]."
+        },
+        {
+            "q": "Three physiologic classes of occlusion?",
+            "a": "Physiologic, nonphysiologic and therapeutic [CCP p886; ECP p502]."
+        },
+        {
+            "q": "When is an occlusion traumatic?",
+            "a": "When it produces periodontal injury [CCP p886]."
+        },
+        {
+            "q": "Does bruxism cause periodontitis?",
+            "a": "No causative association exists [CCP p887]."
+        },
+        {
+            "q": "Which drugs may encourage bruxism?",
+            "a": "Selective serotonin reuptake inhibitors [CCP p887]."
+        },
+        {
+            "q": "Five parts of TMD screening?",
+            "a": "Opening, pathway, joint sounds, joint tenderness and muscle tenderness [CCP p887]."
+        },
+        {
+            "q": "What is crepitus?",
+            "a": "A diffuse grating joint sound [CCP p888; ECP p502]."
+        },
+        {
+            "q": "Common error in muscle palpation?",
+            "a": "Applying insufficient pressure [CCP p888]."
+        },
+        {
+            "q": "Normal interincisal opening?",
+            "a": "At least 40 mm [CCP p889]."
+        }
+    ],
+    "nonsurg_ch56_occlusal_therapy": [
+        {
+            "q": "Define coronoplasty.",
+            "a": "Selective reshaping of occlusal surfaces to establish a stable, nontraumatic occlusion [CCP p893; ECP p503]."
+        },
+        {
+            "q": "When is occlusal therapy done?",
+            "a": "After inflammation is controlled and the case is reevaluated [CCP p887, p893]."
+        },
+        {
+            "q": "Give one reversible and one irreversible occlusal therapy.",
+            "a": "Occlusal appliance; coronoplasty [ECP p503]."
+        },
+        {
+            "q": "What is primary occlusal trauma?",
+            "a": "Excessive force on adequate periodontal support [ECP p503]."
+        },
+        {
+            "q": "What is secondary occlusal trauma?",
+            "a": "Reduced support that cannot withstand normal forces [ECP p503]."
+        },
+        {
+            "q": "When is a night guard used in primary trauma?",
+            "a": "When mobility progresses after periodontal therapy [ECP p503]."
+        },
+        {
+            "q": "What did Burgett et al. find?",
+            "a": "Better attachment level, but no difference in mobility or pocket depth [CCP p893]."
+        },
+        {
+            "q": "Is occlusal adjustment used to prevent TMD?",
+            "a": "Never [CCP p893; ECP p503]."
+        },
+        {
+            "q": "Does coronoplasty help bruxism?",
+            "a": "There is no evidence that it does [CCP p893]."
+        },
+        {
+            "q": "What are interocclusal appliances made of?",
+            "a": "Hard acrylic or composite resin [CCP p891]."
+        },
+        {
+            "q": "When is a maxillary appliance preferred?",
+            "a": "When a maxillary canine or the group of maxillary incisors is mobile [CCP p891]."
+        },
+        {
+            "q": "When is a mandibular appliance helpful?",
+            "a": "When mandibular incisors are mobile or a maxillary one is hard to wear [CCP p891]."
+        },
+        {
+            "q": "What happens to posterior teeth in excursions on an appliance?",
+            "a": "Immediate and sustained disclusion [CCP p891-p892]."
+        },
+        {
+            "q": "Why trial adjustment on casts?",
+            "a": "To determine how much alteration is needed [CCP p893]."
         }
     ]
 }

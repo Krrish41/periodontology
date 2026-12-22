@@ -1995,18 +1995,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 58,
-    "readingTime": "58 min read",
+    "id": "occlusal-evaluation-terminology-physiologic-traumatic-occlusion-tmd-screening-and-intraoral-examination",
+    "title": "Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 106,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/occlusal-evaluation-terminology-physiologic-traumatic-occlusion-tmd-screening-and-intraoral-examination",
+    "order": 106,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "occlusal-evaluation-terminology-physiologic-traumatic-occlusion-tmd-screening-and-intraoral-examination"
+    ]
+  },
+  {
+    "id": "occlusal-therapy-interocclusal-appliances-occlusal-adjustment-coronoplasty-management-of-trauma-from-occlusion",
+    "title": "Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion",
+    "category": "Nonsurgical Therapy",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 107,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/occlusal-therapy-interocclusal-appliances-occlusal-adjustment-coronoplasty-management-of-trauma-from-occlusion",
+    "order": 107,
+    "tags": [
+      "Nonsurgical Therapy",
+      "perio",
+      "occlusal-therapy-interocclusal-appliances-occlusal-adjustment-coronoplasty-management-of-trauma-from-occlusion"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 59,
+    "readingTime": "59 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 108,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 106,
+    "order": 108,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

@@ -1758,6 +1758,88 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Less inflammation and serum mediators (CCP p881)."
             }
         ]
+    },
+    "nonsurg_ch56_occlusal_evaluation": {
+        "title": "Occlusal Examination at a Glance",
+        "types": [
+            {
+                "name": "Interincisal opening",
+                "badge": "At least 40 mm",
+                "hemodynamics": "TMD screening 1",
+                "summary": "Measured with a ruler on the lower incisors (CCP p887, p889)."
+            },
+            {
+                "name": "Opening pathway",
+                "badge": "Deviation",
+                "hemodynamics": "TMD screening 2",
+                "summary": "Diagram any shift from the midline (CCP p887)."
+            },
+            {
+                "name": "Joint sounds",
+                "badge": "Click or crepitus",
+                "hemodynamics": "TMD screening 3",
+                "summary": "Record position in the cycle and pain (CCP p887-p888)."
+            },
+            {
+                "name": "Joint tenderness",
+                "badge": "Light palpation",
+                "hemodynamics": "TMD screening 4",
+                "summary": "Lateral aspect of the condyles (CCP p888)."
+            },
+            {
+                "name": "Muscle tenderness",
+                "badge": "Moderate pressure",
+                "hemodynamics": "TMD screening 5",
+                "summary": "Masseter, pterygoid, temporalis (CCP p888)."
+            },
+            {
+                "name": "Occlusal contacts",
+                "badge": "Mylar strips",
+                "hemodynamics": "Intraoral",
+                "summary": "Feel the firmness of contact (CCP p888)."
+            }
+        ]
+    },
+    "nonsurg_ch56_occlusal_therapy": {
+        "title": "Occlusal Therapy: What and When",
+        "types": [
+            {
+                "name": "Occlusal appliance",
+                "badge": "Reversible",
+                "hemodynamics": "First choice",
+                "summary": "Hard acrylic or composite; redistributes force (CCP p891)."
+            },
+            {
+                "name": "Coronoplasty",
+                "badge": "Irreversible",
+                "hemodynamics": "After reevaluation",
+                "summary": "Selective reshaping for a stable occlusion (CCP p893)."
+            },
+            {
+                "name": "Primary trauma",
+                "badge": "Adequate support",
+                "hemodynamics": "Conservative",
+                "summary": "Night guard and grinding if mobility progresses (ECP p503)."
+            },
+            {
+                "name": "Secondary trauma",
+                "badge": "Reduced support",
+                "hemodynamics": "Complicated",
+                "summary": "Advanced therapy, grinding and splinting (ECP p503)."
+            },
+            {
+                "name": "Bruxism",
+                "badge": "Appliance",
+                "hemodynamics": "No grinding",
+                "summary": "No evidence that adjustment helps (CCP p893)."
+            },
+            {
+                "name": "Mobile maxillary canine",
+                "badge": "Maxillary appliance",
+                "hemodynamics": "Palatal contact",
+                "summary": "Greater stabilizing effect (CCP p891)."
+            }
+        ]
     }
 }
 
@@ -3878,6 +3960,110 @@ COMPARISON_PAIRS = [
                 "Not reduced"
             ]
         ]
+    },
+    {
+        "id": "comp_physiologic_vs_traumatic_occlusion",
+        "title": "Physiologic vs Traumatic Occlusion",
+        "table": [
+            [
+                "**Feature**",
+                "**Physiologic**",
+                "**Nonphysiologic (traumatic)**"
+            ],
+            [
+                "**Disease or dysfunction**",
+                "Absent",
+                "Present, from tissue injury"
+            ],
+            [
+                "**Signs**",
+                "Stable closure, axial loading, comfort",
+                "Mobility, fremitus, widened ligament, pain"
+            ],
+            [
+                "**Treatment**",
+                "None",
+                "May be indicated"
+            ]
+        ]
+    },
+    {
+        "id": "comp_working_vs_nonworking_side",
+        "title": "Working vs Nonworking Side",
+        "table": [
+            [
+                "**Feature**",
+                "**Working side**",
+                "**Nonworking side**"
+            ],
+            [
+                "**Mandible moves**",
+                "Away from the midline",
+                "Toward the midline"
+            ],
+            [
+                "**Other name**",
+                "None given",
+                "Balancing side"
+            ]
+        ]
+    },
+    {
+        "id": "comp_interocclusal_appliance_vs_occlusal_adjustment",
+        "title": "Interocclusal Appliance vs Occlusal Adjustment",
+        "table": [
+            [
+                "**Feature**",
+                "**Interocclusal appliance**",
+                "**Occlusal adjustment**"
+            ],
+            [
+                "**Reversibility**",
+                "Reversible",
+                "Irreversible"
+            ],
+            [
+                "**Method**",
+                "Hard acrylic or composite resin covering an arch",
+                "Selective reshaping of occlusal surfaces"
+            ],
+            [
+                "**Bruxism**",
+                "Effective in management",
+                "No evidence of benefit"
+            ],
+            [
+                "**Order**",
+                "First",
+                "After, if still needed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_primary_vs_secondary_occlusal_trauma_management",
+        "title": "Primary vs Secondary Occlusal Trauma: Management",
+        "table": [
+            [
+                "**Feature**",
+                "**Primary**",
+                "**Secondary**"
+            ],
+            [
+                "**Support**",
+                "Adequate",
+                "Reduced"
+            ],
+            [
+                "**Force**",
+                "Excessive",
+                "Normal"
+            ],
+            [
+                "**Therapy**",
+                "Conservative; grinding and night guard if mobility progresses",
+                "Advanced therapy, grinding and splinting"
+            ]
+        ]
     }
 ]
 
@@ -4420,6 +4606,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Spray at the contact point with fluid entering the sulcus.",
         "diagnosis": "Impact and flushing zones of a standard jet tip.",
         "viva_pearl": "1200 pulsations per minute; about 50% penetration (CCP p878-p879)."
+    },
+    {
+        "id": "spot_mylar_strip_contact",
+        "title": "Thin Strip Held Between Closed Teeth",
+        "clue": "Clinician tugs a clear strip while the patient closes and holds.",
+        "diagnosis": "Mylar strip test for occlusal contact.",
+        "viva_pearl": "Shows firm contact even when mobile teeth do not mark (CCP p888)."
+    },
+    {
+        "id": "spot_maxillary_stabilization_appliance",
+        "title": "Clear Hard Acrylic Covering the Maxillary Teeth and Palate",
+        "clue": "Even marks on all posterior teeth, flat anterior guidance.",
+        "diagnosis": "Maxillary interocclusal stabilization appliance.",
+        "viva_pearl": "Reversible; palatal contact helps mobile teeth tighten (CCP p891-p892)."
+    },
+    {
+        "id": "spot_wear_facets",
+        "title": "Flat Shiny Facets on Several Teeth",
+        "clue": "Accelerated wear with muscle tenderness.",
+        "diagnosis": "Attrition from bruxism.",
+        "viva_pearl": "Managed with a stabilization appliance, not by grinding (CCP p887-p888, p893)."
     }
 ]
 

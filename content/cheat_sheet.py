@@ -819,6 +819,23 @@ CHAPTERS = [
 | Supragingival penetration | About 50% of depth `[p879]` | Maximum 4-5 mm `[p520]` | Both kept |
 | Endocarditis risk | No clear answer, consult `[p880]`; avoid subgingival `[p780]` | Not described | Conflict inside CCP |
 | Professional irrigation | No or minimal benefit `[p877]` | Little, if any, benefit `[p520]` | Agree |"""
+            },
+            {
+                "title": "32. Nonsurgical Therapy, Ch 56 Occlusal Evaluation and Therapy: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| TMD screening time | About **5 minutes** | `[CCP p887]` |
+| Normal opening | At least **40 mm** | `[CCP p889]` |
+| TMD signs and symptoms | **28-86%**; need treatment **5-7%** | `[CCP p889]` |
+| Burgett trial | **2 years**; better attachment, same mobility and depth | `[CCP p893]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Muscles palpated | Masseter, pterygoid, temporalis `[p888]` | Masseter, temporalis `[p503]` | Both kept |
+| Coronoplasty | Benefits periodontitis when indicated `[p893]` | Rarely considered `[p503]` | Different emphasis |
+| Timing | Inflammation controlled `[p893]` | Inflammation and pockets eliminated `[p504]` | Both kept |
+| Wear facets | May indicate parafunction `[p888]` | MCQ 5 key: not an indication of grinding `[p504]` | Key is a probable slip |
+| Night guard | Manages bruxism `[p891]` | Redistributes forces; "prevent bruxism" not the key `[p504]` | Both kept |"""
             }
         ],
         "comparisons": [],
