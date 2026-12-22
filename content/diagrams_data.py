@@ -6309,6 +6309,376 @@ _SCHEMATICS = {
 <text x="528" y="40" font-size="8.5" fill="#15803d" text-anchor="middle" font-weight="bold">Two premolar-like units</text>
 <text x="320.0" y="346" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Finish endodontic treatment before resection whenever possible</text>
 <text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Red dashed: part removed. Cut metal restorations before raising the flap (CCP p1038)</text>
+</svg>""",
+    "surg_ch69_mucogingival_principles": """<svg viewBox="0 0 640 412" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="412" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing a Mucogingival Technique (after CCP p1055, p1065-p1066; ECP p442)</text>
+<rect x="170" y="36" width="300" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="51" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Clean, inflammation-free site; what is the aim?</text>
+<text x="320.0" y="63.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood supply governs every later choice</text>
+<line x1="320" y1="77" x2="116.0" y2="97.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M110,98 L116.3,100.9 L115.6,93.9 Z" fill="#475569"/>
+<line x1="320" y1="77" x2="320.0" y2="92.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M320,98 L323.5,92.0 L316.5,92.0 Z" fill="#475569"/>
+<line x1="320" y1="77" x2="524.0" y2="97.4" stroke="#475569" stroke-width="1.6"/>
+<path d="M530,98 L524.4,93.9 L523.7,100.9 Z" fill="#475569"/>
+<rect x="20" y="100" width="180" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="110.0" y="115" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">More attached gingiva</text>
+<text x="110.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Apical to the recession</text>
+<text x="110.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Root stays uncovered</text>
+<rect x="230" y="100" width="180" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="115" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Root coverage</text>
+<text x="320.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Coronal to the recession</text>
+<text x="320.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Miller class I or II is best</text>
+<rect x="440" y="100" width="180" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="530.0" y="115" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Frenum or vestibule</text>
+<text x="530.0" y="127.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Pull on the margin,</text>
+<text x="530.0" y="139.0" font-size="8.5" fill="#1e293b" text-anchor="middle">or no room for the brush</text>
+<line x1="110" y1="153" x2="110.0" y2="170.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M110,176 L113.5,170.0 L106.5,170.0 Z" fill="#475569"/>
+<line x1="530" y1="153" x2="530.0" y2="170.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M530,176 L533.5,170.0 L526.5,170.0 Z" fill="#475569"/>
+<rect x="20" y="178" width="180" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="110.0" y="193" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Techniques</text>
+<text x="110.0" y="205.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Free gingival autograft</text>
+<text x="110.0" y="217.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Free connective tissue autograft</text>
+<text x="110.0" y="228.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Apically displaced flap</text>
+<text x="110.0" y="240.0" font-size="8.5" fill="#1e293b" text-anchor="middle">(needs vestibular depth)</text>
+<rect x="440" y="178" width="180" height="76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="530.0" y="193" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Techniques</text>
+<text x="530.0" y="205.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Frenotomy; frenectomy</text>
+<text x="530.0" y="217.0" font-size="8.5" fill="#1e293b" text-anchor="middle">for a diastema</text>
+<text x="530.0" y="228.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Free graft to deepen the</text>
+<text x="530.0" y="240.0" font-size="8.5" fill="#1e293b" text-anchor="middle">vestibule predictably</text>
+<line x1="280" y1="153" x2="276.3" y2="170.1" stroke="#475569" stroke-width="1.6"/>
+<path d="M275,176 L279.7,170.9 L272.9,169.4 Z" fill="#475569"/>
+<line x1="360" y1="153" x2="363.7" y2="170.1" stroke="#475569" stroke-width="1.6"/>
+<path d="M365,176 L367.1,169.4 L360.3,170.9 Z" fill="#475569"/>
+<rect x="212" y="178" width="104" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="264.0" y="193" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Donor beside or</text>
+<text x="264.0" y="205.5" font-size="8.5" fill="#1e293b" text-anchor="middle">apical is adequate</text>
+<rect x="324" y="178" width="104" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="376.0" y="193" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Donor width is</text>
+<text x="376.0" y="205.5" font-size="8.5" fill="#1e293b" text-anchor="middle">inadequate</text>
+<line x1="264" y1="231" x2="234.1" y2="263.6" stroke="#475569" stroke-width="1.6"/>
+<path d="M230,268 L236.6,266.0 L231.5,261.2 Z" fill="#475569"/>
+<line x1="376" y1="231" x2="405.9" y2="263.6" stroke="#475569" stroke-width="1.6"/>
+<path d="M410,268 L408.5,261.2 L403.4,266.0 Z" fill="#475569"/>
+<rect x="110" y="270" width="200" height="76" fill="#ecfeff" stroke="#0e7490" stroke-width="1.2" rx="5"/>
+<text x="210.0" y="285" font-size="9.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Pedicle flaps</text>
+<text x="210.0" y="297.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Lateral: isolated root</text>
+<text x="210.0" y="309.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Double papilla: wide papillae</text>
+<text x="210.0" y="320.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Coronal: one or several teeth</text>
+<text x="210.0" y="332.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Semilunar: small, maxillary</text>
+<rect x="330" y="270" width="200" height="76" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="430.0" y="285" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Grafts and membranes</text>
+<text x="430.0" y="297.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Connective tissue (Langer, tunnel)</text>
+<text x="430.0" y="309.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Free gingival autograft</text>
+<text x="430.0" y="320.5" font-size="8.5" fill="#1e293b" text-anchor="middle">GTR: deep, wide, single defect</text>
+<text x="430.0" y="332.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Smoking: contraindication</text>
+<text x="320.0" y="386" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Selection: clean site, blood supply, anatomy, stability, minimal trauma</text>
+<text x="320.0" y="402" font-size="9" fill="#64748b" text-anchor="middle">Pedicle: better blood supply than a free graft. Sandwich designs suit large areas</text>
+</svg>""",
+    "surg_ch69_attached_gingiva_augmentation": """<svg viewBox="0 0 640 424" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="424" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Free Gingival Autograft and Its Healing (after CCP p1048-p1051; ECP p434-p440)</text>
+<path d="M37.0,94 L71.0,94 Q69.0,151.2 54,188 Q39.0,151.2 37.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M31.0,54 Q54,46 77.0,54 Q79.0,77.6 71.0,96 Q54,103 37.0,96 Q29.0,77.6 31.0,54 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M97.0,94 L131.0,94 Q129.0,151.2 114,188 Q99.0,151.2 97.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M91.0,54 Q114,46 137.0,54 Q139.0,77.6 131.0,96 Q114,103 97.0,96 Q89.0,77.6 91.0,54 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M157.0,94 L191.0,94 Q189.0,151.2 174,188 Q159.0,151.2 157.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M151.0,54 Q174,46 197.0,54 Q199.0,77.6 191.0,96 Q174,103 157.0,96 Q149.0,77.6 151.0,54 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M20,104 Q54,116 84,94 Q114,116 144,94 Q174,116 208,104 L208,224 L20,224 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M20,104 Q54,116 84,94 Q114,116 144,94 Q174,116 208,104 L208,126 L20,126 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M54,126 L174,126 L174,196 L54,196 Z" fill="#fee2e2" stroke="#7f1d1d" stroke-width="1.6"/>
+<text x="114" y="156" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Periosteum left on bone</text>
+<text x="114" y="169" font-size="8.2" fill="#7f1d1d" text-anchor="middle">about twice the width wanted</text>
+<text x="114" y="210" font-size="8.2" fill="#1e293b" text-anchor="middle">Flap sutured at the apical end</text>
+<path d="M449.0,94 L483.0,94 Q481.0,151.2 466,188 Q451.0,151.2 449.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M443.0,54 Q466,46 489.0,54 Q491.0,77.6 483.0,96 Q466,103 449.0,96 Q441.0,77.6 443.0,54 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M509.0,94 L543.0,94 Q541.0,151.2 526,188 Q511.0,151.2 509.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M503.0,54 Q526,46 549.0,54 Q551.0,77.6 543.0,96 Q526,103 509.0,96 Q501.0,77.6 503.0,54 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M569.0,94 L603.0,94 Q601.0,151.2 586,188 Q571.0,151.2 569.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M563.0,54 Q586,46 609.0,54 Q611.0,77.6 603.0,96 Q586,103 569.0,96 Q561.0,77.6 563.0,54 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M432,104 Q466,116 496,94 Q526,116 556,94 Q586,116 620,104 L620,224 L432,224 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M432,104 Q466,116 496,94 Q526,116 556,94 Q586,116 620,104 L620,126 L432,126 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M470,128 L582,128 L582,180 L470,180 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="464" y1="140" x2="476" y2="140" stroke="#1e293b" stroke-width="1.8"/>
+<line x1="464" y1="168" x2="476" y2="168" stroke="#1e293b" stroke-width="1.8"/>
+<line x1="576" y1="140" x2="588" y2="140" stroke="#1e293b" stroke-width="1.8"/>
+<line x1="576" y1="168" x2="588" y2="168" stroke="#1e293b" stroke-width="1.8"/>
+<path d="M498,186 L526,140 L554,186" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<text x="526" y="200" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Immobile, no dead space</text>
+<text x="526" y="213" font-size="8.2" fill="#1e293b" text-anchor="middle">Few sutures, no tension</text>
+<path d="M246,76 L394,76 L394,92 L246,92 Z" fill="#f472b6" stroke="#be185d" stroke-width="1.4"/>
+<path d="M246,92 L394,92 L394,116 L246,116 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M246,116 L394,116 L394,134 L246,134 Z" fill="#fef9c3" stroke="#a16207" stroke-width="1.4"/>
+<text x="320" y="87" font-size="8.2" fill="#ffffff" text-anchor="middle" font-weight="bold">Epithelium</text>
+<text x="320" y="107" font-size="8.2" fill="#831843" text-anchor="middle">Thin connective tissue</text>
+<text x="320" y="128" font-size="8.2" fill="#713f12" text-anchor="middle">Fatty submucosa: trim off</text>
+<path d="M402,76 L408,76 L408,116 L402,116" fill="none" stroke="#0369a1" stroke-width="1.5"/>
+<text x="320" y="66" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Ideal total 1.0 to 1.5 mm</text>
+<rect x="232" y="146" width="180" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="322.0" y="161" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Too thin</text>
+<text x="322.0" y="173.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Necrosis, bed exposed</text>
+<rect x="232" y="186" width="180" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="322.0" y="201" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Too thick</text>
+<text x="322.0" y="213.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Surface starved, deep donor wound</text>
+<text x="114" y="44" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">1. Recipient bed</text>
+<text x="320" y="44" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">2. Donor tissue</text>
+<text x="526" y="44" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">3. Graft sutured</text>
+<text x="320" y="246" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing (CCP)</text>
+<line x1="30" y1="306" x2="610" y2="306" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="48.0" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="48.0" y="292" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Day 0</text>
+<text x="48.0" y="268" font-size="8.2" fill="#1e293b" text-anchor="middle">Pale; fluid</text>
+<text x="48.0" y="279" font-size="8.2" fill="#1e293b" text-anchor="middle">diffusion</text>
+<circle cx="125.5" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="125.5" y="324" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Day 1</text>
+<text x="125.5" y="336" font-size="8.2" fill="#1e293b" text-anchor="middle">Edema,</text>
+<text x="125.5" y="347" font-size="8.2" fill="#1e293b" text-anchor="middle">degeneration</text>
+<circle cx="203.0" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="203.0" y="292" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Day 2-3</text>
+<text x="203.0" y="268" font-size="8.2" fill="#1e293b" text-anchor="middle">New vessels</text>
+<text x="203.0" y="279" font-size="8.2" fill="#1e293b" text-anchor="middle">start; pink</text>
+<circle cx="280.5" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="280.5" y="324" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Day 4</text>
+<text x="280.5" y="336" font-size="8.2" fill="#1e293b" text-anchor="middle">Thin new</text>
+<text x="280.5" y="347" font-size="8.2" fill="#1e293b" text-anchor="middle">epithelium</text>
+<circle cx="358.0" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="358.0" y="292" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Day 7</text>
+<text x="358.0" y="268" font-size="8.2" fill="#1e293b" text-anchor="middle">Rete pegs</text>
+<text x="358.0" y="279" font-size="8.2" fill="#1e293b" text-anchor="middle">form</text>
+<circle cx="435.5" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="435.5" y="324" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Day 10</text>
+<text x="435.5" y="336" font-size="8.2" fill="#1e293b" text-anchor="middle">Vessels</text>
+<text x="435.5" y="347" font-size="8.2" fill="#1e293b" text-anchor="middle">complete</text>
+<circle cx="513.0" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="513.0" y="292" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Day 17</text>
+<text x="513.0" y="268" font-size="8.2" fill="#1e293b" text-anchor="middle">Functional</text>
+<text x="513.0" y="279" font-size="8.2" fill="#1e293b" text-anchor="middle">integration</text>
+<circle cx="590.5" cy="306" r="5" fill="#0369a1" stroke="#ffffff" stroke-width="1.2"/>
+<text x="590.5" y="324" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Week 10.5</text>
+<text x="590.5" y="336" font-size="8.2" fill="#1e293b" text-anchor="middle">0.75 mm graft</text>
+<text x="590.5" y="347" font-size="8.2" fill="#1e293b" text-anchor="middle">healed</text>
+<rect x="70" y="356" width="500" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="371" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">ECP stages</text>
+<text x="320.0" y="383.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Plasmatic circulation 2-3 days; capillary circulation 4-5 days; organization 10-14 days</text>
+<text x="320.0" y="414" font-size="9" fill="#64748b" text-anchor="middle">Shrinkage at 24 weeks: 25% on bone, 50% on periosteum. A 1.75 mm graft may need 16 weeks or longer</text>
+</svg>""",
+    "surg_ch69_recession_pedicle_flaps": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Miller&#x27;s Classification of Marginal Tissue Recession (after CCP p1054-p1055; ECP p442)</text>
+<path d="M17.0,118 L51.0,118 Q49.0,193.2 34,242 Q19.0,193.2 17.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M11.0,66 Q34,58 57.0,66 Q59.0,96.8 51.0,120 Q34,127 17.0,120 Q9.0,96.8 11.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M71.0,118 L105.0,118 Q103.0,193.2 88,242 Q73.0,193.2 71.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M65.0,66 Q88,58 111.0,66 Q113.0,96.8 105.0,120 Q88,127 71.0,120 Q63.0,96.8 65.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M125.0,118 L159.0,118 Q157.0,193.2 142,242 Q127.0,193.2 125.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M119.0,66 Q142,58 165.0,66 Q167.0,96.8 159.0,120 Q142,127 125.0,120 Q117.0,96.8 119.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<defs><clipPath id="mrc0"><rect x="14" y="188" width="148" height="80"/></clipPath></defs>
+<path d="M14,126 L36,126 Q54,124 61,112 Q70,118 73,134 Q88,178 103,134 Q106,118 115,112 Q122,124 140,126 L162,126 L162,250 L14,250 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M14,126 L36,126 Q54,124 61,112 Q70,118 73,134 Q88,178 103,134 Q106,118 115,112 Q122,124 140,126 L162,126 L162,250 L14,250 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" clip-path="url(#mrc0)"/>
+<line x1="14" y1="188" x2="162" y2="188" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<path d="M52,148 Q61,134 70,148" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<path d="M106,148 Q115,134 124,148" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<rect x="14" y="262" width="148" height="60" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="88.0" y="277" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Class I</text>
+<text x="88.0" y="289.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Short of the junction</text>
+<text x="88.0" y="301.0" font-size="8.5" fill="#1e293b" text-anchor="middle">No interdental loss</text>
+<text x="88.0" y="312.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Good to excellent</text>
+<path d="M172.0,118 L206.0,118 Q204.0,193.2 189,242 Q174.0,193.2 172.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M166.0,66 Q189,58 212.0,66 Q214.0,96.8 206.0,120 Q189,127 172.0,120 Q164.0,96.8 166.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M226.0,118 L260.0,118 Q258.0,193.2 243,242 Q228.0,193.2 226.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M220.0,66 Q243,58 266.0,66 Q268.0,96.8 260.0,120 Q243,127 226.0,120 Q218.0,96.8 220.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M280.0,118 L314.0,118 Q312.0,193.2 297,242 Q282.0,193.2 280.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M274.0,66 Q297,58 320.0,66 Q322.0,96.8 314.0,120 Q297,127 280.0,120 Q272.0,96.8 274.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<defs><clipPath id="mrc1"><rect x="169" y="188" width="148" height="80"/></clipPath></defs>
+<path d="M169,126 L191,126 Q209,124 216,112 Q225,118 228,188 Q243,232 258,188 Q261,118 270,112 Q277,124 295,126 L317,126 L317,250 L169,250 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M169,126 L191,126 Q209,124 216,112 Q225,118 228,188 Q243,232 258,188 Q261,118 270,112 Q277,124 295,126 L317,126 L317,250 L169,250 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" clip-path="url(#mrc1)"/>
+<line x1="169" y1="188" x2="227" y2="188" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<line x1="259" y1="188" x2="317" y2="188" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<path d="M207,148 Q216,134 225,148" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<path d="M261,148 Q270,134 279,148" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<rect x="169" y="262" width="148" height="60" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="243.0" y="277" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Class II</text>
+<text x="243.0" y="289.5" font-size="8.5" fill="#1e293b" text-anchor="middle">To or beyond the junction</text>
+<text x="243.0" y="301.0" font-size="8.5" fill="#1e293b" text-anchor="middle">No interdental loss</text>
+<text x="243.0" y="312.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Good to excellent</text>
+<path d="M327.0,118 L361.0,118 Q359.0,193.2 344,242 Q329.0,193.2 327.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M321.0,66 Q344,58 367.0,66 Q369.0,96.8 361.0,120 Q344,127 327.0,120 Q319.0,96.8 321.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M381.0,118 L415.0,118 Q413.0,193.2 398,242 Q383.0,193.2 381.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M375.0,66 Q398,58 421.0,66 Q423.0,96.8 415.0,120 Q398,127 381.0,120 Q373.0,96.8 375.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M435.0,118 L469.0,118 Q467.0,193.2 452,242 Q437.0,193.2 435.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M429.0,66 Q452,58 475.0,66 Q477.0,96.8 469.0,120 Q452,127 435.0,120 Q427.0,96.8 429.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<defs><clipPath id="mrc2"><rect x="324" y="188" width="148" height="80"/></clipPath></defs>
+<path d="M324,152 L346,152 Q364,150 371,140 Q380,146 383,188 Q398,232 413,188 Q416,146 425,140 Q432,150 450,152 L472,152 L472,250 L324,250 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M324,152 L346,152 Q364,150 371,140 Q380,146 383,188 Q398,232 413,188 Q416,146 425,140 Q432,150 450,152 L472,152 L472,250 L324,250 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" clip-path="url(#mrc2)"/>
+<line x1="324" y1="188" x2="382" y2="188" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<line x1="414" y1="188" x2="472" y2="188" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<path d="M362,180 Q371,166 380,180" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<path d="M416,180 Q425,166 434,180" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<rect x="324" y="262" width="148" height="60" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="398.0" y="277" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Class III</text>
+<text x="398.0" y="289.5" font-size="8.5" fill="#1e293b" text-anchor="middle">To or beyond the junction</text>
+<text x="398.0" y="301.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental loss, malposition</text>
+<text x="398.0" y="312.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Partial coverage only</text>
+<path d="M482.0,118 L516.0,118 Q514.0,193.2 499,242 Q484.0,193.2 482.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M476.0,66 Q499,58 522.0,66 Q524.0,96.8 516.0,120 Q499,127 482.0,120 Q474.0,96.8 476.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M536.0,118 L570.0,118 Q568.0,193.2 553,242 Q538.0,193.2 536.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M530.0,66 Q553,58 576.0,66 Q578.0,96.8 570.0,120 Q553,127 536.0,120 Q528.0,96.8 530.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M590.0,118 L624.0,118 Q622.0,193.2 607,242 Q592.0,193.2 590.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M584.0,66 Q607,58 630.0,66 Q632.0,96.8 624.0,120 Q607,127 590.0,120 Q582.0,96.8 584.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<defs><clipPath id="mrc3"><rect x="479" y="188" width="148" height="80"/></clipPath></defs>
+<path d="M479,188 L501,188 Q519,186 526,176 Q535,182 538,196 Q553,240 568,196 Q571,182 580,176 Q587,186 605,188 L627,188 L627,250 L479,250 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M479,188 L501,188 Q519,186 526,176 Q535,182 538,196 Q553,240 568,196 Q571,182 580,176 Q587,186 605,188 L627,188 L627,250 L479,250 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4" clip-path="url(#mrc3)"/>
+<line x1="479" y1="188" x2="537" y2="188" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<line x1="569" y1="188" x2="627" y2="188" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<path d="M517,214 Q526,200 535,214" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<path d="M571,214 Q580,200 589,214" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<rect x="479" y="262" width="148" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="553.0" y="277" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Class IV</text>
+<text x="553.0" y="289.5" font-size="8.5" fill="#1e293b" text-anchor="middle">To or beyond the junction</text>
+<text x="553.0" y="301.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Severe loss, malposition</text>
+<text x="553.0" y="312.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Very poor</text>
+<text x="483" y="48" font-size="8" fill="#1e293b" text-anchor="start"></text>
+<line x1="150" y1="46" x2="180" y2="46" stroke="#1e3a8a" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="186" y="49" font-size="8.8" fill="#1e3a8a" text-anchor="start" font-weight="bold">Mucogingival junction</text>
+<path d="M330,50 Q342,38 354,50" fill="none" stroke="#44403c" stroke-width="2.4"/>
+<text x="360" y="49" font-size="8.8" fill="#44403c" text-anchor="start" font-weight="bold">Interdental bone crest</text>
+<text x="320.0" y="346" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The junction separates I from II; interdental loss separates I and II from III and IV</text>
+<text x="320.0" y="362" font-size="9" fill="#64748b" text-anchor="middle">Light pink: attached gingiva. Darker pink: alveolar mucosa</text>
+</svg>""",
+    "surg_ch69_connective_tissue_gtr_coverage": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subepithelial Connective Tissue Graft, Sagittal Views (after CCP p1059-p1060; ECP p450-p452)</text>
+<path d="M50,130 L92,130 Q96,200 74,290 Q64,292 56,260 Q46,190 50,130 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M50,130 Q40,90 72,56 Q86,56 94,96 Q98,120 92,130 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M96,206 Q102,202 106,210 L102,300 L78,300 Q94,250 96,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<text x="104" y="46" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">1. Recession</text>
+<path d="M256,130 L298,130 Q302,200 280,290 Q270,292 262,260 Q252,190 256,130 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M256,130 Q246,90 278,56 Q292,56 300,96 Q304,120 298,130 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M302,206 Q308,202 312,210 L308,300 L284,300 Q300,250 302,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<text x="310" y="46" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">2. Split flap, graft placed</text>
+<path d="M462,130 L504,130 Q508,200 486,290 Q476,292 468,260 Q458,190 462,130 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
+<path d="M462,130 Q452,90 484,56 Q498,56 506,96 Q510,120 504,130 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M508,206 Q514,202 518,210 L514,300 L490,300 Q506,250 508,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
+<text x="516" y="46" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">3. Flap closed</text>
+<path d="M94,182 Q102,172 116,186 Q128,240 130,300 L103,300 L107,212 Q100,200 94,204 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="127" y1="147" x2="94" y2="156" stroke="#64748b" stroke-width="0.9"/>
+<text x="130" y="150" font-size="8.5" fill="#1e293b" text-anchor="start">Denuded root</text>
+<line x1="131" y1="183" x2="112" y2="186" stroke="#64748b" stroke-width="0.9"/>
+<text x="134" y="186" font-size="8.5" fill="#1e293b" text-anchor="start">Receded margin</text>
+<line x1="133" y1="237" x2="104" y2="240" stroke="#64748b" stroke-width="0.9"/>
+<text x="136" y="240" font-size="8.5" fill="#1e293b" text-anchor="start">Bone</text>
+<path d="M300,188 Q306,184 316,200 L322,300 L309,300 L313,212 Q306,202 301,204 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M299,130 Q310,126 312,140 Q316,180 326,236 Q324,246 318,238 Q314,196 301,184 Z" fill="#a7f3d0" stroke="#047857" stroke-width="1.6"/>
+<path d="M322,300 L328,250 Q348,220 362,180 L372,186 Q362,240 340,300 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="331" y1="139" x2="311" y2="146" stroke="#64748b" stroke-width="0.9"/>
+<text x="334" y="142" font-size="8.5" fill="#047857" text-anchor="start" font-weight="bold">Connective tissue</text>
+<text x="334" y="153" font-size="8.5" fill="#047857" text-anchor="start">graft from palate</text>
+<line x1="351" y1="259" x2="350" y2="254" stroke="#64748b" stroke-width="0.9"/>
+<text x="354" y="262" font-size="8.5" fill="#1e293b" text-anchor="start">Split flap</text>
+<path d="M506,188 Q512,184 522,200 L528,300 L515,300 L519,212 Q512,202 507,204 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<path d="M505,130 Q516,126 518,140 Q522,180 532,236 Q530,246 524,238 Q520,196 507,184 Z" fill="#a7f3d0" stroke="#047857" stroke-width="1.6"/>
+<path d="M519,160 Q526,154 532,166 Q544,230 548,300 L528,300 L530,246 Q536,238 530,222 Q522,186 519,160 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="543" y1="133" x2="518" y2="142" stroke="#64748b" stroke-width="0.9"/>
+<text x="546" y="136" font-size="8.5" fill="#1e293b" text-anchor="start">Exposed part</text>
+<line x1="547" y1="177" x2="535" y2="184" stroke="#64748b" stroke-width="0.9"/>
+<text x="550" y="180" font-size="8.5" fill="#1e293b" text-anchor="start">Flap covers half to</text>
+<text x="550" y="191" font-size="8.5" fill="#1e293b" text-anchor="start">two-thirds of graft</text>
+<rect x="20" y="308" width="192" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="116.0" y="323" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Recipient flap (CCP)</text>
+<text x="116.0" y="335.5" font-size="8.2" fill="#1e293b" text-anchor="middle">2 mm from papilla tip; half to one</text>
+<text x="116.0" y="347.0" font-size="8.2" fill="#1e293b" text-anchor="middle">tooth wider than the recession</text>
+<rect x="224" y="308" width="192" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="323" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Palatal donor</text>
+<text x="320.0" y="335.5" font-size="8.2" fill="#1e293b" text-anchor="middle">CCP: 5-6 mm from the margin</text>
+<text x="320.0" y="347.0" font-size="8.2" fill="#1e293b" text-anchor="middle">ECP: 2-3 mm from the margin</text>
+<rect x="428" y="308" width="192" height="46" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="524.0" y="323" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Aftercare</text>
+<text x="524.0" y="335.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Dry foil and pack</text>
+<text x="524.0" y="347.0" font-size="8.2" fill="#1e293b" text-anchor="middle">Out after 7 days</text>
+<text x="320.0" y="374" font-size="9" fill="#64748b" text-anchor="middle">The sandwich design maximizes blood supply to the graft (CCP p1066)</text>
+</svg>""",
+    "surg_ch69_frenum_vestibule_esthetic": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Frenal Attachments and Frenectomy (after ECP p456-p458; CCP p1065)</text>
+<path d="M16,46 L156,46 L156,150 L16,150 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M16,98 L156,98 L156,150 L16,150 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1"/>
+<path d="M31,136 Q56,116 81,136 Q86,170 80,194 Q56,200 32,194 Q26,170 31,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M91,136 Q116,116 141,136 Q146,170 140,194 Q116,200 92,194 Q86,170 91,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M81,136 Q86,158 91,136 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="16" y1="98" x2="156" y2="98" stroke="#1e3a8a" stroke-width="1.6" stroke-dasharray="5,3"/>
+<path d="M66,46 Q79,62.0 83,78 Q86,83 89,78 Q93,62.0 106,46 Z" fill="#fecdd3" stroke="#881337" stroke-width="1.6"/>
+<text x="86" y="212" font-size="9.5" fill="#881337" text-anchor="middle" font-weight="bold">Mucosal</text>
+<text x="86" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">In alveolar mucosa</text>
+<path d="M171,46 L311,46 L311,150 L171,150 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M171,98 L311,98 L311,150 L171,150 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1"/>
+<path d="M186,136 Q211,116 236,136 Q241,170 235,194 Q211,200 187,194 Q181,170 186,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M246,136 Q271,116 296,136 Q301,170 295,194 Q271,200 247,194 Q241,170 246,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M236,136 Q241,158 246,136 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="171" y1="98" x2="311" y2="98" stroke="#1e3a8a" stroke-width="1.6" stroke-dasharray="5,3"/>
+<path d="M221,46 Q234,79.0 238,112 Q241,117 244,112 Q248,79.0 261,46 Z" fill="#fecdd3" stroke="#881337" stroke-width="1.6"/>
+<text x="241" y="212" font-size="9.5" fill="#881337" text-anchor="middle" font-weight="bold">Gingival</text>
+<text x="241" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">In attached gingiva</text>
+<path d="M326,46 L466,46 L466,150 L326,150 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M326,98 L466,98 L466,150 L326,150 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1"/>
+<path d="M341,136 Q366,116 391,136 Q396,170 390,194 Q366,200 342,194 Q336,170 341,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M401,136 Q426,116 451,136 Q456,170 450,194 Q426,200 402,194 Q396,170 401,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M391,136 Q396,158 401,136 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="326" y1="98" x2="466" y2="98" stroke="#1e3a8a" stroke-width="1.6" stroke-dasharray="5,3"/>
+<path d="M376,46 Q389,93.0 393,140 Q396,145 399,140 Q403,93.0 416,46 Z" fill="#fecdd3" stroke="#881337" stroke-width="1.6"/>
+<text x="396" y="212" font-size="9.5" fill="#881337" text-anchor="middle" font-weight="bold">Papillary</text>
+<text x="396" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">In the papilla</text>
+<path d="M481,46 L621,46 L621,150 L481,150 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M481,98 L621,98 L621,150 L481,150 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1"/>
+<path d="M496,136 Q521,116 546,136 Q551,170 545,194 Q521,200 497,194 Q491,170 496,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M556,136 Q581,116 606,136 Q611,170 605,194 Q581,200 557,194 Q551,170 556,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
+<path d="M546,136 Q551,158 556,136 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
+<line x1="481" y1="98" x2="621" y2="98" stroke="#1e3a8a" stroke-width="1.6" stroke-dasharray="5,3"/>
+<path d="M531,46 Q544,96.0 548,146 Q551,151 554,146 Q558,96.0 571,46 Z" fill="#fecdd3" stroke="#881337" stroke-width="1.6"/>
+<line x1="551" y1="140" x2="551.0" y2="166.0" stroke="#881337" stroke-width="2"/>
+<path d="M551,172 L554.5,166.0 L547.5,166.0 Z" fill="#881337"/>
+<text x="551" y="212" font-size="9.5" fill="#881337" text-anchor="middle" font-weight="bold">Papillary penetrating</text>
+<text x="551" y="224" font-size="8.5" fill="#1e293b" text-anchor="middle">Through to the palatal papilla</text>
+<text x="320" y="246" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Removal of the frenum</text>
+<rect x="12" y="256" width="116" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="70.0" y="271" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Engage</text>
+<text x="70.0" y="283.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Hemostat on the frenum,</text>
+<text x="70.0" y="295.0" font-size="8.2" fill="#1e293b" text-anchor="middle">to vestibular depth</text>
+<line x1="129" y1="283" x2="131.0" y2="283.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M137,283 L131.0,279.5 L131.0,286.5 Z" fill="#475569"/>
+<rect x="137" y="256" width="116" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="195.0" y="271" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Two incisions</text>
+<text x="195.0" y="283.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Along the upper and</text>
+<text x="195.0" y="295.0" font-size="8.2" fill="#1e293b" text-anchor="middle">under surfaces</text>
+<line x1="254" y1="283" x2="256.0" y2="283.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M262,283 L256.0,279.5 L256.0,286.5 Z" fill="#475569"/>
+<rect x="262" y="256" width="116" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="271" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Triangle out</text>
+<text x="320.0" y="283.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Exposes the brushlike</text>
+<text x="320.0" y="295.0" font-size="8.2" fill="#1e293b" text-anchor="middle">fibers on bone</text>
+<line x1="379" y1="283" x2="381.0" y2="283.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M387,283 L381.0,279.5 L381.0,286.5 Z" fill="#475569"/>
+<rect x="387" y="256" width="116" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="445.0" y="271" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Free the fibers</text>
+<text x="445.0" y="283.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Horizontal incision,</text>
+<text x="445.0" y="295.0" font-size="8.2" fill="#1e293b" text-anchor="middle">blunt dissection to bone</text>
+<line x1="504" y1="283" x2="506.0" y2="283.0" stroke="#475569" stroke-width="1.6"/>
+<path d="M512,283 L506.0,279.5 L506.0,286.5 Z" fill="#475569"/>
+<rect x="512" y="256" width="116" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="570.0" y="271" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">5. Close</text>
+<text x="570.0" y="283.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Mucosa to apical</text>
+<text x="570.0" y="295.0" font-size="8.2" fill="#1e293b" text-anchor="middle">periosteum; pack 2 weeks</text>
+<rect x="60" y="318" width="250" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="185.0" y="333" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Frenectomy</text>
+<text x="185.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Complete, with the attachment to bone</text>
+<text x="185.0" y="357.0" font-size="8.5" fill="#1e293b" text-anchor="middle">For an abnormal upper midline diastema</text>
+<rect x="330" y="318" width="250" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="455.0" y="333" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Frenotomy</text>
+<text x="455.0" y="345.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Incision (ECP: and relocation)</text>
+<text x="455.0" y="357.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Generally enough for periodontal purposes</text>
+<text x="320.0" y="386" font-size="9" fill="#64748b" text-anchor="middle">Dashed line: mucogingival junction. High lingual frenum: separate 2 mm each week (CCP p1065)</text>
 </svg>"""
 }
 
@@ -13913,6 +14283,424 @@ FLASHCARDS = {
         {
             "q": "Who summarized the indications for root resection?",
             "a": "Bassaraba [CCP p1035]."
+        }
+    ],
+    "surg_ch69_mucogingival_principles": [
+        {
+            "q": "Define periodontal plastic surgery.",
+            "a": "Surgical procedures performed to correct or eliminate anatomic, developmental, or traumatic deformities of the gingiva or alveolar mucosa [CCP p1045; ECP p432]."
+        },
+        {
+            "q": "Who introduced the term mucogingival surgery?",
+            "a": "Friedman [CCP p1045]."
+        },
+        {
+            "q": "Who proposed the term periodontal plastic surgery?",
+            "a": "Miller in 1993 [CCP p1045]."
+        },
+        {
+            "q": "When was mucogingival surgery officially renamed?",
+            "a": "At the 1996 World Workshop in Clinical Periodontics [CCP p1045; ECP p432]."
+        },
+        {
+            "q": "How does mucogingival therapy differ from mucogingival surgery?",
+            "a": "Therapy is broader and includes nonsurgical procedures [CCP p1045]."
+        },
+        {
+            "q": "Name four mucogingival problems.",
+            "a": "Pockets up to or beyond the mucogingival junction, recession, high frenum or muscle attachment, and inadequate attached gingiva [ECP p433]."
+        },
+        {
+            "q": "How is the width of attached gingiva found?",
+            "a": "Subtract the sulcus or pocket depth from the distance between the gingival margin and the mucogingival junction [CCP p1046; ECP p433]."
+        },
+        {
+            "q": "Is attached gingiva the same as keratinized gingiva?",
+            "a": "No, keratinized gingiva also includes the free gingival margin [CCP p1046]."
+        },
+        {
+            "q": "What minimum width of attached gingiva is needed for health?",
+            "a": "No minimum width has been established [CCP p1046]."
+        },
+        {
+            "q": "How is vestibular depth measured?",
+            "a": "From the gingival margin to the bottom of the vestibule [CCP p1046]."
+        },
+        {
+            "q": "What is the most common cause of these mucogingival defects?",
+            "a": "Abrasive and traumatic toothbrushing [CCP p1046]."
+        },
+        {
+            "q": "How can orthodontics cause recession?",
+            "a": "Movement through a thin buccal plate produces a dehiscence under thin gingiva [CCP p1046]."
+        },
+        {
+            "q": "Where does the mucogingival line lie in the incisor and canine areas?",
+            "a": "About 3 mm apical to the bone crest on the radicular surface and 5 mm interdentally [CCP p1048]."
+        },
+        {
+            "q": "List the five criteria for selecting a technique.",
+            "a": "Clean site, adequate blood supply, anatomy of the sites, graft stability and minimal trauma [CCP p1065]."
+        },
+        {
+            "q": "What is the most significant concern in mucogingival surgery?",
+            "a": "Blood supply [CCP p1066]."
+        },
+        {
+            "q": "Which root coverage procedure is most predictable?",
+            "a": "Connective tissue graft combined with a split-thickness flap [CCP p1066]."
+        },
+        {
+            "q": "Why is smoking a contraindication for root coverage?",
+            "a": "The compromised gingival blood supply causes many failures [CCP p1066]."
+        },
+        {
+            "q": "Which graft type can create a vestibule?",
+            "a": "Only a free graft [CCP p1066]."
+        }
+    ],
+    "surg_ch69_attached_gingiva_augmentation": [
+        {
+            "q": "What is the difference between apical and coronal augmentation?",
+            "a": "Apical augmentation leaves the root bare; coronal augmentation covers it [CCP p1048]."
+        },
+        {
+            "q": "Who first described free gingival grafts?",
+            "a": "Bjorn in 1963 [CCP p1048]."
+        },
+        {
+            "q": "What is the ideal thickness of a free gingival graft?",
+            "a": "1.0 to 1.5 mm [CCP p1049; ECP p438]."
+        },
+        {
+            "q": "What happens if the graft is too thin?",
+            "a": "It may necrose or shrivel and expose the recipient site [CCP p1049; ECP p438]."
+        },
+        {
+            "q": "What happens if the graft is too thick?",
+            "a": "Its peripheral layer is cut off from circulation and nutrients, and palatal arteries may be injured [CCP p1049; ECP p438]."
+        },
+        {
+            "q": "Why is the bed made twice the desired width?",
+            "a": "To allow for 50% contraction of the graft [CCP p1048; ECP p438]."
+        },
+        {
+            "q": "On what tissue is the free gingival graft placed?",
+            "a": "Periosteum, although it can also be placed on bone [ECP p462; CCP p1048]."
+        },
+        {
+            "q": "What is the advantage of placing the graft on bone?",
+            "a": "Less mobility and swelling, better hemostasis and 1.5 to 2 times less shrinkage [CCP p1048; ECP p438]."
+        },
+        {
+            "q": "How much does a graft shrink?",
+            "a": "After 24 weeks, 25% on bone and 50% on periosteum [CCP p1051]."
+        },
+        {
+            "q": "When does most shrinkage occur?",
+            "a": "Within the first 6 weeks [CCP p1051]."
+        },
+        {
+            "q": "How does the graft survive at first?",
+            "a": "By diffusion of fluid from the host bed, adjacent gingiva and alveolar mucosa [CCP p1050]."
+        },
+        {
+            "q": "When does revascularization start?",
+            "a": "By the second or third day [CCP p1050]."
+        },
+        {
+            "q": "When is the graft functionally integrated?",
+            "a": "By the seventeenth day [CCP p1051]."
+        },
+        {
+            "q": "Name ECP's three healing stages.",
+            "a": "Plasmatic circulation, capillary circulation and organization [ECP p440]."
+        },
+        {
+            "q": "What decides whether the epithelium becomes keratinized?",
+            "a": "The underlying connective tissue, by genetic predetermination [CCP p1050; CCP p1052]."
+        },
+        {
+            "q": "What is the accordion technique?",
+            "a": "Expanding the graft by alternate incisions on opposite sides, described by Rateitschak et al. [CCP p1050; ECP p438]."
+        },
+        {
+            "q": "Who described the strip technique?",
+            "a": "Han et al. [CCP p1050; ECP p438]."
+        },
+        {
+            "q": "How wide are the strips?",
+            "a": "3 to 5 mm in CCP and about 1 mm in ECP [CCP p1050; ECP p438]."
+        },
+        {
+            "q": "Who described the free connective tissue graft?",
+            "a": "Edel [CCP p1052; ECP p438]."
+        },
+        {
+            "q": "Where should the edge of an apically displaced flap lie for the best contour?",
+            "a": "2 mm short of the crest [CCP p1054; ECP p441]."
+        },
+        {
+            "q": "What is the purpose of the fenestration operation?",
+            "a": "To create a scar firmly bound to bone [CCP p1054; ECP p441]."
+        },
+        {
+            "q": "Who described vestibular extension?",
+            "a": "Edlan and Mejchar; it is of historical interest only [CCP p1054; ECP p441]."
+        }
+    ],
+    "surg_ch69_recession_pedicle_flaps": [
+        {
+            "q": "Define gingival recession.",
+            "a": "The exposure of the root surface due to an apical shift in the marginal gingiva [ECP p583]."
+        },
+        {
+            "q": "Give the Sullivan and Atkins classification.",
+            "a": "Shallow-narrow, shallow-wide, deep-narrow and deep-wide [CCP p1054; ECP p442]."
+        },
+        {
+            "q": "What is Miller's class I?",
+            "a": "Recession that does not extend to the mucogingival junction, with no interdental loss [CCP p1054; ECP p442]."
+        },
+        {
+            "q": "How does class II differ from class I?",
+            "a": "The recession extends to or beyond the mucogingival junction [CCP p1055; ECP p442]."
+        },
+        {
+            "q": "What is Miller's class III?",
+            "a": "Recession to or beyond the mucogingival junction with interdental bone and soft tissue loss or malpositioning [CCP p1055; ECP p442]."
+        },
+        {
+            "q": "What is the prognosis of class III?",
+            "a": "Only partial coverage can be expected [CCP p1055; ECP p442]."
+        },
+        {
+            "q": "What is the prognosis of class IV?",
+            "a": "Very poor [CCP p1055; ECP p442]."
+        },
+        {
+            "q": "Which classification grades papillary height?",
+            "a": "Nordland and Tarnow, 1998 [ECP p442]."
+        },
+        {
+            "q": "Name its three landmarks.",
+            "a": "The interdental contact point, the facial CEJ and the proximal CEJ [ECP p442]."
+        },
+        {
+            "q": "Who described the laterally displaced flap?",
+            "a": "Grupe and Warren in 1956 [CCP p1056; ECP p442]."
+        },
+        {
+            "q": "Why is a partial-thickness lateral flap preferred?",
+            "a": "The donor site heals faster with less risk to facial bone [CCP p1056; ECP p445]."
+        },
+        {
+            "q": "Why is the short oblique incision made?",
+            "a": "To avoid tension at the base of the flap that would impair circulation [CCP p1057; ECP p445]."
+        },
+        {
+            "q": "Give two contraindications to the lateral flap.",
+            "a": "Deep interproximal pockets and excessive root prominence [ECP p445]."
+        },
+        {
+            "q": "How much coverage does a sliding flap give?",
+            "a": "60%, 61% and 72% are reported [CCP p1058]."
+        },
+        {
+            "q": "Who refined the double-papilla flap?",
+            "a": "Cohen and Ross; Wainberg described it first [ECP p445]."
+        },
+        {
+            "q": "Why may the double-papilla flap fail?",
+            "a": "Suturing the two flaps over the root impairs their blood supply [CCP p1058]."
+        },
+        {
+            "q": "What is the two-stage coronal flap?",
+            "a": "A free gingival graft, then coronal displacement two months later [CCP p1059; ECP p449]."
+        },
+        {
+            "q": "Who described the semilunar flap?",
+            "a": "Tarnow [CCP p1059]."
+        },
+        {
+            "q": "Where does the semilunar flap get its blood supply?",
+            "a": "From the papillary areas [CCP p1059; ECP p450]."
+        },
+        {
+            "q": "Where is the semilunar flap not recommended?",
+            "a": "On mandibular teeth [CCP p1059]."
+        },
+        {
+            "q": "How much root coverage does the semilunar flap give?",
+            "a": "2 to 3 mm [CCP p1059]."
+        }
+    ],
+    "surg_ch69_connective_tissue_gtr_coverage": [
+        {
+            "q": "How is the root treated in Miller's free gingival graft?",
+            "a": "Root planing and saturated citric acid for 5 minutes [CCP p1056]."
+        },
+        {
+            "q": "Why are the papillary incisions made at right angles?",
+            "a": "To give a butt joint with the graft [CCP p1056]."
+        },
+        {
+            "q": "What is the esthetic drawback of a free gingival graft?",
+            "a": "A lighter color than the adjacent gingiva [CCP p1056]."
+        },
+        {
+            "q": "Who described the free connective tissue graft for root coverage?",
+            "a": "Levine in 1991 [CCP p1056]."
+        },
+        {
+            "q": "Who described the subepithelial connective tissue graft?",
+            "a": "Langer and Langer in 1985 [CCP p1059; ECP p450]."
+        },
+        {
+            "q": "When is it indicated?",
+            "a": "For larger and multiple defects with good vestibular depth and gingival thickness [CCP p1059]."
+        },
+        {
+            "q": "How much of the graft must the flap cover?",
+            "a": "At least half to two-thirds [CCP p1060]."
+        },
+        {
+            "q": "What must be removed from the palatal graft?",
+            "a": "Adipose and glandular tissue [CCP p1060]."
+        },
+        {
+            "q": "What is the subpedicle connective tissue graft?",
+            "a": "Nelson's 1987 variant with a pedicle placed over the connective tissue [CCP p1060]."
+        },
+        {
+            "q": "Who modified the Langer technique in 1994?",
+            "a": "Bruno [ECP p450]."
+        },
+        {
+            "q": "How is tetracycline prepared for root treatment?",
+            "a": "250 mg in 5 mL of sterile water, applied for 2 to 3 minutes [ECP p450]."
+        },
+        {
+            "q": "What is the envelope technique?",
+            "a": "A split incision apical and lateral to the recession forms an envelope for the graft [ECP p452]."
+        },
+        {
+            "q": "What does VISTA stand for?",
+            "a": "Vestibular Incision Subperiosteal Tunnel Approach [ECP p452]."
+        },
+        {
+            "q": "When is VISTA used?",
+            "a": "For multiple adjacent recessions [ECP p452]."
+        },
+        {
+            "q": "Where does the pouch and tunnel technique work best?",
+            "a": "The anterior maxilla with adequate vestibule and gingival thickness [CCP p1062]."
+        },
+        {
+            "q": "How far does the pouch extend?",
+            "a": "10 to 12 mm apically and 6 to 8 mm mesially and distally [CCP p1062]."
+        },
+        {
+            "q": "Why is a thicker margin useful?",
+            "a": "It is more stable and allows creeping reattachment [CCP p1062]."
+        },
+        {
+            "q": "Who described GTR for root coverage?",
+            "a": "Pini-Prato et al. [CCP p1061]."
+        },
+        {
+            "q": "When is GTR better than a coronal flap?",
+            "a": "When recession is greater than 4.98 mm [CCP p1061]."
+        },
+        {
+            "q": "Why is a suture passed through the membrane?",
+            "a": "To bend it and create a space between membrane and root [CCP p1061; ECP p456]."
+        },
+        {
+            "q": "When is a nonresorbable membrane removed?",
+            "a": "After 4 weeks [CCP p1061; ECP p456]."
+        }
+    ],
+    "surg_ch69_frenum_vestibule_esthetic": [
+        {
+            "q": "Define frenum.",
+            "a": "A fold of mucous membrane, usually with enclosed muscle fibers, that attaches the lips and cheeks to the alveolar mucosa and/or gingiva and underlying periosteum [CCP p1063; ECP p456]."
+        },
+        {
+            "q": "Define frenectomy.",
+            "a": "Complete removal of the frenum, including its attachment to underlying bone [CCP p1063; ECP p456]."
+        },
+        {
+            "q": "Define frenotomy.",
+            "a": "Incision of the frenum; ECP adds its relocation [CCP p1063; ECP p456]."
+        },
+        {
+            "q": "Which procedure suffices for periodontal purposes?",
+            "a": "Frenotomy [CCP p1063; ECP p456]."
+        },
+        {
+            "q": "When is frenectomy needed?",
+            "a": "In correcting an abnormal diastema between maxillary central incisors [CCP p1063; ECP p456]."
+        },
+        {
+            "q": "When is a frenum a problem?",
+            "a": "When it attaches too close to the marginal gingiva and pulls it from the tooth [CCP p1063]."
+        },
+        {
+            "q": "Name the four types of frenal attachment.",
+            "a": "Mucosal, gingival, papillary and papillary penetrating [ECP p456]."
+        },
+        {
+            "q": "What is a papillary penetrating frenum?",
+            "a": "One inserted from the facial to the palatal papilla [ECP p456]."
+        },
+        {
+            "q": "Where are frenal problems most common?",
+            "a": "On the facial surface between central incisors and in the canine and premolar areas [CCP p1064]."
+        },
+        {
+            "q": "What is held in the hemostat during frenectomy?",
+            "a": "The frenum, to the depth of the vestibule [CCP p1065; ECP p456]."
+        },
+        {
+            "q": "How long does the mucosa take to become intact?",
+            "a": "Usually one month [CCP p1065]."
+        },
+        {
+            "q": "How is a high lingual frenum treated?",
+            "a": "About 2 mm is separated at weekly intervals [CCP p1065]."
+        },
+        {
+            "q": "What deepens the vestibule predictably?",
+            "a": "Free autogenous graft techniques and their variants [CCP p1063]."
+        },
+        {
+            "q": "What did Bohannan show?",
+            "a": "Vestibular deepening without free grafts was not successful years later [CCP p1063]."
+        },
+        {
+            "q": "What are the steps of Clark's vestibuloplasty?",
+            "a": "Horizontal incision, supraperiosteal dissection and suturing the mucosa at the vestibular depth [ECP p459-p460]."
+        },
+        {
+            "q": "Name recent methods of depigmentation.",
+            "a": "Cryotherapy, free gingival autograft and laser therapy [ECP p458]."
+        },
+        {
+            "q": "What must crown lengthening not violate?",
+            "a": "The biologic width [ECP p459]."
+        },
+        {
+            "q": "Name three crown lengthening methods.",
+            "a": "Gingivectomy, apically repositioned flap and orthodontic forced eruption [ECP p459]."
+        },
+        {
+            "q": "What is the main cause of black triangles?",
+            "a": "Loss of papilla height after plaque-associated loss of support [ECP p433]."
+        },
+        {
+            "q": "What is the roll technique?",
+            "a": "Abrams' method of rolling a palatal split flap to augment a ridge [ECP p460]."
         }
     ]
 }

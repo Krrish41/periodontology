@@ -1079,6 +1079,28 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Resection range | Grade II to IV `[p1035]` | Class II or III `[p470]`; also "severe grades II to IV" `[p470]` | Both kept |
 | Tarnow and Fletcher | Named only `[p1033]` | 7 mm falls in both B and C `[p467]` | As printed |
 | Tunnel preparation | Not described in this chapter | Not performed anymore `[p470]`, yet listed as an osteoplasty indication `[p418]` | Differs inside ECP |"""
+            },
+            {
+                "title": "45. Surgical Therapy, Ch 69 Periodontal Plastic Surgery: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Free gingival graft thickness | **1.0-1.5 mm** | `[CCP p1049; ECP p438]` |
+| Shrinkage at 24 weeks | **25%** on bone, **50%** on periosteum | `[CCP p1051]` |
+| Graft vessels | Start day **2-3**, complete day **10** | `[CCP p1050]` |
+| Functional integration | Day **17** | `[CCP p1051]` |
+| Mucogingival line from bone crest | **3 mm** radicular, **5 mm** interdental | `[CCP p1048]` |
+| Semilunar incision | **2-3 mm** short of the papilla tips | `[CCP p1059; ECP p450]` |
+| Pouch size | **10-12 mm** apical, **6-8 mm** to each side | `[CCP p1062]` |
+| GTR better than coronal flap | Recession over **4.98 mm** | `[CCP p1061]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Strip width | 3-5 mm `[p1050]` | About 1 mm `[p438]` | State both |
+| Double-papilla flap | Results often poor `[p1058]` | Predictability fairly good `[p445]` | State both |
+| Palatal incision, connective tissue graft | 5-6 mm from margin `[p1060]` | 2-3 mm `[p450]` | Both kept |
+| Frenotomy | Incision `[p1063]` | Incision and relocation `[p456]` | Both kept |
+| Coronal flap | Mucoperiosteal `[p1058]` | Split at the ends, full apical to the recession `[p449]` | Both kept |
+| Free gingival graft on roots | Predictable coverage `[p1056]` | Lacks predictability `[p434]` | Both kept |"""
             }
         ],
         "comparisons": [],

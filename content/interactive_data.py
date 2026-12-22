@@ -3433,6 +3433,217 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Then odontoplasty and sutures (CCP p1037-p1039; ECP p470)."
             }
         ]
+    },
+    "surg_ch69_mucogingival_principles": {
+        "title": "Criteria for Selecting a Technique",
+        "types": [
+            {
+                "name": "Clean site",
+                "badge": "First",
+                "hemodynamics": "Firm tissue",
+                "summary": "No plaque, calculus or inflammation (CCP p1065)."
+            },
+            {
+                "name": "Blood supply",
+                "badge": "Most significant",
+                "hemodynamics": "Pedicle over free graft",
+                "summary": "The denuded root has none (CCP p1066)."
+            },
+            {
+                "name": "Anatomy",
+                "badge": "Vestibule, donor",
+                "hemodynamics": "Thickness and width",
+                "summary": "Only a free graft creates a vestibule (CCP p1066)."
+            },
+            {
+                "name": "Stability",
+                "badge": "Sutures",
+                "hemodynamics": "Few but firm",
+                "summary": "Lets vessels join graft and bed (CCP p1066)."
+            },
+            {
+                "name": "Minimal trauma",
+                "badge": "Instruments",
+                "hemodynamics": "Sharp, fine",
+                "summary": "Tears and too many sutures cause necrosis (CCP p1066)."
+            }
+        ]
+    },
+    "surg_ch69_attached_gingiva_augmentation": {
+        "title": "Techniques to Widen Attached Gingiva",
+        "types": [
+            {
+                "name": "Free gingival autograft",
+                "badge": "Bjorn, 1963",
+                "hemodynamics": "1.0-1.5 mm",
+                "summary": "Predictable for width (CCP p1048-p1049; ECP p434)."
+            },
+            {
+                "name": "Accordion",
+                "badge": "Rateitschak",
+                "hemodynamics": "Alternate cuts",
+                "summary": "Expands the graft (CCP p1050; ECP p438)."
+            },
+            {
+                "name": "Strip",
+                "badge": "Han",
+                "hemodynamics": "2 or 3 strips",
+                "summary": "Donor site heals in 1 week (CCP p1050; ECP p438)."
+            },
+            {
+                "name": "Free connective tissue graft",
+                "badge": "Edel",
+                "hemodynamics": "Primary closure",
+                "summary": "Better color match (CCP p1052-p1053; ECP p438)."
+            },
+            {
+                "name": "Apically displaced flap",
+                "badge": "Pocket and width",
+                "hemodynamics": "2 mm short of crest",
+                "summary": "Needs vestibular depth (CCP p1053-p1054; ECP p440)."
+            },
+            {
+                "name": "Fenestration",
+                "badge": "Periosteal separation",
+                "hemodynamics": "Scar on bone",
+                "summary": "Small isolated areas (CCP p1054; ECP p441)."
+            },
+            {
+                "name": "Vestibular extension",
+                "badge": "Edlan and Mejchar",
+                "hemodynamics": "Historical",
+                "summary": "Nonkeratinized tissue (CCP p1054; ECP p441)."
+            }
+        ]
+    },
+    "surg_ch69_recession_pedicle_flaps": {
+        "title": "Recession Classes and Pedicle Flaps",
+        "types": [
+            {
+                "name": "Miller I",
+                "badge": "Good to excellent",
+                "hemodynamics": "Short of junction",
+                "summary": "No interdental loss (CCP p1054; ECP p442)."
+            },
+            {
+                "name": "Miller II",
+                "badge": "Good to excellent",
+                "hemodynamics": "To or beyond",
+                "summary": "No interdental loss (CCP p1055; ECP p442)."
+            },
+            {
+                "name": "Miller III",
+                "badge": "Partial coverage",
+                "hemodynamics": "Interdental loss",
+                "summary": "Or malpositioned tooth (CCP p1055; ECP p442)."
+            },
+            {
+                "name": "Miller IV",
+                "badge": "Very poor",
+                "hemodynamics": "Severe loss",
+                "summary": "Or severe malposition (CCP p1055; ECP p442)."
+            },
+            {
+                "name": "Lateral flap",
+                "badge": "Grupe and Warren",
+                "hemodynamics": "1956",
+                "summary": "Isolated denuded root (CCP p1056; ECP p442-p445)."
+            },
+            {
+                "name": "Coronal flap",
+                "badge": "Multiple teeth",
+                "hemodynamics": "Vertical incisions",
+                "summary": "Graft first if gingiva is narrow (CCP p1058-p1059; ECP p449)."
+            },
+            {
+                "name": "Semilunar flap",
+                "badge": "Tarnow",
+                "hemodynamics": "2-3 mm",
+                "summary": "No sutures; maxilla (CCP p1059; ECP p450)."
+            }
+        ]
+    },
+    "surg_ch69_connective_tissue_gtr_coverage": {
+        "title": "Free Grafts, Tunnels and Membranes",
+        "types": [
+            {
+                "name": "Free gingival graft",
+                "badge": "Miller",
+                "hemodynamics": "Butt joint",
+                "summary": "Color may not match (CCP p1056; ECP p450)."
+            },
+            {
+                "name": "Subepithelial graft",
+                "badge": "Langer and Langer",
+                "hemodynamics": "1985",
+                "summary": "Half to two-thirds covered by the flap (CCP p1059-p1060)."
+            },
+            {
+                "name": "Subpedicle graft",
+                "badge": "Nelson",
+                "hemodynamics": "1987",
+                "summary": "Pedicle over the graft (CCP p1060)."
+            },
+            {
+                "name": "Pouch and tunnel",
+                "badge": "Anterior maxilla",
+                "hemodynamics": "10-12 mm deep",
+                "summary": "Thick, stable margin (CCP p1062)."
+            },
+            {
+                "name": "VISTA",
+                "badge": "Multiple teeth",
+                "hemodynamics": "Vestibular incision",
+                "summary": "Subperiosteal tunnel (ECP p452)."
+            },
+            {
+                "name": "GTR",
+                "badge": "Pini-Prato",
+                "hemodynamics": "4 weeks",
+                "summary": "Better beyond 4.98 mm of recession (CCP p1061)."
+            }
+        ]
+    },
+    "surg_ch69_frenum_vestibule_esthetic": {
+        "title": "Frenum and Esthetic Procedures",
+        "types": [
+            {
+                "name": "Frenectomy",
+                "badge": "Complete",
+                "hemodynamics": "With bone attachment",
+                "summary": "Abnormal maxillary diastema (CCP p1063; ECP p456)."
+            },
+            {
+                "name": "Frenotomy",
+                "badge": "Incision",
+                "hemodynamics": "Relocation (ECP)",
+                "summary": "Enough for periodontal purposes (CCP p1063; ECP p456)."
+            },
+            {
+                "name": "Clark's vestibuloplasty",
+                "badge": "Canine to canine",
+                "hemodynamics": "Supraperiosteal",
+                "summary": "Mucosa sutured at the depth (ECP p459-p460)."
+            },
+            {
+                "name": "Crown lengthening",
+                "badge": "Biologic width",
+                "hemodynamics": "Three techniques",
+                "summary": "Improves retention and esthetics (ECP p459)."
+            },
+            {
+                "name": "Depigmentation",
+                "badge": "Esthetic",
+                "hemodynamics": "Laser, cryotherapy",
+                "summary": "Removes hyperpigmentation (ECP p458)."
+            },
+            {
+                "name": "Roll technique",
+                "badge": "Abrams",
+                "hemodynamics": "Palatal split flap",
+                "summary": "Moderate ridge loss (ECP p460)."
+            }
+        ]
     }
 }
 
@@ -7763,6 +7974,202 @@ COMPARISON_PAIRS = [
                 "Shaped at surgery"
             ]
         ]
+    },
+    {
+        "id": "comp_mucogingival_surgery_vs_mucogingival_therapy",
+        "title": "Mucogingival Surgery vs Mucogingival Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Mucogingival (periodontal plastic) surgery**",
+                "**Mucogingival therapy**"
+            ],
+            [
+                "**Scope**",
+                "Surgical procedures only",
+                "Surgical and nonsurgical procedures"
+            ],
+            [
+                "**Example**",
+                "Root coverage, frenectomy",
+                "Also papilla reconstruction by orthodontic or restorative means"
+            ],
+            [
+                "**Relation**",
+                "A part of mucogingival therapy",
+                "The broader term"
+            ]
+        ]
+    },
+    {
+        "id": "comp_free_gingival_vs_free_connective_tissue_autograft",
+        "title": "Free Gingival vs Free Connective Tissue Autograft",
+        "table": [
+            [
+                "**Feature**",
+                "**Free gingival autograft**",
+                "**Free connective tissue autograft**"
+            ],
+            [
+                "**Tissue**",
+                "Epithelium with thin connective tissue",
+                "Connective tissue only"
+            ],
+            [
+                "**Donor wound**",
+                "Open; packed for 1 week",
+                "Closed primarily; first intention"
+            ],
+            [
+                "**Discomfort**",
+                "Greater",
+                "Less"
+            ],
+            [
+                "**Color match**",
+                "Lighter; may not match",
+                "Better"
+            ],
+            [
+                "**First described by**",
+                "Bjorn, 1963",
+                "Edel"
+            ]
+        ]
+    },
+    {
+        "id": "comp_free_gingival_graft_on_periosteum_vs_on_bone",
+        "title": "Free Gingival Graft on Periosteum vs on Bone",
+        "table": [
+            [
+                "**Feature**",
+                "**On periosteum**",
+                "**On denuded bone**"
+            ],
+            [
+                "**Shrinkage at 24 weeks**",
+                "50%",
+                "25%"
+            ],
+            [
+                "**Mobility and swelling**",
+                "More",
+                "Less"
+            ],
+            [
+                "**Hemostasis**",
+                "Less good",
+                "Better"
+            ],
+            [
+                "**Early healing**",
+                "Normal pace",
+                "Lag for the first 2 weeks"
+            ]
+        ]
+    },
+    {
+        "id": "comp_laterally_vs_coronally_displaced_flap",
+        "title": "Laterally vs Coronally Displaced Flap",
+        "table": [
+            [
+                "**Feature**",
+                "**Laterally displaced**",
+                "**Coronally displaced**"
+            ],
+            [
+                "**Donor tissue**",
+                "Beside the defect",
+                "Apical to the defect"
+            ],
+            [
+                "**Number of teeth**",
+                "One or two",
+                "Multiple areas"
+            ],
+            [
+                "**Adjacent tooth**",
+                "Involved; may recede",
+                "Not involved"
+            ],
+            [
+                "**Needs**",
+                "Adjacent attached gingiva and vestibular depth",
+                "Keratinized gingiva apical to the defect, or a graft first"
+            ],
+            [
+                "**Described by**",
+                "Grupe and Warren, 1956",
+                "Semilunar variation: Tarnow"
+            ]
+        ]
+    },
+    {
+        "id": "comp_subepithelial_connective_tissue_graft_vs_gtr_for_root_coverage",
+        "title": "Subepithelial Connective Tissue Graft vs GTR for Root Coverage",
+        "table": [
+            [
+                "**Feature**",
+                "**Subepithelial connective tissue graft**",
+                "**GTR**"
+            ],
+            [
+                "**Second (donor) site**",
+                "Palate",
+                "None"
+            ],
+            [
+                "**Added cost**",
+                "None for donor tissue",
+                "Membrane"
+            ],
+            [
+                "**Second operation**",
+                "No",
+                "Yes, unless the membrane is resorbable"
+            ],
+            [
+                "**Best suited to**",
+                "Large or multiple defects, esthetics",
+                "Single wide, deep recession"
+            ],
+            [
+                "**Described by**",
+                "Langer and Langer, 1985",
+                "Pini-Prato et al."
+            ]
+        ]
+    },
+    {
+        "id": "comp_frenectomy_vs_frenotomy",
+        "title": "Frenectomy vs Frenotomy",
+        "table": [
+            [
+                "**Feature**",
+                "**Frenectomy**",
+                "**Frenotomy**"
+            ],
+            [
+                "**Extent**",
+                "Complete removal",
+                "Incision; ECP adds relocation"
+            ],
+            [
+                "**Attachment to bone**",
+                "Removed",
+                "Not removed"
+            ],
+            [
+                "**Main use**",
+                "Abnormal diastema between maxillary central incisors",
+                "Periodontal purposes; it generally suffices"
+            ],
+            [
+                "**Result**",
+                "Frenum gone",
+                "Zone of attached gingiva between margin and frenum"
+            ]
+        ]
     }
 ]
 
@@ -8571,6 +8978,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "One root under each crown with an embrasure between them.",
         "diagnosis": "Bicuspidization (root separation).",
         "viva_pearl": "All roots are kept; in ECP hemisection removes one (CCP p1036; ECP p470)."
+    },
+    {
+        "id": "spot_miller_recession",
+        "title": "Root Exposed Beyond the Mucogingival Junction with Full Papillae",
+        "clue": "No loss of interdental bone or soft tissue.",
+        "diagnosis": "Miller class II recession.",
+        "viva_pearl": "Prognosis for coverage is good to excellent (CCP p1055; ECP p442)."
+    },
+    {
+        "id": "spot_free_gingival_graft",
+        "title": "Pale Patch of Firm Tissue Apical to Lower Incisors",
+        "clue": "A matching rectangular wound on the palate.",
+        "diagnosis": "Free gingival autograft.",
+        "viva_pearl": "Ideal thickness is 1.0 to 1.5 mm; expect 50% shrinkage on periosteum (CCP p1049, p1051)."
+    },
+    {
+        "id": "spot_semilunar_flap",
+        "title": "Curved Incision Above a Receded Upper Canine Margin",
+        "clue": "Ends 2 to 3 mm short of the papilla tips; no sutures.",
+        "diagnosis": "Semilunar coronally displaced flap (Tarnow).",
+        "viva_pearl": "Its blood supply comes only from the papillae (CCP p1059; ECP p450)."
+    },
+    {
+        "id": "spot_frenectomy_hemostat",
+        "title": "Hemostat Clamped on the Upper Labial Frenum",
+        "clue": "Incisions follow its upper and under surfaces.",
+        "diagnosis": "Frenectomy.",
+        "viva_pearl": "The triangular piece comes out with the hemostat and exposes fibers on bone (CCP p1065; ECP p458)."
     }
 ]
 

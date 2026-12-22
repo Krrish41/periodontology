@@ -2774,18 +2774,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 75,
-    "readingTime": "75 min read",
+    "id": "mucogingival-periodontal-plastic-surgery-definitions-problems-objectives-selection",
+    "title": "Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection",
+    "category": "Surgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 147,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/mucogingival-periodontal-plastic-surgery-definitions-problems-objectives-selection",
+    "order": 147,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "mucogingival-periodontal-plastic-surgery-definitions-problems-objectives-selection"
+    ]
+  },
+  {
+    "id": "techniques-to-increase-attached-gingiva-free-gingival-graft-healing-apical-displacement",
+    "title": "Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement",
+    "category": "Surgical Therapy",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 148,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/techniques-to-increase-attached-gingiva-free-gingival-graft-healing-apical-displacement",
+    "order": 148,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "techniques-to-increase-attached-gingiva-free-gingival-graft-healing-apical-displacement"
+    ]
+  },
+  {
+    "id": "gingival-recession-classification-pedicle-flaps-for-root-coverage",
+    "title": "Gingival Recession: Classification & Pedicle Flaps for Root Coverage",
+    "category": "Surgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 149,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/gingival-recession-classification-pedicle-flaps-for-root-coverage",
+    "order": 149,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "gingival-recession-classification-pedicle-flaps-for-root-coverage"
+    ]
+  },
+  {
+    "id": "root-coverage-with-free-grafts-subepithelial-connective-tissue-graft-tunnel-gtr",
+    "title": "Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR",
+    "category": "Surgical Therapy",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 150,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/root-coverage-with-free-grafts-subepithelial-connective-tissue-graft-tunnel-gtr",
+    "order": 150,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "root-coverage-with-free-grafts-subepithelial-connective-tissue-graft-tunnel-gtr"
+    ]
+  },
+  {
+    "id": "frenectomy-vestibular-deepening-other-periodontal-plastic-procedures",
+    "title": "Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures",
+    "category": "Surgical Therapy",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 151,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/frenectomy-vestibular-deepening-other-periodontal-plastic-procedures",
+    "order": 151,
+    "tags": [
+      "Surgical Therapy",
+      "perio",
+      "frenectomy-vestibular-deepening-other-periodontal-plastic-procedures"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 76,
+    "readingTime": "76 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 152,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 147,
+    "order": 152,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
