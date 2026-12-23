@@ -13678,6 +13678,293 @@ _SCHEMATICS = {
 <text x="548" y="352" font-size="10" fill="#1e293b" text-anchor="middle">chemical waste</text>
 <text x="548" y="366" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Landfill</text>
 <text x="320" y="390" font-size="10" fill="#1e293b" text-anchor="middle">Red and yellow: microbiology waste.  Red and blue: tubing, catheters.</text>
+</svg>""",
+    "impl_ecp47_definitions_classification": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Types of Dental Implant by Shape and Form (after ECP p489)</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Also listed: intramucosal inserts and the endodontic stabilizer</text>
+<text x="85" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Endosteal</text>
+<text x="85" y="66" font-size="9.5" fill="#1e293b" text-anchor="middle">Root form</text>
+<rect x="23" y="112" width="124" height="20" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<rect x="23" y="132" width="124" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="23" y="132" width="124" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="76" y="84" width="18" height="34" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<text x="242" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Endosteal</text>
+<text x="242" y="66" font-size="9.5" fill="#1e293b" text-anchor="middle">Blade</text>
+<rect x="180" y="112" width="124" height="20" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<rect x="180" y="132" width="124" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="180" y="132" width="124" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="233" y="84" width="18" height="34" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<text x="398" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Subperiosteal</text>
+<text x="398" y="66" font-size="9.5" fill="#1e293b" text-anchor="middle">Frame on bone</text>
+<rect x="336" y="112" width="124" height="20" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<rect x="336" y="132" width="124" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="336" y="132" width="124" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="389" y="84" width="18" height="34" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<text x="555" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Transosteal</text>
+<text x="555" y="66" font-size="9.5" fill="#1e293b" text-anchor="middle">Through the bone</text>
+<rect x="493" y="112" width="124" height="20" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<rect x="493" y="132" width="124" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="493" y="132" width="124" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="546" y="84" width="18" height="34" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M69.0,118.0 L63.0,123.2 L69.0,128.5 L63.0,133.7 L69.0,138.9 L63.0,144.2 L69.0,149.4 L63.0,154.6 L69.0,159.9 L63.0,165.1 L69.0,170.3 L63.0,175.6 L69.0,180.8 L63.0,186.0 L69.0,191.3 L63.0,196.5 L72.2,208.0 L97.8,208.0 L107.0,196.5 L101.0,191.3 L107.0,186.0 L101.0,180.8 L107.0,175.6 L101.0,170.3 L107.0,165.1 L101.0,159.9 L107.0,154.6 L101.0,149.4 L107.0,144.2 L101.0,138.9 L107.0,133.7 L101.0,128.5 L107.0,123.2 L101.0,118.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M236,118 H248 V150 H294 V205 H278 V170 H262 V205 H222 V170 H206 V205 H190 V150 H236 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M336,132 H460" fill="none" stroke="#334155" stroke-width="6" />
+<rect x="389" y="112" width="18" height="20" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M340,132 V146 M456,132 V146" fill="none" stroke="#334155" stroke-width="4" />
+<rect x="549" y="112" width="12" height="140" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<rect x="505" y="252" width="100" height="9" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<rect x="518" y="200" width="8" height="52" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<rect x="584" y="200" width="8" height="52" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<text x="85" y="278" font-size="9.5" fill="#1e293b" text-anchor="middle">Rotation symmetry</text>
+<text x="242" y="278" font-size="9.5" fill="#1e293b" text-anchor="middle">Extension implant,</text>
+<text x="242" y="290" font-size="9.5" fill="#1e293b" text-anchor="middle">conventional or vented</text>
+<text x="398" y="278" font-size="9.5" fill="#1e293b" text-anchor="middle">Rests on bone</text>
+<text x="398" y="290" font-size="9.5" fill="#1e293b" text-anchor="middle">under the periosteum</text>
+<text x="555" y="278" font-size="9.5" fill="#1e293b" text-anchor="middle">Plate below the mandible,</text>
+<text x="555" y="290" font-size="9.5" fill="#1e293b" text-anchor="middle">posts pass through</text>
+<rect x="16" y="304" width="197.333" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="114.667" y="323" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Root form designs</text>
+<text x="114.667" y="335" font-size="8.5" fill="#1e293b" text-anchor="middle">Tapering, cylinder, pin,</text>
+<text x="114.667" y="346" font-size="8.5" fill="#1e293b" text-anchor="middle">screw, basket, hollow cylinder</text>
+<rect x="221.333" y="304" width="197.333" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="320" y="323" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Surfaces</text>
+<text x="320" y="335" font-size="8.5" fill="#1e293b" text-anchor="middle">Plasma-sprayed, blasted and</text>
+<text x="320" y="346" font-size="8.5" fill="#1e293b" text-anchor="middle">etched, laser, hydroxyapatite</text>
+<rect x="426.667" y="304" width="197.333" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="525.333" y="323" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Titanium alloy</text>
+<text x="525.333" y="335" font-size="8.5" fill="#1e293b" text-anchor="middle">Titanium 90, aluminum 6,</text>
+<text x="525.333" y="346" font-size="8.5" fill="#1e293b" text-anchor="middle">vanadium 4 percent</text>
+</svg>""",
+    "impl_ecp47_interface_healing": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone Quality of Lekholm and Zarb, and Healing (after ECP p491, p493)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Core lies inside the compact layer</text>
+<text x="85" y="54" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Type I</text>
+<path d="M39,204 V104 Q85,54.0 131,104 V204 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.6" />
+<text x="85" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle">All compact</text>
+<text x="85" y="238" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">5 months</text>
+<text x="242" y="54" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Type II</text>
+<path d="M196,204 V104 Q242,54.0 288,104 V204 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.6" />
+<path d="M212,188 V120 Q242,73.2 272,120 V188 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1" />
+<circle cx="218" cy="124" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="227" cy="124" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="236" cy="124" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="245" cy="124" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="254" cy="124" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="263" cy="124" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="222" cy="133" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="231" cy="133" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="240" cy="133" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="249" cy="133" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="258" cy="133" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="267" cy="133" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="218" cy="142" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="227" cy="142" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="236" cy="142" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="245" cy="142" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="254" cy="142" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="263" cy="142" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="222" cy="151" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="231" cy="151" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="240" cy="151" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="249" cy="151" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="258" cy="151" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="267" cy="151" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="218" cy="160" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="227" cy="160" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="236" cy="160" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="245" cy="160" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="254" cy="160" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="263" cy="160" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="222" cy="169" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="231" cy="169" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="240" cy="169" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="249" cy="169" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="258" cy="169" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="267" cy="169" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="218" cy="178" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="227" cy="178" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="236" cy="178" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="245" cy="178" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="254" cy="178" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="263" cy="178" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<text x="242" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle">Thick cortex, dense core</text>
+<text x="242" y="238" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">3 to 4 months</text>
+<text x="398" y="54" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Type III</text>
+<path d="M352,204 V104 Q398,54.0 444,104 V204 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.6" />
+<path d="M358,198 V110 Q398,61.2 438,110 V198 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1" />
+<circle cx="364" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="373" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="382" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="391" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="400" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="409" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="418" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="427" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="368" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="377" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="386" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="395" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="404" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="413" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="422" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="431" cy="123" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="364" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="373" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="382" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="391" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="400" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="409" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="418" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="427" cy="132" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="368" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="377" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="386" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="395" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="404" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="413" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="422" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="431" cy="141" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="364" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="373" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="382" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="391" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="400" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="409" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="418" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="427" cy="150" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="368" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="377" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="386" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="395" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="404" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="413" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="422" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="431" cy="159" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="364" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="373" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="382" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="391" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="400" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="409" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="418" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="427" cy="168" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="368" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="377" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="386" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="395" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="404" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="413" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="422" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="431" cy="177" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="364" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="373" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="382" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="391" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="400" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="409" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="418" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="427" cy="186" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<text x="398" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle">Thin cortex, dense core</text>
+<text x="398" y="238" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">6 months</text>
+<text x="555" y="54" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Type IV</text>
+<path d="M509,204 V104 Q555,54.0 601,104 V204 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.6" />
+<path d="M515,198 V110 Q555,61.2 595,110 V198 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1" />
+<circle cx="521" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="541" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="561" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="581" cy="114" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="521" cy="134" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="541" cy="134" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="561" cy="134" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="581" cy="134" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="521" cy="154" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="541" cy="154" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="561" cy="154" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="581" cy="154" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="521" cy="174" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="541" cy="174" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="561" cy="174" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<circle cx="581" cy="174" r="2.2" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" />
+<text x="555" y="222" font-size="9.5" fill="#1e293b" text-anchor="middle">Thin cortex, sparse core</text>
+<text x="555" y="238" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">8 months</text>
+<text x="320" y="266" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How the gap around the implant fills</text>
+<rect x="16" y="280" width="138.5" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="85.25" y="302.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Blood clot</text>
+<text x="85.25" y="314.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibrin scaffold</text>
+<rect x="172.5" y="280" width="138.5" height="50" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="241.75" y="297" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Capillaries</text>
+<text x="241.75" y="309" font-size="8.5" fill="#1e293b" text-anchor="middle">Hematoma remodeled</text>
+<text x="241.75" y="320" font-size="8.5" fill="#1e293b" text-anchor="middle">in 7 to 14 days</text>
+<rect x="329" y="280" width="138.5" height="50" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="398.25" y="297" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Woven bone</text>
+<text x="398.25" y="309" font-size="8.5" fill="#1e293b" text-anchor="middle">Wide gap, 50 to 100</text>
+<text x="398.25" y="320" font-size="8.5" fill="#1e293b" text-anchor="middle">micrometers a day</text>
+<rect x="485.5" y="280" width="138.5" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="554.75" y="302.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Lamellar bone</text>
+<text x="554.75" y="314.5" font-size="8.5" fill="#1e293b" text-anchor="middle">In about 2 months</text>
+<line x1="154.5" y1="305" x2="172.5" y2="305" stroke="#475569" stroke-width="1.6"/>
+<polygon points="172.5,305 165.5,302.0 165.5,308.0" fill="#475569"/>
+<line x1="311" y1="305" x2="329" y2="305" stroke="#475569" stroke-width="1.6"/>
+<polygon points="329,305 322.0,302.0 322.0,308.0" fill="#475569"/>
+<line x1="467.5" y1="305" x2="485.5" y2="305" stroke="#475569" stroke-width="1.6"/>
+<polygon points="485.5,305 478.5,302.0 478.5,308.0" fill="#475569"/>
+<rect x="16" y="342" width="608" height="36" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5" />
+<text x="320" y="357.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Narrow gap: no callus, direct lamellar bridging</text>
+<text x="320" y="369.5" font-size="8.5" fill="#1e293b" text-anchor="middle">About 1 micrometer a day; needs a stable implant and a good blood supply</text>
+</svg>""",
+    "impl_ecp47_planning_surgery": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Space Rules for Implants (after ECP p493, p496)</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Standard implant about 4.0 mm in diameter; wide implants need more, narrow ones less</text>
+<text x="165" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">One implant between two teeth</text>
+<text x="470" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Two implants between two teeth</text>
+<rect x="30" y="170" width="270" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="30" y="170" width="270" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="330" y="170" width="290" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="330" y="170" width="290" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<path d="M56.0,130 Q75,120 94.0,130 Q101.0,149.2 94.0,166 H56.0 Q49.0,149.2 56.0,130 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M56.0,166 H94.0 Q91.0,216.4 75,250 Q59.0,216.4 56.0,166 Z" fill="#fef3c7" stroke="#334155" stroke-width="1.2" />
+<path d="M236.0,130 Q255,120 274.0,130 Q281.0,149.2 274.0,166 H236.0 Q229.0,149.2 236.0,130 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M236.0,166 H274.0 Q271.0,216.4 255,250 Q239.0,216.4 236.0,166 Z" fill="#fef3c7" stroke="#334155" stroke-width="1.2" />
+<path d="M346.0,130 Q365,120 384.0,130 Q391.0,149.2 384.0,166 H346.0 Q339.0,149.2 346.0,130 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M346.0,166 H384.0 Q381.0,216.4 365,250 Q349.0,216.4 346.0,166 Z" fill="#fef3c7" stroke="#334155" stroke-width="1.2" />
+<path d="M566.0,130 Q585,120 604.0,130 Q611.0,149.2 604.0,166 H566.0 Q559.0,149.2 566.0,130 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M566.0,166 H604.0 Q601.0,216.4 585,250 Q569.0,216.4 566.0,166 Z" fill="#fef3c7" stroke="#334155" stroke-width="1.2" />
+<rect x="152" y="134" width="26" height="36" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M149.0,170.0 L143.0,175.5 L149.0,181.1 L143.0,186.6 L149.0,192.1 L143.0,197.6 L149.0,203.2 L143.0,208.7 L149.0,214.2 L143.0,219.7 L149.0,225.3 L143.0,230.8 L149.0,236.3 L143.0,241.8 L152.2,254.0 L177.8,254.0 L187.0,241.8 L181.0,236.3 L187.0,230.8 L181.0,225.3 L187.0,219.7 L181.0,214.2 L187.0,208.7 L181.0,203.2 L187.0,197.6 L181.0,192.1 L187.0,186.6 L181.0,181.1 L187.0,175.5 L181.0,170.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<rect x="425" y="134" width="26" height="36" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M422.0,170.0 L416.0,175.5 L422.0,181.1 L416.0,186.6 L422.0,192.1 L416.0,197.6 L422.0,203.2 L416.0,208.7 L422.0,214.2 L416.0,219.7 L422.0,225.3 L416.0,230.8 L422.0,236.3 L416.0,241.8 L425.2,254.0 L450.8,254.0 L460.0,241.8 L454.0,236.3 L460.0,230.8 L454.0,225.3 L460.0,219.7 L454.0,214.2 L460.0,208.7 L454.0,203.2 L460.0,197.6 L454.0,192.1 L460.0,186.6 L454.0,181.1 L460.0,175.5 L454.0,170.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<rect x="499" y="134" width="26" height="36" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M496.0,170.0 L490.0,175.5 L496.0,181.1 L490.0,186.6 L496.0,192.1 L490.0,197.6 L496.0,203.2 L490.0,208.7 L496.0,214.2 L490.0,219.7 L496.0,225.3 L490.0,230.8 L496.0,236.3 L490.0,241.8 L499.2,254.0 L524.8,254.0 L534.0,241.8 L528.0,236.3 L534.0,230.8 L528.0,225.3 L534.0,219.7 L528.0,214.2 L534.0,208.7 L528.0,203.2 L534.0,197.6 L528.0,192.1 L534.0,186.6 L528.0,181.1 L534.0,175.5 L528.0,170.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<line x1="99" y1="106" x2="99" y2="118" stroke="#b91c1c" stroke-width="1.4"/>
+<line x1="231" y1="106" x2="231" y2="118" stroke="#b91c1c" stroke-width="1.4"/>
+<line x1="99" y1="112" x2="231" y2="112" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="165" y="106" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">7 mm</text>
+<line x1="389" y1="106" x2="389" y2="118" stroke="#b91c1c" stroke-width="1.4"/>
+<line x1="561" y1="106" x2="561" y2="118" stroke="#b91c1c" stroke-width="1.4"/>
+<line x1="389" y1="112" x2="561" y2="112" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="475" y="106" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">14 mm</text>
+<text x="475" y="215" font-size="9" fill="#1e293b" text-anchor="middle"></text>
+<line x1="97" y1="276" x2="143" y2="276" stroke="#15803d" stroke-width="1.6"/>
+<text x="120" y="272" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">1 to 1.5 mm</text>
+<text x="120" y="287" font-size="9" fill="#15803d" text-anchor="middle">of bone</text>
+<rect x="16" y="306" width="146" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="89" y="325" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Restorative stack</text>
+<text x="89" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">7 mm interocclusal space</text>
+<text x="89" y="348" font-size="8.5" fill="#1e293b" text-anchor="middle">(external hex)</text>
+<rect x="170" y="306" width="146" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="243" y="330.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">One-stage</text>
+<text x="243" y="342.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Head 2 to 3 mm above bone</text>
+<rect x="324" y="306" width="146" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="397" y="325" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Two-stage, buried</text>
+<text x="397" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Mandible 2 to 3 months</text>
+<text x="397" y="348" font-size="8.5" fill="#1e293b" text-anchor="middle">Maxilla 4 to 6 months</text>
+<rect x="478" y="306" width="146" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="551" y="325" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Torque</text>
+<text x="551" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Too little: loosens</text>
+<text x="551" y="348" font-size="8.5" fill="#1e293b" text-anchor="middle">Too much: breaks</text>
 </svg>"""
 }
 
@@ -29924,6 +30211,188 @@ FLASHCARDS = {
         {
             "q": "Where does incineration ash go?",
             "a": "Black, municipal landfill [ECP p529]."
+        }
+    ],
+    "impl_ecp47_definitions_classification": [
+        {
+            "q": "Define a dental implant.",
+            "a": "A permucosal, biocompatible and biofunctional device placed on or within the bone to support a fixed or removable prosthesis [ECP p487]."
+        },
+        {
+            "q": "What does the oral implant complex include besides the implant?",
+            "a": "Supportive bone, soft tissues and the prosthetic suprastructure [ECP p487]."
+        },
+        {
+            "q": "Who described the five eras of implant dentistry?",
+            "a": "Marshall, 1987 [ECP p487]."
+        },
+        {
+            "q": "Who gave the first clinical demonstration on implants?",
+            "a": "Payne, 1898 [ECP p487]."
+        },
+        {
+            "q": "When does the contemporary era begin?",
+            "a": "1978 [ECP p487]."
+        },
+        {
+            "q": "Which metal was used in the first screw type implants of the modern era?",
+            "a": "Vitallium [ECP p487]."
+        },
+        {
+            "q": "Classify implants by shape and form.",
+            "a": "Endosteal, subperiosteal, transosteal, intramucosal inserts and endodontic stabilizer [ECP p489]."
+        },
+        {
+            "q": "Classify implants by surface.",
+            "a": "Plasma-sprayed, sand-blasted and etched, laser-roughened, hydroxyapatite-coated [ECP p489]."
+        },
+        {
+            "q": "What is the composition of the titanium alloy?",
+            "a": "Titanium 90%, aluminum 6%, vanadium 4% [ECP p489]."
+        },
+        {
+            "q": "What is the composition of the stainless steel used?",
+            "a": "Iron 70%, chromium 18%, nickel 12% [ECP p489]."
+        },
+        {
+            "q": "Name two blade designs.",
+            "a": "Conventional and vented [ECP p489]."
+        },
+        {
+            "q": "Name three inert ceramics.",
+            "a": "Aluminum oxide, zirconia, titanium oxide [ECP p489]."
+        },
+        {
+            "q": "Name four implant systems.",
+            "a": "Branemark, ITI, IMZ, Core-Vent [ECP p490]."
+        },
+        {
+            "q": "Which form of titanium is the unalloyed form?",
+            "a": "Alpha titanium [ECP p496]."
+        }
+    ],
+    "impl_ecp47_interface_healing": [
+        {
+            "q": "Define osseointegration.",
+            "a": "A direct structural and functional connection between ordered living bone and the surface of the load carrying implant [ECP p488]."
+        },
+        {
+            "q": "How does epithelium attach to titanium?",
+            "a": "By hemidesmosomes and basal lamina [ECP p488]."
+        },
+        {
+            "q": "Why are collagen fibers parallel to the implant?",
+            "a": "There is no cementum for them to insert into [ECP p488]."
+        },
+        {
+            "q": "Name three bone implant interfaces.",
+            "a": "Fibro-osseous integration, osseointegration, bioactive integration [ECP p488]."
+        },
+        {
+            "q": "Why is fibro-osseous integration not desirable?",
+            "a": "The union is weak [ECP p488]."
+        },
+        {
+            "q": "What forms a bioactive bond?",
+            "a": "Bone collagen and the hydroxyapatite crystals of the implant [ECP p488]."
+        },
+        {
+            "q": "Where is the bone crest around a threaded implant?",
+            "a": "At or about the first thread [ECP p488]."
+        },
+        {
+            "q": "Can an implant be moved orthodontically?",
+            "a": "No, it is rigid as if ankylosed [ECP p488]."
+        },
+        {
+            "q": "Who classified bone quality into four types?",
+            "a": "Lekholm and Zarb [ECP p491]."
+        },
+        {
+            "q": "Describe type I bone.",
+            "a": "Homogenous compact bone with less blood supply, about 5 months to integrate [ECP p491]."
+        },
+        {
+            "q": "Which type needs the longest healing?",
+            "a": "Type IV, 8 months [ECP p491]."
+        },
+        {
+            "q": "Which type integrates in 3 to 4 months?",
+            "a": "Type II [ECP p491]."
+        },
+        {
+            "q": "At what rate does lamellar bone bridge a narrow gap?",
+            "a": "About 1 micrometer a day [ECP p493]."
+        },
+        {
+            "q": "How soon is the hematoma remodeled?",
+            "a": "In 7 to 14 days [ECP p493]."
+        },
+        {
+            "q": "How much direct bone contact do screw implants show?",
+            "a": "56% to 85% [ECP p493]."
+        },
+        {
+            "q": "What lies on implant areas without bone?",
+            "a": "Adipose cells, with no fibrous layer [ECP p493]."
+        }
+    ],
+    "impl_ecp47_planning_surgery": [
+        {
+            "q": "State three indications for implants.",
+            "a": "Edentulous jaws, partially edentulous spans, single tooth loss [ECP p490]."
+        },
+        {
+            "q": "Name four absolute contraindications in ECP.",
+            "a": "Uncontrolled diabetes, blood dyscrasias, regional malignancy, severe psychologic disorders [ECP p490]."
+        },
+        {
+            "q": "Name three intraoral contraindications.",
+            "a": "Xerostomia, macroglossia, unfavorable interarch relationship [ECP p490]."
+        },
+        {
+            "q": "How is distortion on a panoramic film managed?",
+            "a": "With templates carrying metal spheres [ECP p490]."
+        },
+        {
+            "q": "How much bone must surround an implant?",
+            "a": "At least 1 to 1.5 mm on all surfaces [ECP p493]."
+        },
+        {
+            "q": "What space is needed for one implant between two teeth?",
+            "a": "7 mm [ECP p493]."
+        },
+        {
+            "q": "What space do two 4.0 mm implants need between teeth?",
+            "a": "14 mm [ECP p496]."
+        },
+        {
+            "q": "What interocclusal space does an external hex implant need?",
+            "a": "7 mm [ECP p493]."
+        },
+        {
+            "q": "What is the ideal gingival biotype?",
+            "a": "Thick [ECP p493]."
+        },
+        {
+            "q": "How far does a one-stage implant stand above bone?",
+            "a": "About 2 to 3 mm [ECP p491]."
+        },
+        {
+            "q": "Why is esthetic zone tissue not thinned?",
+            "a": "To keep the metal collar hidden [ECP p491]."
+        },
+        {
+            "q": "How long is a two-stage implant left buried?",
+            "a": "Mandible 2 to 3 months, maxilla about 4 to 6 months [ECP p491]."
+        },
+        {
+            "q": "What does inadequate torque cause?",
+            "a": "Loosening of the abutment [ECP p494]."
+        },
+        {
+            "q": "Name three stage 1 surgical complications.",
+            "a": "Hemorrhage, neurosensory disturbance, implant malposition [ECP p494]."
         }
     ]
 }

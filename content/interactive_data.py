@@ -8310,6 +8310,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Category 6 (ECP p529)."
             }
         ]
+    },
+    "impl_ecp47_definitions_classification": {
+        "title": "Name the Implant",
+        "types": [
+            {
+                "name": "Screw within bone",
+                "badge": "Endosteal, root form",
+                "hemodynamics": "Rotation symmetry",
+                "summary": "Most used shape group (ECP p489)."
+            },
+            {
+                "name": "Flat plate within bone",
+                "badge": "Endosteal, blade",
+                "hemodynamics": "Extension implant",
+                "summary": "Conventional or vented (ECP p489)."
+            },
+            {
+                "name": "Frame on the bone",
+                "badge": "Subperiosteal",
+                "hemodynamics": "Under the periosteum",
+                "summary": "Listed form (ECP p489)."
+            },
+            {
+                "name": "Insert in mucosa",
+                "badge": "Intramucosal",
+                "hemodynamics": "Submucosal or subdermal",
+                "summary": "Listed form (ECP p489)."
+            }
+        ]
+    },
+    "impl_ecp47_interface_healing": {
+        "title": "Bone Type and Waiting Time",
+        "types": [
+            {
+                "name": "Type I",
+                "badge": "All compact bone",
+                "hemodynamics": "About 5 months",
+                "summary": "Less blood supply (ECP p491)."
+            },
+            {
+                "name": "Type II",
+                "badge": "Thick cortex, dense core",
+                "hemodynamics": "3 to 4 months",
+                "summary": "Shortest (ECP p491)."
+            },
+            {
+                "name": "Type III",
+                "badge": "Thin cortex, dense core",
+                "hemodynamics": "6 months",
+                "summary": "Before loading (ECP p491)."
+            },
+            {
+                "name": "Type IV",
+                "badge": "Thin cortex, sparse core",
+                "hemodynamics": "8 months",
+                "summary": "Longest (ECP p491)."
+            }
+        ]
+    },
+    "impl_ecp47_planning_surgery": {
+        "title": "Can an Implant Be Placed?",
+        "types": [
+            {
+                "name": "7 mm between two teeth",
+                "badge": "One standard implant",
+                "hemodynamics": "1 to 1.5 mm bone around",
+                "summary": "Minimum space (ECP p493)."
+            },
+            {
+                "name": "14 mm between two teeth",
+                "badge": "Two standard implants",
+                "hemodynamics": "4.0 mm diameter",
+                "summary": "MCQ 2 (ECP p496)."
+            },
+            {
+                "name": "Poor bone quality",
+                "badge": "Two-stage surgery",
+                "hemodynamics": "Buried healing",
+                "summary": "Preferred (ECP p491)."
+            },
+            {
+                "name": "Uncontrolled diabetes",
+                "badge": "Contraindicated",
+                "hemodynamics": "Relative in CCP p1138",
+                "summary": "Absolute in ECP (ECP p490)."
+            }
+        ]
     }
 }
 
@@ -20040,6 +20127,174 @@ COMPARISON_PAIRS = [
                 "Landfill"
             ]
         ]
+    },
+    {
+        "id": "comp_root_form_vs_blade_implant",
+        "title": "Root Form vs Blade Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Root form**",
+                "**Blade**"
+            ],
+            [
+                "**Geometry**",
+                "Rotation symmetry",
+                "Extension implant"
+            ],
+            [
+                "**Designs**",
+                "Tapering, cylinder, pin, screw, basket, hollow cylinder",
+                "Conventional, vented"
+            ],
+            [
+                "**Direct bone contact**",
+                "56% to 85% (screw type)",
+                "46% to 82% (Linkow blade)"
+            ]
+        ]
+    },
+    {
+        "id": "comp_endosteal_vs_subperiosteal_vs_transosteal_implant",
+        "title": "Endosteal vs Subperiosteal vs Transosteal Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Endosteal**",
+                "**Subperiosteal**",
+                "**Transosteal**"
+            ],
+            [
+                "**Position (extra: from the names)**",
+                "Within bone",
+                "On bone, under periosteum",
+                "Through the bone"
+            ],
+            [
+                "**Example in the text**",
+                "Root form and blade",
+                "Frame extended to the external oblique region",
+                "None described"
+            ]
+        ]
+    },
+    {
+        "id": "comp_fibro_osseous_integration_vs_osseointegration_vs_bioactive_integration",
+        "title": "Fibro-osseous Integration vs Osseointegration vs Bioactive Integration",
+        "table": [
+            [
+                "**Feature**",
+                "**Fibro-osseous**",
+                "**Osseointegration**",
+                "**Bioactive**"
+            ],
+            [
+                "**Between implant and bone**",
+                "Dense collagenous tissue",
+                "Nothing: direct contact",
+                "Bond of bone collagen with hydroxyapatite"
+            ],
+            [
+                "**Union**",
+                "Weak",
+                "Structural and functional",
+                "Physicochemical"
+            ],
+            [
+                "**Desirable**",
+                "No",
+                "Yes",
+                "Not stated"
+            ]
+        ]
+    },
+    {
+        "id": "comp_narrow_vs_wide_gap_healing_around_an_implant",
+        "title": "Narrow vs Wide Gap Healing around an Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Narrow gap**",
+                "**Wide gap**"
+            ],
+            [
+                "**Fracture comparison**",
+                "Primary healing",
+                "Secondary healing"
+            ],
+            [
+                "**Callus**",
+                "None",
+                "Fibrous and bony"
+            ],
+            [
+                "**First bone**",
+                "Lamellar",
+                "Woven"
+            ],
+            [
+                "**Rate**",
+                "About 1 micrometer a day",
+                "About 50 to 100 micrometers a day"
+            ]
+        ]
+    },
+    {
+        "id": "comp_implant_contraindications_ecp_vs_ccp",
+        "title": "Implant Contraindications: ECP vs CCP",
+        "table": [
+            [
+                "**Condition**",
+                "**ECP**",
+                "**CCP**"
+            ],
+            [
+                "**Uncontrolled diabetes**",
+                "Absolute",
+                "Relative"
+            ],
+            [
+                "**Immunosuppressants**",
+                "Absolute (long term)",
+                "Relative"
+            ],
+            [
+                "**Jaw radiation**",
+                "Absolute if osteoradionecrosis is likely",
+                "Relative or absolute"
+            ],
+            [
+                "**Alcohol, drug addiction**",
+                "Absolute",
+                "Absolute"
+            ],
+            [
+                "**Severe psychologic disorder**",
+                "Absolute",
+                "Absolute"
+            ]
+        ]
+    },
+    {
+        "id": "comp_inadequate_torque_vs_over_torque",
+        "title": "Inadequate Torque vs Over Torque",
+        "table": [
+            [
+                "**Feature**",
+                "**Inadequate torque**",
+                "**Over torque**"
+            ],
+            [
+                "**Result**",
+                "Loose abutment",
+                "Broken screw, microfracture of bone"
+            ],
+            [
+                "**Stage**",
+                "Stage 2",
+                "Stage 2"
+            ]
+        ]
     }
 ]
 
@@ -21583,6 +21838,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Taken out with the instrument load.",
         "diagnosis": "Browne's tube, a chemical indicator.",
         "viva_pearl": "Shows 121 C was held for 15 minutes (ECP p526)."
+    },
+    {
+        "id": "spot_implant_blade_vented",
+        "title": "Flat Metal Plate with Openings, Post on Top",
+        "clue": "Placed inside the jaw bone.",
+        "diagnosis": "Vented blade implant.",
+        "viva_pearl": "An extension implant, not root form (ECP p489)."
+    },
+    {
+        "id": "spot_opg_metal_spheres",
+        "title": "Panoramic Film with Small Round Metal Balls over the Ridge",
+        "clue": "Taken before implant planning.",
+        "diagnosis": "Template with metal spheres.",
+        "viva_pearl": "Used to eliminate the distortion problem (ECP p490)."
     }
 ]
 

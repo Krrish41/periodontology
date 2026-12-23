@@ -1852,6 +1852,27 @@ Points that do not agree inside **ECP Reference**:
 | Antiseptic | Safe on skin and mucosa `[p522]` | Answer key of MCQ 1 marks "nonliving tissues" `[p530]`; probably a key error |
 | Gases | Includes beta-propiolactone `[p523 list]` | Flowchart gives plasma instead `[p523]` |
 | Browne's tube in the oven | Green after 1 hour at 160 C `[p524]` | Oven needs 2 hours at 160 C `[p524]` |"""
+            },
+            {
+                "title": "79. Dental Implants Overview (ECP Ch 47): Types, Bone Quality & Space",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Eras** | Marshall 1987: ancient, medieval, foundation, modern, contemporary (1978) | `[ECP p487]` |
+| **By form** | Endosteal, subperiosteal, transosteal, intramucosal, endodontic stabilizer | `[ECP p489]` |
+| **Titanium alloy** | Titanium 90%, aluminum 6%, vanadium 4% | `[ECP p489]` |
+| **Interfaces** | Fibro-osseous, osseointegration, bioactive | `[ECP p488]` |
+| **Bone types I to IV** | 5; 3 to 4; 6; 8 months | `[ECP p491]` |
+| **Bone contact** | Screw 56% to 85%; blade 46% to 82% | `[ECP p493]` |
+| **Space** | 7 mm for one, 14 mm for two; 7 mm interocclusal | `[ECP p493, p496]` |
+
+Where **ECP** and **CCP** differ:
+
+| Topic | ECP Reference | CCP Reference |
+|---|---|---|
+| Uncontrolled diabetes | Absolute contraindication `[p490]` | Relative `[p1138]` |
+| Long-term immunosuppressants | Absolute `[p490]` | Relative `[p1138]` |
+| Mandibular healing | 2 to 3 months `[p491]` | 2 to 4 months `[p1162]`; 4 months `[p1173]` |
+| Third group by form | Transosteal `[p489]` | Transmandibular `[Ch 73]` |"""
             }
         ],
         "comparisons": [],

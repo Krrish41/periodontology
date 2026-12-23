@@ -5415,18 +5415,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 123,
-    "readingTime": "123 min read",
+    "id": "dental-implants-definitions-history-biomaterials-classification",
+    "title": "Dental Implants: Definitions, History, Biomaterials & Classification",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 286,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/dental-implants-definitions-history-biomaterials-classification",
+    "order": 286,
+    "tags": [
+      "Implants",
+      "perio",
+      "dental-implants-definitions-history-biomaterials-classification"
+    ]
+  },
+  {
+    "id": "biological-considerations-of-implants-interfaces-bone-quality-phases-of-healing",
+    "title": "Biological Considerations of Implants: Interfaces, Bone Quality & Phases of Healing",
+    "category": "Implants",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 287,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/biological-considerations-of-implants-interfaces-bone-quality-phases-of-healing",
+    "order": 287,
+    "tags": [
+      "Implants",
+      "perio",
+      "biological-considerations-of-implants-interfaces-bone-quality-phases-of-healing"
+    ]
+  },
+  {
+    "id": "implant-treatment-planning-indications-surgery-surgical-complications-ecp-summary",
+    "title": "Implant Treatment Planning, Indications, Surgery & Surgical Complications (ECP Summary)",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 288,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/implant-treatment-planning-indications-surgery-surgical-complications-ecp-summary",
+    "order": 288,
+    "tags": [
+      "Implants",
+      "perio",
+      "implant-treatment-planning-indications-surgery-surgical-complications-ecp-summary"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 124,
+    "readingTime": "124 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 289,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 286,
+    "order": 289,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
