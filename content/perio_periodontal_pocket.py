@@ -242,7 +242,8 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
             "Which pockets offer the least possibility of bone regeneration (MCQ)? (Answer: One-wall infrabony pocket [ECP p264-p265].)",
             "ECP classification by soft tissue wall? (Answer: Edematous and fibrotic [ECP p256].)",
             "ECP classification by disease activity? (Answer: Active and inactive [ECP p256].)",
-            "Name some ECP symptoms of a pocket. (Answer: Pressure after eating, foul taste, sucking material from interproximal spaces, pain deep in the bone, urge to dig into the gums, sensitivity to heat and cold without caries [ECP p256].)"
+            "Name some ECP symptoms of a pocket. (Answer: Pressure after eating, foul taste, sucking material from interproximal spaces, pain deep in the bone, urge to dig into the gums, sensitivity to heat and cold without caries [ECP p256].)",
+            "How do you tell a suprabony from an infrabony pocket with a probe? (Printed case question, ECP Ch 55.) (Answer: Press laterally: soft tissue resistance means suprabony, hard tissue resistance means infrabony [ECP p559].)"
         ]
     },
     {
@@ -932,7 +933,8 @@ CCP adds: in deep pockets with bone loss, initial therapy is followed by surgica
             "Three headings of pocket treatment? (Answer: New attachment techniques, removal of the pocket wall, removal of the tooth side of the pocket [ECP p263].)",
             "Examples of removing the pocket wall? (Answer: Scaling and root planing; gingivectomy or undisplaced flap; apically displaced flap [ECP p263].)",
             "Treatment of persistent anterior suprabony pockets? (Answer: Curettage; if moderate to severe, flap surgery with crevicular incisions [ECP p263 Flowchart 23.5].)",
-            "Treatment of infrabony pockets? (Answer: New attachment procedures [ECP p263 Flowchart 23.5].)"
+            "Treatment of infrabony pockets? (Answer: New attachment procedures [ECP p263 Flowchart 23.5].)",
+            "Name three ways to eliminate a pocket. (Printed case question, ECP Ch 55.) (Answer: New attachment, removal of the pocket wall (the most common), and removal of the tooth side by extraction or hemisection [ECP p559].)"
         ]
     },
     {

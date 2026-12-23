@@ -208,7 +208,9 @@ CHAPTERS = [
             "Normal interincisal opening? (Answer: At least 40 mm [CCP p889].)",
             "Why are Mylar strips used? (Answer: To feel how firmly the teeth contact, as mobile teeth may not mark [CCP p888].)",
             "Which parafunction is probably the most damaging to the periodontium? (Answer: Clenching [CCP p888].)",
-            "Percentage of adults needing TMD treatment? (Answer: 5% to 7% [CCP p889].)"
+            "Percentage of adults needing TMD treatment? (Answer: 5% to 7% [CCP p889].)",
+            "Grade fremitus. (Printed case question, ECP Ch 55.) (Answer: Class I: mild vibration. Class II: easily palpable but not visible. Class III: visible with the naked eye [ECP p563].)",
+            "How do mobility and fremitus differ? (Printed case question, ECP Ch 55.) (Answer: Mobility is displacement by the examiner's force, roughly 100 g; fremitus is displacement by the patient's own occlusal force [ECP p563].)"
         ]
     },
     {

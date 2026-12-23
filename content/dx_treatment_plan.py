@@ -332,7 +332,8 @@ CHAPTERS = [
             "Why is maintenance begun early? (Answer: To preserve results and prevent recurrence [CCP p667].)",
             "What are the objectives of reevaluation? (Answer: Assess tissue response and compliance, and plan further therapy [ECP p334].)",
             "Where does crown lengthening belong? (Answer: Preprosthetic surgery, Phase II [ECP p334].)",
-            "What does successful Phase I therapy do? (Answer: It stops progression of dental and periodontal disease [CCP p667].)"
+            "What does successful Phase I therapy do? (Answer: It stops progression of dental and periodontal disease [CCP p667].)",
+            "Give the treatment sequence for a case. (Printed case question, ECP Ch 55.) (Answer: Preliminary or emergency, Phase I etiotropic, evaluation, Phase II surgical, Phase III restorative, Phase IV maintenance [ECP p566-p567].)"
         ]
     }
 ]

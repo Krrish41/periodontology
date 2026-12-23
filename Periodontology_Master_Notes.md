@@ -655,6 +655,11 @@ Booklet description: Draw crown/enamel, root/dentin, CEJ, bone crest (~1–2 mm 
 - Stippling onset / SEM depression? (Answer: Appears ~5 yrs; 50 µm diameter depressions [CCP p103])
 - Apical end of JE → alveolar crest? (Answer: 1.07 mm (Gargiulo, Wentz & Orban 1961) [CCP p104])
 - Clinical crown on reaching occlusion? (Answer: ~2/3 of anatomic crown [CCP p104])
+- What is the normal color of gingiva and what decides it? (Printed case question, ECP Ch 55.) (Answer: Coral pink; decided by vascular supply, thickness and keratinization of epithelium, and pigment-containing cells [ECP p551].)
+- Describe the normal contour of the gingiva and its determinants. (Printed case question, ECP Ch 55.) (Answer: Marginal gingiva is scalloped and knife edged; papilla is pyramidal in front and tent-shaped behind. Determinants: tooth shape and alignment, proximal contact, embrasure size [ECP p552].)
+- What is the significance of stippling and how is it best seen? (Printed case question, ECP Ch 55.) (Answer: It is an adaptive reinforcement for function, reduced or lost in disease; best seen by drying the gingiva [ECP p555].)
+- What is the normal position of the gingiva? (Printed case question, ECP Ch 55.) (Answer: 1 mm above the cementoenamel junction [ECP p555].)
+- How is the width of attached gingiva measured? (Printed case question, ECP Ch 55.) (Answer: Subtract sulcus or pocket depth from the total width of the gingiva [ECP p557].)
 
 
 ---
@@ -5100,6 +5105,7 @@ Draw a tooth with its facial margin, two papillae and lingual margin labeled, be
 - Within what time is the Ainamo and Bay index positive? (Answer: 10 seconds [ECP p79].)
 - Markings on the NIDR probe? (Answer: 2, 4, 6, 8, 10 and 12 mm [CCP p156].)
 - Why is bleeding a better sign than color? (Answer: It is objective and may appear before changes in color, form or texture [CCP p156].)
+- Name indices for gingival bleeding. (Printed case question, ECP Ch 55.) (Answer: Sulcular, papillary, bleeding points, interdental and gingival bleeding indices [ECP p563].)
 
 
 ---
@@ -5522,6 +5528,7 @@ Draw four crowns with debris covering none, one-third, two-thirds and more, for 
 - Miller's second grade? (Answer: Crown deviates within 1 mm of its normal position [ECP p83].)
 - Nyman degree 3? (Answer: Mobility over 2 mm and/or vertical mobility [ECP p83].)
 - Glickman grade III? (Answer: Severe faciolingual and/or mesiodistal mobility with vertical displacement [ECP p83].)
+- Name indices for oral hygiene. (Printed case question, ECP Ch 55.) (Answer: Oral hygiene index and its simplified form, patient hygiene performance index, plaque index, Turesky modification of Quigley-Hein, calculus index [ECP p563].)
 
 
 ---
@@ -8052,6 +8059,8 @@ Draw the missing lower first molar with the tilted second molar, its distal cusp
 - What happens when a lower first molar is not replaced? (Answer: Second and third molars tilt mesially, the upper first molar extrudes and food impaction follows [CCP p220].)
 - Why should partial dentures be removed at night? (Answer: Wearing them day and night induces more plaque than daytime wear [CCP p219].)
 - How should a pontic meet the mucosa? (Answer: It should barely touch it [CCP p219].)
+- What follows an unreplaced first molar? (Printed case question, ECP Ch 55.) (Answer: Second and third molars tilt mesially, the opposing molar supraerupts, premolars drift distally, lower incisors tilt lingually, overbite deepens and a diastema opens [ECP p559-p560].)
+- What follows loss of a proximal contact? (Printed case question, ECP Ch 55.) (Answer: Plaque retention and food impaction, then gingivitis and periodontitis, then mobility and tooth loss [ECP p560].)
 
 
 ---
@@ -8262,6 +8271,7 @@ Draw a central tooth and gingiva with radiating causes: crowding, open bite with
 - What does a tongue barbell do after 2 years? (Answer: Lingual recession with pockets and bone loss in 50% [CCP p223].)
 - What are the acute effects of toothbrush trauma? (Answer: Epithelial scuffing, painful ulcers, puncture lesions and diffuse erythema [CCP p224; ECP p116].)
 - Name two drugs that burn the gingiva. (Answer: Aspirin and cocaine [CCP p225].)
+- How are mouth breathing, tongue thrusting and bruxism diagnosed? (Printed case question, ECP Ch 55.) (Answer: Mouth breathing: mirror, cotton and water tests. Tongue thrusting: tongue behind the mandibular teeth on swallowing, spacing, open bite. Bruxism: wear facets, mobility out of proportion to attachment loss, wide ligament space, tight muscles [ECP p548-p549].)
 
 
 ---
@@ -17536,6 +17546,11 @@ Draw three teeth showing marginal, papillary and diffuse involvement, and a flow
 - Where is stippling found? (Answer: Attached gingiva, mainly subpapillary, variably into the papilla [CCP p408].)
 - Surface texture in drug-induced overgrowth? (Answer: Nodular [CCP p408].)
 - What is a pseudocleft? (Answer: Enlargement of the interdental papilla with no enlargement of the marginal gingiva [ECP p204].)
+- Which gingival lines are caused by metals? (Printed case question, ECP Ch 55.) (Answer: Bismuth, arsenic and mercury: black line. Lead: bluish-red or deep-blue (burtonian) line. Silver: violet marginal line. All from perivascular metallic sulfides [ECP p552].)
+- Name conditions that change gingival contour. (Printed case question, ECP Ch 55.) (Answer: Recession, enlargement, acute and chronic gingivitis, Stillman's clefts and McCall's festoons [ECP p553].)
+- How is gingival consistency checked? (Printed case question, ECP Ch 55.) (Answer: By palpation with a blunt instrument or finger pressure; pitting means soft, edematous gingiva [ECP p554].)
+- Name systemic causes of gingival bleeding. (Printed case question, ECP Ch 55.) (Answer: Vitamin C deficiency, platelet disorder, vitamin K deficiency, hemophilia, leukemia, uremia, and drugs such as salicylates, dicumarol and heparin [ECP p557].)
+- What microscopic changes make gingiva bleed? (Printed case question, ECP Ch 55.) (Answer: Thin, microulcerated epithelium over dilated, engorged capillaries, so an ordinary stimulus ruptures them [ECP p557].)
 
 
 ---
@@ -17761,6 +17776,7 @@ Draw a tooth with the CEJ, the gingival margin (apparent position) and the base 
 - Two types of Stillman's cleft? (Answer: Simple (one direction) and compound (more than one direction) [ECP p209].)
 - Where are McCall festoons seen? (Answer: Facial of canines and premolars [CCP p410; ECP p209].)
 - Current view on Stillman's clefts and McCall festoons? (Answer: Peculiar inflammatory changes of the marginal gingiva, not occlusal trauma [CCP p410].)
+- Classify gingival recession by Sullivan and Atkins. (Printed case question, ECP Ch 55.) (Answer: Shallow narrow, shallow wide, deep narrow, deep wide [ECP p555].)
 
 
 ---
@@ -18014,6 +18030,7 @@ Draw the five etiologic groups (inflammatory, drug-induced, systemic, neoplastic
 - Indications for surgery in chronic inflammatory enlargement? (Answer: Fibrotic component not shrinking after scaling and curettage, or size preventing access to deposits [ECP p215].)
 - Autosomal recessive syndromes with gingival enlargement? (Answer: Murray-Puretic-Drescher, Cross, Ramon syndromes, lysosomal storage diseases [ECP p213].)
 - Tuberous sclerosis inheritance in ECP Table 19.4? (Answer: Autosomal dominant [ECP p213].)
+- How do inflammatory and non-inflammatory enlargement differ in structure? (Printed case question, ECP Ch 55.) (Answer: Inflammatory: more cells, fewer fibers. Non-inflammatory: more fibers, fewer cells [ECP p553].)
 
 
 ---
@@ -20870,6 +20887,7 @@ Draw the normal sulcus beside a gingival pocket, a suprabony pocket and an intra
 - ECP classification by soft tissue wall? (Answer: Edematous and fibrotic [ECP p256].)
 - ECP classification by disease activity? (Answer: Active and inactive [ECP p256].)
 - Name some ECP symptoms of a pocket. (Answer: Pressure after eating, foul taste, sucking material from interproximal spaces, pain deep in the bone, urge to dig into the gums, sensitivity to heat and cold without caries [ECP p256].)
+- How do you tell a suprabony from an infrabony pocket with a probe? (Printed case question, ECP Ch 55.) (Answer: Press laterally: soft tissue resistance means suprabony, hard tissue resistance means infrabony [ECP p559].)
 
 
 ---
@@ -21601,6 +21619,7 @@ Draw two side-by-side interdental sections: suprabony (horizontal bone loss, hor
 - Examples of removing the pocket wall? (Answer: Scaling and root planing; gingivectomy or undisplaced flap; apically displaced flap [ECP p263].)
 - Treatment of persistent anterior suprabony pockets? (Answer: Curettage; if moderate to severe, flap surgery with crevicular incisions [ECP p263 Flowchart 23.5].)
 - Treatment of infrabony pockets? (Answer: New attachment procedures [ECP p263 Flowchart 23.5].)
+- Name three ways to eliminate a pocket. (Printed case question, ECP Ch 55.) (Answer: New attachment, removal of the pocket wall (the most common), and removal of the tooth side by extraction or hemisection [ECP p559].)
 
 
 ---
@@ -22824,6 +22843,7 @@ Draw a mandibular molar in section showing grade I (incipient), II (cul-de-sac),
 - When suspect pulpal involvement? (Answer: When mesial and distal bone retain normal height [CCP p504].)
 - Why may radiographs miss furcation lesions? (Answer: Beam angulation and radiopacity of neighboring structures [CCP p504].)
 - ECP grade shown in Fig 24.12? (Answer: Grade II, mandibular first and second molars [ECP p276].)
+- How is furcation involvement diagnosed? (Printed case question, ECP Ch 55.) (Answer: Careful probing with a Nabers probe, transgingival probing, and radiographs as an aid; grade I usually shows no radiographic change [ECP p560].)
 
 
 ---
@@ -23068,6 +23088,7 @@ Draw three tooth and bone situations: (A) normal periodontium with normal bone h
 - Changes proposed by Box (1930) in ECP? (Answer: McCall's festoons, Stillman's clefts, recession, wedge-shaped defects, gingival crescent [ECP p137].)
 - Where is the axis of rotation of a single-rooted tooth? (Answer: Junction of the middle and apical thirds of the clinical root; ECP places the multirooted fulcrum at the furcation [CCP p509; ECP p138].)
 - ECP MCQ: type of load most destructive to the periodontium? (Answer: Horizontal [ECP p142-p143].)
+- Give radiographic signs of trauma from occlusion. (Printed case question, ECP Ch 55.) (Answer: Wide periodontal ligament, thick lamina dura, vertical bone loss, bone condensation, root resorption [ECP p563].)
 
 
 ---
@@ -23698,6 +23719,8 @@ Draw a lateral arch view showing the missing mandibular first molar, mesial tilt
 - Role of pocket granulation tissue? (Answer: Pushes weakly supported teeth; after pocket elimination teeth may return or be pulled toward the lesser destruction [CCP p517].)
 - Why detect migration early? (Answer: To prevent more serious involvement by eliminating causative factors; some bone loss exists even early [CCP p514].)
 - ECP repeat count for the pathologic migration short note? (Answer: Three asterisks [ECP p142].)
+- How is pathologic migration identified? (Printed case question, ECP Ch 55.) (Answer: Commonest in front, with mobility, rotation and extrusion; incisors drift labially and open a diastema [ECP p562].)
+- What causes pathologic migration? (Printed case question, ECP Ch 55.) (Answer: Weakened periodontal support and changed forces, such as unreplaced teeth, tongue pressure and granulation tissue in pockets [ECP p562].)
 
 
 ---
@@ -24930,6 +24953,7 @@ Draw two tooth rows: a localized pattern with a single vertical angular defect (
 - Why do smokers show little bleeding despite severe disease? (Answer: Smokers show minimal plaque and inflammation and negligible bleeding on probing, common with smoking [CCP p536 Figure 31-3].)
 - Organisms named in ECP? (Answer: P. gingivalis, P. intermedia, Capnocytophaga, A. actinomycetemcomitans, E. corrodens, C. rectus [ECP p279].)
 - ECP MCQ: first radiographic sign of periodontitis as printed? (Answer: Key (d), loss of lamina dura, although option (b) is loss of crestal bone; recorded as printed [ECP p282-p283].)
+- How do you justify a diagnosis of gingivitis or periodontitis? (Printed case question, ECP Ch 55.) (Answer: Gingivitis: inflammation, depth often 4 mm or less, no attachment or bone loss. Periodontitis: measurable attachment loss, for example over 2 mm, often depth over 4 mm, with bone loss [ECP p566].)
 
 
 ---
@@ -28220,6 +28244,8 @@ Draw the flowchart from history to treatment plan with the extraoral and intraor
 - What is the basis for diagnosis? (Answer: The clinical findings in the oral cavity [CCP p583].)
 - Which periodontitis responds poorly to therapy? (Answer: Prepubertal [CCP p581].)
 - Give the order of case history taking. (Answer: Patient particulars, chief complaint, history of present illness, past medical history [ECP p308].)
+- Why record chief complaint, history of present illness, dental, family and medical history? (Printed case question, ECP Ch 55.) (Answer: Complaint: the symptom, in the patient's own words. Present illness: onset, duration, relieving and aggravating factors. Dental: past treatment, bleeding, drug allergy. Family: inherited disease such as hemophilia. Medical: systemic factors, drugs and precautions [ECP p547-p548].)
+- Which oral conditions cause cervical lymph node enlargement? (Printed case question, ECP Ch 55.) (Answer: Periodontal or periapical abscess, acute necrotizing ulcerative gingivitis, acute herpetic gingivostomatitis, aphthous ulcers, oral signs of systemic disease, and malignancy [ECP p551].)
 
 
 ---
@@ -28451,6 +28477,9 @@ Draw four teeth, one for each form of wasting, and a tooth held between two inst
 - What does tenderness on percussion indicate? (Answer: Acute inflammation of the periodontal ligament [CCP p587].)
 - How do inflammatory lymph nodes feel? (Answer: Enlarged, palpable, tender and fairly immobile [CCP p584].)
 - What does crossbite cause? (Answer: Trauma from occlusion, food impaction and spreading of mandibular teeth [CCP p588].)
+- Grade tooth mobility. (Printed case question, ECP Ch 55.) (Answer: Degree I: 0.2-1 mm horizontally. Degree II: over 1 mm horizontally. Degree III: vertical movement as well [ECP p561].)
+- Define attrition and abrasion. (Printed case question, ECP Ch 55.) (Answer: Attrition: occlusal wear from functional contact with opposing teeth. Abrasion: loss of tooth substance by mechanical wear other than mastication [ECP p562].)
+- When is a tooth tender on percussion? (Printed case question, ECP Ch 55.) (Answer: Periodontal disease (lateral percussion), irreversible pulpitis, root or crown fracture, and periapical pathology [ECP p562].)
 
 
 ---
@@ -28707,6 +28736,7 @@ Draw three teeth with the margin on the crown, at the cementoenamel junction and
 - Which probe is used around implants, and why? (Answer: A plastic probe, to avoid scratching the implant [CCP p593].)
 - Which explorers detect subgingival calculus? (Answer: Sharp No. 17 or No. 3A [CCP p588].)
 - Which two indices suit dental practice? (Answer: Gingival index of Loe and sulcus bleeding index of Muhlemann [CCP p588].)
+- Why does bleeding on probing matter and how is it tested? (Printed case question, ECP Ch 55.) (Answer: It is one of the earliest signs of inflammation. A blunt probe goes to the pocket base with force up to 0.75 N and moves along the wall; bleeding may be delayed 30-60 seconds [ECP p556].)
 
 
 ---
@@ -28896,6 +28926,7 @@ Draw the ball-tipped probe with its colored band in five sulci, codes 0 to 4, wi
 - What is PSR code 4? (Answer: The band disappears, depth over 5.5 mm [CCP p599].)
 - What does the asterisk record? (Answer: Furcation involvement, mobility, mucogingival problem or recession of 3.5 mm or more [CCP p599].)
 - When does code 3 need a full-mouth examination? (Answer: When two or more sextants score 3 [CCP p599].)
+- Give normal bleeding time, platelet count and prothrombin time. (Printed case question, ECP Ch 55.) (Answer: 1-7 minutes; 150,000-400,000 per cubic mm; 12-17 seconds [ECP p564].)
 
 
 ---
@@ -29058,6 +29089,7 @@ Draw the beam, film, crest and cementoenamel junction for both projections, and 
 - What is the normal crest to junction distance? (Answer: 2 mm by general consensus; 0.4 to 1.9 mm in the other book [CCP p603; ECP p324].)
 - How much mineral is lost before a change is visible? (Answer: About 30% to 60% [ECP p323].)
 - What helps to compare films taken at different times? (Answer: A millimeter grid and standardized technique [CCP p602].)
+- What do you look for in a periodontal radiograph? (Printed case question, ECP Ch 55.) (Answer: Landmarks first, then caries, type and amount of bone loss, bone contour, lamina dura, trabecular pattern, furcation, fracture and resorption [ECP p565].)
 
 
 ---
@@ -29494,6 +29526,7 @@ Draw the wired sensor feeding the screen directly, and the phosphor plate going 
 - What can enhancement not correct? (Answer: A grossly overexposed or underexposed projection [CCP p617].)
 - Give three advantages of digital radiography. (Answer: Speed, low exposure and image manipulation with measurements [CCP p617].)
 - Is digital better than film for caries? (Answer: Most studies find it similar [CCP p617].)
+- Why is an OPG not enough for periodontal diagnosis? (Printed case question, ECP Ch 55.) (Answer: It is less sharp than an intraoral film, superimposes in the premolar region, and cannot be used to evaluate bone loss or caries [ECP p565].)
 
 
 ---
@@ -29705,6 +29738,7 @@ Draw the probe tip inside its sleeve on a tooth, linked to foot switch and compu
 - What does the Periotest measure? (Answer: Mobility of teeth or implants [ECP p330-p331].)
 - What precision does NIDCR require? (Answer: 0.1 mm [CCP p623].)
 - Which probe measures dentinal hypersensitivity? (Answer: Yeaple probe [ECP p322].)
+- Name the five generations of probes. (Printed case question, ECP Ch 55.) (Answer: Conventional, pressure sensitive, computer aided, sequential position recording, and ultrasound [ECP p571].)
 
 
 ---
@@ -31114,6 +31148,7 @@ Draw six steps from excellent to hopeless with bone loss and furcation grade on 
 - Which factor does not affect individual tooth prognosis? (Answer: Age [ECP p315].)
 - With equal bone loss, who may do better? (Answer: The patient with more inflammation [CCP p664].)
 - Can remission be told from exacerbation? (Answer: No accurate method is available [CCP p664].)
+- Define prognosis. (Printed case question, ECP Ch 55.) (Answer: A prediction of the duration, course and termination of a disease and its response to treatment [ECP p566].)
 
 
 ---
@@ -31817,6 +31852,7 @@ Draw emergency, nonsurgical and maintenance phases down the page, with surgical 
 - What are the objectives of reevaluation? (Answer: Assess tissue response and compliance, and plan further therapy [ECP p334].)
 - Where does crown lengthening belong? (Answer: Preprosthetic surgery, Phase II [ECP p334].)
 - What does successful Phase I therapy do? (Answer: It stops progression of dental and periodontal disease [CCP p667].)
+- Give the treatment sequence for a case. (Printed case question, ECP Ch 55.) (Answer: Preliminary or emergency, Phase I etiotropic, evaluation, Phase II surgical, Phase III restorative, Phase IV maintenance [ECP p566-p567].)
 
 
 ---
@@ -37850,6 +37886,7 @@ Draw a toothbrush labelled handle, shank, head, toe, heel and tufts, with the AD
 - Who benefits from powered brushes? (Answer: Children, the disabled, hospitalized patients, caregivers and orthodontic patients [CCP p772; ECP p367-p368].)
 - Give a second generation example. (Answer: Interplak or Rotadent [ECP p368].)
 - Which powered design has the best research? (Answer: The counterrotational oscillatory brush [CCP p769].)
+- What are the two types of plaque control? (Printed case question, ECP Ch 55.) (Answer: Mechanical (brushes, interdental aids, wooden tips, gum stimulators, irrigation, dentifrices) and chemical (chlorhexidine, phenolic compounds, quaternary ammonium), the chemical only as an adjunct [ECP p549].)
 
 
 ---
@@ -38058,6 +38095,9 @@ Draw three teeth with gingiva: Bass with bristles at 45 degrees entering the sul
 - Who described the vertical method? (Answer: Leonard [CCP p773].)
 - Does stimulation of circulation heal gingiva? (Answer: Not beyond the effect of good plaque removal [CCP p774].)
 - How is a powered brush used? (Answer: Head placed at the gingival margin, moved systematically around the dentition [CCP p774].)
+- Which toothbrushing method is best? (Printed case question, ECP Ch 55.) (Answer: No one method is clearly superior; the best is the one that suits the patient's needs and abilities [ECP p549].)
+- How does the modified Bass method differ from the Bass method? (Printed case question, ECP Ch 55.) (Answer: After the vibratory motion in the sulcus, the bristles are swept toward the occlusal surface; it also cleans interdental areas [ECP p550].)
+- Demonstrate the modified Bass method. (Printed case question, ECP Ch 55.) (Answer: Soft brush, bristles at the gingival margin at 45 degrees to the long axis, start at the most distal tooth, 3-4 teeth at a time, 20 short strokes, then sweep occlusally [ECP p550-p551].)
 
 
 ---
@@ -38436,6 +38476,7 @@ Draw three pairs of teeth: papilla filling the embrasure with floss, moderate re
 - Effects of gingival massage? (Answer: Epithelial thickening, keratinization and mitotic activity [CCP p778; ECP p370].)
 - Does it keratinize the sulcus or col? (Answer: No, only the oral gingiva [CCP p779].)
 - Percentage of British adolescents who floss daily? (Answer: About 8% [CCP p776].)
+- Which interdental aid suits each embrasure type? (Printed case question, ECP Ch 55.) (Answer: Type I: dental floss. Type II: miniature bottle brush. Type III: unitufted brush [ECP p551].)
 
 
 ---
@@ -39149,6 +39190,7 @@ Draw an instrument labelled handle, shank and working end, and beside it the mar
 - Advantage of a hollow handle? (Answer: Better tactile transfer and less fatigue [ECP p340].)
 - What does NIDCR precision require? (Answer: 0.1 mm, against 1.0 mm for a conventional probe [ECP p343].)
 - Principle of DetecTar? (Answer: Spectro-optical detection of subgingival calculus with a light-emitting diode and fiberoptics [ECP p343].)
+- Classify periodontal instruments. (Printed case question, ECP Ch 55.) (Answer: Non-surgical (hand and machine-driven) and surgical [ECP p567].)
 
 
 ---
@@ -39482,6 +39524,9 @@ Draw the cross sections side by side: sickle (triangle, pointed tip), universal 
 - What are Quetin curettes? (Answer: Hoes with a half-moon radius that fit the roof or floor of the furcation [CCP p799; ECP p345].)
 - How do you retrieve a broken curette tip? (Answer: With the magnetized Schwartz Periotrievers [CCP p797-p798; ECP p345].)
 - Why plastic instruments on implants? (Answer: To avoid scarring and permanent damage [CCP p798; ECP p345].)
+- How does a scaler differ from a curette? (Printed case question, ECP Ch 55.) (Answer: Scaler: triangular section, pointed tip, for supragingival calculus. Curette: semicircular section, rounded back and toe, safe below the gingiva [ECP p567-p568].)
+- Give three differences between Gracey and universal curettes. (Printed case question, ECP Ch 55.) (Answer: Gracey: specific areas, one cutting edge, blade offset at 60 degrees. Universal: all areas, both edges, blade at 90 degrees [ECP p568].)
+- Name supragingival and subgingival scalers. (Printed case question, ECP Ch 55.) (Answer: Supragingival: sickle, surface, cumine, Morse. Subgingival: chisel, hoe, file, islet [ECP p568].)
 
 
 ---
@@ -40058,6 +40103,9 @@ Draw a tooth in a pocket with four blade angulations: 0 degrees for insertion, 4
 - How do you close the blade angle? (Answer: Tilt the lower shank toward the tooth [CCP p810].)
 - What is burnished calculus? (Answer: Calculus smoothed into a thin sheet by too little pressure or wrong angulation, difficult to detect and remove [CCP p810].)
 - Why avoid the push stroke? (Answer: It may force calculus into the supporting tissues [CCP p811].)
+- List the principles of instrumentation. (Printed case question, ECP Ch 55.) (Answer: Accessibility; visibility, illumination and retraction; condition of instruments; clean field; stabilization; activation [ECP p568].)
+- Name the intraoral and extraoral finger rests. (Printed case question, ECP Ch 55.) (Answer: Intraoral: conventional, cross-arch, opposite arch, finger on finger. Extraoral: palm up and palm down [ECP p569].)
+- Give the blade angulation for insertion, scaling and curettage. (Printed case question, ECP Ch 55.) (Answer: Insertion: close to 0 degrees. Scaling and root planing: 45 to 90 degrees. Gingival curettage: over 90 degrees [ECP p570-p571].)
 
 
 ---
@@ -40355,6 +40403,8 @@ Draw the three steps of subgingival scaling: curette inserted with the face flus
 - When do you evaluate the tissue response? (Answer: Not earlier than 2 weeks [CCP p826; ECP p358].)
 - Why wait? (Answer: Reepithelialization takes 1 to 2 weeks and bleeding is expected until then [CCP p826; ECP p358].)
 - Ultimate criterion of success? (Answer: Tissue response, not smoothness [CCP p826; ECP p358].)
+- Which instrument is used for root planing? (Printed case question, ECP Ch 55.) (Answer: The curette. Gracey 1-2 to 5-6 for anterior teeth, 7-8 and 9-10 for posterior facial and lingual, 11-12 for mesial and 13-14 for distal surfaces [ECP p568].)
+- Define root planing. (Printed case question, ECP Ch 55.) (Answer: A process by which residual embedded calculus and portions of cementum are removed from the roots to produce a smooth, hard and clean surface [ECP p568].)
 
 
 ---
@@ -43429,6 +43479,8 @@ Draw a maxillary and mandibular molar in proximal view with contacts on the supp
 - Why are Mylar strips used? (Answer: To feel how firmly the teeth contact, as mobile teeth may not mark [CCP p888].)
 - Which parafunction is probably the most damaging to the periodontium? (Answer: Clenching [CCP p888].)
 - Percentage of adults needing TMD treatment? (Answer: 5% to 7% [CCP p889].)
+- Grade fremitus. (Printed case question, ECP Ch 55.) (Answer: Class I: mild vibration. Class II: easily palpable but not visible. Class III: visible with the naked eye [ECP p563].)
+- How do mobility and fremitus differ? (Printed case question, ECP Ch 55.) (Answer: Mobility is displacement by the examiner's force, roughly 100 g; fremitus is displacement by the patient's own occlusal force [ECP p563].)
 
 
 ---
@@ -43847,6 +43899,7 @@ Draw a tooth in its socket with a horizontal force: compressed ligament and reso
 - What is PAOO? (Answer: Selective corticotomy and particulate bone grafting combined with orthodontic force [ECP p508].)
 - On what phenomenon is PAOO based? (Answer: Regional acceleratory phenomenon [ECP p508].)
 - How does orthodontic root resorption repair? (Answer: By cellular cementum, at the marginal and middle thirds [ECP p507].)
+- What damage can improper orthodontic force do? (Printed case question, ECP Ch 55.) (Answer: Necrosis of ligament and bone, apical root resorption, and attachment loss when elastics slide along the root [ECP p565].)
 
 
 ---
@@ -44626,6 +44679,7 @@ Draw the five lesions side by side on a single-rooted tooth with arrows for the 
 - Why is a periodontal abscess less painful? (Answer: There is little or no elevation of the periosteum [CCP p914].)
 - Radiographic sign of vertical root fracture? (Answer: A thin, halo-like apical radiolucency [CCP p918].)
 - Prognosis of a vertically fractured root? (Answer: Generally hopeless [CCP p918].)
+- What is retrograde periodontitis? (Printed case question, ECP Ch 55.) (Answer: Periodontitis caused by pulpal infection entering the ligament through the apical foramen or a lateral canal [ECP p562].)
 
 
 ---
@@ -51234,6 +51288,7 @@ Draw four mandibular molars, grades I to IV, with the bone level, soft tissue le
 - Which has a good prognosis? (Answer: The mandibular first molar [ECP p469].)
 - What must be prevented for long-term success? (Answer: Caries in the furcation [CCP p1043].)
 - What are the keys to long-term success? (Answer: Thorough diagnosis, good oral hygiene, and careful surgical and restorative management [CCP p1043].)
+- Give Hamp's classification of furcation involvement. (Printed case question, ECP Ch 55.) (Answer: Degree I: horizontal loss under 3 mm. Degree II: over 3 mm but not the total width. Degree III: through and through [ECP p561].)
 
 
 ---
@@ -51892,6 +51947,8 @@ Draw a flowchart from the aim (width only, root coverage, frenum) through blood 
 - Which root coverage procedure is most predictable? (Answer: Connective tissue graft combined with a split-thickness flap [CCP p1066].)
 - Why is smoking a contraindication for root coverage? (Answer: The compromised gingival blood supply causes many failures [CCP p1066].)
 - Which graft type can create a vestibule? (Answer: Only a free graft [CCP p1066].)
+- Name four tests for the width of attached gingiva. (Printed case question, ECP Ch 55.) (Answer: Measurement approach, Schiller's potassium iodide staining, tension test and roll test [ECP p557-p558].)
+- Name the mucogingival problems. (Printed case question, ECP Ch 55.) (Answer: Inadequate attached gingiva, recession to the mucogingival junction, shallow vestibule, abnormal frenum, pockets to the mucogingival junction [ECP p558].)
 
 
 ---
@@ -54917,6 +54974,7 @@ Draw a crowned incisor in bone. On one side the margin lies near bone with red i
 - How much extra bone is removed as a safety zone? (Answer: 0.5 mm [CCP p1092].)
 - When is orthodontic extrusion indicated? (Answer: Interproximal violation, or facial violation with a correct gingival level [CCP p1092-p1093].)
 - How long is a rapidly extruded tooth stabilized? (Answer: At least 12 weeks [CCP p1093].)
+- How do overhanging restorations harm the periodontium? (Printed case question, ECP Ch 55.) (Answer: They violate biologic width, hold plaque and favor gram-negative anaerobes in the sulcus [ECP p563-p564].)
 
 
 ---
@@ -61781,7 +61839,7 @@ Draw a graph of attachment loss at ages 35 and 45 for the rapid and moderate gro
 - Groups: well maintained, downhill, extreme downhill (CCP p1251-p1252).
 
 > [!TIP]
-> **Clinical Pearl:** A furcation or half the bone gone is not a reason to extract. In a maintained practice about 6 of 7 such teeth were still there after 10 years (CCP p1251).
+> **Clinical Pearl:** A furcation or half the bone gone is not by itself a reason to extract. In a maintained practice about 6 of 7 such teeth were still there after 10 years (CCP p1251).
 
 ### Comprehensive 15-Mark Structural Monograph
 

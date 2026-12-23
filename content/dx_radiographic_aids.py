@@ -163,7 +163,8 @@ CHAPTERS = [
             "When are vertical bite-wings used? (Answer: When severe bone loss cannot be seen on regular bite-wings [CCP p602].)",
             "What is the normal crest to junction distance? (Answer: 2 mm by general consensus; 0.4 to 1.9 mm in the other book [CCP p603; ECP p324].)",
             "How much mineral is lost before a change is visible? (Answer: About 30% to 60% [ECP p323].)",
-            "What helps to compare films taken at different times? (Answer: A millimeter grid and standardized technique [CCP p602].)"
+            "What helps to compare films taken at different times? (Answer: A millimeter grid and standardized technique [CCP p602].)",
+            "What do you look for in a periodontal radiograph? (Printed case question, ECP Ch 55.) (Answer: Landmarks first, then caries, type and amount of bone loss, bone contour, lamina dura, trabecular pattern, furcation, fracture and resorption [ECP p565].)"
         ]
     },
     {
@@ -563,7 +564,8 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
             "Which contrast suits the alveolar crest? (Answer: Low contrast [CCP p617].)",
             "What can enhancement not correct? (Answer: A grossly overexposed or underexposed projection [CCP p617].)",
             "Give three advantages of digital radiography. (Answer: Speed, low exposure and image manipulation with measurements [CCP p617].)",
-            "Is digital better than film for caries? (Answer: Most studies find it similar [CCP p617].)"
+            "Is digital better than film for caries? (Answer: Most studies find it similar [CCP p617].)",
+            "Why is an OPG not enough for periodontal diagnosis? (Printed case question, ECP Ch 55.) (Answer: It is less sharp than an intraoral film, superimposes in the premolar region, and cannot be used to evaluate bone loss or caries [ECP p565].)"
         ]
     }
 ]

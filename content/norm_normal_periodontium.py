@@ -295,7 +295,12 @@ CHAPTERS = [
             "Earliest melanin appearance? (Answer: 3 hours after birth [CCP p102])",
             "Stippling onset / SEM depression? (Answer: Appears ~5 yrs; 50 µm diameter depressions [CCP p103])",
             "Apical end of JE → alveolar crest? (Answer: 1.07 mm (Gargiulo, Wentz & Orban 1961) [CCP p104])",
-            "Clinical crown on reaching occlusion? (Answer: ~2/3 of anatomic crown [CCP p104])"
+            "Clinical crown on reaching occlusion? (Answer: ~2/3 of anatomic crown [CCP p104])",
+            "What is the normal color of gingiva and what decides it? (Printed case question, ECP Ch 55.) (Answer: Coral pink; decided by vascular supply, thickness and keratinization of epithelium, and pigment-containing cells [ECP p551].)",
+            "Describe the normal contour of the gingiva and its determinants. (Printed case question, ECP Ch 55.) (Answer: Marginal gingiva is scalloped and knife edged; papilla is pyramidal in front and tent-shaped behind. Determinants: tooth shape and alignment, proximal contact, embrasure size [ECP p552].)",
+            "What is the significance of stippling and how is it best seen? (Printed case question, ECP Ch 55.) (Answer: It is an adaptive reinforcement for function, reduced or lost in disease; best seen by drying the gingiva [ECP p555].)",
+            "What is the normal position of the gingiva? (Printed case question, ECP Ch 55.) (Answer: 1 mm above the cementoenamel junction [ECP p555].)",
+            "How is the width of attached gingiva measured? (Printed case question, ECP Ch 55.) (Answer: Subtract sulcus or pocket depth from the total width of the gingiva [ECP p557].)"
         ]
     },
     {

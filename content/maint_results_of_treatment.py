@@ -170,7 +170,7 @@ CHAPTERS = [
             "Only 14% of furcation teeth were lost in 10 years; 31.6% in 22 years (CCP p1251).",
             "Groups: well maintained, downhill, extreme downhill (CCP p1251-p1252)."
         ],
-        "clinical_pearl": "A furcation or half the bone gone is not a reason to extract. In a maintained practice about 6 of 7 such teeth were still there after 10 years (CCP p1251).",
+        "clinical_pearl": "A furcation or half the bone gone is not by itself a reason to extract. In a maintained practice about 6 of 7 such teeth were still there after 10 years (CCP p1251).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",

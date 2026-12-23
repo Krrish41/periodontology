@@ -240,7 +240,8 @@ CHAPTERS = [
             "Which steel is used most often? (Answer: Stainless steel [CCP p790].)",
             "Advantage of a hollow handle? (Answer: Better tactile transfer and less fatigue [ECP p340].)",
             "What does NIDCR precision require? (Answer: 0.1 mm, against 1.0 mm for a conventional probe [ECP p343].)",
-            "Principle of DetecTar? (Answer: Spectro-optical detection of subgingival calculus with a light-emitting diode and fiberoptics [ECP p343].)"
+            "Principle of DetecTar? (Answer: Spectro-optical detection of subgingival calculus with a light-emitting diode and fiberoptics [ECP p343].)",
+            "Classify periodontal instruments. (Printed case question, ECP Ch 55.) (Answer: Non-surgical (hand and machine-driven) and surgical [ECP p567].)"
         ]
     },
     {
@@ -559,7 +560,10 @@ CHAPTERS = [
             "Why are files not used for root planing? (Answer: They gouge and roughen the root [CCP p799; ECP p345].)",
             "What are Quetin curettes? (Answer: Hoes with a half-moon radius that fit the roof or floor of the furcation [CCP p799; ECP p345].)",
             "How do you retrieve a broken curette tip? (Answer: With the magnetized Schwartz Periotrievers [CCP p797-p798; ECP p345].)",
-            "Why plastic instruments on implants? (Answer: To avoid scarring and permanent damage [CCP p798; ECP p345].)"
+            "Why plastic instruments on implants? (Answer: To avoid scarring and permanent damage [CCP p798; ECP p345].)",
+            "How does a scaler differ from a curette? (Printed case question, ECP Ch 55.) (Answer: Scaler: triangular section, pointed tip, for supragingival calculus. Curette: semicircular section, rounded back and toe, safe below the gingiva [ECP p567-p568].)",
+            "Give three differences between Gracey and universal curettes. (Printed case question, ECP Ch 55.) (Answer: Gracey: specific areas, one cutting edge, blade offset at 60 degrees. Universal: all areas, both edges, blade at 90 degrees [ECP p568].)",
+            "Name supragingival and subgingival scalers. (Printed case question, ECP Ch 55.) (Answer: Supragingival: sickle, surface, cumine, Morse. Subgingival: chisel, hoe, file, islet [ECP p568].)"
         ]
     },
     {
@@ -1108,7 +1112,10 @@ CHAPTERS = [
             "When is more than 90 degrees used? (Answer: For gingival curettage [CCP p810; ECP p356].)",
             "How do you close the blade angle? (Answer: Tilt the lower shank toward the tooth [CCP p810].)",
             "What is burnished calculus? (Answer: Calculus smoothed into a thin sheet by too little pressure or wrong angulation, difficult to detect and remove [CCP p810].)",
-            "Why avoid the push stroke? (Answer: It may force calculus into the supporting tissues [CCP p811].)"
+            "Why avoid the push stroke? (Answer: It may force calculus into the supporting tissues [CCP p811].)",
+            "List the principles of instrumentation. (Printed case question, ECP Ch 55.) (Answer: Accessibility; visibility, illumination and retraction; condition of instruments; clean field; stabilization; activation [ECP p568].)",
+            "Name the intraoral and extraoral finger rests. (Printed case question, ECP Ch 55.) (Answer: Intraoral: conventional, cross-arch, opposite arch, finger on finger. Extraoral: palm up and palm down [ECP p569].)",
+            "Give the blade angulation for insertion, scaling and curettage. (Printed case question, ECP Ch 55.) (Answer: Insertion: close to 0 degrees. Scaling and root planing: 45 to 90 degrees. Gingival curettage: over 90 degrees [ECP p570-p571].)"
         ]
     },
     {
@@ -1390,7 +1397,9 @@ CHAPTERS = [
             "Finger rest for all mandibular areas? (Answer: Intraoral, palm down, on adjacent mandibular teeth [CCP p822-p824].)",
             "When do you evaluate the tissue response? (Answer: Not earlier than 2 weeks [CCP p826; ECP p358].)",
             "Why wait? (Answer: Reepithelialization takes 1 to 2 weeks and bleeding is expected until then [CCP p826; ECP p358].)",
-            "Ultimate criterion of success? (Answer: Tissue response, not smoothness [CCP p826; ECP p358].)"
+            "Ultimate criterion of success? (Answer: Tissue response, not smoothness [CCP p826; ECP p358].)",
+            "Which instrument is used for root planing? (Printed case question, ECP Ch 55.) (Answer: The curette. Gracey 1-2 to 5-6 for anterior teeth, 7-8 and 9-10 for posterior facial and lingual, 11-12 for mesial and 13-14 for distal surfaces [ECP p568].)",
+            "Define root planing. (Printed case question, ECP Ch 55.) (Answer: A process by which residual embedded calculus and portions of cementum are removed from the roots to produce a smooth, hard and clean surface [ECP p568].)"
         ]
     },
     {

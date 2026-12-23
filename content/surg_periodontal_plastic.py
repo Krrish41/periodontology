@@ -241,7 +241,9 @@ CHAPTERS = [
             "What is the most significant concern in mucogingival surgery? (Answer: Blood supply [CCP p1066].)",
             "Which root coverage procedure is most predictable? (Answer: Connective tissue graft combined with a split-thickness flap [CCP p1066].)",
             "Why is smoking a contraindication for root coverage? (Answer: The compromised gingival blood supply causes many failures [CCP p1066].)",
-            "Which graft type can create a vestibule? (Answer: Only a free graft [CCP p1066].)"
+            "Which graft type can create a vestibule? (Answer: Only a free graft [CCP p1066].)",
+            "Name four tests for the width of attached gingiva. (Printed case question, ECP Ch 55.) (Answer: Measurement approach, Schiller's potassium iodide staining, tension test and roll test [ECP p557-p558].)",
+            "Name the mucogingival problems. (Printed case question, ECP Ch 55.) (Answer: Inadequate attached gingiva, recession to the mucogingival junction, shallow vestibule, abnormal frenum, pockets to the mucogingival junction [ECP p558].)"
         ]
     },
     {

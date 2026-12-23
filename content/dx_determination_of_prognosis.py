@@ -159,7 +159,8 @@ CHAPTERS = [
             "Name two factors that affect both risk and prognosis. (Answer: Diabetes and smoking [CCP p654; ECP p309].)",
             "Which factor does not affect individual tooth prognosis? (Answer: Age [ECP p315].)",
             "With equal bone loss, who may do better? (Answer: The patient with more inflammation [CCP p664].)",
-            "Can remission be told from exacerbation? (Answer: No accurate method is available [CCP p664].)"
+            "Can remission be told from exacerbation? (Answer: No accurate method is available [CCP p664].)",
+            "Define prognosis. (Printed case question, ECP Ch 55.) (Answer: A prediction of the duration, course and termination of a disease and its response to treatment [ECP p566].)"
         ]
     },
     {

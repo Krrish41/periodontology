@@ -395,7 +395,8 @@ CHAPTERS = [
             "Which furcated tooth has the worst prognosis? (Answer: The maxillary first premolar [ECP p469].)",
             "Which has a good prognosis? (Answer: The mandibular first molar [ECP p469].)",
             "What must be prevented for long-term success? (Answer: Caries in the furcation [CCP p1043].)",
-            "What are the keys to long-term success? (Answer: Thorough diagnosis, good oral hygiene, and careful surgical and restorative management [CCP p1043].)"
+            "What are the keys to long-term success? (Answer: Thorough diagnosis, good oral hygiene, and careful surgical and restorative management [CCP p1043].)",
+            "Give Hamp's classification of furcation involvement. (Printed case question, ECP Ch 55.) (Answer: Degree I: horizontal loss under 3 mm. Degree II: over 3 mm but not the total width. Degree III: through and through [ECP p561].)"
         ]
     },
     {

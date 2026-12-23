@@ -946,7 +946,8 @@ ECP shows a **grade II** involvement in its figure of mandibular first and secon
             "In mandibular first molars? (Answer: 32% [CCP p504].)",
             "When suspect pulpal involvement? (Answer: When mesial and distal bone retain normal height [CCP p504].)",
             "Why may radiographs miss furcation lesions? (Answer: Beam angulation and radiopacity of neighboring structures [CCP p504].)",
-            "ECP grade shown in Fig 24.12? (Answer: Grade II, mandibular first and second molars [ECP p276].)"
+            "ECP grade shown in Fig 24.12? (Answer: Grade II, mandibular first and second molars [ECP p276].)",
+            "How is furcation involvement diagnosed? (Printed case question, ECP Ch 55.) (Answer: Careful probing with a Nabers probe, transgingival probing, and radiographs as an aid; grade I usually shows no radiographic change [ECP p560].)"
         ]
     }
 ]

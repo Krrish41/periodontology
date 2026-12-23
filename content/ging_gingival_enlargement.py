@@ -249,7 +249,8 @@ Source: `[ECP p214 Table 19.7]`."""
             "Gingivectomy incision rule for chronic inflammatory enlargement? (Answer: At least 1-2 mm coronal to the mucogingival line [ECP p215].)",
             "Indications for surgery in chronic inflammatory enlargement? (Answer: Fibrotic component not shrinking after scaling and curettage, or size preventing access to deposits [ECP p215].)",
             "Autosomal recessive syndromes with gingival enlargement? (Answer: Murray-Puretic-Drescher, Cross, Ramon syndromes, lysosomal storage diseases [ECP p213].)",
-            "Tuberous sclerosis inheritance in ECP Table 19.4? (Answer: Autosomal dominant [ECP p213].)"
+            "Tuberous sclerosis inheritance in ECP Table 19.4? (Answer: Autosomal dominant [ECP p213].)",
+            "How do inflammatory and non-inflammatory enlargement differ in structure? (Printed case question, ECP Ch 55.) (Answer: Inflammatory: more cells, fewer fibers. Non-inflammatory: more fibers, fewer cells [ECP p553].)"
         ]
     },
     {

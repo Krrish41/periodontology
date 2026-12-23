@@ -296,7 +296,8 @@ CHAPTERS = [
             "How does a sonic brush clean beyond its bristles? (Answer: By hydrodynamic shear forces from dynamic fluid movement [CCP p771-p772].)",
             "Who benefits from powered brushes? (Answer: Children, the disabled, hospitalized patients, caregivers and orthodontic patients [CCP p772; ECP p367-p368].)",
             "Give a second generation example. (Answer: Interplak or Rotadent [ECP p368].)",
-            "Which powered design has the best research? (Answer: The counterrotational oscillatory brush [CCP p769].)"
+            "Which powered design has the best research? (Answer: The counterrotational oscillatory brush [CCP p769].)",
+            "What are the two types of plaque control? (Printed case question, ECP Ch 55.) (Answer: Mechanical (brushes, interdental aids, wooden tips, gum stimulators, irrigation, dentifrices) and chemical (chlorhexidine, phenolic compounds, quaternary ammonium), the chemical only as an adjunct [ECP p549].)"
         ]
     },
     {
@@ -491,7 +492,10 @@ CHAPTERS = [
             "Harm from the scrub method? (Answer: Cervical abrasion and gingival recession [ECP p367].)",
             "Who described the vertical method? (Answer: Leonard [CCP p773].)",
             "Does stimulation of circulation heal gingiva? (Answer: Not beyond the effect of good plaque removal [CCP p774].)",
-            "How is a powered brush used? (Answer: Head placed at the gingival margin, moved systematically around the dentition [CCP p774].)"
+            "How is a powered brush used? (Answer: Head placed at the gingival margin, moved systematically around the dentition [CCP p774].)",
+            "Which toothbrushing method is best? (Printed case question, ECP Ch 55.) (Answer: No one method is clearly superior; the best is the one that suits the patient's needs and abilities [ECP p549].)",
+            "How does the modified Bass method differ from the Bass method? (Printed case question, ECP Ch 55.) (Answer: After the vibratory motion in the sulcus, the bristles are swept toward the occlusal surface; it also cleans interdental areas [ECP p550].)",
+            "Demonstrate the modified Bass method. (Printed case question, ECP Ch 55.) (Answer: Soft brush, bristles at the gingival margin at 45 degrees to the long axis, start at the most distal tooth, 3-4 teeth at a time, 20 short strokes, then sweep occlusally [ECP p550-p551].)"
         ]
     },
     {
@@ -843,7 +847,8 @@ CHAPTERS = [
             "Length of the broken toothpick on a handle? (Answer: 6 or 7 mm [CCP p778].)",
             "Effects of gingival massage? (Answer: Epithelial thickening, keratinization and mitotic activity [CCP p778; ECP p370].)",
             "Does it keratinize the sulcus or col? (Answer: No, only the oral gingiva [CCP p779].)",
-            "Percentage of British adolescents who floss daily? (Answer: About 8% [CCP p776].)"
+            "Percentage of British adolescents who floss daily? (Answer: About 8% [CCP p776].)",
+            "Which interdental aid suits each embrasure type? (Printed case question, ECP Ch 55.) (Answer: Type I: dental floss. Type II: miniature bottle brush. Type III: unitufted brush [ECP p551].)"
         ]
     },
     {

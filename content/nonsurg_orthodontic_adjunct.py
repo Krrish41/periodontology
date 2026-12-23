@@ -200,7 +200,8 @@ CHAPTERS = [
             "What does circumferential supracrestal fiberotomy prevent? (Answer: Relapse [ECP p508].)",
             "What is PAOO? (Answer: Selective corticotomy and particulate bone grafting combined with orthodontic force [ECP p508].)",
             "On what phenomenon is PAOO based? (Answer: Regional acceleratory phenomenon [ECP p508].)",
-            "How does orthodontic root resorption repair? (Answer: By cellular cementum, at the marginal and middle thirds [ECP p507].)"
+            "How does orthodontic root resorption repair? (Answer: By cellular cementum, at the marginal and middle thirds [ECP p507].)",
+            "What damage can improper orthodontic force do? (Printed case question, ECP Ch 55.) (Answer: Necrosis of ligament and bone, apical root resorption, and attachment loss when elastics slide along the root [ECP p565].)"
         ]
     },
     {

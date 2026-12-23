@@ -271,7 +271,8 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             "Is serum neutrophil function abnormal? (Answer: No serum neutrophil or monocyte abnormalities are seen [ECP p279].)",
             "Why do smokers show little bleeding despite severe disease? (Answer: Smokers show minimal plaque and inflammation and negligible bleeding on probing, common with smoking [CCP p536 Figure 31-3].)",
             "Organisms named in ECP? (Answer: P. gingivalis, P. intermedia, Capnocytophaga, A. actinomycetemcomitans, E. corrodens, C. rectus [ECP p279].)",
-            "ECP MCQ: first radiographic sign of periodontitis as printed? (Answer: Key (d), loss of lamina dura, although option (b) is loss of crestal bone; recorded as printed [ECP p282-p283].)"
+            "ECP MCQ: first radiographic sign of periodontitis as printed? (Answer: Key (d), loss of lamina dura, although option (b) is loss of crestal bone; recorded as printed [ECP p282-p283].)",
+            "How do you justify a diagnosis of gingivitis or periodontitis? (Printed case question, ECP Ch 55.) (Answer: Gingivitis: inflammation, depth often 4 mm or less, no attachment or bone loss. Periodontitis: measurable attachment loss, for example over 2 mm, often depth over 4 mm, with bone loss [ECP p566].)"
         ]
     },
     {

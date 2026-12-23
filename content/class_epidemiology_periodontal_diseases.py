@@ -541,7 +541,8 @@ CHAPTERS = [
             "Which index uses a wooden toothpick? (Answer: Interdental bleeding index of Caton and Polson [ECP p79].)",
             "Within what time is the Ainamo and Bay index positive? (Answer: 10 seconds [ECP p79].)",
             "Markings on the NIDR probe? (Answer: 2, 4, 6, 8, 10 and 12 mm [CCP p156].)",
-            "Why is bleeding a better sign than color? (Answer: It is objective and may appear before changes in color, form or texture [CCP p156].)"
+            "Why is bleeding a better sign than color? (Answer: It is objective and may appear before changes in color, form or texture [CCP p156].)",
+            "Name indices for gingival bleeding. (Printed case question, ECP Ch 55.) (Answer: Sulcular, papillary, bleeding points, interdental and gingival bleeding indices [ECP p563].)"
         ]
     },
     {
@@ -938,7 +939,8 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
             "Teeth in the calculus surface index? (Answer: Four mandibular incisors [ECP p85].)",
             "Miller's second grade? (Answer: Crown deviates within 1 mm of its normal position [ECP p83].)",
             "Nyman degree 3? (Answer: Mobility over 2 mm and/or vertical mobility [ECP p83].)",
-            "Glickman grade III? (Answer: Severe faciolingual and/or mesiodistal mobility with vertical displacement [ECP p83].)"
+            "Glickman grade III? (Answer: Severe faciolingual and/or mesiodistal mobility with vertical displacement [ECP p83].)",
+            "Name indices for oral hygiene. (Printed case question, ECP Ch 55.) (Answer: Oral hygiene index and its simplified form, patient hygiene performance index, plaque index, Turesky modification of Quigley-Hein, calculus index [ECP p563].)"
         ]
     },
     {

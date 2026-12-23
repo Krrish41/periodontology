@@ -177,7 +177,8 @@ Source: `[CCP p1092-p1093]`; the same two methods are in `[ECP p511]`.
             "What is sounding to bone? (Answer: Probing through anesthetized attachment to bone [CCP p1092].)",
             "How much extra bone is removed as a safety zone? (Answer: 0.5 mm [CCP p1092].)",
             "When is orthodontic extrusion indicated? (Answer: Interproximal violation, or facial violation with a correct gingival level [CCP p1092-p1093].)",
-            "How long is a rapidly extruded tooth stabilized? (Answer: At least 12 weeks [CCP p1093].)"
+            "How long is a rapidly extruded tooth stabilized? (Answer: At least 12 weeks [CCP p1093].)",
+            "How do overhanging restorations harm the periodontium? (Printed case question, ECP Ch 55.) (Answer: They violate biologic width, hold plaque and favor gram-negative anaerobes in the sulcus [ECP p563-p564].)"
         ]
     },
     {

@@ -211,7 +211,8 @@ CHAPTERS = [
             "Describe the WHO probe. (Answer: 0.5 mm ball tip, marks at 3.5, 8.5 and 11.5 mm, color band 3.5 to 5.5 mm [ECP p322].)",
             "What does the Periotest measure? (Answer: Mobility of teeth or implants [ECP p330-p331].)",
             "What precision does NIDCR require? (Answer: 0.1 mm [CCP p623].)",
-            "Which probe measures dentinal hypersensitivity? (Answer: Yeaple probe [ECP p322].)"
+            "Which probe measures dentinal hypersensitivity? (Answer: Yeaple probe [ECP p322].)",
+            "Name the five generations of probes. (Printed case question, ECP Ch 55.) (Answer: Conventional, pressure sensitive, computer aided, sequential position recording, and ultrasound [ECP p571].)"
         ]
     },
     {

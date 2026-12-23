@@ -287,7 +287,9 @@ CHAPTERS = [
             "What is marked on the casts before the second visit? (Answer: Abnormal wear, plunger cusps, uneven marginal ridges, malposed teeth and crossbite [CCP p583].)",
             "What is the basis for diagnosis? (Answer: The clinical findings in the oral cavity [CCP p583].)",
             "Which periodontitis responds poorly to therapy? (Answer: Prepubertal [CCP p581].)",
-            "Give the order of case history taking. (Answer: Patient particulars, chief complaint, history of present illness, past medical history [ECP p308].)"
+            "Give the order of case history taking. (Answer: Patient particulars, chief complaint, history of present illness, past medical history [ECP p308].)",
+            "Why record chief complaint, history of present illness, dental, family and medical history? (Printed case question, ECP Ch 55.) (Answer: Complaint: the symptom, in the patient's own words. Present illness: onset, duration, relieving and aggravating factors. Dental: past treatment, bleeding, drug allergy. Family: inherited disease such as hemophilia. Medical: systemic factors, drugs and precautions [ECP p547-p548].)",
+            "Which oral conditions cause cervical lymph node enlargement? (Printed case question, ECP Ch 55.) (Answer: Periodontal or periapical abscess, acute necrotizing ulcerative gingivitis, acute herpetic gingivostomatitis, aphthous ulcers, oral signs of systemic disease, and malignancy [ECP p551].)"
         ]
     },
     {
@@ -504,7 +506,10 @@ The tissue findings then guide the search for the responsible contacts.
             "What suggests trauma from occlusion? (Answer: Mobility with a widened ligament space, angular bone loss, intrabony pockets and migration [CCP p587].)",
             "What does tenderness on percussion indicate? (Answer: Acute inflammation of the periodontal ligament [CCP p587].)",
             "How do inflammatory lymph nodes feel? (Answer: Enlarged, palpable, tender and fairly immobile [CCP p584].)",
-            "What does crossbite cause? (Answer: Trauma from occlusion, food impaction and spreading of mandibular teeth [CCP p588].)"
+            "What does crossbite cause? (Answer: Trauma from occlusion, food impaction and spreading of mandibular teeth [CCP p588].)",
+            "Grade tooth mobility. (Printed case question, ECP Ch 55.) (Answer: Degree I: 0.2-1 mm horizontally. Degree II: over 1 mm horizontally. Degree III: vertical movement as well [ECP p561].)",
+            "Define attrition and abrasion. (Printed case question, ECP Ch 55.) (Answer: Attrition: occlusal wear from functional contact with opposing teeth. Abrasion: loss of tooth substance by mechanical wear other than mastication [ECP p562].)",
+            "When is a tooth tender on percussion? (Printed case question, ECP Ch 55.) (Answer: Periodontal disease (lateral percussion), irreversible pulpitis, root or crown fracture, and periapical pathology [ECP p562].)"
         ]
     },
     {
@@ -745,7 +750,8 @@ The tissue findings then guide the search for the responsible contacts.
             "Which bacteria mark an active lesion? (Answer: Spirochetes and motile bacteria [CCP p594].)",
             "Which probe is used around implants, and why? (Answer: A plastic probe, to avoid scratching the implant [CCP p593].)",
             "Which explorers detect subgingival calculus? (Answer: Sharp No. 17 or No. 3A [CCP p588].)",
-            "Which two indices suit dental practice? (Answer: Gingival index of Loe and sulcus bleeding index of Muhlemann [CCP p588].)"
+            "Which two indices suit dental practice? (Answer: Gingival index of Loe and sulcus bleeding index of Muhlemann [CCP p588].)",
+            "Why does bleeding on probing matter and how is it tested? (Printed case question, ECP Ch 55.) (Answer: It is one of the earliest signs of inflammation. A blunt probe goes to the pocket base with force up to 0.75 N and moves along the wall; bleeding may be delayed 30-60 seconds [ECP p556].)"
         ]
     },
     {
@@ -921,7 +927,8 @@ The tissue findings then guide the search for the responsible contacts.
             "What is PSR code 3? (Answer: The colored band is partly submerged [CCP p599].)",
             "What is PSR code 4? (Answer: The band disappears, depth over 5.5 mm [CCP p599].)",
             "What does the asterisk record? (Answer: Furcation involvement, mobility, mucogingival problem or recession of 3.5 mm or more [CCP p599].)",
-            "When does code 3 need a full-mouth examination? (Answer: When two or more sextants score 3 [CCP p599].)"
+            "When does code 3 need a full-mouth examination? (Answer: When two or more sextants score 3 [CCP p599].)",
+            "Give normal bleeding time, platelet count and prothrombin time. (Printed case question, ECP Ch 55.) (Answer: 1-7 minutes; 150,000-400,000 per cubic mm; 12-17 seconds [ECP p564].)"
         ]
     }
 ]

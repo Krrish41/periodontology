@@ -318,7 +318,12 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
             "Effect of toothbrushing on JE basal cells in dogs? (Answer: Proliferation increased 2.5 times compared with a scaler [CCP p408].)",
             "Where is stippling found? (Answer: Attached gingiva, mainly subpapillary, variably into the papilla [CCP p408].)",
             "Surface texture in drug-induced overgrowth? (Answer: Nodular [CCP p408].)",
-            "What is a pseudocleft? (Answer: Enlargement of the interdental papilla with no enlargement of the marginal gingiva [ECP p204].)"
+            "What is a pseudocleft? (Answer: Enlargement of the interdental papilla with no enlargement of the marginal gingiva [ECP p204].)",
+            "Which gingival lines are caused by metals? (Printed case question, ECP Ch 55.) (Answer: Bismuth, arsenic and mercury: black line. Lead: bluish-red or deep-blue (burtonian) line. Silver: violet marginal line. All from perivascular metallic sulfides [ECP p552].)",
+            "Name conditions that change gingival contour. (Printed case question, ECP Ch 55.) (Answer: Recession, enlargement, acute and chronic gingivitis, Stillman's clefts and McCall's festoons [ECP p553].)",
+            "How is gingival consistency checked? (Printed case question, ECP Ch 55.) (Answer: By palpation with a blunt instrument or finger pressure; pitting means soft, edematous gingiva [ECP p554].)",
+            "Name systemic causes of gingival bleeding. (Printed case question, ECP Ch 55.) (Answer: Vitamin C deficiency, platelet disorder, vitamin K deficiency, hemophilia, leukemia, uremia, and drugs such as salicylates, dicumarol and heparin [ECP p557].)",
+            "What microscopic changes make gingiva bleed? (Printed case question, ECP Ch 55.) (Answer: Thin, microulcerated epithelium over dilated, engorged capillaries, so an ordinary stimulus ruptures them [ECP p557].)"
         ]
     },
     {
@@ -528,7 +533,8 @@ CCP Chapter 22 does not give a recession classification; both systems above are 
             "Primary cause of recession per ECP? (Answer: Plaque-induced gingival inflammation, then faulty toothbrushing [ECP p208].)",
             "Two types of Stillman's cleft? (Answer: Simple (one direction) and compound (more than one direction) [ECP p209].)",
             "Where are McCall festoons seen? (Answer: Facial of canines and premolars [CCP p410; ECP p209].)",
-            "Current view on Stillman's clefts and McCall festoons? (Answer: Peculiar inflammatory changes of the marginal gingiva, not occlusal trauma [CCP p410].)"
+            "Current view on Stillman's clefts and McCall festoons? (Answer: Peculiar inflammatory changes of the marginal gingiva, not occlusal trauma [CCP p410].)",
+            "Classify gingival recession by Sullivan and Atkins. (Printed case question, ECP Ch 55.) (Answer: Shallow narrow, shallow wide, deep narrow, deep wide [ECP p555].)"
         ]
     }
 ]

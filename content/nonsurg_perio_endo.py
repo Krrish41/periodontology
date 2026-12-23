@@ -403,7 +403,8 @@ CHAPTERS = [
             "Which lesion darkens the tooth? (Answer: The periapical lesion [ECP p480].)",
             "Why is a periodontal abscess less painful? (Answer: There is little or no elevation of the periosteum [CCP p914].)",
             "Radiographic sign of vertical root fracture? (Answer: A thin, halo-like apical radiolucency [CCP p918].)",
-            "Prognosis of a vertically fractured root? (Answer: Generally hopeless [CCP p918].)"
+            "Prognosis of a vertically fractured root? (Answer: Generally hopeless [CCP p918].)",
+            "What is retrograde periodontitis? (Printed case question, ECP Ch 55.) (Answer: Periodontitis caused by pulpal infection entering the ligament through the apical foramen or a lateral canal [ECP p562].)"
         ]
     }
 ]

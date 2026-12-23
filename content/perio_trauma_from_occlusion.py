@@ -242,7 +242,8 @@ CHAPTERS = [
             "Clinical indicators listed in ECP? (Answer: Mobility, positive fremitus, malocclusion, wear facets, migration, fractured teeth, thermal sensitivity, muscle hypertonicity [ECP p137].)",
             "Changes proposed by Box (1930) in ECP? (Answer: McCall's festoons, Stillman's clefts, recession, wedge-shaped defects, gingival crescent [ECP p137].)",
             "Where is the axis of rotation of a single-rooted tooth? (Answer: Junction of the middle and apical thirds of the clinical root; ECP places the multirooted fulcrum at the furcation [CCP p509; ECP p138].)",
-            "ECP MCQ: type of load most destructive to the periodontium? (Answer: Horizontal [ECP p142-p143].)"
+            "ECP MCQ: type of load most destructive to the periodontium? (Answer: Horizontal [ECP p142-p143].)",
+            "Give radiographic signs of trauma from occlusion. (Printed case question, ECP Ch 55.) (Answer: Wide periodontal ligament, thick lamina dura, vertical bone loss, bone condensation, root resorption [ECP p563].)"
         ]
     },
     {
@@ -837,7 +838,9 @@ The conflicting results are probably due to the different methods used `[CCP p51
             "Role of tongue pressure? (Answer: May cause drifting without disease or add to migration with reduced support [CCP p517].)",
             "Role of pocket granulation tissue? (Answer: Pushes weakly supported teeth; after pocket elimination teeth may return or be pulled toward the lesser destruction [CCP p517].)",
             "Why detect migration early? (Answer: To prevent more serious involvement by eliminating causative factors; some bone loss exists even early [CCP p514].)",
-            "ECP repeat count for the pathologic migration short note? (Answer: Three asterisks [ECP p142].)"
+            "ECP repeat count for the pathologic migration short note? (Answer: Three asterisks [ECP p142].)",
+            "How is pathologic migration identified? (Printed case question, ECP Ch 55.) (Answer: Commonest in front, with mobility, rotation and extrusion; incisors drift labially and open a diastema [ECP p562].)",
+            "What causes pathologic migration? (Printed case question, ECP Ch 55.) (Answer: Weakened periodontal support and changed forces, such as unreplaced teeth, tongue pressure and granulation tissue in pockets [ECP p562].)"
         ]
     }
 ]

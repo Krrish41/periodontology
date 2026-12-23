@@ -608,7 +608,9 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             "What causes lateral food impaction? (Answer: Pressure of lips, cheeks and tongue into an enlarged gingival embrasure [ECP p113].)",
             "What happens when a lower first molar is not replaced? (Answer: Second and third molars tilt mesially, the upper first molar extrudes and food impaction follows [CCP p220].)",
             "Why should partial dentures be removed at night? (Answer: Wearing them day and night induces more plaque than daytime wear [CCP p219].)",
-            "How should a pontic meet the mucosa? (Answer: It should barely touch it [CCP p219].)"
+            "How should a pontic meet the mucosa? (Answer: It should barely touch it [CCP p219].)",
+            "What follows an unreplaced first molar? (Printed case question, ECP Ch 55.) (Answer: Second and third molars tilt mesially, the opposing molar supraerupts, premolars drift distally, lower incisors tilt lingually, overbite deepens and a diastema opens [ECP p559-p560].)",
+            "What follows loss of a proximal contact? (Printed case question, ECP Ch 55.) (Answer: Plaque retention and food impaction, then gingivitis and periodontitis, then mobility and tooth loss [ECP p560].)"
         ]
     },
     {
@@ -805,7 +807,8 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             "How is bruxism treated? (Answer: With a maxillary stabilization appliance; occlusal adjustment is contraindicated [ECP p117].)",
             "What does a tongue barbell do after 2 years? (Answer: Lingual recession with pockets and bone loss in 50% [CCP p223].)",
             "What are the acute effects of toothbrush trauma? (Answer: Epithelial scuffing, painful ulcers, puncture lesions and diffuse erythema [CCP p224; ECP p116].)",
-            "Name two drugs that burn the gingiva. (Answer: Aspirin and cocaine [CCP p225].)"
+            "Name two drugs that burn the gingiva. (Answer: Aspirin and cocaine [CCP p225].)",
+            "How are mouth breathing, tongue thrusting and bruxism diagnosed? (Printed case question, ECP Ch 55.) (Answer: Mouth breathing: mirror, cotton and water tests. Tongue thrusting: tongue behind the mandibular teeth on swallowing, spacing, open bite. Bruxism: wear facets, mobility out of proportion to attachment loss, wide ligament space, tight muscles [ECP p548-p549].)"
         ]
     },
     {
