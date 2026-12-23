@@ -405,8 +405,8 @@ CHAPTERS = [
 |---|---|---|---|
 | Masticatory system disorders (whole chapter) | Full chapter, `[p520-p529]` | No matching chapter | CCP only |
 | TMJ topics elsewhere | Also taught in Oral Surgery (TMJ disorders) and Oral Medicine and Radiology (TMJ) | -- | Adapt the TMJ diagrams to the periodontal angle |
-| Box 30-2 item numbers | Numbers lost in the extraction; items 7 and 8 run together `[p527]` | -- | Unsure |
-| Science Transfer, first line | Garbled in the extraction `[p527]` | -- | Unsure |
+| Box 30-2 item numbers | Printed 1 to 19 with no item 8; two questions stand under 7 `[p527]` | -- | As printed |
+| Science Transfer, first line | **Stability in centric relation** is an important determinant of orthopedic stability `[p527]` | -- | CCP only |
 | Printed typos | "Palpitation" and "trapezeius" in the printed text `[p527-p528]` | -- | Noted |"""
             },
             {

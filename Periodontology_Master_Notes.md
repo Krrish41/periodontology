@@ -23804,8 +23804,8 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 **Orthopedic instability (CCP)** `[CCP p522]`
 > "Orthopedic instability occurs when the occlusal relationships are such that contraction of elevator muscles is required to achieve stable occlusion in maximal intercuspal position, resulting in the unseating of one or both condyles from their respective fossae (Figure 30-4)."
 
-**Science Transfer (CCP; first line garbled in the extraction, recorded as unsure)** `[CCP p527]`
-> "... centric relation is an important determinant of orthopedic stability of the masticatory system because it allows for the condyles to be fully seated in their glenoid fossae."
+**Science Transfer (CCP)** `[CCP p527]`
+> "Stability in centric relation is an important determinant of orthopedic stability of the masticatory system because it allows for the condyles to be fully seated in their glenoid fossae."
 
 
 #### 3. Applied Anatomy: The Temporomandibular Joint
@@ -24491,27 +24491,28 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Box 30-2 Examples of Questions Involving the Masticatory System** `[CCP p527]` (stem: "Are you now experiencing or have you ever experienced:")
 
-1. Pain in either jaw joint or pain when opening or closing your mouth?
-2. Acute or direct trauma to the face, jaw, head or neck, such as during an accident?
-3. Any locking or restricted movement of either jaw joint?
-4. Inability to bite or close teeth together completely without discomfort in one or both jaw joints?
-5. Earache without infection, especially if it is recurring?
-6. Ringing or rushing sounds in either ear?
-7. Any type of neuralgia (nerve pain), especially with trigger points?
-8. Tooth pain without diagnosed dental problem or after tooth removal?
-9. Fibromyalgia (muscle pain)?
-10. Sleep apnea or any sleep disturbance?
-11. Any sounds, such as clicks or pops, in either jaw joint, especially when opening or while eating?
-12. Chronic or frequently recurring headaches, especially migraine or cluster type of headache?
-13. Shingles or any painful infection of face or neck?
-14. Having to "adjust" the jaw or manipulate the jaw joint with your hand to be able to open or close your mouth?
-15. An occupation or activity that requires regular stressful posture, such as cradling a telephone between head and shoulder, working at a computer, playing a musical instrument or scuba diving?
-16. Awareness of frequently keeping your teeth together, maintaining a clenched jaw, or holding your jaw in an assumed position, such as holding a pipe?
-17. Lyme disease?
-18. Neck muscles that are often tired or sore?
-19. Sleep position or posture that maintains pressure on your lower jaw?
+| No. in print | Question |
+|---|---|
+| 1 | Pain in either jaw joint or pain when opening or closing your mouth? |
+| 2 | Acute or direct trauma to the face, jaw, head or neck, such as during an accident? |
+| 3 | Any locking or restricted movement of either jaw joint? |
+| 4 | Inability to bite or close teeth together completely without discomfort in one or both jaw joints? |
+| 5 | Earache without infection, especially if it is recurring? |
+| 6 | Ringing or rushing sounds in either ear? |
+| 7 | Any type of neuralgia (nerve pain), especially with trigger points? Tooth pain without diagnosed dental problem or after tooth removal? |
+| 9 | Fibromyalgia (muscle pain)? |
+| 10 | Sleep apnea or any sleep disturbance? |
+| 11 | Any sounds, such as clicks or pops, in either jaw joint, especially when opening or while eating? |
+| 12 | Chronic or frequently recurring headaches, especially migraine or cluster type of headache? |
+| 13 | Shingles or any painful infection of face or neck? |
+| 14 | Having to "adjust" the jaw or manipulate the jaw joint with your hand to be able to open or close your mouth? |
+| 15 | An occupation or activity that requires regular stressful posture, such as cradling a telephone between head and shoulder, working at a computer, playing a musical instrument or scuba diving? |
+| 16 | Awareness of frequently keeping your teeth together, maintaining a clenched jaw, or holding your jaw in an assumed position, such as holding a pipe? |
+| 17 | Lyme disease? |
+| 18 | Neck muscles that are often tired or sore? |
+| 19 | Sleep position or posture that maintains pressure on your lower jaw? |
 
-- **Unsure:** the item numbers are lost in the extraction and the page image is too degraded to read; question 7 and question 8 run together in the extracted text, so the split into two numbered items is an assumption. The wording is quoted from the extraction; the order is as printed `[CCP p527]`.
+- **Numbering as printed:** the box runs from 1 to 19 but prints **no item 8**; the neuralgia and tooth pain questions both stand under **7**, so there are 18 numbered items `[CCP p527]`.
 
 
 #### 4. Clinical Examination: Range of Motion, Auscultation, Palpation and Load Testing
@@ -62390,8 +62391,8 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 |---|---|---|---|
 | Masticatory system disorders (whole chapter) | Full chapter, `[p520-p529]` | No matching chapter | CCP only |
 | TMJ topics elsewhere | Also taught in Oral Surgery (TMJ disorders) and Oral Medicine and Radiology (TMJ) | -- | Adapt the TMJ diagrams to the periodontal angle |
-| Box 30-2 item numbers | Numbers lost in the extraction; items 7 and 8 run together `[p527]` | -- | Unsure |
-| Science Transfer, first line | Garbled in the extraction `[p527]` | -- | Unsure |
+| Box 30-2 item numbers | Printed 1 to 19 with no item 8; two questions stand under 7 `[p527]` | -- | As printed |
+| Science Transfer, first line | **Stability in centric relation** is an important determinant of orthopedic stability `[p527]` | -- | CCP only |
 | Printed typos | "Palpitation" and "trapezeius" in the printed text `[p527-p528]` | -- | Noted |
 
 
