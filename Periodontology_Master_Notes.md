@@ -158,84 +158,88 @@
 153. [Phases of Periodontal Therapy: Preliminary, Phase I to Phase IV, Reevaluation & Preferred Sequence](#dx_ch41_phases_and_sequence) - *Diagnosis and Treatment Planning*
 154. [Rationale for Periodontal Treatment: Objectives, Local & Systemic Therapy, Host Modulation & Factors Affecting Healing](#dx_ch42_objectives_and_healing_factors) - *Diagnosis and Treatment Planning*
 155. [Healing after Periodontal Therapy: Regeneration, Repair, New Attachment, Reattachment, Epithelial Adaptation & Reconstruction](#dx_ch42_regeneration_repair_attachment) - *Diagnosis and Treatment Planning*
-156. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-157. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-158. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-159. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-160. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-161. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-162. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-163. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-164. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-165. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-166. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-167. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-168. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-169. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-170. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-171. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-172. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-173. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-174. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-175. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-176. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-177. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-178. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-179. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-180. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-181. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-182. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-183. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-184. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-185. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-186. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-187. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-188. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-189. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-190. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-191. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-192. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-193. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-194. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-195. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-196. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-197. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-198. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-199. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-200. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-201. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-202. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-203. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-204. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-205. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-206. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-207. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-208. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-209. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-210. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-211. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-212. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-213. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-214. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-215. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-216. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-217. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-218. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-219. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-220. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-221. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-222. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-223. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-224. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-225. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-226. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-227. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-228. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-229. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-230. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-231. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-232. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-233. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+156. [Periodontal Therapy in the Female Patient I: Puberty, Menstrual Cycle & Premenstrual Syndrome](#emerg_ch43_puberty_menses) - *Special Patients and Emergencies*
+157. [Periodontal Manifestations of Pregnancy: Pregnancy Gingivitis, Pyogenic Granuloma, Hormonal Mechanisms & Preterm Birth](#emerg_ch43_pregnancy_manifestations) - *Special Patients and Emergencies*
+158. [Pregnancy & Breastfeeding: Clinical Management, Timing of Treatment, Supine Hypotension, Radiographs & Drug Safety](#emerg_ch43_pregnancy_management) - *Special Patients and Emergencies*
+159. [Oral Contraceptives & Menopause: Gingival Response, Osteoporosis, Calcium & Clinical Management](#emerg_ch43_contraceptives_menopause) - *Special Patients and Emergencies*
+160. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+161. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+162. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+163. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+164. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+165. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+166. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+167. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+168. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+169. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+170. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+171. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+172. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+173. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+174. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+175. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+176. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+177. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+178. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+179. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+180. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+181. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+182. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+183. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+184. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+185. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+186. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+187. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+188. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+189. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+190. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+191. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+192. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+193. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+194. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+195. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+196. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+197. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+198. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+199. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+200. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+201. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+202. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+203. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+204. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+205. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+206. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+207. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+208. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+209. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+210. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+211. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+212. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+213. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+214. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+215. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+216. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+217. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+218. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+219. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+220. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+221. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+222. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+223. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+224. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+225. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+226. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+227. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+228. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+229. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+230. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+231. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+232. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+233. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+234. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+235. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+236. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+237. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -32127,6 +32131,793 @@ Draw a healing pocket with arrows from epithelium, connective tissue, bone and l
 
 ---
 
+<a id='emerg_ch43_puberty_menses'></a>
+## Periodontal Therapy in the Female Patient I: Puberty, Menstrual Cycle & Premenstrual Syndrome
+**Category:** Special Patients and Emergencies | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Therapy is altered for each stage of the female life cycle: puberty, menses, pregnancy, contraceptive use, menopause (CCP p676).
+- Puberty occurs between the average ages of 11 and 14 (CCP p676).
+- Puberty gingivitis rises without an increase in the amount of plaque; Prevotella intermedia is the implicated organism (CCP p676).
+- Estrogen peaks at 0.2 ng/ml and progesterone at 10.0 ng/ml in the luteal phase (CCP p677).
+- Progesterone raises microvascular permeability, alters collagen production, increases folate metabolism and alters immunity (CCP p678).
+- Cyclic aphthae, herpes labialis and candidal infection appear when progesterone is highest (CCP p678).
+- If gingival problems recur with the cycle, recall every 3 to 4 months (CCP p678).
+- Schedule surgery after menstruation in a patient with excessive hemorrhage or menstrual flow (CCP p678).
+
+> [!TIP]
+> **Clinical Pearl:** Lingual erosion of the upper anterior teeth with swollen parotids in a teenager is an eating disorder until proved otherwise. The dentist may be the first to see it (CCP p677).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the influence of puberty and the menstrual cycle on the periodontium and the changes they require in periodontal therapy. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Puberty gingivitis and its management. (Predicted)
+2. Premenstrual syndrome and dental care. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Perimylolysis. (Predicted)
+2. Phases of the reproductive cycle. (Predicted)
+3. Effects of progesterone on the gingiva. (Predicted)
+
+
+#### 2. Puberty: Hormones, Flora and Gingival Response
+
+- Occurs between the average ages of **11 to 14** in most women. **Estrogen and progesterone** rise, then stay relatively constant through the reproductive phase `[CCP p676]`.
+- **Gingivitis increases without more plaque** `[CCP p676]`.
+
+**Microbiology** `[CCP p676]`
+
+| Organism | Change |
+|---|---|
+| **Prevotella intermedia** (formerly Bacteroides intermedius) | Rises with gonadotropic hormones; may use ovarian hormone as a **substitute for vitamin K** growth factor (Kornman and Loesche) |
+| **Prevotella nigrescens** | Increased proportion with gingival inflammation |
+| **Capnocytophaga** | Increased incidence and proportion; linked with bleeding tendency |
+| **Motile rods, spirochetes** | Proportionately elevated |
+
+**Clinical picture**
+
+- Exaggerated response to local factors; **hyperplastic reaction** where food debris, materia alba, plaque and calculus collect. Tissues are **erythematous, lobulated, retractable** and bleed easily. Histology: **inflammatory hyperplasia** `[CCP p676-p677]`.
+- ECP: pronounced inflammation, **bluish-red** discoloration, edema and enlarged gingiva `[ECP p152]`.
+- In the reproductive years women have a **more vigorous immune response**: higher immunoglobulins, stronger primary and secondary responses, more resistance to immunologic tolerance, greater ability to reject tumors and homografts. Allergy and asthma are commoner in young males, but after puberty women become more susceptible `[CCP p677]`.
+
+
+#### 3. Management during Puberty
+
+`[CCP p677]`
+
+1. **Educate** the parent or caregiver.
+2. **Preventive care** with a vigorous oral hygiene program.
+3. **Milder gingivitis:** scaling and root planing with frequent hygiene reinforcement.
+4. **Severe gingivitis:** microbial culturing, antimicrobial mouthwashes, local site delivery or antibiotic therapy.
+5. **More frequent maintenance** when the periodontium is unstable.
+
+- ECP adds curettage, removal of all irritants, and in severe cases **surgical removal** of the enlarged tissue `[ECP p152]`.
+
+**Look for eating disorders (bulimia, anorexia nervosa)** `[CCP p677]`
+
+- **Perimylolysis** (printed "perimylosis" here and "perimylolysis" on p681): smooth erosion of enamel and dentin, typically on the **lingual surfaces of maxillary anterior teeth**; varies with duration and frequency of the behavior.
+- **Parotid enlargement** (occasionally sublingual) in **10% to 50%** of those who binge and purge.
+- Reduced salivary flow: mucosal sensitivity, gingival erythema and caries.
+
+
+#### 4. The Reproductive Cycle
+
+Controlled by the anterior pituitary (**FSH, LH**) and hypothalamus; estrogen and progesterone are ovarian steroids that prepare the uterus for implantation `[CCP p677]`.
+
+| Phase | Events |
+|---|---|
+| **Follicular (first)** | FSH elevated; **estradiol (E2)**, the major estrogen, is made by the follicle and peaks about **2 days before ovulation**; stimulates the egg to move down the tubes and proliferation of stroma, vessels and glands |
+| **Luteal (second)** | Corpus luteum makes estradiol and progesterone. **Estrogen peaks at 0.2 ng/ml, progesterone at 10.0 ng/ml** to complete rebuilding of the endometrium. Corpus luteum involutes, levels drop, menstruation follows |
+
+- Progesterone increases from the **second week**, peaks at about **10 days**, and drops before menstruation (28-day cycle; individuals vary) `[CCP p678]`.
+
+
+#### 5. Periodontal Effects of the Cycle and their Mechanisms
+
+**Mechanisms** `[CCP p678]`
+
+- **TNF-alpha** fluctuates; **PGE2** synthesis rises (a major product of monocytes, increased in inflamed gingiva); angiogenic and endothelial growth factors and receptors may be modulated.
+- **Progesterone:** more permeable microvasculature, altered rate and pattern of collagen production, more folate metabolism, altered immune response, more prostaglandin.
+- **PMN chemotaxis** (Miyagi et al.): enhanced by **progesterone**, reduced by **estradiol**, unaffected by testosterone.
+
+**Clinical findings** `[CCP p678]`
+
+- Gingiva more **edematous during** menses and **erythematous before** its onset in some women.
+- Gingival indices higher **during ovulation and before menstruation**; more exudate in the menstrual period, sometimes with a minor increase in mobility.
+- **Postextraction osteitis** is higher at the start of menses. Laboratory: only a slightly reduced platelet count and slightly longer clotting time.
+- With peak progesterone (luteal phase): recurrent **aphthae, herpes labialis, candidal infection**, and **GERD** because the esophageal sphincter relaxes (heartburn, regurgitation, chest pain; if severe, cough, hoarseness, sore throat, gingivitis, asthma).
+- ECP: more gingivitis, bleeding and exudate, **but crevicular fluid flow is not affected**; salivary bacterial count increases; **no active treatment is required** `[ECP p152]`.
+
+
+#### 6. Premenstrual Syndrome (PMS)
+
+`[CCP p678-p679]`
+
+- Occurs at the peak of progesterone, about **7 to 10 days before menstruation**. Estrogen and progesterone levels do not differ, but **enkephalins, endorphins, GABA and serotonin** seem lower.
+- **70%** of menstruating women have PMS symptoms; only **5%** meet the strict diagnostic criteria.
+- **Emotional:** depression, irritability, mood swings, poor memory and concentration. **Physical:** fatigue, sweet and salty cravings, bloating, swollen hands or feet, headache, breast tenderness, nausea, gastrointestinal upset.
+- **In the chair:** more sensitive, less tolerant, heightened gag reflex, exaggerated response to pain.
+- **Drugs:** **SSRIs** are the first-line choice (fewer side effects, no blood monitoring, safe in overdose): fluoxetine (70% response), sertraline (drug of choice for PMS), fluvoxamine, paroxetine, citalopram. Others: SNRIs, tricyclics, trazodone, mirtazapine, nefazodone, maprotiline.
+- **Fluoxetine interactions:** more side effects with highly protein-bound drugs such as **aspirin**; half-life of **diazepam** and other CNS depressants is increased.
+
+
+#### 7. Management around the Menstrual Cycle
+
+`[CCP p678-p679]`
+
+1. **Closer monitoring**; maintenance titrated to need, at **3- to 4-month** intervals if problematic.
+2. **Antimicrobial rinse before** the cyclic inflammation; emphasize oral hygiene.
+3. History of excessive postoperative hemorrhage or flow: schedule surgery **after** menstruation. **Anemia** is common: physician consultation and recent tests.
+4. **GERD:** avoid lying fully supine, especially after a meal; **NSAIDs, infection and acidic foods** make it worse. Suspect GERD in patients on antacids, H2 antagonists (cimetidine, famotidine, nizatidine, ranitidine), prokinetics (cisapride, metoclopramide) or proton pump inhibitors (lansoprazole, omeprazole, pantoprazole, rabeprazole); these interact with some antibiotics and antifungals.
+5. **Fluoride** rinses and trays, frequent debridement, no high-alcohol mouthwash.
+6. **PMS patient:** handle tissues gently; moisten gauze and cotton rolls with lubricant, chlorhexidine or water in aphtha-prone patients; retract carefully; advise a **light snack** before the visit because the hypoglycemic threshold is elevated.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- P. intermedia replaces **vitamin K** with ovarian hormone `[CCP p676]`.
+- Progesterone speeds PMNs, estradiol slows them `[CCP p678]`.
+- The **luteal** phase is the time of aphthae, herpes and reflux `[CCP p678]`.
+
+
+#### 9. Must-Draw Diagram: Hormones across a 28-Day Cycle
+
+Draw a 28-day axis with an estrogen peak just before ovulation, a second lower rise with progesterone in the luteal phase, and mark gingival effects below `[CCP p677-p678]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Estrogen vs Progesterone in the Menstrual Cycle
+
+| Feature | Estrogen (estradiol) | Progesterone |
+| --- | --- | --- |
+| **Source in the cycle** | Follicle, then corpus luteum | Corpus luteum |
+| **Peak level** | 0.2 ng/ml | 10.0 ng/ml |
+| **PMN chemotaxis** | Reduced | Enhanced |
+| **Main tissue effect** | Proliferation of stroma, vessels, glands | Vascular permeability, altered collagen, folate breakdown |
+| **Source** | CCP p677-p678 | CCP p677-p678 |
+
+
+##### Follicular vs Luteal Phase
+
+| Feature | Follicular | Luteal |
+| --- | --- | --- |
+| **Order** | First | Second |
+| **Dominant hormone** | Estradiol, FSH elevated | Progesterone with estradiol |
+| **Oral effect** | Indices rise at ovulation | Aphthae, herpes labialis, candida, reflux |
+| **Source** | CCP p677-p678 | CCP p677-p678 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** 28-day hormone curves with ovulation, follicular and luteal phases, and the gingival effects of each.
+
+
+### High-Yield Viva Voce Pearls
+- At what age does puberty usually occur in girls? (Answer: Between the average ages of 11 and 14 [CCP p676].)
+- Which organism is implicated in puberty gingivitis? (Answer: Prevotella intermedia [CCP p676].)
+- Why does Prevotella intermedia thrive in puberty? (Answer: It may use ovarian hormone in place of vitamin K as a growth factor [CCP p676].)
+- Does plaque increase in puberty gingivitis? (Answer: No, gingivitis rises without an increase in plaque [CCP p676].)
+- What is perimylolysis? (Answer: Smooth erosion of enamel and dentin by regurgitated acid, typically on the lingual of maxillary anterior teeth [CCP p677].)
+- How often are the parotids enlarged in patients who binge and purge? (Answer: In 10% to 50% [CCP p677].)
+- When does estradiol peak? (Answer: About 2 days before ovulation [CCP p677].)
+- What are the luteal peaks of estrogen and progesterone? (Answer: 0.2 ng/ml and 10.0 ng/ml [CCP p677].)
+- How do sex hormones affect PMN chemotaxis? (Answer: Progesterone enhances it, estradiol reduces it, testosterone has no measurable effect [CCP p678].)
+- Which oral lesions appear in the luteal phase? (Answer: Recurrent aphthae, herpes labialis and candidal infections [CCP p678].)
+- Why is reflux more common when progesterone is high? (Answer: Progesterone relaxes the esophageal sphincter [CCP p678].)
+- What recall interval suits cyclic gingival problems? (Answer: 3 to 4 months [CCP p678].)
+- How many menstruating women have PMS symptoms? (Answer: 70%, but only 5% meet the strict criteria [CCP p679].)
+- Why advise a light snack before treating a PMS patient? (Answer: The hypoglycemic threshold is elevated [CCP p679].)
+- Which drugs are first-line for PMS? (Answer: Selective serotonin reuptake inhibitors [CCP p678].)
+
+
+---
+
+<a id='emerg_ch43_pregnancy_manifestations'></a>
+## Periodontal Manifestations of Pregnancy: Pregnancy Gingivitis, Pyogenic Granuloma, Hormonal Mechanisms & Preterm Birth
+**Category:** Special Patients and Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Pregnancy gingivitis occurs in 30% to 100% of pregnant women (CCP p679).
+- Pyogenic granuloma (pregnancy tumor) occurs in 0.2% to 9.6% of pregnancies (CCP p679).
+- The first case of pregnancy gingivitis was recorded by Pinard in 1877 (CCP p679).
+- Estradiol or progesterone replaces menadione (vitamin K) for P. intermedia, not for P. gingivalis or Eikenella corrodens (CCP p680).
+- Progesterone reaches 100 ng/ml, ten times the luteal peak; plasma estradiol may be 30 times higher (CCP p681).
+- Neutrophil chemotaxis, cell-mediated immunity and the CD4/CD8 ratio fall (CCP p680-p681).
+- Untreated periodontal disease may be a risk factor for preterm (under 37 weeks), low-birth-weight (under 2500 g) infants (CCP p680).
+- Gestational peak differs: worst at the 8th month, easing in the 9th (ECP p152); changes increased until 1 month postpartum in one study (CCP p681).
+
+> [!TIP]
+> **Clinical Pearl:** Pregnancy does not cause gingivitis; it magnifies the response to plaque that is already there. A clean mouth before conception is the best treatment (CCP p679-p680; ECP p152).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the periodontal manifestations of pregnancy and the mechanisms by which sex hormones alter the gingival response. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Pregnancy tumor. (Predicted; ECP p227 prints "Write short note on pregnancy tumour")
+2. Periodontal disease and preterm low birth weight. (Predicted)
+3. Maternal immune response and the gingiva. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Role of Prevotella intermedia in pregnancy. (Predicted)
+2. Ptyalism. (Predicted)
+3. PAI-2 in pregnancy gingivitis. (Predicted)
+
+
+#### 2. History and Prevalence
+
+| Name | Year | Contribution |
+|---|---|---|
+| **Vermeeren** | 1778 | Discussed "toothpains" in pregnancy |
+| **Pitcarin** | 1818 | Described gingival hyperplasia in pregnancy |
+| **Pinard** | 1877 | Recorded the first case of **"pregnancy gingivitis"** |
+
+`[CCP p679]`
+
+- Pregnancy gingivitis: **30% to 100%** of pregnant women. Pyogenic granuloma: **0.2% to 9.6%** of pregnancies `[CCP p679]`.
+
+
+#### 3. Pregnancy Gingivitis: Clinical Features
+
+- **Erythema, edema, hyperplasia and increased bleeding.** Histology is the same as ordinary gingivitis; the etiologic factors differ. Ranges from mild inflammation to severe hyperplasia, pain and bleeding `[CCP p679]`.
+- **Anterior region** and **interproximal** sites most involved. Edema may deepen pockets and cause **transient mobility** `[CCP p679]`.
+- Anterior inflammation may be worsened by **mouth breathing**, mainly in the third trimester, from pregnancy rhinitis `[CCP p679]`.
+- Status **before** pregnancy influences progression `[CCP p679]`.
+- ECP: bright red to **bluish red**, edematous, **pits on pressure**, sometimes a **raspberry-like** look; more crevicular fluid, pocket depth and mobility `[ECP p152]`.
+- **Course:** begins in the **2nd or 3rd month**, more severe by the **8th**, decreases in the **9th** `[ECP p152]`. CCP cites probing depth, bleeding sites and redness increasing **until 1 month postpartum** (Muramatsu and Takaesu) `[CCP p681]`. Both kept.
+- The link between plaque and inflammation is **greater after parturition** than during pregnancy `[CCP p679-p680]`.
+
+
+#### 4. Pyogenic Granuloma (Pregnancy Tumor, Pregnancy Epulis)
+
+`[CCP p679]`
+
+| Feature | Description |
+|---|---|
+| **Site** | Gingiva about **70%**, then tongue and lips, buccal mucosa, palate |
+| **Time** | Most often the **second or third month** |
+| **Look** | Bleeds easily; hyperplastic, nodular; sessile or pedunculated; ulcerated; purplish red to deep blue by vascularity and venous stasis |
+| **Setting** | An area of gingivitis with poor hygiene and calculus |
+| **Bone** | Loss usually **not** associated |
+| **Histology** | Indistinguishable from pyogenic granuloma in nonpregnant women or in men |
+| **After excision** | Usually no large defect |
+
+- **Rule out** central giant cell granuloma and underlying systemic disease.
+
+
+#### 5. Mechanism 1: Subgingival Plaque
+
+`[CCP p680-p681]`
+
+- In the **second trimester** gingivitis and bleeding increase **without more plaque** (Kornman and Loesche).
+- Anaerobic/aerobic ratio rises; **Bacteroides melaninogenicus** and **P. intermedia (2.2% to 10.1%)** rise.
+- Estradiol or progesterone can substitute for **menadione (vitamin K)** for P. intermedia, **not** for P. gingivalis or Eikenella corrodens.
+- P. gingivalis rose in weeks **21 to 27**, not statistically significant.
+- Rise in P. intermedia may be a **more sensitive indicator** of hormonal change than clinical signs.
+
+
+#### 6. Mechanism 2: Maternal Immune Response
+
+Suppression lets the fetus survive as an **allograft** `[CCP p680]`.
+
+- **Monocytes** increase markedly; **pregnancy-specific beta-1 glycoproteins** reduce lymphocyte responsiveness `[CCP p680]`.
+- **CD4/CD8 ratio** falls; absolute CD3+, CD4+ and CD19+ cells are fewer than postpartum `[CCP p680-p681]`.
+- **Neutrophil chemotaxis**, phagocytosis, cell-mediated immunity, antibody and T-cell responses fall; cytotoxicity against macrophages and B cells may add to this `[CCP p680-p681]`.
+- **Progesterone down-regulates IL-6**, so the gingiva resists bacteria less well (Lapp et al.) `[CCP p681]`.
+- **PGE** acts as an immunosuppressant and mediator `[CCP p681]`.
+- **PAI-2** (inhibitor of tissue proteolysis) is reduced, disturbing the fibrinolytic system (Kinnby et al.) `[CCP p681]`.
+
+
+#### 7. Mechanism 3: Sex Hormone Concentration
+
+- **Progesterone 100 ng/ml**, 10 times the luteal peak; plasma **estradiol** may be **30 times** higher. The corpus luteum is the early source, then the **placenta** `[CCP p681]`.
+- Specific **estrogen and progesterone receptors** exist in gingiva (Vittek et al.): it is a **target organ** `[CCP p681]`.
+- Salivary hormones rise from the first month and peak in the **ninth** `[CCP p681]`.
+
+**Box 43-1: effects** `[CCP p681]`
+
+| Estrogen | Progesterone |
+|---|---|
+| More cellular proliferation in blood vessels (known in endometrium) | Vascular dilation and permeability: edema, inflammatory cells |
+| Less keratinization, more epithelial glycogen | Proliferation of new capillaries: bleeding |
+| Specific gingival receptors | Alters rate and pattern of collagen production |
+| | More metabolic breakdown of **folate** (deficiency can inhibit repair) |
+| | Specific receptors; decreases PAI-2, so more proteolysis |
+
+- **Together:** make connective tissue ground substance more fluid; rise in saliva and gingival fluid as serum rises.
+- ECP attributes aggravation mainly to **progesterone**: dilation and **tortuosity** of the microvasculature, circulatory stasis, susceptibility to mechanical irritation; and to depressed maternal T-lymphocyte response `[ECP p152]`.
+
+
+#### 8. Periodontal Disease and Preterm, Low-Birth-Weight Infants
+
+`[CCP p680]`
+
+- **Preterm:** less than **37 weeks**. **Low birth weight:** less than **2500 g** (Offenbacher et al.).
+- **Pathway:** bacterial products (**endotoxin, LPS**) translocate and maternal mediators rise. **PGE2 and TNF-alpha**, normally part of parturition, reach high levels and may start premature labor; IL-1 beta also implicated.
+- GCF PGE2 is positively associated with **intraamniotic PGE2** (p = 0.018); a **dose response** links rising GCF PGE2 with falling birth weight.
+- Four organisms higher in these mothers: **Tannerella forsythia, P. gingivalis, A. actinomycetemcomitans, Treponema denticola**.
+
+
+#### 9. Other Oral Manifestations
+
+`[CCP p681-p682]`
+
+- **Perimylolysis** with severe morning sickness or reflux; severe reflux may scar the sphincter and predispose to GERD later.
+- **Xerostomia** is frequent: **44%** in one study.
+- **Ptyalism (sialorrhea)** is rare: starts at **2 to 3 weeks**, may abate by the end of the first trimester; perhaps from inability to swallow saliva in nausea rather than overproduction.
+- **Gestational diabetes, leukemia** and other conditions may appear during pregnancy.
+
+
+#### 10. Viva Pearls & Rapid Review
+
+- 10 times progesterone, 30 times estradiol `[CCP p681]`.
+- Second trimester: flora shift. Second or third **month**: tumor `[CCP p679-p680]`.
+
+
+#### 11. Must-Draw Diagram: Three Pathways to Pregnancy Gingivitis
+
+Draw three boxes (plaque change, immune change, hormone level) leading to one box: edema, bleeding, hyperplasia `[CCP p681]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pregnancy Gingivitis vs Pregnancy Tumor
+
+| Feature | Pregnancy gingivitis | Pregnancy tumor |
+| --- | --- | --- |
+| **Frequency** | 30% to 100% | 0.2% to 9.6% |
+| **Form** | Diffuse marginal and papillary | Single nodular mass, sessile or pedunculated |
+| **Histology** | As ordinary gingivitis | As pyogenic granuloma |
+| **Usual treatment** | Plaque control, scaling | Debride; excise if painful, bleeding or interfering |
+| **Source** | CCP p679, p682 | CCP p679, p682 |
+
+
+##### Estrogen vs Progesterone in Pregnancy
+
+| Feature | Estrogen | Progesterone |
+| --- | --- | --- |
+| **Rise** | Up to 30 times | 100 ng/ml, 10 times the luteal peak |
+| **Epithelium** | Less keratin, more glycogen | Not listed |
+| **Vessels** | Proliferation | Dilation, permeability, new capillaries |
+| **Other** | Gingival receptors | Collagen altered, folate broken down, PAI-2 lowered |
+| **Source** | CCP p681 | CCP p681 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flowchart: subgingival plaque, maternal immunity and sex hormones converge on the gingiva.
+
+
+### High-Yield Viva Voce Pearls
+- How common is pregnancy gingivitis? (Answer: 30% to 100% of pregnant women [CCP p679].)
+- Who recorded the first case of pregnancy gingivitis? (Answer: Pinard in 1877 [CCP p679].)
+- How common is pyogenic granuloma of pregnancy? (Answer: 0.2% to 9.6% of pregnancies [CCP p679].)
+- Is the pregnancy tumor histologically specific? (Answer: No, it is indistinguishable from other pyogenic granulomas [CCP p679].)
+- Which site is most common for the pregnancy tumor? (Answer: The gingiva, about 70% [CCP p679].)
+- Which vitamin do sex hormones replace for P. intermedia? (Answer: Menadione, vitamin K [CCP p680].)
+- How high does progesterone rise in pregnancy? (Answer: 100 ng/ml, ten times the luteal peak [CCP p681].)
+- How does estrogen affect the gingival epithelium? (Answer: It decreases keratinization and increases glycogen [CCP p681].)
+- How does progesterone affect gingival vessels? (Answer: It dilates them, increases permeability and new capillaries [CCP p681].)
+- What happens to PAI-2 in pregnancy? (Answer: It falls, so tissue proteolysis increases [CCP p681].)
+- What happens to the CD4/CD8 ratio? (Answer: It decreases [CCP p680].)
+- Define preterm and low birth weight. (Answer: Under 37 weeks of gestation and under 2500 g [CCP p680].)
+- Which mediators link periodontitis with premature labor? (Answer: PGE2 and TNF-alpha [CCP p680].)
+- What is ptyalism? (Answer: Excessive salivation, beginning at 2 to 3 weeks of gestation [CCP p681].)
+- When is gestational gingivitis worst according to ECP? (Answer: By the 8th month, decreasing in the 9th [ECP p152].)
+
+
+---
+
+<a id='emerg_ch43_pregnancy_management'></a>
+## Pregnancy & Breastfeeding: Clinical Management, Timing of Treatment, Supine Hypotension, Radiographs & Drug Safety
+**Category:** Special Patients and Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- The second trimester is the safest period for routine dental care (CCP p682).
+- Avoid elective care in the first trimester and the last half of the third trimester (CCP p682).
+- Scaling, polishing and root planing may be performed whenever necessary during pregnancy (CCP p682).
+- Major oral or periodontal surgery is postponed until after delivery (CCP p682).
+- Supine hypotensive syndrome: turn the patient on her left side; prevent it with a 6-inch wedge under the right side (CCP p682).
+- Lidocaine, prilocaine and etidocaine are category B; mepivacaine, bupivacaine and procaine are category C (CCP p684).
+- Avoid tetracycline, ciprofloxacin, benzodiazepines and barbiturates in pregnancy (CCP p684-p685).
+- Give drugs just after breastfeeding, then avoid nursing for 4 hours or more if possible (CCP p683).
+
+> [!TIP]
+> **Clinical Pearl:** The chair itself can cause the emergency. Before blaming the anesthetic for a faint in late pregnancy, roll the patient to her left (CCP p682).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the periodontal management of a pregnant patient. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Drugs safe and unsafe in pregnancy. (Predicted)
+2. Supine hypotensive syndrome. (Predicted)
+3. FDA classification of drugs in pregnancy. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Why is the second trimester safest? (Predicted)
+2. Dental radiographs in pregnancy. (Predicted)
+3. Prenatal fluoride. (Predicted)
+
+
+#### 2. History, Consultation and Objectives
+
+`[CCP p682]`
+
+- **History:** complications, previous miscarriages, recent cramping, spotting or pernicious vomiting. Increased blood volume: rule out mitral valve prolapse and heart murmurs.
+- **Contact the obstetrician** about medical status, dental needs and the plan.
+- **Primary objectives:** a healthy oral environment and optimal hygiene, through **nutritional counseling** and **rigorous plaque control** in the office and at home.
+- ECP: prevent gingival disease before it occurs; treat existing disease before it becomes worse `[ECP p152-p153]`.
+- CCP Ch 44: meticulous plaque control, scaling, root planing and polishing should be the **only nonemergency** periodontal procedures `[CCP p704]`.
+
+
+#### 3. Plaque Control and Fluoride
+
+`[CCP p682]`
+
+- Explain the greater tendency to inflammation; teach, reinforce and monitor technique.
+- **Scaling, polishing and root planing** whenever necessary. Some practitioners avoid **high-alcohol** rinses.
+- **Prenatal fluoride:** controversial. The **ADA does not recommend** it (efficacy not demonstrated); the American Academy of Pediatric Dentistry agrees; the American Academy of Pediatrics has no stated position.
+
+
+#### 4. Timing of Treatment
+
+`[CCP p682]`
+
+| Period | Advice | Reason |
+|---|---|---|
+| **First trimester** | Plaque control only; avoid elective care | **Organogenesis**; fetus highly susceptible |
+| **Second trimester** | **Safest** for routine care; control active disease | Prevents problems in late pregnancy |
+| **Last half of third trimester** | Avoid elective care and long chair time | Uterus sensitive, hazard of **premature delivery**; mother uncomfortable |
+| **After delivery** | Major oral or periodontal surgery | Postponed until then |
+
+- **Pregnancy tumor:** excise and biopsy before delivery if painful, interfering with mastication, or bleeding or suppurating after debridement.
+
+
+#### 5. Supine Hypotensive Syndrome
+
+**Cause:** in a semireclining or supine position the gravid uterus compresses the great vessels, particularly the **inferior vena cava** `[CCP p682]`.
+
+1. Venous return falls.
+2. Maternal **hypotension**, decreased cardiac output.
+3. Eventual loss of consciousness. Placental perfusion also falls `[CCP p705]`.
+
+- **Treat:** turn the patient on her **left side** `[CCP p682]`.
+- **Prevent:** a **6-inch soft wedge** (rolled towel) on the **right side** `[CCP p682]`; Ch 44 says elevate the right hip **5 to 6 inches**, keep appointments short, let her change position and avoid a fully reclined chair `[CCP p705]`.
+
+
+#### 6. Dental Radiographs
+
+- Safe with **high-speed film, filtration, collimation and lead apron**; gonadal and fetal dose is then virtually immeasurable `[CCP p682]`.
+- Best to have **no irradiation**, especially in the first trimester; take films selectively: bite-wing, panoramic or selected periapical `[CCP p682]`.
+- ADA: "normal radiographic guidelines do not need to be altered because of pregnancy" `[CCP p705]`.
+
+
+#### 7. FDA Categories (1979)
+
+`[CCP p682-p683]`
+
+| Category | Meaning |
+|---|---|
+| **A** | Controlled studies in women show no risk in the first trimester; fetal harm appears remote |
+| **B** | Animal studies show no risk but no controlled human studies; or animal risk not confirmed in controlled human studies in the first trimester |
+| **C** | Animal studies show adverse effects and there are no controlled human studies, or no studies are available; give only if benefit justifies risk |
+| **D** | Positive evidence of human fetal risk; may be acceptable in life-threatening or serious disease |
+| **X** | Fetal abnormalities shown; risk outweighs any benefit; **contraindicated** in women who are or may become pregnant |
+
+- Ideally **no drug** in pregnancy, especially the first trimester; if needed, for the shortest time `[CCP p682]`.
+
+
+#### 8. Drugs during Pregnancy
+
+**Anesthetics and analgesics (Table 43-1)** `[CCP p684]`
+
+| Drug | FDA | During pregnancy |
+|---|---|---|
+| **Lidocaine** | B | Yes |
+| **Mepivacaine** | C | Caution; consult physician |
+| **Prilocaine** | B | Yes |
+| **Bupivacaine** | C | Caution; consult physician |
+| **Etidocaine** | B | Yes |
+| **Procaine** | C | Caution; consult physician |
+| **Articaine** | B | Yes; no blocks |
+| **Aspirin** | C, D in third trimester | Caution; avoid in third trimester |
+| **Acetaminophen** | B | Yes |
+| **Ibuprofen** | B, D in third trimester | Caution; avoid in third trimester |
+| **Codeine** | C | Caution; consult; avoid prolonged use |
+| **Hydrocodone, oxycodone** | B | Caution; consult; avoid prolonged use |
+| **Propoxyphene** | C | Caution; consult physician |
+
+- Vasoconstrictors can be used if necessary.
+
+**Antibiotics (Table 43-2)** `[CCP p684]`
+
+| Drug | FDA | During pregnancy | Risk |
+|---|---|---|---|
+| **Penicillins** | B | Yes | Diarrhea |
+| **Erythromycin** | B | Yes; avoid estolate form | Intrahepatic jaundice in mother |
+| **Clindamycin** | B | Yes, with caution | Concentrated in fetal bone, spleen, lung, liver |
+| **Cephalosporins** | B | Yes | Limited information |
+| **Tetracycline** | D | **Avoid** | Depressed bone growth, enamel hypoplasia, gray-brown teeth |
+| **Ciprofloxacin** | C | **Avoid** | Possible cartilage erosion |
+| **Metronidazole** | B | Avoid; controversial | Theoretic carcinogenic data in animals |
+| **Gentamicin** | C | Caution; consult | Limited information; ototoxicity |
+| **Vancomycin** | C | Caution; consult | Limited information |
+| **Clarithromycin** | D | Avoid unless benefit justifies risk | Limited information; adverse effects in animals |
+
+**Sedatives (Table 43-3)** `[CCP p685]`: **benzodiazepines** (D) and **barbiturates** (D) avoid; **nitrous oxide** (not assigned) avoid in first trimester, otherwise caution and consult.
+
+- Research on subgingival irrigation and local site delivery and the fetus is inadequate `[CCP p683]`.
+
+
+#### 9. Drugs during Breastfeeding
+
+- Milk usually carries not more than **1% to 2%** of the maternal dose. Take drugs **just after** feeding; avoid nursing for **4 hours or more** if possible `[CCP p683]`.
+
+| Group | Yes | Avoid |
+|---|---|---|
+| **Anesthetics** | Lidocaine, mepivacaine, prilocaine, bupivacaine, etidocaine, procaine | None listed |
+| **Analgesics** | Acetaminophen, ibuprofen, codeine, oxycodone, propoxyphene (hydrocodone: no data) | **Aspirin** |
+| **Antibiotics** | Penicillins, erythromycin, cephalosporins; clindamycin with caution | **Tetracycline, ciprofloxacin, metronidazole, gentamicin, vancomycin** |
+| **Sedatives** | Nitrous oxide | **Benzodiazepines, barbiturates** |
+
+`[CCP p685]`
+
+- Antibiotics carry a risk of diarrhea and sensitization in mother and infant `[CCP p685]`.
+- Extra (not in the source): FDA letter categories were replaced by narrative labelling in 2015, and later warnings advise against codeine in breastfeeding. Check a current reference before prescribing.
+
+
+#### 10. Viva Pearls & Rapid Review
+
+- Wedge on the **right**, turn to the **left** `[CCP p682]`.
+- Tumor excision before delivery only for pain, interference, or persistent bleeding or pus `[CCP p682]`.
+
+
+#### 11. Must-Draw Diagram: Trimester Timeline and Left-Side Position
+
+Draw a three-part bar for the trimesters with the safe middle part marked, and a small figure turned to the left with a wedge at the right hip `[CCP p682]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Second Trimester vs First and Third Trimesters
+
+| Feature | Second trimester | First and late third trimesters |
+| --- | --- | --- |
+| **Routine care** | Safest period | Avoid elective care |
+| **Reason** | Control active disease before late pregnancy | Organogenesis; premature delivery hazard |
+| **Position problem** | Vena cava obstruction possible | Vena cava obstruction possible (third) |
+| **Source** | CCP p682, p705 | CCP p682, p705 |
+
+
+##### Drugs in Pregnancy: Safer vs Avoid
+
+| Group | Safer | Avoid |
+| --- | --- | --- |
+| **Local anesthetic** | Lidocaine, prilocaine, etidocaine | Articaine blocks |
+| **Analgesic** | Acetaminophen | Aspirin and ibuprofen in third trimester |
+| **Antibiotic** | Penicillins, cephalosporins, erythromycin (not estolate) | Tetracycline, ciprofloxacin, metronidazole |
+| **Sedative** | None freely safe | Benzodiazepines, barbiturates |
+| **Source** | CCP p684-p685 | CCP p684-p685 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Trimester bar with safe period, and the left lateral position with a right-side wedge.
+
+
+### High-Yield Viva Voce Pearls
+- Which trimester is safest for routine dental care? (Answer: The second [CCP p682].)
+- Why avoid elective care in the first trimester? (Answer: It is the period of organogenesis [CCP p682].)
+- Why avoid it in late third trimester? (Answer: The uterus is very sensitive, with a hazard of premature delivery [CCP p682].)
+- Can scaling be done in pregnancy? (Answer: Yes, whenever necessary [CCP p682].)
+- Which vessel is compressed in supine hypotensive syndrome? (Answer: The inferior vena cava [CCP p682].)
+- How is supine hypotensive syndrome reversed? (Answer: Turn the patient on her left side [CCP p682].)
+- How is it prevented? (Answer: A 6-inch soft wedge at the right side [CCP p682].)
+- What does FDA category X mean? (Answer: Contraindicated in pregnancy because risk outweighs any benefit [CCP p683].)
+- Which local anesthetics are category B? (Answer: Lidocaine, prilocaine, etidocaine and articaine [CCP p684].)
+- Which analgesic is preferred in pregnancy? (Answer: Acetaminophen [CCP p684].)
+- Why is tetracycline avoided? (Answer: Depressed bone growth, enamel hypoplasia and tooth discoloration [CCP p684].)
+- Which form of erythromycin is avoided? (Answer: The estolate form, because of intrahepatic jaundice [CCP p684].)
+- How much drug reaches breast milk? (Answer: Usually not more than 1% to 2% of the maternal dose [CCP p683].)
+- Which analgesic is avoided in breastfeeding? (Answer: Aspirin [CCP p685].)
+- Does the ADA recommend prenatal fluoride? (Answer: No, its efficacy has not been demonstrated [CCP p682].)
+
+
+---
+
+<a id='emerg_ch43_contraceptives_menopause'></a>
+## Oral Contraceptives & Menopause: Gingival Response, Osteoporosis, Calcium & Clinical Management
+**Category:** Special Patients and Emergencies | **Standard:** 10-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Oral contraceptives (OCs) give a gingival response similar to pregnancy, but it may become chronic (CCP p683).
+- A 16-fold increase in Bacteroides species was found in OC users (CCP p683).
+- Localized osteitis after mandibular third molar extraction is reported 2 to 3 times more often in OC users, but the evidence is inconclusive (CCP p683).
+- Extraction may be advised on nonestrogenic days 23 to 28 of the OC cycle (CCP p684-p685).
+- Warn about possible reduced OC efficacy during antibiotic therapy and advise extra contraception (CCP p685).
+- Menopause: thin mucosa, burning mouth, recession, xerostomia, altered taste, bone loss and ridge resorption (CCP p686).
+- Osteoporosis is low bone mass and fragility with a consequent increase in fracture risk (CCP p686).
+- Calcium: 1000 mg/day before menopause or on estrogen; 1500 mg/day without estrogen (CCP p686).
+
+> [!TIP]
+> **Clinical Pearl:** Ask about the pill by name. Many patients do not think of it as a medication, and it matters for both bleeding gums and antibiotics (CCP p684-p685).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Short Essay (5 marks)
+
+1. Effects of oral contraceptives on the periodontium. (Predicted)
+2. Oral changes in menopause and their management. (Predicted)
+3. Osteoporosis and periodontal disease. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Menopausal gingivostomatitis. (Predicted)
+2. Antibiotics and oral contraceptives. (Predicted)
+3. Calcium requirement after menopause. (Predicted)
+
+
+#### 2. Oral Contraceptives: Gingival and Oral Effects
+
+`[CCP p683]`
+
+- **Exaggerated response** to local irritants, from mild edema and erythema to severe hemorrhagic or hyperplastic inflammation. More **exudate** than in pregnancy.
+- **Mechanisms (Kalkwarf):** altered microvasculature, more gingival permeability, more prostaglandin synthesis (PGE).
+- **Flora (Jensen et al.):** **16-fold** rise in Bacteroides against nonpregnant women, with no significant difference in gingival index or GCF flow; hormones substitute for the **naphthaquinone** requirement.
+- May become **chronic**, unlike the acute inflammation of pregnancy. Some report more inflammation with longer use; Kalkwarf found the **brand**, not the duration, mattered.
+- **Saliva (1970s studies):** less protein, sialic acid, hexosamine fucose, hydrogen ions and total electrolytes. Flow increased in one report, decreased in **30%** of subjects in another.
+- **Localized osteitis:** 2- to 3-fold increase after mandibular third molar extraction, perhaps from estrogen on clotting factors; several studies refute this. **Inconclusive.**
+- **Melanosis:** spotty pigmentation of skin; possible gingival melanosis, especially in fair-skinned people.
+- Hormone content of current OCs is significantly less than in the 1970s, with the same efficacy.
+
+
+#### 3. Oral Contraceptives: Management
+
+`[CCP p684-p685]`
+
+1. Include OCs under **Medications** and ask about them directly.
+2. Inform about oral side effects and the need for home care and maintenance.
+3. Oral hygiene program and removal of local factors; **surgery** if initial therapy is inadequate.
+4. Extractions, especially third molars, on **nonestrogenic days (23 to 28)** may reduce osteitis (inconclusive).
+5. **Antibiotics:** animal studies show interference; several human studies do not. The 1991 ADA report: inform all women of childbearing age and advise **additional contraception** in short-term therapy; in long-term therapy consult the physician about high-dose OC. Same precautions for implants.
+
+
+#### 4. Menopause: Hormonal and Oral Changes
+
+- Female life expectancy is 80+ years: many live **40%** of their lives in menopause `[CCP p685]`.
+- Estradiol falls gradually, FSH and LH rise. **Perimenopause:** ovarian unresponsiveness, sporadic ovulation, anovulatory cycles without a corpus luteum `[CCP p685]`.
+
+**Oral changes** `[CCP p686]`: thinning mucosa, **burning mouth**, gingival recession, xerostomia, altered taste, alveolar bone loss, ridge resorption. Estrogen deficiency reduces **collagen**. Receptors lie in the **basal and spinous layers** and connective tissue. Recession is greater in postmenopausal women with low bone density (Mohammed et al.).
+
+**Menopausal gingivostomatitis** `[ECP p153]`: during or after menopause; **dry, shiny** mucosa, dry **burning** sensation, abnormal taste described as **salty, peppery or sour**.
+
+
+#### 5. Osteopenia and Osteoporosis
+
+`[CCP p686]`
+
+**Osteopenia**
+> "Osteopenia is a reduction in bone mass caused by an imbalance between bone resorption and formation, favoring resorption and resulting in demineralization and osteoporosis."
+
+**Osteoporosis**
+> "Osteoporosis is a disease characterized by low bone mass and fragility and a consequent increase in fracture risk."
+
+- Peak bone mass: **20 to 30 years**. 25 million Americans affected, **80%** female.
+- Probable association with **tooth loss** and **alveolar bone loss**.
+- **Susceptible patient:** menopausal, Caucasian or Asian, smoker, inactive, low calcium intake, thin or under **58 kg**, predisposing systemic disease, genetic history.
+- **Therapies:** HRT or ERT, calcium and vitamin D, sodium fluoride, bisphosphonates (alendronate), selective estrogen receptor modulators, parathyroid hormone.
+
+
+#### 6. Management in Menopause
+
+`[CCP p686]`
+
+1. Update the history: hormone changes, HRT or ERT and other drugs that alter clotting or drug action.
+2. **Thin tissue:** soft tissue augmentation may be done; **extrasoft brush** using the toe or heel; minimally abrasive dentifrice; low-alcohol rinses.
+3. Debride roots gently. Symptoms may ease with HRT.
+4. Consult the physician on HRT or ERT and calcium and vitamin D.
+5. Titrate maintenance and monitor stability.
+6. **Regeneration:** no data on success in osteoporosis. **Implants:** no scientific data contraindicate them.
+
+**NIH calcium intake (Box 43-3)**
+
+| Group | mg/day |
+|---|---|
+| Premenopausal women, 25 to 50 years | **1000** |
+| Postmenopausal women on estrogen | **1000** |
+| Postmenopausal women without estrogen | **1500** |
+| Men, 25 to 65 years | **1000** |
+| Women and men over 65 years | **1500** |
+
+- The text says 1500 mg/day for postmenopausal women in general; the box separates estrogen users `[CCP p686]`.
+- Extra (not in the source): ask about bisphosphonates before extraction or surgery because of jaw osteonecrosis.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- Pregnancy inflammation is **acute**; OC inflammation may be **chronic** `[CCP p683]`.
+- All pregnant women should be evaluated for periodontal disease `[CCP p687]`.
+
+
+#### 8. Must-Draw Diagram: Menopausal Mouth and Calcium Bars
+
+Draw a tooth with recession and thin gingiva, list the changes, and add bars at 1000 and 1500 mg `[CCP p686]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pregnancy vs Oral Contraceptive Gingivitis
+
+| Feature | Pregnancy | Oral contraceptive |
+| --- | --- | --- |
+| **Course** | Acute | May become chronic |
+| **Exudate** | Less | More |
+| **Flora** | P. intermedia rises | Bacteroides 16-fold |
+| **Main step** | Plaque control, wait for delivery to operate | Hygiene, then surgery if initial therapy fails |
+| **Source** | CCP p680-p683 | CCP p683-p684 |
+
+
+##### Osteopenia vs Osteoporosis
+
+| Feature | Osteopenia | Osteoporosis |
+| --- | --- | --- |
+| **Meaning** | Reduced bone mass from excess resorption | Low bone mass and fragility |
+| **Fracture risk** | Not in the definition | Increased |
+| **Relation** | Leads to osteoporosis | The disease |
+| **Source** | CCP p686 | CCP p686 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Recession with thin gingiva, list of menopausal changes, and calcium bars of 1000 and 1500 mg.
+
+
+### High-Yield Viva Voce Pearls
+- How does gingival inflammation with OCs differ from that of pregnancy? (Answer: It may become chronic [CCP p683].)
+- How much do Bacteroides species rise with OCs? (Answer: 16-fold [CCP p683].)
+- What is reported about dry socket in OC users? (Answer: A 2- to 3-fold increase, but evidence is inconclusive [CCP p683].)
+- On which days may extraction be preferred in OC users? (Answer: Nonestrogenic days 23 to 28 [CCP p685].)
+- What should an OC user on antibiotics be told? (Answer: Efficacy may fall, so use additional contraception [CCP p685].)
+- Name the oral changes of menopause. (Answer: Thin mucosa, burning mouth, recession, xerostomia, altered taste, bone loss, ridge resorption [CCP p686].)
+- What is menopausal gingivostomatitis? (Answer: Dry, shiny, burning mucosa with abnormal taste during or after menopause [ECP p153].)
+- Define osteoporosis. (Answer: A disease of low bone mass and fragility with increased fracture risk [CCP p686].)
+- When is peak bone mass reached? (Answer: Between 20 and 30 years of age [CCP p686].)
+- What body weight suggests risk of osteoporosis? (Answer: Less than 58 kg [CCP p686].)
+- How much calcium does a postmenopausal woman without estrogen need? (Answer: 1500 mg/day [CCP p686].)
+- Does osteoporosis contraindicate implants? (Answer: No scientific data contraindicate them [CCP p686].)
+- Which brush suits thin gingiva? (Answer: An extrasoft brush using the toe or heel [CCP p686].)
+
+
+---
+
 <a id='nonsurg_ch49_phase_i_objectives_sequence'></a>
 ## Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures
 **Category:** Nonsurgical Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -50531,6 +51322,25 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Regeneration | Any natural renewal `[p672]` | Complete restoration of lost tissue `[p337]` | Quote the one asked |
 | Raised local temperature | Not mentioned `[p672]` | Improves healing `[p337]` | ECP only |
 | Systemic antibiotics | Aggressive periodontitis `[p671]` | Text: aggressive `[p337]`; MCQ key: also diabetes and ANUG `[p339]` | Key and text differ |
+
+
+#### 66. Special Patients, Ch 43 The Female Patient: Stages, Drugs & Conflicts
+
+| Stage | Hallmark | Action | Source |
+|---|---|---|---|
+| **Puberty** | P. intermedia, hyperplastic gingivitis | Hygiene, scaling; severe: culture, antibiotics | `[CCP p676-p677]` |
+| **Menses** | Aphthae, bleeding, reflux | 3- to 4-month recall; surgery after flow | `[CCP p678]` |
+| **Pregnancy** | Gingivitis 30% to 100%; tumor 0.2% to 9.6% | Second trimester; left side; wedge 6 inches | `[CCP p679, p682]` |
+| **Oral contraceptive** | Chronic inflammation | Extra contraception with antibiotics | `[CCP p683-p685]` |
+| **Menopause** | Thin mucosa, burning, bone loss | Extrasoft brush, calcium 1500 mg/day | `[CCP p686]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Course of pregnancy gingivitis | Changes rise until 1 month postpartum `[p681]` | Worst by 8th month, less in 9th `[p152]` | Both kept |
+| Crevicular exudate in menses | Increased exudate `[p678]` | Exudate increased, fluid flow not affected `[p152]` | Wording differs |
+| Treatment around menses | Closer monitoring, rinses, recall `[p678]` | No active treatment `[p152]` | CCP is fuller |
+| Wedge height | 6 inches `[p682]`; 5 to 6 inches `[p705]` | Not given | Differs inside CCP |
+| Calcium after menopause | 1500 mg/day in text; 1000 on estrogen in box `[p686]` | Not given | Differs inside CCP |
 
 
 ### High-Yield Viva Voce Pearls

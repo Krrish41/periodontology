@@ -1574,6 +1574,24 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Regeneration | Any natural renewal `[p672]` | Complete restoration of lost tissue `[p337]` | Quote the one asked |
 | Raised local temperature | Not mentioned `[p672]` | Improves healing `[p337]` | ECP only |
 | Systemic antibiotics | Aggressive periodontitis `[p671]` | Text: aggressive `[p337]`; MCQ key: also diabetes and ANUG `[p339]` | Key and text differ |"""
+            },
+            {
+                "title": "66. Special Patients, Ch 43 The Female Patient: Stages, Drugs & Conflicts",
+                "content": """| Stage | Hallmark | Action | Source |
+|---|---|---|---|
+| **Puberty** | P. intermedia, hyperplastic gingivitis | Hygiene, scaling; severe: culture, antibiotics | `[CCP p676-p677]` |
+| **Menses** | Aphthae, bleeding, reflux | 3- to 4-month recall; surgery after flow | `[CCP p678]` |
+| **Pregnancy** | Gingivitis 30% to 100%; tumor 0.2% to 9.6% | Second trimester; left side; wedge 6 inches | `[CCP p679, p682]` |
+| **Oral contraceptive** | Chronic inflammation | Extra contraception with antibiotics | `[CCP p683-p685]` |
+| **Menopause** | Thin mucosa, burning, bone loss | Extrasoft brush, calcium 1500 mg/day | `[CCP p686]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Course of pregnancy gingivitis | Changes rise until 1 month postpartum `[p681]` | Worst by 8th month, less in 9th `[p152]` | Both kept |
+| Crevicular exudate in menses | Increased exudate `[p678]` | Exudate increased, fluid flow not affected `[p152]` | Wording differs |
+| Treatment around menses | Closer monitoring, rinses, recall `[p678]` | No active treatment `[p152]` | CCP is fuller |
+| Wedge height | 6 inches `[p682]`; 5 to 6 inches `[p705]` | Not given | Differs inside CCP |
+| Calcium after menopause | 1500 mg/day in text; 1000 on estrogen in box `[p686]` | Not given | Differs inside CCP |"""
             }
         ],
         "comparisons": [],

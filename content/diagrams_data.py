@@ -11779,6 +11779,157 @@ _SCHEMATICS = {
 <text x="511.0" y="316.5" font-size="8.5" fill="#1e293b" text-anchor="middle">New cementum, new ligament</text>
 <text x="511.0" y="328.0" font-size="8.5" fill="#1e293b" text-anchor="middle">The key (Melcher)</text>
 <text x="320" y="372" font-size="9" fill="#64748b" text-anchor="middle">Repair stops the disease; only ligament cells rebuild the attachment</text>
+</svg>""",
+    "emerg_ch43_puberty_menses": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hormones and Gingiva across a 28-Day Cycle (after CCP p677-p678)</text>
+<text x="320" y="362" font-size="9" fill="#64748b" text-anchor="middle">Schematic curves, not to scale. Progesterone peaks at 10.0 ng/ml, estrogen at 0.2 ng/ml in the luteal phase</text>
+<rect x="60" y="66" width="260" height="150" fill="#e0f2fe" opacity="0.5"/><rect x="320" y="66" width="260" height="150" fill="#fce7f3" opacity="0.6"/>
+<text x="190" y="58" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Follicular phase</text>
+<text x="450" y="58" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Luteal phase</text>
+<path d="M60,216 H584 M60,216 V60" fill="none" stroke="#475569" stroke-width="1.4"/><line x1="320" y1="62" x2="320" y2="216" stroke="#475569" stroke-dasharray="4 3"/>
+<path d="M60,200 C160,196 230,170 285,92 C305,80 318,150 340,165 C390,140 440,120 480,140 C520,165 550,190 580,202" fill="none" stroke="#0369a1" stroke-width="2.4"/><path d="M60,208 C200,208 290,208 325,196 C380,150 410,82 455,80 C505,82 540,160 580,208" fill="none" stroke="#b91c1c" stroke-width="2.4"/>
+<text x="236" y="96" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Estradiol</text>
+<text x="530" y="96" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Progesterone</text>
+<text x="60" y="230" font-size="9" fill="#1e293b" text-anchor="middle">Day 1</text>
+<text x="186" y="230" font-size="9" fill="#1e293b" text-anchor="middle">Day 7</text>
+<text x="320" y="230" font-size="9" fill="#1e293b" text-anchor="middle">Day 14</text>
+<text x="450" y="230" font-size="9" fill="#1e293b" text-anchor="middle">Day 21</text>
+<text x="580" y="230" font-size="9" fill="#1e293b" text-anchor="middle">Day 28</text>
+<text x="320" y="244" font-size="9" fill="#475569" text-anchor="middle">Ovulation</text>
+<rect x="16" y="258" width="196" height="84" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="285.1" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Around ovulation</text>
+<text x="114.0" y="297.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Gingival indices rise</text>
+<text x="114.0" y="308.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Estradiol slows PMNs</text>
+<text x="114.0" y="320.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Peak 2 days before ovulation</text>
+<rect x="222" y="258" width="196" height="84" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="285.1" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Luteal phase</text>
+<text x="320.0" y="297.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Aphthae, herpes, candida</text>
+<text x="320.0" y="308.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Reflux: sphincter relaxed</text>
+<text x="320.0" y="320.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Premenstrual syndrome</text>
+<rect x="428" y="258" width="196" height="84" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="285.1" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">During menses</text>
+<text x="526.0" y="297.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Edematous gingiva</text>
+<text x="526.0" y="308.6" font-size="8.5" fill="#1e293b" text-anchor="middle">More exudate</text>
+<text x="526.0" y="320.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteitis after extraction</text>
+</svg>""",
+    "emerg_ch43_pregnancy_manifestations": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Pathways to Pregnancy Gingivitis (after CCP p680-p681)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Plaque is still needed: hormones magnify the response to it</text>
+<rect x="16" y="48" width="196" height="104" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="79.4" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">1 Subgingival plaque</text>
+<text x="114.0" y="91.4" font-size="8.5" fill="#1e293b" text-anchor="middle">More anaerobes to aerobes</text>
+<text x="114.0" y="102.9" font-size="8.5" fill="#1e293b" text-anchor="middle">P. intermedia, B. melaninogenicus</text>
+<text x="114.0" y="114.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Hormone replaces vitamin K</text>
+<text x="114.0" y="125.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Second trimester</text>
+<rect x="222" y="48" width="196" height="104" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="79.4" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">2 Maternal immunity</text>
+<text x="320.0" y="91.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Lower CD4/CD8 ratio</text>
+<text x="320.0" y="102.9" font-size="8.5" fill="#1e293b" text-anchor="middle">PMN chemotaxis depressed</text>
+<text x="320.0" y="114.4" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-6 down, PGE up</text>
+<text x="320.0" y="125.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Fetus kept as an allograft</text>
+<rect x="428" y="48" width="196" height="104" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="79.4" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">3 Sex hormones</text>
+<text x="526.0" y="91.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Progesterone 100 ng/ml</text>
+<text x="526.0" y="102.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Estradiol up to 30 times</text>
+<text x="526.0" y="114.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Receptors in gingiva</text>
+<text x="526.0" y="125.9" font-size="8.5" fill="#1e293b" text-anchor="middle">PAI-2 falls</text>
+<line x1="114" y1="156" x2="240" y2="192" stroke="#475569" stroke-width="1.6"/><polygon points="240,192 233.1,193.0 234.6,187.5" fill="#475569"/>
+<line x1="320" y1="156" x2="320" y2="192" stroke="#475569" stroke-width="1.6"/><polygon points="320,192 317.1,185.6 322.9,185.6" fill="#475569"/>
+<line x1="526" y1="156" x2="400" y2="192" stroke="#475569" stroke-width="1.6"/><polygon points="400,192 405.4,187.5 406.9,193.0" fill="#475569"/>
+<rect x="182" y="196" width="276" height="62" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="217.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Gingiva: exaggerated response</text>
+<text x="320.0" y="229.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Edema, permeability, new capillaries</text>
+<text x="320.0" y="241.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Altered collagen, folate breakdown</text>
+<line x1="260" y1="262" x2="160" y2="292" stroke="#475569" stroke-width="1.6"/><polygon points="160,292 165.3,287.4 166.9,292.9" fill="#475569"/>
+<line x1="380" y1="262" x2="480" y2="292" stroke="#475569" stroke-width="1.6"/><polygon points="480,292 473.1,292.9 474.7,287.4" fill="#475569"/>
+<rect x="36" y="296" width="250" height="60" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="161.0" y="316.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Pregnancy gingivitis</text>
+<text x="161.0" y="328.9" font-size="8.5" fill="#1e293b" text-anchor="middle">30% to 100% of women</text>
+<text x="161.0" y="340.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Anterior, interproximal; bleeds</text>
+<rect x="354" y="296" width="250" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="316.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pyogenic granuloma</text>
+<text x="479.0" y="328.9" font-size="8.5" fill="#1e293b" text-anchor="middle">0.2% to 9.6%, second or third month</text>
+<text x="479.0" y="340.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Nodular, purplish red, no bone loss</text>
+</svg>""",
+    "emerg_ch43_pregnancy_management": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treating the Pregnant Patient (after CCP p682, p705)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Wedge on the right side, patient turned to the left</text>
+<rect x="16" y="44" width="196" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="67.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">First trimester</text>
+<text x="114.0" y="79.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Organogenesis</text>
+<text x="114.0" y="90.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque control only</text>
+<text x="114.0" y="102.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Avoid elective care</text>
+<rect x="222" y="44" width="196" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="67.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Second trimester</text>
+<text x="320.0" y="79.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Safest period</text>
+<text x="320.0" y="90.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling, root planing</text>
+<text x="320.0" y="102.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Control active disease</text>
+<rect x="428" y="44" width="196" height="76" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="67.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Late third trimester</text>
+<text x="526.0" y="79.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Premature delivery hazard</text>
+<text x="526.0" y="90.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Avoid elective care</text>
+<text x="526.0" y="102.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Short visits</text>
+<text x="170" y="146" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Supine</text>
+<text x="470" y="146" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Left side with wedge</text>
+<ellipse cx="170" cy="216" rx="96" ry="54" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><rect x="157" y="230" width="26" height="26" rx="5" fill="#e2e8f0" stroke="#475569"/><circle cx="176" cy="200" r="30" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/><ellipse cx="190" cy="221" rx="11" ry="3.5" fill="#1d4ed8"/><circle cx="153" cy="222" r="7" fill="#dc2626"/>
+<g transform="rotate(-20 470 216)"><ellipse cx="470" cy="216" rx="96" ry="54" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><rect x="457" y="230" width="26" height="26" rx="5" fill="#e2e8f0" stroke="#475569"/><circle cx="436" cy="200" r="30" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/><circle cx="490" cy="221" r="9" fill="#1d4ed8"/><circle cx="453" cy="222" r="7" fill="#dc2626"/></g>
+<polygon points="520,284 588,284 588,226" fill="#cbd5e1" stroke="#475569"/><line x1="350" y1="285" x2="600" y2="285" stroke="#475569" stroke-width="2"/><line x1="56" y1="272" x2="284" y2="272" stroke="#475569" stroke-width="2"/>
+<text x="176" y="203" font-size="9" fill="#9d174d" text-anchor="middle" font-weight="bold">Uterus</text>
+<text x="262" y="250" font-size="9" fill="#1d4ed8" text-anchor="middle">Vena cava flat</text>
+<line x1="236" y1="243" x2="202" y2="224" stroke="#1d4ed8" stroke-width="1.6"/><polygon points="202,224 209.0,224.6 206.2,229.6" fill="#1d4ed8"/>
+<text x="432" y="212" font-size="9" fill="#9d174d" text-anchor="middle" font-weight="bold">Uterus</text>
+<text x="566" y="278" font-size="9" fill="#1e293b" text-anchor="middle">Wedge</text>
+<text x="560" y="190" font-size="9" fill="#1d4ed8" text-anchor="middle">Vena cava open</text>
+<line x1="536" y1="195" x2="497" y2="212" stroke="#1d4ed8" stroke-width="1.6"/><polygon points="497,212 501.7,206.8 504.0,212.1" fill="#1d4ed8"/>
+<rect x="36" y="306" width="250" height="68" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="161.0" y="325.1" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Supine hypotensive syndrome</text>
+<text x="161.0" y="337.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Venous return falls</text>
+<text x="161.0" y="348.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Hypotension, low output</text>
+<text x="161.0" y="360.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Loss of consciousness</text>
+<rect x="354" y="306" width="250" height="68" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="325.1" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Correction and prevention</text>
+<text x="479.0" y="337.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Turn on left side</text>
+<text x="479.0" y="348.6" font-size="8.5" fill="#1e293b" text-anchor="middle">6-inch wedge under right side</text>
+<text x="479.0" y="360.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Avoid a fully reclined chair</text>
+</svg>""",
+    "emerg_ch43_contraceptives_menopause": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Menopause: Oral Changes and Calcium Need (after CCP p686)</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Box 43-3, National Institutes of Health</text>
+<rect x="60" y="186" width="190" height="96" fill="#fde68a" stroke="#b45309"/><path d="M125,150 Q108,88 126,64 Q142,50 155,64 Q168,50 184,64 Q202,88 185,150 L172,266 Q164,280 158,264 L156,196 L152,264 Q146,280 138,266 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/><path d="M60,186 Q60,176 78,176 L118,174 Q128,176 128,186 Z M250,186 Q250,176 232,176 L192,174 Q182,176 182,186 Z" fill="#fda4af" stroke="#be123c"/><path d="M127,132 Q155,146 183,132" fill="none" stroke="#475569" stroke-dasharray="3 2"/>
+<text x="262" y="124" font-size="9" fill="#1e293b" text-anchor="start">CEJ</text>
+<line x1="258" y1="121" x2="188" y2="132" stroke="#475569" stroke-width="1.6"/><polygon points="188,132 193.9,128.2 194.8,133.8" fill="#475569"/>
+<text x="262" y="160" font-size="9" fill="#b91c1c" text-anchor="start" font-weight="bold">Recession</text>
+<line x1="252" y1="136" x2="252" y2="174" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="155" y="300" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Thin gingiva, bone loss</text>
+<rect x="350" y="44" width="274" height="104" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="487.0" y="75.4" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Also look for</text>
+<text x="487.0" y="87.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Burning mouth, altered taste</text>
+<text x="487.0" y="98.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Xerostomia</text>
+<text x="487.0" y="110.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Thin, shiny mucosa</text>
+<text x="487.0" y="121.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Ridge resorption</text>
+<rect x="340" y="226" width="44" height="80" fill="#f0fdf4" stroke="#15803d" stroke-width="1.3"/>
+<text x="362" y="220" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">1000</text>
+<text x="362" y="320" font-size="8.5" fill="#1e293b" text-anchor="middle">Before</text>
+<text x="362" y="332" font-size="8.5" fill="#1e293b" text-anchor="middle">menopause</text>
+<rect x="410" y="226" width="44" height="80" fill="#f0fdf4" stroke="#15803d" stroke-width="1.3"/>
+<text x="432" y="220" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">1000</text>
+<text x="432" y="320" font-size="8.5" fill="#1e293b" text-anchor="middle">After, on</text>
+<text x="432" y="332" font-size="8.5" fill="#1e293b" text-anchor="middle">estrogen</text>
+<rect x="480" y="186" width="44" height="120" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.3"/>
+<text x="502" y="180" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1500</text>
+<text x="502" y="320" font-size="8.5" fill="#1e293b" text-anchor="middle">After, no</text>
+<text x="502" y="332" font-size="8.5" fill="#1e293b" text-anchor="middle">estrogen</text>
+<rect x="550" y="186" width="44" height="120" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.3"/>
+<text x="572" y="180" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1500</text>
+<text x="572" y="320" font-size="8.5" fill="#1e293b" text-anchor="middle">Over 65</text>
+<text x="572" y="332" font-size="8.5" fill="#1e293b" text-anchor="middle">years</text>
+<line x1="334" y1="306" x2="606" y2="306" stroke="#475569" stroke-width="1.4"/>
+<text x="467" y="350" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Calcium, mg/day</text>
+<text x="155" y="322" font-size="9" fill="#1e293b" text-anchor="middle">Extrasoft brush, gentle debridement</text>
 </svg>"""
 }
 
@@ -24931,6 +25082,246 @@ FLASHCARDS = {
         {
             "q": "What are bone and cementum derived from?",
             "a": "Undifferentiated connective tissue cells [CCP p672]."
+        }
+    ],
+    "emerg_ch43_puberty_menses": [
+        {
+            "q": "At what age does puberty usually occur in girls?",
+            "a": "Between the average ages of 11 and 14 [CCP p676]."
+        },
+        {
+            "q": "Which organism is implicated in puberty gingivitis?",
+            "a": "Prevotella intermedia [CCP p676]."
+        },
+        {
+            "q": "Why does Prevotella intermedia thrive in puberty?",
+            "a": "It may use ovarian hormone in place of vitamin K as a growth factor [CCP p676]."
+        },
+        {
+            "q": "Does plaque increase in puberty gingivitis?",
+            "a": "No, gingivitis rises without an increase in plaque [CCP p676]."
+        },
+        {
+            "q": "What is perimylolysis?",
+            "a": "Smooth erosion of enamel and dentin by regurgitated acid, typically on the lingual of maxillary anterior teeth [CCP p677]."
+        },
+        {
+            "q": "How often are the parotids enlarged in patients who binge and purge?",
+            "a": "In 10% to 50% [CCP p677]."
+        },
+        {
+            "q": "When does estradiol peak?",
+            "a": "About 2 days before ovulation [CCP p677]."
+        },
+        {
+            "q": "What are the luteal peaks of estrogen and progesterone?",
+            "a": "0.2 ng/ml and 10.0 ng/ml [CCP p677]."
+        },
+        {
+            "q": "How do sex hormones affect PMN chemotaxis?",
+            "a": "Progesterone enhances it, estradiol reduces it, testosterone has no measurable effect [CCP p678]."
+        },
+        {
+            "q": "Which oral lesions appear in the luteal phase?",
+            "a": "Recurrent aphthae, herpes labialis and candidal infections [CCP p678]."
+        },
+        {
+            "q": "Why is reflux more common when progesterone is high?",
+            "a": "Progesterone relaxes the esophageal sphincter [CCP p678]."
+        },
+        {
+            "q": "What recall interval suits cyclic gingival problems?",
+            "a": "3 to 4 months [CCP p678]."
+        },
+        {
+            "q": "How many menstruating women have PMS symptoms?",
+            "a": "70%, but only 5% meet the strict criteria [CCP p679]."
+        },
+        {
+            "q": "Why advise a light snack before treating a PMS patient?",
+            "a": "The hypoglycemic threshold is elevated [CCP p679]."
+        },
+        {
+            "q": "Which drugs are first-line for PMS?",
+            "a": "Selective serotonin reuptake inhibitors [CCP p678]."
+        }
+    ],
+    "emerg_ch43_pregnancy_manifestations": [
+        {
+            "q": "How common is pregnancy gingivitis?",
+            "a": "30% to 100% of pregnant women [CCP p679]."
+        },
+        {
+            "q": "Who recorded the first case of pregnancy gingivitis?",
+            "a": "Pinard in 1877 [CCP p679]."
+        },
+        {
+            "q": "How common is pyogenic granuloma of pregnancy?",
+            "a": "0.2% to 9.6% of pregnancies [CCP p679]."
+        },
+        {
+            "q": "Is the pregnancy tumor histologically specific?",
+            "a": "No, it is indistinguishable from other pyogenic granulomas [CCP p679]."
+        },
+        {
+            "q": "Which site is most common for the pregnancy tumor?",
+            "a": "The gingiva, about 70% [CCP p679]."
+        },
+        {
+            "q": "Which vitamin do sex hormones replace for P. intermedia?",
+            "a": "Menadione, vitamin K [CCP p680]."
+        },
+        {
+            "q": "How high does progesterone rise in pregnancy?",
+            "a": "100 ng/ml, ten times the luteal peak [CCP p681]."
+        },
+        {
+            "q": "How does estrogen affect the gingival epithelium?",
+            "a": "It decreases keratinization and increases glycogen [CCP p681]."
+        },
+        {
+            "q": "How does progesterone affect gingival vessels?",
+            "a": "It dilates them, increases permeability and new capillaries [CCP p681]."
+        },
+        {
+            "q": "What happens to PAI-2 in pregnancy?",
+            "a": "It falls, so tissue proteolysis increases [CCP p681]."
+        },
+        {
+            "q": "What happens to the CD4/CD8 ratio?",
+            "a": "It decreases [CCP p680]."
+        },
+        {
+            "q": "Define preterm and low birth weight.",
+            "a": "Under 37 weeks of gestation and under 2500 g [CCP p680]."
+        },
+        {
+            "q": "Which mediators link periodontitis with premature labor?",
+            "a": "PGE2 and TNF-alpha [CCP p680]."
+        },
+        {
+            "q": "What is ptyalism?",
+            "a": "Excessive salivation, beginning at 2 to 3 weeks of gestation [CCP p681]."
+        },
+        {
+            "q": "When is gestational gingivitis worst according to ECP?",
+            "a": "By the 8th month, decreasing in the 9th [ECP p152]."
+        }
+    ],
+    "emerg_ch43_pregnancy_management": [
+        {
+            "q": "Which trimester is safest for routine dental care?",
+            "a": "The second [CCP p682]."
+        },
+        {
+            "q": "Why avoid elective care in the first trimester?",
+            "a": "It is the period of organogenesis [CCP p682]."
+        },
+        {
+            "q": "Why avoid it in late third trimester?",
+            "a": "The uterus is very sensitive, with a hazard of premature delivery [CCP p682]."
+        },
+        {
+            "q": "Can scaling be done in pregnancy?",
+            "a": "Yes, whenever necessary [CCP p682]."
+        },
+        {
+            "q": "Which vessel is compressed in supine hypotensive syndrome?",
+            "a": "The inferior vena cava [CCP p682]."
+        },
+        {
+            "q": "How is supine hypotensive syndrome reversed?",
+            "a": "Turn the patient on her left side [CCP p682]."
+        },
+        {
+            "q": "How is it prevented?",
+            "a": "A 6-inch soft wedge at the right side [CCP p682]."
+        },
+        {
+            "q": "What does FDA category X mean?",
+            "a": "Contraindicated in pregnancy because risk outweighs any benefit [CCP p683]."
+        },
+        {
+            "q": "Which local anesthetics are category B?",
+            "a": "Lidocaine, prilocaine, etidocaine and articaine [CCP p684]."
+        },
+        {
+            "q": "Which analgesic is preferred in pregnancy?",
+            "a": "Acetaminophen [CCP p684]."
+        },
+        {
+            "q": "Why is tetracycline avoided?",
+            "a": "Depressed bone growth, enamel hypoplasia and tooth discoloration [CCP p684]."
+        },
+        {
+            "q": "Which form of erythromycin is avoided?",
+            "a": "The estolate form, because of intrahepatic jaundice [CCP p684]."
+        },
+        {
+            "q": "How much drug reaches breast milk?",
+            "a": "Usually not more than 1% to 2% of the maternal dose [CCP p683]."
+        },
+        {
+            "q": "Which analgesic is avoided in breastfeeding?",
+            "a": "Aspirin [CCP p685]."
+        },
+        {
+            "q": "Does the ADA recommend prenatal fluoride?",
+            "a": "No, its efficacy has not been demonstrated [CCP p682]."
+        }
+    ],
+    "emerg_ch43_contraceptives_menopause": [
+        {
+            "q": "How does gingival inflammation with OCs differ from that of pregnancy?",
+            "a": "It may become chronic [CCP p683]."
+        },
+        {
+            "q": "How much do Bacteroides species rise with OCs?",
+            "a": "16-fold [CCP p683]."
+        },
+        {
+            "q": "What is reported about dry socket in OC users?",
+            "a": "A 2- to 3-fold increase, but evidence is inconclusive [CCP p683]."
+        },
+        {
+            "q": "On which days may extraction be preferred in OC users?",
+            "a": "Nonestrogenic days 23 to 28 [CCP p685]."
+        },
+        {
+            "q": "What should an OC user on antibiotics be told?",
+            "a": "Efficacy may fall, so use additional contraception [CCP p685]."
+        },
+        {
+            "q": "Name the oral changes of menopause.",
+            "a": "Thin mucosa, burning mouth, recession, xerostomia, altered taste, bone loss, ridge resorption [CCP p686]."
+        },
+        {
+            "q": "What is menopausal gingivostomatitis?",
+            "a": "Dry, shiny, burning mucosa with abnormal taste during or after menopause [ECP p153]."
+        },
+        {
+            "q": "Define osteoporosis.",
+            "a": "A disease of low bone mass and fragility with increased fracture risk [CCP p686]."
+        },
+        {
+            "q": "When is peak bone mass reached?",
+            "a": "Between 20 and 30 years of age [CCP p686]."
+        },
+        {
+            "q": "What body weight suggests risk of osteoporosis?",
+            "a": "Less than 58 kg [CCP p686]."
+        },
+        {
+            "q": "How much calcium does a postmenopausal woman without estrogen need?",
+            "a": "1500 mg/day [CCP p686]."
+        },
+        {
+            "q": "Does osteoporosis contraindicate implants?",
+            "a": "No scientific data contraindicate them [CCP p686]."
+        },
+        {
+            "q": "Which brush suits thin gingiva?",
+            "a": "An extrasoft brush using the toe or heel [CCP p686]."
         }
     ]
 }

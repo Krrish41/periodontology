@@ -6773,6 +6773,116 @@ CLASSIFICATION_PRESETS = {
                 "summary": "The key, Melcher (CCP p674)."
             }
         ]
+    },
+    "emerg_ch43_puberty_menses": {
+        "title": "Life Stage Effects I",
+        "types": [
+            {
+                "name": "Puberty",
+                "badge": "Ages 11 to 14",
+                "hemodynamics": "P. intermedia, Capnocytophaga",
+                "summary": "Hyperplastic gingivitis without more plaque (CCP p676-p677)."
+            },
+            {
+                "name": "Follicular phase",
+                "badge": "Estradiol rises",
+                "hemodynamics": "Peak 2 days before ovulation",
+                "summary": "Indices higher at ovulation (CCP p677-p678)."
+            },
+            {
+                "name": "Luteal phase",
+                "badge": "Progesterone 10 ng/ml",
+                "hemodynamics": "Permeable vessels",
+                "summary": "Aphthae, herpes, candida, reflux (CCP p677-p678)."
+            },
+            {
+                "name": "Premenstrual syndrome",
+                "badge": "7 to 10 days before",
+                "hemodynamics": "Low serotonin, GABA",
+                "summary": "Gag reflex, pain sensitivity (CCP p678)."
+            }
+        ]
+    },
+    "emerg_ch43_pregnancy_manifestations": {
+        "title": "Mechanisms in Pregnancy",
+        "types": [
+            {
+                "name": "Plaque change",
+                "badge": "P. intermedia 2.2% to 10.1%",
+                "hemodynamics": "Hormone replaces vitamin K",
+                "summary": "Second trimester bleeding without more plaque (CCP p680)."
+            },
+            {
+                "name": "Immune change",
+                "badge": "Lower CD4/CD8",
+                "hemodynamics": "PMN chemotaxis falls",
+                "summary": "Fetus tolerated as an allograft (CCP p680)."
+            },
+            {
+                "name": "Hormone level",
+                "badge": "Progesterone 100 ng/ml",
+                "hemodynamics": "Estradiol 30 times",
+                "summary": "Edema, bleeding, folate loss (CCP p681)."
+            }
+        ]
+    },
+    "emerg_ch43_pregnancy_management": {
+        "title": "Trimester Guide",
+        "types": [
+            {
+                "name": "First trimester",
+                "badge": "Organogenesis",
+                "hemodynamics": "Plaque control only",
+                "summary": "Avoid elective care (CCP p682)."
+            },
+            {
+                "name": "Second trimester",
+                "badge": "Safest",
+                "hemodynamics": "Control active disease",
+                "summary": "Routine care (CCP p682)."
+            },
+            {
+                "name": "Late third trimester",
+                "badge": "Premature delivery hazard",
+                "hemodynamics": "Supine hypotension",
+                "summary": "Avoid long chair time (CCP p682)."
+            },
+            {
+                "name": "Postpartum",
+                "badge": "After delivery",
+                "hemodynamics": "Major surgery",
+                "summary": "Drugs just after nursing (CCP p682-p683)."
+            }
+        ]
+    },
+    "emerg_ch43_contraceptives_menopause": {
+        "title": "Life Stage Effects II",
+        "types": [
+            {
+                "name": "Oral contraceptives",
+                "badge": "Chronic inflammation",
+                "hemodynamics": "Bacteroides 16-fold",
+                "summary": "Ask, inform, control plaque (CCP p683-p684)."
+            },
+            {
+                "name": "Perimenopause",
+                "badge": "FSH and LH rise",
+                "hemodynamics": "Sporadic ovulation",
+                "summary": "Hormones fluctuate (CCP p685)."
+            },
+            {
+                "name": "Menopause",
+                "badge": "Estrogen deficiency",
+                "hemodynamics": "Less collagen",
+                "summary": "Thin mucosa, recession, burning (CCP p686)."
+            },
+            {
+                "name": "Osteoporosis",
+                "badge": "Low bone mass",
+                "hemodynamics": "Fracture risk",
+                "summary": "Calcium 1500 mg/day without estrogen (CCP p686)."
+            }
+        ]
     }
 }
 
@@ -15311,6 +15421,239 @@ COMPARISON_PAIRS = [
                 "Shallow sulcus expected (Extra)"
             ]
         ]
+    },
+    {
+        "id": "comp_estrogen_vs_progesterone_in_the_menstrual_cycle",
+        "title": "Estrogen vs Progesterone in the Menstrual Cycle",
+        "table": [
+            [
+                "**Feature**",
+                "**Estrogen (estradiol)**",
+                "**Progesterone**"
+            ],
+            [
+                "**Source in the cycle**",
+                "Follicle, then corpus luteum",
+                "Corpus luteum"
+            ],
+            [
+                "**Peak level**",
+                "0.2 ng/ml",
+                "10.0 ng/ml"
+            ],
+            [
+                "**PMN chemotaxis**",
+                "Reduced",
+                "Enhanced"
+            ],
+            [
+                "**Main tissue effect**",
+                "Proliferation of stroma, vessels, glands",
+                "Vascular permeability, altered collagen, folate breakdown"
+            ]
+        ]
+    },
+    {
+        "id": "comp_follicular_vs_luteal_phase",
+        "title": "Follicular vs Luteal Phase",
+        "table": [
+            [
+                "**Feature**",
+                "**Follicular**",
+                "**Luteal**"
+            ],
+            [
+                "**Order**",
+                "First",
+                "Second"
+            ],
+            [
+                "**Dominant hormone**",
+                "Estradiol, FSH elevated",
+                "Progesterone with estradiol"
+            ],
+            [
+                "**Oral effect**",
+                "Indices rise at ovulation",
+                "Aphthae, herpes labialis, candida, reflux"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pregnancy_gingivitis_vs_pregnancy_tumor",
+        "title": "Pregnancy Gingivitis vs Pregnancy Tumor",
+        "table": [
+            [
+                "**Feature**",
+                "**Pregnancy gingivitis**",
+                "**Pregnancy tumor**"
+            ],
+            [
+                "**Frequency**",
+                "30% to 100%",
+                "0.2% to 9.6%"
+            ],
+            [
+                "**Form**",
+                "Diffuse marginal and papillary",
+                "Single nodular mass, sessile or pedunculated"
+            ],
+            [
+                "**Histology**",
+                "As ordinary gingivitis",
+                "As pyogenic granuloma"
+            ],
+            [
+                "**Usual treatment**",
+                "Plaque control, scaling",
+                "Debride; excise if painful, bleeding or interfering"
+            ]
+        ]
+    },
+    {
+        "id": "comp_estrogen_vs_progesterone_in_pregnancy",
+        "title": "Estrogen vs Progesterone in Pregnancy",
+        "table": [
+            [
+                "**Feature**",
+                "**Estrogen**",
+                "**Progesterone**"
+            ],
+            [
+                "**Rise**",
+                "Up to 30 times",
+                "100 ng/ml, 10 times the luteal peak"
+            ],
+            [
+                "**Epithelium**",
+                "Less keratin, more glycogen",
+                "Not listed"
+            ],
+            [
+                "**Vessels**",
+                "Proliferation",
+                "Dilation, permeability, new capillaries"
+            ],
+            [
+                "**Other**",
+                "Gingival receptors",
+                "Collagen altered, folate broken down, PAI-2 lowered"
+            ]
+        ]
+    },
+    {
+        "id": "comp_second_trimester_vs_first_and_third_trimesters",
+        "title": "Second Trimester vs First and Third Trimesters",
+        "table": [
+            [
+                "**Feature**",
+                "**Second trimester**",
+                "**First and late third trimesters**"
+            ],
+            [
+                "**Routine care**",
+                "Safest period",
+                "Avoid elective care"
+            ],
+            [
+                "**Reason**",
+                "Control active disease before late pregnancy",
+                "Organogenesis; premature delivery hazard"
+            ],
+            [
+                "**Position problem**",
+                "Vena cava obstruction possible",
+                "Vena cava obstruction possible (third)"
+            ]
+        ]
+    },
+    {
+        "id": "comp_drugs_in_pregnancy_safer_vs_avoid",
+        "title": "Drugs in Pregnancy: Safer vs Avoid",
+        "table": [
+            [
+                "**Group**",
+                "**Safer**",
+                "**Avoid**"
+            ],
+            [
+                "**Local anesthetic**",
+                "Lidocaine, prilocaine, etidocaine",
+                "Articaine blocks"
+            ],
+            [
+                "**Analgesic**",
+                "Acetaminophen",
+                "Aspirin and ibuprofen in third trimester"
+            ],
+            [
+                "**Antibiotic**",
+                "Penicillins, cephalosporins, erythromycin (not estolate)",
+                "Tetracycline, ciprofloxacin, metronidazole"
+            ],
+            [
+                "**Sedative**",
+                "None freely safe",
+                "Benzodiazepines, barbiturates"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pregnancy_vs_oral_contraceptive_gingivitis",
+        "title": "Pregnancy vs Oral Contraceptive Gingivitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Pregnancy**",
+                "**Oral contraceptive**"
+            ],
+            [
+                "**Course**",
+                "Acute",
+                "May become chronic"
+            ],
+            [
+                "**Exudate**",
+                "Less",
+                "More"
+            ],
+            [
+                "**Flora**",
+                "P. intermedia rises",
+                "Bacteroides 16-fold"
+            ],
+            [
+                "**Main step**",
+                "Plaque control, wait for delivery to operate",
+                "Hygiene, then surgery if initial therapy fails"
+            ]
+        ]
+    },
+    {
+        "id": "comp_osteopenia_vs_osteoporosis",
+        "title": "Osteopenia vs Osteoporosis",
+        "table": [
+            [
+                "**Feature**",
+                "**Osteopenia**",
+                "**Osteoporosis**"
+            ],
+            [
+                "**Meaning**",
+                "Reduced bone mass from excess resorption",
+                "Low bone mass and fragility"
+            ],
+            [
+                "**Fracture risk**",
+                "Not in the definition",
+                "Increased"
+            ],
+            [
+                "**Relation**",
+                "Leads to osteoporosis",
+                "The disease"
+            ]
+        ]
     }
 ]
 
@@ -16651,6 +16994,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "They touch but do not enter cementum.",
         "diagnosis": "Gingival connective tissue populated the area first.",
         "viva_pearl": "No attachment to cementum (CCP p674)."
+    },
+    {
+        "id": "spot_pregnancy_tumor_ch43",
+        "title": "Purplish-Red Nodule on an Interdental Papilla in the Third Month",
+        "clue": "Bleeds easily in an area with calculus; no bone loss.",
+        "diagnosis": "Pyogenic granuloma of pregnancy.",
+        "viva_pearl": "Excise before delivery only if painful, interfering or persistently bleeding (CCP p679, p682)."
+    },
+    {
+        "id": "spot_lingual_erosion_bulimia",
+        "title": "Smooth Lingual Erosion of Upper Incisors with Parotid Swelling",
+        "clue": "A teenager with normal plaque scores.",
+        "diagnosis": "Perimylolysis from chronic regurgitation.",
+        "viva_pearl": "Suspect bulimia (CCP p677)."
     }
 ]
 
