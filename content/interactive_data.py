@@ -7933,6 +7933,122 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Implant stays behind (CCP p1124)."
             }
         ]
+    },
+    "impl_ch74_case_types": {
+        "title": "Choose the Prosthesis",
+        "types": [
+            {
+                "name": "Edentulous, good lip support",
+                "badge": "Fixed hybrid",
+                "hemodynamics": "Five to six implants",
+                "summary": "No flange (CCP p1128)."
+            },
+            {
+                "name": "Edentulous, much ridge loss",
+                "badge": "Overdenture",
+                "hemodynamics": "Two or more implants",
+                "summary": "Flange supports the lip (CCP p1129)."
+            },
+            {
+                "name": "Several teeth missing",
+                "badge": "Freestanding bridge",
+                "hemodynamics": "Enough implants",
+                "summary": "Not two for many units (CCP p1129-p1130)."
+            },
+            {
+                "name": "One tooth missing",
+                "badge": "Implant crown",
+                "hemodynamics": "Wide, internal connection",
+                "summary": "Neighbors untouched (CCP p1130)."
+            }
+        ]
+    },
+    "impl_ch74_pretreatment_evaluation": {
+        "title": "Space Rules",
+        "types": [
+            {
+                "name": "6 mm",
+                "badge": "One narrow implant",
+                "hemodynamics": "3.25 mm",
+                "summary": "Between teeth (CCP p1135)."
+            },
+            {
+                "name": "7 mm",
+                "badge": "One standard implant",
+                "hemodynamics": "4.0 to 4.1 mm",
+                "summary": "Between teeth (CCP p1134-p1135)."
+            },
+            {
+                "name": "8 to 9 mm",
+                "badge": "One wide implant",
+                "hemodynamics": "5.0 or 6.0 mm",
+                "summary": "Between teeth (CCP p1135)."
+            },
+            {
+                "name": "14 mm",
+                "badge": "Two standard implants",
+                "hemodynamics": "2 mm apart",
+                "summary": "Less: use one (CCP p1134-p1135)."
+            }
+        ]
+    },
+    "impl_ch74_risk_factors": {
+        "title": "Is the Patient Suitable?",
+        "types": [
+            {
+                "name": "Diabetes",
+                "badge": "Relative",
+                "hemodynamics": "Control first",
+                "summary": "Late failures rise (CCP p1138)."
+            },
+            {
+                "name": "Radiation over 60 Gy",
+                "badge": "Relative or absolute",
+                "hemodynamics": "Osteoradionecrosis",
+                "summary": "Hyperbaric oxygen debated (CCP p1139)."
+            },
+            {
+                "name": "Smoker",
+                "badge": "Relative",
+                "hemodynamics": "Early failure",
+                "summary": "Advise cessation (CCP p1139)."
+            },
+            {
+                "name": "Unrealistic or uncooperative",
+                "badge": "Absolute",
+                "hemodynamics": "Not biologic",
+                "summary": "Do not start (CCP p1138-p1139)."
+            }
+        ]
+    },
+    "impl_ch74_posttreatment_maintenance": {
+        "title": "Recall Findings",
+        "types": [
+            {
+                "name": "3 mm, no bleeding",
+                "badge": "Healthy",
+                "hemodynamics": "Stable",
+                "summary": "Continue recall (CCP p1140)."
+            },
+            {
+                "name": "Red, bleeding",
+                "badge": "Inflamed",
+                "hemodynamics": "Probe goes deeper",
+                "summary": "Plaque control (CCP p1140-p1141)."
+            },
+            {
+                "name": "Radiolucency",
+                "badge": "Suspect failure",
+                "hemodynamics": "Good predictive value",
+                "summary": "Test mobility (CCP p1141)."
+            },
+            {
+                "name": "Mobile",
+                "badge": "Failed",
+                "hemodynamics": "High specificity",
+                "summary": "Cardinal sign (CCP p1141)."
+            }
+        ]
     }
 }
 
@@ -18840,6 +18956,229 @@ COMPARISON_PAIRS = [
                 "Periodontitis"
             ]
         ]
+    },
+    {
+        "id": "comp_implant_supported_fixed_prosthesis_vs_implant_overdenture",
+        "title": "Implant-Supported Fixed Prosthesis vs Implant Overdenture",
+        "table": [
+            [
+                "**Feature**",
+                "**Fixed prosthesis**",
+                "**Overdenture**"
+            ],
+            [
+                "**Implants**",
+                "Five to six (or four to six)",
+                "Two or more (two to four)"
+            ],
+            [
+                "**Support**",
+                "Entirely implants",
+                "Assisted by implants"
+            ],
+            [
+                "**Flange and lip support**",
+                "None, little",
+                "Yes, adjustable"
+            ],
+            [
+                "**Phonetics**",
+                "Air may escape",
+                "No air spaces"
+            ],
+            [
+                "**Stability**",
+                "Highest",
+                "Better than a conventional denture"
+            ]
+        ]
+    },
+    {
+        "id": "comp_single_implant_crown_vs_tooth_supported_bridge",
+        "title": "Single Implant Crown vs Tooth-Supported Bridge",
+        "table": [
+            [
+                "**Feature**",
+                "**Implant crown**",
+                "**Conventional bridge**"
+            ],
+            [
+                "**Adjacent teeth**",
+                "Untouched",
+                "Prepared"
+            ],
+            [
+                "**Main risk**",
+                "Screw loosening, fracture",
+                "Loss of sound tooth structure"
+            ],
+            [
+                "**Improved by**",
+                "Wide diameter, internal connection",
+                "Not discussed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_one_vs_two_implants_in_a_space",
+        "title": "One vs Two Implants in a Space",
+        "table": [
+            [
+                "**Feature**",
+                "**One implant**",
+                "**Two implants**"
+            ],
+            [
+                "**Mesiodistal space**",
+                "7 mm (standard)",
+                "14 mm (standard)"
+            ],
+            [
+                "**Narrow implants**",
+                "6 mm",
+                "12 mm"
+            ],
+            [
+                "**Space of 7 to 14 mm**",
+                "Correct choice, consider wide",
+                "Not enough for standard implants"
+            ]
+        ]
+    },
+    {
+        "id": "comp_clinician_s_vs_patient_s_view_of_success",
+        "title": "Clinician's vs Patient's View of Success",
+        "table": [
+            [
+                "**Feature**",
+                "**Clinician**",
+                "**Patient**"
+            ],
+            [
+                "**Measures**",
+                "Function, stability, no infection or bone loss",
+                "Comfort, looks, eating, quality of life"
+            ],
+            [
+                "**Compared with**",
+                "Standard criteria",
+                "Condition before treatment"
+            ],
+            [
+                "**Lesson**",
+                "Examine",
+                "Ask about expectations first"
+            ]
+        ]
+    },
+    {
+        "id": "comp_relative_vs_absolute_contraindication",
+        "title": "Relative vs Absolute Contraindication",
+        "table": [
+            [
+                "**Feature**",
+                "**Relative**",
+                "**Absolute**"
+            ],
+            [
+                "**Examples**",
+                "Poorly controlled diabetes, osteoporosis, smoking, bruxism, current infection",
+                "Psychiatric syndromes, uncooperative patient, unrealistic expectations, substance abuse"
+            ],
+            [
+                "**Problem**",
+                "Healing or load",
+                "Cooperation and compliance"
+            ],
+            [
+                "**Action**",
+                "Control, inform, modify plan",
+                "Do not treat until resolved"
+            ]
+        ]
+    },
+    {
+        "id": "comp_implant_failure_diabetic_vs_nondiabetic",
+        "title": "Implant Failure: Diabetic vs Nondiabetic",
+        "table": [
+            [
+                "**Feature**",
+                "**Diabetic**",
+                "**Nondiabetic**"
+            ],
+            [
+                "**Early failure**",
+                "2.2%",
+                "3.2%"
+            ],
+            [
+                "**Late failure**",
+                "7.3%",
+                "5.2%"
+            ],
+            [
+                "**Study**",
+                "Prospective",
+                "Meta-analysis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_probing_around_teeth_vs_implants",
+        "title": "Probing around Teeth vs Implants",
+        "table": [
+            [
+                "**Feature**",
+                "**Teeth**",
+                "**Implants**"
+            ],
+            [
+                "**Fibers**",
+                "Inserted in cementum",
+                "Parallel"
+            ],
+            [
+                "**Healthy depth means**",
+                "Sulcus",
+                "Mucosal thickness, about 3 mm"
+            ],
+            [
+                "**Bleeding**",
+                "Its absence predicts stability",
+                "More frequent, value not established"
+            ],
+            [
+                "**Force**",
+                "Less effect",
+                "More dramatic effect"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mobility_test_vs_radiograph_in_implant_failure",
+        "title": "Mobility Test vs Radiograph in Implant Failure",
+        "table": [
+            [
+                "**Feature**",
+                "**Mobility test**",
+                "**Radiograph**"
+            ],
+            [
+                "**Early bone loss**",
+                "Missed (low sensitivity)",
+                "Shows bone levels"
+            ],
+            [
+                "**Positive finding**",
+                "Highly specific for failure",
+                "Radiolucency predicts failure well"
+            ],
+            [
+                "**Weakness**",
+                "Late sign",
+                "Difficult to standardize"
+            ]
+        ]
     }
 ]
 
@@ -20327,6 +20666,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Gives a number on an arbitrary scale.",
         "diagnosis": "Periotest.",
         "viva_pearl": "Below +7 is acceptable, -8 is most rigid (CCP p1120)."
+    },
+    {
+        "id": "spot_implant_overdenture_bar",
+        "title": "Metal Bar Joining Implants under a Denture",
+        "clue": "Clips inside the denture base.",
+        "diagnosis": "Implant-retained overdenture with bar attachment.",
+        "viva_pearl": "Flange restores lip support (CCP p1129)."
+    },
+    {
+        "id": "spot_converging_roots_implant",
+        "title": "Wide Crown Gap, Roots Close Together on Film",
+        "clue": "Premolar missing.",
+        "diagnosis": "Inadequate root space for an implant.",
+        "viva_pearl": "Consider orthodontic movement (CCP p1134)."
     }
 ]
 

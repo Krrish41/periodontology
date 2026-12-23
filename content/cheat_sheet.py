@@ -1763,6 +1763,29 @@ Points that do not agree inside **CCP Reference**:
 | Woven to lamellar change | After several months `[p1116]` | Begins after 1 to 2 months `[p1117]` |
 | Epithelium to bone distance | About 1 mm of connective tissue `[p1122]` | 1.5 to 2.0 mm `[p1122]` |
 | Modulus unit | Printed as GPa per square meter `[p1119]` | Extra: GPa is correct |"""
+            },
+            {
+                "title": "75. Implants, Ch 74 Evaluating the Patient: Spaces, Risks & Recall",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Fixed full arch** | 5 to 6 implants (4 to 6 in the box) | `[CCP p1128, p1132]` |
+| **Overdenture** | 2 or more (2 to 4 in the box) | `[CCP p1129, p1132]` |
+| **Bone for a 4 by 10 mm implant** | 6 to 7 mm wide, 10 mm high, 12 mm posterior mandible | `[CCP p1134]` |
+| **Mesiodistal** | Narrow 6, standard 7, wide 8 to 9, two 14 mm | `[CCP p1134-p1135]` |
+| **Interocclusal** | 7 mm | `[CCP p1134]` |
+| **Relative** | Diabetes, osteoporosis, immune, smoking, bruxism | `[CCP p1138]` |
+| **Absolute** | Psychologic conditions, substance abuse | `[CCP p1138]` |
+| **Radiation** | Over 60 Gy: osteoradionecrosis | `[CCP p1139]` |
+| **Failure** | Mobility is the cardinal sign | `[CCP p1141]` |
+| **Recall** | Every 3 months in year one | `[CCP p1142]` |
+
+Points that do not agree inside **CCP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Implants for a fixed arch | Five to six `[p1128]` | Four to six `[p1132]` |
+| Standard diameter | 4.0 mm `[p1134]` | 4.1 mm `[p1135]`; first implants 3.75 mm `[p1132]` |
+| Hyperbaric oxygen | Better survival, Granstrom `[p1139]` | Evidence lacking, Coulthard `[p1139]` |"""
             }
         ],
         "comparisons": [],

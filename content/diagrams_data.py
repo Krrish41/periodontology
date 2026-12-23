@@ -13227,6 +13227,134 @@ _SCHEMATICS = {
 <text x="170.0" y="377.4" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Biologic width about 2 mm (p1091)</text>
 <rect x="330" y="358" width="280" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="470.0" y="377.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Biologic width about 3 to 4 mm (p1122)</text>
+</svg>""",
+    "impl_ch74_case_types": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Fixed Hybrid Prosthesis and Implant Overdenture (after CCP p1128-p1129)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Frontal section of an edentulous mandible, anterior region</text>
+<path d="M35,196 Q165,176 295,196 V300 Q165,318 35,300 Z" fill="#fcd34d" stroke="#b45309"/><path d="M35,180 Q165,160 295,180 V198 Q165,178 35,198 Z" fill="#fda4af" stroke="#be123c"/><path d="M90.5,182 L88.0,187.5 L90.5,193 L88.0,198.5 L90.5,204 L88.0,209.5 L90.5,215 L88.0,220.5 L90.5,226 L88.0,231.5 L90.5,237 L88.0,242.5 L90.5,248 L88.0,253.5 L90.7,262 L103.3,262 L106.0,253.5 L103.5,248 L106.0,242.5 L103.5,237 L106.0,231.5 L103.5,226 L106.0,220.5 L103.5,215 L106.0,209.5 L103.5,204 L106.0,198.5 L103.5,193 L106.0,187.5 L103.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M124.5,182 L122.0,187.5 L124.5,193 L122.0,198.5 L124.5,204 L122.0,209.5 L124.5,215 L122.0,220.5 L124.5,226 L122.0,231.5 L124.5,237 L122.0,242.5 L124.5,248 L122.0,253.5 L124.7,262 L137.3,262 L140.0,253.5 L137.5,248 L140.0,242.5 L137.5,237 L140.0,231.5 L137.5,226 L140.0,220.5 L137.5,215 L140.0,209.5 L137.5,204 L140.0,198.5 L137.5,193 L140.0,187.5 L137.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M158.5,182 L156.0,187.5 L158.5,193 L156.0,198.5 L158.5,204 L156.0,209.5 L158.5,215 L156.0,220.5 L158.5,226 L156.0,231.5 L158.5,237 L156.0,242.5 L158.5,248 L156.0,253.5 L158.7,262 L171.3,262 L174.0,253.5 L171.5,248 L174.0,242.5 L171.5,237 L174.0,231.5 L171.5,226 L174.0,220.5 L171.5,215 L174.0,209.5 L171.5,204 L174.0,198.5 L171.5,193 L174.0,187.5 L171.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M192.5,182 L190.0,187.5 L192.5,193 L190.0,198.5 L192.5,204 L190.0,209.5 L192.5,215 L190.0,220.5 L192.5,226 L190.0,231.5 L192.5,237 L190.0,242.5 L192.5,248 L190.0,253.5 L192.7,262 L205.3,262 L208.0,253.5 L205.5,248 L208.0,242.5 L205.5,237 L208.0,231.5 L205.5,226 L208.0,220.5 L205.5,215 L208.0,209.5 L205.5,204 L208.0,198.5 L205.5,193 L208.0,187.5 L205.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M226.5,182 L224.0,187.5 L226.5,193 L224.0,198.5 L226.5,204 L224.0,209.5 L226.5,215 L224.0,220.5 L226.5,226 L224.0,231.5 L226.5,237 L224.0,242.5 L226.5,248 L224.0,253.5 L226.7,262 L239.3,262 L242.0,253.5 L239.5,248 L242.0,242.5 L239.5,237 L242.0,231.5 L239.5,226 L242.0,220.5 L239.5,215 L242.0,209.5 L239.5,204 L242.0,198.5 L239.5,193 L242.0,187.5 L239.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><rect x="92" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="126" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="160" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="194" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="228" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="45" y="124" width="240" height="16" rx="5" fill="#94a3b8" stroke="#334155"/><rect x="46.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="66.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="86.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="106.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="126.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="146.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="166.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="186.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="206.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="226.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="246.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="266.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/>
+<path d="M345,196 Q475,176 605,196 V300 Q475,318 345,300 Z" fill="#fcd34d" stroke="#b45309"/><path d="M345,180 Q475,160 605,180 V198 Q475,178 345,198 Z" fill="#fda4af" stroke="#be123c"/><path d="M423.8,182 L421.0,187.5 L423.8,193 L421.0,198.5 L423.8,204 L421.0,209.5 L423.8,215 L421.0,220.5 L423.8,226 L421.0,231.5 L423.8,237 L421.0,242.5 L423.8,248 L421.0,253.5 L424.0,262 L438.0,262 L441.0,253.5 L438.2,248 L441.0,242.5 L438.2,237 L441.0,231.5 L438.2,226 L441.0,220.5 L438.2,215 L441.0,209.5 L438.2,204 L441.0,198.5 L438.2,193 L441.0,187.5 L438.2,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M511.8,182 L509.0,187.5 L511.8,193 L509.0,198.5 L511.8,204 L509.0,209.5 L511.8,215 L509.0,220.5 L511.8,226 L509.0,231.5 L511.8,237 L509.0,242.5 L511.8,248 L509.0,253.5 L512.0,262 L526.0,262 L529.0,253.5 L526.2,248 L529.0,242.5 L526.2,237 L529.0,231.5 L526.2,226 L529.0,220.5 L526.2,215 L529.0,209.5 L526.2,204 L529.0,198.5 L526.2,193 L529.0,187.5 L526.2,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M371,94 H579 V120 Q590,170 584,206 L566,200 Q560,170 540,160 H410 Q390,170 384,200 L366,206 Q360,170 371,120 Z" fill="#fecdd3" stroke="#be123c"/><rect x="426" y="160" width="10" height="26" fill="#cbd5e1" stroke="#334155"/><rect x="514" y="160" width="10" height="26" fill="#cbd5e1" stroke="#334155"/><rect x="428" y="156" width="94" height="8" rx="3" fill="#475569"/><path d="M462,150 V166 M488,150 V166" stroke="#b45309" stroke-width="5"/><rect x="376.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="396.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="416.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="436.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="456.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="476.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="496.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="516.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="536.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="556.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/>
+<text x="165" y="54" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Fixed hybrid</text>
+<text x="475" y="54" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Overdenture with bar and clips</text>
+<text x="68" y="160" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Air space</text>
+<text x="320" y="108" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Cantilever</text>
+<line x1="306" y1="113" x2="288" y2="128" stroke="#475569" stroke-width="1.6"/><polygon points="288,128 291.1,121.7 294.7,126.1" fill="#475569"/>
+<text x="606" y="150" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Flange</text>
+<line x1="604" y1="154" x2="589" y2="166" stroke="#475569" stroke-width="1.6"/><polygon points="589,166 592.2,159.8 595.8,164.2" fill="#475569"/>
+<text x="475" y="218" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bar</text>
+<line x1="475" y1="208" x2="475" y2="168" stroke="#475569" stroke-width="1.6"/><polygon points="475,168 477.9,174.4 472.1,174.4" fill="#475569"/>
+<rect x="20" y="326" width="290" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="345.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Five to six implants, no flange</text>
+<text x="165.0" y="357.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Rigid, but little lip support; air may escape</text>
+<rect x="330" y="326" width="290" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="345.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Two or more implants</text>
+<text x="475.0" y="357.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Flange supports the lip; no air spaces</text>
+</svg>""",
+    "impl_ch74_pretreatment_evaluation": """<svg viewBox="0 0 640 418" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="418" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Minimum Space for Standard Implants (after CCP p1134-p1135)</text>
+<text x="320" y="408" font-size="9" fill="#64748b" text-anchor="middle">Generic averages: check the manufacturer&#x27;s values</text>
+<path d="M16,176 H440 V296 H16 Z" fill="#fcd34d" stroke="#b45309"/><path d="M16,160 H440 V176 H16 Z" fill="#fda4af" stroke="#be123c"/>
+<path d="M18.0,100 Q40,88 62.0,100 L58.0,160 L48,270 H32 L22.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M128.0,100 Q150,88 172.0,100 L168.0,160 L158,270 H142 L132.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M236.0,100 Q258,88 280.0,100 L276.0,160 L266,270 H250 L240.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M394.0,100 Q416,88 438.0,100 L434.0,160 L424,270 H408 L398.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M85.6,168 L82.0,173.5 L85.6,179 L82.0,184.5 L85.6,190 L82.0,195.5 L85.6,201 L82.0,206.5 L85.6,212 L82.0,217.5 L85.6,223 L82.0,228.5 L85.6,234 L82.0,239.5 L85.6,245 L82.0,250.5 L85.9,256 L104.1,256 L108.0,250.5 L104.4,245 L108.0,239.5 L104.4,234 L108.0,228.5 L104.4,223 L108.0,217.5 L104.4,212 L108.0,206.5 L104.4,201 L108.0,195.5 L104.4,190 L108.0,184.5 L104.4,179 L108.0,173.5 L104.4,168 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M302.6,168 L299.0,173.5 L302.6,179 L299.0,184.5 L302.6,190 L299.0,195.5 L302.6,201 L299.0,206.5 L302.6,212 L299.0,217.5 L302.6,223 L299.0,228.5 L302.6,234 L299.0,239.5 L302.6,245 L299.0,250.5 L302.9,256 L321.1,256 L325.0,250.5 L321.4,245 L325.0,239.5 L321.4,234 L325.0,228.5 L321.4,223 L325.0,217.5 L321.4,212 L325.0,206.5 L321.4,201 L325.0,195.5 L321.4,190 L325.0,184.5 L321.4,179 L325.0,173.5 L321.4,168 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M352.6,168 L349.0,173.5 L352.6,179 L349.0,184.5 L352.6,190 L349.0,195.5 L352.6,201 L349.0,206.5 L352.6,212 L349.0,217.5 L352.6,223 L349.0,228.5 L352.6,234 L349.0,239.5 L352.6,245 L349.0,250.5 L352.9,256 L371.1,256 L375.0,250.5 L371.4,245 L375.0,239.5 L371.4,234 L375.0,228.5 L371.4,223 L375.0,217.5 L371.4,212 L375.0,206.5 L371.4,201 L375.0,195.5 L371.4,190 L375.0,184.5 L371.4,179 L375.0,173.5 L371.4,168 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<path d="M62,114 V126 M128,114 V126 M62,120 H128" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="95.0" y="110" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">7 mm</text>
+<path d="M280,114 V126 M394,114 V126 M280,120 H394" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="337.0" y="110" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">14 mm</text>
+<path d="M70,40 H120 V60 Q95,74 70,60 Z" fill="#fefce8" stroke="#475569"/>
+<text x="180" y="54" font-size="9" fill="#1e293b" text-anchor="middle">Opposing tooth</text>
+<path d="M136,66 H146 M136,168 H146 M141,66 V88 M141,96 V168" stroke="#0369a1" stroke-width="1.8"/>
+<text x="185" y="84" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">7 mm vertical</text>
+<path d="M490,176 Q540,158 590,176 V296 H490 Z" fill="#fcd34d" stroke="#b45309"/><path d="M482,176 Q540,142 598,176 L590,180 Q540,160 490,180 Z" fill="#fda4af" stroke="#be123c"/><path d="M521.3,170 L514.0,175.5 L521.3,181 L514.0,186.5 L521.3,192 L514.0,197.5 L521.3,203 L514.0,208.5 L521.3,214 L514.0,219.5 L521.3,225 L514.0,230.5 L521.3,236 L514.0,241.5 L521.8,256 L558.2,256 L566.0,241.5 L558.7,236 L566.0,230.5 L558.7,225 L566.0,219.5 L558.7,214 L566.0,208.5 L558.7,203 L566.0,197.5 L558.7,192 L566.0,186.5 L558.7,181 L566.0,175.5 L558.7,170 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="540" y="112" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">6 to 7 mm wide</text>
+<path d="M490,122 V134 M590,122 V134 M490,128 H590" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="540" y="280" font-size="8.2" fill="#1e293b" text-anchor="middle" font-weight="bold">1 to 1.5 mm bone all round</text>
+<text x="540" y="54" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Ridge section</text>
+<rect x="16" y="310" width="196" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="333.1" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">By diameter</text>
+<text x="114.0" y="345.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Narrow 3.25 mm: 6 mm</text>
+<text x="114.0" y="356.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Standard 4.1 mm: 7 mm</text>
+<text x="114.0" y="368.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Wide 5.0 mm: 8; 6.0 mm: 9</text>
+<rect x="222" y="310" width="196" height="76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="333.1" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Two implants</text>
+<text x="320.0" y="345.1" font-size="8.5" fill="#1e293b" text-anchor="middle">About 2 mm between</text>
+<text x="320.0" y="356.6" font-size="8.5" fill="#1e293b" text-anchor="middle">tooth and implant, and</text>
+<text x="320.0" y="368.1" font-size="8.5" fill="#1e293b" text-anchor="middle">between the implants</text>
+<rect x="428" y="310" width="196" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="333.1" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Bone height</text>
+<text x="526.0" y="345.1" font-size="8.5" fill="#1e293b" text-anchor="middle">10 mm for a 10 mm implant</text>
+<text x="526.0" y="356.6" font-size="8.5" fill="#1e293b" text-anchor="middle">12 mm in the</text>
+<text x="526.0" y="368.1" font-size="8.5" fill="#1e293b" text-anchor="middle">posterior mandible</text>
+</svg>""",
+    "impl_ch74_risk_factors": """<svg viewBox="0 0 640 398" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="398" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Contraindications to Implants: Table 74-1 (after CCP p1138)</text>
+<text x="320" y="388" font-size="9" fill="#64748b" text-anchor="middle">Risk factor and contraindication are separate questions</text>
+<rect x="16" y="46" width="222" height="280" fill="#f0fdf4" stroke="#15803d" stroke-width="1.3" rx="6"/><path d="M16,78 V52 Q16,46 22,46 H232 Q238,46 238,52 V78 Z" fill="#15803d"/>
+<text x="127.0" y="67" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Relative</text>
+<text x="127.0" y="100" font-size="9.5" fill="#1e293b" text-anchor="middle">Diabetes, poorly controlled</text>
+<text x="127.0" y="122" font-size="9.5" fill="#1e293b" text-anchor="middle">Osteoporosis</text>
+<text x="127.0" y="144" font-size="9.5" fill="#1e293b" text-anchor="middle">Immunosuppressive medication</text>
+<text x="127.0" y="166" font-size="9.5" fill="#1e293b" text-anchor="middle">HIV, AIDS</text>
+<text x="127.0" y="188" font-size="9.5" fill="#1e293b" text-anchor="middle">Smoking</text>
+<text x="127.0" y="210" font-size="9.5" fill="#1e293b" text-anchor="middle">Parafunctional habits</text>
+<text x="127.0" y="232" font-size="9.5" fill="#1e293b" text-anchor="middle">Atrophic maxilla</text>
+<text x="127.0" y="254" font-size="9.5" fill="#1e293b" text-anchor="middle">Current infection</text>
+<text x="127.0" y="276" font-size="9.5" fill="#1e293b" text-anchor="middle">Periodontal disease</text>
+<rect x="250" y="46" width="140" height="280" fill="#fff7ed" stroke="#b45309" stroke-width="1.3" rx="6"/><path d="M250,78 V52 Q250,46 256,46 H384 Q390,46 390,52 V78 Z" fill="#b45309"/>
+<text x="320.0" y="67" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Relative or absolute</text>
+<text x="320.0" y="100" font-size="9.5" fill="#1e293b" text-anchor="middle">Head and neck</text>
+<text x="320.0" y="122" font-size="9.5" fill="#1e293b" text-anchor="middle">radiation</text>
+<text x="320.0" y="144" font-size="9.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="320.0" y="166" font-size="9.5" fill="#1e293b" text-anchor="middle">Above 60 Gy:</text>
+<text x="320.0" y="188" font-size="9.5" fill="#1e293b" text-anchor="middle">osteoradionecrosis</text>
+<rect x="402" y="46" width="222" height="280" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.3" rx="6"/><path d="M402,78 V52 Q402,46 408,46 H618 Q624,46 624,52 V78 Z" fill="#b91c1c"/>
+<text x="513.0" y="67" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Absolute</text>
+<text x="513.0" y="100" font-size="9.5" fill="#1e293b" text-anchor="middle">Psychiatric syndromes</text>
+<text x="513.0" y="122" font-size="9.5" fill="#1e293b" text-anchor="middle">Mental instability</text>
+<text x="513.0" y="144" font-size="9.5" fill="#1e293b" text-anchor="middle">Mentally impaired, uncooperative</text>
+<text x="513.0" y="166" font-size="9.5" fill="#1e293b" text-anchor="middle">Irrational fears, phobias</text>
+<text x="513.0" y="188" font-size="9.5" fill="#1e293b" text-anchor="middle">Unrealistic expectations</text>
+<text x="513.0" y="210" font-size="9.5" fill="#1e293b" text-anchor="middle">Substance abuse</text>
+<rect x="16" y="336" width="300" height="34" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="349.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Can the site heal and take the load?</text>
+<text x="166.0" y="361.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Control, inform, modify the plan</text>
+<rect x="324" y="336" width="300" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="474.0" y="349.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Can the patient cooperate?</text>
+<text x="474.0" y="361.6" font-size="8.5" fill="#1e293b" text-anchor="middle">If not, do not start</text>
+</svg>""",
+    "impl_ch74_posttreatment_maintenance": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Recall: What to Check (after CCP p1140-p1142)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">A stable implant may still have lost much bone</text>
+<path d="M40,190 H300 V300 H40 Z" fill="#fcd34d" stroke="#b45309"/><path d="M40,190 V140 Q120,136 142,114 L148,190 Z M300,190 V140 Q220,136 198,114 L192,190 Z" fill="#fda4af" stroke="#be123c"/><path d="M134,64 Q170,50 206,64 L194,160 H146 Z" fill="#f8fafc" stroke="#475569"/><rect x="150" y="156" width="40" height="34" fill="#cbd5e1" stroke="#334155"/><path d="M151.3,190 L144.0,195.5 L151.3,201 L144.0,206.5 L151.3,212 L144.0,217.5 L151.3,223 L144.0,228.5 L151.3,234 L144.0,239.5 L151.3,245 L144.0,250.5 L151.3,256 L144.0,261.5 L151.3,267 L144.0,272.5 L151.8,284 L188.2,284 L196.0,272.5 L188.7,267 L196.0,261.5 L188.7,256 L196.0,250.5 L188.7,245 L196.0,239.5 L188.7,234 L196.0,228.5 L188.7,223 L196.0,217.5 L188.7,212 L196.0,206.5 L188.7,201 L196.0,195.5 L188.7,190 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<path d="M212,54 L195,160" stroke="#0f172a" stroke-width="2.6"/>
+<text x="256" y="60" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Probe: about 3 mm</text>
+<line x1="108" y1="88" x2="128" y2="88" stroke="#b91c1c" stroke-width="1.6"/><polygon points="128,88 121.6,90.9 121.6,85.1" fill="#b91c1c"/>
+<line x1="128" y1="96" x2="108" y2="96" stroke="#b91c1c" stroke-width="1.6"/><polygon points="108,96 114.4,93.1 114.4,98.9" fill="#b91c1c"/>
+<text x="76" y="84" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Mobility:</text>
+<text x="76" y="96" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">failed</text>
+<text x="80" y="250" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone level</text>
+<line x1="110" y1="240" x2="138" y2="196" stroke="#475569" stroke-width="1.6"/><polygon points="138,196 137.0,202.9 132.2,199.9" fill="#475569"/>
+<rect x="334" y="52" width="290" height="42" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="69.7" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Look and palpate</text>
+<text x="479.0" y="81.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Color, swelling, pus</text>
+<rect x="334" y="102" width="290" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="119.7" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Probe from a fixed point</text>
+<text x="479.0" y="131.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Force and access change the reading</text>
+<rect x="334" y="152" width="290" height="42" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="169.7" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Radiograph</text>
+<text x="479.0" y="181.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone height, any radiolucency</text>
+<rect x="334" y="202" width="290" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="219.7" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Stability</text>
+<text x="479.0" y="231.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Mobility is the cardinal sign of failure</text>
+<rect x="334" y="252" width="290" height="42" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="269.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Hygiene and prosthesis</text>
+<text x="479.0" y="281.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Proxybrush space; no sonic tips</text>
+<path d="M60,334 H590" stroke="#475569" stroke-width="2"/><circle cx="80" cy="334" r="6" fill="#0e7490"/><circle cx="240" cy="334" r="6" fill="#0e7490"/><circle cx="380" cy="334" r="6" fill="#0e7490"/><circle cx="440" cy="334" r="6" fill="#0e7490"/><circle cx="500" cy="334" r="6" fill="#0e7490"/><circle cx="560" cy="334" r="6" fill="#0e7490"/>
+<text x="80" y="356" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Placement film</text>
+<text x="240" y="356" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Abutment film</text>
+<text x="470" y="356" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Recall every 3 months in year one</text>
+<text x="470" y="369" font-size="9" fill="#1e293b" text-anchor="middle">then by individual need</text>
 </svg>"""
 }
 
@@ -28715,6 +28843,234 @@ FLASHCARDS = {
         {
             "q": "What happens beside very mobile teeth?",
             "a": "The implant bears the entire load [CCP p1124]."
+        }
+    ],
+    "impl_ch74_case_types": [
+        {
+            "q": "What success rate is expected in healthy patients?",
+            "a": "Above 90% to 95% [CCP p1127]."
+        },
+        {
+            "q": "Which patients seem to benefit most?",
+            "a": "The fully edentulous [CCP p1128]."
+        },
+        {
+            "q": "How many implants did the original fixed design use?",
+            "a": "Five to six in the anterior jaw [CCP p1128]."
+        },
+        {
+            "q": "What is a hybrid prosthesis?",
+            "a": "Denture-like teeth on a metal framework fixed to implants [CCP p1128]."
+        },
+        {
+            "q": "Why may a fixed prosthesis disturb speech?",
+            "a": "Air escapes through spaces under the framework [CCP p1128]."
+        },
+        {
+            "q": "How many implants retain an overdenture?",
+            "a": "Two or more [CCP p1129]."
+        },
+        {
+            "q": "What does the overdenture flange provide?",
+            "a": "Lip support [CCP p1129]."
+        },
+        {
+            "q": "How do implant prostheses affect the ridge?",
+            "a": "They are thought to protect it from further loss [CCP p1129]."
+        },
+        {
+            "q": "Major advantage in partially edentulous patients?",
+            "a": "Adjacent teeth are not invaded [CCP p1129]."
+        },
+        {
+            "q": "Which Kennedy classes gained a fixed option?",
+            "a": "Class I and Class II [CCP p1129]."
+        },
+        {
+            "q": "What was the mistake in posterior bridges?",
+            "a": "Relying on two implants for a multiunit bridge [CCP p1130]."
+        },
+        {
+            "q": "Two early problems of single implants?",
+            "a": "Screw loosening and fracture [CCP p1130]."
+        },
+        {
+            "q": "How does a wide implant resist fracture?",
+            "a": "Its wall is thicker [CCP p1130]."
+        },
+        {
+            "q": "Hardest esthetic case?",
+            "a": "High smile line, thin tissue, poor volume, high expectations [CCP p1131]."
+        }
+    ],
+    "impl_ch74_pretreatment_evaluation": [
+        {
+            "q": "What must be explored before planning?",
+            "a": "The patient's expectations [CCP p1133]."
+        },
+        {
+            "q": "Name the clinician's criteria of success.",
+            "a": "Symptom-free function, stability, no infection or bone loss [CCP p1133]."
+        },
+        {
+            "q": "Which test suits a patient on anticoagulants?",
+            "a": "Coagulation tests [CCP p1133]."
+        },
+        {
+            "q": "What may frequent abscesses suggest?",
+            "a": "Susceptibility to infection or diabetes [CCP p1133]."
+        },
+        {
+            "q": "Bone width for a 4 mm implant?",
+            "a": "6 to 7 mm [CCP p1134]."
+        },
+        {
+            "q": "Minimum bone height in the posterior mandible?",
+            "a": "12 mm [CCP p1134]."
+        },
+        {
+            "q": "How much bone should surround an implant?",
+            "a": "1.0 to 1.5 mm [CCP p1134]."
+        },
+        {
+            "q": "Space for one standard implant between teeth?",
+            "a": "7 mm [CCP p1134]."
+        },
+        {
+            "q": "Space for two standard implants?",
+            "a": "14 mm [CCP p1134]."
+        },
+        {
+            "q": "Space for a 6 mm wide implant?",
+            "a": "9 mm [CCP p1134]."
+        },
+        {
+            "q": "Interocclusal space for an external hex implant?",
+            "a": "7 mm [CCP p1134]."
+        },
+        {
+            "q": "What is intraoral bone mapping?",
+            "a": "Probing through anesthetized tissue to measure bone and soft tissue [CCP p1135]."
+        },
+        {
+            "q": "What if bone is adequate but in the wrong place?",
+            "a": "Bone augmentation may be needed [CCP p1135]."
+        },
+        {
+            "q": "Is keratinized mucosa proved necessary?",
+            "a": "No, neither view has been proved [CCP p1137]."
+        }
+    ],
+    "impl_ch74_risk_factors": [
+        {
+            "q": "What contraindication is poorly controlled diabetes?",
+            "a": "Relative [CCP p1138]."
+        },
+        {
+            "q": "Which failures rise in diabetics?",
+            "a": "Late failures [CCP p1138]."
+        },
+        {
+            "q": "What is the 5-year success in the diabetic study?",
+            "a": "90% [CCP p1138]."
+        },
+        {
+            "q": "Name the types of primary osteoporosis.",
+            "a": "Menopausal, age related, idiopathic [CCP p1138]."
+        },
+        {
+            "q": "Does osteoporosis clearly cause failure?",
+            "a": "No clear evidence [CCP p1138]."
+        },
+        {
+            "q": "Which radiation dose is especially dangerous?",
+            "a": "More than 60 Gy [CCP p1139]."
+        },
+        {
+            "q": "What serious complication follows surgery in irradiated jaws?",
+            "a": "Osteoradionecrosis [CCP p1139]."
+        },
+        {
+            "q": "Which adjunct has been used in irradiated patients?",
+            "a": "Hyperbaric oxygen [CCP p1139]."
+        },
+        {
+            "q": "Are psychologic conditions a biologic risk?",
+            "a": "No, but they are absolute contraindications [CCP p1138]."
+        },
+        {
+            "q": "Effect of smoking?",
+            "a": "More early failures and a poorer long-term prognosis [CCP p1139]."
+        },
+        {
+            "q": "Which surface seemed to lessen the smoking effect?",
+            "a": "Acid-etched [CCP p1139]."
+        },
+        {
+            "q": "How is a bruxer's implant protected?",
+            "a": "Narrow table, flat cusps, protected occlusion, guards [CCP p1139]."
+        },
+        {
+            "q": "When can a substance abuser be treated?",
+            "a": "After the addiction is treated and controlled [CCP p1140]."
+        }
+    ],
+    "impl_ch74_posttreatment_maintenance": [
+        {
+            "q": "What probing depth is usual in a healthy implant?",
+            "a": "About 3 mm [CCP p1140]."
+        },
+        {
+            "q": "What does implant probing correlate with?",
+            "a": "The level of surrounding bone [CCP p1140]."
+        },
+        {
+            "q": "Where does the probe stop in inflamed tissue?",
+            "a": "Often close to bone [CCP p1140]."
+        },
+        {
+            "q": "Is bleeding a proven sign of implant disease?",
+            "a": "No, its value is not established [CCP p1140]."
+        },
+        {
+            "q": "When is microbial testing useful?",
+            "a": "Infection with bone loss, to choose an antibiotic [CCP p1140]."
+        },
+        {
+            "q": "What is the cardinal sign of implant failure?",
+            "a": "Mobility [CCP p1141]."
+        },
+        {
+            "q": "Is the stability test sensitive or specific?",
+            "a": "Low sensitivity, high specificity [CCP p1141]."
+        },
+        {
+            "q": "What does a falling resonance value mean?",
+            "a": "Loss of stability [CCP p1141]."
+        },
+        {
+            "q": "When are baseline radiographs taken?",
+            "a": "At placement and at abutment connection [CCP p1141]."
+        },
+        {
+            "q": "Why is a film taken at abutment connection?",
+            "a": "To confirm seating and give another baseline [CCP p1141]."
+        },
+        {
+            "q": "How often is recall in the first year?",
+            "a": "Every 3 months [CCP p1142]."
+        },
+        {
+            "q": "Which instruments are avoided?",
+            "a": "Sonic instruments such as the Cavitron [CCP p1142]."
+        },
+        {
+            "q": "What is wrong with gold-coated curettes?",
+            "a": "They cannot be sharpened [CCP p1142]."
+        },
+        {
+            "q": "Name the two most reliable parameters.",
+            "a": "Radiographic examination and mobility tests [CCP p1142]."
         }
     ]
 }

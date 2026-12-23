@@ -5168,18 +5168,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 118,
-    "readingTime": "118 min read",
+    "id": "implant-case-types-indications-edentulous-partially-edentulous-single-tooth",
+    "title": "Implant Case Types & Indications: Edentulous, Partially Edentulous & Single Tooth",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 273,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/implant-case-types-indications-edentulous-partially-edentulous-single-tooth",
+    "order": 273,
+    "tags": [
+      "Implants",
+      "perio",
+      "implant-case-types-indications-edentulous-partially-edentulous-single-tooth"
+    ]
+  },
+  {
+    "id": "pretreatment-evaluation-of-the-implant-patient-space-requirements",
+    "title": "Pretreatment Evaluation of the Implant Patient & Space Requirements",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 274,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/pretreatment-evaluation-of-the-implant-patient-space-requirements",
+    "order": 274,
+    "tags": [
+      "Implants",
+      "perio",
+      "pretreatment-evaluation-of-the-implant-patient-space-requirements"
+    ]
+  },
+  {
+    "id": "risk-factors-contraindications-for-implant-therapy",
+    "title": "Risk Factors & Contraindications for Implant Therapy",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 275,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/risk-factors-contraindications-for-implant-therapy",
+    "order": 275,
+    "tags": [
+      "Implants",
+      "perio",
+      "risk-factors-contraindications-for-implant-therapy"
+    ]
+  },
+  {
+    "id": "posttreatment-evaluation-of-implants-maintenance",
+    "title": "Posttreatment Evaluation of Implants & Maintenance",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 276,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/posttreatment-evaluation-of-implants-maintenance",
+    "order": 276,
+    "tags": [
+      "Implants",
+      "perio",
+      "posttreatment-evaluation-of-implants-maintenance"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 119,
+    "readingTime": "119 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 277,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 273,
+    "order": 277,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
