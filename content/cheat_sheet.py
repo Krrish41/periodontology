@@ -1741,6 +1741,28 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Ridge-lap undersurface | Concave in text, convex in a legend `[p1101]` | Convex `[p512]` | Concave fits a saddle form |
 | Pontic contact with mucosa | Accepted if smooth and convex `[p1101]` | Avoid or keep minimal `[p513]` | Both kept |
 | Equigingival margin and plaque | Old concern, not valid `[p1090-p1091]` | Text agrees `[p511]`; MCQ 4 treats "will retain more plaque" as correct `[p513]` | ECP text and key differ |"""
+            },
+            {
+                "title": "74. Implants, Ch 73 Biology: Numbers & Names",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Branemark** | Named osseointegration; first patient 1965 | `[CCP p1112]` |
+| **Classification** | Endosseous, subperiosteal, transmandibular | `[CCP p1114]` |
+| **Oxide layer** | 10 nm, titanium dioxide | `[CCP p1119]` |
+| **Heat limit** | 47 degrees C for 1 minute | `[CCP p1116]` |
+| **Movement limit** | 150 micrometers | `[CCP p1116]` |
+| **Healing** | Woven, lamellar, steady state at 1.5 years | `[CCP p1116]` |
+| **Stability** | Periotest below +7 (best -8); Ostell above 56 | `[CCP p1120-p1121]` |
+| **Biologic width** | 3 to 4 mm: 2 epithelium, 1 connective tissue | `[CCP p1122]` |
+| **No ligament** | No resilience, eruption or full proprioception | `[CCP p1124]` |
+
+Points that do not agree inside **CCP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Woven to lamellar change | After several months `[p1116]` | Begins after 1 to 2 months `[p1117]` |
+| Epithelium to bone distance | About 1 mm of connective tissue `[p1122]` | 1.5 to 2.0 mm `[p1122]` |
+| Modulus unit | Printed as GPa per square meter `[p1119]` | Extra: GPa is correct |"""
             }
         ],
         "comparisons": [],

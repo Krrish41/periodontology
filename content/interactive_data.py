@@ -7817,6 +7817,122 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Prevents collapse (ECP p483)."
             }
         ]
+    },
+    "impl_ch73_geometry_macrodesign": {
+        "title": "Implant Families",
+        "types": [
+            {
+                "name": "Screw",
+                "badge": "Endosseous",
+                "hemodynamics": "Most common",
+                "summary": "Threads spread force (CCP p1114)."
+            },
+            {
+                "name": "Blade, pins, disk",
+                "badge": "Endosseous",
+                "hemodynamics": "Mostly abandoned",
+                "summary": "Necrosis and scar (CCP p1114)."
+            },
+            {
+                "name": "Subperiosteal",
+                "badge": "Frame on bone",
+                "hemodynamics": "Rare",
+                "summary": "Infection and resorption (CCP p1115)."
+            },
+            {
+                "name": "Transmandibular",
+                "badge": "Lower jaw",
+                "hemodynamics": "Rare",
+                "summary": "Skin incision, general anesthesia (CCP p1115)."
+            }
+        ]
+    },
+    "impl_ch73_surface_microdesign": {
+        "title": "Surface Choices",
+        "types": [
+            {
+                "name": "Turned",
+                "badge": "Machined",
+                "hemodynamics": "Not truly smooth",
+                "summary": "99% at 15 years in good bone (CCP p1119)."
+            },
+            {
+                "name": "Etched or blasted",
+                "badge": "Subtractive",
+                "hemodynamics": "Micro-rough",
+                "summary": "Faster bone apposition (CCP p1117-p1118)."
+            },
+            {
+                "name": "Thick oxide, fluoride",
+                "badge": "Additive",
+                "hemodynamics": "Chemical change",
+                "summary": "Nucleates mineral (CCP p1115)."
+            },
+            {
+                "name": "Hydroxyapatite",
+                "badge": "Additive coat",
+                "hemodynamics": "Macroscopically rough",
+                "summary": "Long-term results not encouraging (CCP p1119)."
+            }
+        ]
+    },
+    "impl_ch73_osseointegration_stability": {
+        "title": "Threats to Osseointegration",
+        "types": [
+            {
+                "name": "Heat",
+                "badge": "47 degrees C, 1 minute",
+                "hemodynamics": "Necrosis",
+                "summary": "Cool, sharp, moderate speed (CCP p1116)."
+            },
+            {
+                "name": "Movement",
+                "badge": "Over 150 micrometers",
+                "hemodynamics": "Fibrous scar",
+                "summary": "No early overload (CCP p1116)."
+            },
+            {
+                "name": "Infection",
+                "badge": "Contamination",
+                "hemodynamics": "Poor repair",
+                "summary": "Strict asepsis (CCP p1116)."
+            },
+            {
+                "name": "Low oxygen",
+                "badge": "Irradiated bone",
+                "hemodynamics": "Fibroblasts form",
+                "summary": "Consider hyperbaric oxygen (CCP p1116)."
+            }
+        ]
+    },
+    "impl_ch73_soft_tissue_interface": {
+        "title": "Tooth or Implant?",
+        "types": [
+            {
+                "name": "Ligament present",
+                "badge": "Tooth",
+                "hemodynamics": "Resilient",
+                "summary": "Adapts by moving (CCP p1124)."
+            },
+            {
+                "name": "Fibers parallel",
+                "badge": "Implant",
+                "hemodynamics": "Never embedded",
+                "summary": "Weak barrier to a probe (CCP p1123-p1124)."
+            },
+            {
+                "name": "Epithelium",
+                "badge": "Both",
+                "hemodynamics": "Hemidesmosomes",
+                "summary": "No difference (CCP p1122)."
+            },
+            {
+                "name": "Growing patient",
+                "badge": "Avoid implant",
+                "hemodynamics": "Teeth erupt",
+                "summary": "Implant stays behind (CCP p1124)."
+            }
+        ]
     }
 }
 
@@ -18461,6 +18577,269 @@ COMPARISON_PAIRS = [
                 "Tooth-bonded plastic, night guard, welded bands"
             ]
         ]
+    },
+    {
+        "id": "comp_screw_shaped_vs_cylindrical_implant",
+        "title": "Screw-Shaped vs Cylindrical Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Screw shaped**",
+                "**Cylindrical**"
+            ],
+            [
+                "**Retention**",
+                "Threads",
+                "Microscopic irregularities"
+            ],
+            [
+                "**Extraction force**",
+                "Dispersed in many directions",
+                "Strong shear at the interface"
+            ],
+            [
+                "**Long-term results**",
+                "Very good, over 15 years",
+                "Disappointing (hollow), unacceptable (full)"
+            ],
+            [
+                "**Present use**",
+                "Most common",
+                "Limited"
+            ]
+        ]
+    },
+    {
+        "id": "comp_endosseous_vs_subperiosteal_vs_transmandibular",
+        "title": "Endosseous vs Subperiosteal vs Transmandibular",
+        "table": [
+            [
+                "**Feature**",
+                "**Endosseous**",
+                "**Subperiosteal**",
+                "**Transmandibular**"
+            ],
+            [
+                "**Position**",
+                "Within bone",
+                "Frame on bone",
+                "Through the mandible"
+            ],
+            [
+                "**Access**",
+                "Intraoral flap",
+                "Impression of exposed bone, second surgery",
+                "Submandibular skin incision"
+            ],
+            [
+                "**Main use**",
+                "Any missing teeth",
+                "Overdenture",
+                "Lower denture"
+            ],
+            [
+                "**Present use**",
+                "Standard",
+                "Rare",
+                "Rare"
+            ]
+        ]
+    },
+    {
+        "id": "comp_turned_vs_roughened_implant_surface",
+        "title": "Turned vs Roughened Implant Surface",
+        "table": [
+            [
+                "**Feature**",
+                "**Turned (machined)**",
+                "**Roughened**"
+            ],
+            [
+                "**Bone apposition**",
+                "Slower",
+                "Faster"
+            ],
+            [
+                "**Fibronectin adsorption in vitro**",
+                "Higher",
+                "Lower"
+            ],
+            [
+                "**Ion leakage**",
+                "Less",
+                "More"
+            ],
+            [
+                "**Torque to remove**",
+                "Lower",
+                "Higher"
+            ],
+            [
+                "**Best use**",
+                "Good-quality bone, 99% at 15 years",
+                "Poor bone, early or immediate loading"
+            ]
+        ]
+    },
+    {
+        "id": "comp_additive_vs_subtractive_surface_treatment",
+        "title": "Additive vs Subtractive Surface Treatment",
+        "table": [
+            [
+                "**Feature**",
+                "**Additive**",
+                "**Subtractive**"
+            ],
+            [
+                "**Examples**",
+                "Hydroxyapatite, thicker oxide, fluoride",
+                "Machining, acid etching, blasting"
+            ],
+            [
+                "**Main effect**",
+                "Changes chemistry and microstructure",
+                "Changes micro-roughness"
+            ],
+            [
+                "**Limitation**",
+                "Poor long-term results of calcium phosphate coats",
+                "Ideal roughness unknown"
+            ]
+        ]
+    },
+    {
+        "id": "comp_woven_vs_lamellar_bone",
+        "title": "Woven vs Lamellar Bone",
+        "table": [
+            [
+                "**Feature**",
+                "**Woven**",
+                "**Lamellar**"
+            ],
+            [
+                "**Speed**",
+                "Up to 100 micrometers a day",
+                "A few microns a day"
+            ],
+            [
+                "**Fibrils**",
+                "Random",
+                "Parallel layers"
+            ],
+            [
+                "**Mineral**",
+                "Low",
+                "Higher"
+            ],
+            [
+                "**Load capacity**",
+                "Poor",
+                "Good"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periotest_vs_resonance_frequency_analysis",
+        "title": "Periotest vs Resonance Frequency Analysis",
+        "table": [
+            [
+                "**Feature**",
+                "**Periotest**",
+                "**Resonance frequency**"
+            ],
+            [
+                "**Principle**",
+                "Deceleration of a rod",
+                "Resonance of a transducer"
+            ],
+            [
+                "**Acceptable**",
+                "Below +7",
+                "Above 56"
+            ],
+            [
+                "**Best reading**",
+                "-8",
+                "Higher is stiffer"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tooth_vs_implant_surrounding_tissues",
+        "title": "Tooth vs Implant: Surrounding Tissues",
+        "table": [
+            [
+                "**Feature**",
+                "**Natural tooth**",
+                "**Implant**"
+            ],
+            [
+                "**Bone connection**",
+                "Periodontal ligament",
+                "Direct bone contact"
+            ],
+            [
+                "**Collagen fibers**",
+                "Inserted in cementum",
+                "Parallel, never embedded"
+            ],
+            [
+                "**Epithelial attachment**",
+                "Hemidesmosomes",
+                "Hemidesmosomes"
+            ],
+            [
+                "**Blood supply**",
+                "Includes the ligament",
+                "Reduced"
+            ],
+            [
+                "**Probe stops at**",
+                "Healthy connective tissue attachment",
+                "Nearly bone"
+            ],
+            [
+                "**Reference point**",
+                "Cementoenamel junction",
+                "Fixed point on the implant"
+            ],
+            [
+                "**Movement to adapt**",
+                "Intrusion, migration",
+                "None"
+            ],
+            [
+                "**Proprioception**",
+                "Good",
+                "Reduced, some osseoperception"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periimplant_gingivitis_type_lesion_vs_periimplantitis",
+        "title": "Periimplant Gingivitis-Type Lesion vs Periimplantitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Contained lesion**",
+                "**Periimplantitis**"
+            ],
+            [
+                "**Course**",
+                "Nonprogressing",
+                "Can progress"
+            ],
+            [
+                "**Bone loss**",
+                "None",
+                "Present"
+            ],
+            [
+                "**Resembles**",
+                "Gingivitis",
+                "Periodontitis"
+            ]
+        ]
     }
 ]
 
@@ -19934,6 +20313,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Mobile teeth after periodontal therapy.",
         "diagnosis": "Intracoronal or bonded wire and resin splint.",
         "viva_pearl": "Occlusal therapy and inflammation control come first (CCP p1105; ECP p483)."
+    },
+    {
+        "id": "spot_blade_implant_radiolucency",
+        "title": "Flat Metal Plate in Bone with a Surrounding Radiolucency",
+        "clue": "Post through the mucosa, mobile.",
+        "diagnosis": "Blade implant with fibrous encapsulation.",
+        "viva_pearl": "High-speed drilling, scar, marsupialization (CCP p1113-p1114)."
+    },
+    {
+        "id": "spot_periotest_implant",
+        "title": "Electronic Handpiece Tapping an Abutment",
+        "clue": "Gives a number on an arbitrary scale.",
+        "diagnosis": "Periotest.",
+        "viva_pearl": "Below +7 is acceptable, -8 is most rigid (CCP p1120)."
     }
 ]
 

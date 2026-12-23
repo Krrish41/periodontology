@@ -13101,6 +13101,132 @@ _SCHEMATICS = {
 <text x="518.0" y="335.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Provisional: months to years</text>
 <text x="518.0" y="347.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Permanent: indefinitely</text>
 <text x="200" y="390" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Red teeth: mobile</text>
+</svg>""",
+    "impl_ch73_geometry_macrodesign": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Shapes: Box 73-1 (after CCP p1113-p1115)</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Screw-shaped threaded implants are the most common today</text>
+<path d="M16,120 H624 V230 H16 Z" fill="#fcd34d" stroke="#b45309"/><path d="M16,106 H624 V120 H16 Z" fill="#fda4af" stroke="#be123c"/>
+<path d="M54,76 H70 V140 H100 V196 H88 V176 H74 V196 H50 V176 H36 V196 H24 V140 H54 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/>
+<path d="M166,84 L138,206 M166,84 L166,212 M166,84 L194,206" stroke="#475569" stroke-width="5" stroke-linecap="round"/><rect x="156" y="72" width="20" height="18" rx="3" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/>
+<path d="M250,80 H278 V206 H268 V150 H260 V206 H250 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/><circle cx="255" cy="180" r="3" fill="#fcd34d"/><circle cx="273" cy="180" r="3" fill="#fcd34d"/>
+<rect x="364" y="80" width="10" height="126" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/><rect x="340" y="190" width="58" height="10" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/><rect x="344" y="160" width="50" height="9" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/>
+<rect x="460" y="78" width="20" height="30" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/><path d="M457.8,106 L453.0,111.5 L457.8,117 L453.0,122.5 L457.8,128 L453.0,133.5 L457.8,139 L453.0,144.5 L457.8,150 L453.0,155.5 L457.8,161 L453.0,166.5 L457.8,172 L453.0,177.5 L457.8,183 L453.0,188.5 L457.8,194 L453.0,199.5 L458.1,210 L481.9,210 L487.0,199.5 L482.2,194 L487.0,188.5 L482.2,183 L487.0,177.5 L482.2,172 L487.0,166.5 L482.2,161 L487.0,155.5 L482.2,150 L487.0,144.5 L482.2,139 L487.0,133.5 L482.2,128 L487.0,122.5 L482.2,117 L487.0,111.5 L482.2,106 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><rect x="562" y="78" width="20" height="30" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/><path d="M559.0,106 L554.0,111.5 L559.7,117 L554.9,122.5 L560.3,128 L555.8,133.5 L561.0,139 L556.7,144.5 L561.6,150 L557.6,155.5 L562.3,161 L558.5,166.5 L562.9,172 L559.4,177.5 L563.6,183 L560.3,188.5 L564.2,194 L561.2,199.5 L565.1,210 L578.9,210 L582.8,199.5 L579.8,194 L583.7,188.5 L580.4,183 L584.6,177.5 L581.1,172 L585.5,166.5 L581.7,161 L586.4,155.5 L582.4,150 L587.3,144.5 L583.0,139 L588.2,133.5 L583.7,128 L589.1,122.5 L584.3,117 L590.0,111.5 L585.0,106 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="62" y="60" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blade</text>
+<text x="166" y="60" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pins</text>
+<text x="264" y="60" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hollow cylinder</text>
+<text x="369" y="60" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Disk</text>
+<text x="470" y="60" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Screw</text>
+<text x="572" y="60" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Tapered screw</text>
+<text x="320" y="250" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">1 Endosseous</text>
+<path d="M60,330 Q60,290 160,288 Q260,290 260,330 V350 H60 Z" fill="#fcd34d" stroke="#b45309"/><path d="M52,332 Q56,280 160,278 Q264,280 268,332" fill="none" stroke="#475569" stroke-width="5"/><path d="M96,284 V266 M138,279 V262 M182,279 V262 M224,284 V266" stroke="#475569" stroke-width="5"/>
+<path d="M390,284 H590 V340 H390 Z" fill="#fcd34d" stroke="#b45309"/><path d="M382,346 H598" stroke="#475569" stroke-width="7"/><path d="M440,346 V262 M540,346 V262" stroke="#475569" stroke-width="5"/><path d="M412,346 V318 M490,346 V318 M568,346 V318" stroke="#475569" stroke-width="4"/>
+<text x="160" y="374" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">2 Subperiosteal frame on the ridge</text>
+<text x="490" y="374" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">3 Transmandibular (staple)</text>
+</svg>""",
+    "impl_ch73_surface_microdesign": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The Titanium Surface and Wettability (after CCP p1118-p1119)</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Not to scale</text>
+<rect x="20" y="250" width="330" height="70" fill="#94a3b8" stroke="#475569"/>
+<text x="185" y="289.0" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">Commercially pure titanium</text>
+<rect x="20" y="222" width="330" height="28" fill="#cbd5e1" stroke="#475569"/>
+<text x="185" y="240.0" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">Oxide layer, about 10 nm, mainly titanium dioxide</text>
+<rect x="20" y="186" width="330" height="36" fill="#bae6fd" stroke="#475569"/>
+<text x="185" y="208.0" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">Water, ions, small biomolecules: milliseconds</text>
+<rect x="20" y="150" width="330" height="36" fill="#ddd6fe" stroke="#475569"/>
+<text x="185" y="172.0" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">Proteins such as fibronectin</text>
+<path d="M60,150 Q60,84 150,80 Q300,76 310,150 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.5"/><ellipse cx="180" cy="114" rx="34" ry="18" fill="#a21caf" opacity="0.7"/>
+<text x="180" y="118" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">Nucleus</text>
+<text x="180" y="66" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Cell attaches last</text>
+<text x="500" y="56" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Drop test</text>
+<rect x="390" y="150" width="230" height="16" fill="#94a3b8" stroke="#334155"/><circle cx="505" cy="122" r="30" fill="#38bdf8" stroke="#0369a1"/><rect x="390" y="262" width="230" height="16" fill="#94a3b8" stroke="#334155"/><path d="M430,262 Q505,226 580,262 Z" fill="#38bdf8" stroke="#0369a1"/>
+<text x="505" y="184" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Ball: low surface free energy</text>
+<text x="505" y="296" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Flat (extra): high energy, wettable</text>
+<rect x="20" y="334" width="296" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="168.0" y="347.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Additive</text>
+<text x="168.0" y="359.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Hydroxyapatite, thicker oxide, fluoride</text>
+<rect x="326" y="334" width="296" height="34" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="474.0" y="347.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Subtractive</text>
+<text x="474.0" y="359.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Turning, acid etching, blasting</text>
+</svg>""",
+    "impl_ch73_osseointegration_stability": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Osseointegration: Stages of Bone Healing (after CCP p1115-p1117)</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Load only gently while the bone is still woven</text>
+<rect x="22" y="76" width="132" height="170" fill="#fcd34d" stroke="#b45309"/><rect x="56" y="76" width="64" height="160" fill="#ef4444" stroke="none"/>
+<path d="M75.0,72 L70.0,77.5 L75.0,83 L70.0,88.5 L75.0,94 L70.0,99.5 L75.0,105 L70.0,110.5 L75.0,116 L70.0,121.5 L75.0,127 L70.0,132.5 L75.0,138 L70.0,143.5 L75.0,149 L70.0,154.5 L75.0,160 L70.0,165.5 L75.0,171 L70.0,176.5 L75.0,182 L70.0,187.5 L75.0,193 L70.0,198.5 L75.0,204 L70.0,209.5 L75.4,224 L100.6,224 L106.0,209.5 L101.0,204 L106.0,198.5 L101.0,193 L106.0,187.5 L101.0,182 L106.0,176.5 L101.0,171 L106.0,165.5 L101.0,160 L106.0,154.5 L101.0,149 L106.0,143.5 L101.0,138 L106.0,132.5 L101.0,127 L106.0,121.5 L101.0,116 L106.0,110.5 L101.0,105 L106.0,99.5 L101.0,94 L106.0,88.5 L101.0,83 L106.0,77.5 L101.0,72 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="88" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">1 Clot</text>
+<text x="88" y="264" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Hours to days (extra)</text>
+<line x1="156" y1="160" x2="174" y2="160" stroke="#475569" stroke-width="1.6"/><polygon points="174,160 167.6,162.9 167.6,157.1" fill="#475569"/>
+<rect x="177" y="76" width="132" height="170" fill="#fcd34d" stroke="#b45309"/><rect x="211" y="76" width="64" height="160" fill="#fdba74" stroke="none"/>
+<path d="M213,86 l9,-5 M263,90 l9,5" stroke="#9a3412" stroke-width="1.6"/><path d="M216,99 l9,-1 M265,103 l9,1" stroke="#9a3412" stroke-width="1.6"/><path d="M219,112 l9,3 M267,116 l9,-3" stroke="#9a3412" stroke-width="1.6"/><path d="M213,125 l9,7 M263,129 l9,-7" stroke="#9a3412" stroke-width="1.6"/><path d="M216,138 l9,-5 M265,142 l9,5" stroke="#9a3412" stroke-width="1.6"/><path d="M219,151 l9,-1 M267,155 l9,1" stroke="#9a3412" stroke-width="1.6"/><path d="M213,164 l9,3 M263,168 l9,-3" stroke="#9a3412" stroke-width="1.6"/><path d="M216,177 l9,7 M265,181 l9,-7" stroke="#9a3412" stroke-width="1.6"/><path d="M219,190 l9,-5 M267,194 l9,5" stroke="#9a3412" stroke-width="1.6"/><path d="M213,203 l9,-1 M263,207 l9,1" stroke="#9a3412" stroke-width="1.6"/><path d="M216,216 l9,3 M265,220 l9,-3" stroke="#9a3412" stroke-width="1.6"/>
+<path d="M230.0,72 L225.0,77.5 L230.0,83 L225.0,88.5 L230.0,94 L225.0,99.5 L230.0,105 L225.0,110.5 L230.0,116 L225.0,121.5 L230.0,127 L225.0,132.5 L230.0,138 L225.0,143.5 L230.0,149 L225.0,154.5 L230.0,160 L225.0,165.5 L230.0,171 L225.0,176.5 L230.0,182 L225.0,187.5 L230.0,193 L225.0,198.5 L230.0,204 L225.0,209.5 L230.4,224 L255.6,224 L261.0,209.5 L256.0,204 L261.0,198.5 L256.0,193 L261.0,187.5 L256.0,182 L261.0,176.5 L256.0,171 L261.0,165.5 L256.0,160 L261.0,154.5 L256.0,149 L261.0,143.5 L256.0,138 L261.0,132.5 L256.0,127 L261.0,121.5 L256.0,116 L261.0,110.5 L256.0,105 L261.0,99.5 L256.0,94 L261.0,88.5 L256.0,83 L261.0,77.5 L256.0,72 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="243" y="54" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">2 Woven bone</text>
+<text x="243" y="264" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Up to 100 um a day</text>
+<line x1="311" y1="160" x2="329" y2="160" stroke="#475569" stroke-width="1.6"/><polygon points="329,160 322.6,162.9 322.6,157.1" fill="#475569"/>
+<rect x="332" y="76" width="132" height="170" fill="#fcd34d" stroke="#b45309"/><rect x="366" y="76" width="64" height="160" fill="#fcd34d" stroke="none"/>
+<path d="M368,80 V232 M428,80 V232" stroke="#b45309" stroke-width="1"/><path d="M372,80 V232 M424,80 V232" stroke="#b45309" stroke-width="1"/><path d="M376,80 V232 M420,80 V232" stroke="#b45309" stroke-width="1"/>
+<path d="M385.0,72 L380.0,77.5 L385.0,83 L380.0,88.5 L385.0,94 L380.0,99.5 L385.0,105 L380.0,110.5 L385.0,116 L380.0,121.5 L385.0,127 L380.0,132.5 L385.0,138 L380.0,143.5 L385.0,149 L380.0,154.5 L385.0,160 L380.0,165.5 L385.0,171 L380.0,176.5 L385.0,182 L380.0,187.5 L385.0,193 L380.0,198.5 L385.0,204 L380.0,209.5 L385.4,224 L410.6,224 L416.0,209.5 L411.0,204 L416.0,198.5 L411.0,193 L416.0,187.5 L411.0,182 L416.0,176.5 L411.0,171 L416.0,165.5 L411.0,160 L416.0,154.5 L411.0,149 L416.0,143.5 L411.0,138 L416.0,132.5 L411.0,127 L416.0,121.5 L411.0,116 L416.0,110.5 L411.0,105 L416.0,99.5 L411.0,94 L416.0,88.5 L411.0,83 L416.0,77.5 L411.0,72 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="398" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">3 Lamellar bone</text>
+<text x="398" y="264" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">A few um a day, under load</text>
+<line x1="466" y1="160" x2="484" y2="160" stroke="#475569" stroke-width="1.6"/><polygon points="484,160 477.6,162.9 477.6,157.1" fill="#475569"/>
+<rect x="487" y="76" width="132" height="170" fill="#fcd34d" stroke="#b45309"/><rect x="521" y="76" width="64" height="160" fill="#fde047" stroke="none"/>
+<path d="M523,80 V232 M583,80 V232" stroke="#b45309" stroke-width="1"/><path d="M527,80 V232 M579,80 V232" stroke="#b45309" stroke-width="1"/><path d="M531,80 V232 M575,80 V232" stroke="#b45309" stroke-width="1"/>
+<path d="M540.0,72 L535.0,77.5 L540.0,83 L535.0,88.5 L540.0,94 L535.0,99.5 L540.0,105 L535.0,110.5 L540.0,116 L535.0,121.5 L540.0,127 L535.0,132.5 L540.0,138 L535.0,143.5 L540.0,149 L535.0,154.5 L540.0,160 L535.0,165.5 L540.0,171 L535.0,176.5 L540.0,182 L535.0,187.5 L540.0,193 L535.0,198.5 L540.0,204 L535.0,209.5 L540.4,224 L565.6,224 L571.0,209.5 L566.0,204 L571.0,198.5 L566.0,193 L571.0,187.5 L566.0,182 L571.0,176.5 L566.0,171 L571.0,165.5 L566.0,160 L571.0,154.5 L566.0,149 L571.0,143.5 L566.0,138 L571.0,132.5 L566.0,127 L571.0,121.5 L566.0,116 L571.0,110.5 L566.0,105 L571.0,99.5 L566.0,94 L571.0,88.5 L566.0,83 L571.0,77.5 L566.0,72 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="553" y="54" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">4 Steady state</text>
+<text x="553" y="264" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">About 1.5 years</text>
+<rect x="16" y="282" width="146" height="96" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="89.0" y="315.1" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Heat</text>
+<text x="89.0" y="327.1" font-size="8.5" fill="#1e293b" text-anchor="middle">47 degrees C</text>
+<text x="89.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">for 1 minute</text>
+<text x="89.0" y="350.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone cell necrosis</text>
+<rect x="170" y="282" width="146" height="96" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="243.0" y="315.1" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Movement</text>
+<text x="243.0" y="327.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Over 150 um</text>
+<text x="243.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibrous scar,</text>
+<text x="243.0" y="350.1" font-size="8.5" fill="#1e293b" text-anchor="middle">no osteoblasts</text>
+<rect x="324" y="282" width="146" height="96" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="315.1" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Microbes, low oxygen</text>
+<text x="397.0" y="327.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Strict asepsis</text>
+<text x="397.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibroblasts instead</text>
+<text x="397.0" y="350.1" font-size="8.5" fill="#1e293b" text-anchor="middle">of osteoblasts</text>
+<rect x="478" y="282" width="146" height="96" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="551.0" y="315.1" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Stability checks</text>
+<text x="551.0" y="327.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Periotest below +7</text>
+<text x="551.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">(most rigid -8)</text>
+<text x="551.0" y="350.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Ostell above 56</text>
+</svg>""",
+    "impl_ch73_soft_tissue_interface": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tooth and Implant in the Same Bone (after CCP p1122-p1124)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Same epithelium, different fibers, no ligament at the implant</text>
+<path d="M30,220 H610 V350 H30 Z" fill="#fcd34d" stroke="#b45309"/>
+<path d="M116,220 L128,344 H212 L224,220 Z" fill="#fca5a5" stroke="#be123c"/><path d="M126,72 Q170,56 214,72 L218,150 L204,344 H136 L122,150 Z" fill="#fde68a" stroke="#92400e"/><path d="M126,72 Q170,56 214,72 L218,150 H122 Z" fill="#f8fafc" stroke="#475569"/>
+<path d="M30,220 V160 Q90,154 112,132 L122,160 V220 Z M310,220 V160 Q250,154 228,132 L218,160 V220 Z" fill="#fda4af" stroke="#be123c"/>
+<path d="M120,190 L88,183 M220,190 L252,183" stroke="#7f1d1d" stroke-width="2"/><path d="M120,200 L88,193 M220,200 L252,193" stroke="#7f1d1d" stroke-width="2"/><path d="M120,210 L88,203 M220,210 L252,203" stroke="#7f1d1d" stroke-width="2"/>
+<path d="M118,232 l7,5 M222,232 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M119,244 l7,5 M221,244 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M120,256 l7,5 M220,256 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M121,268 l7,5 M219,268 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M122,280 l7,5 M218,280 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M122,292 l7,5 M218,292 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M123,304 l7,5 M217,304 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M124,316 l7,5 M216,316 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M125,328 l7,5 M215,328 l-7,5" stroke="#7f1d1d" stroke-width="1.4"/>
+<path d="M442,72 Q480,58 518,72 L510,170 H450 Z" fill="#f8fafc" stroke="#475569"/><rect x="454" y="166" width="52" height="56" fill="#cbd5e1" stroke="#334155"/><path d="M458.4,220 L450.0,225.5 L458.4,231 L450.0,236.5 L458.4,242 L450.0,247.5 L458.4,253 L450.0,258.5 L458.4,264 L450.0,269.5 L458.4,275 L450.0,280.5 L458.4,286 L450.0,291.5 L458.4,297 L450.0,302.5 L458.4,308 L450.0,313.5 L458.4,319 L450.0,324.5 L459.0,340 L501.0,340 L510.0,324.5 L501.6,319 L510.0,313.5 L501.6,308 L510.0,302.5 L501.6,297 L510.0,291.5 L501.6,286 L510.0,280.5 L501.6,275 L510.0,269.5 L501.6,264 L510.0,258.5 L501.6,253 L510.0,247.5 L501.6,242 L510.0,236.5 L501.6,231 L510.0,225.5 L501.6,220 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<path d="M330,220 V150 Q420,146 446,120 L454,150 V220 Z M610,220 V150 Q540,146 514,120 L506,150 V220 Z" fill="#fda4af" stroke="#be123c"/>
+<path d="M450,184 V216" stroke="#7f1d1d" stroke-width="2"/><path d="M444,184 V216" stroke="#7f1d1d" stroke-width="2"/><path d="M438,184 V216" stroke="#7f1d1d" stroke-width="2"/><path d="M510,184 V216" stroke="#7f1d1d" stroke-width="2"/><path d="M516,184 V216" stroke="#7f1d1d" stroke-width="2"/><path d="M522,184 V216" stroke="#7f1d1d" stroke-width="2"/>
+<path d="M509,70 L508,212" stroke="#0f172a" stroke-width="2.6"/>
+<text x="560" y="84" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Probe nearly</text>
+<text x="560" y="95" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">to bone</text>
+<text x="170" y="48" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Natural tooth</text>
+<text x="480" y="48" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Implant</text>
+<text x="66" y="196" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Fibers</text>
+<text x="66" y="207" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">inserted</text>
+<text x="388" y="196" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Fibers</text>
+<text x="388" y="207" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">parallel</text>
+<text x="70" y="290" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Ligament</text>
+<line x1="94" y1="288" x2="118" y2="286" stroke="#475569" stroke-width="1.6"/><polygon points="118,286 111.9,289.4 111.4,283.7" fill="#475569"/>
+<text x="384" y="290" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Direct bone</text>
+<text x="384" y="302" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">contact</text>
+<line x1="416" y1="292" x2="446" y2="292" stroke="#475569" stroke-width="1.6"/><polygon points="446,292 439.6,294.9 439.6,289.1" fill="#475569"/>
+<rect x="30" y="358" width="280" height="34" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="170.0" y="377.4" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Biologic width about 2 mm (p1091)</text>
+<rect x="330" y="358" width="280" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="470.0" y="377.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Biologic width about 3 to 4 mm (p1122)</text>
 </svg>"""
 }
 
@@ -28357,6 +28483,238 @@ FLASHCARDS = {
         {
             "q": "How can one tooth in trauma harm the splint?",
             "a": "The rigid splint acts as a lever and injures all its teeth [ECP p484]."
+        }
+    ],
+    "impl_ch73_geometry_macrodesign": [
+        {
+            "q": "Who named osseointegration?",
+            "a": "Per-Ingvar Branemark [CCP p1112]."
+        },
+        {
+            "q": "When was the first patient treated?",
+            "a": "1965, edentulous lower jaw [CCP p1112]."
+        },
+        {
+            "q": "What is marsupialization of an implant?",
+            "a": "Downgrowth of epithelium along the interposed scar [CCP p1112]."
+        },
+        {
+            "q": "Name the three geometric groups.",
+            "a": "Endosseous, subperiosteal, transmandibular [CCP p1114]."
+        },
+        {
+            "q": "Who is associated with blade implants?",
+            "a": "Linkow [CCP p1113]."
+        },
+        {
+            "q": "Why do blade implants scar?",
+            "a": "High-speed drilling causes bone necrosis [CCP p1114]."
+        },
+        {
+            "q": "Why is blade removal destructive?",
+            "a": "Its retentive shape cannot be extracted or trephined [CCP p1114]."
+        },
+        {
+            "q": "Which failed implant is easiest to remove?",
+            "a": "Pins, once their connection is cut [CCP p1114]."
+        },
+        {
+            "q": "What does IMZ stand for?",
+            "a": "Internal mobile shock absorber [CCP p1114]."
+        },
+        {
+            "q": "Why are threads better than a smooth cylinder?",
+            "a": "They disperse axial forces in many directions [CCP p1114]."
+        },
+        {
+            "q": "Where are tapered implants useful?",
+            "a": "Converging roots and apical concavities [CCP p1114]."
+        },
+        {
+            "q": "What are subperiosteal implants fitted to?",
+            "a": "A model from an impression of the exposed jawbone [CCP p1114-p1115]."
+        },
+        {
+            "q": "Survival of the Staple-Bone implant?",
+            "a": "Over 90% after 15 years [CCP p1115]."
+        },
+        {
+            "q": "Survival of the Bosker implant?",
+            "a": "70% after 5 years [CCP p1115]."
+        }
+    ],
+    "impl_ch73_surface_microdesign": [
+        {
+            "q": "Which metal is standard for implants?",
+            "a": "Commercially pure titanium [CCP p1115]."
+        },
+        {
+            "q": "How fast does titanium oxidize in air?",
+            "a": "Within nanoseconds [CCP p1119]."
+        },
+        {
+            "q": "How thick is the oxide layer?",
+            "a": "About 10 nm [CCP p1119]."
+        },
+        {
+            "q": "What is it mainly made of?",
+            "a": "Titanium dioxide [CCP p1119]."
+        },
+        {
+            "q": "Why is Ti6Al4V criticized?",
+            "a": "Leaking toxic components provoke bone resorption [CCP p1119]."
+        },
+        {
+            "q": "Name three additive treatments.",
+            "a": "Hydroxyapatite coating, thicker oxide, fluoride [CCP p1115]."
+        },
+        {
+            "q": "Name three subtractive treatments.",
+            "a": "Machining, acid etching, blasting [CCP p1115]."
+        },
+        {
+            "q": "How does fluoride bond bone to the implant?",
+            "a": "Oxygen from phosphate displaces it, giving covalent binding [CCP p1115]."
+        },
+        {
+            "q": "What does a ball-shaped drop show?",
+            "a": "Low surface free energy [CCP p1118]."
+        },
+        {
+            "q": "Which instrument measures roughness?",
+            "a": "Profilometer [CCP p1118]."
+        },
+        {
+            "q": "What does Ra express?",
+            "a": "Peak-to-valley dimensions [CCP p1118]."
+        },
+        {
+            "q": "Give a disadvantage of rough surfaces.",
+            "a": "Ion leakage and macrophage adherence with resorption [CCP p1118]."
+        },
+        {
+            "q": "Which protein directs later cell adhesion?",
+            "a": "Fibronectin [CCP p1118]."
+        },
+        {
+            "q": "What success is reported for turned implants in good bone?",
+            "a": "99% at 15 years [CCP p1119]."
+        }
+    ],
+    "impl_ch73_osseointegration_stability": [
+        {
+            "q": "What is the critical temperature for bone cells?",
+            "a": "47 degrees C for 1 minute [CCP p1116]."
+        },
+        {
+            "q": "Which enzyme is denatured at that temperature?",
+            "a": "Alkaline phosphatase [CCP p1116]."
+        },
+        {
+            "q": "What micromovement prevents bone formation?",
+            "a": "More than 150 micrometers [CCP p1116]."
+        },
+        {
+            "q": "How fast do osteoclasts resorb bone?",
+            "a": "50 to 100 micrometers a day [CCP p1116]."
+        },
+        {
+            "q": "Which bone forms first around an implant?",
+            "a": "Woven bone [CCP p1116]."
+        },
+        {
+            "q": "How fast does woven bone grow?",
+            "a": "Up to 100 micrometers a day [CCP p1117]."
+        },
+        {
+            "q": "When is the steady state reached?",
+            "a": "After about 1.5 years [CCP p1116]."
+        },
+        {
+            "q": "Define primary stability.",
+            "a": "Stability achieved at surgery [CCP p1119]."
+        },
+        {
+            "q": "Why use an undersized drill in soft bone?",
+            "a": "Local compression raises initial stability [CCP p1120]."
+        },
+        {
+            "q": "What is stress shielding?",
+            "a": "Cortical resorption from lack of load [CCP p1120]."
+        },
+        {
+            "q": "What Periotest value is acceptable?",
+            "a": "Below +7 [CCP p1120]."
+        },
+        {
+            "q": "What Ostell value should be exceeded?",
+            "a": "56 [CCP p1121]."
+        },
+        {
+            "q": "Can interface strength be measured clinically?",
+            "a": "No, only rigidity [CCP p1121]."
+        },
+        {
+            "q": "What does hyperbaric oxygen help with?",
+            "a": "Poor oxygen supply after local radiotherapy [CCP p1116]."
+        }
+    ],
+    "impl_ch73_soft_tissue_interface": [
+        {
+            "q": "How does epithelium attach to titanium?",
+            "a": "By hemidesmosomes and a basal lamina [CCP p1122]."
+        },
+        {
+            "q": "What is the implant biologic width?",
+            "a": "About 3 to 4 mm [CCP p1122]."
+        },
+        {
+            "q": "How thick is healthy sulcular epithelium?",
+            "a": "About 0.5 mm [CCP p1122]."
+        },
+        {
+            "q": "How do collagen fibers run at an implant?",
+            "a": "Parallel, never embedded [CCP p1123]."
+        },
+        {
+            "q": "Which collagen types are slightly raised?",
+            "a": "Types V and VI [CCP p1123]."
+        },
+        {
+            "q": "Why is the blood supply poorer?",
+            "a": "There is no periodontal ligament [CCP p1123]."
+        },
+        {
+            "q": "How deep does a probe go around a healthy implant?",
+            "a": "Nearly to the bone level [CCP p1124]."
+        },
+        {
+            "q": "What does implant probing depth show?",
+            "a": "Thickness of the mucosa, not attachment loss [CCP p1124]."
+        },
+        {
+            "q": "Which landmark is missing on an implant?",
+            "a": "The cementoenamel junction [CCP p1124]."
+        },
+        {
+            "q": "Why avoid implants in growing patients?",
+            "a": "Neighboring teeth erupt further and occlusion is disturbed [CCP p1124]."
+        },
+        {
+            "q": "What is osseoperception?",
+            "a": "Tactile sensitivity through an implant after a few months [CCP p1124]."
+        },
+        {
+            "q": "Is keratinized gingiva essential?",
+            "a": "No, not a prerequisite for long-term stability [CCP p1124]."
+        },
+        {
+            "q": "Which surfaces have more periimplantitis?",
+            "a": "Hydroxyapatite and titanium plasma-sprayed [CCP p1124]."
+        },
+        {
+            "q": "What happens beside very mobile teeth?",
+            "a": "The implant bears the entire load [CCP p1124]."
         }
     ]
 }

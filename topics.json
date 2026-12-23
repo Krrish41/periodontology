@@ -5092,18 +5092,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 117,
-    "readingTime": "117 min read",
+    "id": "dental-implant-geometry-endosseous-subperiosteal-transmandibular-types",
+    "title": "Dental Implant Geometry: Endosseous, Subperiosteal & Transmandibular Types",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 269,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/dental-implant-geometry-endosseous-subperiosteal-transmandibular-types",
+    "order": 269,
+    "tags": [
+      "Implants",
+      "perio",
+      "dental-implant-geometry-endosseous-subperiosteal-transmandibular-types"
+    ]
+  },
+  {
+    "id": "implant-surface-characteristics-titanium-additive-subtractive-treatments-wettability",
+    "title": "Implant Surface Characteristics: Titanium, Additive & Subtractive Treatments, Wettability",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 270,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/implant-surface-characteristics-titanium-additive-subtractive-treatments-wettability",
+    "order": 270,
+    "tags": [
+      "Implants",
+      "perio",
+      "implant-surface-characteristics-titanium-additive-subtractive-treatments-wettability"
+    ]
+  },
+  {
+    "id": "osseointegration-stages-of-bone-healing-primary-secondary-stability-measurement",
+    "title": "Osseointegration: Stages of Bone Healing, Primary & Secondary Stability, Measurement",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 271,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/osseointegration-stages-of-bone-healing-primary-secondary-stability-measurement",
+    "order": 271,
+    "tags": [
+      "Implants",
+      "perio",
+      "osseointegration-stages-of-bone-healing-primary-secondary-stability-measurement"
+    ]
+  },
+  {
+    "id": "soft-tissue-around-implants-vs-natural-teeth-seal-fibers-probing-function",
+    "title": "Soft Tissue around Implants vs Natural Teeth: Seal, Fibers, Probing & Function",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 272,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/soft-tissue-around-implants-vs-natural-teeth-seal-fibers-probing-function",
+    "order": 272,
+    "tags": [
+      "Implants",
+      "perio",
+      "soft-tissue-around-implants-vs-natural-teeth-seal-fibers-probing-function"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 118,
+    "readingTime": "118 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 273,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 269,
+    "order": 273,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
