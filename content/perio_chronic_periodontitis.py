@@ -569,7 +569,15 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 | **Root grooves and concavities** | CCP; ECP: root surface irregularities |
 | **Open interdental contacts, malposed teeth** | ECP clinical features list `[ECP p279]` |
 
-- Discussed further in CCP Chapter 38; impact on prognosis in CCP Chapter 40 `[CCP p538]`. ECP Flowchart 25.1 (local factors) is a figure whose text did not extract; recorded as unsure."""
+- Discussed further in CCP Chapter 38; impact on prognosis in CCP Chapter 40 `[CCP p538]`.
+
+**Flowchart 25.1: Local factors in chronic periodontitis** `[ECP p282]`
+
+| Step | Leads to | Modifying factors acting on this step |
+|---|---|---|
+| Plaque accumulation | Presence and quantity of certain bacteria | Oral hygiene; tooth malposition; tooth anatomy; restoration |
+| Presence and quantity of certain bacteria | Connective tissue destruction | Host defenses; subgingival environment; restoration; "calculus smoking" (printed on one line) |
+| Connective tissue destruction | Loss of attachment | Genetic influence; inflammation; periodontopathic bacteria; smoking; calculus |"""
             },
             {
                 "title": "4. Systemic, Environmental and Behavioral Factors",
@@ -579,7 +587,12 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 - **Diabetes** increases the **severity and extent** of periodontal disease. **Type 2 (non-insulin-dependent, NIDDM)** is the most prevalent form and **accounts for 90% of diabetic patients**; it is most likely to develop in adults at the same time as chronic periodontitis.
 - **Synergy** of plaque accumulation and host response modulation by diabetes can give **severe and extensive destruction**, difficult to manage with standard clinical techniques **without controlling the systemic condition**.
 - An **increase in type 2 diabetes in teenagers and young adults** has been observed, possibly with **juvenile obesity**; **type 1 (insulin-dependent, IDDM)**, seen in children, teenagers and young adults, may increase destruction **when uncontrolled**. Chronic periodontitis aggravated by complications of both types is likely to increase in prevalence.
-- ECP: diabetes mostly **type II** is among the most important systemic conditions increasing extent and severity (Flowchart 25.2 on host status; text not extracted, unsure).
+- ECP: diabetes mostly **type II** is among the most important systemic conditions increasing extent and severity (Flowchart 25.2, below) `[ECP p281-p282]`.
+
+**Flowchart 25.2: Role of host status and defense mechanisms in influencing the progression of periodontal diseases** `[ECP p282]`
+
+- **Sequence:** plaque accumulation, then maturation of plaque, then quality and quantity of periodontopathic bacteria, then inflammation, then connective tissue destruction.
+- **Host status and defenses** act on **every one of these five stages**.
 
 **Smoking** `[CCP p538; ECP p282]`
 

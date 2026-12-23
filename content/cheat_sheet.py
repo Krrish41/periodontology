@@ -434,7 +434,8 @@ CHAPTERS = [
 | IL-1 risk figures | Science Transfer 2.9 times `[p538]`; text 2.7 and 2.9 times `[p539]` | Not given | Conflict inside CCP |
 | Treatment | Principle only `[p538]` | Nonsurgical and surgical lists `[p282]` | ECP only |
 | MCQ 2 key | Not applicable | Printed key (d) loss of lamina dura, option (b) is loss of crestal bone `[p282-p283]` | Recorded |
-| ECP Flowcharts 25.1, 25.2 | -- | Figure text did not extract `[p282]` | Unsure |"""
+| Flowchart 25.1, local factors | -- | Plaque accumulation, certain bacteria, connective tissue destruction, loss of attachment; modifying factors act on each step `[p282]` | ECP only |
+| Flowchart 25.2, host status | -- | Host defenses act on all five stages, from plaque accumulation to connective tissue destruction `[p282]` | ECP only |"""
             },
             {
                 "title": "16. Periodontal Disease, Ch 32 Necrotizing and Refractory Periodontitis: Numbers & Conflicts",
