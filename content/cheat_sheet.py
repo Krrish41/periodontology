@@ -1551,6 +1551,29 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Name of Phase I | Nonsurgical `[p667-p668]` | Etiotropic `[p333]` | Same phase |
 | Number of the restorative phase | III in text, II printed in Box 41-1 `[p667-p668]` | III `[p334]` | Misprint in the CCP box |
 | Endodontic therapy | In Phase II `[p668]` | Not listed | CCP adds it |"""
+            },
+            {
+                "title": "65. Diagnosis, Ch 42 Rationale & Healing: Terms, Outcomes & Conflicts",
+                "content": """| Term | One line | Source |
+|---|---|---|
+| **Regeneration** | Renewal by the same tissue or its precursor | `[CCP p672]` |
+| **Repair** | Healing by scar, no gain | `[CCP p672-p673]` |
+| **New attachment** | Root denuded by **disease** | `[CCP p673]` |
+| **Reattachment** | Root **not** exposed to the pocket | `[CCP p673]` |
+| **Epithelial adaptation** | Apposition only; 4 to 5 mm may be accepted | `[CCP p673-p674]` |
+
+| First cells | Outcome | Source |
+|---|---|---|
+| Epithelium | Long junctional epithelium | `[CCP p674; ECP p338]` |
+| Connective tissue | Parallel fibers | `[CCP p674; ECP p338]` |
+| Bone | Resorption, ankylosis | `[CCP p674; ECP p338]` |
+| Ligament | New cementum and ligament | `[CCP p674; ECP p338]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Regeneration | Any natural renewal `[p672]` | Complete restoration of lost tissue `[p337]` | Quote the one asked |
+| Raised local temperature | Not mentioned `[p672]` | Improves healing `[p337]` | ECP only |
+| Systemic antibiotics | Aggressive periodontitis `[p671]` | Text: aggressive `[p337]`; MCQ key: also diabetes and ANUG `[p339]` | Key and text differ |"""
             }
         ],
         "comparisons": [],

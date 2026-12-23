@@ -6709,6 +6709,70 @@ CLASSIFICATION_PRESETS = {
                 "summary": "After surgery (CCP p667-p668)."
             }
         ]
+    },
+    "dx_ch42_objectives_and_healing_factors": {
+        "title": "Factors in Healing",
+        "types": [
+            {
+                "name": "Plaque",
+                "badge": "Local",
+                "hemodynamics": "Delays",
+                "summary": "Commonest deterrent (CCP p672)."
+            },
+            {
+                "name": "Debridement",
+                "badge": "Local",
+                "hemodynamics": "Improves",
+                "summary": "With immobilization (CCP p672)."
+            },
+            {
+                "name": "Diabetes",
+                "badge": "Systemic",
+                "hemodynamics": "Delays",
+                "summary": "Also infections (CCP p672)."
+            },
+            {
+                "name": "Cortisone",
+                "badge": "Hormone",
+                "hemodynamics": "Delays",
+                "summary": "Less collagen (CCP p672)."
+            },
+            {
+                "name": "Vitamin C",
+                "badge": "Nutrient",
+                "hemodynamics": "Needed",
+                "summary": "Also protein (CCP p672)."
+            }
+        ]
+    },
+    "dx_ch42_regeneration_repair_attachment": {
+        "title": "Who Reaches the Root First",
+        "types": [
+            {
+                "name": "Epithelium",
+                "badge": "Fastest",
+                "hemodynamics": "Long junctional epithelium",
+                "summary": "No new fibers (CCP p674)."
+            },
+            {
+                "name": "Connective tissue",
+                "badge": "Parallel fibers",
+                "hemodynamics": "No cementum attachment",
+                "summary": "Bone remodels (CCP p674)."
+            },
+            {
+                "name": "Bone",
+                "badge": "Resorption",
+                "hemodynamics": "Ankylosis",
+                "summary": "Unwanted (CCP p674)."
+            },
+            {
+                "name": "Ligament",
+                "badge": "New cementum",
+                "hemodynamics": "New ligament",
+                "summary": "The key, Melcher (CCP p674)."
+            }
+        ]
     }
 }
 
@@ -15122,6 +15186,131 @@ COMPARISON_PAIRS = [
                 "Immediately after Phase I"
             ]
         ]
+    },
+    {
+        "id": "comp_local_vs_systemic_therapy",
+        "title": "Local vs Systemic Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Local**",
+                "**Systemic**"
+            ],
+            [
+                "**Role**",
+                "Primary",
+                "Adjunct"
+            ],
+            [
+                "**Target**",
+                "Plaque and what favors it",
+                "Invading bacteria, complications, systemic disease"
+            ],
+            [
+                "**Main indication**",
+                "All cases",
+                "Aggressive periodontitis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nsaids_vs_alendronate_in_host_modulation",
+        "title": "NSAIDs vs Alendronate in Host Modulation",
+        "table": [
+            [
+                "**Feature**",
+                "**NSAIDs**",
+                "**Alendronate**"
+            ],
+            [
+                "**Class**",
+                "Propionic acid derivatives",
+                "Bisphosphonate"
+            ],
+            [
+                "**Action**",
+                "Less prostaglandin",
+                "Less bone resorption"
+            ]
+        ]
+    },
+    {
+        "id": "comp_new_attachment_vs_reattachment",
+        "title": "New Attachment vs Reattachment",
+        "table": [
+            [
+                "**Feature**",
+                "**New attachment**",
+                "**Reattachment**"
+            ],
+            [
+                "**Root surface**",
+                "Denuded by disease",
+                "Not exposed to the pocket"
+            ],
+            [
+                "**Cause of separation**",
+                "Periodontitis",
+                "Surgery, trauma, fracture, periapical lesion"
+            ],
+            [
+                "**Gain of lost support**",
+                "Yes",
+                "No"
+            ]
+        ]
+    },
+    {
+        "id": "comp_regeneration_vs_repair",
+        "title": "Regeneration vs Repair",
+        "table": [
+            [
+                "**Feature**",
+                "**Regeneration**",
+                "**Repair**"
+            ],
+            [
+                "**Result**",
+                "Lost tissues restored",
+                "Continuity restored without the lost tissue"
+            ],
+            [
+                "**Attachment and bone gain**",
+                "Yes, in the ECP sense",
+                "No"
+            ],
+            [
+                "**Also called**",
+                "Reconstruction, for the therapeutic result in CCP",
+                "Healing by scar"
+            ]
+        ]
+    },
+    {
+        "id": "comp_epithelial_adaptation_vs_new_attachment",
+        "title": "Epithelial Adaptation vs New Attachment",
+        "table": [
+            [
+                "**Feature**",
+                "**Epithelial adaptation**",
+                "**New attachment**"
+            ],
+            [
+                "**Contact**",
+                "Close apposition only",
+                "Fibers embedded in new cementum"
+            ],
+            [
+                "**Gain of attachment**",
+                "None",
+                "Yes"
+            ],
+            [
+                "**Depth accepted**",
+                "4 or even 5 mm if inactive",
+                "Shallow sulcus expected (Extra)"
+            ]
+        ]
     }
 ]
 
@@ -16448,6 +16637,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Surgical and restorative phases both return to it.",
         "diagnosis": "Maintenance phase, Phase IV.",
         "viva_pearl": "It starts right after Phase I (CCP p667-p668)."
+    },
+    {
+        "id": "spot_long_junctional_epithelium_healing",
+        "title": "Long Thin Epithelium Lining the Treated Root",
+        "clue": "No fibers insert into the cementum beneath it.",
+        "diagnosis": "Healing by long junctional epithelium.",
+        "viva_pearl": "Epithelium reached the root first (CCP p674)."
+    },
+    {
+        "id": "spot_parallel_fibers_root",
+        "title": "Collagen Fibers Running Parallel to the Root",
+        "clue": "They touch but do not enter cementum.",
+        "diagnosis": "Gingival connective tissue populated the area first.",
+        "viva_pearl": "No attachment to cementum (CCP p674)."
     }
 ]
 

@@ -11661,6 +11661,124 @@ _SCHEMATICS = {
 <text x="530" y="206" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Numbered fourth,</text>
 <text x="530" y="222" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">done second</text>
 <text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">Two-way arrows: the patient stays on maintenance between the other phases</text>
+</svg>""",
+    "dx_ch42_objectives_and_healing_factors": """<svg viewBox="0 0 640 378" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="378" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Treatment to Result (after CCP p670-p672, ECP p336-p337)</text>
+<rect x="16" y="70" width="120" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="76.0" y="93.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Local</text>
+<text x="76.0" y="105.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque and what</text>
+<text x="76.0" y="117.0" font-size="8.5" fill="#1e293b" text-anchor="middle">favors it</text>
+<rect x="16" y="176" width="120" height="62" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="76.0" y="199.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Systemic</text>
+<text x="76.0" y="211.5" font-size="8.5" fill="#1e293b" text-anchor="middle">As required</text>
+<text x="76.0" y="223.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Aggressive disease</text>
+<line x1="138" y1="102" x2="172" y2="134" stroke="#475569" stroke-width="1.6"/>
+<polygon points="172.0,134.0 169.3,127.5 165.4,131.7" fill="#475569"/>
+<line x1="138" y1="206" x2="172" y2="174" stroke="#475569" stroke-width="1.6"/>
+<polygon points="172.0,174.0 165.4,176.3 169.3,180.5" fill="#475569"/>
+<text x="76" y="56" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treatment</text>
+<text x="276" y="56" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tissue response</text>
+<text x="516" y="56" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Clinical results</text>
+<rect x="176" y="66" width="200" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="276.0" y="85.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Epithelium</text>
+<text x="276.0" y="97.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Surface continuity</text>
+<rect x="176" y="112" width="200" height="42" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="276.0" y="131.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Connective tissue</text>
+<text x="276.0" y="143.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Joins bone to cementum</text>
+<rect x="176" y="158" width="200" height="42" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="276.0" y="177.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="276.0" y="189.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Formation balances resorption</text>
+<rect x="176" y="204" width="200" height="42" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="276.0" y="223.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Cementum</text>
+<text x="276.0" y="235.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Holds ligament fibers</text>
+<line x1="380" y1="155" x2="412" y2="155" stroke="#0b3a5b" stroke-width="2"/>
+<polygon points="412.0,155.0 405.6,152.1 405.6,157.9" fill="#0b3a5b"/>
+<rect x="416" y="66" width="208" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="4"/>
+<text x="520" y="83" font-size="10" fill="#1e293b" text-anchor="middle">No pain, inflammation, bleeding</text>
+<rect x="416" y="96" width="208" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="4"/>
+<text x="520" y="113" font-size="10" fill="#1e293b" text-anchor="middle">Shallower pockets, no pus</text>
+<rect x="416" y="126" width="208" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="4"/>
+<text x="520" y="143" font-size="10" fill="#1e293b" text-anchor="middle">Destruction arrested</text>
+<rect x="416" y="156" width="208" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="4"/>
+<text x="520" y="173" font-size="10" fill="#1e293b" text-anchor="middle">Less mobility, good occlusion</text>
+<rect x="416" y="186" width="208" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="4"/>
+<text x="520" y="203" font-size="10" fill="#1e293b" text-anchor="middle">Contour restored</text>
+<rect x="416" y="216" width="208" height="26" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="4"/>
+<text x="520" y="233" font-size="10" fill="#1e293b" text-anchor="middle">No recurrence, fewer teeth lost</text>
+<rect x="16" y="266" width="300" height="84" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="294.8" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Healing is helped by</text>
+<text x="166.0" y="306.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Debridement, immobilization, pressure</text>
+<text x="166.0" y="318.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Balanced diet, vitamin C, protein</text>
+<text x="166.0" y="329.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Local warmth (ECP)</text>
+<rect x="326" y="266" width="298" height="84" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="294.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Healing is delayed by</text>
+<text x="475.0" y="306.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque, rough handling, repeated procedures</text>
+<text x="475.0" y="318.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Age, diabetes, infection, stress</text>
+<text x="475.0" y="329.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Cortisone, testosterone, ACTH, high estrogen</text>
+<text x="320" y="368" font-size="9" fill="#64748b" text-anchor="middle">Extra oxygen does not speed gingival healing</text>
+</svg>""",
+    "dx_ch42_regeneration_repair_attachment": """<svg viewBox="0 0 640 382" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="382" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Who Reaches the Root First? (after CCP p673-p674, ECP p338)</text>
+<path d="M176,48 L232,48 L232,96 Q230,110 222,118 L222,352 L176,352 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M176,48 L232,48 L232,96 Q230,110 222,118 L176,118 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<path d="M214,118 L222,118 L222,352 L214,352 Z" fill="#d6b98c" stroke="#92400e" stroke-width="1"/>
+<path d="M300,352 L300,252 Q312,226 334,240 L352,352 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M222,352 L222,288 L300,270 L300,352 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1"/>
+<line x1="222" y1="298" x2="300" y2="288" stroke="#be123c" stroke-width="1.2"/>
+<line x1="222" y1="310" x2="300" y2="300" stroke="#be123c" stroke-width="1.2"/>
+<line x1="222" y1="322" x2="300" y2="312" stroke="#be123c" stroke-width="1.2"/>
+<line x1="222" y1="334" x2="300" y2="324" stroke="#be123c" stroke-width="1.2"/>
+<line x1="222" y1="346" x2="300" y2="336" stroke="#be123c" stroke-width="1.2"/>
+<path d="M236,128 Q256,96 290,112 Q346,150 372,352 L352,352 L334,240 Q312,226 300,252 L300,270 L222,288 L222,280 Q246,240 236,128 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M236,128 Q256,96 290,112 Q346,150 372,352" fill="none" stroke="#9f1239" stroke-width="5"/>
+<path d="M222,150 L238,150 Q246,240 222,284 Z" fill="#fef2f2" stroke="#ef4444" stroke-width="1.4"/>
+<line x1="233" y1="170" x2="262" y2="166" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="278" y="169" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Clot</text>
+<line x1="250" y1="116" x2="228" y2="146" stroke="#b91c1c" stroke-width="2.6"/>
+<polygon points="228.0,146.0 234.1,142.5 229.5,139.2" fill="#b91c1c"/>
+<line x1="290" y1="196" x2="246" y2="204" stroke="#b45309" stroke-width="2.6"/>
+<polygon points="246.0,204.0 252.8,205.7 251.8,200.0" fill="#b45309"/>
+<line x1="312" y1="262" x2="240" y2="250" stroke="#15803d" stroke-width="2.6"/>
+<polygon points="240.0,250.0 245.8,253.9 246.8,248.2" fill="#15803d"/>
+<line x1="246" y1="306" x2="228" y2="270" stroke="#0369a1" stroke-width="2.6"/>
+<polygon points="228.0,270.0 228.3,277.0 233.4,274.4" fill="#0369a1"/>
+<circle cx="264" cy="100" r="9" fill="#ffffff" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="264" y="104" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="302" cy="194" r="9" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+<text x="302" y="198" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="322" cy="270" r="9" fill="#ffffff" stroke="#15803d" stroke-width="1.2"/>
+<text x="322" y="274" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="252" cy="318" r="9" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+<text x="252" y="322" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">4</text>
+<text x="88" y="66" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Zones of the root</text>
+<line x1="166" y1="50" x2="166" y2="116" stroke="#0369a1" stroke-width="3"/>
+<text x="156" y="95.0" font-size="9.5" fill="#0369a1" text-anchor="end" font-weight="bold">A: Enamel</text>
+<line x1="166" y1="120" x2="166" y2="250" stroke="#b91c1c" stroke-width="3"/>
+<text x="156" y="185.0" font-size="9.5" fill="#b91c1c" text-anchor="end" font-weight="bold">B: Denuded by pocket:</text>
+<line x1="166" y1="254" x2="166" y2="284" stroke="#b45309" stroke-width="3"/>
+<text x="156" y="269.0" font-size="9.5" fill="#b45309" text-anchor="end" font-weight="bold">C: Under epithelium</text>
+<line x1="166" y1="288" x2="166" y2="350" stroke="#15803d" stroke-width="3"/>
+<text x="156" y="319.0" font-size="9.5" fill="#15803d" text-anchor="end" font-weight="bold">D: Below it:</text>
+<text x="156" y="200" font-size="9.5" fill="#b91c1c" text-anchor="end">new attachment</text>
+<text x="156" y="334" font-size="9.5" fill="#15803d" text-anchor="end">reattachment</text>
+<rect x="398" y="50" width="226" height="68" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="82.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1 Epithelium first</text>
+<text x="511.0" y="94.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Long junctional epithelium</text>
+<rect x="398" y="126" width="226" height="68" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="152.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">2 Connective tissue first</text>
+<text x="511.0" y="164.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibers parallel to the root</text>
+<text x="511.0" y="176.0" font-size="8.5" fill="#1e293b" text-anchor="middle">No attachment to cementum</text>
+<rect x="398" y="202" width="226" height="68" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="228.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">3 Bone first</text>
+<text x="511.0" y="240.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Root resorption</text>
+<text x="511.0" y="252.0" font-size="8.5" fill="#1e293b" text-anchor="middle">and ankylosis</text>
+<rect x="398" y="278" width="226" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="511.0" y="304.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4 Ligament first</text>
+<text x="511.0" y="316.5" font-size="8.5" fill="#1e293b" text-anchor="middle">New cementum, new ligament</text>
+<text x="511.0" y="328.0" font-size="8.5" fill="#1e293b" text-anchor="middle">The key (Melcher)</text>
+<text x="320" y="372" font-size="9" fill="#64748b" text-anchor="middle">Repair stops the disease; only ligament cells rebuild the attachment</text>
 </svg>"""
 }
 
@@ -24685,6 +24803,134 @@ FLASHCARDS = {
         {
             "q": "What does successful Phase I therapy do?",
             "a": "It stops progression of dental and periodontal disease [CCP p667]."
+        }
+    ],
+    "dx_ch42_objectives_and_healing_factors": [
+        {
+            "q": "Why is periodontal therapy effective?",
+            "a": "Because of the remarkable healing capacity of the periodontal tissues [CCP p670]."
+        },
+        {
+            "q": "What is the primary aim of local therapy?",
+            "a": "Removal of plaque and all factors favoring its accumulation [CCP p670; ECP p336]."
+        },
+        {
+            "q": "When is systemic therapy combined with local therapy?",
+            "a": "In aggressive periodontitis [CCP p671; ECP p337]."
+        },
+        {
+            "q": "Who first showed indomethacin blocks bone loss in animals?",
+            "a": "Nyman, Schroeder and Lindhe in 1979 [CCP p671]."
+        },
+        {
+            "q": "How do NSAIDs act?",
+            "a": "They inhibit cyclooxygenase and reduce prostaglandins [CCP p671]."
+        },
+        {
+            "q": "Which bisphosphonate reduced bone loss in monkeys?",
+            "a": "Alendronate [CCP p671]."
+        },
+        {
+            "q": "What most commonly hinders healing?",
+            "a": "Local factors, particularly plaque microorganisms [CCP p672]."
+        },
+        {
+            "q": "Name three measures that improve healing.",
+            "a": "Debridement, immobilization and pressure on the wound [CCP p672; ECP p337]."
+        },
+        {
+            "q": "Does extra oxygen speed gingival healing?",
+            "a": "No [CCP p672]."
+        },
+        {
+            "q": "Why does healing fall with age?",
+            "a": "Atherosclerotic changes reduce blood circulation [CCP p672; ECP p337]."
+        },
+        {
+            "q": "How does cortisone impair repair?",
+            "a": "It depresses inflammation and inhibits fibroblasts, collagen and endothelial cells [CCP p672; ECP p337]."
+        },
+        {
+            "q": "Which hormones suppress granulation tissue?",
+            "a": "Testosterone, ACTH and large doses of estrogen [CCP p672; ECP p337]."
+        },
+        {
+            "q": "What does progesterone do?",
+            "a": "Increases vascularization of immature granulation tissue [CCP p672]."
+        },
+        {
+            "q": "Which vitamin is needed for healing?",
+            "a": "Vitamin C [CCP p672; ECP p337]."
+        },
+        {
+            "q": "Does occlusal trauma prevent health if plaque is controlled?",
+            "a": "No, thorough plaque control alone maintains health [CCP p670]."
+        }
+    ],
+    "dx_ch42_regeneration_repair_attachment": [
+        {
+            "q": "Define regeneration.",
+            "a": "Natural renewal of a structure by growth and differentiation of new cells and intercellular substances [CCP p672]."
+        },
+        {
+            "q": "Define repair.",
+            "a": "Healing that restores continuity without fully restoring lost tissue [CCP p672; ECP p337]."
+        },
+        {
+            "q": "What is healing by scar?",
+            "a": "Repair, with a normal sulcus at the level of the old pocket base [CCP p672]."
+        },
+        {
+            "q": "Define new attachment.",
+            "a": "New ligament fibers embedded in new cementum on a root previously denuded by disease [CCP p673]."
+        },
+        {
+            "q": "Define reattachment.",
+            "a": "Reunion on a root not previously exposed to the pocket [CCP p673; ECP p338-p339]."
+        },
+        {
+            "q": "What is epithelial adaptation?",
+            "a": "Close apposition of epithelium to the tooth without gain in fiber attachment [CCP p673]."
+        },
+        {
+            "q": "What depth may be accepted after therapy?",
+            "a": "4 or even 5 mm if there are no signs of activity [CCP p674]."
+        },
+        {
+            "q": "Name the four sources of cells in a healing pocket.",
+            "a": "Oral epithelium, gingival connective tissue, bone and periodontal ligament [CCP p674; ECP p338]."
+        },
+        {
+            "q": "What happens if epithelium arrives first?",
+            "a": "Long junctional epithelium [CCP p674; ECP p338]."
+        },
+        {
+            "q": "What happens if bone cells arrive first?",
+            "a": "Root resorption and ankylosis may occur [CCP p674; ECP p338]."
+        },
+        {
+            "q": "What happens if connective tissue arrives first?",
+            "a": "Fibers parallel to the root with no attachment to cementum [CCP p674; ECP p338]."
+        },
+        {
+            "q": "Which cells give new attachment?",
+            "a": "Periodontal ligament cells [CCP p674; ECP p338-p339]."
+        },
+        {
+            "q": "Who called the ligament the key to reconstruction?",
+            "a": "Melcher [CCP p674; ECP p338]."
+        },
+        {
+            "q": "Which cells first proliferate into the pocket?",
+            "a": "Epithelial cells [ECP p339]."
+        },
+        {
+            "q": "What are the three results of reconstruction?",
+            "a": "Attachment gain, new ligament fibers and more coronal bone [CCP p674]."
+        },
+        {
+            "q": "What are bone and cementum derived from?",
+            "a": "Undifferentiated connective tissue cells [CCP p672]."
         }
     ]
 }
