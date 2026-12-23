@@ -12525,6 +12525,175 @@ _SCHEMATICS = {
 <text x="529.0" y="267.6" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
 <text x="529.0" y="279.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat systemic cause</text>
 <text x="529.0" y="290.6" font-size="8.5" fill="#1e293b" text-anchor="middle">with the physician</text>
+</svg>""",
+    "emerg_ch47_nug_treatment_visits": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treating NUG Visit by Visit (after CCP p747-p748)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Treatment is not complete when the pain stops</text>
+<line x1="30" y1="70" x2="610" y2="70" stroke="#475569" stroke-width="2.5"/>
+<circle cx="95" cy="70" r="8" fill="#b91c1c"/>
+<text x="95" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">First visit</text>
+<circle cx="245" cy="70" r="8" fill="#b45309"/>
+<text x="245" y="56" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">1-2 days later</text>
+<circle cx="395" cy="70" r="8" fill="#15803d"/>
+<text x="395" y="56" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">About 5 days later</text>
+<circle cx="545" cy="70" r="8" fill="#0369a1"/>
+<text x="545" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">4 weeks to 1 month</text>
+<rect x="22" y="90" width="146" height="132" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="95.0" y="129.7" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Acute area only</text>
+<text x="95.0" y="141.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Topical anesthetic</text>
+<text x="95.0" y="153.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Swab pseudomembrane</text>
+<text x="95.0" y="164.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Warm water</text>
+<text x="95.0" y="176.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Ultrasonic scaler</text>
+<text x="95.0" y="187.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Superficial calculus</text>
+<rect x="172" y="90" width="146" height="132" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="245.0" y="135.4" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Second visit</text>
+<text x="245.0" y="147.4" font-size="8.5" fill="#1e293b" text-anchor="middle">No pseudomembrane</text>
+<text x="245.0" y="158.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Red margins</text>
+<text x="245.0" y="170.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Gentle scaling</text>
+<text x="245.0" y="181.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Same instructions</text>
+<rect x="322" y="90" width="146" height="132" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="395.0" y="129.7" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Third visit</text>
+<text x="395.0" y="141.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque control</text>
+<text x="395.0" y="153.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Stop peroxide</text>
+<text x="395.0" y="164.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorhexidine 2-3 weeks</text>
+<text x="395.0" y="176.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Root planing</text>
+<text x="395.0" y="187.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Smoking, diet advice</text>
+<rect x="472" y="90" width="146" height="132" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="545.0" y="141.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Follow-up</text>
+<text x="545.0" y="153.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Surgery after 4 weeks</text>
+<text x="545.0" y="164.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat chronic disease</text>
+<text x="545.0" y="176.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Re-evaluate at 1 month</text>
+<rect x="22" y="236" width="190" height="116" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="117.0" y="273.4" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Not at the first visit</text>
+<text x="117.0" y="285.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Subgingival scaling</text>
+<text x="117.0" y="296.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Curettage</text>
+<text x="117.0" y="308.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Extraction</text>
+<text x="117.0" y="319.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Periodontal surgery</text>
+<rect x="225" y="236" width="190" height="116" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="273.4" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Antibiotic only if</text>
+<text x="320.0" y="285.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Lymph nodes enlarged</text>
+<text x="320.0" y="296.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Fever or malaise</text>
+<text x="320.0" y="308.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Amoxicillin 500 mg</text>
+<text x="320.0" y="319.9" font-size="8.5" fill="#1e293b" text-anchor="middle">every 6 hours, 10 days</text>
+<rect x="428" y="236" width="190" height="116" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="523.0" y="273.4" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Rinse at home</text>
+<text x="523.0" y="285.4" font-size="8.5" fill="#1e293b" text-anchor="middle">3% peroxide and warm water</text>
+<text x="523.0" y="296.9" font-size="8.5" fill="#1e293b" text-anchor="middle">in equal parts, 2-hourly</text>
+<text x="523.0" y="308.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorhexidine 0.12%</text>
+<text x="523.0" y="319.9" font-size="8.5" fill="#1e293b" text-anchor="middle">twice daily</text>
+</svg>""",
+    "emerg_ch47_nug_healing_recurrence": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing of the NUG Papilla (after CCP p748-p749)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Normal contour may take several weeks or months</text>
+<path d="M66,64 Q82,92 79,122 L74,196 H20 V64 Q42,56 66,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M106,64 Q90,92 93,122 L98,196 H152 V64 Q130,56 106,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M20,196 V132 Q46,158 68,134 Q86,176 104,134 Q126,158 152,132 V196 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.6"/><path d="M222,64 Q238,92 235,122 L230,196 H176 V64 Q198,56 222,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M262,64 Q246,92 249,122 L254,196 H308 V64 Q286,56 262,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M176,196 V132 Q202,158 224,134 Q242,152 260,134 Q282,158 308,132 V196 Z" fill="#fb7185" stroke="#be123c" stroke-width="1.6"/><path d="M378,64 Q394,92 391,122 L386,196 H332 V64 Q354,56 378,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M418,64 Q402,92 405,122 L410,196 H464 V64 Q442,56 418,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M332,196 V130 Q358,158 384,142 Q394,120 398,120 Q402,120 412,142 Q438,158 464,130 V196 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.6"/><path d="M534,64 Q550,92 547,122 L542,196 H488 V64 Q510,56 534,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M574,64 Q558,92 561,122 L566,196 H620 V64 Q598,56 574,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M488,196 V130 Q514,158 540,120 Q550,98 554,98 Q558,98 568,120 Q594,158 620,130 V196 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.6"/>
+<ellipse cx="226" cy="158" rx="9" ry="3" fill="#fff" opacity="0.8"/><ellipse cx="258" cy="158" rx="9" ry="3" fill="#fff" opacity="0.8"/>
+<circle cx="554" cy="140" r="1.2" fill="#be185d"/><circle cx="545" cy="152" r="1.2" fill="#be185d"/><circle cx="563" cy="152" r="1.2" fill="#be185d"/><circle cx="554" cy="162" r="1.2" fill="#be185d"/><circle cx="536" cy="170" r="1.2" fill="#be185d"/><circle cx="572" cy="170" r="1.2" fill="#be185d"/><circle cx="548" cy="178" r="1.2" fill="#be185d"/><circle cx="562" cy="180" r="1.2" fill="#be185d"/><circle cx="522" cy="176" r="1.2" fill="#be185d"/><circle cx="586" cy="176" r="1.2" fill="#be185d"/>
+<text x="86" y="214" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">1 Red crater</text>
+<text x="86" y="228" font-size="9" fill="#1e293b" text-anchor="middle">Barrier lost</text>
+<text x="242" y="214" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">2 Shiny margin</text>
+<text x="242" y="228" font-size="9" fill="#1e293b" text-anchor="middle">Re-epithelialized</text>
+<text x="398" y="214" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">3 Contour returns</text>
+<text x="398" y="228" font-size="9" fill="#1e293b" text-anchor="middle">Keratin restored</text>
+<text x="554" y="214" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">4 Normal</text>
+<text x="554" y="228" font-size="9" fill="#1e293b" text-anchor="middle">Stippled, pointed</text>
+<line x1="156" y1="120" x2="170" y2="120" stroke="#475569" stroke-width="1.6"/><polygon points="170,120 163.6,122.9 163.6,117.1" fill="#475569"/>
+<line x1="312" y1="120" x2="326" y2="120" stroke="#475569" stroke-width="1.6"/><polygon points="326,120 319.6,122.9 319.6,117.1" fill="#475569"/>
+<line x1="468" y1="120" x2="482" y2="120" stroke="#475569" stroke-width="1.6"/><polygon points="482,120 475.6,122.9 475.6,117.1" fill="#475569"/>
+<rect x="16" y="246" width="196" height="106" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="278.4" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Shelflike margin</text>
+<text x="114.0" y="290.4" font-size="8.5" fill="#1e293b" text-anchor="middle">After loss of papilla</text>
+<text x="114.0" y="301.9" font-size="8.5" fill="#1e293b" text-anchor="middle">or interdental bone</text>
+<text x="114.0" y="313.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Retains plaque</text>
+<text x="114.0" y="324.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Reshape surgically</text>
+<rect x="222" y="246" width="196" height="106" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="278.4" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Support</text>
+<text x="320.0" y="290.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Fluids, analgesic, rest</text>
+<text x="320.0" y="301.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Vitamins B and C</text>
+<text x="320.0" y="313.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Stop after 2 months</text>
+<text x="320.0" y="324.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Local care is the keystone</text>
+<rect x="428" y="246" width="196" height="106" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="278.4" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">If it recurs, review</text>
+<text x="526.0" y="290.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Diagnosis (biopsy)</text>
+<text x="526.0" y="301.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Systemic disease: HIV</text>
+<text x="526.0" y="313.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Local therapy, third molar</text>
+<text x="526.0" y="324.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Compliance, tobacco, stress</text>
+</svg>""",
+    "emerg_ch47_pericoronitis_treatment": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Removing the Pericoronal Flap (after CCP p751)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Schematic side view of a lower third molar. Dashed line: incision</text>
+<path d="M18,176 H168 L308,112 V268 H18 Z" fill="#fcd34d" stroke="#b45309"/><path d="M36,150 L48,246 H58 L70,190 L82,246 H92 L106,150 Z" fill="#fde68a" stroke="#92400e"/><path d="M34,150 Q26,112 40,100 Q54,110 70,106 Q88,110 102,100 Q116,112 108,150 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M134,172 L146,256 H156 L166,204 L178,256 H188 L202,172 Z" fill="#fde68a" stroke="#92400e"/><path d="M132,172 Q124,140 136,126 Q150,136 168,132 Q186,136 198,126 Q212,140 204,172 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M308,112 V72 Q248,66 194,100 Q158,106 154,116 Q158,124 178,124 Q204,118 215,138 Q218,160 210,160 L224,150 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/><path d="M190,92 L196,128" stroke="#b91c1c" stroke-width="3" stroke-dasharray="6 4"/><path d="M332,176 H482 L622,112 V268 H332 Z" fill="#fcd34d" stroke="#b45309"/><path d="M350,150 L362,246 H372 L384,190 L396,246 H406 L420,150 Z" fill="#fde68a" stroke="#92400e"/><path d="M348,150 Q340,112 354,100 Q368,110 384,106 Q402,110 416,100 Q430,112 422,150 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M448,172 L460,256 H470 L480,204 L492,256 H502 L516,172 Z" fill="#fde68a" stroke="#92400e"/><path d="M446,172 Q438,140 450,126 Q464,136 482,132 Q500,136 512,126 Q526,140 518,172 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M622,112 V72 Q562,66 508,100 Q472,106 468,116 Q472,124 492,124 Q518,118 529,138 Q532,160 524,160 L538,150 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/><path d="M522,158 L594,64" stroke="#15803d" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="163" y="52" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Incorrect: tip only</text>
+<text x="477" y="52" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Correct: flap and distal tissue</text>
+<text x="262" y="196" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Deep distal</text>
+<text x="262" y="208" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">pocket stays</text>
+<line x1="248" y1="186" x2="217" y2="158" stroke="#b91c1c" stroke-width="1.6"/><polygon points="217,158 223.7,160.2 219.8,164.4" fill="#b91c1c"/>
+<text x="568" y="196" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Cleansable site</text>
+<rect x="16" y="282" width="196" height="74" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="309.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Acute phase</text>
+<text x="114.0" y="321.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Flush, lift flap, clean</text>
+<text x="114.0" y="333.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Fluctuant: No. 15 blade</text>
+<rect x="222" y="282" width="196" height="74" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="309.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Retain if</text>
+<text x="320.0" y="321.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Good functional position</text>
+<text x="320.0" y="333.4" font-size="8.5" fill="#1e293b" text-anchor="middle">is likely</text>
+<rect x="428" y="282" width="196" height="74" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="309.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Extract early if not</text>
+<text x="526.0" y="321.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Protects bone distal</text>
+<text x="526.0" y="333.4" font-size="8.5" fill="#1e293b" text-anchor="middle">to the second molar</text>
+</svg>""",
+    "emerg_ch47_herpetic_treatment": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Acute Herpetic Gingivostomatitis: The 3-Day Decision (after CCP p751)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Bars: days in the acyclovir study quoted in the chapter (Amir et al.)</text>
+<rect x="60" y="70" width="111" height="26" fill="#bbf7d0" stroke="#15803d"/><rect x="60" y="102" width="518" height="20" fill="#dbeafe" stroke="#0369a1"/>
+<text x="115.5" y="87" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Acyclovir</text>
+<text x="319" y="116" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Palliative care for every patient</text>
+<line x1="60" y1="130" x2="578" y2="130" stroke="#475569" stroke-width="2"/>
+<line x1="60" y1="126" x2="60" y2="134" stroke="#475569" stroke-width="1.5"/>
+<text x="60" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Onset</text>
+<line x1="171" y1="126" x2="171" y2="134" stroke="#475569" stroke-width="1.5"/>
+<text x="171" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Day 3</text>
+<line x1="319" y1="126" x2="319" y2="134" stroke="#475569" stroke-width="1.5"/>
+<text x="319" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Day 7</text>
+<line x1="430" y1="126" x2="430" y2="134" stroke="#475569" stroke-width="1.5"/>
+<text x="430" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Day 10</text>
+<line x1="578" y1="126" x2="578" y2="134" stroke="#475569" stroke-width="1.5"/>
+<text x="578" y="146" font-size="9" fill="#1e293b" text-anchor="middle">Day 14</text>
+<text x="558" y="62" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">2 weeks: refer</text>
+<line x1="578" y1="66" x2="578" y2="98" stroke="#b91c1c" stroke-width="1.6"/><polygon points="578,98 575.1,91.6 580.9,91.6" fill="#b91c1c"/>
+<text x="297" y="87" font-size="10" fill="#15803d" text-anchor="middle">15 mg/kg, five times daily, 7 days</text>
+<text x="148" y="191" font-size="10" fill="#1e293b" text-anchor="end" font-weight="bold">Fever</text>
+<rect x="160" y="176" width="22" height="11" fill="#16a34a"/><rect x="160" y="189" width="66" height="11" fill="#94a3b8"/>
+<text x="188" y="185" font-size="9" fill="#1e293b" text-anchor="start">1</text>
+<text x="232" y="198" font-size="9" fill="#1e293b" text-anchor="start">3</text>
+<text x="148" y="225" font-size="10" fill="#1e293b" text-anchor="end" font-weight="bold">Difficulty eating</text>
+<rect x="160" y="210" width="88" height="11" fill="#16a34a"/><rect x="160" y="223" width="154" height="11" fill="#94a3b8"/>
+<text x="254" y="219" font-size="9" fill="#1e293b" text-anchor="start">4</text>
+<text x="320" y="232" font-size="9" fill="#1e293b" text-anchor="start">7</text>
+<text x="148" y="259" font-size="10" fill="#1e293b" text-anchor="end" font-weight="bold">Viral shedding</text>
+<rect x="160" y="244" width="22" height="11" fill="#16a34a"/><rect x="160" y="257" width="110" height="11" fill="#94a3b8"/>
+<text x="188" y="253" font-size="9" fill="#1e293b" text-anchor="start">1</text>
+<text x="276" y="266" font-size="9" fill="#1e293b" text-anchor="start">5</text>
+<text x="148" y="293" font-size="10" fill="#1e293b" text-anchor="end" font-weight="bold">Oral lesions</text>
+<rect x="160" y="278" width="88" height="11" fill="#16a34a"/><rect x="160" y="291" width="220" height="11" fill="#94a3b8"/>
+<text x="254" y="287" font-size="9" fill="#1e293b" text-anchor="start">4</text>
+<text x="386" y="300" font-size="9" fill="#1e293b" text-anchor="start">10</text>
+<rect x="160" y="318" width="12" height="10" fill="#16a34a"/><rect x="250" y="318" width="12" height="10" fill="#94a3b8"/>
+<text x="178" y="327" font-size="9" fill="#1e293b" text-anchor="start">Acyclovir</text>
+<text x="268" y="327" font-size="9" fill="#1e293b" text-anchor="start">Control (days)</text>
+<rect x="428" y="170" width="196" height="92" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="201.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Contagious</text>
+<text x="526.0" y="213.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Most when vesicles present</text>
+<text x="526.0" y="224.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Whitlow: clinician&#x27;s finger</text>
+<text x="526.0" y="236.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Postpone periodontal care</text>
+<rect x="428" y="270" width="196" height="80" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="295.1" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Palliative</text>
+<text x="526.0" y="307.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque removal, ibuprofen</text>
+<text x="526.0" y="318.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Viscous lidocaine for meals</text>
+<text x="526.0" y="330.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Supplements</text>
 </svg>"""
 }
 
@@ -26811,6 +26980,242 @@ FLASHCARDS = {
         {
             "q": "What does final success in NUP depend on?",
             "a": "Resolving the predisposing systemic condition [CCP p742]."
+        }
+    ],
+    "emerg_ch47_nug_treatment_visits": [
+        {
+            "q": "What causes NUG in basic terms?",
+            "a": "An impaired host response to a potentially pathogenic microflora [CCP p746]."
+        },
+        {
+            "q": "Name the four aims of treatment.",
+            "a": "Relieve acute inflammation, treat chronic disease, relieve systemic symptoms, correct systemic factors [CCP p746]."
+        },
+        {
+            "q": "How long is the topical anesthetic left?",
+            "a": "2 or 3 minutes [CCP p747]."
+        },
+        {
+            "q": "How are cotton pellets used?",
+            "a": "Each for a small area, then discarded [CCP p747]."
+        },
+        {
+            "q": "Why are ultrasonic scalers useful?",
+            "a": "They are painless and lavage the area [CCP p747]."
+        },
+        {
+            "q": "Why is subgingival scaling contraindicated at first?",
+            "a": "It may spread infection deeper and cause bacteremia [CCP p747]."
+        },
+        {
+            "q": "When may surgery be done?",
+            "a": "4 weeks after acute signs and symptoms subside [CCP p747]."
+        },
+        {
+            "q": "Who receives systemic antibiotics?",
+            "a": "Patients with lymphadenopathy or other systemic signs [CCP p747]."
+        },
+        {
+            "q": "Give the CCP dose of amoxicillin.",
+            "a": "500 mg every 6 hours for 10 days [CCP p747]."
+        },
+        {
+            "q": "Give the CCP dose of metronidazole.",
+            "a": "500 mg twice daily for 7 days [CCP p747]."
+        },
+        {
+            "q": "How is the peroxide rinse mixed?",
+            "a": "Equal parts of 3% hydrogen peroxide and warm water, every 2 hours [CCP p747]."
+        },
+        {
+            "q": "Which brush is advised?",
+            "a": "An ultrasoft brush with bland dentifrice [CCP p747]."
+        },
+        {
+            "q": "When is the second visit?",
+            "a": "1 to 2 days after the first [CCP p747]."
+        },
+        {
+            "q": "What is stopped at the third visit?",
+            "a": "Hydrogen peroxide rinses [CCP p747]."
+        },
+        {
+            "q": "When is the patient re-evaluated?",
+            "a": "At 1 month [CCP p748]."
+        }
+    ],
+    "emerg_ch47_nug_healing_recurrence": [
+        {
+            "q": "What is exposed when the pseudomembrane is removed?",
+            "a": "Red, hemorrhagic, craterlike depressions [CCP p748]."
+        },
+        {
+            "q": "What does the shiny surface of stage 2 mean?",
+            "a": "Re-epithelialization with reduced inflammation [CCP p748]."
+        },
+        {
+            "q": "What marks the third stage?",
+            "a": "Restored barrier function, including keratinization [CCP p748]."
+        },
+        {
+            "q": "How long may normal contour take?",
+            "a": "Several weeks or months [CCP p748]."
+        },
+        {
+            "q": "When does a shelflike margin form?",
+            "a": "With loss of interdental bone or the whole papilla, or irregular teeth [CCP p748-p749]."
+        },
+        {
+            "q": "How is it corrected?",
+            "a": "Periodontal plastic procedures or surgical reshaping [CCP p749]."
+        },
+        {
+            "q": "Can a topical drug alone cure NUG?",
+            "a": "No, it is only an adjunct [CCP p749]."
+        },
+        {
+            "q": "What may follow antibiotics used alone?",
+            "a": "Return of acute pain after the drug is stopped [CCP p749]."
+        },
+        {
+            "q": "Which vitamins are used as supplements?",
+            "a": "B and C [CCP p749]."
+        },
+        {
+            "q": "When are supplements stopped?",
+            "a": "After 2 months [CCP p749]."
+        },
+        {
+            "q": "Name four factors to review in recurrent NUG.",
+            "a": "Diagnosis, systemic disease, local therapy, compliance [CCP p750]."
+        },
+        {
+            "q": "Which infection should be suspected?",
+            "a": "HIV [CCP p750]."
+        },
+        {
+            "q": "What dental cause may explain lower anterior recurrence?",
+            "a": "Pericoronal inflammation of a partly erupted third molar [CCP p750]."
+        },
+        {
+            "q": "Which condition may mimic NUG?",
+            "a": "Desquamative gingivitis [CCP p750]."
+        }
+    ],
+    "emerg_ch47_pericoronitis_treatment": [
+        {
+            "q": "What three factors decide treatment?",
+            "a": "Severity, systemic complications, advisability of keeping the tooth [CCP p750]."
+        },
+        {
+            "q": "What is done with symptom-free persistent flaps?",
+            "a": "They are removed as prevention [CCP p750]."
+        },
+        {
+            "q": "What is used to flush the area?",
+            "a": "Warm water [CCP p750]."
+        },
+        {
+            "q": "What lifts the flap?",
+            "a": "A scaler [CCP p750]."
+        },
+        {
+            "q": "Why check occlusion?",
+            "a": "An opposing tooth may be biting on the flap [CCP p750]."
+        },
+        {
+            "q": "Which blade drains a fluctuant flap?",
+            "a": "No. 15 [CCP p750]."
+        },
+        {
+            "q": "What is the direction of the incision?",
+            "a": "Anteroposterior [CCP p750]."
+        },
+        {
+            "q": "What is placed after the incision in ECP?",
+            "a": "A one-fourth inch gauze wick [ECP p237]."
+        },
+        {
+            "q": "How often does ECP advise salt rinses?",
+            "a": "Hourly [ECP p237]."
+        },
+        {
+            "q": "When is the retain-or-extract decision made?",
+            "a": "After acute symptoms subside [CCP p750]."
+        },
+        {
+            "q": "Which bone is at risk after third molar extraction?",
+            "a": "Distal of the second molar [CCP p751]."
+        },
+        {
+            "q": "Why extract impacted third molars early?",
+            "a": "Bone loss is greater once roots are formed or after the early 20s [CCP p751]."
+        },
+        {
+            "q": "What instrument removes the flap?",
+            "a": "Periodontal knives or electrosurgery [CCP p751]."
+        },
+        {
+            "q": "What happens if only the tip is cut?",
+            "a": "A deep distal pocket remains and invites recurrence [CCP p751]."
+        }
+    ],
+    "emerg_ch47_herpetic_treatment": [
+        {
+            "q": "What virus causes the disease?",
+            "a": "Herpes simplex virus, as a primary infection [CCP p751]."
+        },
+        {
+            "q": "How long does it last?",
+            "a": "7 to 10 days [CCP p751]."
+        },
+        {
+            "q": "Give the acyclovir regimen.",
+            "a": "15 mg/kg suspension five times daily for 7 days [CCP p751]."
+        },
+        {
+            "q": "What is the time limit for starting it?",
+            "a": "Within 3 days of onset [CCP p751]."
+        },
+        {
+            "q": "By how much did acyclovir shorten fever?",
+            "a": "From 3 days to 1 day [CCP p751]."
+        },
+        {
+            "q": "By how much were oral lesions shortened?",
+            "a": "From 10 days to 4 [CCP p751]."
+        },
+        {
+            "q": "Does acyclovir prevent recurrence?",
+            "a": "There is no clear clinical evidence [CCP p751]."
+        },
+        {
+            "q": "Which topical agent helps eating?",
+            "a": "Viscous lidocaine [CCP p751]."
+        },
+        {
+            "q": "When is periodontal therapy done?",
+            "a": "After acute symptoms subside [CCP p751]."
+        },
+        {
+            "q": "When is the patient referred?",
+            "a": "If not resolved in 2 weeks [CCP p751]."
+        },
+        {
+            "q": "When is the disease most contagious?",
+            "a": "When vesicles are present [CCP p753]."
+        },
+        {
+            "q": "What is herpetic whitlow?",
+            "a": "Herpetic infection of the clinician's finger [CCP p753]."
+        },
+        {
+            "q": "Name four triggers of recurrence.",
+            "a": "Dental treatment, sunlight, fever, stress [CCP p751]."
+        },
+        {
+            "q": "What does ECP give for herpes labialis?",
+            "a": "5% acyclovir or 3% penciclovir cream, three to five times a day [ECP p235]."
         }
     ]
 }

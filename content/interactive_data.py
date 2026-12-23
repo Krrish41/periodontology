@@ -7324,6 +7324,122 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Diabetes or immune defect (CCP p742)."
             }
         ]
+    },
+    "emerg_ch47_nug_treatment_visits": {
+        "title": "NUG Visit Guide",
+        "types": [
+            {
+                "name": "First visit",
+                "badge": "Swab, ultrasonic",
+                "hemodynamics": "Superficial only",
+                "summary": "No curettage, no surgery (CCP p747)."
+            },
+            {
+                "name": "Second visit",
+                "badge": "1-2 days",
+                "hemodynamics": "Gentle scaling",
+                "summary": "No pseudomembrane now (CCP p747)."
+            },
+            {
+                "name": "Third visit",
+                "badge": "About 5 days later",
+                "hemodynamics": "Root planing",
+                "summary": "Stop peroxide, teach plaque control (CCP p747)."
+            },
+            {
+                "name": "Surgery",
+                "badge": "After 4 weeks",
+                "hemodynamics": "Symptom free",
+                "summary": "Antibiotic cover if an emergency (CCP p747)."
+            }
+        ]
+    },
+    "emerg_ch47_nug_healing_recurrence": {
+        "title": "Recurrent NUG Review",
+        "types": [
+            {
+                "name": "Wrong diagnosis",
+                "badge": "Look for skin lesions",
+                "hemodynamics": "Biopsy",
+                "summary": "Desquamative gingivitis (CCP p750)."
+            },
+            {
+                "name": "Systemic disease",
+                "badge": "HIV, lymphoproliferative",
+                "hemodynamics": "Physician",
+                "summary": "Counsel on testing (CCP p750)."
+            },
+            {
+                "name": "Local factors",
+                "badge": "Calculus, pockets",
+                "hemodynamics": "Third molar flap",
+                "summary": "Finish the treatment (CCP p750)."
+            },
+            {
+                "name": "Compliance",
+                "badge": "Tobacco, stress, diet",
+                "hemodynamics": "Counsel, refer",
+                "summary": "Check plaque control (CCP p750)."
+            }
+        ]
+    },
+    "emerg_ch47_pericoronitis_treatment": {
+        "title": "Pericoronal Flap Decisions",
+        "types": [
+            {
+                "name": "Mild, acute",
+                "badge": "Flush, lift, clean",
+                "hemodynamics": "Warm water",
+                "summary": "Review occlusion (CCP p750)."
+            },
+            {
+                "name": "Fluctuant",
+                "badge": "Incise front to back",
+                "hemodynamics": "No. 15 blade",
+                "summary": "Gauze wick in ECP (CCP p750; ECP p237)."
+            },
+            {
+                "name": "Severe or toxic",
+                "badge": "Add antibiotic",
+                "hemodynamics": "Watch spread",
+                "summary": "Diffuse infiltration (CCP p750)."
+            },
+            {
+                "name": "Settled",
+                "badge": "Retain or extract",
+                "hemodynamics": "Eruption outlook",
+                "summary": "Excise flap with distal tissue (CCP p750-p751)."
+            }
+        ]
+    },
+    "emerg_ch47_herpetic_treatment": {
+        "title": "Herpetic Gingivostomatitis Plan",
+        "types": [
+            {
+                "name": "Within 3 days",
+                "badge": "Acyclovir 15 mg/kg",
+                "hemodynamics": "Five times, 7 days",
+                "summary": "Plus palliative care (CCP p751)."
+            },
+            {
+                "name": "After 3 days",
+                "badge": "Palliative care",
+                "hemodynamics": "NSAID, fluids and food",
+                "summary": "Acyclovir of limited value (CCP p751)."
+            },
+            {
+                "name": "Immunocompromised",
+                "badge": "Watch infection",
+                "hemodynamics": "Antibiotic sometimes",
+                "summary": "Physician involved (CCP p751)."
+            },
+            {
+                "name": "Beyond 2 weeks",
+                "badge": "Refer",
+                "hemodynamics": "Medical consultation",
+                "summary": "Unusual course (CCP p751)."
+            }
+        ]
     }
 }
 
@@ -16971,6 +17087,229 @@ COMPARISON_PAIRS = [
                 "Not stated here (extra: penicillin allergy)"
             ]
         ]
+    },
+    {
+        "id": "comp_first_vs_third_visit_in_nug",
+        "title": "First vs Third Visit in NUG",
+        "table": [
+            [
+                "**Feature**",
+                "**First visit**",
+                "**Third visit**"
+            ],
+            [
+                "**Aim**",
+                "Reduce microbes, remove necrotic tissue",
+                "Definitive plan and plaque control"
+            ],
+            [
+                "**Instrumentation**",
+                "Superficial calculus, ultrasonic",
+                "Scaling and root planing"
+            ],
+            [
+                "**Rinses**",
+                "Peroxide every 2 hours, chlorhexidine",
+                "Peroxide stopped, chlorhexidine 2 or 3 weeks"
+            ],
+            [
+                "**Brushing**",
+                "Surface debris only",
+                "Full plaque control"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ambulatory_vs_nonambulatory_patient",
+        "title": "Ambulatory vs Nonambulatory Patient",
+        "table": [
+            [
+                "**Feature**",
+                "**Ambulatory**",
+                "**Nonambulatory**"
+            ],
+            [
+                "**Systemic state**",
+                "No serious complications",
+                "Generalized complications"
+            ],
+            [
+                "**Place**",
+                "Clinic visits",
+                "Bed rest, bedside visit if needed"
+            ],
+            [
+                "**Antibiotic**",
+                "Only if indicated",
+                "Penicillin or metronidazole"
+            ]
+        ]
+    },
+    {
+        "id": "comp_good_healing_vs_shelflike_margin",
+        "title": "Good Healing vs Shelflike Margin",
+        "table": [
+            [
+                "**Feature**",
+                "**Good healing**",
+                "**Shelflike margin**"
+            ],
+            [
+                "**Interdental bone**",
+                "Kept",
+                "Lost"
+            ],
+            [
+                "**Papilla**",
+                "Refills",
+                "Entirely lost"
+            ],
+            [
+                "**Effect**",
+                "Self-cleansing contour",
+                "Plaque retention, poor esthetics"
+            ],
+            [
+                "**Treatment**",
+                "Plaque control",
+                "Plastic procedure or reshaping"
+            ]
+        ]
+    },
+    {
+        "id": "comp_local_therapy_vs_antibiotic_alone",
+        "title": "Local Therapy vs Antibiotic Alone",
+        "table": [
+            [
+                "**Feature**",
+                "**Local therapy**",
+                "**Antibiotic alone**"
+            ],
+            [
+                "**Removes the cause**",
+                "Yes",
+                "No"
+            ],
+            [
+                "**After stopping**",
+                "Lasting if chronic disease is treated",
+                "Pain may recur"
+            ],
+            [
+                "**Role**",
+                "Keystone",
+                "Adjunct in systemic cases"
+            ]
+        ]
+    },
+    {
+        "id": "comp_incorrect_vs_correct_flap_removal",
+        "title": "Incorrect vs Correct Flap Removal",
+        "table": [
+            [
+                "**Feature**",
+                "**Incorrect**",
+                "**Correct**"
+            ],
+            [
+                "**Tissue removed**",
+                "Occlusal tip only",
+                "Occlusal flap and distal tissue"
+            ],
+            [
+                "**Distal pocket**",
+                "Remains deep",
+                "Eliminated"
+            ],
+            [
+                "**Outcome**",
+                "Recurrence",
+                "Cleansable site"
+            ]
+        ]
+    },
+    {
+        "id": "comp_retain_vs_extract_the_third_molar",
+        "title": "Retain vs Extract the Third Molar",
+        "table": [
+            [
+                "**Feature**",
+                "**Retain**",
+                "**Extract**"
+            ],
+            [
+                "**Eruption outlook**",
+                "Good functional position likely",
+                "Unlikely"
+            ],
+            [
+                "**Procedure**",
+                "Flap excision",
+                "Early removal"
+            ],
+            [
+                "**Main concern**",
+                "Cleansable distal site",
+                "Bone loss distal to second molar"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nug_vs_acute_herpetic_gingivostomatitis_treatment",
+        "title": "NUG vs Acute Herpetic Gingivostomatitis: Treatment",
+        "table": [
+            [
+                "**Feature**",
+                "**NUG**",
+                "**Herpetic gingivostomatitis**"
+            ],
+            [
+                "**Cause**",
+                "Bacterial, impaired host",
+                "Herpes simplex virus"
+            ],
+            [
+                "**Main treatment**",
+                "Local debridement",
+                "Acyclovir within 3 days, palliative care"
+            ],
+            [
+                "**Antibiotic**",
+                "If lymphadenopathy or systemic signs",
+                "Only against opportunistic infection"
+            ],
+            [
+                "**Periodontal therapy**",
+                "Superficial cleaning at once",
+                "Postponed until symptoms subside"
+            ],
+            [
+                "**Contagious**",
+                "Not in this chapter",
+                "Yes, mainly with vesicles"
+            ]
+        ]
+    },
+    {
+        "id": "comp_diagnosis_before_vs_after_3_days",
+        "title": "Diagnosis before vs after 3 Days",
+        "table": [
+            [
+                "**Feature**",
+                "**Within 3 days**",
+                "**After 3 days**"
+            ],
+            [
+                "**Acyclovir**",
+                "Prescribe",
+                "Limited value if immunocompetent"
+            ],
+            [
+                "**Palliative care**",
+                "Yes",
+                "Yes"
+            ]
+        ]
     }
 ]
 
@@ -18381,6 +18720,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Good hygiene, no residual calculus, vital pulps.",
         "diagnosis": "Periodontitis refractory to treatment.",
         "viva_pearl": "Culture, change the antibiotic, consult the physician (CCP p741-p742)."
+    },
+    {
+        "id": "spot_nug_third_visit",
+        "title": "Shiny Red Margins without Pseudomembrane after NUG Treatment",
+        "clue": "Pain has gone; a few days after swabbing.",
+        "diagnosis": "Healing NUG, stage of re-epithelialization.",
+        "viva_pearl": "Start plaque control and treat the chronic disease now (CCP p747-p748)."
+    },
+    {
+        "id": "spot_partial_operculectomy",
+        "title": "Recurrent Pericoronitis after Trimming the Flap Tip",
+        "clue": "Deep pocket distal to a lower third molar.",
+        "diagnosis": "Incomplete flap excision.",
+        "viva_pearl": "Remove occlusal flap and distal tissue together (CCP p751)."
     }
 ]
 

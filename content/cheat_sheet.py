@@ -1656,6 +1656,26 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Prognosis | Poorer than chronic periodontitis `[p733]` | No longer poor `[p288]` | Both kept |
 | Full-mouth disinfection steps | Rinse 0.2% 2 minutes; pocket irrigation 1% `[p739]` | Rinse with antimicrobial; home irrigation `[p288]` | CCP gives strengths |
 | Low-dose doxycycline target | Collagenase and gelatinase `[p740]` | "Collagen and gelatinase" `[p294]` | ECP wording is probably a misprint |"""
+            },
+            {
+                "title": "70. Emergencies, Ch 47 Acute Gingival Disease: Doses, Days & Steps",
+                "content": """| Condition | Treatment | Source |
+|---|---|---|
+| **NUG, first visit** | Topical anesthetic 2-3 min, swab, ultrasonic; no curettage | `[CCP p747]` |
+| **NUG, antibiotic** | Only with nodes or systemic signs: amoxicillin 500 mg 6-hourly 10 days | `[CCP p747]` |
+| **NUG, rinse** | 3% peroxide with equal warm water, 2-hourly; chlorhexidine 0.12% twice daily | `[CCP p747]` |
+| **NUG, surgery** | After 4 weeks | `[CCP p747]` |
+| **Pericoronitis** | Flush, lift, clean; No. 15 blade if fluctuant | `[CCP p750]` |
+| **Flap excision** | Occlusal flap with distal tissue | `[CCP p751]` |
+| **Herpetic gingivostomatitis** | Acyclovir 15 mg/kg five times daily, 7 days, within 3 days | `[CCP p751]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Amoxicillin in NUG | 500 mg every 6 hours, 10 days `[p747]` | 500 mg thrice daily `[p233]` | Both kept |
+| Metronidazole in NUG | 500 mg twice daily, 7 days `[p747]` | 200 or 400 mg twice daily, 7 days `[p233]` | Both kept |
+| Interdental cleaning, first visit | Floss and interdental cleaners painful `[p747]` | Interdental aids recommended `[p233]` | Both kept |
+| Visits in NUG | Three `[p746-p747]` | Five `[p233]` | ECP splits follow-up |
+| Acyclovir course | 7 days `[p751]` | 5 to 7 days `[p235]` | Both kept |"""
             }
         ],
         "comparisons": [],
