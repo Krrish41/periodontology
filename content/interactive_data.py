@@ -8484,6 +8484,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Site closes itself (CCP p1185)."
             }
         ]
+    },
+    "impl_ch78_sinus_anatomy_planning": {
+        "title": "Plan by Bone Height",
+        "types": [
+            {
+                "name": "10 mm or more",
+                "badge": "No sinus lift needed",
+                "hemodynamics": "Standard implant",
+                "summary": "Indication starts below 10 mm (CCP p1189)."
+            },
+            {
+                "name": "5 mm to under 10 mm",
+                "badge": "Lift with implant",
+                "hemodynamics": "Same surgery",
+                "summary": "Stable in native bone (CCP p1191)."
+            },
+            {
+                "name": "Under 5 mm",
+                "badge": "Lift, then implant",
+                "hemodynamics": "About 6 months later",
+                "summary": "Some place with 1 mm (CCP p1191)."
+            },
+            {
+                "name": "Active sinus infection",
+                "badge": "Contraindicated",
+                "hemodynamics": "Treat first",
+                "summary": "Local factor (CCP p1189)."
+            }
+        ]
+    },
+    "impl_ch78_sinus_techniques": {
+        "title": "Pick the Approach",
+        "types": [
+            {
+                "name": "8 mm, flat floor",
+                "badge": "Osteotome",
+                "hemodynamics": "Gain up to about 4 mm",
+                "summary": "Crestal approach (CCP p1191)."
+            },
+            {
+                "name": "8 mm, septum at the site",
+                "badge": "Lateral window",
+                "hemodynamics": "Osteotome contraindicated",
+                "summary": "Floor will not fracture (CCP p1191)."
+            },
+            {
+                "name": "3 mm of bone",
+                "badge": "Lateral window",
+                "hemodynamics": "Large graft",
+                "summary": "More height (CCP p1191, p1195)."
+            },
+            {
+                "name": "Extensive tear",
+                "badge": "Abort and close",
+                "hemodynamics": "Retry later",
+                "summary": "Do not graft (CCP p1196)."
+            }
+        ]
+    },
+    "impl_ch78_vertical_augmentation": {
+        "title": "Ways to Gain Height",
+        "types": [
+            {
+                "name": "Up to 3 mm short",
+                "badge": "GBR",
+                "hemodynamics": "Membrane, graft",
+                "summary": "Predictable (CCP p1197)."
+            },
+            {
+                "name": "No donor site wanted",
+                "badge": "Distraction",
+                "hemodynamics": "Stretching",
+                "summary": "Native crest (CCP p1199)."
+            },
+            {
+                "name": "Induce bone",
+                "badge": "rhBMP-2",
+                "hemodynamics": "On a carrier",
+                "summary": "TGF-beta family (CCP p1199)."
+            },
+            {
+                "name": "Enrich an autograft",
+                "badge": "PRP",
+                "hemodynamics": "Centrifuged blood",
+                "summary": "Growth factors (CCP p1199)."
+            }
+        ]
     }
 }
 
@@ -20595,6 +20682,177 @@ COMPARISON_PAIRS = [
                 "Long time"
             ]
         ]
+    },
+    {
+        "id": "comp_simultaneous_vs_staged_implant_with_sinus_graft",
+        "title": "Simultaneous vs Staged Implant with Sinus Graft",
+        "table": [
+            [
+                "**Feature**",
+                "**Simultaneous**",
+                "**Staged**"
+            ],
+            [
+                "**Native bone**",
+                "About 5 mm or more",
+                "Too little for stability"
+            ],
+            [
+                "**Surgeries**",
+                "One",
+                "Two"
+            ],
+            [
+                "**Interval**",
+                "None",
+                "For example 6 months"
+            ],
+            [
+                "**Key condition**",
+                "Implant stable in native bone",
+                "Graft healed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_panoramic_film_vs_ct_for_sinus_septa",
+        "title": "Panoramic Film vs CT for Sinus Septa",
+        "table": [
+            [
+                "**Feature**",
+                "**Panoramic**",
+                "**CT or CBCT**"
+            ],
+            [
+                "**Reliability for septa**",
+                "26.5% false diagnosis",
+                "Preferred method"
+            ],
+            [
+                "**Internal anatomy**",
+                "Limited",
+                "Much better"
+            ],
+            [
+                "**Lateral wall vessels**",
+                "Not shown as a use",
+                "Can be identified"
+            ]
+        ]
+    },
+    {
+        "id": "comp_osteotome_vs_lateral_window_sinus_elevation",
+        "title": "Osteotome vs Lateral Window Sinus Elevation",
+        "table": [
+            [
+                "**Feature**",
+                "**Osteotome (crestal)**",
+                "**Lateral window**"
+            ],
+            [
+                "**Native height**",
+                "More than 7, less than 10 mm",
+                "Less, or more gain needed"
+            ],
+            [
+                "**Gain**",
+                "Average 3.8 mm; useful to about 4 mm",
+                "Larger"
+            ],
+            [
+                "**Access**",
+                "Through the implant site",
+                "Antrostomy in the lateral wall"
+            ],
+            [
+                "**Membrane seen**",
+                "No (extra: closed method)",
+                "Yes, lifted by hand instruments"
+            ],
+            [
+                "**Special contraindication**",
+                "Sloped floor, septa",
+                "None added"
+            ],
+            [
+                "**Patient discomfort**",
+                "Mallet tapping",
+                "Not noted"
+            ]
+        ]
+    },
+    {
+        "id": "comp_small_vs_extensive_membrane_perforation",
+        "title": "Small vs Extensive Membrane Perforation",
+        "table": [
+            [
+                "**Feature**",
+                "**Small**",
+                "**Extensive**"
+            ],
+            [
+                "**Action**",
+                "Resorbable membrane over the hole",
+                "Abort and close"
+            ],
+            [
+                "**Graft**",
+                "Packed carefully",
+                "Postponed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_vertical_gbr_vs_distraction_osteogenesis",
+        "title": "Vertical GBR vs Distraction Osteogenesis",
+        "table": [
+            [
+                "**Feature**",
+                "**Vertical GBR**",
+                "**Distraction osteogenesis**"
+            ],
+            [
+                "**Method**",
+                "Graft under titanium-reinforced membrane",
+                "Stretching across a bone cut"
+            ],
+            [
+                "**Donor site**",
+                "Usually needed",
+                "Not needed"
+            ],
+            [
+                "**Crest**",
+                "Regenerated bone",
+                "Native bone"
+            ],
+            [
+                "**Horizontal gain**",
+                "Possible",
+                "Limited, one direction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bmp_vs_platelet_rich_plasma",
+        "title": "BMP vs Platelet-Rich Plasma",
+        "table": [
+            [
+                "**Feature**",
+                "**rhBMP-2**",
+                "**PRP**"
+            ],
+            [
+                "**Action**",
+                "Osteoinductive",
+                "Supplies growth factors"
+            ],
+            [
+                "**Used with**",
+                "Carrier, membrane",
+                "Autologous bone graft"
+            ]
+        ]
     }
 ]
 
@@ -22166,6 +22424,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Seen on reflecting the flap.",
         "diagnosis": "Monocortical block graft.",
         "viva_pearl": "Remove screws after about 6 months (CCP p1178)."
+    },
+    {
+        "id": "spot_sinus_osteotome_concave",
+        "title": "Row of Blunt Cylindrical Hand Instruments, Some Bent",
+        "clue": "Tapped with a mallet at the maxillary crest.",
+        "diagnosis": "Osteotomes, straight and offset.",
+        "viva_pearl": "Fracture the sinus floor inward (CCP p1191, p1194)."
+    },
+    {
+        "id": "spot_sinus_septum_ct",
+        "title": "Bony Partition Rising from the Sinus Floor on CT",
+        "clue": "Implant planned at the first molar.",
+        "diagnosis": "Maxillary sinus septum.",
+        "viva_pearl": "Raises the risk of membrane perforation (CCP p1189, p1196)."
     }
 ]
 

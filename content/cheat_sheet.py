@@ -1896,6 +1896,29 @@ Points that do not agree inside **CCP Reference**:
 | Healing before loading | 4 and 6 months `[p1173]` | 2 to 4 and 4 to 6 months `[p1162]` |
 | No appliance over the wound | 2 to 3 weeks `[p1177]` | 2 weeks or more `[p1177]` |
 | DFDBA | Osteoinductive `[p1175]` | Not osteoinductive `[p1175]` |"""
+            },
+            {
+                "title": "81. Implants, Ch 78 Sinus Lift, Vertical Gain & Growth Factors",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Sinus lift** | Height under 10 mm; Boyne and James 1980 | `[CCP p1188-p1189]` |
+| **Septa** | Up to 35.9%; second premolar to first molar; CT preferred | `[CCP p1189]` |
+| **Orifice** | Superomedial, to the middle meatus | `[CCP p1190]` |
+| **Same-day implant** | 5 mm of native bone | `[CCP p1191]` |
+| **Osteotome** | More than 7, less than 10 mm; mean gain 3.8 mm | `[CCP p1191]` |
+| **Lateral window** | Most effective access; new roof from the bony wall | `[CCP p1195]` |
+| **Complications** | Tear up to 60%, infection up to 10% | `[CCP p1196]` |
+| **Vertical GBR** | About 3 mm; autograft plus titanium-reinforced membrane | `[CCP p1197]` |
+| **Distraction** | Ilizarov; no donor site; one direction | `[CCP p1197, p1199]` |
+| **BMP, PRP** | TGF-beta superfamily; own platelets | `[CCP p1199]` |
+
+Points that do not agree inside **CCP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Bone for simultaneous implant | Minimum 5 mm `[p1191, p1197]` | As little as 1 mm `[p1191]` |
+| DFDBA | Osteoinductive potential `[p1191]` | Not osteoinductive `[p1175]` |
+| Vertical gain | About 3 mm predictable `[p1197]` | More than 5 mm in one case `[p1198]` |"""
             }
         ],
         "comparisons": [],

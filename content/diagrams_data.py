@@ -14220,6 +14220,504 @@ _SCHEMATICS = {
 <rect x="426.667" y="342" width="197.333" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
 <text x="525.333" y="363.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Against</text>
 <text x="525.333" y="375.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Long healing time</text>
+</svg>""",
+    "impl_ch78_sinus_anatomy_planning": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Maxillary Sinus in Frontal Section (after CCP p1189-p1190)</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Diagram of one side; the medial wall faces the nose</text>
+<path d="M200,60 H450 V330 H200 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4" />
+<path d="M285,66 H440 Q444,118 370,122 Q300,120 285,66 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2" />
+<text x="368" y="96" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Orbit</text>
+<path d="M200,130 H262 V292 H200 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2" />
+<text x="228" y="226" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Nasal</text>
+<text x="228" y="238.5" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">cavity</text>
+<path d="M280,140 Q340,132 436,176 Q420,240 392,292 Q372,300 356,290 Q340,304 320,292 Q286,280 280,230 Z" fill="#ffffff" stroke="#be123c" stroke-width="3" />
+<path d="M200,196 Q236,184 240,204 Q236,216 200,212" fill="#fda4af" stroke="#be123c" stroke-width="1.2" />
+<rect x="258" y="158" width="26" height="9" fill="#ffffff" stroke="#be123c" stroke-width="1.4" rx="0" />
+<text x="348" y="210" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Maxillary sinus</text>
+<path d="M352,290 V262 Q356,254 360,262 V290 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" />
+<path d="M322,340 Q318,300 332,302 L340,320 L352,302 Q360,300 356,340 Z" fill="#fff" stroke="#334155" stroke-width="1.2" />
+<path d="M316,340 H362 V366 Q339,374 316,366 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<rect x="12" y="60" width="138" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="81" y="76" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Orifice</text>
+<text x="81" y="88" font-size="8.5" fill="#1e293b" text-anchor="middle">High and medial;</text>
+<text x="81" y="99" font-size="8.5" fill="#1e293b" text-anchor="middle">to the middle meatus</text>
+<line x1="150" y1="90" x2="258" y2="160" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="258,160 253.8,153.7 250.5,158.7" fill="#b91c1c"/>
+<rect x="12" y="150" width="138" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="81" y="171.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Base</text>
+<text x="81" y="183.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Lateral nasal wall</text>
+<line x1="150" y1="172" x2="268" y2="188" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="268,188 261.5,184.1 260.7,190.0" fill="#0369a1"/>
+<rect x="12" y="220" width="156" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="90" y="236" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Septum</text>
+<text x="90" y="248" font-size="8.5" fill="#1e293b" text-anchor="middle">Up to 35.9 percent;</text>
+<text x="90" y="259" font-size="8.5" fill="#1e293b" text-anchor="middle">mostly premolar to molar</text>
+<line x1="166" y1="250" x2="352" y2="276" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="352,276 345.5,272.1 344.7,278.0" fill="#b45309"/>
+<rect x="486" y="60" width="142" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="557" y="81.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Roof</text>
+<text x="557" y="93.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Floor of the orbit</text>
+<line x1="486" y1="84" x2="412" y2="146" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="412,146 419.3,143.8 415.4,139.2" fill="#0369a1"/>
+<rect x="486" y="130" width="142" height="48" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="557" y="151.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Apex</text>
+<text x="557" y="163.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Zygomatic arch</text>
+<line x1="486" y1="152" x2="438" y2="176" stroke="#0b3a5b" stroke-width="1.6"/>
+<polygon points="438,176 445.6,175.6 442.9,170.2" fill="#0b3a5b"/>
+<rect x="486" y="200" width="142" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="557" y="221.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Schneiderian lining</text>
+<text x="557" y="233.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Ciliated, vascular</text>
+<line x1="486" y1="222" x2="418" y2="240" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="418,240 425.5,241.1 424.0,235.3" fill="#b91c1c"/>
+<rect x="486" y="270" width="142" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="557" y="286" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Floor</text>
+<text x="557" y="298" font-size="8.5" fill="#1e293b" text-anchor="middle">Below nasal level; close</text>
+<text x="557" y="309" font-size="8.5" fill="#1e293b" text-anchor="middle">to molar roots</text>
+<line x1="486" y1="294" x2="398" y2="292" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="398,292 404.9,295.2 405.1,289.2" fill="#b45309"/>
+<rect x="12" y="300" width="176" height="62" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="100" y="323" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Bone height below 10 mm</text>
+<text x="100" y="335" font-size="8.5" fill="#1e293b" text-anchor="middle">5 mm or more: implant now</text>
+<text x="100" y="346" font-size="8.5" fill="#1e293b" text-anchor="middle">Less: graft, wait 6 months</text>
+</svg>""",
+    "impl_ch78_sinus_techniques": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two Ways to Lift the Sinus Floor (after CCP p1191, p1195)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">The schneiderian membrane (red line) must stay intact in both</text>
+<text x="160" y="54" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">A. Osteotome, through the crest</text>
+<text x="480" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">B. Lateral window</text>
+<path d="M50,74 V270 H270 V74" fill="#fff" stroke="#b45309" stroke-width="1.4" />
+<rect x="50" y="214" width="220" height="56" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<path d="M50,74 H58 V214 H50 Z M262,74 H270 V214 H262 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" />
+<path d="M60,212 H118 Q128,164 160,162 Q192,164 202,212 H260" fill="#fff7ed" stroke="#be123c" stroke-width="3" />
+<circle cx="138" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="147" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="156" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="174" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="183" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="142.5" cy="187.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="151.5" cy="187.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="160.5" cy="187.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="169.5" cy="187.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="178.5" cy="187.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="138" cy="194.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="147" cy="194.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="156" cy="194.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="194.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="174" cy="194.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="183" cy="194.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="142.5" cy="201.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="151.5" cy="201.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="160.5" cy="201.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="169.5" cy="201.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="178.5" cy="201.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="138" cy="208.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="147" cy="208.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="156" cy="208.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="208.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="174" cy="208.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="183" cy="208.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<rect x="148" y="214" width="24" height="56" fill="#fff" stroke="#92400e" stroke-width="1.2" rx="0" />
+<path d="M118,212 L144,202 M202,212 L176,202" fill="none" stroke="#b45309" stroke-width="5" />
+<rect x="151" y="216" width="18" height="86" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<line x1="196" y1="300" x2="196" y2="270" stroke="#b91c1c" stroke-width="2"/>
+<polygon points="196,270 193.0,277.0 199.0,277.0" fill="#b91c1c"/>
+<text x="236" y="292" font-size="9.5" fill="#b91c1c" text-anchor="middle">Mallet</text>
+<text x="160" y="110" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sinus</text>
+<text x="160" y="150" font-size="9" fill="#be123c" text-anchor="middle" font-weight="bold">Membrane lifted</text>
+<text x="96" y="250" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">7 to 10 mm</text>
+<path d="M380,74 V270 H600 V74" fill="#fff" stroke="#b45309" stroke-width="1.4" />
+<rect x="380" y="240" width="220" height="30" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<path d="M380,74 H388 V240 H380 Z M592,74 H600 V122 H592 Z M592,212 H600 V240 H592 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" />
+<circle cx="396" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="416" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="426" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="436" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="446" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="456" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="466" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="476" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="486" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="496" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="506" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="516" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="526" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="536" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="546" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="556" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="566" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="576" cy="164" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="401" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="411" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="421" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="431" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="441" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="451" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="461" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="471" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="481" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="491" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="501" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="511" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="521" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="531" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="541" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="551" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="561" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="571" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="581" cy="172" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="396" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="416" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="426" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="436" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="446" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="456" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="466" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="476" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="486" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="496" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="506" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="516" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="526" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="536" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="546" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="556" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="566" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="576" cy="180" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="401" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="411" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="421" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="431" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="441" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="451" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="461" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="471" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="481" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="491" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="501" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="511" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="521" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="531" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="541" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="551" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="561" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="571" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="581" cy="188" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="396" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="416" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="426" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="436" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="446" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="456" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="466" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="476" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="486" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="496" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="506" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="516" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="526" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="536" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="546" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="556" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="566" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="576" cy="196" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="401" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="411" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="421" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="431" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="441" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="451" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="461" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="471" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="481" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="491" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="501" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="511" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="521" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="531" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="541" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="551" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="561" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="571" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="581" cy="204" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="396" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="416" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="426" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="436" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="446" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="456" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="466" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="476" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="486" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="496" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="506" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="516" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="526" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="536" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="546" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="556" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="566" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="576" cy="212" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="401" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="411" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="421" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="431" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="441" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="451" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="461" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="471" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="481" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="491" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="501" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="511" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="521" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="531" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="541" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="551" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="561" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="571" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="581" cy="220" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="396" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="416" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="426" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="436" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="446" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="456" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="466" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="476" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="486" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="496" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="506" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="516" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="526" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="536" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="546" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="556" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="566" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="576" cy="228" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<path d="M390,238 V160 Q392,150 402,150 H500 L592,136" fill="none" stroke="#be123c" stroke-width="3" />
+<line x1="500" y1="156" x2="590" y2="142" stroke="#b45309" stroke-width="7"/>
+<path d="M604,126 V210" fill="none" stroke="#15803d" stroke-width="4" />
+<text x="480" y="110" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sinus</text>
+<text x="545" y="130" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">Bony window = new roof</text>
+<text x="490" y="204" font-size="10.5" fill="#92400e" text-anchor="middle" font-weight="bold">Graft</text>
+<text x="560" y="290" font-size="9" fill="#15803d" text-anchor="middle">Barrier membrane</text>
+<text x="560" y="301.5" font-size="9" fill="#15803d" text-anchor="middle">over the window</text>
+<line x1="592" y1="280" x2="604" y2="214" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="604,214 599.8,220.4 605.7,221.4" fill="#15803d"/>
+<rect x="16" y="316" width="197.333" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="114.667" y="335" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Osteotome</text>
+<text x="114.667" y="347" font-size="8.5" fill="#1e293b" text-anchor="middle">Gain about 4 mm at most;</text>
+<text x="114.667" y="358" font-size="8.5" fill="#1e293b" text-anchor="middle">no sloped floor, no septa</text>
+<rect x="221.333" y="316" width="197.333" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="320" y="335" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Lateral window</text>
+<text x="320" y="347" font-size="8.5" fill="#1e293b" text-anchor="middle">Fill medial, front and back</text>
+<text x="320" y="358" font-size="8.5" fill="#1e293b" text-anchor="middle">before drilling</text>
+<rect x="426.667" y="316" width="197.333" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="525.333" y="335" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Perforation, up to 60 percent</text>
+<text x="525.333" y="347" font-size="8.5" fill="#1e293b" text-anchor="middle">Small: patch with membrane</text>
+<text x="525.333" y="358" font-size="8.5" fill="#1e293b" text-anchor="middle">Extensive: stop and close</text>
+</svg>""",
+    "impl_ch78_vertical_augmentation": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gaining Height: Vertical GBR and Distraction (after CCP p1197-p1199)</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Both images: sections or side views of a low mandibular ridge</text>
+<text x="160" y="54" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">A. Vertical guided bone regeneration</text>
+<text x="480" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">B. Distraction osteogenesis</text>
+<rect x="50" y="190" width="220" height="90" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="50" y="190" width="220" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<path d="M80,190 V112 Q82,100 96,100 H224 Q238,100 240,112 V190" fill="#fff7ed" stroke="#0369a1" stroke-width="4" />
+<circle cx="90" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="100" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="110" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="120" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="130" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="140" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="150" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="160" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="170" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="180" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="190" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="200" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="210" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="220" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="230" cy="112" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="95" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="105" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="115" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="125" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="145" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="155" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="175" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="185" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="195" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="205" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="215" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="225" cy="120" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="90" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="100" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="110" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="120" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="130" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="140" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="150" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="160" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="170" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="180" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="190" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="200" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="210" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="220" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="230" cy="128" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="95" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="105" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="115" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="125" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="145" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="155" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="175" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="185" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="195" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="205" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="215" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="225" cy="136" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="90" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="100" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="110" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="120" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="130" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="140" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="150" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="160" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="170" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="180" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="190" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="200" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="210" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="220" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="230" cy="144" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="95" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="105" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="115" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="125" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="145" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="155" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="175" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="185" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="195" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="205" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="215" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="225" cy="152" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="90" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="100" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="110" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="120" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="130" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="140" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="150" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="160" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="170" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="180" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="190" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="200" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="210" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="220" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="230" cy="160" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="95" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="105" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="115" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="125" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="145" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="155" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="175" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="185" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="195" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="205" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="215" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="225" cy="168" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="90" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="100" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="110" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="120" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="130" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="140" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="150" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="160" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="170" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="180" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="190" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="200" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="210" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="220" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="230" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="95" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="105" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="115" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="125" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="145" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="155" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="165" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="175" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="185" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="195" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="205" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="215" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="225" cy="184" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<path d="M147.0,122.0 L141.0,127.2 L147.0,132.4 L141.0,137.6 L147.0,142.8 L141.0,147.9 L147.0,153.1 L141.0,158.3 L147.0,163.5 L141.0,168.7 L147.0,173.9 L141.0,179.1 L147.0,184.3 L141.0,189.5 L147.0,194.6 L141.0,199.8 L147.0,205.0 L141.0,210.2 L147.0,215.4 L141.0,220.6 L149.6,232.0 L170.4,232.0 L179.0,220.6 L173.0,215.4 L179.0,210.2 L173.0,205.0 L179.0,199.8 L173.0,194.6 L179.0,189.5 L173.0,184.3 L179.0,179.1 L173.0,173.9 L179.0,168.7 L173.0,163.5 L179.0,158.3 L173.0,153.1 L179.0,147.9 L173.0,142.8 L179.0,137.6 L173.0,132.4 L179.0,127.2 L173.0,122.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<rect x="148" y="114" width="24" height="9" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<line x1="96" y1="188" x2="96" y2="210" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="112" y1="188" x2="112" y2="210" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="208" y1="188" x2="208" y2="210" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="224" y1="188" x2="224" y2="210" stroke="#b91c1c" stroke-width="2.4"/>
+<text x="160" y="90" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Titanium-reinforced membrane</text>
+<text x="108" y="236" font-size="9" fill="#b91c1c" text-anchor="middle">Holes for blood</text>
+<circle cx="196" cy="268" r="6" fill="#fff" stroke="#b91c1c" stroke-width="1.2" />
+<text x="234" y="272" font-size="9" fill="#1e293b" text-anchor="middle">Canal</text>
+<rect x="370" y="200" width="220" height="80" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="400" y="100" width="160" height="42" fill="#fcd34d" stroke="#b45309" stroke-width="1.6" rx="0" />
+<rect x="400" y="142" width="160" height="58" fill="#dcfce7" stroke="#15803d" stroke-width="1" rx="0" stroke-dasharray="4 3"/>
+<rect x="474" y="84" width="12" height="150" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<rect x="446" y="112" width="68" height="10" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<rect x="446" y="216" width="68" height="10" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<text x="424" y="126" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Native</text>
+<text x="436" y="174" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">New bone</text>
+<line x1="578" y1="196" x2="578" y2="108" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="578,108 575.0,115.0 581.0,115.0" fill="#b91c1c"/>
+<text x="604" y="156" font-size="9" fill="#b91c1c" text-anchor="middle">One</text>
+<text x="604" y="167.5" font-size="9" fill="#b91c1c" text-anchor="middle">way</text>
+<text x="604" y="179" font-size="9" fill="#b91c1c" text-anchor="middle">only</text>
+<rect x="16" y="296" width="146" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="89" y="315" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Vertical GBR</text>
+<text x="89" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">Up to 3 mm predictable;</text>
+<text x="89" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">graft plus membrane</text>
+<rect x="170" y="296" width="146" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="243" y="315" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Distraction</text>
+<text x="243" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">No donor site;</text>
+<text x="243" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">native bone at the crest</text>
+<rect x="324" y="296" width="146" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5" />
+<text x="397" y="315" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">rhBMP-2</text>
+<text x="397" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">TGF-beta superfamily;</text>
+<text x="397" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">induces bone</text>
+<rect x="478" y="296" width="146" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="551" y="315" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">PRP</text>
+<text x="551" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">Own platelets, mixed</text>
+<text x="551" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">with autograft</text>
 </svg>"""
 }
 
@@ -30846,6 +31344,188 @@ FLASHCARDS = {
         {
             "q": "What is done if the labial bone is missing?",
             "a": "Bone graft at the time of extraction [CCP p1186]."
+        }
+    ],
+    "impl_ch78_sinus_anatomy_planning": [
+        {
+            "q": "What is the primary indication for sinus elevation?",
+            "a": "Posterior maxillary bone height less than 10 mm [CCP p1189]."
+        },
+        {
+            "q": "Who first described sinus grafting for an implant?",
+            "a": "Boyne and James, 1980 [CCP p1188]."
+        },
+        {
+            "q": "What did the 1996 Consensus Conference conclude?",
+            "a": "Sinus grafting with implants is highly predictable and bone substitutes are effective [CCP p1188-p1189]."
+        },
+        {
+            "q": "Name four local contraindications.",
+            "a": "Sinus tumor, sinus infection, severe chronic sinusitis, chronic topical steroid use [CCP p1189]."
+        },
+        {
+            "q": "What is the shape of the maxillary sinus?",
+            "a": "A pyramid with its base at the lateral nasal wall and apex in the zygomatic arch [CCP p1189]."
+        },
+        {
+            "q": "What lines the sinus?",
+            "a": "The schneiderian membrane, a ciliated respiratory mucosa [CCP p1189]."
+        },
+        {
+            "q": "How often are septa present?",
+            "a": "In up to 35.9% of sinuses [CCP p1189]."
+        },
+        {
+            "q": "Where are septa most common?",
+            "a": "Between the second premolar and first molar [CCP p1189]."
+        },
+        {
+            "q": "How good is a panoramic film for septa?",
+            "a": "Not reliable, 26.5% false diagnosis [CCP p1189]."
+        },
+        {
+            "q": "Where does the sinus drain?",
+            "a": "Into the middle meatus through the semilunar hiatus [CCP p1190]."
+        },
+        {
+            "q": "Where is the orifice?",
+            "a": "On the superomedial aspect [CCP p1190]."
+        },
+        {
+            "q": "Which roots are closest to the floor?",
+            "a": "First and second maxillary molars [CCP p1190]."
+        },
+        {
+            "q": "What is the arterial supply?",
+            "a": "Superior alveolar branches of the maxillary artery, with some from the greater palatine [CCP p1190]."
+        },
+        {
+            "q": "How much bone is needed for a simultaneous implant?",
+            "a": "A minimum of 5 mm is suggested [CCP p1191]."
+        },
+        {
+            "q": "Why look for vessels in the lateral wall?",
+            "a": "Cutting a medium or large one can cause serious bleeding [CCP p1191, p1196]."
+        }
+    ],
+    "impl_ch78_sinus_techniques": [
+        {
+            "q": "Name the four entries to the sinus.",
+            "a": "Superior lateral, middle lateral, inferior lateral and crestal [CCP p1190-p1191]."
+        },
+        {
+            "q": "Where is the Caldwell-Luc opening?",
+            "a": "Superior lateral wall, just anterior to the zygomatic arch [CCP p1190]."
+        },
+        {
+            "q": "What native bone height suits osteotomes?",
+            "a": "More than 7 mm and less than 10 mm [CCP p1191]."
+        },
+        {
+            "q": "How close to the floor is the site drilled?",
+            "a": "About 2 to 3 mm [CCP p1191]."
+        },
+        {
+            "q": "What is the average gain with osteotomes?",
+            "a": "3.8 mm [CCP p1191]."
+        },
+        {
+            "q": "Name two anatomic contraindications to osteotomes.",
+            "a": "Acutely sloped floor and septa [CCP p1191]."
+        },
+        {
+            "q": "Why must the patient open wide?",
+            "a": "The osteotome must enter along the implant axis [CCP p1194]."
+        },
+        {
+            "q": "Which technique is probably most effective?",
+            "a": "The lateral window [CCP p1195]."
+        },
+        {
+            "q": "What can the cut bony window become?",
+            "a": "The superior wall of the graft space [CCP p1195]."
+        },
+        {
+            "q": "Which areas are grafted before placing implants?",
+            "a": "Medial, anterior and posterior [CCP p1195]."
+        },
+        {
+            "q": "How often is the membrane perforated?",
+            "a": "Up to 60% [CCP p1196]."
+        },
+        {
+            "q": "How is a small perforation managed?",
+            "a": "Resorbable membrane over the opening and careful packing [CCP p1196]."
+        },
+        {
+            "q": "How is an extensive tear managed?",
+            "a": "Abort, close and try again later [CCP p1196]."
+        },
+        {
+            "q": "What is the infection rate?",
+            "a": "Up to 10% [CCP p1196]."
+        },
+        {
+            "q": "What must be ready for bleeding?",
+            "a": "Bone wax and topical hemostatic agents [CCP p1196]."
+        }
+    ],
+    "impl_ch78_vertical_augmentation": [
+        {
+            "q": "Which direction of augmentation is hardest?",
+            "a": "Vertical [CCP p1197]."
+        },
+        {
+            "q": "Why did onlay blocks fail?",
+            "a": "Severe resorption and graft displacement [CCP p1197]."
+        },
+        {
+            "q": "How much vertical gain is predictable with membrane and clot?",
+            "a": "Up to about 3 mm [CCP p1197]."
+        },
+        {
+            "q": "What is the current technique for vertical GBR?",
+            "a": "Autogenous graft with a nonresorbable titanium-reinforced membrane [CCP p1197]."
+        },
+        {
+            "q": "How much graft volume does a membrane preserve?",
+            "a": "70% or more [CCP p1197]."
+        },
+        {
+            "q": "What margin is left between membrane and mental foramen?",
+            "a": "At least 2 mm [CCP p1198]."
+        },
+        {
+            "q": "Who introduced distraction osteogenesis?",
+            "a": "Ilizarov [CCP p1197]."
+        },
+        {
+            "q": "What is distraction osteogenesis?",
+            "a": "Generating new bone by stretching [CCP p1197]."
+        },
+        {
+            "q": "Give two advantages of distraction.",
+            "a": "No donor site and native bone at the crest [CCP p1199]."
+        },
+        {
+            "q": "Give its main disadvantage.",
+            "a": "Current devices move in one direction only [CCP p1199]."
+        },
+        {
+            "q": "To which superfamily do BMPs belong?",
+            "a": "Transforming growth factor beta [CCP p1199]."
+        },
+        {
+            "q": "What is PRP?",
+            "a": "Autologous platelet concentrate rich in platelet-derived and transforming growth factors [CCP p1199]."
+        },
+        {
+            "q": "How is PRP obtained?",
+            "a": "By centrifuging the patient's own blood [CCP p1199]."
+        },
+        {
+            "q": "With which graft is PRP used?",
+            "a": "Autologous bone [CCP p1199]."
         }
     ]
 }
