@@ -1592,6 +1592,30 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Treatment around menses | Closer monitoring, rinses, recall `[p678]` | No active treatment `[p152]` | CCP is fuller |
 | Wedge height | 6 inches `[p682]`; 5 to 6 inches `[p705]` | Not given | Differs inside CCP |
 | Calcium after menopause | 1500 mg/day in text; 1000 on estrogen in box `[p686]` | Not given | Differs inside CCP |"""
+            },
+            {
+                "title": "67. Special Patients, Ch 44 Medically Compromised: Limits, Doses & Doubtful Print",
+                "content": """| Condition | Key limit or dose | Source |
+|---|---|---|
+| **Hypertension** | Over 180/110: emergencies only; epinephrine 1:100,000 or weaker | `[CCP p692]` |
+| **Angina** | Nitroglycerin 0.3 to 0.6 mg, up to 3 tablets | `[CCP p693-p694]` |
+| **Infarction, stroke** | Wait 6 months | `[CCP p694, p697]` |
+| **Endocarditis** | Amoxicillin 2.0 g; clindamycin 600 mg; 1 hour before | `[CCP p696]` |
+| **Diabetes** | HbA1c under 10% before surgery; 15 g sugar | `[CCP p698-p699]` |
+| **Adrenal crisis** | Hydrocortisone 100 mg | `[CCP p701]` |
+| **Hemodialysis** | Day after dialysis | `[CCP p701]` |
+| **Chemotherapy** | White cells over 2000/mm3 | `[CCP p703]` |
+| **Radiation** | Extract 2 weeks before | `[CCP p704]` |
+| **Warfarin** | INR under 3.0, 2.0 to 2.5, 1.5 to 2.0 | `[CCP p707]` |
+| **Platelets** | Scaling over 60,000; surgery over 80,000 | `[CCP p708]` |
+
+| Doubtful print or conflict | As printed | Reading |
+|---|---|---|
+| Emergency-only diastolic | 100 in table `[CCP p691]` | 110 in text `[CCP p692]` |
+| Adrenal crisis sign | Hypertension `[CCP p700]` | Text says vascular collapse: hypotension |
+| Urea nitrogen, creatinine | Do not treat if under 60 or 1.5 `[CCP p701]` | Signs look reversed |
+| Platelets in liver disease | Less than 80,000 `[CCP p707]` | More than 80,000 `[CCP p708]` |
+| Leukemia bleeding | Pressure, topical agents `[CCP p708]` | Peroxide, thrombin, 15 to 20 minutes `[ECP p224]` |"""
             }
         ],
         "comparisons": [],

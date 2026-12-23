@@ -11930,6 +11930,327 @@ _SCHEMATICS = {
 <line x1="334" y1="306" x2="606" y2="306" stroke="#475569" stroke-width="1.4"/>
 <text x="467" y="350" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Calcium, mg/day</text>
 <text x="155" y="322" font-size="9" fill="#1e293b" text-anchor="middle">Extrasoft brush, gentle debridement</text>
+</svg>""",
+    "emerg_ch44_cardiovascular": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blood Pressure Limits and the Angina Ladder (after CCP p691-p694)</text>
+<text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Six months&#x27; wait after myocardial infarction and after stroke</text>
+<text x="150" y="52" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blood pressure, mm Hg</text>
+<rect x="16" y="62" width="268" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="150" y="85" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">180/110 and above</text>
+<text x="150" y="100" font-size="8.5" fill="#1e293b" text-anchor="middle">Emergency care only, refer now</text>
+<rect x="16" y="116" width="268" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2"/>
+<text x="150" y="139" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Stage 2: 160/100 and above</text>
+<text x="150" y="154" font-size="8.5" fill="#1e293b" text-anchor="middle">Selective care, low stress</text>
+<rect x="16" y="170" width="268" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="150" y="193" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Stage 1: 140 to 159 / 90 to 99</text>
+<text x="150" y="208" font-size="8.5" fill="#1e293b" text-anchor="middle">Routine medical referral</text>
+<rect x="16" y="224" width="268" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2"/>
+<text x="150" y="247" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Prehypertension: 120 to 139 / 80 to 89</text>
+<text x="150" y="262" font-size="8.5" fill="#1e293b" text-anchor="middle">Monitor each visit</text>
+<rect x="16" y="278" width="268" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+<text x="150" y="301" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Normal: under 120/80</text>
+<text x="150" y="316" font-size="8.5" fill="#1e293b" text-anchor="middle">No change</text>
+<text x="470" y="52" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Chest pain in the chair</text>
+<rect x="320" y="62" width="304" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="79.7" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Stop; reassure; oxygen, reclined</text>
+<text x="472.0" y="91.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Loosen garments</text>
+<line x1="472" y1="106" x2="472" y2="118" stroke="#475569" stroke-width="1.6"/><polygon points="472,118 469.1,111.6 474.9,111.6" fill="#475569"/>
+<rect x="320" y="120" width="304" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="137.7" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Nitroglycerin 1: 0.3 to 0.6 mg sublingual</text>
+<text x="472.0" y="149.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Relief in 3 minutes: finish early</text>
+<line x1="472" y1="164" x2="472" y2="176" stroke="#475569" stroke-width="1.6"/><polygon points="472,176 469.1,169.6 474.9,169.6" fill="#475569"/>
+<rect x="320" y="178" width="304" height="42" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="195.7" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Nitroglycerin 2</text>
+<text x="472.0" y="207.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Vital signs, call the physician</text>
+<line x1="472" y1="222" x2="472" y2="234" stroke="#475569" stroke-width="1.6"/><polygon points="472,234 469.1,227.6 474.9,227.6" fill="#475569"/>
+<rect x="320" y="236" width="304" height="42" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="253.7" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Nitroglycerin 3</text>
+<text x="472.0" y="265.6" font-size="8.5" fill="#1e293b" text-anchor="middle">3 minutes after the second</text>
+<line x1="472" y1="280" x2="472" y2="292" stroke="#475569" stroke-width="1.6"/><polygon points="472,292 469.1,285.6 474.9,285.6" fill="#475569"/>
+<rect x="320" y="294" width="304" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="311.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">No relief: probable infarction</text>
+<text x="472.0" y="323.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Nearest emergency facility</text>
+<rect x="16" y="344" width="608" height="38" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="359.6" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Local anesthetic</text>
+<text x="320.0" y="371.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Epinephrine 1:100,000 or weaker, smallest dose, aspirate; care with propranolol and nadolol</text>
+</svg>""",
+    "emerg_ch44_endocarditis_prophylaxis": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Antibiotic Cover for Endocarditis Risk (after CCP p695-p696)</text>
+<text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">No cephalosporin after an immediate-type penicillin reaction</text>
+<rect x="16" y="42" width="300" height="74" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="64.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cover needed</text>
+<text x="166.0" y="76.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Previous endocarditis, prosthetic valve</text>
+<text x="166.0" y="87.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Major congenital disease, valve dysfunction</text>
+<text x="166.0" y="99.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Mitral prolapse with regurgitation</text>
+<rect x="324" y="42" width="300" height="74" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="474.0" y="64.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">No cover</text>
+<text x="474.0" y="76.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Pacemaker, bypass, innocent murmur</text>
+<text x="474.0" y="87.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Prolapse without regurgitation</text>
+<text x="474.0" y="99.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Repaired septal defect or ductus</text>
+<line x1="166" y1="118" x2="166" y2="134" stroke="#475569" stroke-width="1.6"/><polygon points="166,134 163.1,127.6 168.9,127.6" fill="#475569"/>
+<rect x="66" y="136" width="200" height="34" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="155.4" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Allergic to penicillin?</text>
+<line x1="120" y1="172" x2="120" y2="196" stroke="#475569" stroke-width="1.6"/><polygon points="120,196 117.1,189.6 122.9,189.6" fill="#475569"/>
+<text x="98" y="188" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">No</text>
+<line x1="268" y1="153" x2="470" y2="196" stroke="#475569" stroke-width="1.6"/><polygon points="470,196 463.2,197.5 464.3,191.9" fill="#475569"/>
+<text x="400" y="164" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Yes</text>
+<rect x="16" y="200" width="146" height="64" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="89.0" y="222.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Can swallow</text>
+<text x="89.0" y="234.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Amoxicillin 2.0 g oral</text>
+<text x="89.0" y="246.4" font-size="8.5" fill="#1e293b" text-anchor="middle">1 hour before</text>
+<rect x="170" y="200" width="146" height="64" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="243.0" y="222.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Cannot swallow</text>
+<text x="243.0" y="234.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Ampicillin 2.0 g IM or IV</text>
+<text x="243.0" y="246.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Within 30 minutes</text>
+<rect x="324" y="200" width="146" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="223.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Can swallow, 1 hour</text>
+<text x="397.0" y="235.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Clindamycin 600 mg</text>
+<text x="397.0" y="246.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Azithromycin 500 mg</text>
+<text x="397.0" y="258.1" font-size="8.5" fill="#1e293b" text-anchor="middle">or cephalexin 2.0 g</text>
+<rect x="478" y="200" width="146" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="551.0" y="223.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Cannot, 30 minutes</text>
+<text x="551.0" y="235.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Clindamycin 600 mg IV</text>
+<text x="551.0" y="246.7" font-size="8.5" fill="#1e293b" text-anchor="middle">or cefazolin 1.0 g</text>
+<text x="551.0" y="258.1" font-size="8.5" fill="#1e293b" text-anchor="middle">IM or IV</text>
+<rect x="16" y="292" width="300" height="76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="315.1" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Every visit</text>
+<text x="166.0" y="327.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorhexidine rinse, then probe or scale</text>
+<text x="166.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Several procedures together</text>
+<text x="166.0" y="350.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Next visit 10 to 14 days later (7 at least)</text>
+<rect x="324" y="292" width="300" height="76" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="474.0" y="315.1" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Prosthetic joint</text>
+<text x="474.0" y="327.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Not routine</text>
+<text x="474.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">First 2 years, or high-risk patient</text>
+<text x="474.0" y="350.1" font-size="8.5" fill="#1e293b" text-anchor="middle">2 g oral, 1 hour before</text>
+</svg>""",
+    "emerg_ch44_diabetes_management": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hypoglycemia in the Dental Chair (after CCP p698-p699)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Prevent it: normal meal, normal insulin, glucometer before the procedure</text>
+<rect x="150" y="42" width="340" height="62" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="63.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Shaky, sweating, confused, tachycardia</text>
+<text x="320.0" y="75.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Usually below 60 mg/dl</text>
+<text x="320.0" y="87.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Sedation can hide the signs</text>
+<line x1="320" y1="106" x2="320" y2="120" stroke="#475569" stroke-width="1.6"/><polygon points="320,120 317.1,113.6 322.9,113.6" fill="#475569"/>
+<rect x="200" y="122" width="240" height="46" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="141.7" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stop treatment</text>
+<text x="320.0" y="153.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Check glucose with the glucometer</text>
+<line x1="320" y1="170" x2="320" y2="184" stroke="#475569" stroke-width="1.6"/><polygon points="320,184 317.1,177.6 322.9,177.6" fill="#475569"/>
+<rect x="220" y="186" width="200" height="32" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="204.4" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Can the patient swallow?</text>
+<line x1="218" y1="202" x2="128" y2="232" stroke="#475569" stroke-width="1.6"/><polygon points="128,232 133.2,227.3 135.0,232.7" fill="#475569"/>
+<text x="160" y="206" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Yes</text>
+<line x1="422" y1="202" x2="512" y2="232" stroke="#475569" stroke-width="1.6"/><polygon points="512,232 505.0,232.7 506.8,227.3" fill="#475569"/>
+<text x="482" y="206" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">No</text>
+<rect x="16" y="236" width="224" height="96" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="128.0" y="269.1" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">15 g oral carbohydrate</text>
+<text x="128.0" y="281.1" font-size="8.5" fill="#1e293b" text-anchor="middle">4 to 6 oz of juice or soda</text>
+<text x="128.0" y="292.6" font-size="8.5" fill="#1e293b" text-anchor="middle">or 3 to 4 tsp of table sugar</text>
+<text x="128.0" y="304.1" font-size="8.5" fill="#1e293b" text-anchor="middle">or hard candy</text>
+<rect x="256" y="236" width="176" height="96" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="344.0" y="269.1" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">IV access</text>
+<text x="344.0" y="281.1" font-size="8.5" fill="#1e293b" text-anchor="middle">25 to 30 ml of 50% dextrose</text>
+<text x="344.0" y="292.6" font-size="8.5" fill="#1e293b" text-anchor="middle">(12.5 to 15.0 g)</text>
+<text x="344.0" y="304.1" font-size="8.5" fill="#1e293b" text-anchor="middle">or glucagon 1 mg IV</text>
+<rect x="448" y="236" width="176" height="96" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="536.0" y="274.9" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">No IV access</text>
+<text x="536.0" y="286.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Glucagon 1 mg</text>
+<text x="536.0" y="298.4" font-size="8.5" fill="#1e293b" text-anchor="middle">IM or subcutaneous</text>
+<rect x="16" y="340" width="608" height="24" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="354.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">HbA1c: normal 4% to 6%, good under 7%, response like nondiabetic under 8%, poor over 10%</text>
+</svg>""",
+    "emerg_ch44_endocrine_renal_liver_lung": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dialysis Timing and Adrenal Crisis (after CCP p701-p702)</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Dialysis is generally done three or four times a week</text>
+<text x="160" y="52" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hemodialysis week</text>
+<rect x="16" y="62" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" rx="4"/>
+<text x="39" y="80" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Mon</text>
+<text x="39" y="96" font-size="8.5" fill="#1e293b" text-anchor="middle">Dialysis</text>
+<rect x="65" y="62" width="46" height="46" fill="#f0fdf4" stroke="#15803d" rx="4"/>
+<text x="88" y="80" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Tue</text>
+<text x="88" y="96" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat</text>
+<rect x="114" y="62" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" rx="4"/>
+<text x="137" y="80" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Wed</text>
+<text x="137" y="96" font-size="8.5" fill="#1e293b" text-anchor="middle">Dialysis</text>
+<rect x="163" y="62" width="46" height="46" fill="#f0fdf4" stroke="#15803d" rx="4"/>
+<text x="186" y="80" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Thu</text>
+<text x="186" y="96" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat</text>
+<rect x="212" y="62" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" rx="4"/>
+<text x="235" y="80" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Fri</text>
+<text x="235" y="96" font-size="8.5" fill="#1e293b" text-anchor="middle">Dialysis</text>
+<rect x="261" y="62" width="46" height="46" fill="#f0fdf4" stroke="#15803d" rx="4"/>
+<text x="284" y="80" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Sat</text>
+<text x="284" y="96" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat</text>
+<text x="160" y="126" font-size="9" fill="#1e293b" text-anchor="middle">Heparin effect has gone by the next day</text>
+<path d="M20,190 C70,166 130,166 190,176 L256,172 Q300,168 304,184 Q306,200 262,204 L190,214 C130,232 70,234 20,228 Z" fill="#fde7d3" stroke="#92400e" stroke-width="1.4"/><path d="M40,206 C90,186 120,186 150,194 C186,204 220,192 262,188" fill="none" stroke="#dc2626" stroke-width="4"/><path d="M40,218 C90,212 120,212 150,204 C186,190 220,202 262,196" fill="none" stroke="#2563eb" stroke-width="4"/>
+<text x="150" y="160" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Fistula in the arm</text>
+<line x1="150" y1="164" x2="150" y2="188" stroke="#475569" stroke-width="1.6"/><polygon points="150,188 147.1,181.6 152.9,181.6" fill="#475569"/>
+<rect x="16" y="246" width="294" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="163.0" y="266.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Shunt arm: never</text>
+<text x="163.0" y="278.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood pressure cuff, injection, cramping</text>
+<text x="163.0" y="290.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Leg shunt: not dependent over 1 hour</text>
+<rect x="16" y="314" width="294" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="163.0" y="332.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Before treatment</text>
+<text x="163.0" y="344.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Hepatitis B and C screen, antibiotic cover</text>
+<text x="163.0" y="356.4" font-size="8.5" fill="#1e293b" text-anchor="middle">PT, PTT, bleeding time, platelets</text>
+<text x="480" y="52" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Acute adrenal crisis</text>
+<rect x="346" y="62" width="278" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="81.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1 Stop treatment</text>
+<line x1="485" y1="97" x2="485" y2="105" stroke="#475569" stroke-width="1.6"/><polygon points="485,105 482.1,98.6 487.9,98.6" fill="#475569"/>
+<rect x="346" y="105" width="278" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="124.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2 Summon medical help</text>
+<line x1="485" y1="140" x2="485" y2="148" stroke="#475569" stroke-width="1.6"/><polygon points="485,148 482.1,141.6 487.9,141.6" fill="#475569"/>
+<rect x="346" y="148" width="278" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="167.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3 Oxygen</text>
+<line x1="485" y1="183" x2="485" y2="191" stroke="#475569" stroke-width="1.6"/><polygon points="485,191 482.1,184.6 487.9,184.6" fill="#475569"/>
+<rect x="346" y="191" width="278" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="210.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4 Monitor vital signs</text>
+<line x1="485" y1="226" x2="485" y2="234" stroke="#475569" stroke-width="1.6"/><polygon points="485,234 482.1,227.6 487.9,227.6" fill="#475569"/>
+<rect x="346" y="234" width="278" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="253.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">5 Supine position</text>
+<line x1="485" y1="269" x2="485" y2="277" stroke="#475569" stroke-width="1.6"/><polygon points="485,277 482.1,270.6 487.9,270.6" fill="#475569"/>
+<rect x="346" y="277" width="278" height="34" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="290.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">6 Hydrocortisone 100 mg</text>
+<text x="485.0" y="302.6" font-size="8.5" fill="#1e293b" text-anchor="middle">IV over 30 seconds, or IM</text>
+<rect x="346" y="322" width="278" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="485.0" y="336.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Steroid cover</text>
+<text x="485.0" y="348.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Over 20 mg cortisol-equivalent a day:</text>
+<text x="485.0" y="360.4" font-size="8.5" fill="#1e293b" text-anchor="middle">double or triple dose 1 hour before</text>
+</svg>""",
+    "emerg_ch44_cancer_leukemia": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Timing Periodontal Care around Cancer Therapy (after CCP p703-p704)</text>
+<text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">White cell curve is schematic</text>
+<text x="320" y="50" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Head and neck radiation: 5000 to 7000 cGy over 6 to 7 weeks</text>
+<rect x="16" y="62" width="190" height="84" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="111.0" y="89.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Before</text>
+<text x="111.0" y="101.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Extract at least 2 weeks earlier</text>
+<text x="111.0" y="112.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Primary closure, no spicules</text>
+<text x="111.0" y="124.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Panoramic and intraoral films</text>
+<rect x="225" y="62" width="190" height="84" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="89.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">During</text>
+<text x="320.0" y="101.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Weekly prophylaxis</text>
+<text x="320.0" y="112.7" font-size="8.5" fill="#1e293b" text-anchor="middle">0.4% stannous or 1.0% sodium</text>
+<text x="320.0" y="124.2" font-size="8.5" fill="#1e293b" text-anchor="middle">fluoride gel in trays</text>
+<rect x="434" y="62" width="190" height="84" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="529.0" y="89.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">After</text>
+<text x="529.0" y="101.2" font-size="8.5" fill="#1e293b" text-anchor="middle">No flaps, no extractions</text>
+<text x="529.0" y="112.7" font-size="8.5" fill="#1e293b" text-anchor="middle">3-month recall, daily fluoride</text>
+<text x="529.0" y="124.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Salivary substitutes</text>
+<line x1="208" y1="104" x2="223" y2="104" stroke="#475569" stroke-width="1.6"/><polygon points="223,104 216.6,106.9 216.6,101.1" fill="#475569"/>
+<line x1="417" y1="104" x2="432" y2="104" stroke="#475569" stroke-width="1.6"/><polygon points="432,104 425.6,106.9 425.6,101.1" fill="#475569"/>
+<rect x="434" y="154" width="190" height="18" fill="#fecaca" stroke="#b91c1c"/><polygon points="624,148 636,163 624,178" fill="#b91c1c"/>
+<text x="529" y="167" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Osteoradionecrosis risk: lifelong</text>
+<text x="320" y="200" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Chemotherapy cycles: white cell count</text>
+<line x1="60" y1="316" x2="600" y2="316" stroke="#475569" stroke-width="1.4"/><line x1="60" y1="316" x2="60" y2="210" stroke="#475569" stroke-width="1.4"/><line x1="60" y1="262" x2="600" y2="262" stroke="#15803d" stroke-width="1.2" stroke-dasharray="5 3"/><path d="M60,226 L150,226 C180,230 186,304 216,304 C250,304 270,228 320,226 L330,226 C360,230 366,304 396,304 C430,304 450,228 500,226 L510,226 C540,230 546,304 576,304" fill="none" stroke="#0369a1" stroke-width="2.4"/>
+<text x="56" y="256" font-size="9" fill="#15803d" text-anchor="end" font-weight="bold">2000</text>
+<line x1="150" y1="214" x2="150" y2="316" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="150" y="330" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Drug</text>
+<circle cx="136" cy="226" r="6" fill="#15803d"/>
+<line x1="330" y1="214" x2="330" y2="316" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="330" y="330" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Drug</text>
+<circle cx="316" cy="226" r="6" fill="#15803d"/>
+<line x1="510" y1="214" x2="510" y2="316" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="510" y="330" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Drug</text>
+<circle cx="496" cy="226" r="6" fill="#15803d"/>
+<text x="320" y="348" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Green dot: treat the day before chemotherapy, granulocytes 1000 to 1500/mm3</text>
+<text x="320" y="364" font-size="9" fill="#1e293b" text-anchor="middle">Leukemia: extract at least 10 days before chemotherapy</text>
+</svg>""",
+    "emerg_ch44_hemorrhagic_disorders": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">INR Steps and Platelet Scale (after CCP p706-p708)</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Warfarin is changed only with the physician</text>
+<text x="180" y="52" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">INR allowed for each procedure</text>
+<rect x="16" y="80" width="110" height="196" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+<text x="71" y="100" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Under 3.0</text>
+<text x="71" y="116" font-size="9" fill="#1e293b" text-anchor="middle">Infiltration</text>
+<text x="71" y="129" font-size="9" fill="#1e293b" text-anchor="middle">Scaling, planing</text>
+<rect x="130" y="140" width="110" height="136" fill="#fff7ed" stroke="#b45309" stroke-width="1.2"/>
+<text x="185" y="160" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Under 2.0 to 2.5</text>
+<text x="185" y="176" font-size="9" fill="#1e293b" text-anchor="middle">Block, minor</text>
+<text x="185" y="189" font-size="9" fill="#1e293b" text-anchor="middle">surgery, extraction</text>
+<rect x="244" y="200" width="110" height="76" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+<text x="299" y="220" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Under 1.5 to 2.0</text>
+<text x="299" y="236" font-size="9" fill="#1e293b" text-anchor="middle">Complex surgery</text>
+<text x="299" y="249" font-size="9" fill="#1e293b" text-anchor="middle">Many extractions</text>
+<text x="180" y="294" font-size="9" fill="#1e293b" text-anchor="middle">Usual anticoagulation 2.0 to 3.0; heart valve 2.5 to 3.5</text>
+<text x="500" y="52" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Platelets per mm3</text>
+<rect x="386" y="62" width="238" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="3"/>
+<text x="505" y="82.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">150,000 to 300,000</text>
+<text x="505" y="95.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Normal</text>
+<rect x="386" y="110" width="238" height="34" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="3"/>
+<text x="505" y="125.0" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Under 100,000</text>
+<text x="505" y="138.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Thrombocytopenia</text>
+<rect x="386" y="148" width="238" height="34" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="3"/>
+<text x="505" y="163.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Under 80,000</text>
+<text x="505" y="176.0" font-size="8.5" fill="#1e293b" text-anchor="middle">No surgery; clinical bleeding</text>
+<rect x="386" y="186" width="238" height="34" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="3"/>
+<text x="505" y="201.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Under 60,000</text>
+<text x="505" y="214.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling not safe</text>
+<rect x="386" y="224" width="238" height="52" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="3"/>
+<text x="505" y="248.0" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Under 20,000</text>
+<text x="505" y="261.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Spontaneous bleeding</text>
+<rect x="16" y="306" width="196" height="64" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="328.9" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Hemophilia A and B</text>
+<text x="114.0" y="340.9" font-size="8.5" fill="#1e293b" text-anchor="middle">PTT long; PT, bleeding time normal</text>
+<text x="114.0" y="352.4" font-size="8.5" fill="#1e293b" text-anchor="middle">VIII 30%; IX 30% to 50%</text>
+<rect x="222" y="306" width="196" height="64" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="328.9" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Von Willebrand&#x27;s</text>
+<text x="320.0" y="340.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Bleeding time and PTT long</text>
+<text x="320.0" y="352.4" font-size="8.5" fill="#1e293b" text-anchor="middle">DDAVP if mild</text>
+<rect x="428" y="306" width="196" height="64" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="328.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Local control</text>
+<text x="526.0" y="340.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Pressure, closure, cellulose</text>
+<text x="526.0" y="352.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Tranexamic acid rinse</text>
+</svg>""",
+    "emerg_ch44_infectious_diseases": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hepatitis Viruses: Route and Carrier Test (after CCP p709-p711)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Universal precautions for every patient, tested or not</text>
+<rect x="16" y="42" width="196" height="60" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="62.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Fecal-oral</text>
+<text x="114.0" y="74.9" font-size="8.5" fill="#1e293b" text-anchor="middle">A: 15 to 50 days, vaccine</text>
+<text x="114.0" y="86.4" font-size="8.5" fill="#1e293b" text-anchor="middle">E: 15 to 60 days, no vaccine</text>
+<rect x="16" y="132" width="196" height="56" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="156.7" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Never chronic</text>
+<text x="114.0" y="168.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Recovered: routine care</text>
+<line x1="114" y1="104" x2="114" y2="130" stroke="#475569" stroke-width="1.6"/><polygon points="114,130 111.1,123.6 116.9,123.6" fill="#475569"/>
+<rect x="224" y="42" width="400" height="60" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="424.0" y="62.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Blood and body fluids</text>
+<text x="424.0" y="74.9" font-size="8.5" fill="#1e293b" text-anchor="middle">B: 50 to 160 days; C and D: 15 to 150 days</text>
+<text x="424.0" y="86.4" font-size="8.5" fill="#1e293b" text-anchor="middle">G and TTV: unknown</text>
+<rect x="224" y="132" width="128" height="56" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="288.0" y="150.9" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">B</text>
+<text x="288.0" y="162.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Adults 5% to 10%</text>
+<text x="288.0" y="174.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Vaccine</text>
+<line x1="288" y1="104" x2="288" y2="130" stroke="#475569" stroke-width="1.6"/><polygon points="288,130 285.1,123.6 290.9,123.6" fill="#475569"/>
+<rect x="360" y="132" width="128" height="56" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="424.0" y="150.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">C</text>
+<text x="424.0" y="162.9" font-size="8.5" fill="#1e293b" text-anchor="middle">About 85% chronic</text>
+<text x="424.0" y="174.4" font-size="8.5" fill="#1e293b" text-anchor="middle">No vaccine</text>
+<line x1="424" y1="104" x2="424" y2="130" stroke="#475569" stroke-width="1.6"/><polygon points="424,130 421.1,123.6 426.9,123.6" fill="#475569"/>
+<rect x="496" y="132" width="128" height="56" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="560.0" y="150.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">D</text>
+<text x="560.0" y="162.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Needs B; over 70%</text>
+<text x="560.0" y="174.4" font-size="8.5" fill="#1e293b" text-anchor="middle">B vaccine protects</text>
+<line x1="560" y1="104" x2="560" y2="130" stroke="#475569" stroke-width="1.6"/><polygon points="560,130 557.1,123.6 562.9,123.6" fill="#475569"/>
+<rect x="176" y="212" width="288" height="36" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="226.7" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Recovered from B or D</text>
+<text x="320.0" y="238.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Order HBsAg and anti-HBs</text>
+<line x1="280" y1="250" x2="170" y2="274" stroke="#475569" stroke-width="1.6"/><polygon points="170,274 175.6,269.8 176.9,275.4" fill="#475569"/>
+<line x1="360" y1="250" x2="470" y2="274" stroke="#475569" stroke-width="1.6"/><polygon points="470,274 463.1,275.4 464.4,269.8" fill="#475569"/>
+<rect x="36" y="278" width="250" height="76" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="161.0" y="301.1" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">HBsAg positive</text>
+<text x="161.0" y="313.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Probably infective carrier</text>
+<text x="161.0" y="324.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Emergency only, full barriers</text>
+<text x="161.0" y="336.1" font-size="8.5" fill="#1e293b" text-anchor="middle">No ultrasonics; rinse 30 seconds</text>
+<rect x="354" y="278" width="250" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="306.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Anti-HBs positive or HBsAg negative</text>
+<text x="479.0" y="318.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat routinely</text>
+<text x="479.0" y="330.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Both negative but suspected: repeat</text>
 </svg>"""
 }
 
@@ -25322,6 +25643,408 @@ FLASHCARDS = {
         {
             "q": "Which brush suits thin gingiva?",
             "a": "An extrasoft brush using the toe or heel [CCP p686]."
+        }
+    ],
+    "emerg_ch44_cardiovascular": [
+        {
+            "q": "What is prehypertension?",
+            "a": "Systolic 120 to 139 or diastolic 80 to 89 mm Hg [CCP p691]."
+        },
+        {
+            "q": "What is stage 2 hypertension?",
+            "a": "Systolic 160 or more, or diastolic 100 or more [CCP p691]."
+        },
+        {
+            "q": "Above what pressure is only emergency care given?",
+            "a": "Systolic 180 or diastolic 110 mm Hg [CCP p692]."
+        },
+        {
+            "q": "What share of hypertension is essential?",
+            "a": "About 95% [CCP p692]."
+        },
+        {
+            "q": "What is the strongest epinephrine allowed in hypertension?",
+            "a": "1:100,000 [CCP p692]."
+        },
+        {
+            "q": "Why avoid intraligamentary injection in hypertension?",
+            "a": "Its hemodynamic effect resembles an intravascular injection [CCP p692]."
+        },
+        {
+            "q": "When are appointments best for hypertensive patients?",
+            "a": "In the afternoon [CCP p692]."
+        },
+        {
+            "q": "Why is propranolol a concern with epinephrine?",
+            "a": "Unopposed alpha effect raises pressure and causes reflex bradycardia [CCP p693]."
+        },
+        {
+            "q": "What is the dose of nitroglycerin in an anginal attack?",
+            "a": "0.3 to 0.6 mg sublingually [CCP p693]."
+        },
+        {
+            "q": "What does pain after three nitroglycerin tablets suggest?",
+            "a": "Myocardial infarction [CCP p694]."
+        },
+        {
+            "q": "How long is treatment deferred after infarction?",
+            "a": "At least 6 months [CCP p694]."
+        },
+        {
+            "q": "What is orthopnea?",
+            "a": "Inability to breathe unless upright [CCP p694]."
+        },
+        {
+            "q": "Which pacemakers can ultrasonic devices disrupt?",
+            "a": "Older unipolar ones [CCP p694]."
+        },
+        {
+            "q": "How long is periodontal therapy deferred after a stroke?",
+            "a": "6 months, except emergencies [CCP p697]."
+        }
+    ],
+    "emerg_ch44_endocarditis_prophylaxis": [
+        {
+            "q": "Define infective endocarditis.",
+            "a": "Colonization of damaged endocardium or heart valves by microorganisms [CCP p694]."
+        },
+        {
+            "q": "Why is the term infective preferred to bacterial?",
+            "a": "Fungi and viruses may also cause it [CCP p694]."
+        },
+        {
+            "q": "Which organism is most often found in endocarditis?",
+            "a": "Alpha-hemolytic streptococci [CCP p694]."
+        },
+        {
+            "q": "Name high-risk cardiac conditions.",
+            "a": "Previous endocarditis, prosthetic valves, major congenital heart disease [CCP p695]."
+        },
+        {
+            "q": "Is prophylaxis given for a pacemaker?",
+            "a": "No [CCP p695]."
+        },
+        {
+            "q": "What is the standard prophylactic regimen?",
+            "a": "Amoxicillin 2.0 g orally 1 hour before [CCP p696]."
+        },
+        {
+            "q": "What is the dose of clindamycin in penicillin allergy?",
+            "a": "600 mg 1 hour before [CCP p696]."
+        },
+        {
+            "q": "When must cephalosporins be avoided?",
+            "a": "After an immediate-type penicillin reaction [CCP p696]."
+        },
+        {
+            "q": "Does probing need prophylaxis?",
+            "a": "Yes [CCP p696]."
+        },
+        {
+            "q": "What gap is left between covered visits?",
+            "a": "At least 7 days, preferably 10 to 14 [CCP p696]."
+        },
+        {
+            "q": "Why are oral irrigators avoided?",
+            "a": "They may induce bacteremia [CCP p695]."
+        },
+        {
+            "q": "Which regimen reduces A. actinomycetemcomitans before treatment?",
+            "a": "Tetracycline 250 mg four times daily for 14 days [CCP p695]."
+        },
+        {
+            "q": "When is prophylaxis given after joint replacement?",
+            "a": "In the first 2 years and in high-risk patients [CCP p704]."
+        }
+    ],
+    "emerg_ch44_diabetes_management": [
+        {
+            "q": "What are the classic signs of diabetes?",
+            "a": "Polydipsia, polyuria and polyphagia [CCP p697]."
+        },
+        {
+            "q": "What fasting glucose is diagnostic of diabetes?",
+            "a": "126 mg/dl or more [CCP p697]."
+        },
+        {
+            "q": "What casual glucose with symptoms is diagnostic?",
+            "a": "200 mg/dl or more [CCP p697]."
+        },
+        {
+            "q": "What period does HbA1c reflect?",
+            "a": "The preceding 6 to 8 weeks [CCP p698]."
+        },
+        {
+            "q": "What HbA1c shows good control?",
+            "a": "Less than 7% [CCP p697]."
+        },
+        {
+            "q": "Above what HbA1c is the periodontal response often poor?",
+            "a": "Above 10% [CCP p698]."
+        },
+        {
+            "q": "What is the most common dental office complication in insulin users?",
+            "a": "Hypoglycemia [CCP p698]."
+        },
+        {
+            "q": "At what glucose does hypoglycemia usually occur?",
+            "a": "Below 60 mg/dl [CCP p698]."
+        },
+        {
+            "q": "How is a conscious hypoglycemic patient treated?",
+            "a": "About 15 g of oral carbohydrate [CCP p699]."
+        },
+        {
+            "q": "What is given if the patient cannot swallow?",
+            "a": "25 to 30 ml of 50% dextrose IV or 1 mg glucagon [CCP p699]."
+        },
+        {
+            "q": "Which oral agents carry the highest hypoglycemia risk?",
+            "a": "Second-generation sulfonylureas [CCP p699]."
+        },
+        {
+            "q": "Which insulin is peakless?",
+            "a": "Glargine [CCP p699]."
+        },
+        {
+            "q": "What is the primary cause of hypoglycemia?",
+            "a": "Taking insulin without eating [CCP p700]."
+        },
+        {
+            "q": "Why does sedation raise the danger?",
+            "a": "It masks the warning signs [CCP p698]."
+        }
+    ],
+    "emerg_ch44_endocrine_renal_liver_lung": [
+        {
+            "q": "Which drug is avoided in thyrotoxicosis?",
+            "a": "Epinephrine and other vasopressor amines [CCP p700]."
+        },
+        {
+            "q": "What is the danger of sedatives in hypothyroidism?",
+            "a": "Excessive sedation [CCP p700]."
+        },
+        {
+            "q": "What most often causes secondary adrenal insufficiency?",
+            "a": "Exogenous glucocorticosteroids [CCP p700]."
+        },
+        {
+            "q": "What drug and dose treat adrenal crisis?",
+            "a": "Hydrocortisone sodium succinate 100 mg IV or IM [CCP p701]."
+        },
+        {
+            "q": "In what position is a patient in adrenal crisis placed?",
+            "a": "Supine [CCP p701]."
+        },
+        {
+            "q": "Who usually needs no steroid supplement?",
+            "a": "Topical users and those on low doses for less than 1 month [CCP p701]."
+        },
+        {
+            "q": "What dose of dexamethasone equals prednisone 5 mg?",
+            "a": "0.75 mg [CCP p701]."
+        },
+        {
+            "q": "When is a hemodialysis patient treated?",
+            "a": "On the day after dialysis [CCP p701]."
+        },
+        {
+            "q": "Why give antibiotics to hemodialysis patients?",
+            "a": "To prevent endarteritis of the fistula or shunt [CCP p701]."
+        },
+        {
+            "q": "What must not be done to a shunt arm?",
+            "a": "No cuff, injection or cramping [CCP p702]."
+        },
+        {
+            "q": "Which antibiotics are avoided in renal disease?",
+            "a": "Tetracycline and aminoglycosides [CCP p701]."
+        },
+        {
+            "q": "Which tests are checked in liver disease?",
+            "a": "PT and PTT [CCP p702]."
+        },
+        {
+            "q": "Why avoid bilateral mandibular block in lung disease?",
+            "a": "It may increase airway obstruction [CCP p702]."
+        },
+        {
+            "q": "When is a patient with emphysema treated?",
+            "a": "In the afternoon, several hours after sleep [CCP p702]."
+        }
+    ],
+    "emerg_ch44_cancer_leukemia": [
+        {
+            "q": "What white cell count is needed for treatment during chemotherapy?",
+            "a": "Above 2000/mm3 with granulocytes 1000 to 1500/mm3 [CCP p703]."
+        },
+        {
+            "q": "When in the chemotherapy cycle is treatment best?",
+            "a": "The day before chemotherapy is given [CCP p703]."
+        },
+        {
+            "q": "What is full-course head and neck radiation?",
+            "a": "5000 to 7000 cGy [CCP p703]."
+        },
+        {
+            "q": "Which salivary gland is most radiosensitive?",
+            "a": "The parotid [CCP p703]."
+        },
+        {
+            "q": "Which surfaces does radiation caries attack?",
+            "a": "Smooth surfaces, cervical areas, incisal edges and cusp tips [CCP p703-p704]."
+        },
+        {
+            "q": "How long before radiation are teeth extracted?",
+            "a": "Ideally at least 2 weeks [CCP p704]."
+        },
+        {
+            "q": "How long does the risk of osteoradionecrosis last?",
+            "a": "For life [CCP p703]."
+        },
+        {
+            "q": "Which fluoride gels are used during radiation?",
+            "a": "0.4% stannous or 1.0% sodium fluoride [CCP p704]."
+        },
+        {
+            "q": "What recall interval is ideal after radiation?",
+            "a": "3 months [CCP p704]."
+        },
+        {
+            "q": "When are teeth extracted before chemotherapy in leukemia?",
+            "a": "At least 10 days before [CCP p708; ECP p224]."
+        },
+        {
+            "q": "What care is given in acute leukemia?",
+            "a": "Emergency periodontal care only [CCP p708; ECP p224]."
+        },
+        {
+            "q": "How is persistent gingival bleeding in leukemia treated?",
+            "a": "3% hydrogen peroxide, thrombin pellet and pressure for 15 to 20 minutes [ECP p224]."
+        },
+        {
+            "q": "What is the nystatin dose for candidiasis?",
+            "a": "100,000 U/ml four times daily [CCP p709]."
+        },
+        {
+            "q": "When is agranulocytosis treated periodontally?",
+            "a": "During remission [CCP p709]."
+        }
+    ],
+    "emerg_ch44_hemorrhagic_disorders": [
+        {
+            "q": "Which factor is deficient in hemophilia A?",
+            "a": "Factor VIII [CCP p705]."
+        },
+        {
+            "q": "What is Christmas disease?",
+            "a": "Hemophilia B, factor IX deficiency [CCP p705]."
+        },
+        {
+            "q": "What factor VIII level is needed for surgery?",
+            "a": "At least 30% [CCP p705]."
+        },
+        {
+            "q": "Which test is prolonged in hemophilia?",
+            "a": "Partial thromboplastin time [CCP p707]."
+        },
+        {
+            "q": "Which tests are prolonged in von Willebrand's disease?",
+            "a": "Bleeding time and partial thromboplastin time [CCP p707]."
+        },
+        {
+            "q": "What does DDAVP do?",
+            "a": "It raises factor VIII two- to threefold [CCP p705]."
+        },
+        {
+            "q": "Below what INR is scaling safe?",
+            "a": "3.0 [CCP p707]."
+        },
+        {
+            "q": "What INR suits a block or simple extraction?",
+            "a": "Less than 2.0 to 2.5 [CCP p707]."
+        },
+        {
+            "q": "Which factors does warfarin reduce?",
+            "a": "II, VII, IX and X [CCP p707]."
+        },
+        {
+            "q": "What INR is kept with a prosthetic heart valve?",
+            "a": "2.5 to 3.5 [CCP p707]."
+        },
+        {
+            "q": "How long does aspirin affect platelets?",
+            "a": "At least 4 to 7 days [CCP p708]."
+        },
+        {
+            "q": "Define thrombocytopenia.",
+            "a": "Platelet count below 100,000/mm3 [CCP p708]."
+        },
+        {
+            "q": "At what platelet count does spontaneous bleeding occur?",
+            "a": "Below 20,000/mm3 [CCP p706]."
+        },
+        {
+            "q": "What platelet count is needed for periodontal surgery?",
+            "a": "More than 80,000/mm3 [CCP p708]."
+        },
+        {
+            "q": "What is thrombasthenia?",
+            "a": "Impaired platelet aggregation [CCP p708]."
+        }
+    ],
+    "emerg_ch44_infectious_diseases": [
+        {
+            "q": "Which hepatitis viruses spread by the fecal-oral route?",
+            "a": "A and E [CCP p709]."
+        },
+        {
+            "q": "Which hepatitis virus needs HBV to survive?",
+            "a": "Hepatitis D [CCP p709]."
+        },
+        {
+            "q": "What share of HCV patients develop chronic infection?",
+            "a": "85% [CCP p709]."
+        },
+        {
+            "q": "For which hepatitis viruses are vaccines available?",
+            "a": "A and B; the B vaccine also protects against D [CCP p710]."
+        },
+        {
+            "q": "What is the incubation period of hepatitis B?",
+            "a": "50 to 160 days [CCP p710]."
+        },
+        {
+            "q": "What does a positive HBsAg mean?",
+            "a": "The patient is probably infective [CCP p711]."
+        },
+        {
+            "q": "Can an anti-HBs positive patient be treated routinely?",
+            "a": "Yes [CCP p711]."
+        },
+        {
+            "q": "Why avoid ultrasonics in hepatitis?",
+            "a": "To minimize aerosol [CCP p711]."
+        },
+        {
+            "q": "How long is the chlorhexidine prerinse?",
+            "a": "30 seconds [CCP p711]."
+        },
+        {
+            "q": "What is given after injury from an HBV carrier?",
+            "a": "Hepatitis B immune globulin, and vaccine if not vaccinated [CCP p711]."
+        },
+        {
+            "q": "What care does an active tuberculosis patient receive?",
+            "a": "Emergency care only [CCP p711]."
+        },
+        {
+            "q": "When may a treated tuberculosis patient be seen normally?",
+            "a": "After medical clearance and negative sputum cultures [CCP p711]."
+        },
+        {
+            "q": "When was TTV identified?",
+            "a": "In 1997 [CCP p709]."
         }
     ]
 }

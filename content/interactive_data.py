@@ -6883,6 +6883,227 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Calcium 1500 mg/day without estrogen (CCP p686)."
             }
         ]
+    },
+    "emerg_ch44_cardiovascular": {
+        "title": "Cardiovascular Conditions",
+        "types": [
+            {
+                "name": "Hypertension",
+                "badge": "Limit 180/110",
+                "hemodynamics": "Epinephrine 1:100,000 or weaker",
+                "summary": "Afternoon, low stress (CCP p691-p692)."
+            },
+            {
+                "name": "Angina",
+                "badge": "Nitroglycerin 0.3 to 0.6 mg",
+                "hemodynamics": "Unstable: emergencies only",
+                "summary": "Three tablets, then hospital (CCP p693-p694)."
+            },
+            {
+                "name": "Myocardial infarction",
+                "badge": "6 months",
+                "hemodynamics": "Peak early mortality",
+                "summary": "Then as stable angina (CCP p694)."
+            },
+            {
+                "name": "Heart failure",
+                "badge": "Orthopnea",
+                "hemodynamics": "Ventricular arrhythmia",
+                "summary": "Upright chair, oxygen (CCP p694)."
+            },
+            {
+                "name": "Stroke",
+                "badge": "6 months",
+                "hemodynamics": "Anticoagulants",
+                "summary": "Treat infection aggressively (CCP p696-p697)."
+            }
+        ]
+    },
+    "emerg_ch44_endocarditis_prophylaxis": {
+        "title": "Prophylaxis Regimens",
+        "types": [
+            {
+                "name": "Standard oral",
+                "badge": "Amoxicillin 2.0 g",
+                "hemodynamics": "1 hour before",
+                "summary": "First choice (CCP p696)."
+            },
+            {
+                "name": "Allergic",
+                "badge": "Clindamycin 600 mg",
+                "hemodynamics": "Azithromycin 500 mg",
+                "summary": "1 hour before (CCP p696)."
+            },
+            {
+                "name": "Cannot swallow",
+                "badge": "Ampicillin 2.0 g",
+                "hemodynamics": "IM or IV",
+                "summary": "Within 30 minutes (CCP p696)."
+            },
+            {
+                "name": "Allergic, cannot swallow",
+                "badge": "Clindamycin 600 mg IV",
+                "hemodynamics": "Cefazolin 1.0 g",
+                "summary": "Within 30 minutes (CCP p696)."
+            }
+        ]
+    },
+    "emerg_ch44_diabetes_management": {
+        "title": "Insulin Types",
+        "types": [
+            {
+                "name": "Rapid",
+                "badge": "Lispro, aspart",
+                "hemodynamics": "Peak 30 to 90 min",
+                "summary": "Onset 15 minutes (CCP p699)."
+            },
+            {
+                "name": "Short",
+                "badge": "Regular",
+                "hemodynamics": "Peak 2 to 3 h",
+                "summary": "Onset 30 to 60 minutes (CCP p699)."
+            },
+            {
+                "name": "Intermediate",
+                "badge": "NPH, lente",
+                "hemodynamics": "Peak 4 to 12 h",
+                "summary": "Onset 2 to 4 hours (CCP p699)."
+            },
+            {
+                "name": "Long",
+                "badge": "Ultralente, glargine",
+                "hemodynamics": "12 to 16 h or none",
+                "summary": "Lasts over 20 hours (CCP p699)."
+            }
+        ]
+    },
+    "emerg_ch44_endocrine_renal_liver_lung": {
+        "title": "System by System",
+        "types": [
+            {
+                "name": "Thyrotoxicosis",
+                "badge": "No treatment",
+                "hemodynamics": "No epinephrine",
+                "summary": "Stabilize first (CCP p700)."
+            },
+            {
+                "name": "Adrenal crisis",
+                "badge": "Hydrocortisone 100 mg",
+                "hemodynamics": "Supine, oxygen",
+                "summary": "Rare but serious (CCP p700-p701)."
+            },
+            {
+                "name": "Hemodialysis",
+                "badge": "Day after",
+                "hemodynamics": "Heparin gone",
+                "summary": "Protect the shunt (CCP p701-p702)."
+            },
+            {
+                "name": "Liver disease",
+                "badge": "PT and PTT",
+                "hemodynamics": "Fewer clotting factors",
+                "summary": "Screen hepatitis B and C (CCP p702)."
+            },
+            {
+                "name": "Lung disease",
+                "badge": "No bilateral block",
+                "hemodynamics": "Keep airway clear",
+                "summary": "Inhaler at hand (CCP p702)."
+            }
+        ]
+    },
+    "emerg_ch44_cancer_leukemia": {
+        "title": "Cancer Care Timing",
+        "types": [
+            {
+                "name": "Before radiation",
+                "badge": "Extract 2 weeks earlier",
+                "hemodynamics": "Primary closure",
+                "summary": "Decide on doubtful teeth (CCP p704)."
+            },
+            {
+                "name": "During radiation",
+                "badge": "Weekly prophylaxis",
+                "hemodynamics": "Fluoride trays",
+                "summary": "Unless mucositis (CCP p704)."
+            },
+            {
+                "name": "After radiation",
+                "badge": "No flaps or extraction",
+                "hemodynamics": "ORN lifelong",
+                "summary": "3-month recall (CCP p703-p704)."
+            },
+            {
+                "name": "Chemotherapy",
+                "badge": "Day before cycle",
+                "hemodynamics": "White cells over 2000",
+                "summary": "Ask the oncologist (CCP p703)."
+            },
+            {
+                "name": "Leukemia",
+                "badge": "10 days before drugs",
+                "hemodynamics": "Antibiotic cover",
+                "summary": "Acute: emergencies only (CCP p708)."
+            }
+        ]
+    },
+    "emerg_ch44_hemorrhagic_disorders": {
+        "title": "Bleeding Limits",
+        "types": [
+            {
+                "name": "Scaling",
+                "badge": "INR under 3.0",
+                "hemodynamics": "Platelets over 60,000",
+                "summary": "Infiltration allowed (CCP p707-p708)."
+            },
+            {
+                "name": "Minor surgery",
+                "badge": "INR under 2.0 to 2.5",
+                "hemodynamics": "Platelets over 80,000",
+                "summary": "Block, simple extraction (CCP p707-p708)."
+            },
+            {
+                "name": "Complex surgery",
+                "badge": "INR under 1.5 to 2.0",
+                "hemodynamics": "Platelets over 80,000",
+                "summary": "Physician first (CCP p707-p708)."
+            },
+            {
+                "name": "Hemophilia A",
+                "badge": "Factor VIII 30%",
+                "hemodynamics": "PTT prolonged",
+                "summary": "DDAVP or concentrate (CCP p705-p707)."
+            }
+        ]
+    },
+    "emerg_ch44_infectious_diseases": {
+        "title": "Hepatitis Viruses",
+        "types": [
+            {
+                "name": "A and E",
+                "badge": "Fecal-oral",
+                "hemodynamics": "Never chronic",
+                "summary": "Recovered: routine care (CCP p709-p711)."
+            },
+            {
+                "name": "B",
+                "badge": "50 to 160 days",
+                "hemodynamics": "Adults 5% to 10% chronic",
+                "summary": "Vaccine, immune globulin (CCP p709-p711)."
+            },
+            {
+                "name": "C",
+                "badge": "85% chronic",
+                "hemodynamics": "No vaccine",
+                "summary": "Cirrhosis, carcinoma (CCP p709-p710)."
+            },
+            {
+                "name": "D",
+                "badge": "Needs B",
+                "hemodynamics": "Over 70% chronic in carriers",
+                "summary": "HBV vaccine protects (CCP p709-p710)."
+            }
+        ]
     }
 }
 
@@ -15654,6 +15875,416 @@ COMPARISON_PAIRS = [
                 "The disease"
             ]
         ]
+    },
+    {
+        "id": "comp_stable_vs_unstable_angina",
+        "title": "Stable vs Unstable Angina",
+        "table": [
+            [
+                "**Feature**",
+                "**Stable**",
+                "**Unstable**"
+            ],
+            [
+                "**Pattern**",
+                "Infrequent, with exertion or stress",
+                "Irregular, no predisposing factor"
+            ],
+            [
+                "**Control**",
+                "Medication and rest",
+                "Unreliable"
+            ],
+            [
+                "**Periodontal care**",
+                "Elective care with stress reduction",
+                "Emergencies only"
+            ]
+        ]
+    },
+    {
+        "id": "comp_selective_vs_nonselective_beta_blockers",
+        "title": "Selective vs Nonselective Beta-Blockers",
+        "table": [
+            [
+                "**Feature**",
+                "**Selective**",
+                "**Nonselective**"
+            ],
+            [
+                "**Receptors**",
+                "Beta-1",
+                "Beta-1 and beta-2"
+            ],
+            [
+                "**Examples**",
+                "Atenolol, metoprolol",
+                "Propranolol, nadolol"
+            ],
+            [
+                "**Epinephrine risk**",
+                "Not described as a hazard in the chapter",
+                "Hypertension with reflex bradycardia"
+            ]
+        ]
+    },
+    {
+        "id": "comp_acute_vs_subacute_endocarditis",
+        "title": "Acute vs Subacute Endocarditis",
+        "table": [
+            [
+                "**Feature**",
+                "**Acute**",
+                "**Subacute**"
+            ],
+            [
+                "**Organism**",
+                "Virulent staphylococci, nonhemolytic streptococci",
+                "Low-grade pathogens"
+            ],
+            [
+                "**Heart tissue**",
+                "Normal",
+                "Already damaged"
+            ],
+            [
+                "**Course**",
+                "Rapid, generally fatal",
+                "Slower; rheumatic carditis is the classic example"
+            ]
+        ]
+    },
+    {
+        "id": "comp_endocarditis_vs_joint_prophylaxis",
+        "title": "Endocarditis vs Joint Prophylaxis",
+        "table": [
+            [
+                "**Feature**",
+                "**Endocarditis**",
+                "**Prosthetic joint**"
+            ],
+            [
+                "**Routine**",
+                "Yes, high and moderate risk",
+                "No, only first 2 years or high risk"
+            ],
+            [
+                "**Standard drug**",
+                "Amoxicillin 2.0 g",
+                "Cephalexin, cephradine or amoxicillin 2 g"
+            ],
+            [
+                "**Injection time**",
+                "Within 30 minutes before",
+                "1 hour before"
+            ],
+            [
+                "**Adviser**",
+                "Physician, cardiologist",
+                "Orthopedic surgeon"
+            ]
+        ]
+    },
+    {
+        "id": "comp_fasting_glucose_vs_hba1c",
+        "title": "Fasting Glucose vs HbA1c",
+        "table": [
+            [
+                "**Feature**",
+                "**Fasting glucose**",
+                "**HbA1c**"
+            ],
+            [
+                "**Shows**",
+                "One moment",
+                "Preceding 6 to 8 weeks"
+            ],
+            [
+                "**Used for**",
+                "Diagnosis",
+                "Assessing control in a known diabetic"
+            ],
+            [
+                "**Key value**",
+                "126 mg/dl",
+                "Under 7% good, over 10% poor"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hypoglycemia_vs_hyperglycemia_in_the_office",
+        "title": "Hypoglycemia vs Hyperglycemia in the Office",
+        "table": [
+            [
+                "**Feature**",
+                "**Hypoglycemia**",
+                "**Hyperglycemia**"
+            ],
+            [
+                "**Frequency**",
+                "Most common complication",
+                "Rare emergency"
+            ],
+            [
+                "**Onset**",
+                "Rapid",
+                "Days to weeks"
+            ],
+            [
+                "**Treatment**",
+                "Sugar, dextrose, glucagon",
+                "Rule out ketoacidosis; medical care"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hemodialysis_vs_peritoneal_dialysis",
+        "title": "Hemodialysis vs Peritoneal Dialysis",
+        "table": [
+            [
+                "**Feature**",
+                "**Hemodialysis**",
+                "**Peritoneal (IPD, CAPD)**"
+            ],
+            [
+                "**Heparin**",
+                "Given systemically",
+                "Not given"
+            ],
+            [
+                "**Antibiotic prophylaxis**",
+                "Yes, for fistula or shunt",
+                "Generally not needed"
+            ],
+            [
+                "**Timing**",
+                "Day after dialysis",
+                "No special precaution"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hyperthyroid_vs_hypothyroid_patient",
+        "title": "Hyperthyroid vs Hypothyroid Patient",
+        "table": [
+            [
+                "**Feature**",
+                "**Hyperthyroid**",
+                "**Hypothyroid**"
+            ],
+            [
+                "**Main danger**",
+                "Arrhythmia, ischemia",
+                "Excessive sedation"
+            ],
+            [
+                "**Drug caution**",
+                "Epinephrine, vasopressors",
+                "Sedatives, narcotics"
+            ],
+            [
+                "**Defer treatment**",
+                "In thyrotoxicosis",
+                "Not stated"
+            ]
+        ]
+    },
+    {
+        "id": "comp_chemotherapy_vs_radiation_therapy",
+        "title": "Chemotherapy vs Radiation Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Chemotherapy**",
+                "**Head and neck radiation**"
+            ],
+            [
+                "**Main effect**",
+                "Marrow suppression",
+                "Local vessels and salivary glands"
+            ],
+            [
+                "**Time limit**",
+                "Risk in each cycle, then recovery",
+                "ORN risk is lifelong"
+            ],
+            [
+                "**Best time to treat**",
+                "Before, or the day before a cycle",
+                "Before; extract 2 weeks earlier"
+            ],
+            [
+                "**Mouth problem**",
+                "Mucositis, infection, bleeding",
+                "Xerostomia, caries, trismus, ORN"
+            ]
+        ]
+    },
+    {
+        "id": "comp_acute_vs_chronic_leukemia_care",
+        "title": "Acute vs Chronic Leukemia Care",
+        "table": [
+            [
+                "**Feature**",
+                "**Acute phase**",
+                "**Chronic or remission**"
+            ],
+            [
+                "**Scope**",
+                "Emergency care only",
+                "Scaling and root planing"
+            ],
+            [
+                "**Surgery**",
+                "Only as needed to remove infection",
+                "Avoid if possible"
+            ],
+            [
+                "**Check**",
+                "Daily blood values",
+                "Platelets and bleeding time that day"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hemophilia_a_vs_von_willebrand_s_disease",
+        "title": "Hemophilia A vs Von Willebrand's Disease",
+        "table": [
+            [
+                "**Feature**",
+                "**Hemophilia A**",
+                "**Von Willebrand's disease**"
+            ],
+            [
+                "**Defect**",
+                "Factor VIII",
+                "Von Willebrand factor, variable factor VIII"
+            ],
+            [
+                "**Bleeding time**",
+                "Normal",
+                "Prolonged"
+            ],
+            [
+                "**PTT**",
+                "Prolonged",
+                "Prolonged"
+            ],
+            [
+                "**Drug for mild forms**",
+                "DDAVP",
+                "DDAVP"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pt_vs_ptt",
+        "title": "PT vs PTT",
+        "table": [
+            [
+                "**Feature**",
+                "**PT**",
+                "**PTT**"
+            ],
+            [
+                "**Pathway**",
+                "Extrinsic and common",
+                "Intrinsic and common"
+            ],
+            [
+                "**Normal**",
+                "11 to 14 seconds, INR 1.0",
+                "25 to 40 seconds"
+            ],
+            [
+                "**Prolonged alone in**",
+                "Factor VII deficiency",
+                "Hemophilia, renal dialysis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_aspirin_vs_warfarin",
+        "title": "Aspirin vs Warfarin",
+        "table": [
+            [
+                "**Feature**",
+                "**Aspirin**",
+                "**Warfarin**"
+            ],
+            [
+                "**Action**",
+                "Irreversible platelet binding",
+                "Vitamin K antagonist"
+            ],
+            [
+                "**Test**",
+                "Bleeding time",
+                "PT, INR"
+            ],
+            [
+                "**Before surgery**",
+                "Stop only above 325 mg, 7 to 10 days",
+                "Physician may stop 2 to 3 days; often continued"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hepatitis_b_vs_hepatitis_c",
+        "title": "Hepatitis B vs Hepatitis C",
+        "table": [
+            [
+                "**Feature**",
+                "**Hepatitis B**",
+                "**Hepatitis C**"
+            ],
+            [
+                "**Incubation**",
+                "50 to 160 days",
+                "15 to 150 days"
+            ],
+            [
+                "**Chronic in adults**",
+                "5% to 10%",
+                "About 85%"
+            ],
+            [
+                "**Vaccine**",
+                "Yes",
+                "No"
+            ],
+            [
+                "**After needle injury**",
+                "Immune globulin and vaccine",
+                "Generally no effective prophylaxis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hepatitis_a_vs_hepatitis_b",
+        "title": "Hepatitis A vs Hepatitis B",
+        "table": [
+            [
+                "**Feature**",
+                "**Hepatitis A**",
+                "**Hepatitis B**"
+            ],
+            [
+                "**Route**",
+                "Fecal-oral",
+                "Blood, permucosal, sexual"
+            ],
+            [
+                "**Carrier state**",
+                "None",
+                "Yes"
+            ],
+            [
+                "**After recovery**",
+                "Routine care",
+                "Test HBsAg and anti-HBs"
+            ]
+        ]
     }
 ]
 
@@ -17008,6 +17639,34 @@ SPOTTER_HOTSPOTS = [
         "clue": "A teenager with normal plaque scores.",
         "diagnosis": "Perimylolysis from chronic regurgitation.",
         "viva_pearl": "Suspect bulimia (CCP p677)."
+    },
+    {
+        "id": "spot_nitroglycerin_tray",
+        "title": "Small Bottle of Sublingual Tablets on the Dental Tray",
+        "clue": "The patient has chest pain on stress.",
+        "diagnosis": "Nitroglycerin for angina pectoris.",
+        "viva_pearl": "0.3 to 0.6 mg; three tablets, then hospital (CCP p693-p694)."
+    },
+    {
+        "id": "spot_glucometer_ch44",
+        "title": "Finger-Stick Meter Reading 55",
+        "clue": "The patient is sweating, shaky and confused.",
+        "diagnosis": "Hypoglycemia.",
+        "viva_pearl": "15 g oral sugar, or 50% dextrose IV, or 1 mg glucagon (CCP p698-p699)."
+    },
+    {
+        "id": "spot_radiation_caries",
+        "title": "Radiograph with Caries at the Necks, Incisal Edges and Cusp Tips",
+        "clue": "Head and neck radiation within the past year.",
+        "diagnosis": "Radiation caries.",
+        "viva_pearl": "Daily topical fluoride and 3-month recall (CCP p703-p704)."
+    },
+    {
+        "id": "spot_av_shunt",
+        "title": "Forearm with a Bulging Arteriovenous Fistula",
+        "clue": "The patient attends three times a week.",
+        "diagnosis": "Hemodialysis patient.",
+        "viva_pearl": "Treat the day after dialysis; no cuff on that arm (CCP p701-p702)."
     }
 ]
 
