@@ -777,7 +777,7 @@ CHAPTERS = [
 | TNF-alpha | Proinflammatory `[p858, p865]` | Anti-inflammatory in Table 15.1, proinflammatory in text `[p181]` | Conflict inside ECP |
 | Bisphosphonates in humans | Better bone density `[p855]`, minor changes `[p856]` | Minimal clinical effect `[p183]` | Both kept |
 | Classification of agents | By route `[p854-p855]` | Preventing destruction or promoting healing `[p182]` | Both given |
-| SDD trials table | Table 53-1 `[p859]` blank in the PDF | Not described | Unreadable, nothing added |
+| SDD trials table | Table 53-1 `[p859]`: largest 9-month trial (107 against 102 patients), pockets 7+ mm: PD reduction **2.31** against **1.77 mm**, CAL gain **2.09** against **1.60 mm** | Not described | Study names cut off in the PDF, not read |
 | Protocol and algorithm | Described `[p861-p863]` | Not described | CCP only |"""
             },
             {
