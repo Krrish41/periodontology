@@ -1676,6 +1676,27 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Interdental cleaning, first visit | Floss and interdental cleaners painful `[p747]` | Interdental aids recommended `[p233]` | Both kept |
 | Visits in NUG | Three `[p746-p747]` | Five `[p233]` | ECP splits follow-up |
 | Acyclovir course | 7 days `[p751]` | 5 to 7 days `[p235]` | Both kept |"""
+            },
+            {
+                "title": "71. Emergencies, Ch 48 Periodontal Abscess: Tests, Doses & Steps",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Groups** | Gingival, periodontal, pericoronal; acute or chronic | `[CCP p754-p755]` |
+| **Main cause** | Incomplete calculus removal; diabetes predisposes | `[CCP p754]` |
+| **Periodontal** | Vital pulp, wide pocket, dull localized pain | `[CCP p757]` |
+| **Pulpal** | Nonvital, narrow defect, severe diffuse pain | `[CCP p757]` |
+| **Drainage** | Pocket first, else vertical incision, No. 15 blade | `[CCP p758-p759]` |
+| **Amoxicillin** | 1.0 g, then 500 mg three times a day, 3 days | `[CCP p758]` |
+| **Clindamycin** | 600 mg, then 300 mg four times a day, 3 days | `[CCP p758]` |
+| **Never** | Antibiotic alone | `[CCP p759]` |
+| **Review** | 24 hours | `[CCP p759]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Amoxicillin loading dose | 1.0 g `[p758]` | None printed `[p264]` | Both kept |
+| Azithromycin | 1.0 g, then 500 mg four times a day `[p758]` | 500 mg four times a day `[p264]`; once a day in NUG `[p233]` | Extra: once a day is usual |
+| Pulp in periodontal abscess | Vital `[p757]` | Vital or sometimes nonvital `[p214]` | Both kept |
+| Residual gingival lesion | Surgical access `[p759]` | Curettage or localized gingivectomy `[p214]` | Both kept |"""
             }
         ],
         "comparisons": [],

@@ -7440,6 +7440,122 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Unusual course (CCP p751)."
             }
         ]
+    },
+    "emerg_ch48_abscess_classification": {
+        "title": "Types of Abscess",
+        "types": [
+            {
+                "name": "Gingival",
+                "badge": "Margin or papilla",
+                "hemodynamics": "Foreign body",
+                "summary": "Red, smooth, fluctuant (CCP p754)."
+            },
+            {
+                "name": "Periodontal",
+                "badge": "Beside a pocket",
+                "hemodynamics": "Residual calculus",
+                "summary": "Bone may be destroyed (CCP p754)."
+            },
+            {
+                "name": "Pericoronal",
+                "badge": "Operculum",
+                "hemodynamics": "Lower third molar",
+                "summary": "Plaque, food, trauma (CCP p754)."
+            },
+            {
+                "name": "Chronic",
+                "badge": "Fistulous tract",
+                "hemodynamics": "Dull or no pain",
+                "summary": "Intermittent exudate (CCP p757)."
+            }
+        ]
+    },
+    "emerg_ch48_abscess_differential": {
+        "title": "Tell Them Apart",
+        "types": [
+            {
+                "name": "Vital, wide pocket",
+                "badge": "Periodontal",
+                "hemodynamics": "Angular bone loss",
+                "summary": "Pain localized (CCP p757)."
+            },
+            {
+                "name": "Nonvital, narrow tract",
+                "badge": "Pulpal",
+                "hemodynamics": "Apical swelling",
+                "summary": "Pain hard to localize (CCP p757)."
+            },
+            {
+                "name": "Healthy site, sudden",
+                "badge": "Gingival",
+                "hemodynamics": "Foreign object",
+                "summary": "No bone loss (ECP p214)."
+            },
+            {
+                "name": "Fistula, odd findings",
+                "badge": "Fracture or perforation",
+                "hemodynamics": "Probe and flap",
+                "summary": "Look for a crack (CCP p756-p757)."
+            }
+        ]
+    },
+    "emerg_ch48_acute_abscess_treatment": {
+        "title": "Acute Abscess Steps",
+        "types": [
+            {
+                "name": "Small, accessible",
+                "badge": "Drain by pocket",
+                "hemodynamics": "Scale at once",
+                "summary": "No antibiotic if localized (CCP p758)."
+            },
+            {
+                "name": "Fluctuant",
+                "badge": "Vertical incision",
+                "hemodynamics": "No. 15 blade",
+                "summary": "Express, moist gauze (CCP p759)."
+            },
+            {
+                "name": "Large, not draining",
+                "badge": "Antibiotic first",
+                "hemodynamics": "Delay debridement",
+                "summary": "Short term, high dose (CCP p758-p759)."
+            },
+            {
+                "name": "Fever or nodes",
+                "badge": "Amoxicillin 1 g then 500 mg",
+                "hemodynamics": "3 days",
+                "summary": "Re-evaluate (CCP p758)."
+            }
+        ]
+    },
+    "emerg_ch48_other_abscess_treatment": {
+        "title": "Definitive Care",
+        "types": [
+            {
+                "name": "Chronic, shallow access",
+                "badge": "Scaling and root planing",
+                "hemodynamics": "Closed",
+                "summary": "Like a pocket (CCP p759)."
+            },
+            {
+                "name": "Chronic, deep vertical",
+                "badge": "Flap surgery",
+                "hemodynamics": "Full thickness",
+                "summary": "Smooth restorations too (CCP p759-p760)."
+            },
+            {
+                "name": "Gingival",
+                "badge": "Remove object",
+                "hemodynamics": "Warm water",
+                "summary": "Review in 24 hours (CCP p759)."
+            },
+            {
+                "name": "Pericoronal",
+                "badge": "Lift flap, saline",
+                "hemodynamics": "Then excise or extract",
+                "summary": "Antibiotic if nodes (CCP p759)."
+            }
+        ]
     }
 }
 
@@ -17310,6 +17426,259 @@ COMPARISON_PAIRS = [
                 "Yes"
             ]
         ]
+    },
+    {
+        "id": "comp_acute_vs_chronic_periodontal_abscess",
+        "title": "Acute vs Chronic Periodontal Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Acute**",
+                "**Chronic**"
+            ],
+            [
+                "**Pain**",
+                "Mild to severe",
+                "None or dull"
+            ],
+            [
+                "**Swelling**",
+                "Red, ovoid",
+                "Localized inflammation"
+            ],
+            [
+                "**Drainage**",
+                "Pus on gentle pressure",
+                "Intermittent, through a fistula"
+            ],
+            [
+                "**Tooth elevation**",
+                "Present",
+                "Slight"
+            ],
+            [
+                "**Systemic signs**",
+                "Occasional fever, nodes",
+                "Usually none"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingival_vs_periodontal_abscess",
+        "title": "Gingival vs Periodontal Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingival**",
+                "**Periodontal**"
+            ],
+            [
+                "**Site**",
+                "Marginal and interdental gingiva",
+                "Deeper tissue beside a pocket"
+            ],
+            [
+                "**Previous tissue**",
+                "Often healthy",
+                "Periodontitis"
+            ],
+            [
+                "**Usual cause**",
+                "Foreign body, trauma, plaque",
+                "Residual calculus, closed pocket"
+            ],
+            [
+                "**Bone loss**",
+                "Not evident",
+                "Present"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periodontal_vs_pulpal_abscess",
+        "title": "Periodontal vs Pulpal Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Periodontal**",
+                "**Pulpal**"
+            ],
+            [
+                "**Pulp**",
+                "Vital",
+                "Nonvital"
+            ],
+            [
+                "**Pocket**",
+                "Pre-existing, wide",
+                "None or narrow defect"
+            ],
+            [
+                "**Pain**",
+                "Dull, localized",
+                "Severe, hard to localize"
+            ],
+            [
+                "**Radiolucency**",
+                "Lateral root, furcation",
+                "Periapical"
+            ],
+            [
+                "**First treatment**",
+                "Drain through the pocket",
+                "Endodontic (extra)"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingival_vs_pericoronal_abscess",
+        "title": "Gingival vs Pericoronal Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingival**",
+                "**Pericoronal**"
+            ],
+            [
+                "**Site**",
+                "Margin or papilla",
+                "Flap over an erupting tooth"
+            ],
+            [
+                "**Cause**",
+                "Impacted object",
+                "Pericoronitis"
+            ],
+            [
+                "**Effect on bite**",
+                "Not listed",
+                "May interfere with occlusion"
+            ],
+            [
+                "**Radiograph**",
+                "No bone loss",
+                "Impacted tooth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pocket_drainage_vs_external_incision",
+        "title": "Pocket Drainage vs External Incision",
+        "table": [
+            [
+                "**Feature**",
+                "**Through the pocket**",
+                "**External incision**"
+            ],
+            [
+                "**When**",
+                "First attempt",
+                "Fluctuant swelling that does not drain through the pocket"
+            ],
+            [
+                "**Instrument**",
+                "Probe or curette",
+                "No. 15 blade"
+            ],
+            [
+                "**Anesthesia**",
+                "Topical and local, around the lesion",
+                "Topical and local, peripheral"
+            ],
+            [
+                "**Next step**",
+                "Scale if small and accessible",
+                "Approximate edges with moist gauze"
+            ]
+        ]
+    },
+    {
+        "id": "comp_amoxicillin_vs_clindamycin",
+        "title": "Amoxicillin vs Clindamycin",
+        "table": [
+            [
+                "**Feature**",
+                "**Amoxicillin**",
+                "**Clindamycin**"
+            ],
+            [
+                "**Place**",
+                "Drug of choice",
+                "Penicillin allergy"
+            ],
+            [
+                "**Loading dose**",
+                "1.0 g",
+                "600 mg"
+            ],
+            [
+                "**Continuing dose**",
+                "500 mg three times a day",
+                "300 mg four times a day"
+            ],
+            [
+                "**Duration**",
+                "3 days, then re-evaluate",
+                "3 days"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingival_vs_pericoronal_abscess_treatment",
+        "title": "Gingival vs Pericoronal Abscess: Treatment",
+        "table": [
+            [
+                "**Feature**",
+                "**Gingival**",
+                "**Pericoronal**"
+            ],
+            [
+                "**Drainage**",
+                "Scaling, or No. 15 incision",
+                "Lift operculum with probe or curette"
+            ],
+            [
+                "**Irrigation**",
+                "Warm water",
+                "Sterile saline"
+            ],
+            [
+                "**Key step**",
+                "Remove the foreign material",
+                "Remove debris under the flap"
+            ],
+            [
+                "**Definitive care**",
+                "Finish scaling; surgical access if needed",
+                "Excise tissue or remove tooth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_scaling_vs_surgery_for_the_chronic_abscess",
+        "title": "Scaling vs Surgery for the Chronic Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Scaling and root planing**",
+                "**Surgery**"
+            ],
+            [
+                "**Defect**",
+                "Reachable pocket",
+                "Deep vertical or furcation defect"
+            ],
+            [
+                "**Access**",
+                "Closed",
+                "Full-thickness flap"
+            ],
+            [
+                "**Example**",
+                "Usual first choice",
+                "Canine with dehiscence and rough restoration"
+            ]
+        ]
     }
 ]
 
@@ -18734,6 +19103,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Deep pocket distal to a lower third molar.",
         "diagnosis": "Incomplete flap excision.",
         "viva_pearl": "Remove occlusal flap and distal tissue together (CCP p751)."
+    },
+    {
+        "id": "spot_postprophylaxis_abscess",
+        "title": "Swelling after Scaling of a Deep Pocket",
+        "clue": "The margin looks tight and healthy; pus on pressure.",
+        "diagnosis": "Postprophylaxis periodontal abscess.",
+        "viva_pearl": "Residual calculus under a partly healed pocket (CCP p755)."
+    },
+    {
+        "id": "spot_fistula_root_fracture",
+        "title": "Fistula on the Attached Gingiva of a Single Tooth",
+        "clue": "A narrow deep defect in one place.",
+        "diagnosis": "Root fracture or failed endodontics.",
+        "viva_pearl": "Trace with a probe; raise a flap to confirm (CCP p756-p757)."
     }
 ]
 

@@ -12694,6 +12694,115 @@ _SCHEMATICS = {
 <text x="526.0" y="307.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque removal, ibuprofen</text>
 <text x="526.0" y="318.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Viscous lidocaine for meals</text>
 <text x="526.0" y="330.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Supplements</text>
+</svg>""",
+    "emerg_ch48_abscess_classification": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Sites of Abscess (after CCP p754-p755)</text>
+<text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">Green patches: pus. Schematic</text>
+<path d="M16,150 H76 L84,262 H136 L144,150 H206 V280 H16 Z" fill="#fcd34d" stroke="#b45309"/><path d="M76,126 L86,248 Q92,256 98,248 L110,186 L122,248 Q128,256 134,248 L144,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M76,126 Q66,92 80,74 Q94,84 110,80 Q126,84 140,74 Q154,92 144,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M96,108 Q110,100 124,108 L122,134 L129,240 L125,240 L113,150 H107 L95,240 L91,240 L98,134 Z" fill="#ef4444" opacity="0.8"/><path d="M16,152 V130 Q58,128 72,114 L76,150 Z M144,150 L148,114 Q162,128 206,130 V152 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="160" cy="124" rx="15" ry="13" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.6"/><ellipse cx="160" cy="125" rx="7" ry="6" fill="#bef264"/>
+<path d="M222,150 H282 L290,262 H342 L350,232 L372,214 L378,150 H418 V280 H222 Z" fill="#fcd34d" stroke="#b45309"/><path d="M282,126 L292,248 Q298,256 304,248 L316,186 L328,248 Q334,256 340,248 L350,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M282,126 Q272,92 286,74 Q300,84 316,80 Q332,84 346,74 Q360,92 350,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M302,108 Q316,100 330,108 L328,134 L335,240 L331,240 L319,150 H313 L301,240 L297,240 L304,134 Z" fill="#ef4444" opacity="0.8"/><path d="M222,152 V130 Q264,128 278,114 L282,150 Z M354,112 Q392,116 398,150 Q400,196 372,214 Q358,206 352,176 Q350,140 354,112 Z M394,130 H418 V152 H398 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="373" cy="176" rx="12" ry="24" fill="#bef264" stroke="#4d7c0f"/><path d="M348,140 L343,176 L340,176 L345,138 Z" fill="#57534e" stroke="#292524" stroke-width="2"/>
+<path d="M434,166 H624 V280 H434 Z" fill="#fcd34d" stroke="#b45309"/><g transform="translate(0,22)"><path d="M490,126 L500,226 Q506,234 512,226 L524,186 L536,226 Q542,234 548,226 L558,126 Z" fill="#fde68a" stroke="#92200e" stroke-width="1.4"/><path d="M490,126 Q480,92 494,74 Q508,84 524,80 Q540,84 554,74 Q568,92 558,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M510,108 Q524,100 538,108 L536,134 L543,220 L539,220 L527,150 H521 L509,220 L505,220 L512,134 Z" fill="#ef4444" opacity="0.8"/></g><path d="M624,166 V104 Q600,82 552,84 Q506,84 502,92 Q506,100 540,98 Q566,102 566,150 L562,166 Z M434,166 V150 Q470,150 486,140 L490,166 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="586" cy="116" rx="15" ry="13" fill="#bef264" stroke="#4d7c0f"/>
+<text x="110" y="56" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">Gingival</text>
+<text x="316" y="56" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal</text>
+<text x="524" y="56" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="bold">Pericoronal</text>
+<text x="394" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Calculus left</text>
+<line x1="372" y1="254" x2="347" y2="180" stroke="#475569" stroke-width="1.6"/><polygon points="347,180 351.7,185.1 346.3,187.0" fill="#475569"/>
+<rect x="16" y="294" width="196" height="70" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="319.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Margin or papilla</text>
+<text x="114.0" y="331.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Foreign body, trauma, plaque</text>
+<text x="114.0" y="343.4" font-size="8.5" fill="#1e293b" text-anchor="middle">No bone loss</text>
+<rect x="222" y="294" width="196" height="70" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="319.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Beside a deep pocket</text>
+<text x="320.0" y="331.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Orifice closed over calculus</text>
+<text x="320.0" y="343.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone may be lost</text>
+<rect x="428" y="294" width="196" height="70" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="319.9" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Operculum</text>
+<text x="526.0" y="331.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Partly erupted third molar</text>
+<text x="526.0" y="343.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque, food, trauma</text>
+</svg>""",
+    "emerg_ch48_abscess_differential": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal or Pulpal? (after CCP p757)</text>
+<text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">Test the pulp, probe the pocket, take a radiograph</text>
+<path d="M40,150 H126 L134,262 H186 L194,244 L222,150 H290 V280 H40 Z" fill="#fcd34d" stroke="#b45309"/><path d="M126,126 L136,248 Q142,256 148,248 L160,186 L172,248 Q178,256 184,248 L194,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M126,126 Q116,92 130,74 Q144,84 160,80 Q176,84 190,74 Q204,92 194,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M146,108 Q160,100 174,108 L172,134 L179,240 L175,240 L163,150 H157 L145,240 L141,240 L148,134 Z" fill="#ef4444" opacity="0.8"/><path d="M40,152 V130 Q108,128 122,114 L126,150 Z M200,112 Q246,116 250,150 L222,152 Q214,190 202,214 Q196,170 198,150 Z M250,130 H290 V152 H250 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="221" cy="146" rx="12" ry="16" fill="#bef264" stroke="#4d7c0f"/>
+<path d="M350,150 H441 L449,262 H501 L509,150 H600 V280 H350 Z" fill="#fcd34d" stroke="#b45309"/><path d="M441,126 L451,248 Q457,256 463,248 L475,186 L487,248 Q493,256 499,248 L509,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M441,126 Q431,92 445,74 Q459,84 475,80 Q491,84 505,74 Q519,92 509,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M461,108 Q475,100 489,108 L487,134 L494,240 L490,240 L478,150 H472 L460,240 L456,240 L463,134 Z" fill="#475569" opacity="0.8"/><path d="M451,79 Q463,84 475,80 Q487,84 499,79 L489,104 H461 Z" fill="#94a3b8" stroke="#334155"/><path d="M350,152 V130 Q423,128 437,114 L441,150 Z M509,150 L513,114 Q527,128 600,130 V152 Z" fill="#fda4af" stroke="#be123c"/><circle cx="493" cy="254" r="17" fill="#475569" opacity="0.75"/><path d="M508,246 Q540,236 548,196" fill="none" stroke="#4d7c0f" stroke-width="4"/><ellipse cx="550" cy="184" rx="13" ry="12" fill="#bef264" stroke="#4d7c0f"/>
+<text x="160" y="56" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Periodontal abscess</text>
+<text x="475" y="56" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pulpal abscess</text>
+<text x="262" y="206" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Lateral</text>
+<text x="262" y="218" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">bone loss</text>
+<text x="560" y="262" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Apical lesion</text>
+<line x1="532" y1="258" x2="514" y2="256" stroke="#475569" stroke-width="1.6"/><polygon points="514,256 520.7,253.9 520.0,259.5" fill="#475569"/>
+<rect x="40" y="290" width="250" height="74" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="317.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Vital pulp</text>
+<text x="165.0" y="329.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Wide, pre-existing pocket</text>
+<text x="165.0" y="341.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Dull pain, tooth identified</text>
+<rect x="350" y="290" width="250" height="74" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="317.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Nonvital pulp, large restoration</text>
+<text x="475.0" y="329.9" font-size="8.5" fill="#1e293b" text-anchor="middle">No pocket, or a narrow defect</text>
+<text x="475.0" y="341.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Severe pain, hard to localize</text>
+</svg>""",
+    "emerg_ch48_acute_abscess_treatment": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Draining an Acute Periodontal Abscess (after CCP p758-p759)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Antibiotic alone, without drainage and scaling, is contraindicated</text>
+<path d="M20,150 H116 L124,262 H176 L184,244 L212,150 H280 V280 H20 Z" fill="#fcd34d" stroke="#b45309"/><path d="M116,126 L126,248 Q132,256 138,248 L150,186 L162,248 Q168,256 174,248 L184,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M116,126 Q106,92 120,74 Q134,84 150,80 Q166,84 180,74 Q194,92 184,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M136,108 Q150,100 164,108 L162,134 L169,240 L165,240 L153,150 H147 L135,240 L131,240 L138,134 Z" fill="#ef4444" opacity="0.8"/><path d="M20,152 V130 Q98,128 112,114 L116,150 Z M190,112 Q242,112 244,152 Q242,196 208,214 Q188,200 186,150 Z M242,130 H280 V152 H244 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="215" cy="158" rx="16" ry="26" fill="#bef264" stroke="#4d7c0f"/><path d="M340,150 H436 L444,262 H496 L504,244 L532,150 H600 V280 H340 Z" fill="#fcd34d" stroke="#b45309"/><path d="M436,126 L446,248 Q452,256 458,248 L470,186 L482,248 Q488,256 494,248 L504,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M436,126 Q426,92 440,74 Q454,84 470,80 Q486,84 500,74 Q514,92 504,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M456,108 Q470,100 484,108 L482,134 L489,240 L485,240 L473,150 H467 L455,240 L451,240 L458,134 Z" fill="#ef4444" opacity="0.8"/><path d="M340,152 V130 Q418,128 432,114 L436,150 Z M510,112 Q562,112 564,152 Q562,196 528,214 Q508,200 506,150 Z M562,130 H600 V152 H564 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="535" cy="158" rx="16" ry="26" fill="#bef264" stroke="#4d7c0f"/>
+<path d="M196,64 L193,110 L201,152" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/><path d="M206,134 Q200,122 208,102" fill="none" stroke="#4d7c0f" stroke-width="4"/>
+<line x1="535" y1="126" x2="535" y2="192" stroke="#b91c1c" stroke-width="3" stroke-dasharray="6 4"/><path d="M539,124 L556,92 L564,96 L548,128 Z" fill="#cbd5e1" stroke="#334155"/><path d="M558,94 L578,58" stroke="#334155" stroke-width="5"/>
+<text x="140" y="56" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">1 Through the pocket</text>
+<text x="460" y="56" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">2 Vertical incision</text>
+<text x="246" y="84" font-size="9" fill="#1e293b" text-anchor="middle">Probe or curette</text>
+<text x="610" y="84" font-size="9" fill="#1e293b" text-anchor="middle">No. 15</text>
+<rect x="16" y="292" width="196" height="82" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="323.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Small and accessible</text>
+<text x="114.0" y="335.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Express pus, irrigate</text>
+<text x="114.0" y="347.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Scale and root plane now</text>
+<rect x="222" y="292" width="196" height="82" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="323.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Large, not draining</text>
+<text x="320.0" y="335.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Antibiotic first</text>
+<text x="320.0" y="347.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Delay root debridement</text>
+<rect x="428" y="292" width="196" height="82" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="318.1" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Antibiotic indications</text>
+<text x="526.0" y="330.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Cellulitis, fever, nodes</text>
+<text x="526.0" y="341.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Deep inaccessible pocket</text>
+<text x="526.0" y="353.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Immunocompromised</text>
+</svg>""",
+    "emerg_ch48_other_abscess_treatment": """<svg viewBox="0 0 640 376" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="376" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Acute Relief to Definitive Care (after CCP p759-p760)</text>
+<text x="320" y="366" font-size="9" fill="#64748b" text-anchor="middle">Review at 24 hours, then treat the cause</text>
+<text x="188" y="58" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Acute phase</text>
+<text x="508" y="58" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Definitive care</text>
+<rect x="16" y="70" width="316" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="174.0" y="99.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal abscess</text>
+<text x="174.0" y="111.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Drain by pocket or incision</text>
+<text x="174.0" y="123.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Antibiotic if indicated</text>
+<rect x="404" y="70" width="220" height="78" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="514.0" y="99.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Then</text>
+<text x="514.0" y="111.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling and root planing</text>
+<text x="514.0" y="123.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Flap surgery for deep vertical defects</text>
+<line x1="336" y1="109" x2="400" y2="109" stroke="#475569" stroke-width="1.6"/><polygon points="400,109 393.6,111.9 393.6,106.1" fill="#475569"/>
+<text x="368" y="102" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">24 h</text>
+<rect x="16" y="162" width="316" height="78" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="174.0" y="191.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Gingival abscess</text>
+<text x="174.0" y="203.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Scale, or incise if fluctuant</text>
+<text x="174.0" y="215.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Remove floss or other object; warm water</text>
+<rect x="404" y="162" width="220" height="78" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="514.0" y="191.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Then</text>
+<text x="514.0" y="203.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Finish scaling</text>
+<text x="514.0" y="215.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Surgical access if poorly reached</text>
+<line x1="336" y1="201" x2="400" y2="201" stroke="#475569" stroke-width="1.6"/><polygon points="400,201 393.6,203.9 393.6,198.1" fill="#475569"/>
+<text x="368" y="194" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">24 h</text>
+<rect x="16" y="254" width="316" height="78" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="174.0" y="283.9" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Pericoronal abscess</text>
+<text x="174.0" y="295.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Lift the operculum, remove debris</text>
+<text x="174.0" y="307.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Irrigate with sterile saline</text>
+<rect x="404" y="254" width="220" height="78" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="514.0" y="283.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Then</text>
+<text x="514.0" y="295.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Excise the overlying tissue</text>
+<text x="514.0" y="307.4" font-size="8.5" fill="#1e293b" text-anchor="middle">or remove the tooth</text>
+<line x1="336" y1="293" x2="400" y2="293" stroke="#475569" stroke-width="1.6"/><polygon points="400,293 393.6,295.9 393.6,290.1" fill="#475569"/>
+<text x="368" y="286" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">24 h</text>
+<text x="320" y="352" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Warm salt water rinses every 2 hours for gingival and pericoronal abscesses</text>
 </svg>"""
 }
 
@@ -27216,6 +27325,230 @@ FLASHCARDS = {
         {
             "q": "What does ECP give for herpes labialis?",
             "a": "5% acyclovir or 3% penciclovir cream, three to five times a day [ECP p235]."
+        }
+    ],
+    "emerg_ch48_abscess_classification": [
+        {
+            "q": "Define a periodontal abscess.",
+            "a": "A localized purulent inflammation of the periodontal tissues [CCP p754]."
+        },
+        {
+            "q": "Name the three groups of abscess.",
+            "a": "Gingival, periodontal, pericoronal [CCP p754]."
+        },
+        {
+            "q": "In which patients is it typical?",
+            "a": "Untreated periodontitis with moderate to deep pockets [CCP p754]."
+        },
+        {
+            "q": "What is the main cause?",
+            "a": "Incomplete calculus removal [CCP p754]."
+        },
+        {
+            "q": "What is a postprophylaxis abscess?",
+            "a": "One due to partial healing of a pocket over residual calculus [CCP p755]."
+        },
+        {
+            "q": "Which systemic disease predisposes?",
+            "a": "Poorly controlled diabetes mellitus [CCP p754]."
+        },
+        {
+            "q": "Name causes unrelated to periodontitis.",
+            "a": "Tooth perforation or fracture and foreign body impaction [CCP p754]."
+        },
+        {
+            "q": "Why are furcations a common site?",
+            "a": "Their anatomy prevents complete removal of calculus and plaque [CCP p755]."
+        },
+        {
+            "q": "What blocks drainage of an acute abscess?",
+            "a": "A deep tortuous pocket, debris or closely adapted epithelium [CCP p755]."
+        },
+        {
+            "q": "What does the tooth feel like in an acute abscess?",
+            "a": "Elevated in the socket and tender to percussion [CCP p755]."
+        },
+        {
+            "q": "How does a chronic abscess drain?",
+            "a": "Intermittently, through a fistulous tract [CCP p757]."
+        },
+        {
+            "q": "What is an oral hygiene abscess?",
+            "a": "One caused by a foreign body from a cleaning aid [ECP p264]."
+        },
+        {
+            "q": "How fast does a gingival abscess point?",
+            "a": "Within 24 to 48 hours [ECP p213]."
+        }
+    ],
+    "emerg_ch48_abscess_differential": [
+        {
+            "q": "Which investigations does every abscess need?",
+            "a": "History, examination with probing, radiograph, vitality tests [CCP p755]."
+        },
+        {
+            "q": "How does the pulp test in a periodontal abscess?",
+            "a": "Usually vital [CCP p757]."
+        },
+        {
+            "q": "How does the pulp test in a pulpal abscess?",
+            "a": "Nonvital [CCP p757]."
+        },
+        {
+            "q": "What does probing show in a pulpal abscess?",
+            "a": "No pocket or a narrow defect [CCP p757]."
+        },
+        {
+            "q": "Describe pain in a periodontal abscess.",
+            "a": "Usually dull and localized [CCP p757]."
+        },
+        {
+            "q": "Describe pain in a pulpal abscess.",
+            "a": "Often severe and difficult to localize [CCP p757]."
+        },
+        {
+            "q": "Where is the swelling of a pulpal abscess?",
+            "a": "Often localized to the apex with a fistulous tract [CCP p757]."
+        },
+        {
+            "q": "What bone change is seen in a periodontal abscess?",
+            "a": "Angular bone loss and furcation radiolucency [CCP p757]."
+        },
+        {
+            "q": "How is a fistula traced clinically?",
+            "a": "With a periodontal probe passed through it under local anesthesia [CCP p757]."
+        },
+        {
+            "q": "What may flap elevation reveal under a fistula?",
+            "a": "Root fracture or failed endodontic therapy [CCP p756-p757]."
+        },
+        {
+            "q": "Which abscess is tender on lateral percussion?",
+            "a": "Periodontal [ECP p214]."
+        },
+        {
+            "q": "Which abscess shows no bone loss and an impacted object?",
+            "a": "Gingival [ECP p214]."
+        },
+        {
+            "q": "Which abscess may interfere with occlusion?",
+            "a": "Pericoronal [ECP p214]."
+        }
+    ],
+    "emerg_ch48_acute_abscess_treatment": [
+        {
+            "q": "Name the two phases of treatment.",
+            "a": "Resolve the acute lesion, then manage the chronic condition [CCP p756]."
+        },
+        {
+            "q": "List five treatment options.",
+            "a": "Drainage, scaling and root planing, surgery, systemic antibiotics, tooth removal [CCP p758]."
+        },
+        {
+            "q": "How is the pocket opened for drainage?",
+            "a": "The wall is gently retracted with a probe or curette [CCP p758]."
+        },
+        {
+            "q": "When may scaling be done at once?",
+            "a": "When the lesion is small and access is easy [CCP p758]."
+        },
+        {
+            "q": "What if a large lesion cannot be drained?",
+            "a": "Delay debridement and give short-term high-dose antibiotics [CCP p758-p759]."
+        },
+        {
+            "q": "What incision is used externally?",
+            "a": "A vertical incision through the most fluctuant center [CCP p759]."
+        },
+        {
+            "q": "Which blade is used?",
+            "a": "No. 15 [CCP p759]."
+        },
+        {
+            "q": "Where is local anesthetic injected?",
+            "a": "Peripheral to the lesion [CCP p759]."
+        },
+        {
+            "q": "Name the indications for antibiotics.",
+            "a": "Cellulitis, deep inaccessible pocket, fever, lymphadenopathy, immunocompromise [CCP p758]."
+        },
+        {
+            "q": "Give the amoxicillin regimen.",
+            "a": "1.0 g loading, then 500 mg three times a day for 3 days [CCP p758]."
+        },
+        {
+            "q": "Give the clindamycin regimen.",
+            "a": "600 mg loading, then 300 mg four times a day for 3 days [CCP p758]."
+        },
+        {
+            "q": "Is antibiotic alone acceptable?",
+            "a": "No, it is contraindicated without drainage and subgingival scaling [CCP p759]."
+        },
+        {
+            "q": "What rinse is advised?",
+            "a": "Warm salt water, 1 tablespoon in an 8-oz glass [CCP p759]."
+        },
+        {
+            "q": "How soon do signs usually subside?",
+            "a": "By the following day [CCP p759]."
+        }
+    ],
+    "emerg_ch48_other_abscess_treatment": [
+        {
+            "q": "How is a chronic periodontal abscess treated?",
+            "a": "Scaling and root planing or surgery [CCP p759]."
+        },
+        {
+            "q": "When is surgery suggested?",
+            "a": "Deep vertical or furcation defects beyond nonsurgical instruments [CCP p759]."
+        },
+        {
+            "q": "Which flap was used in the canine case?",
+            "a": "A full-thickness flap with mesial and distal vertical incisions [CCP p760]."
+        },
+        {
+            "q": "What did the flap expose?",
+            "a": "Bone dehiscence, a subgingival restoration and root calculus [CCP p760]."
+        },
+        {
+            "q": "When was healing shown?",
+            "a": "At 3 months [CCP p760]."
+        },
+        {
+            "q": "What is the aim in a gingival abscess?",
+            "a": "Reverse the acute phase and remove the cause [CCP p759]."
+        },
+        {
+            "q": "Name two foreign bodies mentioned.",
+            "a": "Dental floss and impression material [CCP p759]."
+        },
+        {
+            "q": "What irrigates a gingival abscess?",
+            "a": "Warm water [CCP p759]."
+        },
+        {
+            "q": "How often are salt water rinses used?",
+            "a": "Every 2 hours [CCP p759]."
+        },
+        {
+            "q": "When is a gingival abscess reassessed?",
+            "a": "After 24 hours [CCP p759]."
+        },
+        {
+            "q": "What removes residual pocketing in ECP?",
+            "a": "Subgingival curettage or localized gingivectomy [ECP p214]."
+        },
+        {
+            "q": "How is a pericoronal abscess drained?",
+            "a": "By gently lifting the operculum with a probe or curette [CCP p759]."
+        },
+        {
+            "q": "What irrigates a pericoronal abscess?",
+            "a": "Sterile saline [CCP p759]."
+        },
+        {
+            "q": "What is the definitive treatment of a pericoronal abscess?",
+            "a": "Excise the overlying tissue or remove the tooth [CCP p759]."
         }
     ]
 }

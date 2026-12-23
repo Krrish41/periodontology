@@ -181,84 +181,88 @@
 176. [NUG: Gingival Healing, Gingivoplasty, Nutritional & Systemic Support, Persistent and Recurrent Cases](#emerg_ch47_nug_healing_recurrence) - *Special Patients and Emergencies*
 177. [Treatment of Acute Pericoronitis: Drainage, Antibiotics, Retain-or-Extract Decision & Flap Excision](#emerg_ch47_pericoronitis_treatment) - *Special Patients and Emergencies*
 178. [Treatment of Acute Herpetic Gingivostomatitis: Acyclovir within 3 Days, Palliative Care, Contagion & Distinction from NUG](#emerg_ch47_herpetic_treatment) - *Special Patients and Emergencies*
-179. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-180. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-181. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-182. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-183. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-184. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-185. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-186. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-187. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-188. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-189. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-190. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-191. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-192. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-193. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-194. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-195. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-196. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-197. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-198. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-199. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-200. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-201. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-202. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-203. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-204. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-205. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-206. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-207. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-208. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-209. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-210. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-211. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-212. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-213. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-214. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-215. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-216. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-217. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-218. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-219. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-220. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-221. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-222. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-223. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-224. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-225. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-226. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-227. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-228. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-229. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-230. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-231. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-232. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-233. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-234. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-235. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-236. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-237. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-238. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-239. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-240. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-241. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-242. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-243. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-244. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-245. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-246. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-247. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-248. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-249. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-250. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-251. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-252. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-253. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-254. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-255. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-256. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+179. [Periodontal Abscess: Definition, Classification, Causes, Acute vs Chronic Features](#emerg_ch48_abscess_classification) - *Special Patients and Emergencies*
+180. [Differential Diagnosis: Periodontal vs Pulpal, Gingival & Pericoronal Abscess](#emerg_ch48_abscess_differential) - *Special Patients and Emergencies*
+181. [Treatment of the Acute Periodontal Abscess: Drainage through the Pocket or Incision, Antibiotics & Aftercare](#emerg_ch48_acute_abscess_treatment) - *Special Patients and Emergencies*
+182. [Treatment of Chronic, Gingival & Pericoronal Abscess](#emerg_ch48_other_abscess_treatment) - *Special Patients and Emergencies*
+183. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+184. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+185. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+186. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+187. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+188. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+189. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+190. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+191. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+192. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+193. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+194. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+195. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+196. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+197. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+198. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+199. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+200. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+201. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+202. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+203. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+204. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+205. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+206. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+207. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+208. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+209. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+210. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+211. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+212. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+213. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+214. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+215. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+216. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+217. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+218. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+219. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+220. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+221. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+222. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+223. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+224. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+225. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+226. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+227. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+228. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+229. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+230. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+231. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+232. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+233. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+234. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+235. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+236. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+237. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+238. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+239. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+240. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+241. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+242. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+243. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+244. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+245. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+246. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+247. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+248. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+249. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+250. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+251. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+252. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+253. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+254. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+255. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+256. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+257. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+258. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+259. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+260. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -36475,6 +36479,621 @@ Draw a day scale from onset to day 14. Mark the acyclovir window up to day 3, pa
 
 ---
 
+<a id='emerg_ch48_abscess_classification'></a>
+## Periodontal Abscess: Definition, Classification, Causes, Acute vs Chronic Features
+**Category:** Special Patients and Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- "The periodontal abscess is a localized purulent inflammation of the periodontal tissues" (CCP p754).
+- Three groups: gingival, periodontal and pericoronal abscess (CCP p754).
+- Usually an acute exacerbation of an existing pocket in untreated periodontitis (CCP p754).
+- Mainly related to incomplete calculus removal; also follows surgery, maintenance and systemic antibiotics (CCP p754).
+- Poorly controlled diabetes predisposes; an abscess may be its first sign (CCP p754, p756).
+- Not from periodontitis: tooth perforation or fracture, foreign body impaction (CCP p754).
+- Acute: painful red ovoid swelling, tooth elevated and tender (CCP p755, p757).
+- Chronic: little or dull pain, intermittent exudate, fistulous tract (CCP p755-p757).
+
+> [!TIP]
+> **Clinical Pearl:** Repeated or multiple abscesses should make you ask about diabetes. For some patients the abscess is the first sign of the disease (CCP p755-p756).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Define and classify abscesses of the periodontium. Discuss the etiology, clinical features and management of the periodontal abscess. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Acute versus chronic periodontal abscess. (Predicted)
+2. Causes of periodontal abscess. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Define periodontal abscess. (Predicted)
+2. Postprophylaxis abscess. (Predicted)
+
+
+#### 2. Definition and Classification
+
+"The periodontal abscess is a localized purulent inflammation of the periodontal tissues." `[CCP p754]`
+
+| Type | Site `[CCP p754]` |
+|---|---|
+| **Gingival abscess** | Marginal gingival and interdental tissues |
+| **Periodontal abscess** | Contiguous to the periodontal **pocket**; may destroy ligament and alveolar bone |
+| **Pericoronal abscess** | Crown of a **partially erupted** tooth |
+
+- By course: **acute or chronic** `[CCP p755]`.
+
+
+#### 3. Causes of the Periodontal Abscess
+
+Typical setting: **untreated periodontitis with moderate to deep pockets**, as an acute exacerbation of an existing pocket. Deep **furcation** invasions are a common site, because their anatomy prevents full removal of calculus and plaque `[CCP p754-p755]`.
+
+**Related to periodontal disease** `[CCP p754-p755]`
+
+1. **Incomplete calculus removal** (the main factor).
+2. After periodontal **surgery**.
+3. After **preventive maintenance**: postprophylaxis abscess, from partial healing of the pocket over residual calculus.
+4. After **systemic antibiotics**.
+5. **Recurrent** disease.
+6. Predisposing: **poorly controlled diabetes mellitus**.
+
+**Not related to periodontal disease** `[CCP p754]`
+
+- Tooth **perforation or fracture**; **foreign body** impaction.
+
+**ECP: how it forms** `[ECP p264]`
+
+1. Deep extension of pocket infection along the lateral root.
+2. Lateral extension from the inner pocket wall into connective tissue.
+3. **Tortuous pocket with a cul-de-sac** that becomes isolated.
+4. Incomplete calculus removal: gingiva shrinks and **closes the orifice**.
+5. Systemic antibiotics with root planing in advanced disease.
+6. Foreign bodies from hygiene aids (**"oral hygiene abscess"**); lateral root perforation in endodontics.
+
+- Abscess is reported as a major cause of **tooth loss**, yet with proper treatment and maintenance teeth with much bone loss may be kept for years `[CCP p754]`.
+
+
+#### 4. Gingival and Pericoronal Abscess
+
+**Gingival abscess** `[CCP p754]`
+
+- Localized, acute lesion from **plaque infection, trauma or foreign body impaction**.
+- **Red, smooth, sometimes painful, often fluctuant** swelling.
+- ECP: arises in previously healthy sites; rapidly expanding, pointing within **24 to 48 hours**, with pus from a surface orifice `[ECP p213-p214]`.
+
+**Pericoronal abscess** `[CCP p754]`
+
+- Inflammation of the **operculum** over a partially erupted tooth, most often the **mandibular third molar**. Causes: retained plaque, food impaction, trauma.
+
+
+#### 5. Acute and Chronic Abscess
+
+**Why an acute abscess forms** `[CCP p755]`
+
+- Exacerbation of a chronic lesion: **more bacteria, greater virulence, lower tissue resistance, no spontaneous drainage**.
+- Drainage is blocked by a **deep, tortuous pocket, debris, or closely adapted pocket epithelium**.
+
+**How it becomes chronic** `[CCP p755-p756]`
+
+- Spread is controlled by **spontaneous drainage, host response or therapy**, and host and infection reach balance.
+
+**Box 48-1: signs and symptoms** `[CCP p757]`
+
+| Acute | Chronic |
+|---|---|
+| Mild to severe discomfort | No pain or dull pain |
+| Localized red, ovoid swelling | Localized inflammatory lesion |
+| Periodontal pocket | Fistulous tract, often with a deep pocket |
+| Mobility; tooth elevation in socket | Slight tooth elevation |
+| Tenderness to percussion or biting | Not listed |
+| Exudation | Intermittent exudation |
+| **Elevated temperature, regional lymphadenopathy** (may indicate systemic antibiotics) | Usually no systemic involvement |
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- An abscess may be an **effective host reaction** to a defined cause such as food impaction or a fractured tooth, so it resolves quickly once treated `[CCP p755]`.
+- Histology and pocket wall abscess are in the Chapter 27 topic of this portal.
+
+
+#### 7. Must-Draw Diagram: Three Sites of Abscess
+
+Draw one molar with a gingival abscess at the margin, a periodontal abscess along the root beside a deep pocket with calculus, and a third molar with an abscess in the operculum.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acute vs Chronic Periodontal Abscess
+
+| Feature | Acute | Chronic |
+| --- | --- | --- |
+| **Pain** | Mild to severe | None or dull |
+| **Swelling** | Red, ovoid | Localized inflammation |
+| **Drainage** | Pus on gentle pressure | Intermittent, through a fistula |
+| **Tooth elevation** | Present | Slight |
+| **Systemic signs** | Occasional fever, nodes | Usually none |
+| **Source** | CCP p755, p757 | CCP p755-p757 |
+
+
+##### Gingival vs Periodontal Abscess
+
+| Feature | Gingival | Periodontal |
+| --- | --- | --- |
+| **Site** | Marginal and interdental gingiva | Deeper tissue beside a pocket |
+| **Previous tissue** | Often healthy | Periodontitis |
+| **Usual cause** | Foreign body, trauma, plaque | Residual calculus, closed pocket |
+| **Bone loss** | Not evident | Present |
+| **Source** | CCP p754; ECP p214 | CCP p754; ECP p214 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Molars showing the three sites: margin, lateral root beside a pocket, and operculum.
+
+
+### High-Yield Viva Voce Pearls
+- Define a periodontal abscess. (Answer: A localized purulent inflammation of the periodontal tissues [CCP p754].)
+- Name the three groups of abscess. (Answer: Gingival, periodontal, pericoronal [CCP p754].)
+- In which patients is it typical? (Answer: Untreated periodontitis with moderate to deep pockets [CCP p754].)
+- What is the main cause? (Answer: Incomplete calculus removal [CCP p754].)
+- What is a postprophylaxis abscess? (Answer: One due to partial healing of a pocket over residual calculus [CCP p755].)
+- Which systemic disease predisposes? (Answer: Poorly controlled diabetes mellitus [CCP p754].)
+- Name causes unrelated to periodontitis. (Answer: Tooth perforation or fracture and foreign body impaction [CCP p754].)
+- Why are furcations a common site? (Answer: Their anatomy prevents complete removal of calculus and plaque [CCP p755].)
+- What blocks drainage of an acute abscess? (Answer: A deep tortuous pocket, debris or closely adapted epithelium [CCP p755].)
+- What does the tooth feel like in an acute abscess? (Answer: Elevated in the socket and tender to percussion [CCP p755].)
+- How does a chronic abscess drain? (Answer: Intermittently, through a fistulous tract [CCP p757].)
+- What is an oral hygiene abscess? (Answer: One caused by a foreign body from a cleaning aid [ECP p264].)
+- How fast does a gingival abscess point? (Answer: Within 24 to 48 hours [ECP p213].)
+
+
+---
+
+<a id='emerg_ch48_abscess_differential'></a>
+## Differential Diagnosis: Periodontal vs Pulpal, Gingival & Pericoronal Abscess
+**Category:** Special Patients and Emergencies | **Standard:** 10-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Every patient with an abscess needs a radiograph, history, examination, pocket measurement and vitality tests (CCP p755).
+- Periodontal abscess: pre-existing pocket, angular bone loss, furcation radiolucency, vital pulp (CCP p757).
+- Pulpal abscess: large restoration, nonvital pulp, swelling at the apex with fistula (CCP p757).
+- A pulpal lesion may have no pocket or a narrow defect on probing (CCP p757).
+- Pain: dull and localized if periodontal; severe and hard to localize if pulpal (CCP p757).
+- A probe passed through the fistula shows where the lesion comes from (CCP p757).
+- A fistula on attached gingiva may hide a root fracture or failed endodontics (CCP p756-p757).
+
+> [!TIP]
+> **Clinical Pearl:** Vitality test plus probing shape settles most cases: vital pulp with a wide pocket is periodontal; nonvital pulp with a narrow tract is pulpal (CCP p757).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the differential diagnosis of swellings of the gingiva due to abscess. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Differences between periodontal and periapical abscess. (Predicted)
+2. Gingival, periodontal and pericoronal abscess compared. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Investigations for an abscess. (Predicted)
+2. Value of tracing a fistula. (Predicted)
+
+
+#### 2. The Work-Up
+
+For every abscess `[CCP p755]`
+
+1. Complete **history**.
+2. Clinical **examination** with **pocket measurements**.
+3. **Radiograph** of the region.
+4. **Vitality tests**.
+5. If there is a fistula, under local anesthesia pass a **periodontal probe** through it and see where it leads (Figure 48-7: angled toward the root end, the flap then showed failed endodontics and a fracture) `[CCP p757]`.
+
+
+#### 3. Periodontal vs Pulpal Abscess (Box 48-2)
+
+| Point | Periodontal abscess | Pulpal abscess `[CCP p757]` |
+|---|---|---|
+| **Tooth** | Pre-existing periodontal pocket | May have a large restoration |
+| **Pocket** | Present | None, or probes as a **narrow defect** |
+| **Radiograph** | Angular bone loss, furcation radiolucency | Not listed in the box |
+| **Pulp test** | **Vital** | **Nonvital** |
+| **Swelling** | Usually includes gingiva; occasional fistula | Often localized to the **apex**, with fistulous tract |
+| **Pain** | Dull, localized | Severe, difficult to localize |
+| **Percussion** | May or may not be sensitive | Sensitive |
+
+
+#### 4. Four Abscesses Compared (ECP Table 19.7)
+
+`[ECP p214]`
+
+| Feature | Gingival | Periodontal | Periapical | Pericoronal |
+|---|---|---|---|---|
+| **Location** | Marginal and interdental gingiva | Deep pockets, furcations, vertical defects; beyond the mucogingival junction | Near the root apex, mucogingival junction and alveolar mucosa | Near incompletely erupted teeth |
+| **Etiology** | Foreign object in a healthy site | Pocket of periodontitis | Caries through the pulp | Plaque-induced pericoronitis |
+| **Findings** | Red, swollen, extremely painful; object may still be present | Pocket, tooth elevation, mobility; tender on **lateral** percussion; patient can **identify the tooth**; vital, sometimes nonvital; may have fistula | Deep caries, **nonvital**; mobility absent; tender on percussion; pain **cannot be localized**; sinus tract | Red, very painful flap; may interfere with occlusion; food impaction |
+| **Radiograph** | No bone loss | Bone loss; radiolucency along the **lateral root** | No bone loss; **periapical** radiolucency | Impacted tooth |
+
+
+#### 5. Viva Pearls & Rapid Review
+
+- "Lateral percussion, lateral radiolucency" is periodontal; "apical percussion, apical radiolucency" is periapical (first part from ECP p214; the word apical for percussion is extra).
+- The pulp is vital in most periodontal abscesses, but ECP allows for a nonvital one `[ECP p214]`.
+
+
+#### 6. Must-Draw Diagram: Lateral vs Apical Lesion
+
+Draw two teeth. Left: deep pocket, angular bone loss and swelling at the gingiva, pulp drawn red (vital). Right: large restoration, dark pulp, round radiolucency at the apex with a tract to the mucosa.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Periodontal vs Pulpal Abscess
+
+| Feature | Periodontal | Pulpal |
+| --- | --- | --- |
+| **Pulp** | Vital | Nonvital |
+| **Pocket** | Pre-existing, wide | None or narrow defect |
+| **Pain** | Dull, localized | Severe, hard to localize |
+| **Radiolucency** | Lateral root, furcation | Periapical |
+| **First treatment** | Drain through the pocket | Endodontic (extra) |
+| **Source** | CCP p757; ECP p214 | CCP p757; ECP p214 |
+
+
+##### Gingival vs Pericoronal Abscess
+
+| Feature | Gingival | Pericoronal |
+| --- | --- | --- |
+| **Site** | Margin or papilla | Flap over an erupting tooth |
+| **Cause** | Impacted object | Pericoronitis |
+| **Effect on bite** | Not listed | May interfere with occlusion |
+| **Radiograph** | No bone loss | Impacted tooth |
+| **Source** | ECP p214 | ECP p214 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two teeth: lateral periodontal lesion with vital pulp, and apical lesion with nonvital pulp.
+
+
+### High-Yield Viva Voce Pearls
+- Which investigations does every abscess need? (Answer: History, examination with probing, radiograph, vitality tests [CCP p755].)
+- How does the pulp test in a periodontal abscess? (Answer: Usually vital [CCP p757].)
+- How does the pulp test in a pulpal abscess? (Answer: Nonvital [CCP p757].)
+- What does probing show in a pulpal abscess? (Answer: No pocket or a narrow defect [CCP p757].)
+- Describe pain in a periodontal abscess. (Answer: Usually dull and localized [CCP p757].)
+- Describe pain in a pulpal abscess. (Answer: Often severe and difficult to localize [CCP p757].)
+- Where is the swelling of a pulpal abscess? (Answer: Often localized to the apex with a fistulous tract [CCP p757].)
+- What bone change is seen in a periodontal abscess? (Answer: Angular bone loss and furcation radiolucency [CCP p757].)
+- How is a fistula traced clinically? (Answer: With a periodontal probe passed through it under local anesthesia [CCP p757].)
+- What may flap elevation reveal under a fistula? (Answer: Root fracture or failed endodontic therapy [CCP p756-p757].)
+- Which abscess is tender on lateral percussion? (Answer: Periodontal [ECP p214].)
+- Which abscess shows no bone loss and an impacted object? (Answer: Gingival [ECP p214].)
+- Which abscess may interfere with occlusion? (Answer: Pericoronal [ECP p214].)
+
+
+---
+
+<a id='emerg_ch48_acute_abscess_treatment'></a>
+## Treatment of the Acute Periodontal Abscess: Drainage through the Pocket or Incision, Antibiotics & Aftercare
+**Category:** Special Patients and Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Two phases: resolve the acute lesion, then manage the resulting chronic condition (CCP p756).
+- Options: drainage, scaling and root planing, surgery, antibiotics, tooth removal (CCP p758).
+- Aims in the acute phase: relieve symptoms, control spread, establish drainage (CCP p758).
+- First try drainage through the pocket with a probe or curette under anesthesia (CCP p758).
+- Otherwise a vertical incision through the most fluctuant center with a No. 15 blade (CCP p759).
+- Large lesion that cannot be drained: delay root debridement or surgery until major signs abate, with antibiotics (CCP p758-p759).
+- Amoxicillin: 1.0 g loading dose, then 500 mg three times a day for 3 days (CCP p758).
+- Antibiotic alone without drainage and subgingival scaling is contraindicated (CCP p759).
+
+> [!TIP]
+> **Clinical Pearl:** Drain what you can reach. The antibiotic buys time when you cannot, but it never replaces drainage and scaling (CCP p759).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the management of acute periodontal abscess. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Methods of drainage of a periodontal abscess. (Predicted)
+2. Antibiotics in periodontal abscess: indications and regimens. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Treatment options for periodontal abscess. (Predicted)
+2. Postoperative instructions after drainage. (Predicted)
+
+
+#### 2. Plan of Treatment
+
+**Two phases:** resolve the acute lesion, then manage the chronic condition `[CCP p756]`.
+
+**Box 48-3: options** `[CCP p758]` (same list in outline in `[ECP p264]`)
+
+1. Drainage through **pocket retraction or incision**
+2. **Scaling and root planing**
+3. **Periodontal surgery**
+4. **Systemic antibiotics**
+5. **Tooth removal**
+
+**Before starting:** review medical and dental history and systemic condition, to aid diagnosis and decide on antibiotics `[CCP p758]`.
+
+
+#### 3. Drainage through the Periodontal Pocket
+
+`[CCP p758-p759]`
+
+1. **Anesthetize** the area around the abscess with topical and local anesthetic.
+2. **Gently retract the pocket wall** with a periodontal probe or curette to start drainage through the pocket entrance.
+3. Use **gentle digital pressure and irrigation** to express exudate and clear the pocket.
+4. **Small lesion, easy access:** scale and root plane now.
+5. **Large lesion, drainage not established:** delay scaling and root planing or surgical access until the major signs have abated, and give a **short-term, high-dose systemic antibiotic**.
+
+
+#### 4. Drainage through an External Incision
+
+`[CCP p759]`
+
+1. **Dry and isolate** with gauze sponges.
+2. **Topical anesthetic**, then **local anesthetic injected peripheral to the lesion**.
+3. **Vertical incision** through the **most fluctuant center** with a **No. 15 blade**.
+4. Separate tissue lateral to the incision with a **curette or periosteal elevator**.
+5. **Express** the contents; approximate the wound edges under light finger pressure with **moist gauze**.
+6. **Severe swelling and inflammation:** delay aggressive instrumentation and use antibiotics first, to avoid damaging healthy adjacent tissue.
+7. Dismiss when bleeding and suppuration have stopped.
+
+
+#### 5. Antibiotic Therapy
+
+**Box 48-4: indications** `[CCP p758]`
+
+1. **Cellulitis** (nonlocalized, spreading infection)
+2. **Deep, inaccessible pocket**
+3. **Fever**
+4. **Regional lymphadenopathy**
+5. **Immunocompromised patient**
+
+**Box 48-5: regimens** `[CCP p758; ECP p264]`
+
+| Drug | CCP | ECP |
+|---|---|---|
+| **Amoxicillin** (choice) | **1.0 g loading**, then **500 mg three times a day, 3 days**; re-evaluate after 3 days | 500 mg three times a day, 3 days |
+| **Clindamycin** (penicillin allergy) | **600 mg loading**, then **300 mg four times a day, 3 days** | Same |
+| **Azithromycin or clarithromycin** (penicillin allergy) | **1.0 g loading**, then **500 mg four times a day, 3 days** | Azithromycin 500 mg four times a day, 3 days |
+
+- **Contraindicated:** antibiotic therapy alone without subsequent drainage and subgingival scaling `[CCP p759]`.
+- Extra (not in either book): azithromycin 500 mg is normally given **once** a day, as in the ECP dose for NUG `[ECP p233]`. "Four times a day" is probably a print error; check before prescribing.
+
+
+#### 6. Aftercare
+
+`[CCP p759]`
+
+- If no systemic antibiotic is needed: **frequent warm salt water rinses (1 tablespoon in an 8-oz glass)** and **chlorhexidine** by rinse or cotton-tipped applicator.
+- With systemic involvement: **less exertion, more fluids**. Analgesics for comfort.
+- By the **next day** signs have usually subsided. If not, continue the regimen for another **24 hours**. The lesion can then be treated as a chronic abscess.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- Incision for a periodontal abscess is **vertical**; for a swollen pericoronal flap it is **anteroposterior**. Both use a No. 15 blade.
+- Loading doses: amoxicillin 1 g, clindamycin 600 mg.
+
+
+#### 8. Must-Draw Diagram: Two Routes of Drainage
+
+Draw a swelling beside a root twice: a probe easing the pocket wall open so pus drains at the margin, and a vertical cut through the center of the swelling.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pocket Drainage vs External Incision
+
+| Feature | Through the pocket | External incision |
+| --- | --- | --- |
+| **When** | First attempt | Fluctuant swelling that does not drain through the pocket |
+| **Instrument** | Probe or curette | No. 15 blade |
+| **Anesthesia** | Topical and local, around the lesion | Topical and local, peripheral |
+| **Next step** | Scale if small and accessible | Approximate edges with moist gauze |
+| **Source** | CCP p758-p759 | CCP p759 |
+
+
+##### Amoxicillin vs Clindamycin
+
+| Feature | Amoxicillin | Clindamycin |
+| --- | --- | --- |
+| **Place** | Drug of choice | Penicillin allergy |
+| **Loading dose** | 1.0 g | 600 mg |
+| **Continuing dose** | 500 mg three times a day | 300 mg four times a day |
+| **Duration** | 3 days, then re-evaluate | 3 days |
+| **Source** | CCP p758 | CCP p758 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Two drawings of the same abscess: pocket retraction with a probe, and vertical incision.
+
+
+### High-Yield Viva Voce Pearls
+- Name the two phases of treatment. (Answer: Resolve the acute lesion, then manage the chronic condition [CCP p756].)
+- List five treatment options. (Answer: Drainage, scaling and root planing, surgery, systemic antibiotics, tooth removal [CCP p758].)
+- How is the pocket opened for drainage? (Answer: The wall is gently retracted with a probe or curette [CCP p758].)
+- When may scaling be done at once? (Answer: When the lesion is small and access is easy [CCP p758].)
+- What if a large lesion cannot be drained? (Answer: Delay debridement and give short-term high-dose antibiotics [CCP p758-p759].)
+- What incision is used externally? (Answer: A vertical incision through the most fluctuant center [CCP p759].)
+- Which blade is used? (Answer: No. 15 [CCP p759].)
+- Where is local anesthetic injected? (Answer: Peripheral to the lesion [CCP p759].)
+- Name the indications for antibiotics. (Answer: Cellulitis, deep inaccessible pocket, fever, lymphadenopathy, immunocompromise [CCP p758].)
+- Give the amoxicillin regimen. (Answer: 1.0 g loading, then 500 mg three times a day for 3 days [CCP p758].)
+- Give the clindamycin regimen. (Answer: 600 mg loading, then 300 mg four times a day for 3 days [CCP p758].)
+- Is antibiotic alone acceptable? (Answer: No, it is contraindicated without drainage and subgingival scaling [CCP p759].)
+- What rinse is advised? (Answer: Warm salt water, 1 tablespoon in an 8-oz glass [CCP p759].)
+- How soon do signs usually subside? (Answer: By the following day [CCP p759].)
+
+
+---
+
+<a id='emerg_ch48_other_abscess_treatment'></a>
+## Treatment of Chronic, Gingival & Pericoronal Abscess
+**Category:** Special Patients and Emergencies | **Standard:** 10-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Chronic abscess: scaling and root planing or surgical therapy (CCP p759).
+- Surgery when deep vertical or furcation defects are beyond nonsurgical instruments (CCP p759).
+- Gingival abscess: reverse the acute phase and remove the cause at once (CCP p759).
+- Fluctuant gingival abscess: incise with a No. 15 blade, press gently, remove the foreign material (CCP p759).
+- Rinse with warm salt water every 2 hours and reassess after 24 hours (CCP p759).
+- Pericoronal abscess: anesthetize, lift the operculum, remove debris, irrigate with sterile saline (CCP p759).
+- Definitive pericoronal care: excise the overlying tissue or remove the tooth (CCP p759).
+
+> [!TIP]
+> **Clinical Pearl:** Look for the object. A gingival abscess that returns may still hold a strand of floss or a scrap of impression material (CCP p759).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the treatment of the various abscesses of the periodontium. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Management of the gingival abscess. (Predicted)
+2. Management of the pericoronal abscess. (Predicted)
+3. Surgical treatment of the chronic periodontal abscess. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Indications for surgery in chronic abscess. (Predicted)
+2. Foreign bodies causing gingival abscess. (Predicted)
+
+
+#### 2. Chronic Abscess
+
+- Treated like a periodontal pocket: **scaling and root planing or surgery** `[CCP p759]`.
+- **Surgery** when **deep vertical or furcation defects** are beyond nonsurgical instrumentation `[CCP p759]`.
+- Warn of the usual postoperative sequelae. Antibiotics may be indicated, as in the acute abscess `[CCP p759]`.
+
+**Surgical case, maxillary right canine (Figure 48-10)** `[CCP p760]`
+
+1. Local anesthesia; probe to judge severity.
+2. **Mesial and distal vertical incisions**; raise a **full-thickness flap**. It exposed severe bone **dehiscence**, a subgingival restoration and root calculus.
+3. **Plane the root** free of calculus and **smooth the restoration**.
+4. Return the flap to its original position; suture with **absorbable sutures**.
+5. At **3 months**: pink, firm, well-adapted gingiva with minimal probing depth.
+
+
+#### 3. Gingival Abscess
+
+**Aim:** reverse the acute phase and, when applicable, remove the cause immediately `[CCP p759]`.
+
+1. **Topical or local infiltration** anesthesia.
+2. When possible, **scaling and root planing** to establish drainage and remove deposits.
+3. More acute: **incise the fluctuant area with a No. 15 blade**; express exudate by gentle pressure.
+4. **Remove foreign material** (dental floss, impression material).
+5. **Irrigate with warm water**; cover with moist gauze under light pressure.
+6. When bleeding stops, dismiss. **Warm salt water rinses every 2 hours** for the rest of the day.
+7. **After 24 hours** reassess and finish scaling. Large or poorly accessible residual lesion: surgical access.
+
+**ECP** `[ECP p214]`
+
+- Remove the cause; **warm salt water mouthwashes every 2 hours** establish drainage.
+- If it persists, **curette under local anesthesia, or incise if pointing**.
+- Persistent and severe with systemic signs: antibiotic.
+- Residual pocketing: **subgingival curettage or localized gingivectomy**.
+
+
+#### 4. Pericoronal Abscess
+
+**Acute phase** `[CCP p759]`
+
+1. **Anesthetize** for comfort.
+2. **Gently lift the operculum** with a probe or curette to drain.
+3. Remove accessible debris; **irrigate with sterile saline**.
+4. **Systemic antibiotics** if there is regional swelling, lymphadenopathy or systemic signs.
+5. **Warm salt water every 2 hours**; analgesic if painful; reassess after **24 hours**.
+
+**Definitive** `[CCP p759]`: **excise the overlying tissue or remove the tooth**. (The choice is explained in the Chapter 47 topic, `[CCP p750-p751]`.)
+
+
+#### 5. Viva Pearls & Rapid Review
+
+- 24 hours is the review point for gingival and pericoronal abscesses.
+- Irrigant: **warm water** for gingival abscess, **sterile saline** for pericoronal abscess `[CCP p759]`.
+
+
+#### 6. Must-Draw Diagram: Management Map
+
+Draw a map with the acute phase on the left and definitive care on the right for periodontal, gingival and pericoronal abscesses, joined by an arrow marked 24 hours.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gingival vs Pericoronal Abscess: Treatment
+
+| Feature | Gingival | Pericoronal |
+| --- | --- | --- |
+| **Drainage** | Scaling, or No. 15 incision | Lift operculum with probe or curette |
+| **Irrigation** | Warm water | Sterile saline |
+| **Key step** | Remove the foreign material | Remove debris under the flap |
+| **Definitive care** | Finish scaling; surgical access if needed | Excise tissue or remove tooth |
+| **Source** | CCP p759 | CCP p759 |
+
+
+##### Scaling vs Surgery for the Chronic Abscess
+
+| Feature | Scaling and root planing | Surgery |
+| --- | --- | --- |
+| **Defect** | Reachable pocket | Deep vertical or furcation defect |
+| **Access** | Closed | Full-thickness flap |
+| **Example** | Usual first choice | Canine with dehiscence and rough restoration |
+| **Source** | CCP p759 | CCP p759-p760 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Management map: acute and definitive care for the three abscesses.
+
+
+### High-Yield Viva Voce Pearls
+- How is a chronic periodontal abscess treated? (Answer: Scaling and root planing or surgery [CCP p759].)
+- When is surgery suggested? (Answer: Deep vertical or furcation defects beyond nonsurgical instruments [CCP p759].)
+- Which flap was used in the canine case? (Answer: A full-thickness flap with mesial and distal vertical incisions [CCP p760].)
+- What did the flap expose? (Answer: Bone dehiscence, a subgingival restoration and root calculus [CCP p760].)
+- When was healing shown? (Answer: At 3 months [CCP p760].)
+- What is the aim in a gingival abscess? (Answer: Reverse the acute phase and remove the cause [CCP p759].)
+- Name two foreign bodies mentioned. (Answer: Dental floss and impression material [CCP p759].)
+- What irrigates a gingival abscess? (Answer: Warm water [CCP p759].)
+- How often are salt water rinses used? (Answer: Every 2 hours [CCP p759].)
+- When is a gingival abscess reassessed? (Answer: After 24 hours [CCP p759].)
+- What removes residual pocketing in ECP? (Answer: Subgingival curettage or localized gingivectomy [ECP p214].)
+- How is a pericoronal abscess drained? (Answer: By gently lifting the operculum with a probe or curette [CCP p759].)
+- What irrigates a pericoronal abscess? (Answer: Sterile saline [CCP p759].)
+- What is the definitive treatment of a pericoronal abscess? (Answer: Excise the overlying tissue or remove the tooth [CCP p759].)
+
+
+---
+
 <a id='nonsurg_ch49_phase_i_objectives_sequence'></a>
 ## Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures
 **Category:** Nonsurgical Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -54986,6 +55605,28 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Interdental cleaning, first visit | Floss and interdental cleaners painful `[p747]` | Interdental aids recommended `[p233]` | Both kept |
 | Visits in NUG | Three `[p746-p747]` | Five `[p233]` | ECP splits follow-up |
 | Acyclovir course | 7 days `[p751]` | 5 to 7 days `[p235]` | Both kept |
+
+
+#### 71. Emergencies, Ch 48 Periodontal Abscess: Tests, Doses & Steps
+
+| Item | Must know | Source |
+|---|---|---|
+| **Groups** | Gingival, periodontal, pericoronal; acute or chronic | `[CCP p754-p755]` |
+| **Main cause** | Incomplete calculus removal; diabetes predisposes | `[CCP p754]` |
+| **Periodontal** | Vital pulp, wide pocket, dull localized pain | `[CCP p757]` |
+| **Pulpal** | Nonvital, narrow defect, severe diffuse pain | `[CCP p757]` |
+| **Drainage** | Pocket first, else vertical incision, No. 15 blade | `[CCP p758-p759]` |
+| **Amoxicillin** | 1.0 g, then 500 mg three times a day, 3 days | `[CCP p758]` |
+| **Clindamycin** | 600 mg, then 300 mg four times a day, 3 days | `[CCP p758]` |
+| **Never** | Antibiotic alone | `[CCP p759]` |
+| **Review** | 24 hours | `[CCP p759]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Amoxicillin loading dose | 1.0 g `[p758]` | None printed `[p264]` | Both kept |
+| Azithromycin | 1.0 g, then 500 mg four times a day `[p758]` | 500 mg four times a day `[p264]`; once a day in NUG `[p233]` | Extra: once a day is usual |
+| Pulp in periodontal abscess | Vital `[p757]` | Vital or sometimes nonvital `[p214]` | Both kept |
+| Residual gingival lesion | Surgical access `[p759]` | Curettage or localized gingivectomy `[p214]` | Both kept |
 
 
 ### High-Yield Viva Voce Pearls
