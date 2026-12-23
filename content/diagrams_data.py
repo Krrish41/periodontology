@@ -11401,6 +11401,49 @@ _SCHEMATICS = {
 <text x="326" y="347" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="bold">Stress</text>
 <text x="424" y="347" font-size="10.5" fill="#1e293b" text-anchor="start">Life events; coping</text>
 <text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">A poor response sends the clinician back to the risk list</text>
+</svg>""",
+    "dx_ch39_levels_of_significance": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Levels of Clinical Significance (after CCP p649-p652)</text>
+<text x="246" y="56" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Large effect</text>
+<text x="246" y="72" font-size="9.5" fill="#1e293b" text-anchor="middle">Odds ratio 0.25 or smaller</text>
+<text x="498" y="56" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Small effect</text>
+<text x="498" y="72" font-size="9.5" fill="#1e293b" text-anchor="middle">Needs randomized controlled trials</text>
+<text x="62" y="128" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Tangible</text>
+<text x="62" y="146" font-size="9.5" fill="#1e293b" text-anchor="middle">Patient feels,</text>
+<text x="62" y="160" font-size="9.5" fill="#1e293b" text-anchor="middle">functions, survives</text>
+<text x="62" y="238" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">Intangible</text>
+<text x="62" y="256" font-size="9.5" fill="#1e293b" text-anchor="middle">Clinician or</text>
+<text x="62" y="270" font-size="9.5" fill="#1e293b" text-anchor="middle">laboratory only</text>
+<rect x="124" y="84" width="244" height="100" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="246.0" y="120.8" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Level 1</text>
+<text x="246.0" y="132.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Miracle cures</text>
+<text x="246.0" y="144.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Vitamin C for scurvy</text>
+<text x="246.0" y="155.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Implants: quality of life</text>
+<rect x="376" y="84" width="248" height="100" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="500.0" y="120.8" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Level 2</text>
+<text x="500.0" y="132.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Small but real gain</text>
+<text x="500.0" y="144.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Penciclovir cream, t-PA</text>
+<text x="500.0" y="155.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Cost and side effects decide</text>
+<rect x="124" y="194" width="244" height="100" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="246.0" y="230.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Level 3</text>
+<text x="246.0" y="242.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Miracles of the surrogate world</text>
+<text x="246.0" y="254.2" font-size="8.5" fill="#1e293b" text-anchor="middle">HAART, imatinib</text>
+<text x="246.0" y="265.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorhexidine varnish</text>
+<rect x="376" y="194" width="248" height="100" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="500.0" y="230.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Level 4</text>
+<text x="500.0" y="242.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Small change on the chart</text>
+<text x="500.0" y="254.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Small fall in pocket depth</text>
+<text x="500.0" y="265.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Clofibrate</text>
+<rect x="16" y="310" width="300" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="329.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">A surrogate can mislead</text>
+<text x="166.0" y="341.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Clofibrate: cholesterol fell,</text>
+<text x="166.0" y="353.0" font-size="8.5" fill="#1e293b" text-anchor="middle">mortality rose by 47%</text>
+<rect x="326" y="310" width="298" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="329.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">A surrogate can come true</text>
+<text x="475.0" y="341.5" font-size="8.5" fill="#1e293b" text-anchor="middle">HAART: viral load fell, mortality fell by 34%</text>
+<text x="475.0" y="353.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Level 3 became level 1</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Most approved periodontal therapies belong to level 4</text>
 </svg>"""
 }
 
@@ -24069,6 +24112,68 @@ FLASHCARDS = {
         {
             "q": "What is done after a negative response to therapy?",
             "a": "Reassess risk factors and determinants [CCP p646-p647]."
+        }
+    ],
+    "dx_ch39_levels_of_significance": [
+        {
+            "q": "Which two criteria define clinical significance?",
+            "a": "Nature of the benefit and size of the treatment effect [CCP p649]."
+        },
+        {
+            "q": "Define tangible benefit.",
+            "a": "Outcome that reflects how a patient feels, functions or survives [CCP p649]."
+        },
+        {
+            "q": "Give a tangible periodontal benefit.",
+            "a": "Prevention of tooth loss or relief of a painful abscess [CCP p649]."
+        },
+        {
+            "q": "Give an intangible periodontal benefit.",
+            "a": "Change in probing attachment level after scaling [CCP p649]."
+        },
+        {
+            "q": "Which odds ratio marks a large effect?",
+            "a": "0.25 or smaller [CCP p650]."
+        },
+        {
+            "q": "What is level 1?",
+            "a": "Tangible benefit with a large effect [CCP p650]."
+        },
+        {
+            "q": "What is level 2?",
+            "a": "Tangible benefit with a small effect [CCP p650-p651]."
+        },
+        {
+            "q": "What is level 3?",
+            "a": "Intangible benefit with a large effect [CCP p650-p651]."
+        },
+        {
+            "q": "What is level 4?",
+            "a": "Intangible benefit with a small effect [CCP p650, p652]."
+        },
+        {
+            "q": "Give a dental example of level 1.",
+            "a": "Implants that improve quality of life in edentulous patients [CCP p651]."
+        },
+        {
+            "q": "Which study design proves small benefits?",
+            "a": "Large randomized controlled trials [CCP p650-p651]."
+        },
+        {
+            "q": "Must the mechanism be known for level 1?",
+            "a": "No, lemon juice prevented scurvy long before vitamin C was isolated [CCP p651]."
+        },
+        {
+            "q": "Which level are most approved periodontal therapies?",
+            "a": "Level 4 [CCP p652]."
+        },
+        {
+            "q": "Why is clofibrate quoted?",
+            "a": "It lowered cholesterol but raised mortality by 47% [CCP p652]."
+        },
+        {
+            "q": "Did chlorhexidine varnish prevent large cavities?",
+            "a": "No, despite a 99.9% fall in mutans streptococci [CCP p651-p652]."
         }
     ]
 }

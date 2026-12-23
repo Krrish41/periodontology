@@ -6505,6 +6505,35 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Excellent predictor (CCP p645)."
             }
         ]
+    },
+    "dx_ch39_levels_of_significance": {
+        "title": "The Four Levels",
+        "types": [
+            {
+                "name": "Level 1",
+                "badge": "Tangible",
+                "hemodynamics": "Large",
+                "summary": "Vitamin C for scurvy (CCP p650-p651)."
+            },
+            {
+                "name": "Level 2",
+                "badge": "Tangible",
+                "hemodynamics": "Small",
+                "summary": "Penciclovir cream (CCP p651)."
+            },
+            {
+                "name": "Level 3",
+                "badge": "Intangible",
+                "hemodynamics": "Large",
+                "summary": "HAART lowering viral load (CCP p651)."
+            },
+            {
+                "name": "Level 4",
+                "badge": "Intangible",
+                "hemodynamics": "Small",
+                "summary": "Small pocket reduction (CCP p652)."
+            }
+        ]
     }
 }
 
@@ -14580,6 +14609,63 @@ COMPARISON_PAIRS = [
                 "Excellent"
             ]
         ]
+    },
+    {
+        "id": "comp_tangible_vs_intangible_benefit",
+        "title": "Tangible vs Intangible Benefit",
+        "table": [
+            [
+                "**Feature**",
+                "**Tangible**",
+                "**Intangible**"
+            ],
+            [
+                "**Perceived by the patient**",
+                "Yes",
+                "No"
+            ],
+            [
+                "**Measured by**",
+                "How the patient feels, functions, survives",
+                "Clinician or laboratory"
+            ],
+            [
+                "**Periodontal example**",
+                "Tooth retained, abscess pain gone",
+                "Attachment gain, pocket reduction"
+            ],
+            [
+                "**Levels**",
+                "1 and 2",
+                "3 and 4"
+            ]
+        ]
+    },
+    {
+        "id": "comp_level_1_vs_level_4",
+        "title": "Level 1 vs Level 4",
+        "table": [
+            [
+                "**Feature**",
+                "**Level 1**",
+                "**Level 4**"
+            ],
+            [
+                "**Benefit**",
+                "Tangible, large",
+                "Intangible, small"
+            ],
+            [
+                "**Proof**",
+                "Epidemiologic methods can be enough",
+                "Large randomized trials"
+            ],
+            [
+                "**Example**",
+                "Vitamin C for scurvy",
+                "Small pocket depth reduction"
+            ]
+        ]
     }
 ]
 
@@ -15871,6 +15957,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Two signs together.",
         "diagnosis": "High risk of future attachment loss.",
         "viva_pearl": "Bleeding alone does not predict it (CCP p645)."
+    },
+    {
+        "id": "spot_two_by_two_benefit_grid",
+        "title": "Two by Two Grid of Benefit and Size",
+        "clue": "Large and small across, tangible and intangible down.",
+        "diagnosis": "Four levels of clinical significance.",
+        "viva_pearl": "Level 1 is tangible and large (CCP p650)."
     }
 ]
 

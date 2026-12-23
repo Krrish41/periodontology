@@ -1499,6 +1499,18 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Stress | Determinant in Box 38-1 `[p643]`; putative risk factor in text `[p645]` | Determinant `[p318-p320]` | Answer determinant for the printed MCQ |
 | Infrequent visits | Indicator `[p643]` | In text `[p319]`, missing from Table 31.1 `[p318]` | Include it |
 | Osteoporosis, HIV | Indicators `[p643]` | Indicators, but systemic risk factors in Lamster's list `[p318]` | Two schemes |"""
+            },
+            {
+                "title": "62. Diagnosis, Ch 39 Clinical Significance: Levels & Numbers",
+                "content": """| Level | Benefit | Effect | Example | Source |
+|---|---|---|---|---|
+| **1** | Tangible | Large | Implants in edentulous patients | `[CCP p650-p651]` |
+| **2** | Tangible | Small | Penciclovir, 70% against 59% healed | `[CCP p651]` |
+| **3** | Intangible | Large | Chlorhexidine varnish, 99.9% fall in bacteria | `[CCP p651-p652]` |
+| **4** | Intangible | Small | Small fall in pocket depth | `[CCP p652]` |
+
+- Large effect: **odds ratio 0.25 or smaller** `[CCP p650]`.
+- ECP has no chapter on this; it prints only the question `[ECP p308]`."""
             }
         ],
         "comparisons": [],
