@@ -1438,6 +1438,25 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Types of periodontitis | Chronic, aggressive, prepubertal, LAP, NUP `[p581]` | Chronic adult, aggressive, refractory/recurrent `[p304]` | Both kept |
 | Best seen on radiographs alone | Early abscess shows no change `[p597]` | Key: periodontal abscess `[p308]` | ECP key doubtful |
 | Furcation grades | See Ch 68 | "I, II, III and V" `[p304]` | ECP misprint likely |"""
+            },
+            {
+                "title": "59. Diagnosis, Ch 36 Radiographic Aids: Numbers & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Crest height error | **0 to 1.6 mm** | `[CCP p602-p603]` |
+| Cortical loss needed to see cancellous loss | **0.5 to 1.0 mm** | `[CCP p604]` |
+| Mineral loss needed for a visible change | **30% to 60%** | `[ECP p323]` |
+| Lamina dura lost | Hyperparathyroidism, Paget's, fibrous dysplasia, injury phase of trauma | `[CCP p612-p614]` |
+| Ligament uniformly wide | Scleroderma, early osteosarcoma | `[CCP p615]` |
+| Digital detectors | CCD, CMOS; PSP | `[CCP p616]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Crest to cementoenamel junction | **2 mm** by consensus `[p603]` | **0.4 to 1.9 mm** `[p324]` | Both kept |
+| Loss before it shows | 0.5 to 1.0 mm of cortex `[p604]` | 30% to 60% of mineral `[p323]` | Different measures |
+| Crestal lamina dura lost | No diagnostic relevance `[p607]` | First radiographic sign, key `[p331-p332]` | CCP also lists it as the earliest change `[p605]` |
+| Best judged on radiographs alone | Abscess not reliable `[p608]` | Root length `[p332]`; abscess `[p308]` | The two ECP keys disagree |
+| Digital xerography advantage | Not covered | Less expensive, edge enhancement `[p324]` | ECP only |"""
             }
         ],
         "comparisons": [],

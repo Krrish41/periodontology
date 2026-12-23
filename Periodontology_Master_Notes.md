@@ -139,84 +139,88 @@
 134. [Oral Examination, Wasting Diseases, Tooth Mobility, Pathologic Migration & Occlusal Findings](#dx_ch35_examination_of_teeth) - *Diagnosis and Treatment Planning*
 135. [Examination of the Periodontium: Pocket Probing, Attachment Level, Bleeding on Probing, Disease Activity & Attached Gingiva](#dx_ch35_pocket_probing_attachment) - *Diagnosis and Treatment Planning*
 136. [Periodontal Abscess in Diagnosis, Laboratory Aids & Periodontal Screening and Recording (PSR)](#dx_ch35_abscess_laboratory_psr) - *Diagnosis and Treatment Planning*
-137. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-138. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-139. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-140. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-141. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-142. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-143. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-144. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-145. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-146. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-147. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-148. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-149. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-150. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-151. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-152. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-153. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-154. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-155. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-156. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-157. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-158. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-159. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-160. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-161. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-162. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-163. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-164. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-165. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-166. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-167. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-168. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-169. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-170. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-171. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-172. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-173. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-174. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-175. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-176. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-177. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-178. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-179. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-180. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-181. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-182. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-183. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-184. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-185. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-186. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-187. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-188. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-189. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-190. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-191. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-192. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-193. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-194. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-195. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-196. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-197. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-198. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-199. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-200. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-201. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-202. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-203. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-204. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-205. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-206. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-207. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-208. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-209. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-210. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-211. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-212. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-213. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-214. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+137. [Normal Interdental Septa, Radiographic Technique, Prichard's Criteria & Bite-Wing Projection](#dx_ch36_normal_septa_technique) - *Diagnosis and Treatment Planning*
+138. [Radiographic Changes in Periodontitis: Bone Loss, Craters, Furcation, Periodontal Abscess & Localized Aggressive Periodontitis](#dx_ch36_changes_in_periodontitis) - *Diagnosis and Treatment Planning*
+139. [Radiographic Signs of Trauma from Occlusion, Additional Criteria & Skeletal Disturbances in the Jaws](#dx_ch36_tfo_skeletal_disturbances) - *Diagnosis and Treatment Planning*
+140. [Panoramic, Xeroradiographic & Digital Intraoral Radiography: Systems, Image Enhancement, Advantages](#dx_ch36_panoramic_digital_radiography) - *Diagnosis and Treatment Planning*
+141. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+142. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+143. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+144. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+145. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+146. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+147. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+148. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+149. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+150. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+151. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+152. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+153. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+154. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+155. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+156. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+157. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+158. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+159. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+160. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+161. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+162. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+163. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+164. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+165. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+166. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+167. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+168. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+169. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+170. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+171. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+172. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+173. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+174. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+175. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+176. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+177. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+178. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+179. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+180. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+181. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+182. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+183. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+184. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+185. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+186. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+187. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+188. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+189. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+190. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+191. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+192. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+193. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+194. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+195. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+196. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+197. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+198. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+199. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+200. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+201. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+202. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+203. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+204. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+205. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+206. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+207. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+208. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+209. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+210. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+211. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+212. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+213. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+214. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+215. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+216. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+217. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+218. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -28407,7 +28411,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 4. Pocket depth is measured from **junctional epithelium to the free gingival margin** (key b).
 5. Gingivitis on radiographs: **no observed changes** (key d).
 6. Standard force for evaluating pockets: **0.75 N** (key b).
-7. Determined most accurately by radiographs alone: printed key **periodontal abscess** (b). This disagrees with CCP, where early acute abscesses show **no** radiographic change `[CCP p597]`; the option "anatomical root length" (c) fits better (**Extra:** our reading, not printed).
+7. Determined most accurately by radiographs alone: printed key **periodontal abscess** (b). This disagrees with CCP, where early acute abscesses show **no** radiographic change `[CCP p597]`; the same question is printed again on `[ECP p331-p332]` with the key **anatomical root length** (c), which fits CCP.
 
 
 #### 2. System of Examination and Charting
@@ -28802,6 +28806,604 @@ Draw the ball-tipped probe with its colored band in five sulci, codes 0 to 4, wi
 - What is PSR code 4? (Answer: The band disappears, depth over 5.5 mm [CCP p599].)
 - What does the asterisk record? (Answer: Furcation involvement, mobility, mucogingival problem or recession of 3.5 mm or more [CCP p599].)
 - When does code 3 need a full-mouth examination? (Answer: When two or more sextants score 3 [CCP p599].)
+
+
+---
+
+<a id='dx_ch36_normal_septa_technique'></a>
+## Normal Interdental Septa, Radiographic Technique, Prichard's Criteria & Bite-Wing Projection
+**Category:** Diagnosis and Treatment Planning | **Standard:** 10-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- The radiograph is an adjunct to clinical examination, not a substitute; it shows past effects on bone and roots, not current activity (CCP p601).
+- Assessment rests on the interdental septa, because roots hide the facial and lingual plates (CCP p601).
+- Lamina dura is a continuous white line on film but in reality is perforated by many foramina (CCP p601).
+- The crest is normally parallel to a line joining the cementoenamel junctions of adjacent teeth (CCP p601).
+- Long-cone paralleling gives the most realistic bone level; bisecting angle moves the bone margin toward the crown (CCP p602).
+- Bite-wings show the crest to cementoenamel junction distance without distortion (CCP p602).
+- Prichard gave four criteria for adequate angulation (CCP p602).
+- Normal crest: 2 mm from the junction by consensus (CCP p603); 0.4 to 1.9 mm (ECP p324).
+
+> [!TIP]
+> **Clinical Pearl:** An angled crest is not always disease. If neighboring cementoenamel junctions are at different levels, the normal crest between them is angled too (CCP p601).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Write a short note on various radiographs in diagnosis of periodontal diseases. (ECP p331, printed under Long Essays, repeated once)
+
+### Short Essay (5 marks)
+
+1. Normal radiographic appearance of the interdental septum. (Predicted)
+2. Prichard's criteria for adequate angulation. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Lamina dura. (Predicted)
+2. Vertical bite-wing films. (Predicted)
+
+### Printed Multiple Choice Question (ECP p331-p332)
+
+8. The level of the normal interproximal alveolar crest is related to the **position of the cementoenamel junction of the approximal teeth** (key a).
+
+
+#### 2. Role and Limits of the Radiograph
+
+- Value: diagnosis, **prognosis**, evaluation of the **outcome** of treatment `[CCP p601]`.
+- It reveals changes in **calcified** tissue, the effects of **past** cellular experience on bone and roots; not current cellular activity. Soft tissue changes need special techniques `[CCP p601]`.
+- The image results from the beam exposing the **silver halide emulsion**; **transmission radiographs** (periapical, bite-wing) are the usual ones, taken with less exposure to avoid **cervical burnout** `[ECP p323]`.
+
+**Disadvantages** `[ECP p323]`
+
+1. About **30% to 60%** of bone mineral must be lost before the image changes: **very specific, lacks sensitivity**.
+2. Actual damage is **more extensive** than the film shows.
+3. **Two-dimensional** picture of three-dimensional anatomy.
+
+**Science Transfer box** `[CCP p613]`: evaluates past interproximal disease accurately, but is very limited for current disease and for facial or lingual surfaces. Combine it with clinical findings: interdental bone height may differ by up to **1.6 mm** from the real height, and early bony changes are not seen.
+
+
+#### 3. Normal Interdental Septum
+
+`[CCP p601]`
+
+| Feature | Normal finding | Reason or significance |
+|---|---|---|
+| **Lamina dura** | Thin radiopaque border next to the ligament and at the crest | Bone surface lining the socket; looks continuous but has small foramina for vessels, lymphatics and nerves |
+| **Variation** | Changes with root shape, position and beam angle | Do not read every change as disease |
+| **Width of septum** | Wider between **convex** proximal surfaces, narrower between flat ones | Follows tooth form |
+| **Faciolingual diameter** | Related to width of the proximal root surface | |
+| **Crest angle** | **Parallel** to the line between adjacent cementoenamel junctions | Angulated if the junctions are at different levels |
+
+**Crest to cementoenamel junction** : general consensus **2 mm**, mostly from studies in adolescents; may be greater in older patients `[CCP p603]`. ECP: normal bone **0.4 to 1.9 mm** from the junction `[ECP p324]`.
+
+
+#### 4. Distortions from Technique
+
+- Bone level, pattern of destruction, ligament width, radiodensity, trabecular pattern and marginal contour of the septum all change with **exposure and development time, type of film, x-ray angulation** `[CCP p602]`.
+- Use **standardized, reproducible** techniques for before and after comparison. A **grid in millimeters** superimposed on the film helps `[CCP p602]`. ECP: long cone and **parallel positioning devices**, for example RINN XCP `[ECP p323]`.
+- **Shifting the cone** mesially or distally projects rays obliquely: alters the shape of interdental bone, ligament width, lamina dura and may hide or distort **furcation involvement** `[CCP p602]`. Structures closest to the cone shift most `[CCP p603]`.
+
+**Prichard's four criteria for periapical films** `[CCP p602]`
+
+1. The tips of **molar cusps** show, with little or no occlusal surface.
+2. **Enamel caps and pulp chambers** are distinct.
+3. **Interproximal spaces** are open.
+4. **Proximal contacts** do not overlap, unless teeth are anatomically out of line.
+
+
+#### 5. Bite-Wing Projection and Choice of Films
+
+**Why bite-wings** `[CCP p602]`: periapical films by either technique often do not show the true relation of bone to cementoenamel junction, especially with a **shallow palate or floor of mouth**.
+
+**Technique** `[CCP p602]`: film behind the crowns of upper and lower teeth, **parallel to the long axis**; beam through the contacts, **perpendicular to the film**. The crest to junction relation is then shown **without distortion**.
+
+- **Vertical bite-wings:** for severe bone loss not seen on regular ones; more than two may be needed.
+- ECP: an "often forgotten" film; shows both arches, interdental bone and local irritants such as calculus. Disadvantage: **limited view of the osseous crest**, so extended cone instruments are recommended `[ECP p324]`.
+
+**Flowchart 32.1, required radiographs** `[ECP p324]`
+
+| Periodontitis | Mild | Moderate | Severe |
+|---|---|---|---|
+| **Localized, anterior** | None | Periapical | Periapical |
+| **Localized, posterior** | Box left empty in print | Bite-wing/periapical | Panoramic and/periapical |
+| **Generalized** | None | Panoramic + periapical and/bite-wing | Panoramic, or periapical of remaining teeth |
+
+**Things to look for** `[ECP p324]`: bone position; reduction in height (mm); progressive loss on serial films; pattern (horizontal, vertical); furcation defects; crown-root ratio; ligament space; lamina dura; calculus; overhangs; periapical pathology; caries, cysts, impacted teeth.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- Error in crest height: **0 to 1.6 mm**, mostly angulation `[CCP p602-p603]`.
+- Bisecting angle shifts the **facial** margin more than the **lingual** `[CCP p602]`.
+- Specific but **not sensitive** `[ECP p323]`.
+
+
+#### 7. Must-Draw Diagram: Periapical and Bite-Wing Geometry
+
+Draw the beam, film, crest and cementoenamel junction for both projections, and a normal septum with lamina dura `[CCP p601-p604]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Long-Cone Paralleling vs Bisecting-Angle Technique
+
+| Feature | Long-cone paralleling | Bisecting angle |
+| --- | --- | --- |
+| **Bone level** | Most realistic image | Bone margin appears closer to the crown |
+| **Facial against lingual margin** | True relation | Facial margin distorted more |
+| **Source** | CCP p602 | CCP p602-p603 |
+
+
+##### Periapical vs Bite-Wing Film for Bone Level
+
+| Feature | Periapical | Bite-wing |
+| --- | --- | --- |
+| **Crest to junction distance** | Often distorted | Shown without distortion |
+| **Difficulty** | Shallow palate or floor of mouth | Severe loss needs vertical films |
+| **Shows** | Whole root and apex | Both arches, crest and calculus |
+| **Source** | CCP p602, p604 | CCP p602; ECP p324 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Geometry of periapical and bite-wing projection with the normal septum.
+
+
+### High-Yield Viva Voce Pearls
+- Is the radiograph a substitute for clinical examination? (Answer: No, it is an adjunct [CCP p601].)
+- What does a radiograph show in periodontal disease? (Answer: Past effects on bone and roots, not current cellular activity [CCP p601].)
+- Why is radiographic assessment based on interdental septa? (Answer: Dense roots obscure the facial and lingual plates [CCP p601].)
+- What is the lamina dura? (Answer: The radiopaque line of bone lining the tooth socket [CCP p601].)
+- Is the lamina dura really continuous? (Answer: No, it is perforated by foramina for vessels, lymphatics and nerves [CCP p601].)
+- What is the normal angle of the interdental crest? (Answer: Parallel to a line between adjacent cementoenamel junctions [CCP p601].)
+- Which technique gives the most realistic bone level? (Answer: Long-cone paralleling [CCP p602].)
+- What error does the bisecting angle cause? (Answer: The bone margin looks closer to the crown, facial more than lingual [CCP p602].)
+- Give Prichard's criteria. (Answer: Molar cusp tips seen, enamel caps and pulp chambers distinct, open interproximal spaces, no overlapping contacts [CCP p602].)
+- Why use bite-wing films? (Answer: They show the crest to cementoenamel junction relation without distortion [CCP p602].)
+- When are vertical bite-wings used? (Answer: When severe bone loss cannot be seen on regular bite-wings [CCP p602].)
+- What is the normal crest to junction distance? (Answer: 2 mm by general consensus; 0.4 to 1.9 mm in the other book [CCP p603; ECP p324].)
+- How much mineral is lost before a change is visible? (Answer: About 30% to 60% [ECP p323].)
+- What helps to compare films taken at different times? (Answer: A millimeter grid and standardized technique [CCP p602].)
+
+
+---
+
+<a id='dx_ch36_changes_in_periodontitis'></a>
+## Radiographic Changes in Periodontitis: Bone Loss, Craters, Furcation, Periodontal Abscess & Localized Aggressive Periodontitis
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- The film shows less bone loss than is present; early disease must be found clinically (CCP p602).
+- It shows bone remaining, not bone lost; loss is estimated from the physiologic level (CCP p603).
+- Four steps: broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced height (CCP p605-p608).
+- An intact crestal lamina dura may indicate health; its absence has no diagnostic relevance (CCP p607).
+- Cortical plate must lose 0.5 to 1.0 mm before cancellous destruction can be seen (CCP p604).
+- Definitive diagnosis of furcation involvement is clinical, with a probe such as Nabers (CCP p608).
+- An abscess is typically a discrete lateral radiolucency, but early acute abscess shows nothing (CCP p608).
+- Localized aggressive periodontitis: arclike vertical loss at incisors and first molars, usually bilateral (CCP p611).
+
+> [!TIP]
+> **Clinical Pearl:** Two films of the same molar at different angles can disagree: one shows a clear furcation lesion and the other hides it. Take more than one angle, and believe the probe (CCP p608-p609).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the radiographic changes in periodontal disease and the limitations of radiographs. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Write a short note on radiographic changes in periodontal disease. (ECP p308, repeated once)
+2. Radiographic diagnosis of furcation involvement. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. First radiographic sign of periodontitis. (Predicted)
+2. Radiographic features of localized aggressive periodontitis. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p331-p332)
+
+1. Gingivitis on the radiograph: **no observed changes** (key d).
+2. Radiographs are of great value because they reveal: printed key **thickening of lamina dura** (d). Question 6 below agrees that they do **not** show the morphology of bone deformities.
+6. Information that cannot be obtained: **morphology of bone deformities** (key d).
+7. Bone height is diagnosed accurately by **surgical exposure** (key c).
+9. Determined most accurately by radiographs alone: **anatomical root length** (key c).
+10. First radiographic sign of periodontitis: **loss of lamina dura** (key d).
+
+
+#### 2. Bone Loss: Amount and Distribution
+
+- Slight radiographic change means the disease is **past its earliest stages** `[CCP p602]`.
+- The film tends to show **less severe** loss than is present; difference **0 to 1.6 mm**, mostly from angulation `[CCP p602-p603]`.
+- **Amount** `[CCP p603]`: an indirect method. Bone lost = **physiologic bone level minus height of remaining bone**.
+- **Distribution** `[CCP p604]`: points to the site of destructive **local factors**, in the mouth and around the same tooth.
+
+
+#### 3. Pattern of Bone Destruction
+
+`[CCP p604-p605]`
+
+- Changes affect the **lamina dura, crestal radiodensity, size and shape of medullary spaces, height and contour**.
+- **Horizontal loss:** height reduced, crest **perpendicular** to the long axis of the teeth. **Angular (vertical) loss:** angular or arcuate defects.
+
+**What the film does not show**
+
+1. **Internal morphology or depth** of craterlike defects, which look angular or vertical.
+2. Extent on **facial and lingual** surfaces, hidden by roots; mesial and distal loss may be partly hidden by a dense **mylohyoid ridge**.
+3. Destruction of **cancellous** bone between dense cortical plates. The cortex must be involved: a **0.5 to 1.0 mm** reduction in cortical thickness is enough to show it.
+4. **Troughlike** extension: an interdental loss usually continues facially or lingually, may end on the root or join the next interdental lesion.
+
+**To show more** : probe clinically; place a **radiopaque pointer** in the defect; pack **gutta-percha** around teeth (cumbersome, seldom done). **Surgical exposure** gives the most definitive information.
+
+
+#### 4. Sequence of Changes in Periodontitis
+
+`[CCP p605-p608]`
+
+| Step | Radiograph | Tissue change |
+|---|---|---|
+| **1** | **Fuzziness and break** in the lamina dura at the mesial or distal crest | Inflammation enters bone: wider vessel channels, less calcified tissue |
+| **2** | **Wedge-shaped** radiolucency at the crest, apex toward the root | Resorption of the lateral septum, widened ligament space |
+| **3** | **Fingerlike** radiolucent projections into the septum, height reduced | Deeper inflammation, osteoclasis along medullary spaces; radiopaque strips are partly eroded trabeculae |
+| **4** | **Height** progressively reduced | Continued inflammation and resorption |
+
+- Step 1 depends on technique and anatomy. **No correlation** was found between crestal lamina dura and inflammation, bleeding on probing, pockets or loss of attachment. Conclusion: an **intact** crestal lamina dura may indicate **health**; its **absence lacks diagnostic relevance** `[CCP p605, p607]`.
+
+
+#### 5. Craters, Furcation and Abscess
+
+**Interdental craters** `[CCP p608]`: irregular areas of **reduced radiopacity** at the crest, not sharply demarcated. Morphology and depth are not shown accurately; may look like vertical defects.
+
+**Furcation involvement** `[CCP p608-p610]`
+
+- Definitive diagnosis is by **careful probing** (Nabers). Bone loss is **always greater** than it appears. Take films at **different angles**.
+- **Suggested criteria:**
+
+1. Investigate clinically the **slightest** radiographic change, especially with bone loss on adjacent roots.
+2. **Diminished radiodensity** with visible trabeculae suggests involvement.
+3. **Marked bone loss on a single molar root**: assume the furcation is involved.
+
+- May be obscured by the **lingual root** or the **external oblique line**. Science Transfer: furcation loss may come from periodontitis or traumatic occlusion; measure attachment to tell them apart `[CCP p613]`.
+
+**Periodontal abscess** `[CCP p608]`: typically a **discrete radiolucency along the lateral aspect of the root**. Often not typical because of:
+
+1. **Stage:** early acute abscess is very painful but shows no change.
+2. **Extent** of bone destruction and its morphology.
+3. **Location:** those in the soft tissue wall show less than deep ones; facial and lingual ones are hidden by the root; interproximal ones show best.
+
+The radiograph **alone** cannot be relied on for its diagnosis.
+
+
+#### 6. Clinical Probing and Localized Aggressive Periodontitis
+
+**Probing with films** `[CCP p609-p612]`: flap designs need knowledge of the osseous topography. After scaling and root planing, probe under local anesthesia. Films taken with **probes or indicators** in the pocket (for example **Hirschfeld pointers**, gutta-percha points) show the true extent of bone loss.
+
+**Localized aggressive periodontitis** `[CCP p611]`
+
+1. Loss begins in the maxillary and mandibular **incisor and/or first molar** areas, usually **bilateral**, with **vertical, arclike** patterns.
+2. May become **generalized**, but stays less pronounced in the **premolar** areas.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- **0.5 to 1.0 mm** of cortex `[CCP p604]`.
+- First sign, exam answer: **loss (fuzziness and break) of crestal lamina dura** `[ECP p331-p332; CCP p605]`.
+- Pockets are **never** seen on films `[CCP p590]`.
+
+
+#### 8. Must-Draw Diagram: Four Radiographic Stages
+
+Draw four septa in a row: normal, broken lamina dura with wedge, fingerlike projections, reduced height `[CCP p605-p609]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Horizontal vs Angular Bone Loss on Radiographs
+
+| Feature | Horizontal | Angular (vertical) |
+| --- | --- | --- |
+| **Crest** | Perpendicular to the long axis of teeth | Angular or arcuate defect beside the root |
+| **Hidden detail** | Facial and lingual levels | Depth and walls of the defect |
+| **Source** | CCP p604 | CCP p604 |
+
+
+##### What a Periapical Film Shows vs What Needs Probing or Surgery
+
+| Feature | Seen on film | Needs probing or surgery |
+| --- | --- | --- |
+| **Bone** | Interdental height remaining | Craters, facial and lingual loss, troughs |
+| **Furcation** | Large radiolucency | Early or masked involvement |
+| **Soft tissue** | Nothing | Pocket presence and depth |
+| **Source** | CCP p603-p608 | CCP p590, p604-p608 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four stages of radiographic change in the interdental septum.
+
+
+### High-Yield Viva Voce Pearls
+- What is the first radiographic change in periodontitis? (Answer: Fuzziness and a break in the crestal lamina dura [CCP p605; ECP p331-p332].)
+- Give the four steps of radiographic change. (Answer: Broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced septal height [CCP p605-p608].)
+- What does an intact crestal lamina dura suggest? (Answer: Periodontal health [CCP p607].)
+- What does absence of crestal lamina dura prove? (Answer: Nothing, it lacks diagnostic relevance [CCP p607].)
+- Does the film overstate or understate bone loss? (Answer: It tends to show less than is present [CCP p602].)
+- How much cortical loss makes cancellous loss visible? (Answer: 0.5 to 1.0 mm of thickness [CCP p604].)
+- How is the amount of bone loss estimated? (Answer: Physiologic bone level minus the height of remaining bone [CCP p603].)
+- Can a film show the depth of a crater? (Answer: No [CCP p604, p608].)
+- What gives the most definitive picture of bone architecture? (Answer: Surgical exposure and visual examination [CCP p605].)
+- How is furcation involvement diagnosed definitively? (Answer: By clinical probing with a Nabers probe [CCP p608].)
+- What do you assume with marked bone loss on one molar root? (Answer: That the furcation is also involved [CCP p608].)
+- What is the typical film of a periodontal abscess? (Answer: A discrete radiolucency along the lateral root [CCP p608].)
+- Why may an abscess not be seen? (Answer: Early stage, soft tissue location or a facial or lingual position behind the root [CCP p608].)
+- What is the pattern in localized aggressive periodontitis? (Answer: Vertical, arclike loss at incisors and first molars, usually bilateral [CCP p611].)
+- What are Hirschfeld pointers used for? (Answer: Radiopaque indicators placed in pockets to show the bone level [CCP p609].)
+- How does gingivitis look on a radiograph? (Answer: No change [ECP p331-p332].)
+
+
+---
+
+<a id='dx_ch36_tfo_skeletal_disturbances'></a>
+## Radiographic Signs of Trauma from Occlusion, Additional Criteria & Skeletal Disturbances in the Jaws
+**Category:** Diagnosis and Treatment Planning | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Trauma from occlusion alters the lamina dura, crest shape, ligament width and density of cancellous bone (CCP p611).
+- Its radiographic changes are not pathognomonic; combine with mobility, facets, pocket depth and occlusal analysis (CCP p612).
+- Injury phase: loss of lamina dura, widened ligament space. Repair phase: wider space with thicker lamina dura and denser bone (CCP p612-p613).
+- Trauma alone causes bone loss without loss of attachment or pocket formation (CCP p613).
+- A radiopaque horizontal line across a root marks where the facial or lingual plate has been lost (CCP p614).
+- Vessel canals are normal and prominent in the anterior mandible (CCP p614).
+- Lamina dura disappears in hyperparathyroidism, Paget's disease and fibrous dysplasia (CCP p614).
+- Uniform widening of the ligament: scleroderma, or an early sign of osteosarcoma (CCP p615).
+
+> [!TIP]
+> **Clinical Pearl:** Bone destroyed irregularly around teeth that have not moved is a warning. Think of squamous cell or metastatic carcinoma, which can pass for periodontal disease (CCP p615).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss skeletal and systemic disturbances that alter the radiographic picture of the periodontium. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Radiographic features of trauma from occlusion. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Conditions with loss of lamina dura. (Predicted)
+2. Conditions with a widened periodontal ligament space. (Predicted)
+
+
+#### 2. Trauma from Occlusion
+
+- Traumatic lesions are clearer **faciolingually**, since contacts stabilize the tooth mesiodistally. Slight proximal variations may mean **greater** facial and lingual changes `[CCP p612]`.
+
+| Phase | Radiographic finding `[CCP p612-p613]` |
+|---|---|
+| **Injury** | Loss of **lamina dura** at apices, furcations and margins; **widened ligament space**. Easily confused with angulation or tooth malposition; certain only on films of the highest quality |
+| **Repair** | Widened ligament space, generalized or localized, with **increased width of lamina dura** and sometimes **condensation** of perialveolar cancellous bone |
+| **Advanced** | Deep **angular** bone loss; with marginal inflammation, **intrabony pockets** |
+| **Terminal** | Lesion around the apex: wide radiolucent image, **cavernous lesions** |
+
+- Normal regional variation in ligament width is not seen on films. A visible difference between margin and midroot, or midroot and apex, means **increased forces** `[CCP p613]`.
+- **Root resorption:** from excessive forces, particularly **orthodontic**. Areas due to trauma from occlusion are usually too small to see `[CCP p613]`.
+- Trauma **alone**: bone loss **without** attachment loss or pocket formation, so measure attachment clinically `[CCP p613]`.
+
+
+#### 3. Additional Radiographic Criteria
+
+`[CCP p614]`
+
+1. **Radiopaque horizontal line across the roots:** divides the part where the labial or lingual plate is partly or completely destroyed from the bone-supported part.
+2. **Vessel canals in alveolar bone** (Hirschfeld): **linear** radiolucencies from interdental canals, **circular** ones from their foramina. Normal; prominent in the **anterior mandible**; may be mistaken for disease.
+3. **Treated or untreated disease:** clinical examination decides. Loss of the normally **clear-cut peripheral outline** of the septa supports active destruction.
+
+
+#### 4. Skeletal Disturbances
+
+`[CCP p614-p615]`
+
+| Disease | Radiographic picture |
+|---|---|
+| **Osteitis fibrosa cystica** (Recklinghausen's disease of bone; advanced hyperparathyroidism) | Diffuse granular mottling, scattered cystlike radiolucencies, **generalized disappearance of lamina dura**; **brown tumor**. Reverts rapidly when the parathyroid is corrected |
+| **Paget's disease** | Hazy, diffuse meshwork of fine trabeculae, lamina dura absent; or radiolucent areas with irregular radiopaque zones |
+| **Fibrous dysplasia** | Small radiolucency at an apex or an extensive area; **ground-glass**; lamina dura obliterated |
+| **Langerhans cell histiocytosis** | Single or multiple radiolucencies, unrelated to teeth or destroying support |
+| **Multiple myeloma** | Numerous radiolucent areas |
+| **Osteopetrosis** (marble-bone, Albers-Schonberg disease) | Diffuse radiopacity hides root outlines; milder: density around nutrient canals and lamina dura |
+| **Scleroderma** | **Uniform widening** of the ligament at the expense of bone |
+| **Osteosarcoma** | Uniform ligament widening can be an **early** sign |
+| **Squamous cell or metastatic carcinoma** | Irregular bone destruction **without** tooth displacement; often presents as periodontal disease |
+
+- CCP groups the former Hand-Schuller-Christian, Letterer-Siwe and **Gaucher's** diseases and eosinophilic granuloma under Langerhans cell histiocytosis `[CCP p614]`.
+
+
+#### 5. Viva Pearls & Rapid Review
+
+- Brown tumor contains **hemosiderin** and fibrous tissue `[CCP p614]`.
+- Uniform widening: think **scleroderma** and **osteosarcoma** `[CCP p615]`.
+- Injury **loses** lamina dura; repair **thickens** it `[CCP p612-p613]`.
+
+
+#### 6. Must-Draw Diagram: Injury, Repair and Terminal Phases
+
+Draw three teeth: lamina dura lost with a widened space; thick lamina dura with dense bone; radiolucency around the whole apex `[CCP p612-p613]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Injury Phase vs Repair Phase on Radiographs
+
+| Feature | Injury | Repair |
+| --- | --- | --- |
+| **Lamina dura** | Lost at apex, furcation, margin | Increased width |
+| **Ligament space** | Widened | Widened |
+| **Cancellous bone** | Not described | Sometimes condensed |
+| **Source** | CCP p612-p613 | CCP p613 |
+
+
+##### Bone Loss from Periodontitis vs from Traumatic Occlusion Alone
+
+| Feature | Periodontitis | Traumatic occlusion alone |
+| --- | --- | --- |
+| **Bone loss** | Yes | Yes |
+| **Attachment loss and pocket** | Yes | No |
+| **How to separate** | Measure attachment clinically | Measure attachment clinically |
+| **Source** | CCP p613 | CCP p613 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Injury, repair and terminal phases of trauma from occlusion on radiographs.
+
+
+### High-Yield Viva Voce Pearls
+- Which four structures change in trauma from occlusion? (Answer: Lamina dura, alveolar crest, ligament space width and cancellous bone density [CCP p611].)
+- Are the signs pathognomonic? (Answer: No, they must be combined with clinical findings [CCP p612].)
+- What marks the injury phase? (Answer: Loss of lamina dura with widening of the ligament space [CCP p612-p613].)
+- What marks the repair phase? (Answer: Widened ligament space with thicker lamina dura and sometimes condensed bone [CCP p613].)
+- What are cavernous lesions? (Answer: Wide periapical radiolucencies in the terminal stage of trauma [CCP p613].)
+- How do you tell trauma alone from periodontitis? (Answer: Trauma alone causes no attachment loss or pocket [CCP p613].)
+- What does a radiopaque horizontal line across a root mean? (Answer: The facial or lingual plate above it has been destroyed [CCP p614].)
+- Where are vessel canals most prominent? (Answer: In the anterior mandible [CCP p614].)
+- Who described the interdental canals on radiographs? (Answer: Hirschfeld [CCP p614].)
+- Which disease causes brown tumor? (Answer: Hyperparathyroidism, as osteitis fibrosa cystica [CCP p614].)
+- What is the look of fibrous dysplasia? (Answer: Ground-glass appearance with lost lamina dura [CCP p614].)
+- Which disease uniformly widens the ligament space? (Answer: Scleroderma [CCP p615].)
+- What can be the early sign of osteosarcoma? (Answer: Uniform widening of the ligament space [CCP p615].)
+- What suggests carcinoma in alveolar bone? (Answer: Irregular destruction without tooth displacement [CCP p615].)
+- What hides root outlines in osteopetrosis? (Answer: Diffuse radiopacity of the jaws [CCP p615].)
+
+
+---
+
+<a id='dx_ch36_panoramic_digital_radiography'></a>
+## Panoramic, Xeroradiographic & Digital Intraoral Radiography: Systems, Image Enhancement, Advantages
+**Category:** Diagnosis and Treatment Planning | **Standard:** 5-Mark Short Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Panoramic films underestimate minor bone change and suffer from magnification, lack of clarity and distortion (ECP p324).
+- Xeroradiography uses a charged selenium plate, with no wet processing or darkroom (ECP p324).
+- Two digital systems: wired CCD or CMOS detectors, and photostimulable phosphor plates (CCP p616).
+- CCD and CMOS images appear almost in real time; phosphor plates are scanned by a laser (CCP p616).
+- High contrast favors caries detection; low contrast shows the crest more accurately (CCP p617).
+- Software cannot correct a grossly overexposed or underexposed image (CCP p617).
+- For common diseases such as caries, digital is about as good as film (CCP p617).
+
+> [!TIP]
+> **Clinical Pearl:** Raising the contrast to find caries can make the alveolar crest look lower than it is on the film. Set the image for the question you are asking (CCP p617).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Short Essay (5 marks)
+
+1. Digital intraoral radiography. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Xeroradiography. (Predicted)
+2. Disadvantages of orthopantomograph. (Predicted)
+
+
+#### 2. Panoramic Film and Xeroradiography
+
+**Orthopantomograph** `[ECP p324]`: compared with intraoral periapical films it tends to **underestimate minor bone changes**. Major disadvantages: **magnification, lack of clarity, distortion**. Digital machines give a clearer image than analog.
+
+**Xeroradiography** `[ECP p324]`
+
+- No wet processing, no darkroom. A uniformly **charged selenium plate** in a light-tight cassette replaces film. The image is formed on **opaque paper** and viewed by **reflected light**.
+- **Advantages:** less expensive, **edge enhancement**.
+
+
+#### 3. Digital Intraoral Systems
+
+| Feature | CCD or CMOS detectors | Photostimulable phosphor (PSP) plates |
+|---|---|---|
+| **Detector** | Charge-coupled device or complementary metal oxide semiconductor | Plate coated with phosphor on one side; resembles film |
+| **Link** | **Wire** to the computer | None; placed and exposed like film |
+| **Image** | On screen virtually in **real time**, then moved to the next position | Stores energy; **laser scanner** releases it as light |
+
+`[CCP p616]`
+
+
+#### 4. Image Enhancement
+
+`[CCP p616-p617]`
+
+- **Exposure adjustment:** balanced image using the whole gray scale.
+- **Sharpening (edge enhancement) filter:** separates adjacent structures.
+- **Inversion:** a negative that sometimes reveals disease not seen on the positive.
+- **Magnification:** close examination, occult disease.
+- **Contrast:** high for **caries**, low for the **alveolar crest**; can be raised at the contacts alone.
+
+
+#### 5. Advantages and Cautions
+
+**Advantages** `[CCP p615-p617]`: speed of capture and display; **low x-ray exposure**; image manipulation; linear, angular and density **measurements**; patient education; easy storage, transfer, copying; links with the electronic record; telediagnosis, videoconferencing, computer-aided diagnosis.
+
+**Cautions** `[CCP p617]`
+
+- Diagnostic aid in caries and common diseases is **similar** to conventional films.
+- Needs familiarity with digital images and software. Adjustment **cannot rescue** a grossly wrong exposure.
+- Correct detector placement and exposure remain essential. Enhancement should be **task oriented**: more contrast may cause **underestimation of crest height**.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- **Wire** means CCD or CMOS; **laser scan** means PSP `[CCP p616]`.
+- Xeroradiography: **selenium**, reflected light `[ECP p324]`.
+
+
+#### 7. Must-Draw Diagram: Two Digital Pathways
+
+Draw the wired sensor feeding the screen directly, and the phosphor plate going through a laser scanner to the screen `[CCP p616]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### CCD or CMOS Sensor vs Phosphor Plate
+
+| Feature | CCD or CMOS | PSP plate |
+| --- | --- | --- |
+| **Connection** | Wired | Wireless plate, like film |
+| **Speed** | Virtually real time | After laser scanning |
+| **Principle** | Detector sends image to the computer | Stored energy released by light |
+| **Source** | CCP p616 | CCP p616 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Wired sensor and phosphor plate pathways to the computer screen.
+
+
+### High-Yield Viva Voce Pearls
+- What are the main disadvantages of OPG? (Answer: Magnification, lack of clarity and distortion [ECP p324].)
+- How does OPG compare with periapical films for bone? (Answer: It tends to underestimate minor bone changes [ECP p324].)
+- What replaces film in xeroradiography? (Answer: A uniformly charged selenium plate [ECP p324].)
+- How is a xeroradiograph viewed? (Answer: On opaque paper by reflected light [ECP p324].)
+- Name the two digital intraoral systems. (Answer: CCD or CMOS detectors, and photostimulable phosphor plates [CCP p616].)
+- Expand CCD and CMOS. (Answer: Charge-coupled device and complementary metal oxide semiconductor [CCP p616].)
+- How is a PSP plate read? (Answer: A laser beam scans it and releases stored energy as an image [CCP p616].)
+- Which contrast suits caries detection? (Answer: High contrast [CCP p617].)
+- Which contrast suits the alveolar crest? (Answer: Low contrast [CCP p617].)
+- What can enhancement not correct? (Answer: A grossly overexposed or underexposed projection [CCP p617].)
+- Give three advantages of digital radiography. (Answer: Speed, low exposure and image manipulation with measurements [CCP p617].)
+- Is digital better than film for caries? (Answer: Most studies find it similar [CCP p617].)
 
 
 ---
@@ -47067,6 +47669,26 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Types of periodontitis | Chronic, aggressive, prepubertal, LAP, NUP `[p581]` | Chronic adult, aggressive, refractory/recurrent `[p304]` | Both kept |
 | Best seen on radiographs alone | Early abscess shows no change `[p597]` | Key: periodontal abscess `[p308]` | ECP key doubtful |
 | Furcation grades | See Ch 68 | "I, II, III and V" `[p304]` | ECP misprint likely |
+
+
+#### 59. Diagnosis, Ch 36 Radiographic Aids: Numbers & Conflicts
+
+| Parameter | Value | Source |
+|---|---|---|
+| Crest height error | **0 to 1.6 mm** | `[CCP p602-p603]` |
+| Cortical loss needed to see cancellous loss | **0.5 to 1.0 mm** | `[CCP p604]` |
+| Mineral loss needed for a visible change | **30% to 60%** | `[ECP p323]` |
+| Lamina dura lost | Hyperparathyroidism, Paget's, fibrous dysplasia, injury phase of trauma | `[CCP p612-p614]` |
+| Ligament uniformly wide | Scleroderma, early osteosarcoma | `[CCP p615]` |
+| Digital detectors | CCD, CMOS; PSP | `[CCP p616]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Crest to cementoenamel junction | **2 mm** by consensus `[p603]` | **0.4 to 1.9 mm** `[p324]` | Both kept |
+| Loss before it shows | 0.5 to 1.0 mm of cortex `[p604]` | 30% to 60% of mineral `[p323]` | Different measures |
+| Crestal lamina dura lost | No diagnostic relevance `[p607]` | First radiographic sign, key `[p331-p332]` | CCP also lists it as the earliest change `[p605]` |
+| Best judged on radiographs alone | Abscess not reliable `[p608]` | Root length `[p332]`; abscess `[p308]` | The two ECP keys disagree |
+| Digital xerography advantage | Not covered | Less expensive, edge enhancement `[p324]` | ECP only |
 
 
 ### High-Yield Viva Voce Pearls

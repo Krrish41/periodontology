@@ -552,7 +552,7 @@ The tissue findings then guide the search for the responsible contacts.
 4. Pocket depth is measured from **junctional epithelium to the free gingival margin** (key b).
 5. Gingivitis on radiographs: **no observed changes** (key d).
 6. Standard force for evaluating pockets: **0.75 N** (key b).
-7. Determined most accurately by radiographs alone: printed key **periodontal abscess** (b). This disagrees with CCP, where early acute abscesses show **no** radiographic change `[CCP p597]`; the option "anatomical root length" (c) fits better (**Extra:** our reading, not printed)."""
+7. Determined most accurately by radiographs alone: printed key **periodontal abscess** (b). This disagrees with CCP, where early acute abscesses show **no** radiographic change `[CCP p597]`; the same question is printed again on `[ECP p331-p332]` with the key **anatomical root length** (c), which fits CCP."""
             },
             {
                 "title": "2. System of Examination and Charting",

@@ -6114,6 +6114,134 @@ CLASSIFICATION_PRESETS = {
                 "summary": "3.5 mm or more (CCP p599)."
             }
         ]
+    },
+    "dx_ch36_normal_septa_technique": {
+        "title": "Which Film for Which Purpose",
+        "types": [
+            {
+                "name": "Periapical",
+                "badge": "Long-cone paralleling",
+                "hemodynamics": "Root, apex, bone",
+                "summary": "Can distort crest level (CCP p602)."
+            },
+            {
+                "name": "Bite-wing",
+                "badge": "Beam at right angles",
+                "hemodynamics": "Crest to junction",
+                "summary": "No distortion (CCP p602)."
+            },
+            {
+                "name": "Vertical bite-wing",
+                "badge": "Severe bone loss",
+                "hemodynamics": "Larger area",
+                "summary": "More than two films (CCP p602)."
+            },
+            {
+                "name": "Panoramic",
+                "badge": "Survey",
+                "hemodynamics": "Whole arch",
+                "summary": "Underestimates minor change (ECP p324)."
+            }
+        ]
+    },
+    "dx_ch36_changes_in_periodontitis": {
+        "title": "Radiographic Sequence in Periodontitis",
+        "types": [
+            {
+                "name": "Stage 1",
+                "badge": "Lamina dura",
+                "hemodynamics": "Fuzzy, broken at the crest",
+                "summary": "Earliest change (CCP p605)."
+            },
+            {
+                "name": "Stage 2",
+                "badge": "Wedge",
+                "hemodynamics": "Apex toward the root",
+                "summary": "Widened ligament (CCP p607-p608)."
+            },
+            {
+                "name": "Stage 3",
+                "badge": "Fingers",
+                "hemodynamics": "Radiolucent projections",
+                "summary": "Eroded trabeculae (CCP p608)."
+            },
+            {
+                "name": "Stage 4",
+                "badge": "Height",
+                "hemodynamics": "Septum shortened",
+                "summary": "Severe loss (CCP p608)."
+            }
+        ]
+    },
+    "dx_ch36_tfo_skeletal_disturbances": {
+        "title": "Systemic Disease on the Jaw Film",
+        "types": [
+            {
+                "name": "Hyperparathyroidism",
+                "badge": "Lamina dura lost",
+                "hemodynamics": "Mottling, brown tumor",
+                "summary": "Reversible (CCP p614)."
+            },
+            {
+                "name": "Paget's disease",
+                "badge": "Lamina dura lost",
+                "hemodynamics": "Hazy fine meshwork",
+                "summary": "Or radiopaque zones (CCP p614)."
+            },
+            {
+                "name": "Fibrous dysplasia",
+                "badge": "Lamina dura lost",
+                "hemodynamics": "Ground glass",
+                "summary": "Enlarged spaces (CCP p614)."
+            },
+            {
+                "name": "Osteopetrosis",
+                "badge": "Dense bone",
+                "hemodynamics": "Roots obscured",
+                "summary": "Marble-bone disease (CCP p615)."
+            },
+            {
+                "name": "Scleroderma",
+                "badge": "Wide ligament",
+                "hemodynamics": "Uniform",
+                "summary": "At expense of bone (CCP p615)."
+            },
+            {
+                "name": "Osteosarcoma",
+                "badge": "Wide ligament",
+                "hemodynamics": "Uniform, early",
+                "summary": "Malignant (CCP p615)."
+            }
+        ]
+    },
+    "dx_ch36_panoramic_digital_radiography": {
+        "title": "Digital and Special Radiographs",
+        "types": [
+            {
+                "name": "CCD or CMOS",
+                "badge": "Wired sensor",
+                "hemodynamics": "Real time",
+                "summary": "Moved site to site (CCP p616)."
+            },
+            {
+                "name": "PSP plate",
+                "badge": "Laser scanned",
+                "hemodynamics": "Like film",
+                "summary": "Stores energy (CCP p616)."
+            },
+            {
+                "name": "Xeroradiography",
+                "badge": "Selenium plate",
+                "hemodynamics": "No darkroom",
+                "summary": "Edge enhancement (ECP p324)."
+            },
+            {
+                "name": "Panoramic",
+                "badge": "Survey",
+                "hemodynamics": "Magnification",
+                "summary": "Misses minor change (ECP p324)."
+            }
+        ]
     }
 }
 
@@ -13628,6 +13756,178 @@ COMPARISON_PAIRS = [
                 "Intermittent exudation"
             ]
         ]
+    },
+    {
+        "id": "comp_long_cone_paralleling_vs_bisecting_angle_technique",
+        "title": "Long-Cone Paralleling vs Bisecting-Angle Technique",
+        "table": [
+            [
+                "**Feature**",
+                "**Long-cone paralleling**",
+                "**Bisecting angle**"
+            ],
+            [
+                "**Bone level**",
+                "Most realistic image",
+                "Bone margin appears closer to the crown"
+            ],
+            [
+                "**Facial against lingual margin**",
+                "True relation",
+                "Facial margin distorted more"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periapical_vs_bite_wing_film_for_bone_level",
+        "title": "Periapical vs Bite-Wing Film for Bone Level",
+        "table": [
+            [
+                "**Feature**",
+                "**Periapical**",
+                "**Bite-wing**"
+            ],
+            [
+                "**Crest to junction distance**",
+                "Often distorted",
+                "Shown without distortion"
+            ],
+            [
+                "**Difficulty**",
+                "Shallow palate or floor of mouth",
+                "Severe loss needs vertical films"
+            ],
+            [
+                "**Shows**",
+                "Whole root and apex",
+                "Both arches, crest and calculus"
+            ]
+        ]
+    },
+    {
+        "id": "comp_horizontal_vs_angular_bone_loss_on_radiographs",
+        "title": "Horizontal vs Angular Bone Loss on Radiographs",
+        "table": [
+            [
+                "**Feature**",
+                "**Horizontal**",
+                "**Angular (vertical)**"
+            ],
+            [
+                "**Crest**",
+                "Perpendicular to the long axis of teeth",
+                "Angular or arcuate defect beside the root"
+            ],
+            [
+                "**Hidden detail**",
+                "Facial and lingual levels",
+                "Depth and walls of the defect"
+            ]
+        ]
+    },
+    {
+        "id": "comp_what_a_periapical_film_shows_vs_what_needs_probing_or_surgery",
+        "title": "What a Periapical Film Shows vs What Needs Probing or Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Seen on film**",
+                "**Needs probing or surgery**"
+            ],
+            [
+                "**Bone**",
+                "Interdental height remaining",
+                "Craters, facial and lingual loss, troughs"
+            ],
+            [
+                "**Furcation**",
+                "Large radiolucency",
+                "Early or masked involvement"
+            ],
+            [
+                "**Soft tissue**",
+                "Nothing",
+                "Pocket presence and depth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_injury_phase_vs_repair_phase_on_radiographs",
+        "title": "Injury Phase vs Repair Phase on Radiographs",
+        "table": [
+            [
+                "**Feature**",
+                "**Injury**",
+                "**Repair**"
+            ],
+            [
+                "**Lamina dura**",
+                "Lost at apex, furcation, margin",
+                "Increased width"
+            ],
+            [
+                "**Ligament space**",
+                "Widened",
+                "Widened"
+            ],
+            [
+                "**Cancellous bone**",
+                "Not described",
+                "Sometimes condensed"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bone_loss_from_periodontitis_vs_from_traumatic_occlusion_alone",
+        "title": "Bone Loss from Periodontitis vs from Traumatic Occlusion Alone",
+        "table": [
+            [
+                "**Feature**",
+                "**Periodontitis**",
+                "**Traumatic occlusion alone**"
+            ],
+            [
+                "**Bone loss**",
+                "Yes",
+                "Yes"
+            ],
+            [
+                "**Attachment loss and pocket**",
+                "Yes",
+                "No"
+            ],
+            [
+                "**How to separate**",
+                "Measure attachment clinically",
+                "Measure attachment clinically"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ccd_or_cmos_sensor_vs_phosphor_plate",
+        "title": "CCD or CMOS Sensor vs Phosphor Plate",
+        "table": [
+            [
+                "**Feature**",
+                "**CCD or CMOS**",
+                "**PSP plate**"
+            ],
+            [
+                "**Connection**",
+                "Wired",
+                "Wireless plate, like film"
+            ],
+            [
+                "**Speed**",
+                "Virtually real time",
+                "After laser scanning"
+            ],
+            [
+                "**Principle**",
+                "Detector sends image to the computer",
+                "Stored energy released by light"
+            ]
+        ]
     }
 ]
 
@@ -14828,6 +15128,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "A probe enters it at a pinpoint opening.",
         "diagnosis": "Sinus orifice of a chronic periodontal abscess.",
         "viva_pearl": "Usually no symptoms (CCP p595)."
+    },
+    {
+        "id": "spot_wedge_radiolucency_crest",
+        "title": "Small Dark Wedge at the Interdental Crest",
+        "clue": "Its point is directed toward the root.",
+        "diagnosis": "Second radiographic stage of periodontitis.",
+        "viva_pearl": "Lateral septal resorption with a wide ligament space (CCP p607-p608)."
+    },
+    {
+        "id": "spot_horizontal_line_root",
+        "title": "White Line Running Across Two Lower Incisor Roots",
+        "clue": "Above the line the roots look denuded.",
+        "diagnosis": "Loss of the facial or lingual plate.",
+        "viva_pearl": "Marks the edge of remaining bone (CCP p614)."
+    },
+    {
+        "id": "spot_uniform_pdl_widening",
+        "title": "Even Dark Band Around Every Root",
+        "clue": "The patient's skin is stiff.",
+        "diagnosis": "Scleroderma.",
+        "viva_pearl": "Osteosarcoma can also begin this way (CCP p615)."
+    },
+    {
+        "id": "spot_ground_glass_bone",
+        "title": "Ground-Glass Bone With No Lamina Dura",
+        "clue": "The trabeculae have lost their normal pattern.",
+        "diagnosis": "Fibrous dysplasia.",
+        "viva_pearl": "Paget's disease shows a hazy fine meshwork (CCP p614)."
+    },
+    {
+        "id": "spot_vertical_bitewing",
+        "title": "Bite-Wing Film Turned on Its End",
+        "clue": "Regular films missed the bone level.",
+        "diagnosis": "Vertical bite-wing radiograph.",
+        "viva_pearl": "For severe bone loss (CCP p602)."
     }
 ]
 

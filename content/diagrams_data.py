@@ -10642,6 +10642,191 @@ _SCHEMATICS = {
 <text x="526.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Two sextants with code 3</text>
 <text x="526.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">or one with code 4</text>
 <text x="320" y="384" font-size="9" fill="#64748b" text-anchor="middle">Six sextants; six points on each tooth; record the deepest finding</text>
+</svg>""",
+    "dx_ch36_normal_septa_technique": """<svg viewBox="0 0 640 382" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="382" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Normal Septum and Film Geometry (after CCP p601-p604)</text>
+<text x="110" y="48" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Normal septum</text>
+<path d="M38,108 L186,108 L186,236 L38,236 Z" fill="#fde68a" stroke="#fde68a" stroke-width="1.4"/>
+<path d="M36.0,96.0 L47.0,200.0 Q56.0,214.0 65.0,200.0 L76.0,96.0 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<path d="M36.0,96.0 Q28.0,66.0 39.0,50.0 L73.0,50.0 Q84.0,66.0 76.0,96.0 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M148.0,96.0 L159.0,200.0 Q168.0,214.0 177.0,200.0 L188.0,96.0 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<path d="M148.0,96.0 Q140.0,66.0 151.0,50.0 L185.0,50.0 Q196.0,66.0 188.0,96.0 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M79,110 L145,110" fill="none" stroke="#0f172a" stroke-width="3"/>
+<path d="M79,110 L67,206" fill="none" stroke="#0f172a" stroke-width="2"/>
+<path d="M145,110 L157,206" fill="none" stroke="#0f172a" stroke-width="2"/>
+<line x1="56" y1="96" x2="168" y2="96" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="112" y="90" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">CEJ line</text>
+<text x="112" y="134" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Lamina</text>
+<text x="112" y="146" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">dura</text>
+<text x="112" y="252" font-size="9" fill="#1e293b" text-anchor="middle">Crest parallel to CEJ line</text>
+<text x="340" y="48" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periapical film</text>
+<path d="M312.0,116.0 L321.9,209.6 Q330.0,222.2 338.1,209.6 L348.0,116.0 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<path d="M312.0,116.0 Q304.8,89.0 314.7,74.6 L345.3,74.6 Q355.2,89.0 348.0,116.0 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M350,134 L370,134 L366,226 L342,226 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<line x1="386" y1="90" x2="418" y2="226" stroke="#0b3a5b" stroke-width="5"/>
+<line x1="268" y1="98" x2="388" y2="118" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="388.0,118.0 382.2,114.1 381.2,119.8" fill="#b91c1c"/>
+<line x1="268" y1="122" x2="394" y2="143" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="394.0,143.0 388.2,139.1 387.2,144.8" fill="#b91c1c"/>
+<text x="294" y="86" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">X-ray</text>
+<text x="340" y="252" font-size="9" fill="#1e293b" text-anchor="middle">Film tilted to the tooth</text>
+<text x="340" y="264" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Distance is distorted</text>
+<text x="540" y="48" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Bite-wing film</text>
+<path d="M512.0,116.0 L521.9,209.6 Q530.0,222.2 538.1,209.6 L548.0,116.0 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
+<path d="M512.0,116.0 Q504.8,89.0 514.7,74.6 L545.3,74.6 Q555.2,89.0 548.0,116.0 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M550,134 L570,134 L566,226 L542,226 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<line x1="596" y1="74" x2="596" y2="190" stroke="#0b3a5b" stroke-width="5"/>
+<line x1="468" y1="116" x2="590" y2="116" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="590.0,116.0 583.6,113.1 583.6,118.9" fill="#15803d"/>
+<line x1="468" y1="134" x2="590" y2="134" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="590.0,134.0 583.6,131.1 583.6,136.9" fill="#15803d"/>
+<text x="494" y="104" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">X-ray</text>
+<text x="540" y="252" font-size="9" fill="#1e293b" text-anchor="middle">Film parallel to the tooth</text>
+<text x="540" y="264" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Distance is true</text>
+<rect x="16" y="280" width="300" height="74" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="303.8" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Prichard's criteria</text>
+<text x="166.0" y="315.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Molar cusp tips seen, little occlusal surface</text>
+<text x="166.0" y="327.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Enamel caps and pulp chambers distinct</text>
+<text x="166.0" y="338.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Interproximal spaces open; contacts do not overlap</text>
+<rect x="326" y="280" width="298" height="74" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="303.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Technique and error</text>
+<text x="475.0" y="315.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Long-cone paralleling: most realistic level</text>
+<text x="475.0" y="327.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Bisecting angle: bone nearer the crown</text>
+<text x="475.0" y="338.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Crest error 0 to 1.6 mm</text>
+<text x="320" y="372" font-size="9" fill="#64748b" text-anchor="middle">Crest to CEJ: 2 mm by consensus (CCP p603); 0.4 to 1.9 mm (ECP p324)</text>
+</svg>""",
+    "dx_ch36_changes_in_periodontitis": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Interdental Septum in Periodontitis (after CCP p605-p609)</text>
+<rect x="20" y="52" width="144" height="190" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M46,112 L138,112 L138,236 L46,236 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="46" y1="112" x2="138" y2="112" stroke="#ffffff" stroke-width="3"/>
+<path d="M23,100 L30,212 Q38,224 46,212 L53,100 Q56,76 50,62 L26,62 Q20,76 23,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M131,100 L138,212 Q146,224 154,212 L161,100 Q164,76 158,62 L134,62 Q128,76 131,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<text x="92" y="260" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Normal</text>
+<text x="92" y="274" font-size="9" fill="#1e293b" text-anchor="middle">Intact lamina dura</text>
+<text x="92" y="286" font-size="9" fill="#1e293b" text-anchor="middle">Crest near the CEJ</text>
+<rect x="174" y="52" width="144" height="190" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M200,150 L226,114 L266,114 L292,150 L292,236 L200,236 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="234" y1="114" x2="258" y2="114" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M177,100 L184,212 Q192,224 200,212 L207,100 Q210,76 204,62 L180,62 Q174,76 177,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M285,100 L292,212 Q300,224 308,212 L315,100 Q318,76 312,62 L288,62 Q282,76 285,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<text x="246" y="260" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">Steps 1 and 2</text>
+<text x="246" y="274" font-size="9" fill="#1e293b" text-anchor="middle">Lamina dura broken</text>
+<text x="246" y="286" font-size="9" fill="#1e293b" text-anchor="middle">Wedge beside root</text>
+<rect x="328" y="52" width="144" height="190" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M354,150 L370,128 L376,172 L384,126 L392,180 L400,124 L408,176 L416,126 L424,170 L430,128 L446,150 L446,236 L354,236 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M331,100 L338,212 Q346,224 354,212 L361,100 Q364,76 358,62 L334,62 Q328,76 331,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M439,100 L446,212 Q454,224 462,212 L469,100 Q472,76 466,62 L442,62 Q436,76 439,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<text x="400" y="260" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Step 3</text>
+<text x="400" y="274" font-size="9" fill="#1e293b" text-anchor="middle">Fingerlike dark</text>
+<text x="400" y="286" font-size="9" fill="#1e293b" text-anchor="middle">projections</text>
+<rect x="482" y="52" width="144" height="190" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M508,192 L600,192 L600,236 L508,236 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M485,100 L492,212 Q500,224 508,212 L515,100 Q518,76 512,62 L488,62 Q482,76 485,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M593,100 L600,212 Q608,224 616,212 L623,100 Q626,76 620,62 L596,62 Q590,76 593,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<text x="554" y="260" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Step 4</text>
+<text x="554" y="274" font-size="9" fill="#1e293b" text-anchor="middle">Septum height</text>
+<text x="554" y="286" font-size="9" fill="#1e293b" text-anchor="middle">much reduced</text>
+<rect x="16" y="300" width="196" height="62" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="323.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Hidden on film</text>
+<text x="114.0" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Pockets, crater depth</text>
+<text x="114.0" y="347.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Facial and lingual loss</text>
+<rect x="222" y="300" width="196" height="62" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="323.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Furcation</text>
+<text x="320.0" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Always worse than it looks</text>
+<text x="320.0" y="347.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Two angles, Nabers probe</text>
+<rect x="428" y="300" width="196" height="62" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="323.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Abscess</text>
+<text x="526.0" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Lateral radiolucency</text>
+<text x="526.0" y="347.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Early acute: no change</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Cortex must lose 0.5 to 1.0 mm before cancellous loss is seen</text>
+</svg>""",
+    "dx_ch36_tfo_skeletal_disturbances": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Trauma from Occlusion and Its Look-Alikes (after CCP p611-p615)</text>
+<rect x="16" y="46" width="168" height="196" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M20,110 L180,110 L180,238 L20,238 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M74,110 L81,196 Q100,220 119,196 L126,110 Z" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>
+<path d="M83,100 L91,186 Q100,200 109,186 L117,100 Q122,76 114,58 L86,58 Q78,76 83,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<text x="100" y="262" font-size="11.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Injury</text>
+<text x="100" y="276" font-size="9" fill="#1e293b" text-anchor="middle">Lamina dura lost</text>
+<text x="100" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Ligament space wide</text>
+<rect x="221" y="46" width="168" height="196" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M225,110 L385,110 L385,238 L225,238 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M261,112 L271,206 Q305,242 339,206 L349,112 Z" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1.4"/>
+<path d="M279,110 L286,196 Q305,220 324,196 L331,110 Z" fill="#1e293b" stroke="#ffffff" stroke-width="5"/>
+<path d="M288,100 L296,186 Q305,200 314,186 L322,100 Q327,76 319,58 L291,58 Q283,76 288,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<text x="305" y="262" font-size="11.5" fill="#15803d" text-anchor="middle" font-weight="bold">Repair</text>
+<text x="305" y="276" font-size="9" fill="#1e293b" text-anchor="middle">Lamina dura thick</text>
+<text x="305" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Bone denser</text>
+<rect x="426" y="46" width="168" height="196" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M430,110 L590,110 L590,238 L430,238 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M476,110 L470,180 Q466,234 510,234 Q554,234 550,180 L544,110 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.4"/>
+<path d="M493,100 L501,186 Q510,200 519,186 L527,100 Q532,76 524,58 L496,58 Q488,76 493,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<text x="510" y="262" font-size="11.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Terminal</text>
+<text x="510" y="276" font-size="9" fill="#1e293b" text-anchor="middle">Radiolucency around</text>
+<text x="510" y="288" font-size="9" fill="#1e293b" text-anchor="middle">the whole apex</text>
+<rect x="16" y="302" width="196" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="321.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Lamina dura lost</text>
+<text x="114.0" y="333.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Hyperparathyroidism</text>
+<text x="114.0" y="345.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Paget's disease</text>
+<text x="114.0" y="356.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Fibrous dysplasia</text>
+<rect x="222" y="302" width="196" height="66" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="327.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Ligament evenly wide</text>
+<text x="320.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Scleroderma</text>
+<text x="320.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteosarcoma, early sign</text>
+<rect x="428" y="302" width="196" height="66" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="327.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Normal look-alike</text>
+<text x="526.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Vessel canals</text>
+<text x="526.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Anterior mandible</text>
+<text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">Trauma alone: bone loss without attachment loss or pocket</text>
+</svg>""",
+    "dx_ch36_panoramic_digital_radiography": """<svg viewBox="0 0 640 358" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="358" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two Digital Intraoral Systems (after CCP p616-p617)</text>
+<rect x="20" y="60" width="74" height="52" fill="#334155" stroke="#0f172a" stroke-width="1.2" rx="6"/>
+<text x="57" y="91" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Sensor</text>
+<text x="57" y="128" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">CCD or CMOS</text>
+<path d="M94,86 Q170,140 250,90" fill="none" stroke="#0f172a" stroke-width="3"/>
+<text x="172" y="132" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Wire</text>
+<line x1="250" y1="90" x2="402" y2="90" stroke="#0369a1" stroke-width="2.2"/>
+<polygon points="402.0,90.0 395.6,87.1 395.6,92.9" fill="#0369a1"/>
+<text x="326" y="80" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Virtually real time</text>
+<rect x="20" y="176" width="74" height="52" fill="#dbeafe" stroke="#0369a1" stroke-width="1.2" rx="6"/>
+<text x="57" y="207" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">PSP plate</text>
+<text x="57" y="244" font-size="9.5" fill="#1e293b" text-anchor="middle">Used like film</text>
+<line x1="98" y1="202" x2="176" y2="202" stroke="#6d28d9" stroke-width="2.2"/>
+<polygon points="176.0,202.0 169.6,199.1 169.6,204.9" fill="#6d28d9"/>
+<text x="136" y="192" font-size="9" fill="#1e293b" text-anchor="middle">Stores energy</text>
+<rect x="180" y="170" width="150" height="64" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.2" rx="6"/>
+<text x="255" y="196" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Plate scanner</text>
+<text x="255" y="212" font-size="9" fill="#1e293b" text-anchor="middle">Laser beam releases light</text>
+<line x1="334" y1="202" x2="402" y2="150" stroke="#6d28d9" stroke-width="2.2"/>
+<polygon points="402.0,150.0 395.2,151.6 398.7,156.1" fill="#6d28d9"/>
+<rect x="408" y="56" width="212" height="140" fill="#0f172a" stroke="#334155" stroke-width="1.2" rx="8"/>
+<rect x="418" y="66" width="192" height="112" fill="#1e293b" stroke="#475569" stroke-width="1.2" rx="3"/>
+<path d="M450,86 L460,160 L476,160 L488,86 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M524,86 L534,160 L550,160 L562,86 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M488,116 L524,116 L534,172 L478,172 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="514" y="192" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Computer screen</text>
+<rect x="490" y="196" width="48" height="14" fill="#334155" stroke="#334155" stroke-width="1.2" rx="0"/>
+<rect x="466" y="210" width="96" height="6" fill="#334155" stroke="#334155" stroke-width="1.2" rx="2"/>
+<rect x="16" y="264" width="196" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="283.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">High contrast</text>
+<text x="114.0" y="295.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Better for caries</text>
+<text x="114.0" y="307.2" font-size="8.5" fill="#1e293b" text-anchor="middle">May show the crest</text>
+<text x="114.0" y="318.8" font-size="8.5" fill="#1e293b" text-anchor="middle">lower than it is</text>
+<rect x="222" y="264" width="196" height="66" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="289.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Low contrast</text>
+<text x="320.0" y="301.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Truer picture of</text>
+<text x="320.0" y="313.0" font-size="8.5" fill="#1e293b" text-anchor="middle">the alveolar crest</text>
+<rect x="428" y="264" width="196" height="66" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="289.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cannot be rescued</text>
+<text x="526.0" y="301.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Gross overexposure</text>
+<text x="526.0" y="313.0" font-size="8.5" fill="#1e293b" text-anchor="middle">or underexposure</text>
+<text x="320" y="348" font-size="9" fill="#64748b" text-anchor="middle">Tools: exposure adjustment, sharpening, inversion, magnification</text>
 </svg>"""
 }
 
@@ -22596,6 +22781,242 @@ FLASHCARDS = {
         {
             "q": "When does code 3 need a full-mouth examination?",
             "a": "When two or more sextants score 3 [CCP p599]."
+        }
+    ],
+    "dx_ch36_normal_septa_technique": [
+        {
+            "q": "Is the radiograph a substitute for clinical examination?",
+            "a": "No, it is an adjunct [CCP p601]."
+        },
+        {
+            "q": "What does a radiograph show in periodontal disease?",
+            "a": "Past effects on bone and roots, not current cellular activity [CCP p601]."
+        },
+        {
+            "q": "Why is radiographic assessment based on interdental septa?",
+            "a": "Dense roots obscure the facial and lingual plates [CCP p601]."
+        },
+        {
+            "q": "What is the lamina dura?",
+            "a": "The radiopaque line of bone lining the tooth socket [CCP p601]."
+        },
+        {
+            "q": "Is the lamina dura really continuous?",
+            "a": "No, it is perforated by foramina for vessels, lymphatics and nerves [CCP p601]."
+        },
+        {
+            "q": "What is the normal angle of the interdental crest?",
+            "a": "Parallel to a line between adjacent cementoenamel junctions [CCP p601]."
+        },
+        {
+            "q": "Which technique gives the most realistic bone level?",
+            "a": "Long-cone paralleling [CCP p602]."
+        },
+        {
+            "q": "What error does the bisecting angle cause?",
+            "a": "The bone margin looks closer to the crown, facial more than lingual [CCP p602]."
+        },
+        {
+            "q": "Give Prichard's criteria.",
+            "a": "Molar cusp tips seen, enamel caps and pulp chambers distinct, open interproximal spaces, no overlapping contacts [CCP p602]."
+        },
+        {
+            "q": "Why use bite-wing films?",
+            "a": "They show the crest to cementoenamel junction relation without distortion [CCP p602]."
+        },
+        {
+            "q": "When are vertical bite-wings used?",
+            "a": "When severe bone loss cannot be seen on regular bite-wings [CCP p602]."
+        },
+        {
+            "q": "What is the normal crest to junction distance?",
+            "a": "2 mm by general consensus; 0.4 to 1.9 mm in the other book [CCP p603; ECP p324]."
+        },
+        {
+            "q": "How much mineral is lost before a change is visible?",
+            "a": "About 30% to 60% [ECP p323]."
+        },
+        {
+            "q": "What helps to compare films taken at different times?",
+            "a": "A millimeter grid and standardized technique [CCP p602]."
+        }
+    ],
+    "dx_ch36_changes_in_periodontitis": [
+        {
+            "q": "What is the first radiographic change in periodontitis?",
+            "a": "Fuzziness and a break in the crestal lamina dura [CCP p605; ECP p331-p332]."
+        },
+        {
+            "q": "Give the four steps of radiographic change.",
+            "a": "Broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced septal height [CCP p605-p608]."
+        },
+        {
+            "q": "What does an intact crestal lamina dura suggest?",
+            "a": "Periodontal health [CCP p607]."
+        },
+        {
+            "q": "What does absence of crestal lamina dura prove?",
+            "a": "Nothing, it lacks diagnostic relevance [CCP p607]."
+        },
+        {
+            "q": "Does the film overstate or understate bone loss?",
+            "a": "It tends to show less than is present [CCP p602]."
+        },
+        {
+            "q": "How much cortical loss makes cancellous loss visible?",
+            "a": "0.5 to 1.0 mm of thickness [CCP p604]."
+        },
+        {
+            "q": "How is the amount of bone loss estimated?",
+            "a": "Physiologic bone level minus the height of remaining bone [CCP p603]."
+        },
+        {
+            "q": "Can a film show the depth of a crater?",
+            "a": "No [CCP p604, p608]."
+        },
+        {
+            "q": "What gives the most definitive picture of bone architecture?",
+            "a": "Surgical exposure and visual examination [CCP p605]."
+        },
+        {
+            "q": "How is furcation involvement diagnosed definitively?",
+            "a": "By clinical probing with a Nabers probe [CCP p608]."
+        },
+        {
+            "q": "What do you assume with marked bone loss on one molar root?",
+            "a": "That the furcation is also involved [CCP p608]."
+        },
+        {
+            "q": "What is the typical film of a periodontal abscess?",
+            "a": "A discrete radiolucency along the lateral root [CCP p608]."
+        },
+        {
+            "q": "Why may an abscess not be seen?",
+            "a": "Early stage, soft tissue location or a facial or lingual position behind the root [CCP p608]."
+        },
+        {
+            "q": "What is the pattern in localized aggressive periodontitis?",
+            "a": "Vertical, arclike loss at incisors and first molars, usually bilateral [CCP p611]."
+        },
+        {
+            "q": "What are Hirschfeld pointers used for?",
+            "a": "Radiopaque indicators placed in pockets to show the bone level [CCP p609]."
+        },
+        {
+            "q": "How does gingivitis look on a radiograph?",
+            "a": "No change [ECP p331-p332]."
+        }
+    ],
+    "dx_ch36_tfo_skeletal_disturbances": [
+        {
+            "q": "Which four structures change in trauma from occlusion?",
+            "a": "Lamina dura, alveolar crest, ligament space width and cancellous bone density [CCP p611]."
+        },
+        {
+            "q": "Are the signs pathognomonic?",
+            "a": "No, they must be combined with clinical findings [CCP p612]."
+        },
+        {
+            "q": "What marks the injury phase?",
+            "a": "Loss of lamina dura with widening of the ligament space [CCP p612-p613]."
+        },
+        {
+            "q": "What marks the repair phase?",
+            "a": "Widened ligament space with thicker lamina dura and sometimes condensed bone [CCP p613]."
+        },
+        {
+            "q": "What are cavernous lesions?",
+            "a": "Wide periapical radiolucencies in the terminal stage of trauma [CCP p613]."
+        },
+        {
+            "q": "How do you tell trauma alone from periodontitis?",
+            "a": "Trauma alone causes no attachment loss or pocket [CCP p613]."
+        },
+        {
+            "q": "What does a radiopaque horizontal line across a root mean?",
+            "a": "The facial or lingual plate above it has been destroyed [CCP p614]."
+        },
+        {
+            "q": "Where are vessel canals most prominent?",
+            "a": "In the anterior mandible [CCP p614]."
+        },
+        {
+            "q": "Who described the interdental canals on radiographs?",
+            "a": "Hirschfeld [CCP p614]."
+        },
+        {
+            "q": "Which disease causes brown tumor?",
+            "a": "Hyperparathyroidism, as osteitis fibrosa cystica [CCP p614]."
+        },
+        {
+            "q": "What is the look of fibrous dysplasia?",
+            "a": "Ground-glass appearance with lost lamina dura [CCP p614]."
+        },
+        {
+            "q": "Which disease uniformly widens the ligament space?",
+            "a": "Scleroderma [CCP p615]."
+        },
+        {
+            "q": "What can be the early sign of osteosarcoma?",
+            "a": "Uniform widening of the ligament space [CCP p615]."
+        },
+        {
+            "q": "What suggests carcinoma in alveolar bone?",
+            "a": "Irregular destruction without tooth displacement [CCP p615]."
+        },
+        {
+            "q": "What hides root outlines in osteopetrosis?",
+            "a": "Diffuse radiopacity of the jaws [CCP p615]."
+        }
+    ],
+    "dx_ch36_panoramic_digital_radiography": [
+        {
+            "q": "What are the main disadvantages of OPG?",
+            "a": "Magnification, lack of clarity and distortion [ECP p324]."
+        },
+        {
+            "q": "How does OPG compare with periapical films for bone?",
+            "a": "It tends to underestimate minor bone changes [ECP p324]."
+        },
+        {
+            "q": "What replaces film in xeroradiography?",
+            "a": "A uniformly charged selenium plate [ECP p324]."
+        },
+        {
+            "q": "How is a xeroradiograph viewed?",
+            "a": "On opaque paper by reflected light [ECP p324]."
+        },
+        {
+            "q": "Name the two digital intraoral systems.",
+            "a": "CCD or CMOS detectors, and photostimulable phosphor plates [CCP p616]."
+        },
+        {
+            "q": "Expand CCD and CMOS.",
+            "a": "Charge-coupled device and complementary metal oxide semiconductor [CCP p616]."
+        },
+        {
+            "q": "How is a PSP plate read?",
+            "a": "A laser beam scans it and releases stored energy as an image [CCP p616]."
+        },
+        {
+            "q": "Which contrast suits caries detection?",
+            "a": "High contrast [CCP p617]."
+        },
+        {
+            "q": "Which contrast suits the alveolar crest?",
+            "a": "Low contrast [CCP p617]."
+        },
+        {
+            "q": "What can enhancement not correct?",
+            "a": "A grossly overexposed or underexposed projection [CCP p617]."
+        },
+        {
+            "q": "Give three advantages of digital radiography.",
+            "a": "Speed, low exposure and image manipulation with measurements [CCP p617]."
+        },
+        {
+            "q": "Is digital better than film for caries?",
+            "a": "Most studies find it similar [CCP p617]."
         }
     ]
 }
