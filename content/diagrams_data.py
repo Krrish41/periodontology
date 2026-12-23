@@ -15131,6 +15131,133 @@ _SCHEMATICS = {
 <rect x="478" y="304" width="146" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
 <text x="551" y="323.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Loose screw</text>
 <text x="551" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">early warning</text>
+</svg>""",
+    "maint_ch82_rationale_recall_program": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where Maintenance Fits (after CCP p1235, Figures 82-1 and 82-2)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Recall times: CCP 14, 36 and 10 minutes; ECP 7 and 35 minutes</text>
+<text x="110" y="52" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Incorrect</text>
+<text x="420" y="52" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Correct</text>
+<rect x="30" y="64" width="160" height="28" fill="#fff" stroke="#64748b" stroke-width="1.2" rx="5" />
+<text x="110" y="81" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="bold">Phase I</text>
+<line x1="110" y1="92" x2="110" y2="105" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110,105 113.0,98.0 107.0,98.0" fill="#475569"/>
+<rect x="30" y="106" width="160" height="28" fill="#fff" stroke="#64748b" stroke-width="1.2" rx="5" />
+<text x="110" y="123" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="bold">Re-evaluation</text>
+<line x1="110" y1="134" x2="110" y2="147" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110,147 113.0,140.0 107.0,140.0" fill="#475569"/>
+<rect x="30" y="148" width="160" height="28" fill="#fff" stroke="#64748b" stroke-width="1.2" rx="5" />
+<text x="110" y="165" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="bold">Phase II surgery</text>
+<line x1="110" y1="176" x2="110" y2="189" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110,189 113.0,182.0 107.0,182.0" fill="#475569"/>
+<rect x="30" y="190" width="160" height="28" fill="#fff" stroke="#64748b" stroke-width="1.2" rx="5" />
+<text x="110" y="207" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="bold">Phase III restorative</text>
+<line x1="110" y1="218" x2="110" y2="231" stroke="#475569" stroke-width="1.6"/>
+<polygon points="110,231 113.0,224.0 107.0,224.0" fill="#475569"/>
+<rect x="30" y="232" width="160" height="28" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="110" y="249" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Phase IV maintenance</text>
+<rect x="330" y="64" width="180" height="32" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="420" y="83" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Phase I</text>
+<line x1="420" y1="96" x2="420" y2="111" stroke="#475569" stroke-width="1.6"/>
+<polygon points="420,111 423.0,104.0 417.0,104.0" fill="#475569"/>
+<rect x="330" y="112" width="180" height="32" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="420" y="131" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Re-evaluation</text>
+<line x1="420" y1="144" x2="420" y2="161" stroke="#15803d" stroke-width="3"/>
+<polygon points="420,161 423.0,154.0 417.0,154.0" fill="#15803d"/>
+<rect x="310" y="162" width="220" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="420" y="181.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Phase IV maintenance</text>
+<text x="420" y="193.5" font-size="8.5" fill="#1e293b" text-anchor="middle">starts at once and never stops</text>
+<rect x="230" y="236" width="170" height="36" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="315" y="251.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Phase II</text>
+<text x="315" y="263.5" font-size="8.5" fill="#1e293b" text-anchor="middle">surgery</text>
+<rect x="440" y="236" width="170" height="36" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="525" y="251.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Phase III</text>
+<text x="525" y="263.5" font-size="8.5" fill="#1e293b" text-anchor="middle">restorative</text>
+<line x1="350" y1="206" x2="326" y2="235" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="326,235 332.8,231.5 328.2,227.7" fill="#15803d"/>
+<line x1="490" y1="206" x2="514" y2="235" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="514,235 511.8,227.7 507.2,231.5" fill="#15803d"/>
+<line x1="300" y1="235" x2="326" y2="207" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="326,207 319.0,210.1 323.4,214.2" fill="#0369a1"/>
+<line x1="540" y1="235" x2="514" y2="207" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="514,207 516.6,214.2 521.0,210.1" fill="#0369a1"/>
+<rect x="16" y="296" width="197.333" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="114.667" y="314.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Part I</text>
+<text x="114.667" y="326.5" font-size="8.5" fill="#1e293b" text-anchor="middle">examine and compare</text>
+<rect x="221.333" y="296" width="197.333" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="320" y="314.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Part II</text>
+<text x="320" y="326.5" font-size="8.5" fill="#1e293b" text-anchor="middle">hygiene, scale, polish</text>
+<rect x="426.667" y="296" width="197.333" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="525.333" y="314.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Part III</text>
+<text x="525.333" y="326.5" font-size="8.5" fill="#1e293b" text-anchor="middle">report and next date</text>
+<text x="320" y="360" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathogens return in about 9 to 11 weeks, so the first interval is 3 months</text>
+</svg>""",
+    "maint_ch82_recurrence_merin_classification": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Merin Classes and Who Maintains Them (after CCP p1242-p1243, Figure 82-10)</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Classify by the worse arch; patients can move between classes</text>
+<circle cx="250" cy="160" r="100" fill="#dcfce7" stroke="#15803d" stroke-width="2.4" />
+<circle cx="390" cy="160" r="100" fill="none" stroke="#b91c1c" stroke-width="2.4" />
+<path d="M320,88.6 A100,100 0 0 1 320,231.4 A100,100 0 0 1 320,88.6 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+<line x1="320" y1="52" x2="320" y2="270" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="210" y="146" font-size="26" fill="#15803d" text-anchor="middle" font-weight="bold">A</text>
+<text x="320" y="146" font-size="26" fill="#b45309" text-anchor="middle" font-weight="bold">B</text>
+<text x="430" y="146" font-size="26" fill="#b91c1c" text-anchor="middle" font-weight="bold">C</text>
+<text x="210" y="170" font-size="9.5" fill="#1e293b" text-anchor="middle">mild, localized</text>
+<text x="210" y="182" font-size="9.5" fill="#1e293b" text-anchor="middle">6 months to 1 year</text>
+<text x="320" y="170" font-size="9.5" fill="#1e293b" text-anchor="middle">moderate</text>
+<text x="320" y="182" font-size="9.5" fill="#1e293b" text-anchor="middle">3-4 months</text>
+<text x="430" y="170" font-size="9.5" fill="#1e293b" text-anchor="middle">advanced</text>
+<text x="430" y="182" font-size="9.5" fill="#1e293b" text-anchor="middle">1-3 months</text>
+<text x="80" y="164" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">General</text>
+<text x="80" y="178.5" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">dentist</text>
+<text x="556" y="164" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Specialist</text>
+<rect x="16" y="292" width="146" height="48" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="89" y="313.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">First year</text>
+<text x="89" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">3 months; 1-2 if difficult</text>
+<rect x="170" y="292" width="146" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="243" y="313.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Failing case</text>
+<text x="243" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">bleeding, depth, bone, mobility</text>
+<rect x="324" y="292" width="146" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="397" y="313.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Mobility only</text>
+<text x="397" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">think occlusal trauma</text>
+<rect x="478" y="292" width="146" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="551" y="313.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Refer</text>
+<text x="551" y="325.5" font-size="8.5" fill="#1e293b" text-anchor="middle">5 mm or more, furcation</text>
+</svg>""",
+    "maint_ch82_implant_special_recall": """<svg viewBox="0 0 640 370" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="370" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Cleaning an Implant at Recall (after CCP p1242-p1243)</text>
+<text x="320" y="360" font-size="9" fill="#64748b" text-anchor="middle">Refix the prosthesis, then recheck the occlusion</text>
+<rect x="230" y="200" width="180" height="110" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="230" y="200" width="180" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="230" y="184" width="180" height="16" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<path d="M307.0,200.0 L301.0,205.6 L307.0,211.2 L301.0,216.7 L307.0,222.3 L301.0,227.9 L307.0,233.5 L301.0,239.1 L307.0,244.7 L301.0,250.2 L307.0,255.8 L301.0,261.4 L307.0,267.0 L301.0,272.6 L307.0,278.1 L301.0,283.7 L309.6,296.0 L330.4,296.0 L339.0,283.7 L333.0,278.1 L339.0,272.6 L333.0,267.0 L339.0,261.4 L333.0,255.8 L339.0,250.2 L333.0,244.7 L339.0,239.1 L333.0,233.5 L339.0,227.9 L333.0,222.3 L339.0,216.7 L333.0,211.2 L339.0,205.6 L333.0,200.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<rect x="309" y="164" width="22" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" rx="0" />
+<path d="M284,90 Q302,80 320,92 Q338,80 356,90 L338,164 H302 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M420,60 L354,150 Q344,170 332,176" fill="none" stroke="#15803d" stroke-width="7" />
+<text x="436" y="56" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">Plastic curette</text>
+<text x="262" y="150" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Abutment</text>
+<line x1="284" y1="156" x2="308" y2="176" stroke="#475569" stroke-width="1.4"/>
+<text x="110" y="60" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">USE</text>
+<text x="530" y="90" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">AVOID</text>
+<rect x="18" y="72" width="196" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="116" y="93" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Plastic or gold-plated tips</text>
+<rect x="18" y="120" width="196" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="116" y="141" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Pumice or tin oxide, light cup</text>
+<rect x="18" y="168" width="196" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="116" y="189" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Ultrasoft brush</text>
+<rect x="18" y="216" width="196" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="116" y="237" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Topical antimicrobial</text>
+<rect x="426" y="102" width="196" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="524" y="123" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Metal hand instruments</text>
+<rect x="426" y="150" width="196" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="524" y="171" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Sonic and ultrasonic tips</text>
+<rect x="426" y="198" width="196" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="524" y="219" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Acidic fluoride</text>
+<rect x="426" y="246" width="196" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="524" y="267" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Abrasive paste</text>
+<text x="320" y="330" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">At every recall: probe, bleeding, pus, abutment, occlusion, stability</text>
 </svg>"""
 }
 
@@ -32431,6 +32558,180 @@ FLASHCARDS = {
         {
             "q": "Which prosthesis suits a severely atrophied maxilla?",
             "a": "An implant-assisted overdenture [CCP p1230]."
+        }
+    ],
+    "maint_ch82_rationale_recall_program": [
+        {
+            "q": "When does the maintenance phase start?",
+            "a": "Immediately after completion of Phase I therapy [CCP p1234]."
+        },
+        {
+            "q": "Give four objectives of maintenance.",
+            "a": "Preserve bone support, keep attachment stable, reinforce home care, keep a healthy functional mouth [ECP p498]."
+        },
+        {
+            "q": "What is the aim of supportive periodontal therapy?",
+            "a": "To prevent or minimize recurrence by controlling the factors that contribute to disease [ECP p497]."
+        },
+        {
+            "q": "How much does skipping recall raise the risk of tooth loss?",
+            "a": "5.6 times [CCP p1234]."
+        },
+        {
+            "q": "What happens after regeneration without adequate SPT?",
+            "a": "A 50-fold increase in risk of attachment loss [CCP p1234]."
+        },
+        {
+            "q": "By what tissue do pockets usually heal?",
+            "a": "Long junctional epithelium [CCP p1235]."
+        },
+        {
+            "q": "How soon do pathogens return after scaling?",
+            "a": "In about 9 to 11 weeks [CCP p1235]."
+        },
+        {
+            "q": "How long do spirochetes stay reduced?",
+            "a": "7 weeks [CCP p1235]."
+        },
+        {
+            "q": "What are the three parts of a recall visit?",
+            "a": "Examination, treatment, and scheduling the next procedure [ECP p498]."
+        },
+        {
+            "q": "How long is Part I?",
+            "a": "14 minutes in CCP, 7 minutes in ECP [CCP p1236, ECP p498]."
+        },
+        {
+            "q": "Why avoid root planing shallow sulci?",
+            "a": "It causes significant loss of attachment [CCP p1240]."
+        },
+        {
+            "q": "When are implant radiographs taken?",
+            "a": "At 6, 12 and 36 months, then every 36 months [CCP p1239]."
+        },
+        {
+            "q": "Expand ERD, MRI and TRS.",
+            "a": "Examination, re-evaluation, diagnosis; motivation, reinstruction, instrumentation; treatment of reinfected sites [ECP p499]."
+        },
+        {
+            "q": "Name Schallhorn and Snider's four categories.",
+            "a": "Preventive, trial, compromised and post-treatment maintenance [ECP p499]."
+        },
+        {
+            "q": "When should the patient brush before a recall?",
+            "a": "Immediately before the appointment [CCP p1236]."
+        }
+    ],
+    "maint_ch82_recurrence_merin_classification": [
+        {
+            "q": "What is the commonest reason for recurrence?",
+            "a": "Inadequate plaque control or failure to comply with recall [CCP p1240]."
+        },
+        {
+            "q": "Give four signs of a failing case.",
+            "a": "Recurring inflammation, deeper sulci, bone loss, mobility [CCP p1241]."
+        },
+        {
+            "q": "When do you decide on re-treatment?",
+            "a": "1 to 2 weeks after the maintenance visit [CCP p1241]."
+        },
+        {
+            "q": "What is the longest recall interval in the first year?",
+            "a": "3 months [CCP p1241]."
+        },
+        {
+            "q": "Recall for a difficult first-year patient?",
+            "a": "1-2 months [CCP p1243]."
+        },
+        {
+            "q": "Recall for Merin class A?",
+            "a": "6 months to 1 year [CCP p1243]."
+        },
+        {
+            "q": "Recall for class B?",
+            "a": "3-4 months [CCP p1243]."
+        },
+        {
+            "q": "Recall for class C?",
+            "a": "1-3 months [CCP p1243]."
+        },
+        {
+            "q": "What percentage of bleeding pockets is a negative factor?",
+            "a": "More than 20% [CCP p1243]."
+        },
+        {
+            "q": "Who maintains class B patients?",
+            "a": "General dentist and specialist in alternate visits [CCP p1242]."
+        },
+        {
+            "q": "Mobility rises but pockets and radiographs do not change. Cause?",
+            "a": "Occlusal trauma [CCP p1241]."
+        },
+        {
+            "q": "Name three causes of recession at recall.",
+            "a": "Toothbrush abrasion, inadequate keratinized gingiva, frenum pull [CCP p1241]."
+        },
+        {
+            "q": "Which pocket depth suggests rapid decline?",
+            "a": "5 mm or more from the cementoenamel junction [CCP p1242]."
+        },
+        {
+            "q": "What three factors set the recall interval in ECP?",
+            "a": "Severity, home care, control of inflammation [ECP p499]."
+        },
+        {
+            "q": "What is the best way to find sites losing attachment?",
+            "a": "Sequential probing on a well-organized chart [CCP p1242]."
+        }
+    ],
+    "maint_ch82_implant_special_recall": [
+        {
+            "q": "Which curettes are used on implants?",
+            "a": "Plastic or specially designed gold-plated curettes [CCP p1242]."
+        },
+        {
+            "q": "Why avoid ultrasonic tips?",
+            "a": "They can alter the titanium surface [CCP p1242]."
+        },
+        {
+            "q": "Why avoid acidic fluoride?",
+            "a": "It damages the surface of titanium abutments [CCP p1243]."
+        },
+        {
+            "q": "How is an abutment polished?",
+            "a": "Rubber cup with flour of pumice, tin oxide or implant paste, light intermittent pressure [CCP p1243]."
+        },
+        {
+            "q": "Why treat periodontitis before implants?",
+            "a": "Implant flora becomes similar to tooth flora [CCP p1242]."
+        },
+        {
+            "q": "Does implant flora differ in edentulous patients?",
+            "a": "Yes, it differs from that of partially edentulous patients [CCP p1242]."
+        },
+        {
+            "q": "Which brush is used after uncovering?",
+            "a": "An ultrasoft brush [CCP p1242]."
+        },
+        {
+            "q": "What must be checked after refixing a prosthesis?",
+            "a": "The occlusion [CCP p1243]."
+        },
+        {
+            "q": "What is examined around an implant at recall?",
+            "a": "Probing, bleeding, suppuration, abutment, occlusion, stability [ECP p500]."
+        },
+        {
+            "q": "How is a patient who refuses surgery recalled?",
+            "a": "At shorter intervals than surgical patients [ECP p500]."
+        },
+        {
+            "q": "How is a hospitalized patient maintained?",
+            "a": "Periodic scaling and hygiene review in hospital, if the condition permits [ECP p500]."
+        },
+        {
+            "q": "A treated patient shows localized breakdown. What first?",
+            "a": "A general health review [ECP p500]."
         }
     ]
 }

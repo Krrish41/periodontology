@@ -5738,18 +5738,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 129,
-    "readingTime": "129 min read",
+    "id": "supportive-periodontal-therapy-rationale-objectives-recall-program",
+    "title": "Supportive Periodontal Therapy: Rationale, Objectives & Recall Program",
+    "category": "Supportive Periodontal Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 303,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/supportive-periodontal-therapy-rationale-objectives-recall-program",
+    "order": 303,
+    "tags": [
+      "Supportive Periodontal Therapy",
+      "perio",
+      "supportive-periodontal-therapy-rationale-objectives-recall-program"
+    ]
+  },
+  {
+    "id": "recurrence-of-periodontal-disease-merin-classification-recall-intervals-referral",
+    "title": "Recurrence of Periodontal Disease, Merin Classification, Recall Intervals & Referral",
+    "category": "Supportive Periodontal Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 304,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/recurrence-of-periodontal-disease-merin-classification-recall-intervals-referral",
+    "order": 304,
+    "tags": [
+      "Supportive Periodontal Therapy",
+      "perio",
+      "recurrence-of-periodontal-disease-merin-classification-recall-intervals-referral"
+    ]
+  },
+  {
+    "id": "maintenance-of-dental-implants-special-recall-patients",
+    "title": "Maintenance of Dental Implants & Special Recall Patients",
+    "category": "Supportive Periodontal Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 305,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/maintenance-of-dental-implants-special-recall-patients",
+    "order": 305,
+    "tags": [
+      "Supportive Periodontal Therapy",
+      "perio",
+      "maintenance-of-dental-implants-special-recall-patients"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 130,
+    "readingTime": "130 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 306,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 303,
+    "order": 306,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

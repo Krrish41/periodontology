@@ -8803,6 +8803,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Overdenture is better (CCP p1230)."
             }
         ]
+    },
+    "maint_ch82_rationale_recall_program": {
+        "title": "Maintenance Decisions",
+        "types": [
+            {
+                "name": "Phase I just completed",
+                "badge": "Start maintenance",
+                "hemodynamics": "Do not wait",
+                "summary": "Surgery comes during it (CCP p1235)."
+            },
+            {
+                "name": "Healthy 2 mm sulcus",
+                "badge": "Do not root plane",
+                "hemodynamics": "Attachment loss",
+                "summary": "Polish only (CCP p1240)."
+            },
+            {
+                "name": "Pocket still 6 mm at recall",
+                "badge": "Scale, local antimicrobial",
+                "hemodynamics": "Remaining pocket",
+                "summary": "Irrigate or place agent (CCP p1240)."
+            },
+            {
+                "name": "Medically unfit for active therapy",
+                "badge": "Compromised maintenance",
+                "hemodynamics": "Third category",
+                "summary": "Schallhorn and Snider (ECP p499)."
+            }
+        ]
+    },
+    "maint_ch82_recurrence_merin_classification": {
+        "title": "Give the Merin Class",
+        "types": [
+            {
+                "name": "No pockets, excellent hygiene for 2 years",
+                "badge": "Class A",
+                "hemodynamics": "6 months to 1 year",
+                "summary": "General dentist (CCP p1243)."
+            },
+            {
+                "name": "Good result, some pockets, smoker",
+                "badge": "Class B",
+                "hemodynamics": "3-4 months",
+                "summary": "Alternate visits (CCP p1243)."
+            },
+            {
+                "name": "Many pockets, surgery refused for cost",
+                "badge": "Class C",
+                "hemodynamics": "1-3 months",
+                "summary": "Specialist (CCP p1243)."
+            },
+            {
+                "name": "Routine case, 4 months after therapy",
+                "badge": "First year",
+                "hemodynamics": "3 months",
+                "summary": "Not yet A, B or C (CCP p1243)."
+            }
+        ]
+    },
+    "maint_ch82_implant_special_recall": {
+        "title": "Special Recall",
+        "types": [
+            {
+                "name": "Calculus on an abutment",
+                "badge": "Plastic curette",
+                "hemodynamics": "No ultrasonic",
+                "summary": "Titanium scratches (CCP p1242)."
+            },
+            {
+                "name": "Refused flap surgery",
+                "badge": "Shorter recall",
+                "hemodynamics": "More root work",
+                "summary": "Harder to instrument (ECP p500)."
+            },
+            {
+                "name": "In hospital for weeks",
+                "badge": "Scale in hospital",
+                "hemodynamics": "If fit",
+                "summary": "Hygienist visits (ECP p500)."
+            },
+            {
+                "name": "Sudden breakdown at one molar",
+                "badge": "Check health, re-treat",
+                "hemodynamics": "3-month recall",
+                "summary": "Flap curettage, antibiotic (ECP p500)."
+            }
+        ]
     }
 }
 
@@ -21566,6 +21653,157 @@ COMPARISON_PAIRS = [
                 "Implant lost, large defect"
             ]
         ]
+    },
+    {
+        "id": "comp_recall_visit_ccp_vs_ecp",
+        "title": "Recall Visit: CCP vs ECP",
+        "table": [
+            [
+                "**Part**",
+                "**CCP Reference**",
+                "**ECP Reference**"
+            ],
+            [
+                "**Examination**",
+                "14 minutes",
+                "7 minutes"
+            ],
+            [
+                "**Treatment**",
+                "36 minutes",
+                "35 minutes"
+            ],
+            [
+                "**Report and schedule**",
+                "10 minutes",
+                "No time given"
+            ],
+            [
+                "**First recall**",
+                "3-month interval",
+                "2-4 weeks, then 3 months after 3 or 4 sessions"
+            ]
+        ]
+    },
+    {
+        "id": "comp_incorrect_vs_correct_sequence_of_phases",
+        "title": "Incorrect vs Correct Sequence of Phases",
+        "table": [
+            [
+                "**Feature**",
+                "**Incorrect**",
+                "**Correct**"
+            ],
+            [
+                "**Maintenance begins**",
+                "After Phase III",
+                "After Phase I re-evaluation"
+            ],
+            [
+                "**Surgery and restorations**",
+                "Before maintenance",
+                "During maintenance"
+            ],
+            [
+                "**Effect**",
+                "Phase I result may be lost",
+                "Phase I result is held"
+            ]
+        ]
+    },
+    {
+        "id": "comp_merin_class_a_vs_b_vs_c",
+        "title": "Merin Class A vs B vs C",
+        "table": [
+            [
+                "**Feature**",
+                "**A**",
+                "**B**",
+                "**C**"
+            ],
+            [
+                "**Result of therapy**",
+                "Excellent",
+                "Generally good",
+                "Generally poor"
+            ],
+            [
+                "**Remaining pockets**",
+                "None",
+                "Some",
+                "Many"
+            ],
+            [
+                "**Teeth under 50% bone**",
+                "None",
+                "Some",
+                "Many"
+            ],
+            [
+                "**Recall**",
+                "6 months to 1 year",
+                "3-4 months",
+                "1-3 months"
+            ],
+            [
+                "**Maintained by**",
+                "General dentist",
+                "Alternate",
+                "Specialist"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mobility_from_inflammation_vs_occlusal_trauma_at_recall",
+        "title": "Mobility from Inflammation vs Occlusal Trauma at Recall",
+        "table": [
+            [
+                "**Feature**",
+                "**Inflammation**",
+                "**Occlusal trauma**"
+            ],
+            [
+                "**Pocket depth**",
+                "May increase",
+                "No change"
+            ],
+            [
+                "**Radiograph**",
+                "May show bone loss",
+                "No change"
+            ],
+            [
+                "**Look for**",
+                "Plaque, calculus, poor margins",
+                "Interference, bruxism, high filling"
+            ]
+        ]
+    },
+    {
+        "id": "comp_maintenance_natural_tooth_vs_implant",
+        "title": "Maintenance: Natural Tooth vs Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Tooth**",
+                "**Implant**"
+            ],
+            [
+                "**Calculus removal**",
+                "Metal and ultrasonic tips allowed (Extra)",
+                "Plastic or gold-plated only"
+            ],
+            [
+                "**Fluoride**",
+                "Allowed (Extra)",
+                "Acidic type avoided"
+            ],
+            [
+                "**Paste**",
+                "Usual prophylaxis paste (Extra)",
+                "Nonabrasive"
+            ]
+        ]
     }
 ]
 
@@ -23193,6 +23431,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Crown margin lies very deep.",
         "diagnosis": "Abscess from trapped excess cement.",
         "viva_pearl": "Remove the cement and it resolves quickly (CCP p1226)."
+    },
+    {
+        "id": "spot_implant_plastic_curette",
+        "title": "Plastic-Tipped Scaler",
+        "clue": "Blunt colored tip, used on titanium.",
+        "diagnosis": "Plastic curette for implant maintenance.",
+        "viva_pearl": "Metal and ultrasonic tips alter the implant surface (CCP p1242)."
+    },
+    {
+        "id": "spot_recall_bone_loss_missed_visits",
+        "title": "Two Radiographs: Stable at 3 Years, Bone Loss at 7 Years",
+        "clue": "Patient stopped attending after year five.",
+        "diagnosis": "Recurrent periodontitis from failure of maintenance.",
+        "viva_pearl": "Without recall, distal molar lesions progress (CCP p1238)."
     }
 ]
 

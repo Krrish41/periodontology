@@ -1977,6 +1977,28 @@ Points the sources state differently:
 | Peri-implantitis | Process "resulting in loss of supporting bone" `[CCP p1227]` | "progressive peri-implant bone loss" with a soft tissue lesion `[ECP p494]` |
 | Implant fracture rate | 0.4% at 5 years `[CCP p1223]` | 1.5%; 0.08% to 0.74% `[CCP p1224]` |
 | Screw loosening, single crowns | 2% to 45% `[CCP p1223]` | 6% to 49% at the first year check `[CCP p1228]` |"""
+            },
+            {
+                "title": "85. Maintenance, Ch 82 Supportive Periodontal Treatment",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Start** | Immediately after Phase I | `[CCP p1234]` |
+| **No recall** | 5.6 times risk of tooth loss | `[CCP p1234]` |
+| **Pathogens return** | 9 to 11 weeks | `[CCP p1235]` |
+| **First year** | 3 months; 1-2 months if difficult | `[CCP p1243]` |
+| **Merin A** | 6 months to 1 year, general dentist | `[CCP p1242-p1243]` |
+| **Merin B** | 3-4 months, alternate | `[CCP p1242-p1243]` |
+| **Merin C** | 1-3 months, specialist | `[CCP p1242-p1243]` |
+| **Mobility alone** | Occlusal trauma | `[CCP p1241]` |
+| **Re-treat decision** | 1 to 2 weeks after recall | `[CCP p1241]` |
+| **Implants** | Plastic or gold-plated tips; no acidic fluoride | `[CCP p1242]` |
+
+Points the two books state differently:
+
+| Topic | CCP Reference | ECP Reference |
+|---|---|---|
+| Recall visit | 14, 36 and 10 minutes `[CCP p1236]` | 7 and 35 minutes `[ECP p498]`; ERD 10-15 and MRI 30-40 `[ECP p499]` |
+| First recall | 3 months `[CCP p1236]` | 2-4 weeks; 3 months after three or four sessions `[ECP p499]` |"""
             }
         ],
         "comparisons": [],
