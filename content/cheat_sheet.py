@@ -1953,6 +1953,30 @@ Points that do not agree inside **CCP Reference**:
 | Cantilever length | Half the A-P spread, not over 10 mm `[p1215]` | Not more than twice the A-P spread `[p1213]` |
 | Implants in the posterior mandible | One per missing tooth `[p1209]` | As few as two for a segment `[p1213]` |
 | Healing before load | About 4 months `[p1219]` | 2 to 4 months in the mandible `[p1162]` |"""
+            },
+            {
+                "title": "84. Implants, Ch 81 Complications & Failures",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Survival** | Implant still in place | `[CCP p1223]` |
+| **Success, strict** | About 61% | `[CCP p1223]` |
+| **Mucositis** | Soft tissue only | `[ECP p494]` |
+| **Peri-implantitis** | Inflammation with bone loss; trough defect | `[CCP p1227-p1228]` |
+| **Normal probing** | About 3-4 mm; bone 1 mm apical | `[ECP p494]` |
+| **Treatment** | Plastic tips, 0.12% chlorhexidine, 10-day antimicrobial | `[ECP p495]` |
+| **CIST checks** | Plaque, bleeding, pus, pockets, bone loss | `[ECP p495]` |
+| **Remove implant** | Mobile, or bone loss into the apical half | `[CCP p1228]` |
+| **Early failure** | Site preparation, contamination, instability, premature load | `[ECP p495]` |
+| **Late failure** | Overload, infection | `[ECP p495]` |
+| **Floor of mouth bleed** | Airway first | `[CCP p1225]` |
+
+Points the sources state differently:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Peri-implantitis | Process "resulting in loss of supporting bone" `[CCP p1227]` | "progressive peri-implant bone loss" with a soft tissue lesion `[ECP p494]` |
+| Implant fracture rate | 0.4% at 5 years `[CCP p1223]` | 1.5%; 0.08% to 0.74% `[CCP p1224]` |
+| Screw loosening, single crowns | 2% to 45% `[CCP p1223]` | 6% to 49% at the first year check `[CCP p1228]` |"""
             }
         ],
         "comparisons": [],

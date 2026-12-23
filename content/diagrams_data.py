@@ -14998,6 +14998,139 @@ _SCHEMATICS = {
 <text x="551" y="315.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Any doubt</text>
 <text x="551" y="327.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Add a third implant</text>
 <text x="320" y="362" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Anchorage takes about 4 months: clot, vessels, bone cells, woven bone, lamellar bone, remodeling</text>
+</svg>""",
+    "impl_ch81_success_surgical_complications": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Lingual Plate Perforation and the Airway (after CCP p1224-p1225)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Bleeding may be delayed. Airway first, then surgery to stop the bleeding</text>
+<text x="150" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Cross section, anterior mandible</text>
+<path d="M50,110 Q60,86 92,90 Q120,94 120,120 L128,250 Q120,290 86,290 Q50,286 46,240 Z" fill="#fcd34d" stroke="#b45309" stroke-width="4" />
+<path d="M124,190 Q190,150 262,196 Q290,250 230,286 Q160,300 126,262 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" />
+<text x="196" y="236" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Hematoma in the</text>
+<text x="196" y="248.5" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">floor of the mouth</text>
+<path d="M134,166 Q170,96 250,100 Q318,108 320,170 Q300,204 262,190 Q190,146 134,176 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.2" />
+<text x="226" y="134" font-size="11" fill="#be123c" text-anchor="middle" font-weight="bold">Tongue</text>
+<line x1="210" y1="188" x2="216" y2="158" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="216,158 211.7,164.3 217.6,165.5" fill="#b91c1c"/>
+<line x1="306" y1="176" x2="332" y2="176" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="332,176 325.0,173.0 325.0,179.0" fill="#b91c1c"/>
+<path d="M344,90 V290" fill="none" stroke="#be123c" stroke-width="3" />
+<path d="M372,90 V290" fill="none" stroke="#be123c" stroke-width="3" />
+<text x="358" y="78" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Airway</text>
+<text x="358" y="306" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">narrowed</text>
+<path d="M74,70 L88,68 L142,206 L134,212 L128,208 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<text x="80" y="64" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Drill</text>
+<circle cx="138" cy="212" r="6" fill="#b91c1c" stroke="#334155" stroke-width="1.2" />
+<text x="60" y="306" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">Lingual plate cut</text>
+<line x1="110" y1="296" x2="126" y2="224" stroke="#b91c1c" stroke-width="1.4"/>
+<rect x="404" y="84" width="220" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="514" y="103.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1. Secure the airway</text>
+<text x="514" y="115.5" font-size="8.5" fill="#1e293b" text-anchor="middle">most important</text>
+<rect x="404" y="140" width="220" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="514" y="159.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">2. Isolate and stop the bleeding</text>
+<text x="514" y="171.5" font-size="8.5" fill="#1e293b" text-anchor="middle">surgery</text>
+<rect x="404" y="196" width="220" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="514" y="215.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Prevent</text>
+<text x="514" y="227.5" font-size="8.5" fill="#1e293b" text-anchor="middle">history, imaging, good technique</text>
+<rect x="404" y="252" width="220" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="514" y="271.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Hematoma</text>
+<text x="514" y="283.5" font-size="8.5" fill="#1e293b" text-anchor="middle">antibiotic to prevent infection</text>
+<text x="320" y="344" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Nerve injury: cut, tear, puncture or compression; adjacent tooth: check drill direction on a periapical film</text>
+</svg>""",
+    "impl_ch81_periimplant_diseases": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Health, Mucositis and Peri-implantitis (after CCP p1227-p1228, ECP p494-p495)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Mobility is a late sign: the apical part stays fixed</text>
+<text x="110" y="54" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Healthy</text>
+<rect x="25" y="160" width="170" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="25" y="160" width="170" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<path d="M25,160 V146.0 Q60,140 92,136 L96,160 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.2" />
+<path d="M195,160 V146.0 Q160,140 128,136 L124,160 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.2" />
+<path d="M84,92 Q97,84 110,94 Q123,84 136,92 L123,150 H97 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M99.0,150.0 L93.0,155.5 L99.0,160.9 L93.0,166.4 L99.0,171.9 L93.0,177.4 L99.0,182.8 L93.0,188.3 L99.0,193.8 L93.0,199.2 L99.0,204.7 L93.0,210.2 L99.0,215.7 L93.0,221.1 L99.0,226.6 L93.0,232.1 L99.0,237.5 L93.0,243.0 L99.0,248.5 L93.0,254.0 L101.2,266.0 L118.8,266.0 L127.0,254.0 L121.0,248.5 L127.0,243.0 L121.0,237.5 L127.0,232.1 L121.0,226.6 L127.0,221.1 L121.0,215.7 L127.0,210.2 L121.0,204.7 L127.0,199.2 L121.0,193.8 L127.0,188.3 L121.0,182.8 L127.0,177.4 L121.0,171.9 L127.0,166.4 L121.0,160.9 L127.0,155.5 L121.0,150.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<text x="320" y="54" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">Mucositis</text>
+<rect x="235" y="160" width="170" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="235" y="160" width="170" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<path d="M235,160 V141.0 Q270,130 302,126 L306,160 Z" fill="#f87171" stroke="#be123c" stroke-width="1.2" />
+<path d="M405,160 V141.0 Q370,130 338,126 L334,160 Z" fill="#f87171" stroke="#be123c" stroke-width="1.2" />
+<path d="M294,92 Q307,84 320,94 Q333,84 346,92 L333,150 H307 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M309.0,150.0 L303.0,155.5 L309.0,160.9 L303.0,166.4 L309.0,171.9 L303.0,177.4 L309.0,182.8 L303.0,188.3 L309.0,193.8 L303.0,199.2 L309.0,204.7 L303.0,210.2 L309.0,215.7 L303.0,221.1 L309.0,226.6 L303.0,232.1 L309.0,237.5 L303.0,243.0 L309.0,248.5 L303.0,254.0 L311.2,266.0 L328.8,266.0 L337.0,254.0 L331.0,248.5 L337.0,243.0 L331.0,237.5 L337.0,232.1 L331.0,226.6 L337.0,221.1 L331.0,215.7 L337.0,210.2 L331.0,204.7 L337.0,199.2 L331.0,193.8 L337.0,188.3 L331.0,182.8 L337.0,177.4 L331.0,171.9 L337.0,166.4 L331.0,160.9 L337.0,155.5 L331.0,150.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<text x="530" y="54" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Peri-implantitis</text>
+<path d="M445,160 H478 Q490,224 517,226 H543 Q570,224 582,160 H615 V280 H445 Z" fill="#fcd34d" stroke="#b45309" stroke-width="3" />
+<path d="M445,160 V141.0 Q480,130 512,126 L516,160 Z" fill="#f87171" stroke="#be123c" stroke-width="1.2" />
+<path d="M615,160 V141.0 Q580,130 548,126 L544,160 Z" fill="#f87171" stroke="#be123c" stroke-width="1.2" />
+<path d="M504,92 Q517,84 530,94 Q543,84 556,92 L543,150 H517 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M519.0,150.0 L513.0,155.5 L519.0,160.9 L513.0,166.4 L519.0,171.9 L513.0,177.4 L519.0,182.8 L513.0,188.3 L519.0,193.8 L513.0,199.2 L519.0,204.7 L513.0,210.2 L519.0,215.7 L513.0,221.1 L519.0,226.6 L513.0,232.1 L519.0,237.5 L513.0,243.0 L519.0,248.5 L513.0,254.0 L521.2,266.0 L538.8,266.0 L547.0,254.0 L541.0,248.5 L547.0,243.0 L541.0,237.5 L547.0,232.1 L541.0,226.6 L547.0,221.1 L541.0,215.7 L547.0,210.2 L541.0,204.7 L547.0,199.2 L541.0,193.8 L547.0,188.3 L541.0,182.8 L547.0,177.4 L541.0,171.9 L547.0,166.4 L541.0,160.9 L547.0,155.5 L541.0,150.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<text x="530" y="116" font-size="9" fill="#1e293b" text-anchor="middle"></text>
+<circle cx="496" cy="176" r="7" fill="#fde047" stroke="#b45309" stroke-width="1.2" />
+<text x="462" y="120" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Pus</text>
+<line x1="468" y1="126" x2="492" y2="170" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="590" y="206" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Trough</text>
+<line x1="574" y1="204" x2="556" y2="204" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="110" y="298" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Probe about 3 to 4 mm</text>
+<text x="320" y="298" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Bone normal</text>
+<text x="530" y="298" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bone lost, apex still fixed</text>
+<rect x="16" y="316" width="115.2" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="73.6" y="335.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Clean</text>
+<text x="73.6" y="347.5" font-size="8.5" fill="#1e293b" text-anchor="middle">plastic tips, pumice</text>
+<rect x="139.2" y="316" width="115.2" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="196.8" y="335.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Disinfect</text>
+<text x="196.8" y="347.5" font-size="8.5" fill="#1e293b" text-anchor="middle">0.12% chlorhexidine</text>
+<rect x="262.4" y="316" width="115.2" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="320" y="335.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Antimicrobial</text>
+<text x="320" y="347.5" font-size="8.5" fill="#1e293b" text-anchor="middle">10 days</text>
+<rect x="385.6" y="316" width="115.2" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="443.2" y="335.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Correct load</text>
+<text x="443.2" y="347.5" font-size="8.5" fill="#1e293b" text-anchor="middle">and prosthesis</text>
+<rect x="508.8" y="316" width="115.2" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="566.4" y="335.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Surgery</text>
+<text x="566.4" y="347.5" font-size="8.5" fill="#1e293b" text-anchor="middle">or removal</text>
+</svg>""",
+    "impl_ch81_failure_technical_esthetic": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Failure: When and Why (after CCP p1228-p1229, ECP p495)</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Early: osseointegration never gained. Late: osseointegration lost</text>
+<line x1="40" y1="110" x2="440" y2="110" stroke="#0b3a5b" stroke-width="4"/>
+<circle cx="50" cy="110" r="8" fill="#0369a1" stroke="#334155" stroke-width="1.2" />
+<text x="58" y="90" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Placement</text>
+<circle cx="240" cy="110" r="8" fill="#0369a1" stroke="#334155" stroke-width="1.2" />
+<text x="240" y="90" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Restoration</text>
+<circle cx="430" cy="110" r="8" fill="#0369a1" stroke="#334155" stroke-width="1.2" />
+<text x="430" y="90" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Function</text>
+<text x="145" y="134" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">EARLY FAILURE</text>
+<text x="338" y="134" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">LATE FAILURE</text>
+<rect x="56" y="146" width="178" height="29" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="145" y="163.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Poor site preparation</text>
+<rect x="56" y="182" width="178" height="29" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="145" y="199.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bacterial contamination</text>
+<rect x="56" y="218" width="178" height="29" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="145" y="235.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Poor mechanical stability</text>
+<rect x="56" y="254" width="178" height="29" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="145" y="271.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Premature loading</text>
+<rect x="250" y="146" width="176" height="29" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="338" y="163.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Excessive load</text>
+<rect x="250" y="182" width="176" height="29" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="338" y="199.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Infection</text>
+<text x="545" y="58" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Implant fracture</text>
+<rect x="476" y="150" width="138" height="136" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="476" y="150" width="138" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="476" y="136" width="138" height="14" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<path d="M534.0,196.0 L528.0,201.6 L534.0,207.2 L528.0,212.8 L534.0,218.4 L528.0,224.0 L534.0,229.6 L528.0,235.2 L534.0,240.8 L528.0,246.5 L534.0,252.1 L528.0,257.7 L536.2,270.0 L553.8,270.0 L562.0,257.7 L556.0,252.1 L562.0,246.5 L556.0,240.8 L562.0,235.2 L556.0,229.6 L562.0,224.0 L556.0,218.4 L562.0,212.8 L556.0,207.2 L562.0,201.6 L556.0,196.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M532,142 H558 V178 L552,170 L545,182 L538,172 L532,180 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M518,82 Q531,74 545,84 Q559,74 572,82 L560,138 H530 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<circle cx="545" cy="187" r="20" fill="none" stroke="#b91c1c" stroke-width="2.4" />
+<rect x="16" y="304" width="146" height="44" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="89" y="323.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Design, material</text>
+<text x="89" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Balshi 1</text>
+<rect x="170" y="304" width="146" height="44" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="243" y="323.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Nonpassive fit</text>
+<text x="243" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Balshi 2</text>
+<rect x="324" y="304" width="146" height="44" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="397" y="323.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Overload</text>
+<text x="397" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Balshi 3, bruxism</text>
+<rect x="478" y="304" width="146" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="551" y="323.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Loose screw</text>
+<text x="551" y="335.5" font-size="8.5" fill="#1e293b" text-anchor="middle">early warning</text>
 </svg>"""
 }
 
@@ -32112,6 +32245,192 @@ FLASHCARDS = {
         {
             "q": "What forms if an implant moves early?",
             "a": "A fibrous connective tissue capsule [CCP p1219]."
+        }
+    ],
+    "impl_ch81_success_surgical_complications": [
+        {
+            "q": "Define implant survival.",
+            "a": "Any implant that remains in place at evaluation, regardless of signs, symptoms or problems [CCP p1223]."
+        },
+        {
+            "q": "Give the four criteria of implant success.",
+            "a": "Plan completed without complications, implants stable, tissues healthy, patient and clinician pleased [CCP p1223]."
+        },
+        {
+            "q": "What is the success rate by strict criteria?",
+            "a": "About 61% [CCP p1223]."
+        },
+        {
+            "q": "What is a sleeper?",
+            "a": "An osseointegrated implant not joined to a restoration; counted as a failure [CCP p1223]."
+        },
+        {
+            "q": "What is the commonest technical complication of implant bridges?",
+            "a": "Fracture of veneers, 13.2% after 5 years [CCP p1223]."
+        },
+        {
+            "q": "What is the commonest complication of single implant crowns?",
+            "a": "Abutment or prosthesis screw loosening [CCP p1223]."
+        },
+        {
+            "q": "What is the commonest overdenture complication?",
+            "a": "Loosening of the retentive mechanism, 33% [CCP p1223]."
+        },
+        {
+            "q": "How can implant bleeding cause death?",
+            "a": "By airway obstruction, not exsanguination [CCP p1224]."
+        },
+        {
+            "q": "Which site is most dangerous?",
+            "a": "Anterior floor of the mouth, through a lingual plate perforation [CCP p1225]."
+        },
+        {
+            "q": "What is the first step in a sublingual hematoma?",
+            "a": "Airway management [CCP p1225]."
+        },
+        {
+            "q": "How long does bruising last?",
+            "a": "7 to 14 days [CCP p1225]."
+        },
+        {
+            "q": "Why give antibiotics for a hematoma?",
+            "a": "Noncirculating blood can become infected [CCP p1225]."
+        },
+        {
+            "q": "Define hyperesthesia.",
+            "a": "Pain phenomena with minimal or no sensory impairment [CCP p1225]."
+        },
+        {
+            "q": "What is the risk in lateral nerve transposition?",
+            "a": "Almost 100% immediate dysfunction, over 50% permanent [CCP p1225]."
+        },
+        {
+            "q": "What follows inadequate abutment torque at stage 2?",
+            "a": "Loosening of the abutment [ECP p494]."
+        }
+    ],
+    "impl_ch81_periimplant_diseases": [
+        {
+            "q": "Define peri-implant mucositis.",
+            "a": "Inflammatory changes confined to the soft tissue surrounding an implant [ECP p494]."
+        },
+        {
+            "q": "Define peri-implantitis.",
+            "a": "An inflammatory process around an osseointegrated implant in function, with loss of supporting bone [CCP p1227]."
+        },
+        {
+            "q": "Where does peri-implantitis begin?",
+            "a": "At the coronal portion of the implant [ECP p494]."
+        },
+        {
+            "q": "Why is mobility a late sign?",
+            "a": "The apical portion remains osseointegrated until late [ECP p494]."
+        },
+        {
+            "q": "What bone defect is typical?",
+            "a": "A circumferential trough [CCP p1228]."
+        },
+        {
+            "q": "What causes inflammatory proliferation at an implant?",
+            "a": "A loose abutment or trapped excess cement [CCP p1226]."
+        },
+        {
+            "q": "How deep does a probe go at a successful implant?",
+            "a": "About 3-4 mm [ECP p494]."
+        },
+        {
+            "q": "Where is the bone in relation to the probe tip?",
+            "a": "About 1 mm apical [ECP p494]."
+        },
+        {
+            "q": "Why is a periapical film better than an OPG?",
+            "a": "The OPG has lower discrimination power [ECP p494]."
+        },
+        {
+            "q": "Which irrigant is used?",
+            "a": "0.12% chlorhexidine [ECP p495]."
+        },
+        {
+            "q": "How long is the systemic antimicrobial given?",
+            "a": "10 consecutive days [ECP p495]."
+        },
+        {
+            "q": "What is CIST?",
+            "a": "Cumulative Interceptive Supportive Therapy, to detect and intercept peri-implant infection early [ECP p495]."
+        },
+        {
+            "q": "Name the five CIST parameters.",
+            "a": "Plaque, bleeding, suppuration, pockets, radiologic bone loss [ECP p495]."
+        },
+        {
+            "q": "Define re-osseointegration.",
+            "a": "New bone in direct contact with the previously contaminated implant surface, without connective tissue between [ECP p495]."
+        },
+        {
+            "q": "When should the implant be removed?",
+            "a": "When mobile or with bone loss into the apical half [CCP p1228]."
+        },
+        {
+            "q": "Why does recession follow bone loss so easily?",
+            "a": "No supracrestal fibers insert into an implant [CCP p1227]."
+        }
+    ],
+    "impl_ch81_failure_technical_esthetic": [
+        {
+            "q": "Define early implant failure.",
+            "a": "Failure before the implant is restored [CCP p1228]."
+        },
+        {
+            "q": "Define late implant failure.",
+            "a": "Failure after the implant has been restored [CCP p1228]."
+        },
+        {
+            "q": "Give four causes of early failure.",
+            "a": "Improper site preparation, bacterial contamination, improper stability, premature loading [ECP p495]."
+        },
+        {
+            "q": "Give two causes of late failure.",
+            "a": "Excessive load and infection [ECP p495]."
+        },
+        {
+            "q": "Which three factors did Esposito find most important?",
+            "a": "Infection, impaired healing and overload [CCP p1228]."
+        },
+        {
+            "q": "Which restoration most often has screw loosening?",
+            "a": "Screw-retained single crown on an external hex implant [CCP p1228]."
+        },
+        {
+            "q": "Why did older screws loosen more?",
+            "a": "Titanium screws did not give enough clamping force [CCP p1228]."
+        },
+        {
+            "q": "What is the ultimate mechanical failure?",
+            "a": "Implant fracture [CCP p1229]."
+        },
+        {
+            "q": "Give Balshi's three causes of implant fracture.",
+            "a": "Design and material, nonpassive fit, overload [CCP p1229]."
+        },
+        {
+            "q": "Which habit raises fracture risk?",
+            "a": "Bruxism [CCP p1229]."
+        },
+        {
+            "q": "Which implant positions ruin esthetics?",
+            "a": "Too apical, buccal or interproximal [CCP p1229]."
+        },
+        {
+            "q": "Name two high-risk esthetic patients.",
+            "a": "High smile line and thin periodontium [CCP p1229]."
+        },
+        {
+            "q": "What causes phonetic problems?",
+            "a": "Narrow palatal contours or spaces around the superstructure [CCP p1229-p1230]."
+        },
+        {
+            "q": "Which prosthesis suits a severely atrophied maxilla?",
+            "a": "An implant-assisted overdenture [CCP p1230]."
         }
     ]
 }

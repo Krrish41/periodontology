@@ -8716,6 +8716,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Below 10 mm (CCP p1216, p1218)."
             }
         ]
+    },
+    "impl_ch81_success_surgical_complications": {
+        "title": "Name the Complication",
+        "types": [
+            {
+                "name": "Tongue rising after a front implant",
+                "badge": "Sublingual hematoma",
+                "hemodynamics": "Airway first",
+                "summary": "Lingual perforation (CCP p1225)."
+            },
+            {
+                "name": "Numb lip, sometimes phantom pain",
+                "badge": "Hypoesthesia",
+                "hemodynamics": "Nerve injury",
+                "summary": "May or may not recover (CCP p1225)."
+            },
+            {
+                "name": "Firm implant never restored",
+                "badge": "Sleeper",
+                "hemodynamics": "Survives, but fails",
+                "summary": "Not a success (CCP p1223)."
+            },
+            {
+                "name": "Bruise under the chin at day 3",
+                "badge": "Normal",
+                "hemodynamics": "7 to 14 days",
+                "summary": "Reassure (CCP p1225)."
+            }
+        ]
+    },
+    "impl_ch81_periimplant_diseases": {
+        "title": "Read the Implant",
+        "types": [
+            {
+                "name": "Red swollen mucosa, bone normal",
+                "badge": "Mucositis",
+                "hemodynamics": "Soft tissue only",
+                "summary": "Clean and re-motivate (ECP p494)."
+            },
+            {
+                "name": "Pus and a trough on the film",
+                "badge": "Peri-implantitis",
+                "hemodynamics": "Bone loss",
+                "summary": "Treat infection and load (CCP p1228)."
+            },
+            {
+                "name": "Swelling soon after cementing",
+                "badge": "Trapped cement",
+                "hemodynamics": "Remove it",
+                "summary": "Resolves quickly (CCP p1226)."
+            },
+            {
+                "name": "Implant moves",
+                "badge": "Implant lost",
+                "hemodynamics": "Remove",
+                "summary": "Rebuild the ridge (CCP p1228)."
+            }
+        ]
+    },
+    "impl_ch81_failure_technical_esthetic": {
+        "title": "Early, Late or Technical?",
+        "types": [
+            {
+                "name": "Loose at second-stage surgery",
+                "badge": "Early failure",
+                "hemodynamics": "Never integrated",
+                "summary": "Before restoration (CCP p1228)."
+            },
+            {
+                "name": "Bone loss after 4 years in a bruxer",
+                "badge": "Late failure",
+                "hemodynamics": "Overload",
+                "summary": "After restoration (ECP p495)."
+            },
+            {
+                "name": "Single molar crown rotates",
+                "badge": "Loose screw",
+                "hemodynamics": "Retighten",
+                "summary": "Check the load (CCP p1228)."
+            },
+            {
+                "name": "Whistling with a full fixed upper",
+                "badge": "Phonetic problem",
+                "hemodynamics": "Spaces below",
+                "summary": "Overdenture is better (CCP p1230)."
+            }
+        ]
     }
 }
 
@@ -21308,6 +21395,177 @@ COMPARISON_PAIRS = [
                 "Suitable abutments"
             ]
         ]
+    },
+    {
+        "id": "comp_implant_success_vs_implant_survival",
+        "title": "Implant Success vs Implant Survival",
+        "table": [
+            [
+                "**Feature**",
+                "**Success**",
+                "**Survival**"
+            ],
+            [
+                "**Meaning**",
+                "All four criteria met",
+                "Implant still in place"
+            ],
+            [
+                "**Signs or symptoms**",
+                "None",
+                "Ignored"
+            ],
+            [
+                "**Sleeper implant**",
+                "Not a success",
+                "Counts as surviving"
+            ],
+            [
+                "**Rate**",
+                "About 61% by strict criteria",
+                "Higher"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hypoesthesia_vs_hyperesthesia",
+        "title": "Hypoesthesia vs Hyperesthesia",
+        "table": [
+            [
+                "**Feature**",
+                "**Hypoesthesia**",
+                "**Hyperesthesia**"
+            ],
+            [
+                "**Sensation**",
+                "Impaired",
+                "Minimal or no impairment"
+            ],
+            [
+                "**Pain**",
+                "Sometimes phantom pain",
+                "Always the main feature"
+            ],
+            [
+                "**Predicts recovery?**",
+                "No",
+                "No"
+            ]
+        ]
+    },
+    {
+        "id": "comp_peri_implant_mucositis_vs_peri_implantitis",
+        "title": "Peri-implant Mucositis vs Peri-implantitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Mucositis**",
+                "**Peri-implantitis**"
+            ],
+            [
+                "**Tissue involved**",
+                "Soft tissue only",
+                "Soft tissue and bone"
+            ],
+            [
+                "**Bone loss**",
+                "None",
+                "Progressive, trough-shaped"
+            ],
+            [
+                "**Mobility**",
+                "None",
+                "Only in late stages"
+            ],
+            [
+                "**Tooth counterpart (Extra)**",
+                "Gingivitis",
+                "Periodontitis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_soft_tissue_support_tooth_vs_implant",
+        "title": "Soft Tissue Support: Tooth vs Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Tooth**",
+                "**Implant**"
+            ],
+            [
+                "**Supracrestal fibers**",
+                "Insert into cementum",
+                "None insert"
+            ],
+            [
+                "**Support comes from**",
+                "Fibers and bone",
+                "Bone only"
+            ],
+            [
+                "**Tissue height**",
+                "Far above the crest",
+                "About 3 to 4 mm at most"
+            ],
+            [
+                "**After bone loss**",
+                "May be held up",
+                "Recession often follows"
+            ]
+        ]
+    },
+    {
+        "id": "comp_early_vs_late_implant_failure",
+        "title": "Early vs Late Implant Failure",
+        "table": [
+            [
+                "**Feature**",
+                "**Early**",
+                "**Late**"
+            ],
+            [
+                "**Time**",
+                "Before restoration",
+                "After restoration"
+            ],
+            [
+                "**Osseointegration**",
+                "Not achieved or weak",
+                "Achieved, then lost"
+            ],
+            [
+                "**Main causes**",
+                "Site preparation, contamination, instability, premature load",
+                "Overload, infection"
+            ]
+        ]
+    },
+    {
+        "id": "comp_screw_loosening_vs_implant_fracture",
+        "title": "Screw Loosening vs Implant Fracture",
+        "table": [
+            [
+                "**Feature**",
+                "**Screw loosening**",
+                "**Implant fracture**"
+            ],
+            [
+                "**Frequency**",
+                "Common",
+                "Uncommon"
+            ],
+            [
+                "**Treatment**",
+                "Retighten and correct load",
+                "Remove the implant"
+            ],
+            [
+                "**Result**",
+                "Usually saved",
+                "Implant lost, large defect"
+            ]
+        ]
     }
 ]
 
@@ -22921,6 +23179,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Posterior bridge on short implants.",
         "diagnosis": "Implant overload from a cantilever.",
         "viva_pearl": "Posterior cantilevers are contraindicated (CCP p1210, p1212)."
+    },
+    {
+        "id": "spot_implant_trough_defect",
+        "title": "Saucer-shaped Bone Loss All Around an Implant",
+        "clue": "Radiograph; pus on probing, implant still firm.",
+        "diagnosis": "Peri-implantitis.",
+        "viva_pearl": "Trough defect; the apex stays fixed until late (CCP p1228, ECP p494)."
+    },
+    {
+        "id": "spot_implant_cement_abscess",
+        "title": "Red Swelling beside a New Cemented Implant Crown",
+        "clue": "Crown margin lies very deep.",
+        "diagnosis": "Abscess from trapped excess cement.",
+        "viva_pearl": "Remove the cement and it resolves quickly (CCP p1226)."
     }
 ]
 
