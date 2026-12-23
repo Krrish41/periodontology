@@ -5244,18 +5244,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 119,
-    "readingTime": "119 min read",
+    "id": "implant-imaging-i-periapical-occlusal-panoramic-cephalometric-radiographs",
+    "title": "Implant Imaging I: Periapical, Occlusal, Panoramic & Cephalometric Radiographs",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 277,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/implant-imaging-i-periapical-occlusal-panoramic-cephalometric-radiographs",
+    "order": 277,
+    "tags": [
+      "Implants",
+      "perio",
+      "implant-imaging-i-periapical-occlusal-panoramic-cephalometric-radiographs"
+    ]
+  },
+  {
+    "id": "implant-imaging-ii-conventional-tomography-ct-cbct-simulation-software",
+    "title": "Implant Imaging II: Conventional Tomography, CT, CBCT & Simulation Software",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 278,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/implant-imaging-ii-conventional-tomography-ct-cbct-simulation-software",
+    "order": 278,
+    "tags": [
+      "Implants",
+      "perio",
+      "implant-imaging-ii-conventional-tomography-ct-cbct-simulation-software"
+    ]
+  },
+  {
+    "id": "radiographic-evaluation-of-implant-sites-radiographic-guides-choice-of-imaging",
+    "title": "Radiographic Evaluation of Implant Sites, Radiographic Guides & Choice of Imaging",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 279,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/radiographic-evaluation-of-implant-sites-radiographic-guides-choice-of-imaging",
+    "order": 279,
+    "tags": [
+      "Implants",
+      "perio",
+      "radiographic-evaluation-of-implant-sites-radiographic-guides-choice-of-imaging"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 120,
+    "readingTime": "120 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 280,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 277,
+    "order": 280,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

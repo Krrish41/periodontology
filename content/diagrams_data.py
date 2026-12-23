@@ -13355,6 +13355,95 @@ _SCHEMATICS = {
 <text x="240" y="356" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Abutment film</text>
 <text x="470" y="356" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Recall every 3 months in year one</text>
 <text x="470" y="369" font-size="9" fill="#1e293b" text-anchor="middle">then by individual need</text>
+</svg>""",
+    "impl_ch75_standard_projections": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Standard Films for the Implant Patient (after CCP p1146-p1148)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Predictable magnification: cephalometric only. The other three cannot be measured reliably</text>
+<rect x="20" y="50" width="290" height="150" rx="6" fill="#0f172a"/><rect x="330" y="50" width="290" height="150" rx="6" fill="#0f172a"/><rect x="20" y="214" width="290" height="150" rx="6" fill="#0f172a"/><rect x="330" y="214" width="290" height="150" rx="6" fill="#0f172a"/>
+<path d="M100,112 H230 V166 H100 Z" fill="#64748b"/><path d="M110.0,92 Q122,82 134.0,92 L131.0,112 L125,154 H119 L113.0,112 Z" fill="#e2e8f0" stroke="#94a3b8"/><path d="M196.0,92 Q208,82 220.0,92 L217.0,112 L211,154 H205 L199.0,112 Z" fill="#e2e8f0" stroke="#94a3b8"/><rect x="100" y="78" width="130" height="88" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+<text x="165" y="68" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Periapical</text>
+<text x="165" y="184" font-size="9.5" fill="#ffffff" text-anchor="middle">Highest detail, small area, 2D</text>
+<path d="M360,92 Q475,72 590,92 V118 Q475,104 360,118 Z M360,126 Q475,112 590,126 Q600,150 580,162 Q475,176 370,162 Q350,150 360,126 Z" fill="#64748b"/><rect x="372" y="112" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="389" y="111" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="406" y="111" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="440" y="109" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="457" y="109" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="474" y="108" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="491" y="109" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="508" y="109" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="525" y="110" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="559" y="111" width="12" height="18" rx="3" fill="#e2e8f0"/><rect x="576" y="112" width="12" height="18" rx="3" fill="#e2e8f0"/><path d="M372,146 Q400,158 424,150 M578,146 Q550,158 526,150" stroke="#fbbf24" stroke-width="3" fill="none"/>
+<text x="475" y="68" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Panoramic</text>
+<text x="475" y="190" font-size="9.5" fill="#ffffff" text-anchor="middle">Whole jaws; magnified 10% to 30%</text>
+<path d="M105,344 Q100,254 165,250 Q230,254 225,344 H198 Q200,282 165,280 Q130,282 132,344 Z" fill="#64748b" stroke="#e2e8f0"/><path d="M200,300 H226" stroke="#38bdf8" stroke-width="3"/>
+<text x="165" y="234" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Occlusal (mandible)</text>
+<text x="268" y="304" font-size="9.5" fill="#ffffff" text-anchor="middle">Buccolingual</text>
+<text x="268" y="316" font-size="9.5" fill="#ffffff" text-anchor="middle">width</text>
+<path d="M470,350 Q440,352 440,326 Q442,300 452,276 Q462,262 474,276 Q490,310 490,334 Q488,350 470,350 Z" fill="#64748b" stroke="#e2e8f0" stroke-width="3"/><path d="M450,300 H478" stroke="#38bdf8" stroke-width="2.4"/><path d="M506,266 V350" stroke="#38bdf8" stroke-width="2.4"/>
+<text x="475" y="234" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Lateral cephalometric</text>
+<text x="556" y="300" font-size="9.5" fill="#ffffff" text-anchor="middle">Height and width</text>
+<text x="556" y="312" font-size="9.5" fill="#ffffff" text-anchor="middle">at the midline only</text>
+</svg>""",
+    "impl_ch75_cross_sectional_imaging": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">CT and CBCT: Beam and Dose (after CCP p1146, p1150-p1151)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Dose bars drawn on a common scale; range printed beside each</text>
+<circle cx="165" cy="150" r="46" fill="#fde8d7" stroke="#b45309"/><path d="M165,66 L108,214 H222 Z" fill="#38bdf8" fill-opacity="0.28" stroke="#0369a1"/><rect x="155" y="56" width="20" height="12" fill="#334155"/><path d="M104,214 H226 V222 H104 Z" fill="#334155"/>
+<text x="165" y="48" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">CT: thin fan, many turns</text>
+<rect x="254" y="112" width="46" height="8" fill="#7dd3fc" stroke="#0369a1"/><rect x="254" y="125" width="46" height="8" fill="#7dd3fc" stroke="#0369a1"/><rect x="254" y="138" width="46" height="8" fill="#7dd3fc" stroke="#0369a1"/><rect x="254" y="151" width="46" height="8" fill="#7dd3fc" stroke="#0369a1"/><rect x="254" y="164" width="46" height="8" fill="#7dd3fc" stroke="#0369a1"/><rect x="254" y="177" width="46" height="8" fill="#7dd3fc" stroke="#0369a1"/><rect x="254" y="190" width="46" height="8" fill="#7dd3fc" stroke="#0369a1"/>
+<text x="277" y="100" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Slices</text>
+<text x="277" y="216" font-size="9.5" fill="#1e293b" text-anchor="middle">0.5 to 1.0 mm</text>
+<circle cx="475" cy="146" r="46" fill="#fde8d7" stroke="#b45309"/><path d="M372,146 L556,84 V208 Z" fill="#4ade80" fill-opacity="0.28" stroke="#15803d"/><ellipse cx="556" cy="146" rx="10" ry="62" fill="#4ade80" fill-opacity="0.35" stroke="#15803d"/><rect x="356" y="138" width="16" height="16" fill="#334155"/><rect x="572" y="80" width="10" height="132" fill="#334155"/>
+<text x="475" y="48" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">CBCT: cone, one 360-degree turn</text>
+<text x="475" y="228" font-size="9.5" fill="#1e293b" text-anchor="middle">360 images, one per degree</text>
+<text x="320" y="250" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Effective dose, microsieverts</text>
+<text x="80" y="274" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Panoramic</text>
+<rect x="150.5" y="262" width="2.5" height="16" fill="#15803d"/><path d="M150,259 V282" stroke="#475569"/>
+<text x="201.0" y="274" font-size="9.5" fill="#1e293b" text-anchor="middle">5 to 30</text>
+<text x="80" y="299" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">CBCT</text>
+<rect x="152.0" y="287" width="2.5" height="16" fill="#15803d"/><path d="M150,284 V307" stroke="#475569"/>
+<text x="202.21" y="299" font-size="9.5" fill="#1e293b" text-anchor="middle">19.9 to 42.1</text>
+<text x="80" y="324" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Full-mouth series</text>
+<rect x="153.4" y="312" width="11.0" height="16" fill="#0369a1"/><path d="M150,309 V332" stroke="#475569"/>
+<text x="212.4" y="324" font-size="9.5" fill="#1e293b" text-anchor="middle">34 to 144</text>
+<text x="80" y="349" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Tomography</text>
+<rect x="152.6" y="337" width="16.1" height="16" fill="#0369a1"/><path d="M150,334 V357" stroke="#475569"/>
+<text x="216.7" y="349" font-size="9.5" fill="#1e293b" text-anchor="middle">26 to 187</text>
+<text x="80" y="374" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">CT of head</text>
+<rect x="270.2" y="362" width="212.2" height="16" fill="#b91c1c"/><path d="M150,359 V382" stroke="#475569"/>
+<text x="530.4000000000001" y="374" font-size="9.5" fill="#1e293b" text-anchor="middle">1202 to 3324</text>
+</svg>""",
+    "impl_ch75_evaluation_guides_selection": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">What a Panoramic Film Hides (after CCP p1154-p1158)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Same site: adequate height on the left, lingual inclination on the right</text>
+<rect x="20" y="70" width="300" height="190" rx="6" fill="#0f172a"/><path d="M34,128 H306 V236 Q170,252 34,236 Z" fill="#64748b" stroke="#e2e8f0" stroke-width="2"/><path d="M51.0,96 Q66,86 81.0,96 L78.0,116 L69,174 H63 L54.0,116 Z" fill="#e2e8f0" stroke="#94a3b8"/><path d="M261.0,96 Q276,86 291.0,96 L288.0,116 L279,174 H273 L264.0,116 Z" fill="#e2e8f0" stroke="#94a3b8"/><path d="M40,206 Q170,224 300,196" stroke="#0f172a" stroke-width="10" fill="none"/><path d="M40,200 Q170,218 300,190 M40,212 Q170,230 300,202" stroke="#e2e8f0" fill="none"/><path d="M170,132 V204" stroke="#fbbf24" stroke-width="2.4"/>
+<text x="170" y="60" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Panoramic view</text>
+<text x="220" y="170" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Height looks good</text>
+<text x="108" y="180" font-size="9" fill="#ffffff" text-anchor="middle">Canal below</text>
+<path d="M452,252 Q428,238 436,206 Q444,176 474,156 Q486,130 512,122 Q534,124 532,148 Q524,170 506,184 Q524,204 516,232 Q500,262 452,252 Z" fill="#fcd34d" stroke="#92400e" stroke-width="4"/><circle cx="474" cy="224" r="8" fill="#0f172a" stroke="#fff"/>
+<path d="M448,76 Q472,64 496,76 L488,116 H458 Z" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="5 3"/><path d="M473,116 V206" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="480" y="60" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Cross section</text>
+<text x="382" y="90" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Tooth-shaped</text>
+<text x="382" y="102" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">marker</text>
+<line x1="420" y1="94" x2="446" y2="94" stroke="#475569" stroke-width="1.6"/><polygon points="446,94 439.6,96.9 439.6,91.1" fill="#475569"/>
+<text x="384" y="150" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Planned implant</text>
+<text x="384" y="162" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">axis leaves ridge</text>
+<line x1="430" y1="154" x2="470" y2="150" stroke="#b91c1c" stroke-width="1.6"/><polygon points="470,150 463.9,153.5 463.4,147.8" fill="#b91c1c"/>
+<text x="590" y="136" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Ridge leans</text>
+<text x="590" y="148" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">lingually</text>
+<line x1="558" y1="140" x2="538" y2="140" stroke="#475569" stroke-width="1.6"/><polygon points="538,140 544.4,137.1 544.4,142.9" fill="#475569"/>
+<text x="582" y="192" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Submandibular</text>
+<text x="582" y="204" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">fossa</text>
+<line x1="540" y1="194" x2="514" y2="188" stroke="#475569" stroke-width="1.6"/><polygon points="514,188 520.9,186.7 519.6,192.2" fill="#475569"/>
+<text x="400" y="230" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Canal</text>
+<line x1="418" y1="228" x2="462" y2="225" stroke="#475569" stroke-width="1.6"/><polygon points="462,225 455.8,228.3 455.4,222.6" fill="#475569"/>
+<text x="400" y="252" font-size="9" fill="#1e293b" text-anchor="middle">Buccal</text>
+<text x="560" y="252" font-size="9" fill="#1e293b" text-anchor="middle">Lingual</text>
+<rect x="16" y="290" width="146" height="66" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="89.0" y="319.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1. Exclude pathology</text>
+<text x="89.0" y="331.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Roots, cysts, sinusitis</text>
+<rect x="170" y="290" width="146" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="243.0" y="319.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">2. Find structures</text>
+<text x="243.0" y="331.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Canal, sinus, foramina</text>
+<rect x="324" y="290" width="146" height="66" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="319.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Assess bone</text>
+<text x="397.0" y="331.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Height, width, quality</text>
+<rect x="478" y="290" width="146" height="66" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="551.0" y="319.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">4. Relate to the tooth</text>
+<text x="551.0" y="331.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Guide with markers</text>
 </svg>"""
 }
 
@@ -29071,6 +29160,176 @@ FLASHCARDS = {
         {
             "q": "Name the two most reliable parameters.",
             "a": "Radiographic examination and mobility tests [CCP p1142]."
+        }
+    ],
+    "impl_ch75_standard_projections": [
+        {
+            "q": "Name the standard projections.",
+            "a": "Periapical, occlusal, panoramic, lateral cephalometric [CCP p1145]."
+        },
+        {
+            "q": "Which modality has the highest detail?",
+            "a": "Periapical radiography [CCP p1146]."
+        },
+        {
+            "q": "Why is its detail so high?",
+            "a": "Direct exposure without intensifying screens [CCP p1146]."
+        },
+        {
+            "q": "Main disadvantage of periapical films?",
+            "a": "Unpredictable magnification [CCP p1146]."
+        },
+        {
+            "q": "How is periapical distortion reduced?",
+            "a": "By the paralleling technique [CCP p1146]."
+        },
+        {
+            "q": "Which film shows the buccolingual width of the mandible?",
+            "a": "Cross-sectional occlusal [CCP p1147]."
+        },
+        {
+            "q": "Average panoramic magnification?",
+            "a": "25% [CCP p1148]."
+        },
+        {
+            "q": "Range of panoramic magnification?",
+            "a": "10% to 30% within the same film [CCP p1148]."
+        },
+        {
+            "q": "What causes distortion in panoramic films?",
+            "a": "Structures outside the focal trough and positioning errors [CCP p1148]."
+        },
+        {
+            "q": "Can panoramic films be used for exact measurement?",
+            "a": "No, only for screening and estimates [CCP p1148]."
+        },
+        {
+            "q": "Where is a cephalometric film useful?",
+            "a": "At the midline [CCP p1148]."
+        },
+        {
+            "q": "Dose of a panoramic film?",
+            "a": "5 to 30 microsieverts [CCP p1146]."
+        },
+        {
+            "q": "Dose of a full-mouth series?",
+            "a": "34 to 144 microsieverts [CCP p1146]."
+        },
+        {
+            "q": "How do periapical films help during surgery?",
+            "a": "Guide pins show direction, depth and nearness to roots [CCP p1146-p1147]."
+        }
+    ],
+    "impl_ch75_cross_sectional_imaging": [
+        {
+            "q": "What is the fulcrum in tomography?",
+            "a": "The fixed point round which source and film rotate [CCP p1148]."
+        },
+        {
+            "q": "Name the complex tomographic motions.",
+            "a": "Elliptic and hypocycloidal [CCP p1148]."
+        },
+        {
+            "q": "How is tomographic magnification managed?",
+            "a": "Overlay templates of the same magnification [CCP p1149]."
+        },
+        {
+            "q": "What spoils tomograms beside restored teeth?",
+            "a": "Ghost shadows and blurring [CCP p1150]."
+        },
+        {
+            "q": "What shape is the CT beam?",
+            "a": "A thin fan [CCP p1150]."
+        },
+        {
+            "q": "How thick is an axial CT slice?",
+            "a": "0.5 to 1.0 mm [CCP p1150]."
+        },
+        {
+            "q": "How far apart are the cross sections?",
+            "a": "Every 1 to 2 mm [CCP p1151]."
+        },
+        {
+            "q": "What causes ring artifacts?",
+            "a": "Metallic restorations [CCP p1151]."
+        },
+        {
+            "q": "When did CBCT enter dentistry?",
+            "a": "In the late 1990s [CCP p1151]."
+        },
+        {
+            "q": "How many images does one CBCT turn give?",
+            "a": "360, one per degree [CCP p1151]."
+        },
+        {
+            "q": "How does CBCT dose compare with CT?",
+            "a": "50 to 100 times less [CCP p1151]."
+        },
+        {
+            "q": "In what is CT better than CBCT?",
+            "a": "Contrast resolution [CCP p1151]."
+        },
+        {
+            "q": "What can simulation software measure?",
+            "a": "Bone height, width, density and volume [CCP p1153]."
+        }
+    ],
+    "impl_ch75_evaluation_guides_selection": [
+        {
+            "q": "State the three objectives of radiographic evaluation.",
+            "a": "Exclude pathology, identify anatomic structures, assess available bone [CCP p1154]."
+        },
+        {
+            "q": "Which systemic diseases alter bone metabolism?",
+            "a": "Osteoporosis and hyperparathyroidism [CCP p1154]."
+        },
+        {
+            "q": "What must be treated before posterior maxillary implants?",
+            "a": "Sinusitis, polyps or other sinus disease [CCP p1154]."
+        },
+        {
+            "q": "Name maxillary structures to identify.",
+            "a": "Sinus, nasal cavity, incisive foramen, canine fossa [CCP p1154]."
+        },
+        {
+            "q": "Name mandibular structures to identify.",
+            "a": "Canal, anterior loop, mental foramen, submandibular fossa [CCP p1154]."
+        },
+        {
+            "q": "What may injury to the inferior alveolar nerve cause?",
+            "a": "Bleeding, paresthesia or anesthesia [CCP p1155]."
+        },
+        {
+            "q": "How does healthy bone look?",
+            "a": "Continuous cortex with lacy trabeculae [CCP p1156]."
+        },
+        {
+            "q": "How does poor bone change the plan?",
+            "a": "Longer healing before loading [CCP p1156]."
+        },
+        {
+            "q": "What happens to the sinus after tooth loss?",
+            "a": "It pneumatizes toward the crest [CCP p1156]."
+        },
+        {
+            "q": "Which markers are best?",
+            "a": "Radiopaque tooth-shaped markers [CCP p1157]."
+        },
+        {
+            "q": "Which markers are avoided for CT?",
+            "a": "Metallic markers [CCP p1157]."
+        },
+        {
+            "q": "How should cross sections be oriented?",
+            "a": "Perpendicular to the jaw curve, parallel to the implant [CCP p1158]."
+        },
+        {
+            "q": "What does a wrong angle do?",
+            "a": "It overestimates height and width [CCP p1158]."
+        },
+        {
+            "q": "What does ALARA mean?",
+            "a": "As low as reasonably achievable [CCP p1158]."
         }
     ]
 }

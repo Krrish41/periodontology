@@ -8049,6 +8049,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Cardinal sign (CCP p1141)."
             }
         ]
+    },
+    "impl_ch75_standard_projections": {
+        "title": "Which Standard Film?",
+        "types": [
+            {
+                "name": "Retained root tip",
+                "badge": "Periapical",
+                "hemodynamics": "Highest detail",
+                "summary": "Small area (CCP p1146)."
+            },
+            {
+                "name": "Whole-jaw screening",
+                "badge": "Panoramic",
+                "hemodynamics": "25% average magnification",
+                "summary": "Do not measure (CCP p1148)."
+            },
+            {
+                "name": "Width of mandible",
+                "badge": "Occlusal",
+                "hemodynamics": "Cross-sectional view",
+                "summary": "Resorbed mandible (CCP p1147)."
+            },
+            {
+                "name": "Midline ridge",
+                "badge": "Lateral cephalometric",
+                "hemodynamics": "Predictable magnification",
+                "summary": "Midline only (CCP p1148)."
+            }
+        ]
+    },
+    "impl_ch75_cross_sectional_imaging": {
+        "title": "Choose the Cross Section",
+        "types": [
+            {
+                "name": "One or two sites",
+                "badge": "Conventional tomography",
+                "hemodynamics": "Low dose, area of interest",
+                "summary": "Blurring (CCP p1150)."
+            },
+            {
+                "name": "Many sites",
+                "badge": "CBCT",
+                "hemodynamics": "Whole arch, low dose",
+                "summary": "Limited soft tissue contrast (CCP p1151)."
+            },
+            {
+                "name": "Many metal restorations",
+                "badge": "Caution with CT",
+                "hemodynamics": "Ring artifacts",
+                "summary": "Impaired image (CCP p1151)."
+            },
+            {
+                "name": "Grafting planned",
+                "badge": "Simulation software",
+                "hemodynamics": "Needs CT or CBCT data",
+                "summary": "Measures the volume needed (CCP p1151)."
+            }
+        ]
+    },
+    "impl_ch75_evaluation_guides_selection": {
+        "title": "Steps before Implants",
+        "types": [
+            {
+                "name": "1. Clinical examination",
+                "badge": "History, mucosa, opening",
+                "hemodynamics": "No film first",
+                "summary": "Then screening (CCP p1157)."
+            },
+            {
+                "name": "2. Screening films",
+                "badge": "Periapical, panoramic",
+                "hemodynamics": "Exclude pathology",
+                "summary": "Treat disease (CCP p1157)."
+            },
+            {
+                "name": "3. Guide",
+                "badge": "Clear acrylic, tooth-shaped markers",
+                "hemodynamics": "No metal for CT",
+                "summary": "From casts (CCP p1157)."
+            },
+            {
+                "name": "4. Cross section",
+                "badge": "Tomography, CT or CBCT",
+                "hemodynamics": "Perpendicular to the jaw",
+                "summary": "ALARA (CCP p1158)."
+            }
+        ]
     }
 }
 
@@ -19179,6 +19266,207 @@ COMPARISON_PAIRS = [
                 "Difficult to standardize"
             ]
         ]
+    },
+    {
+        "id": "comp_periapical_vs_panoramic_radiograph_for_implants",
+        "title": "Periapical vs Panoramic Radiograph for Implants",
+        "table": [
+            [
+                "**Feature**",
+                "**Periapical**",
+                "**Panoramic**"
+            ],
+            [
+                "**Detail**",
+                "Highest of all",
+                "Not detailed"
+            ],
+            [
+                "**Area**",
+                "Small",
+                "Both arches"
+            ],
+            [
+                "**Magnification**",
+                "Unpredictable",
+                "Average 25%, range 10% to 30%"
+            ],
+            [
+                "**Buccolingual width**",
+                "No",
+                "No"
+            ],
+            [
+                "**Best use**",
+                "Subtle pathology, during surgery",
+                "Screening"
+            ]
+        ]
+    },
+    {
+        "id": "comp_occlusal_vs_lateral_cephalometric_radiograph",
+        "title": "Occlusal vs Lateral Cephalometric Radiograph",
+        "table": [
+            [
+                "**Feature**",
+                "**Occlusal**",
+                "**Lateral cephalometric**"
+            ],
+            [
+                "**Shows**",
+                "Buccolingual width of the mandible",
+                "Height and width at the midline"
+            ],
+            [
+                "**Magnification**",
+                "Unpredictable",
+                "Predictable"
+            ],
+            [
+                "**Type**",
+                "Intraoral",
+                "Extraoral"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ct_vs_cbct",
+        "title": "CT vs CBCT",
+        "table": [
+            [
+                "**Feature**",
+                "**CT**",
+                "**CBCT**"
+            ],
+            [
+                "**Beam**",
+                "Thin fan",
+                "Cone"
+            ],
+            [
+                "**Acquisition**",
+                "Several turns, overlapping slices",
+                "One 360-degree turn, 360 images"
+            ],
+            [
+                "**Dose in microsieverts**",
+                "1202 to 3324",
+                "19.9 to 42.1"
+            ],
+            [
+                "**Contrast resolution**",
+                "Greater",
+                "Limited for soft tissue"
+            ],
+            [
+                "**Bone shape**",
+                "Clear",
+                "Clear"
+            ],
+            [
+                "**Cost to patient**",
+                "Comparable",
+                "Comparable"
+            ]
+        ]
+    },
+    {
+        "id": "comp_conventional_tomography_vs_ct",
+        "title": "Conventional Tomography vs CT",
+        "table": [
+            [
+                "**Feature**",
+                "**Conventional tomography**",
+                "**CT**"
+            ],
+            [
+                "**Area**",
+                "One site at a time",
+                "Whole arch"
+            ],
+            [
+                "**Magnification**",
+                "Uniform, needs overlay",
+                "None on adjusted prints"
+            ],
+            [
+                "**Artifact**",
+                "Blurring, ghost shadows",
+                "Ring artifacts from metal"
+            ],
+            [
+                "**Dose**",
+                "Limited",
+                "High"
+            ],
+            [
+                "**Best for**",
+                "One or few sites",
+                "Several sites"
+            ]
+        ]
+    },
+    {
+        "id": "comp_tooth_shaped_vs_nonanatomic_markers",
+        "title": "Tooth-Shaped vs Nonanatomic Markers",
+        "table": [
+            [
+                "**Feature**",
+                "**Tooth-shaped**",
+                "**Nonanatomic (balls, tubes)**"
+            ],
+            [
+                "**Shows**",
+                "Whole planned tooth and emergence",
+                "One point"
+            ],
+            [
+                "**Bone height and width**",
+                "Yes",
+                "Yes"
+            ],
+            [
+                "**Angulation planning**",
+                "Yes",
+                "No"
+            ],
+            [
+                "**Best use**",
+                "Esthetic cases",
+                "Simple measurement"
+            ]
+        ]
+    },
+    {
+        "id": "comp_good_vs_poor_bone_on_radiographs",
+        "title": "Good vs Poor Bone on Radiographs",
+        "table": [
+            [
+                "**Feature**",
+                "**Good**",
+                "**Poor**"
+            ],
+            [
+                "**Cortex**",
+                "Uniform, continuous",
+                "Thin or discontinuous"
+            ],
+            [
+                "**Trabeculae**",
+                "Lacy, well defined",
+                "Sparse, altered"
+            ],
+            [
+                "**Marrow spaces**",
+                "Normal",
+                "Large"
+            ],
+            [
+                "**Plan**",
+                "Usual",
+                "Longer healing before loading"
+            ]
+        ]
     }
 ]
 
@@ -20680,6 +20968,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Premolar missing.",
         "diagnosis": "Inadequate root space for an implant.",
         "viva_pearl": "Consider orthodontic movement (CCP p1134)."
+    },
+    {
+        "id": "spot_double_mandibular_canal",
+        "title": "Two Dark Lines in the Mandible on CBCT",
+        "clue": "Missing lower first molar.",
+        "diagnosis": "Accessory (double) mandibular canal.",
+        "viva_pearl": "Locate both before drilling (CCP p1154, p1156)."
+    },
+    {
+        "id": "spot_sinus_lining_thickening_cbct",
+        "title": "Thickened Lining on the Sinus Floor on CBCT",
+        "clue": "Implant planned in the posterior maxilla.",
+        "diagnosis": "Chronic maxillary sinusitis.",
+        "viva_pearl": "Treat before implants or sinus augmentation (CCP p1154-p1155)."
     }
 ]
 

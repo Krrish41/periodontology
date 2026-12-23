@@ -1786,6 +1786,26 @@ Points that do not agree inside **CCP Reference**:
 | Implants for a fixed arch | Five to six `[p1128]` | Four to six `[p1132]` |
 | Standard diameter | 4.0 mm `[p1134]` | 4.1 mm `[p1135]`; first implants 3.75 mm `[p1132]` |
 | Hyperbaric oxygen | Better survival, Granstrom `[p1139]` | Evidence lacking, Coulthard `[p1139]` |"""
+            },
+            {
+                "title": "76. Implants, Ch 75 Imaging: Which Film, What Dose",
+                "content": """| Modality | Key fact | Dose in microsieverts (CCP p1146) |
+|---|---|---|
+| **Periapical** | Highest detail; unpredictable magnification | Full-mouth series 34 to 144 |
+| **Panoramic** | 25% average, 10% to 30% range; screening | 5 to 30 |
+| **Occlusal** | Buccolingual width of the mandible | Low (no figure) |
+| **Cephalometric** | Midline only; predictable | Low (no figure) |
+| **Tomography** | True section; blurring; one site at a time | 26 to 187 |
+| **CT** | Fan beam; ring artifacts | 1202 to 3324 |
+| **CBCT** | Cone beam; 360 images | 19.9 to 42.1 |
+
+Points that do not agree inside **CCP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| CBCT against CT dose | 50 to 100 times less `[p1151]` | Table values give about 29 to 167 times (calculated, extra) `[p1146]` |
+| Tomography dose | Low exposure `[p1146, Table 75-1]` | Similar to a full-mouth series `[p1154]` |
+| Need for cross sections | Before implants in any site `[p1158]` | Plain films may do in select cases `[p1158]`; almost all cases need 3D `[p1154]` |"""
             }
         ],
         "comparisons": [],
