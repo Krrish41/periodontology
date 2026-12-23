@@ -1616,6 +1616,27 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Urea nitrogen, creatinine | Do not treat if under 60 or 1.5 `[CCP p701]` | Signs look reversed |
 | Platelets in liver disease | Less than 80,000 `[CCP p707]` | More than 80,000 `[CCP p708]` |
 | Leukemia bleeding | Pressure, topical agents `[CCP p708]` | Peroxide, thrombin, 15 to 20 minutes `[ECP p224]` |"""
+            },
+            {
+                "title": "68. Special Patients, Ch 45 The Older Adult: Status, Tests & Treatment",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Aging tissue** | Thin epithelium, sparse ligament, less dense bone, thick cementum | `[CCP p716]` |
+| **Functional groups** | Independent, frail, dependent | `[CCP p718]` |
+| **Disease model** | Episodic, small high-risk group, cumulative with time | `[CCP p722]` |
+| **Pocket 6 mm or more** | 7%, 8%, 7% (45-54, 55-64, 65+) | `[CCP p722]` |
+| **Root caries** | 47% at 65-74, 55.9% at 75+ | `[CCP p722]` |
+| **Whole saliva** | Normal 0.5-1.2, abnormal 0.0-0.2 ml/min | `[CCP p727]` |
+| **Plan** | Care over cure; nonsurgical first; age alone excludes nothing | `[CCP p729]` |
+| **Fluoride** | OTC 230-1500, gel 5000, professional 9050-22,600 ppm | `[CCP p730]` |
+| **Nicotine replacement** | 6-12 weeks, never over 6 months | `[CCP p730]` |
+| **CAGE** | 2 positive answers in the elderly | `[CCP p730]` |
+
+| Topic | Figure 1 | Figure 2 | Note |
+|---|---|---|---|
+| Older adults with teeth | Almost 70% have teeth `[p715]` | 42% have none `[p719]` | Different sources inside CCP |
+| Dentate at 65-69 | 75% in text `[p721]` | 74% in table `[p721]` | Rounding |
+| Attrition of healing | Healing capacity reduced `[p716]` | Healing not influenced by age `[p729]` | Tissue biology against clinical outcome |"""
             }
         ],
         "comparisons": [],

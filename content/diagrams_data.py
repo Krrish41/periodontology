@@ -12251,6 +12251,131 @@ _SCHEMATICS = {
 <text x="479.0" y="306.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Anti-HBs positive or HBsAg negative</text>
 <text x="479.0" y="318.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat routinely</text>
 <text x="479.0" y="330.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Both negative but suspected: repeat</text>
+</svg>""",
+    "emerg_ch45_aging_periodontium": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Young and Aged Periodontium (after CCP p716)</text>
+<text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Schematic. Cementum is the only tissue shown thicker with age</text>
+<path d="M40,122 L118,122 L130,290 Q160,318 190,290 L202,122 L280,122 V320 H40 Z" fill="#fcd34d" stroke="#b45309"/><line x1="116.72" y1="127" x2="130.72" y2="133" stroke="#15803d" stroke-width="1.5"/><line x1="203.28" y1="127" x2="189.28" y2="133" stroke="#15803d" stroke-width="1.5"/><line x1="117.68428571428572" y1="138" x2="131.68428571428572" y2="144" stroke="#15803d" stroke-width="1.5"/><line x1="202.31571428571428" y1="138" x2="188.31571428571428" y2="144" stroke="#15803d" stroke-width="1.5"/><line x1="118.64857142857143" y1="148" x2="132.64857142857142" y2="154" stroke="#15803d" stroke-width="1.5"/><line x1="201.35142857142858" y1="148" x2="187.35142857142858" y2="154" stroke="#15803d" stroke-width="1.5"/><line x1="119.61285714285714" y1="159" x2="133.61285714285714" y2="165" stroke="#15803d" stroke-width="1.5"/><line x1="200.38714285714286" y1="159" x2="186.38714285714286" y2="165" stroke="#15803d" stroke-width="1.5"/><line x1="120.57714285714286" y1="170" x2="134.57714285714286" y2="176" stroke="#15803d" stroke-width="1.5"/><line x1="199.42285714285714" y1="170" x2="185.42285714285714" y2="176" stroke="#15803d" stroke-width="1.5"/><line x1="121.54142857142857" y1="181" x2="135.54142857142858" y2="187" stroke="#15803d" stroke-width="1.5"/><line x1="198.45857142857142" y1="181" x2="184.45857142857142" y2="187" stroke="#15803d" stroke-width="1.5"/><line x1="122.50571428571428" y1="191" x2="136.50571428571428" y2="197" stroke="#15803d" stroke-width="1.5"/><line x1="197.49428571428572" y1="191" x2="183.49428571428572" y2="197" stroke="#15803d" stroke-width="1.5"/><line x1="123.47" y1="202" x2="137.47" y2="208" stroke="#15803d" stroke-width="1.5"/><line x1="196.53" y1="202" x2="182.53" y2="208" stroke="#15803d" stroke-width="1.5"/><line x1="124.43428571428572" y1="213" x2="138.43428571428572" y2="219" stroke="#15803d" stroke-width="1.5"/><line x1="195.56571428571428" y1="213" x2="181.56571428571428" y2="219" stroke="#15803d" stroke-width="1.5"/><line x1="125.39857142857142" y1="223" x2="139.39857142857142" y2="229" stroke="#15803d" stroke-width="1.5"/><line x1="194.60142857142858" y1="223" x2="180.60142857142858" y2="229" stroke="#15803d" stroke-width="1.5"/><line x1="126.36285714285714" y1="234" x2="140.36285714285714" y2="240" stroke="#15803d" stroke-width="1.5"/><line x1="193.63714285714286" y1="234" x2="179.63714285714286" y2="240" stroke="#15803d" stroke-width="1.5"/><line x1="127.32714285714286" y1="245" x2="141.32714285714286" y2="251" stroke="#15803d" stroke-width="1.5"/><line x1="192.67285714285714" y1="245" x2="178.67285714285714" y2="251" stroke="#15803d" stroke-width="1.5"/><line x1="128.29142857142858" y1="256" x2="142.29142857142858" y2="262" stroke="#15803d" stroke-width="1.5"/><line x1="191.70857142857142" y1="256" x2="177.70857142857142" y2="262" stroke="#15803d" stroke-width="1.5"/><line x1="129.25571428571428" y1="266" x2="143.25571428571428" y2="272" stroke="#15803d" stroke-width="1.5"/><line x1="190.74428571428572" y1="266" x2="176.74428571428572" y2="272" stroke="#15803d" stroke-width="1.5"/><path d="M127,100 L140,282 Q160,304 180,282 L193,100 Z" fill="#fde68a" stroke="#92400e" stroke-width="3"/><path d="M126,104 Q120,70 134,52 Q148,60 160,56 Q172,60 186,52 Q200,70 194,104 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/><path d="M124,88 Q108,86 100,108 L40,106 V122 H118 Z" fill="#fda4af" stroke="#be123c"/><path d="M196,88 Q212,86 220,108 L280,106 V122 H202 Z" fill="#fda4af" stroke="#be123c"/><path d="M360,172 L438,172 L450,290 Q480,318 510,290 L522,172 L600,172 V320 H360 Z" fill="#fef3c7" stroke="#b45309"/><line x1="436.72" y1="177" x2="450.72" y2="183" stroke="#15803d" stroke-width="1.5"/><line x1="523.28" y1="177" x2="509.28" y2="183" stroke="#15803d" stroke-width="1.5"/><line x1="439.42" y1="207" x2="453.42" y2="213" stroke="#15803d" stroke-width="1.5"/><line x1="520.58" y1="207" x2="506.58000000000004" y2="213" stroke="#15803d" stroke-width="1.5"/><line x1="442.12" y1="237" x2="456.12" y2="243" stroke="#15803d" stroke-width="1.5"/><line x1="517.88" y1="237" x2="503.88" y2="243" stroke="#15803d" stroke-width="1.5"/><line x1="444.82" y1="267" x2="458.82" y2="273" stroke="#15803d" stroke-width="1.5"/><line x1="515.1800000000001" y1="267" x2="501.18" y2="273" stroke="#15803d" stroke-width="1.5"/><line x1="447.52" y1="297" x2="461.52" y2="303" stroke="#15803d" stroke-width="1.5"/><line x1="512.48" y1="297" x2="498.48" y2="303" stroke="#15803d" stroke-width="1.5"/><path d="M447,100 L460,282 Q480,304 500,282 L513,100 Z" fill="#fde68a" stroke="#92400e" stroke-width="8"/><path d="M447,104 Q440,84 450,66 L510,66 Q520,84 513,104 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/><path d="M444,122 Q436,120 428,158 L360,164 V172 H438 Z" fill="#fda4af" stroke="#be123c"/><path d="M516,122 Q524,120 532,158 L600,164 V172 H522 Z" fill="#fda4af" stroke="#be123c"/>
+<text x="160" y="44" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Young</text>
+<text x="480" y="44" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Aged</text>
+<text x="320" y="76" font-size="9" fill="#1e293b" text-anchor="middle">Flat worn cusps</text>
+<line x1="362" y1="74" x2="446" y2="68" stroke="#475569" stroke-width="1.6"/><polygon points="446,68 439.8,71.3 439.4,65.6" fill="#475569"/>
+<text x="320" y="112" font-size="9" fill="#1e293b" text-anchor="middle">Recession</text>
+<line x1="346" y1="110" x2="440" y2="116" stroke="#475569" stroke-width="1.6"/><polygon points="440,116 433.4,118.4 433.8,112.7" fill="#475569"/>
+<text x="320" y="150" font-size="9" fill="#1e293b" text-anchor="middle">Thin epithelium</text>
+<line x1="360" y1="150" x2="396" y2="160" stroke="#475569" stroke-width="1.6"/><polygon points="396,160 389.1,161.0 390.6,155.5" fill="#475569"/>
+<text x="320" y="196" font-size="9" fill="#1e293b" text-anchor="middle">Fewer PDL fibers</text>
+<line x1="362" y1="196" x2="440" y2="196" stroke="#475569" stroke-width="1.6"/><polygon points="440,196 433.6,198.9 433.6,193.1" fill="#475569"/>
+<text x="320" y="240" font-size="9" fill="#1e293b" text-anchor="middle">Thick cementum</text>
+<line x1="360" y1="240" x2="450" y2="236" stroke="#475569" stroke-width="1.6"/><polygon points="450,236 443.7,239.1 443.5,233.4" fill="#475569"/>
+<text x="320" y="284" font-size="9" fill="#1e293b" text-anchor="middle">Less dense bone</text>
+<line x1="362" y1="284" x2="404" y2="284" stroke="#475569" stroke-width="1.6"/><polygon points="404,284 397.6,286.9 397.6,281.1" fill="#475569"/>
+<rect x="16" y="328" width="608" height="40" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="344.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold"></text>
+<text x="320.0" y="356.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Slower renewal, abnormal T cells, reduced healing capacity and rate</text>
+</svg>""",
+    "emerg_ch45_older_adult_status": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Functional Categories and the Root Caries Collar (after CCP p718, p722)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">The categories describe function, not age</text>
+<rect x="16" y="48" width="190" height="96" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="111.0" y="81.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Functionally independent</text>
+<text x="111.0" y="93.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Community, little help</text>
+<text x="111.0" y="104.7" font-size="8.5" fill="#1e293b" text-anchor="middle">The majority</text>
+<text x="111.0" y="116.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Uses dental care normally</text>
+<rect x="222" y="98" width="190" height="96" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="317.0" y="131.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Frail</text>
+<text x="317.0" y="143.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Community, with help</text>
+<text x="317.0" y="154.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Homebound included</text>
+<text x="317.0" y="166.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Bathing, dressing, transport</text>
+<rect x="428" y="148" width="196" height="96" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="181.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Functionally dependent</text>
+<text x="526.0" y="193.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Institution or at risk of it</text>
+<text x="526.0" y="204.7" font-size="8.5" fill="#1e293b" text-anchor="middle">No independence</text>
+<text x="526.0" y="216.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Help for basic activities</text>
+<line x1="208" y1="110" x2="222" y2="130" stroke="#475569" stroke-width="1.6"/><polygon points="222,130 216.0,126.4 220.7,123.1" fill="#475569"/>
+<line x1="414" y1="160" x2="428" y2="180" stroke="#475569" stroke-width="1.6"/><polygon points="428,180 422.0,176.4 426.7,173.1" fill="#475569"/>
+<path d="M70,284 Q62,236 82,222 Q100,230 110,226 Q120,230 138,222 Q158,236 150,284 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/><path d="M70,284 L150,284 L134,360 Q110,374 86,360 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><path d="M69,282 Q110,296 151,282 L147,302 Q110,314 73,302 Z" fill="#78350f"/>
+<text x="232" y="264" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Caries collar at the CEJ</text>
+<line x1="166" y1="272" x2="150" y2="288" stroke="#b91c1c" stroke-width="1.6"/><polygon points="150,288 152.5,281.5 156.5,285.5" fill="#b91c1c"/>
+<text x="232" y="284" font-size="10" fill="#1e293b" text-anchor="middle">47% at 65-74 years</text>
+<text x="232" y="300" font-size="10" fill="#1e293b" text-anchor="middle">55.9% at 75 and older</text>
+<rect x="330" y="262" width="294" height="96" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="477.0" y="295.1" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Current disease model</text>
+<text x="477.0" y="307.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Episodic and infrequent progress</text>
+<text x="477.0" y="318.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Small, high-risk population</text>
+<text x="477.0" y="330.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Accumulates with time, not susceptibility</text>
+</svg>""",
+    "emerg_ch45_xerostomia_assessment": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tongue Blade Test and Salivary Flow (after CCP p724-p727)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Blade held in the sublingual area for about 5 seconds</text>
+<rect x="76" y="60" width="28" height="140" rx="14" fill="#fde9c8" stroke="#92400e" stroke-width="1.5"/><clipPath id="tb90"><rect x="76" y="186" width="28" height="14"/></clipPath><rect x="76" y="60" width="28" height="140" rx="14" fill="#38bdf8" clip-path="url(#tb90)"/>
+<text x="90" y="218" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Only tip wet: abnormal</text>
+<rect x="216" y="60" width="28" height="140" rx="14" fill="#fde9c8" stroke="#92400e" stroke-width="1.5"/><clipPath id="tb230"><rect x="216" y="142" width="28" height="58"/></clipPath><rect x="216" y="60" width="28" height="140" rx="14" fill="#38bdf8" clip-path="url(#tb230)"/>
+<text x="230" y="218" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Wet along the end: normal</text>
+<rect x="330" y="52" width="294" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="477.0" y="80.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Normal flow</text>
+<text x="477.0" y="92.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Whole saliva 0.5-1.2 ml/min</text>
+<text x="477.0" y="104.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Stimulated 1.0-2.0 ml/min</text>
+<rect x="330" y="140" width="294" height="76" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="477.0" y="168.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Abnormal flow</text>
+<text x="477.0" y="180.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Whole saliva 0.0-0.2 ml/min</text>
+<text x="477.0" y="192.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Stimulated 0.01-0.4 ml/min</text>
+<rect x="16" y="236" width="196" height="116" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="273.4" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Drugs (over 500)</text>
+<text x="114.0" y="285.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Tricyclic antidepressants</text>
+<text x="114.0" y="296.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Antihistamines</text>
+<text x="114.0" y="308.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Antihypertensives</text>
+<text x="114.0" y="319.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Diuretics</text>
+<rect x="222" y="236" width="196" height="116" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="273.4" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Conditions</text>
+<text x="320.0" y="285.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Head and neck radiation</text>
+<text x="320.0" y="296.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Sjogren&#x27;s syndrome</text>
+<text x="320.0" y="308.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Poorly controlled diabetes</text>
+<text x="320.0" y="319.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Thyroid disorder, depression</text>
+<rect x="428" y="236" width="196" height="116" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="273.4" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Results</text>
+<text x="526.0" y="285.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Root caries</text>
+<text x="526.0" y="296.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Candidiasis</text>
+<text x="526.0" y="308.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Hard to chew and swallow</text>
+<text x="526.0" y="319.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Altered taste, burning</text>
+</svg>""",
+    "emerg_ch45_treatment_prevention": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Planning Periodontal Care for the Older Adult (after CCP p728-p730)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Age alone contraindicates neither surgery nor implants</text>
+<rect x="150" y="46" width="340" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="71.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Assess the person</text>
+<text x="320.0" y="83.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Health, medicines, function, lifestyle</text>
+<text x="320.0" y="95.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Severity, hygiene, tolerance of treatment</text>
+<line x1="230" y1="120" x2="160" y2="146" stroke="#475569" stroke-width="1.6"/><polygon points="160,146 165.0,141.1 167.0,146.5" fill="#475569"/>
+<line x1="410" y1="120" x2="480" y2="146" stroke="#475569" stroke-width="1.6"/><polygon points="480,146 473.0,146.5 475.0,141.1" fill="#475569"/>
+<rect x="36" y="150" width="250" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="161.0" y="173.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Able to maintain</text>
+<text x="161.0" y="185.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Nonsurgical therapy first</text>
+<text x="161.0" y="196.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Surgery with little root exposure</text>
+<text x="161.0" y="208.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Implants for missing teeth</text>
+<rect x="354" y="150" width="250" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="479.0" y="173.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Unable to maintain</text>
+<text x="479.0" y="185.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Palliative supportive care</text>
+<text x="479.0" y="196.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Repeated debridement</text>
+<text x="479.0" y="208.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Caregiver trained</text>
+<line x1="160" y1="230" x2="230" y2="256" stroke="#475569" stroke-width="1.6"/><polygon points="230,256 223.0,256.5 225.0,251.1" fill="#475569"/>
+<line x1="480" y1="230" x2="410" y2="256" stroke="#475569" stroke-width="1.6"/><polygon points="410,256 415.0,251.1 417.0,256.5" fill="#475569"/>
+<rect x="150" y="260" width="340" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="282.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Recall for all</text>
+<text x="320.0" y="294.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque control and professional care</text>
+<rect x="16" y="324" width="196" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="345.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Fluoride</text>
+<text x="114.0" y="357.6" font-size="8.5" fill="#1e293b" text-anchor="middle">OTC, 5000 ppm gel, varnish</text>
+<rect x="222" y="324" width="196" height="50" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="345.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Dry mouth</text>
+<text x="320.0" y="357.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Substitutes, xylitol gum</text>
+<rect x="428" y="324" width="196" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="345.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Risk habits</text>
+<text x="526.0" y="357.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Four steps; CAGE score 2</text>
 </svg>"""
 }
 
@@ -26045,6 +26170,258 @@ FLASHCARDS = {
         {
             "q": "When was TTV identified?",
             "a": "In 1997 [CCP p709]."
+        }
+    ],
+    "emerg_ch45_aging_periodontium": [
+        {
+            "q": "What causes normal aging of the periodontium?",
+            "a": "Cellular aging [CCP p715]."
+        },
+        {
+            "q": "Which tissues renew minimally?",
+            "a": "Muscle and nerve [CCP p715]."
+        },
+        {
+            "q": "Where do epithelial progenitor cells lie?",
+            "a": "In the basal layer [CCP p716]."
+        },
+        {
+            "q": "What do amplifying cells do?",
+            "a": "Produce cells available for maturation [CCP p716]."
+        },
+        {
+            "q": "What is replicative senescence?",
+            "a": "Loss of dividing capacity through Hayflick's limit and telomere shortening [CCP p716]."
+        },
+        {
+            "q": "How many doublings do fetal and adult fibroblasts show?",
+            "a": "About 50 against 20 to 30 [CCP p716]."
+        },
+        {
+            "q": "How does oral epithelium change with age?",
+            "a": "It becomes thin with reduced keratinization [CCP p716]."
+        },
+        {
+            "q": "What do glycosylation and cross-linking do?",
+            "a": "Make structures stiffer, less elastic and more mineralized [CCP p716]."
+        },
+        {
+            "q": "Why do mucopolysaccharides fall in the ligament?",
+            "a": "Because vascularity decreases [CCP p716]."
+        },
+        {
+            "q": "How does cementum change with age?",
+            "a": "Its thickness increases [CCP p716]."
+        },
+        {
+            "q": "Why are the old prone to viral and fungal infection?",
+            "a": "Abnormal T-cell function [CCP p716]."
+        },
+        {
+            "q": "Why is attrition called compensatory?",
+            "a": "It balances lost bone support against occlusal leverage [CCP p716]."
+        },
+        {
+            "q": "What reduces overjet in old age?",
+            "a": "Approximal wear of the posterior teeth [CCP p716]."
+        }
+    ],
+    "emerg_ch45_older_adult_status": [
+        {
+            "q": "Define a geriatric patient.",
+            "a": "A frail or dependent older adult who requires health and social support services for optimal functioning [CCP p717-p718]."
+        },
+        {
+            "q": "Name the three functional categories.",
+            "a": "Functionally independent, frail, functionally dependent [CCP p718]."
+        },
+        {
+            "q": "What does the ADOH index measure?",
+            "a": "Functional ability to use oral hygiene aids [CCP p718]."
+        },
+        {
+            "q": "Name the commonest chronic condition in older adults.",
+            "a": "Arthritis, 50% [CCP p717]."
+        },
+        {
+            "q": "What is the real nutritional risk in older adults?",
+            "a": "Unbalanced diet [CCP p719]."
+        },
+        {
+            "q": "How much chewing effectiveness do complete dentures restore?",
+            "a": "Only 25% [CCP p719]."
+        },
+        {
+            "q": "Which deficiencies increase bacterial adhesion?",
+            "a": "Protein energy and vitamin A [CCP p720]."
+        },
+        {
+            "q": "What share of adults over 65 have depression?",
+            "a": "15% [CCP p721]."
+        },
+        {
+            "q": "How may depression mislead in the elderly?",
+            "a": "It may appear as memory deficit and be mistaken for dementia [CCP p721]."
+        },
+        {
+            "q": "How is alcohol related to periodontal disease?",
+            "a": "It correlates directly with clinical attachment loss [CCP p721]."
+        },
+        {
+            "q": "Is severe periodontal disease part of normal aging?",
+            "a": "No [CCP p721-p722]."
+        },
+        {
+            "q": "Why does periodontal prevalence rise with age?",
+            "a": "Cumulative progression over time, not susceptibility [CCP p722]."
+        },
+        {
+            "q": "Name the current risk factors.",
+            "a": "Age, smoking, diabetes, subgingival P. gingivalis and T. forsythia [CCP p722]."
+        },
+        {
+            "q": "What is apple coring?",
+            "a": "A collar of root caries around the cementoenamel junction [CCP p722]."
+        },
+        {
+            "q": "Why does root caries spread rather than cavitate?",
+            "a": "Dentinal sclerosis [CCP p722]."
+        },
+        {
+            "q": "What do dental visits correlate with?",
+            "a": "Having teeth, not age [CCP p723]."
+        }
+    ],
+    "emerg_ch45_xerostomia_assessment": [
+        {
+            "q": "How many medicines are linked with dry mouth?",
+            "a": "More than 500 [CCP p724]."
+        },
+        {
+            "q": "Name four drug groups causing xerostomia.",
+            "a": "Tricyclic antidepressants, antihistamines, antihypertensives, diuretics [CCP p724]."
+        },
+        {
+            "q": "What is the secretory reserve hypothesis?",
+            "a": "Older adults are more affected by drying drugs because their salivary reserve is lower [CCP p723-p724]."
+        },
+        {
+            "q": "What causes candidiasis?",
+            "a": "Overproliferation of Candida albicans [CCP p724]."
+        },
+        {
+            "q": "How is pseudomembranous candidiasis recognized?",
+            "a": "White lesions wipe off leaving erythema [CCP p724]."
+        },
+        {
+            "q": "Where is chronic atrophic candidiasis usual?",
+            "a": "Under a maxillary denture [CCP p724]."
+        },
+        {
+            "q": "What is the normal unstimulated whole saliva flow?",
+            "a": "0.5 to 1.2 ml/min [CCP p727]."
+        },
+        {
+            "q": "What is the normal stimulated flow?",
+            "a": "1.0 to 2.0 ml/min [CCP p727]."
+        },
+        {
+            "q": "How long is the tongue blade wetted?",
+            "a": "About 5 seconds [CCP p727]."
+        },
+        {
+            "q": "Which collector is used for the parotid?",
+            "a": "The modified Carlson-Crittenden collector [CCP p726]."
+        },
+        {
+            "q": "What does a smooth, glossy, painful tongue suggest?",
+            "a": "Vitamin B12 deficiency [CCP p725]."
+        },
+        {
+            "q": "When should a sore suggest oral cancer?",
+            "a": "When it does not heal in 1 to 2 weeks [CCP p725]."
+        },
+        {
+            "q": "What is OralCDx?",
+            "a": "A computer-assisted brush biopsy test for screening [CCP p725]."
+        },
+        {
+            "q": "What odds ratio goes with the IL-1 genotype?",
+            "a": "18.9 for severe periodontitis in nonsmokers [CCP p727]."
+        },
+        {
+            "q": "What are iatrogenic effects?",
+            "a": "Problems caused by treatment or its side effects [CCP p728]."
+        }
+    ],
+    "emerg_ch45_treatment_prevention": [
+        {
+            "q": "What form of periodontitis is usual in older adults?",
+            "a": "Chronic periodontitis [CCP p728]."
+        },
+        {
+            "q": "Does age affect healing or recurrence of periodontal disease?",
+            "a": "No [CCP p729]."
+        },
+        {
+            "q": "What is the cornerstone of the treatment plan?",
+            "a": "Care over cure [CCP p729]."
+        },
+        {
+            "q": "Which treatment approach is often first?",
+            "a": "Nonsurgical [CCP p729]."
+        },
+        {
+            "q": "Is age a contraindication to implants?",
+            "a": "Not by itself [CCP p729]."
+        },
+        {
+            "q": "Who responds best to surgery?",
+            "a": "Those able to maintain the surgical result [CCP p729]."
+        },
+        {
+            "q": "When is palliative supportive care best?",
+            "a": "Poor compliance or hygiene, or medical, mental or functional impairment [CCP p729]."
+        },
+        {
+            "q": "Which toothbrush helps limited dexterity?",
+            "a": "A lightweight electric toothbrush [CCP p729]."
+        },
+        {
+            "q": "Name the adverse effects of chlorhexidine.",
+            "a": "More calculus, altered taste, staining [CCP p729]."
+        },
+        {
+            "q": "What is the active ingredient of Periostat?",
+            "a": "Doxycycline hyclate [CCP p730]."
+        },
+        {
+            "q": "Why avoid Listerine with disulfiram?",
+            "a": "It contains 21.6% to 26.9% alcohol [CCP p730]."
+        },
+        {
+            "q": "Give three actions of fluoride.",
+            "a": "Lowers enamel solubility, promotes remineralization, kills plaque bacteria [CCP p730]."
+        },
+        {
+            "q": "How strong is prescription fluoride gel?",
+            "a": "5000 ppm fluoride ion [CCP p730]."
+        },
+        {
+            "q": "Name the four steps of tobacco cessation.",
+            "a": "Ask, advise, assist, arrange [CCP p730]."
+        },
+        {
+            "q": "What does CAGE stand for?",
+            "a": "Cut down, annoyed, guilty, eye opener [CCP p730-p731]."
+        },
+        {
+            "q": "How long is nicotine replacement used?",
+            "a": "6 to 12 weeks, not more than 6 months [CCP p730]."
+        },
+        {
+            "q": "By how much can oral care cut intensive care mortality and morbidity?",
+            "a": "42% [CCP p728]."
         }
     ]
 }

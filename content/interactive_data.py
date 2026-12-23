@@ -7104,6 +7104,116 @@ CLASSIFICATION_PRESETS = {
                 "summary": "HBV vaccine protects (CCP p709-p710)."
             }
         ]
+    },
+    "emerg_ch45_aging_periodontium": {
+        "title": "Tissue Changes with Age",
+        "types": [
+            {
+                "name": "Epithelium",
+                "badge": "Thin",
+                "hemodynamics": "Less keratin",
+                "summary": "Slower renewal from fewer progenitor cells (CCP p716)."
+            },
+            {
+                "name": "Ligament",
+                "badge": "Fewer fibers",
+                "hemodynamics": "Less vascular",
+                "summary": "Elasticity and mucopolysaccharides fall (CCP p716)."
+            },
+            {
+                "name": "Bone",
+                "badge": "Less dense",
+                "hemodynamics": "Less vascular",
+                "summary": "Resorption increases (CCP p716)."
+            },
+            {
+                "name": "Cementum",
+                "badge": "Thicker",
+                "hemodynamics": "Exception",
+                "summary": "The one tissue that gains (CCP p716)."
+            }
+        ]
+    },
+    "emerg_ch45_older_adult_status": {
+        "title": "Functional Categories",
+        "types": [
+            {
+                "name": "Functionally independent",
+                "badge": "Little or no help",
+                "hemodynamics": "Majority",
+                "summary": "Uses dental services like younger adults (CCP p718)."
+            },
+            {
+                "name": "Frail",
+                "badge": "Some help",
+                "hemodynamics": "Homebound included",
+                "summary": "Bathing, dressing and transport are limited (CCP p718)."
+            },
+            {
+                "name": "Functionally dependent",
+                "badge": "Total help",
+                "hemodynamics": "Institutional care",
+                "summary": "Depends on others for basic activities (CCP p718)."
+            }
+        ]
+    },
+    "emerg_ch45_xerostomia_assessment": {
+        "title": "Dry Mouth and Candida",
+        "types": [
+            {
+                "name": "Normal flow",
+                "badge": "0.5-1.2 ml/min",
+                "hemodynamics": "Unstimulated",
+                "summary": "Stimulated 1.0-2.0 (CCP p727)."
+            },
+            {
+                "name": "Xerostomia",
+                "badge": "0.0-0.2 ml/min",
+                "hemodynamics": "Drugs, radiation",
+                "summary": "Caries, candidiasis, dysphagia (CCP p724-p727)."
+            },
+            {
+                "name": "Pseudomembranous",
+                "badge": "White, wipes off",
+                "hemodynamics": "HIV, diabetes",
+                "summary": "Leaves erythema (CCP p724)."
+            },
+            {
+                "name": "Chronic atrophic",
+                "badge": "Red under denture",
+                "hemodynamics": "Poor hygiene",
+                "summary": "Angular cheilitis may coexist (CCP p724)."
+            }
+        ]
+    },
+    "emerg_ch45_treatment_prevention": {
+        "title": "Choosing Care in Older Adults",
+        "types": [
+            {
+                "name": "Healthy, good hygiene",
+                "badge": "Nonsurgical first",
+                "hemodynamics": "Surgery allowed",
+                "summary": "Implants are reliable (CCP p729)."
+            },
+            {
+                "name": "Frail or dependent",
+                "badge": "Palliative supportive care",
+                "hemodynamics": "Caregiver training",
+                "summary": "Comfort and function lead (CCP p729)."
+            },
+            {
+                "name": "Dry mouth",
+                "badge": "Fluoride, substitutes, xylitol",
+                "hemodynamics": "Avoid alcohol rinses",
+                "summary": "Root caries risk (CCP p730)."
+            },
+            {
+                "name": "Smoker or drinker",
+                "badge": "Ask, advise, assist, arrange",
+                "hemodynamics": "CAGE score 2",
+                "summary": "Refer for support (CCP p730)."
+            }
+        ]
     }
 }
 
@@ -16285,6 +16395,244 @@ COMPARISON_PAIRS = [
                 "Test HBsAg and anti-HBs"
             ]
         ]
+    },
+    {
+        "id": "comp_young_vs_aged_periodontium",
+        "title": "Young vs Aged Periodontium",
+        "table": [
+            [
+                "**Structure**",
+                "**Young**",
+                "**Aged**"
+            ],
+            [
+                "**Epithelium**",
+                "Normal thickness and keratin",
+                "Thin, less keratinized"
+            ],
+            [
+                "**Ligament**",
+                "Dense collagen, vascular",
+                "Fewer fibers, less elastic, less vascular"
+            ],
+            [
+                "**Alveolar bone**",
+                "Normal density",
+                "Less dense, more resorption"
+            ],
+            [
+                "**Cementum**",
+                "Thinner",
+                "Thicker"
+            ],
+            [
+                "**Healing**",
+                "Normal rate",
+                "Slower and reduced"
+            ]
+        ]
+    },
+    {
+        "id": "comp_intrinsic_vs_stochastic_change",
+        "title": "Intrinsic vs Stochastic Change",
+        "table": [
+            [
+                "**Feature**",
+                "**Intrinsic**",
+                "**Stochastic**"
+            ],
+            [
+                "**Site of the fault**",
+                "Progenitor cell number and renewal",
+                "Random damage within cells"
+            ],
+            [
+                "**Mechanism**",
+                "Gerontogenes, Hayflick's limit, telomeres",
+                "Glycosylation, cross-links, mutations, free radicals"
+            ],
+            [
+                "**Result**",
+                "Thin tissue, slow renewal",
+                "Stiff tissue, altered protein, waste"
+            ]
+        ]
+    },
+    {
+        "id": "comp_classic_vs_current_model_of_periodontal_disease",
+        "title": "Classic vs Current Model of Periodontal Disease",
+        "table": [
+            [
+                "**Feature**",
+                "**Classic**",
+                "**Current**"
+            ],
+            [
+                "**Who is affected**",
+                "Virtually all older adults",
+                "A small, high-risk group"
+            ],
+            [
+                "**Course**",
+                "Slow, continuous",
+                "Episodic, infrequent"
+            ],
+            [
+                "**Gingivitis**",
+                "Slowly becomes periodontitis",
+                "Few sites progress"
+            ],
+            [
+                "**Effect of age**",
+                "Susceptibility rises",
+                "Disease accumulates over time"
+            ]
+        ]
+    },
+    {
+        "id": "comp_frail_vs_functionally_dependent",
+        "title": "Frail vs Functionally Dependent",
+        "table": [
+            [
+                "**Feature**",
+                "**Frail**",
+                "**Functionally dependent**"
+            ],
+            [
+                "**Residence**",
+                "Community, with help",
+                "Institution, or at highest risk of it"
+            ],
+            [
+                "**Independence**",
+                "Some",
+                "None"
+            ],
+            [
+                "**Basic activities**",
+                "Help with some",
+                "Help with most or all"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pseudomembranous_vs_chronic_atrophic_candidiasis",
+        "title": "Pseudomembranous vs Chronic Atrophic Candidiasis",
+        "table": [
+            [
+                "**Feature**",
+                "**Pseudomembranous**",
+                "**Chronic atrophic**"
+            ],
+            [
+                "**Color**",
+                "White",
+                "Red"
+            ],
+            [
+                "**Wiping**",
+                "Comes off, leaving erythema",
+                "Nothing to wipe (red area)"
+            ],
+            [
+                "**Usual setting**",
+                "Diabetes, radiation, HIV",
+                "Under a maxillary denture, poor hygiene"
+            ],
+            [
+                "**Other form**",
+                "Not listed",
+                "Angular cheilitis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sialometry_vs_tongue_blade_test",
+        "title": "Sialometry vs Tongue Blade Test",
+        "table": [
+            [
+                "**Feature**",
+                "**Sialometry**",
+                "**Tongue blade**"
+            ],
+            [
+                "**Nature**",
+                "Quantitative",
+                "Less quantitative"
+            ],
+            [
+                "**Time**",
+                "5 to 15 minutes",
+                "About 5 seconds"
+            ],
+            [
+                "**Abnormal**",
+                "0.0-0.2 ml/min unstimulated",
+                "Only the tip is wet"
+            ]
+        ]
+    },
+    {
+        "id": "comp_chlorhexidine_vs_listerine",
+        "title": "Chlorhexidine vs Listerine",
+        "table": [
+            [
+                "**Feature**",
+                "**Chlorhexidine**",
+                "**Listerine**"
+            ],
+            [
+                "**Nature**",
+                "Cationic bisbiguanide",
+                "Methyl salicylate and essential oils"
+            ],
+            [
+                "**Access**",
+                "Prescription",
+                "Over the counter"
+            ],
+            [
+                "**Main drawback**",
+                "Stain, taste, calculus",
+                "21.6% to 26.9% alcohol"
+            ],
+            [
+                "**Avoid or caution**",
+                "Use longer than 6 months not well studied",
+                "Disulfiram, dry mouth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_cage_vs_mast",
+        "title": "CAGE vs MAST",
+        "table": [
+            [
+                "**Feature**",
+                "**CAGE**",
+                "**MAST**"
+            ],
+            [
+                "**Items**",
+                "Four questions",
+                "Self-administered questionnaire"
+            ],
+            [
+                "**Cutoff**",
+                "2 in the elderly",
+                "5"
+            ],
+            [
+                "**Sensitivity**",
+                "About 50%",
+                "50% to 70%"
+            ],
+            [
+                "**Specificity**",
+                "Over 90%",
+                "Above 90%"
+            ]
+        ]
     }
 ]
 
@@ -17667,6 +18015,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "The patient attends three times a week.",
         "diagnosis": "Hemodialysis patient.",
         "viva_pearl": "Treat the day after dialysis; no cuff on that arm (CCP p701-p702)."
+    },
+    {
+        "id": "spot_root_caries_collar",
+        "title": "Collar of Caries around the Cementoenamel Junction",
+        "clue": "An older adult with recession, dry mouth and several medicines.",
+        "diagnosis": "Active four-surface root caries (apple coring).",
+        "viva_pearl": "Dentinal sclerosis makes it spread rather than cavitate (CCP p722)."
+    },
+    {
+        "id": "spot_tongue_blade_dry",
+        "title": "Tongue Blade Wet Only at the Tip",
+        "clue": "Held in the sublingual area for about 5 seconds.",
+        "diagnosis": "Xerostomia.",
+        "viva_pearl": "Confirm by sialometry; normal whole saliva is 0.5 to 1.2 ml/min (CCP p726-p727)."
     }
 ]
 
