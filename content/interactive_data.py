@@ -5950,6 +5950,170 @@ CLASSIFICATION_PRESETS = {
                 "summary": "No cure (CCP p380)."
             }
         ]
+    },
+    "dx_ch35_principles_history_first_visit": {
+        "title": "Types of Periodontitis at a Glance (Table 35-1)",
+        "types": [
+            {
+                "name": "Chronic",
+                "badge": "35 years and over",
+                "hemodynamics": "Slow, much calculus",
+                "summary": "Very good response (CCP p581)."
+            },
+            {
+                "name": "Aggressive",
+                "badge": "20 to 35 years",
+                "hemodynamics": "Rapid, no fixed pattern",
+                "summary": "Variable response (CCP p581)."
+            },
+            {
+                "name": "Prepubertal",
+                "badge": "Under 11 years",
+                "hemodynamics": "Primary molars and incisors",
+                "summary": "Poor response (CCP p581)."
+            },
+            {
+                "name": "Localized aggressive",
+                "badge": "11 to 19 years",
+                "hemodynamics": "First molars and incisors",
+                "summary": "Good response (CCP p581)."
+            },
+            {
+                "name": "Necrotizing ulcerative",
+                "badge": "15 to 35 years",
+                "hemodynamics": "Rapid, scanty calculus",
+                "summary": "Variable response (CCP p581)."
+            }
+        ]
+    },
+    "dx_ch35_examination_of_teeth": {
+        "title": "Grades of Tooth Mobility and Wasting",
+        "types": [
+            {
+                "name": "Grade I",
+                "badge": "Mobility",
+                "hemodynamics": "Slightly more than normal",
+                "summary": "Hold with two instruments (CCP p586)."
+            },
+            {
+                "name": "Grade II",
+                "badge": "Mobility",
+                "hemodynamics": "Moderately more than normal",
+                "summary": "Usually faciolingual (CCP p586)."
+            },
+            {
+                "name": "Grade III",
+                "badge": "Mobility",
+                "hemodynamics": "Severe, with vertical displacement",
+                "summary": "Faciolingual and mesiodistal (CCP p586)."
+            },
+            {
+                "name": "Erosion",
+                "badge": "Wasting",
+                "hemodynamics": "Cervical wedge",
+                "summary": "Cause unknown (CCP p584)."
+            },
+            {
+                "name": "Abrasion",
+                "badge": "Wasting",
+                "hemodynamics": "Toothbrush, clasps",
+                "summary": "Starts on cementum (CCP p585)."
+            },
+            {
+                "name": "Attrition",
+                "badge": "Wasting",
+                "hemodynamics": "Facets",
+                "summary": "Tooth contact (CCP p585)."
+            },
+            {
+                "name": "Abfraction",
+                "badge": "Wasting",
+                "hemodynamics": "Tooth flexure",
+                "summary": "Cervical microfractures (CCP p586)."
+            }
+        ]
+    },
+    "dx_ch35_pocket_probing_attachment": {
+        "title": "What Each Clinical Measurement Tells You",
+        "types": [
+            {
+                "name": "Probing depth",
+                "badge": "Margin to probe tip",
+                "hemodynamics": "0.75 N force",
+                "summary": "Changes with the margin (CCP p592)."
+            },
+            {
+                "name": "Attachment level",
+                "badge": "Junction to pocket base",
+                "hemodynamics": "Fixed point",
+                "summary": "True destruction (CCP p593)."
+            },
+            {
+                "name": "Bleeding on probing",
+                "badge": "Recheck 30 to 60 seconds",
+                "hemodynamics": "Absence means stability",
+                "summary": "Early sign (CCP p593)."
+            },
+            {
+                "name": "Recession",
+                "badge": "Junction to gingival crest",
+                "hemodynamics": "Add to pocket depth",
+                "summary": "Measured with a probe (CCP p594)."
+            },
+            {
+                "name": "Attached gingiva",
+                "badge": "Gingiva minus pocket",
+                "hemodynamics": "Stretch the lip",
+                "summary": "Insufficient if margin moves (CCP p594)."
+            },
+            {
+                "name": "Suppuration",
+                "badge": "3% to 5% of sites",
+                "hemodynamics": "Roll finger to crown",
+                "summary": "Weak indicator alone (CCP p594)."
+            }
+        ]
+    },
+    "dx_ch35_abscess_laboratory_psr": {
+        "title": "PSR Codes",
+        "types": [
+            {
+                "name": "Code 0",
+                "badge": "Band visible",
+                "hemodynamics": "Healthy",
+                "summary": "Preventive care (CCP p598)."
+            },
+            {
+                "name": "Code 1",
+                "badge": "Band visible",
+                "hemodynamics": "Bleeding only",
+                "summary": "Plaque removal, hygiene (CCP p598)."
+            },
+            {
+                "name": "Code 2",
+                "badge": "Band visible",
+                "hemodynamics": "Calculus or defective margin",
+                "summary": "Remove and correct (CCP p598-p599)."
+            },
+            {
+                "name": "Code 3",
+                "badge": "Band partly hidden",
+                "hemodynamics": "Chart the sextant",
+                "summary": "Two sextants: full mouth (CCP p599)."
+            },
+            {
+                "name": "Code 4",
+                "badge": "Band disappears",
+                "hemodynamics": "Over 5.5 mm",
+                "summary": "Full-mouth examination (CCP p599)."
+            },
+            {
+                "name": "Asterisk",
+                "badge": "Added to the code",
+                "hemodynamics": "Furcation, mobility, mucogingival, recession",
+                "summary": "3.5 mm or more (CCP p599)."
+            }
+        ]
     }
 }
 
@@ -13208,6 +13372,262 @@ COMPARISON_PAIRS = [
                 "Synergistic in Halita"
             ]
         ]
+    },
+    {
+        "id": "comp_provisional_vs_differential_vs_final_diagnosis",
+        "title": "Provisional vs Differential vs Final Diagnosis",
+        "table": [
+            [
+                "**Feature**",
+                "**Provisional**",
+                "**Differential**",
+                "**Final**"
+            ],
+            [
+                "**Based on**",
+                "History and clinical examination",
+                "Shared clinical findings",
+                "History, examination, laboratory data"
+            ],
+            [
+                "**Purpose**",
+                "Working label",
+                "Separate similar conditions",
+                "Nature and cause of the disease"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sensitivity_vs_specificity_of_a_diagnostic_test",
+        "title": "Sensitivity vs Specificity of a Diagnostic Test",
+        "table": [
+            [
+                "**Feature**",
+                "**Sensitivity**",
+                "**Specificity**"
+            ],
+            [
+                "**Ability**",
+                "Detect the disease whenever present",
+                "Clearly differentiate one disease from another"
+            ]
+        ]
+    },
+    {
+        "id": "comp_intraoral_series_vs_panoramic_radiograph_in_periodontal_diagnosis",
+        "title": "Intraoral Series vs Panoramic Radiograph in Periodontal Diagnosis",
+        "table": [
+            [
+                "**Feature**",
+                "**Intraoral series**",
+                "**Panoramic**"
+            ],
+            [
+                "**Films**",
+                "At least 14 plus 4 bite-wings",
+                "One survey view"
+            ],
+            [
+                "**Best use**",
+                "Periodontal diagnosis and treatment planning",
+                "Anomalies, lesions, fractures, mass screening"
+            ],
+            [
+                "**Bone loss**",
+                "In detail",
+                "Overall distribution and severity only"
+            ]
+        ]
+    },
+    {
+        "id": "comp_erosion_vs_abrasion_vs_attrition_vs_abfraction",
+        "title": "Erosion vs Abrasion vs Attrition vs Abfraction",
+        "table": [
+            [
+                "**Feature**",
+                "**Erosion**",
+                "**Abrasion**",
+                "**Attrition**",
+                "**Abfraction**"
+            ],
+            [
+                "**Cause**",
+                "Unknown; acids, friction suggested",
+                "Mechanical wear other than mastication",
+                "Functional contact with opposing teeth",
+                "Occlusal load, tooth flexure"
+            ],
+            [
+                "**Site**",
+                "Cervical, facial",
+                "Exposed cementum near the cementoenamel junction",
+                "Incisal, occlusal, approximal",
+                "Cervical"
+            ],
+            [
+                "**Shape**",
+                "Sharply defined wedge",
+                "Saucer or wedge, ditching",
+                "Flat facets, cupped-out surface",
+                "Microfractures and substance loss"
+            ]
+        ]
+    },
+    {
+        "id": "comp_initial_vs_secondary_stage_of_tooth_mobility",
+        "title": "Initial vs Secondary Stage of Tooth Mobility",
+        "table": [
+            [
+                "**Feature**",
+                "**Initial (intrasocket)**",
+                "**Secondary**"
+            ],
+            [
+                "**Force**",
+                "About 100 g",
+                "500 g"
+            ],
+            [
+                "**Tissue**",
+                "Periodontal ligament",
+                "Alveolar bone, elastic deformation"
+            ],
+            [
+                "**Movement**",
+                "0.05 to 0.10 mm",
+                "8 to 200 micrometers by tooth type"
+            ]
+        ]
+    },
+    {
+        "id": "comp_pocket_depth_vs_level_of_attachment",
+        "title": "Pocket Depth vs Level of Attachment",
+        "table": [
+            [
+                "**Feature**",
+                "**Pocket depth**",
+                "**Level of attachment**"
+            ],
+            [
+                "**From base of pocket to**",
+                "Gingival margin",
+                "Fixed point, cementoenamel junction"
+            ],
+            [
+                "**Changes when**",
+                "Margin moves, even without treatment",
+                "Attachment is gained or lost"
+            ],
+            [
+                "**Shows destruction**",
+                "May be unrelated",
+                "Better indication"
+            ]
+        ]
+    },
+    {
+        "id": "comp_biologic_depth_vs_probing_depth",
+        "title": "Biologic Depth vs Probing Depth",
+        "table": [
+            [
+                "**Feature**",
+                "**Biologic (histologic)**",
+                "**Probing (clinical)**"
+            ],
+            [
+                "**Meaning**",
+                "Margin to coronal end of junctional epithelium",
+                "Distance the probe penetrates"
+            ],
+            [
+                "**Measured in**",
+                "Histologic sections",
+                "The patient"
+            ],
+            [
+                "**Affected by force and inflammation**",
+                "No",
+                "Yes"
+            ]
+        ]
+    },
+    {
+        "id": "comp_active_vs_inactive_periodontal_lesion",
+        "title": "Active vs Inactive Periodontal Lesion",
+        "table": [
+            [
+                "**Feature**",
+                "**Active**",
+                "**Inactive**"
+            ],
+            [
+                "**Bleeding on probing**",
+                "Readily",
+                "Little or none"
+            ],
+            [
+                "**Gingival fluid**",
+                "Large amounts, exudate",
+                "Minimal"
+            ],
+            [
+                "**Bacteria**",
+                "Spirochetes, motile forms",
+                "Coccoid cells"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periodontal_abscess_vs_gingival_abscess",
+        "title": "Periodontal Abscess vs Gingival Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Periodontal abscess**",
+                "**Gingival abscess**"
+            ],
+            [
+                "**Site**",
+                "Supporting periodontal structures",
+                "Marginal gingiva"
+            ],
+            [
+                "**History**",
+                "Chronic destructive periodontitis",
+                "Previously disease-free area"
+            ],
+            [
+                "**Cause**",
+                "Pocket",
+                "Foreign material forced into gingiva"
+            ]
+        ]
+    },
+    {
+        "id": "comp_acute_vs_chronic_periodontal_abscess",
+        "title": "Acute vs Chronic Periodontal Abscess",
+        "table": [
+            [
+                "**Feature**",
+                "**Acute**",
+                "**Chronic**"
+            ],
+            [
+                "**Appearance**",
+                "Ovoid, red, shiny swelling",
+                "Sinus, beadlike granulation"
+            ],
+            [
+                "**Symptoms**",
+                "Throbbing pain, tenderness, mobility, lymphadenitis",
+                "Usually none; dull pain, wish to grind"
+            ],
+            [
+                "**Pus**",
+                "Expressed from the margin",
+                "Intermittent exudation"
+            ]
+        ]
     }
 ]
 
@@ -14373,6 +14793,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "The tip responds to sulfides in the pocket.",
         "diagnosis": "Diamond probe (Perio 2000).",
         "viva_pearl": "Can be placed on the tongue too (ECP p159)."
+    },
+    {
+        "id": "spot_psr_probe_ball_tip",
+        "title": "Probe With a Small Ball Tip and One Colored Band",
+        "clue": "The band runs from 3.5 to 5.5 mm.",
+        "diagnosis": "Periodontal Screening and Recording probe.",
+        "viva_pearl": "Ball tip 0.5 mm; six sextants (CCP p598)."
+    },
+    {
+        "id": "spot_reversed_occlusal_plane",
+        "title": "Lower Occlusal Surfaces Sloping Toward the Cheek",
+        "clue": "The third molars look normal.",
+        "diagnosis": "Reversed occlusal plane from advanced attrition.",
+        "viva_pearl": "Maxillary surfaces slope lingually (CCP p585)."
+    },
+    {
+        "id": "spot_silver_points_pockets",
+        "title": "Metal Points Standing in Pockets on a Radiograph",
+        "clue": "They mark the base of each pocket.",
+        "diagnosis": "Calibrated silver points.",
+        "viva_pearl": "Useful for single pockets and research (CCP p591)."
+    },
+    {
+        "id": "spot_two_handle_mobility",
+        "title": "Tooth Held Between a Metal Handle and a Finger",
+        "clue": "The operator pushes in all directions.",
+        "diagnosis": "Clinical test of tooth mobility.",
+        "viva_pearl": "Grade III adds vertical displacement (CCP p586)."
+    },
+    {
+        "id": "spot_beadlike_sinus_mass",
+        "title": "Small Pink Bead on the Gingiva Beside a Root",
+        "clue": "A probe enters it at a pinpoint opening.",
+        "diagnosis": "Sinus orifice of a chronic periodontal abscess.",
+        "viva_pearl": "Usually no symptoms (CCP p595)."
     }
 ]
 

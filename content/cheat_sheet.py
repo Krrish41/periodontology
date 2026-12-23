@@ -1415,6 +1415,29 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Halimeter and mercaptan | Measures both sulfides `[p375]` | Mercaptan not easily recorded `[p158]` | Differs |
 | Kidney odor | Ammonium-like `[p373]`; fish `[p375]` | Fish `[p157]` | Differs inside CCP |
 | Odor power | Text: others need 25 to 100 times `[p373]` | Not stated | CCP Table 19-1 gives butyrate 10, skatole 8 `[p374]` |"""
+            },
+            {
+                "title": "58. Diagnosis, Ch 35 Clinical Diagnosis: Numbers, Codes & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Intraoral survey | **14** films + **4** bite-wings (minimum) | `[CCP p582]` |
+| Mobility, stage 1 | **100 g**, **0.05-0.10 mm** | `[CCP p586]` |
+| Mobility, stage 2 at **500 g** | Incisor 100-200, canine 50-90, premolar 8-10, molar 40-80 micrometers | `[CCP p586]` |
+| Probing force | **0.75 N** | `[CCP p592; ECP p308]` |
+| Probe beyond junctional epithelium | **0.3 mm** | `[CCP p592]` |
+| Interexaminer error | **2.1 mm**, average **1.5 mm** | `[CCP p592]` |
+| Delayed bleeding | **30 to 60 s** | `[CCP p593]` |
+| Suppuration | **3% to 5%** of diseased sites | `[CCP p594]` |
+| PSR probe | Ball **0.5 mm**, band **3.5 to 5.5 mm** | `[CCP p598]` |
+| Significant wear facet | **92%** of adults | `[CCP p585]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Survey films | Text: at least 14 + 4; Figure 35-1: 16 + 4 `[p582-p583]` | IOPA, OPG `[p304]` | Differs inside CCP |
+| Probe in healthy sulcus | Two thirds (dogs); Figure 35-18: one-third to half `[p592]` | Not stated | Differs inside CCP |
+| Types of periodontitis | Chronic, aggressive, prepubertal, LAP, NUP `[p581]` | Chronic adult, aggressive, refractory/recurrent `[p304]` | Both kept |
+| Best seen on radiographs alone | Early abscess shows no change `[p597]` | Key: periodontal abscess `[p308]` | ECP key doubtful |
+| Furcation grades | See Ch 68 | "I, II, III and V" `[p304]` | ECP misprint likely |"""
             }
         ],
         "comparisons": [],

@@ -10392,6 +10392,256 @@ _SCHEMATICS = {
 <text x="476.0" y="298.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Look for tonsil, lung, gut</text>
 <text x="476.0" y="310.0" font-size="8.5" fill="#1e293b" text-anchor="middle">or metabolic disease</text>
 <text x="320" y="340" font-size="9" fill="#64748b" text-anchor="middle">Percentages are reductions in sulfur gas; full-mouth disinfection is by organoleptic rating</text>
+</svg>""",
+    "dx_ch35_principles_history_first_visit": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From History to Treatment Plan (after ECP p303-p305, CCP p580-p583)</text>
+<rect x="20" y="44" width="190" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="60.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">1. History</text>
+<text x="115.0" y="72.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Complaint, illness, dental,</text>
+<text x="115.0" y="84.0" font-size="8.5" fill="#1e293b" text-anchor="middle">medical, family, habits</text>
+<line x1="115" y1="93" x2="115" y2="105" stroke="#475569" stroke-width="1.6"/>
+<polygon points="115.0,105.0 117.9,98.6 112.1,98.6" fill="#475569"/>
+<rect x="20" y="106" width="190" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="128.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Examination</text>
+<text x="115.0" y="140.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Extraoral and intraoral</text>
+<line x1="115" y1="155" x2="115" y2="167" stroke="#475569" stroke-width="1.6"/>
+<polygon points="115.0,167.0 117.9,160.6 112.1,160.6" fill="#475569"/>
+<rect x="20" y="168" width="190" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="190.2" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. Investigations</text>
+<text x="115.0" y="202.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Radiographs, blood, biopsy</text>
+<line x1="115" y1="217" x2="115" y2="229" stroke="#475569" stroke-width="1.6"/>
+<polygon points="115.0,229.0 117.9,222.6 112.1,222.6" fill="#475569"/>
+<rect x="20" y="230" width="190" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="252.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">4. Diagnosis</text>
+<text x="115.0" y="264.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Type, extent, severity, cause</text>
+<line x1="115" y1="279" x2="115" y2="291" stroke="#475569" stroke-width="1.6"/>
+<polygon points="115.0,291.0 117.9,284.6 112.1,284.6" fill="#475569"/>
+<rect x="20" y="292" width="190" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="115.0" y="314.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">5. Treatment plan</text>
+<text x="115.0" y="326.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Emergency, Phases I to IV</text>
+<line x1="212" y1="130" x2="246" y2="88" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="246.0,88.0 239.8,91.2 244.2,94.8" fill="#0369a1"/>
+<line x1="212" y1="130" x2="246" y2="176" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="246.0,176.0 244.5,169.2 239.9,172.6" fill="#0369a1"/>
+<rect x="250" y="50" width="170" height="76" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="335.0" y="74.8" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Extraoral</text>
+<text x="335.0" y="86.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Face symmetry, lips</text>
+<text x="335.0" y="98.2" font-size="8.5" fill="#1e293b" text-anchor="middle">TMJ: clicking, deviation</text>
+<text x="335.0" y="109.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Lymph nodes</text>
+<rect x="250" y="142" width="170" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="335.0" y="165.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Intraoral</text>
+<text x="335.0" y="177.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Soft tissue</text>
+<text x="335.0" y="189.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Hard tissue</text>
+<line x1="422" y1="164" x2="446" y2="98" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="446.0,98.0 441.1,103.0 446.5,105.0" fill="#0369a1"/>
+<line x1="422" y1="180" x2="446" y2="212" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="446.0,212.0 444.4,205.2 439.9,208.6" fill="#0369a1"/>
+<rect x="450" y="50" width="176" height="98" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="538.0" y="80.0" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Soft tissue</text>
+<text x="538.0" y="92.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Mucosa, palate, tongue</text>
+<text x="538.0" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Gingiva: color, contour,</text>
+<text x="538.0" y="115.0" font-size="8.5" fill="#1e293b" text-anchor="middle">consistency, bleeding</text>
+<text x="538.0" y="126.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Pockets, mucogingival</text>
+<rect x="450" y="162" width="176" height="98" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="538.0" y="192.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Hard tissue</text>
+<text x="538.0" y="204.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Caries, restorations</text>
+<text x="538.0" y="215.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Contacts, wasting</text>
+<text x="538.0" y="227.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Mobility, furcation</text>
+<text x="538.0" y="238.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Migration, fremitus</text>
+<rect x="250" y="282" width="376" height="58" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="438.0" y="303.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Between the two visits</text>
+<text x="438.0" y="315.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Match casts with radiographs; mark plunger cusps and contacts</text>
+<text x="438.0" y="327.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Clinical findings stay the basis for diagnosis</text>
+<text x="320" y="362" font-size="9" fill="#64748b" text-anchor="middle">Survey: at least 14 intraoral films and 4 bite-wings</text>
+</svg>""",
+    "dx_ch35_examination_of_teeth": """<svg viewBox="0 0 640 446" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="446" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Forms of Wasting and the Test of Mobility (after CCP p584-p586)</text>
+<path d="M64,112 L73,182 Q84,196 95,182 L104,112 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M64,112 Q54,80 66,62 Q84,74 102,62 Q114,80 104,112 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M58,98 L74,105 L63,112 Z" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="84" y="212" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Erosion</text>
+<text x="84" y="226" font-size="9" fill="#1e293b" text-anchor="middle">Cervical wedge</text>
+<text x="84" y="238" font-size="9" fill="#1e293b" text-anchor="middle">Cause not known</text>
+<path d="M220,112 L229,182 Q240,196 251,182 L260,112 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M220,112 Q210,80 222,62 Q240,74 258,62 Q270,80 260,112 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M220,113 Q236,124 222,134 Z" fill="#f8fafc" stroke="#b45309" stroke-width="1.8"/>
+<rect x="184" y="117" width="26" height="10" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="2"/>
+<line x1="170" y1="122" x2="184" y2="122" stroke="#b45309" stroke-width="3"/>
+<text x="240" y="212" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">Abrasion</text>
+<text x="240" y="226" font-size="9" fill="#1e293b" text-anchor="middle">Brush, clasp</text>
+<text x="240" y="238" font-size="9" fill="#1e293b" text-anchor="middle">Starts on cementum</text>
+<path d="M376,112 L385,182 Q396,196 407,182 L416,112 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M376,112 Q366,80 378,62 Q396,74 414,62 Q426,80 416,112 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<rect x="369" y="56" width="54" height="20" fill="#f8fafc" stroke="#f8fafc" stroke-width="1.2" rx="0"/>
+<line x1="372" y1="77" x2="420" y2="77" stroke="#0369a1" stroke-width="3"/>
+<text x="396" y="212" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Attrition</text>
+<text x="396" y="226" font-size="9" fill="#1e293b" text-anchor="middle">Tooth contact</text>
+<text x="396" y="238" font-size="9" fill="#1e293b" text-anchor="middle">Flat shiny facet</text>
+<path d="M532,112 L541,182 Q552,196 563,182 L572,112 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M532,112 Q522,80 534,62 Q552,74 570,62 Q582,80 572,112 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<line x1="586" y1="50" x2="566" y2="66" stroke="#6d28d9" stroke-width="2.2"/>
+<polygon points="566.0,66.0 572.8,64.2 569.2,59.8" fill="#6d28d9"/>
+<path d="M531,106 L544,111 L532,117" fill="#f8fafc" stroke="#6d28d9" stroke-width="1.8"/>
+<line x1="544" y1="111" x2="551" y2="108" stroke="#6d28d9" stroke-width="1"/>
+<line x1="544" y1="111" x2="551" y2="116" stroke="#6d28d9" stroke-width="1"/>
+<text x="552" y="212" font-size="11" fill="#6d28d9" text-anchor="middle" font-weight="bold">Abfraction</text>
+<text x="552" y="226" font-size="9" fill="#1e293b" text-anchor="middle">Load and flexure</text>
+<text x="552" y="238" font-size="9" fill="#1e293b" text-anchor="middle">Microfractures</text>
+<line x1="16" y1="250" x2="624" y2="250" stroke="#cbd5e1" stroke-width="1.4"/>
+<path d="M80,316 L89,386 Q100,400 111,386 L120,316 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M80,316 Q70,284 82,266 Q100,278 118,266 Q130,284 120,316 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<line x1="40" y1="262" x2="78" y2="300" stroke="#475569" stroke-width="6"/>
+<line x1="160" y1="262" x2="122" y2="300" stroke="#475569" stroke-width="6"/>
+<line x1="70" y1="372" x2="40" y2="372" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="40.0,372.0 46.4,374.9 46.4,369.1" fill="#b91c1c"/>
+<line x1="130" y1="372" x2="160" y2="372" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="160.0,372.0 153.6,369.1 153.6,374.9" fill="#b91c1c"/>
+<text x="100" y="412" font-size="9" fill="#1e293b" text-anchor="middle">Two metal handles</text>
+<rect x="196" y="262" width="200" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="296.0" y="285.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Stage 1: in the ligament</text>
+<text x="296.0" y="297.5" font-size="8.5" fill="#1e293b" text-anchor="middle">About 100 g</text>
+<text x="296.0" y="309.0" font-size="8.5" fill="#1e293b" text-anchor="middle">0.05 to 0.10 mm</text>
+<rect x="196" y="332" width="200" height="82" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="296.0" y="359.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Stage 2: bone bends</text>
+<text x="296.0" y="371.8" font-size="8.5" fill="#1e293b" text-anchor="middle">500 g, in micrometers</text>
+<text x="296.0" y="383.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Incisor 100-200, canine 50-90</text>
+<text x="296.0" y="394.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Premolar 8-10, molar 40-80</text>
+<rect x="412" y="262" width="212" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="282.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Grade I</text>
+<text x="518.0" y="294.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Slightly more than normal</text>
+<rect x="412" y="314" width="212" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="334.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Grade II</text>
+<text x="518.0" y="346.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Moderately more than normal</text>
+<rect x="412" y="366" width="212" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="383.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Grade III</text>
+<text x="518.0" y="395.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Faciolingual and mesiodistal,</text>
+<text x="518.0" y="407.0" font-size="8.5" fill="#1e293b" text-anchor="middle">plus vertical displacement</text>
+<text x="320" y="436" font-size="9" fill="#64748b" text-anchor="middle">Mobility is greatest on arising; incisors move most</text>
+</svg>""",
+    "dx_ch35_pocket_probing_attachment": """<svg viewBox="0 0 640 442" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="442" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Same Pocket Depth, Three Attachment Losses (after CCP p592-p594, ECP p308)</text>
+<path d="M118,164 L160,164 L160,278 L106,278 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M116,152 L124,107 Q132,97 140,112 L160,154 L160,164 L117,164 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M74,128 L86,254 Q96,270 106,254 L118,128 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M74,128 Q64,92 78,70 Q96,84 114,70 Q128,92 118,128 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<line x1="56" y1="128" x2="118" y2="128" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="54" y="132" font-size="9" fill="#b91c1c" text-anchor="end" font-weight="bold">CEJ</text>
+<line x1="178" y1="104" x2="178" y2="152" stroke="#0369a1" stroke-width="1.8"/>
+<polygon points="178.0,152.0 180.9,145.6 175.1,145.6" fill="#0369a1"/>
+<line x1="142" y1="104" x2="182" y2="104" stroke="#0369a1" stroke-width="1"/>
+<line x1="120" y1="152" x2="182" y2="152" stroke="#0369a1" stroke-width="1"/>
+<text x="186" y="131.0" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">6</text>
+<text x="106" y="54" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Margin on the crown</text>
+<rect x="16" y="292" width="180" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="106.0" y="315.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Depth minus crown part</text>
+<text x="106.0" y="327.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Attachment loss 6 - 3 = 3 mm</text>
+<path d="M326,188 L368,188 L368,278 L314,278 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M324,176 L328,131 Q340,121 348,136 L368,178 L368,188 L325,188 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M282,128 L294,254 Q304,270 314,254 L326,128 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M282,128 Q272,92 286,70 Q304,84 322,70 Q336,92 326,128 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<line x1="264" y1="128" x2="326" y2="128" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="262" y="132" font-size="9" fill="#b91c1c" text-anchor="end" font-weight="bold">CEJ</text>
+<line x1="386" y1="128" x2="386" y2="176" stroke="#0369a1" stroke-width="1.8"/>
+<polygon points="386.0,176.0 388.9,169.6 383.1,169.6" fill="#0369a1"/>
+<line x1="350" y1="128" x2="390" y2="128" stroke="#0369a1" stroke-width="1"/>
+<line x1="328" y1="176" x2="390" y2="176" stroke="#0369a1" stroke-width="1"/>
+<text x="394" y="155.0" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">6</text>
+<text x="314" y="54" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Margin at the junction</text>
+<rect x="224" y="292" width="180" height="50" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="314.0" y="315.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Equals the depth</text>
+<text x="314.0" y="327.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Attachment loss 6 = 6 mm</text>
+<path d="M534,204 L576,204 L576,278 L522,278 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
+<path d="M532,192 L536,147 Q548,137 556,152 L576,194 L576,204 L533,204 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M490,128 L502,254 Q512,270 522,254 L534,128 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M490,128 Q480,92 494,70 Q512,84 530,70 Q544,92 534,128 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<line x1="472" y1="128" x2="534" y2="128" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="470" y="132" font-size="9" fill="#b91c1c" text-anchor="end" font-weight="bold">CEJ</text>
+<line x1="594" y1="144" x2="594" y2="192" stroke="#0369a1" stroke-width="1.8"/>
+<polygon points="594.0,192.0 596.9,185.6 591.1,185.6" fill="#0369a1"/>
+<line x1="558" y1="144" x2="598" y2="144" stroke="#0369a1" stroke-width="1"/>
+<line x1="536" y1="192" x2="598" y2="192" stroke="#0369a1" stroke-width="1"/>
+<text x="602" y="171.0" font-size="11" fill="#0369a1" text-anchor="start" font-weight="bold">6</text>
+<text x="522" y="54" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Margin on the root</text>
+<rect x="432" y="292" width="180" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="522.0" y="315.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Depth plus recession</text>
+<text x="522.0" y="327.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Attachment loss 6 + 2 = 8 mm</text>
+<rect x="16" y="356" width="296" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="164.0" y="377.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Attached gingiva</text>
+<text x="164.0" y="389.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Margin to mucogingival line, minus pocket depth</text>
+<text x="164.0" y="401.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Too little if the margin moves on stretching</text>
+<rect x="328" y="356" width="296" height="58" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="476.0" y="377.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Where the probe stops</text>
+<text x="476.0" y="389.5" font-size="8.5" fill="#1e293b" text-anchor="middle">0.3 mm into connective tissue in a pocket</text>
+<text x="476.0" y="401.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Force 0.75 N; recheck bleeding at 30 to 60 s</text>
+<text x="320" y="432" font-size="9" fill="#64748b" text-anchor="middle">Arrow: 6 mm pocket depth. The 3 mm crown example is illustrative; 6 + 2 = 8 mm is printed in ECP</text>
+</svg>""",
+    "dx_ch35_abscess_laboratory_psr": """<svg viewBox="0 0 640 394" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="394" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Screening and Recording Codes (after CCP p598-p599)</text>
+<path d="M34,78 Q26,118 36,136 L50,256 L28,256 L26,78 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M66,256 L66,158 L80,138 Q96,128 108,148 L112,256 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<rect x="54" y="62" width="5" height="88" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="1"/>
+<rect x="53" y="90" width="7" height="24" fill="#0f172a" stroke="#0f172a" stroke-width="1.2" rx="1"/>
+<circle cx="56.5" cy="152" r="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<line x1="24" y1="136" x2="112" y2="136" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="72" y="50" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Code 0</text>
+<text x="72" y="274" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Healthy</text>
+<text x="72" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Prevention</text>
+<path d="M158,78 Q150,118 160,136 L174,256 L152,256 L150,78 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M190,256 L190,158 L204,138 Q220,128 232,148 L236,256 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<rect x="178" y="62" width="5" height="88" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="1"/>
+<rect x="177" y="90" width="7" height="24" fill="#0f172a" stroke="#0f172a" stroke-width="1.2" rx="1"/>
+<circle cx="180.5" cy="152" r="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<circle cx="206" cy="130" r="4" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<line x1="148" y1="136" x2="236" y2="136" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="196" y="50" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Code 1</text>
+<text x="196" y="274" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Bleeding</text>
+<text x="196" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Plaque removal</text>
+<path d="M282,78 Q274,118 284,136 L298,256 L276,256 L274,78 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M314,256 L314,158 L328,138 Q344,128 356,148 L360,256 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<rect x="302" y="62" width="5" height="88" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="1"/>
+<rect x="301" y="90" width="7" height="24" fill="#0f172a" stroke="#0f172a" stroke-width="1.2" rx="1"/>
+<circle cx="304.5" cy="152" r="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<circle cx="330" cy="130" r="4" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2"/>
+<path d="M284,132 Q294,138 286,150 Z" fill="#a16207" stroke="#713f12" stroke-width="1.4"/>
+<line x1="272" y1="136" x2="360" y2="136" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="320" y="50" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">Code 2</text>
+<text x="320" y="274" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Calculus, margin</text>
+<text x="320" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Remove, correct</text>
+<path d="M406,78 Q398,118 408,136 L422,256 L400,256 L398,78 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M438,256 L438,190 L452,138 Q468,128 480,148 L484,256 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<rect x="426" y="62" width="5" height="120" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="1"/>
+<rect x="425" y="122" width="7" height="24" fill="#0f172a" stroke="#0f172a" stroke-width="1.2" rx="1"/>
+<circle cx="428.5" cy="184" r="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<line x1="396" y1="136" x2="484" y2="136" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="444" y="50" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Code 3</text>
+<text x="444" y="274" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Band partly in</text>
+<text x="444" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Chart sextant</text>
+<path d="M530,78 Q522,118 532,136 L546,256 L524,256 L522,78 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M562,256 L562,220 L576,138 Q592,128 604,148 L608,256 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<rect x="550" y="62" width="5" height="150" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="1"/>
+<rect x="549" y="152" width="7" height="24" fill="#0f172a" stroke="#0f172a" stroke-width="1.2" rx="1"/>
+<circle cx="552.5" cy="214" r="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<line x1="520" y1="136" x2="608" y2="136" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="568" y="50" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Code 4</text>
+<text x="568" y="274" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Band gone</text>
+<text x="568" y="288" font-size="9" fill="#1e293b" text-anchor="middle">Full mouth</text>
+<rect x="16" y="304" width="196" height="62" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="327.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Probe</text>
+<text x="114.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Ball tip 0.5 mm</text>
+<text x="114.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Dark band 3.5 to 5.5 mm</text>
+<rect x="222" y="304" width="196" height="62" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="327.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Asterisk (*)</text>
+<text x="320.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Furcation, mobility, mucogingival</text>
+<text x="320.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Recession 3.5 mm or more</text>
+<rect x="428" y="304" width="196" height="62" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="327.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Full-mouth charting</text>
+<text x="526.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Two sextants with code 3</text>
+<text x="526.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">or one with code 4</text>
+<text x="320" y="384" font-size="9" fill="#64748b" text-anchor="middle">Six sextants; six points on each tooth; record the deepest finding</text>
 </svg>"""
 }
 
@@ -22022,6 +22272,330 @@ FLASHCARDS = {
         {
             "q": "Is masking a cure?",
             "a": "No, its effect is short term [CCP p380]."
+        }
+    ],
+    "dx_ch35_principles_history_first_visit": [
+        {
+            "q": "Define diagnosis.",
+            "a": "Identifying disease from an evaluation of the history, signs and symptoms, laboratory tests and procedures [ECP p302]."
+        },
+        {
+            "q": "What three questions does periodontal diagnosis answer?",
+            "a": "Whether disease is present; its type, extent, distribution and severity; and the underlying process and cause [CCP p580; ECP p302]."
+        },
+        {
+            "q": "Name the three broad categories of periodontal disease.",
+            "a": "Gingival diseases, types of periodontitis and periodontal manifestations of systemic diseases [CCP p580]."
+        },
+        {
+            "q": "What is sensitivity of a test?",
+            "a": "The ability to detect the disease whenever it is present [ECP p302]."
+        },
+        {
+            "q": "What is specificity of a test?",
+            "a": "The ability to clearly differentiate one disease from another [ECP p302]."
+        },
+        {
+            "q": "What is a provisional diagnosis?",
+            "a": "The diagnosis reached after analysis of the case history and clinical examination [ECP p302]."
+        },
+        {
+            "q": "Which two drug groups need special inquiry in the medical history?",
+            "a": "Anticoagulants and corticosteroids, with dosage and duration [CCP p581-p582]."
+        },
+        {
+            "q": "Why must the medical history be explained to the patient?",
+            "a": "Patients omit facts they cannot relate to their dental problems [CCP p581]."
+        },
+        {
+            "q": "Which bleeding tendencies are asked about?",
+            "a": "Nosebleeds, prolonged bleeding from cuts, spontaneous ecchymoses, excessive bruising and menstrual bleeding [CCP p582]."
+        },
+        {
+            "q": "What relieves the itchy feeling in the gums?",
+            "a": "Digging with a toothpick [CCP p582]."
+        },
+        {
+            "q": "What is the minimum intraoral survey?",
+            "a": "14 intraoral films and 4 posterior bite-wings [CCP p582]."
+        },
+        {
+            "q": "Can a panoramic film replace the intraoral series?",
+            "a": "No, a complete intraoral series is required for diagnosis and treatment planning [CCP p582]."
+        },
+        {
+            "q": "Give four uses of study casts.",
+            "a": "They show gingival margins, tooth position and contacts, record the dentition and allow comparison after treatment [CCP p582]."
+        },
+        {
+            "q": "What are clinical photographs poor at showing?",
+            "a": "Subtle color changes of the gingiva [CCP p582]."
+        },
+        {
+            "q": "What is marked on the casts before the second visit?",
+            "a": "Abnormal wear, plunger cusps, uneven marginal ridges, malposed teeth and crossbite [CCP p583]."
+        },
+        {
+            "q": "What is the basis for diagnosis?",
+            "a": "The clinical findings in the oral cavity [CCP p583]."
+        },
+        {
+            "q": "Which periodontitis responds poorly to therapy?",
+            "a": "Prepubertal [CCP p581]."
+        },
+        {
+            "q": "Give the order of case history taking.",
+            "a": "Patient particulars, chief complaint, history of present illness, past medical history [ECP p308]."
+        }
+    ],
+    "dx_ch35_examination_of_teeth": [
+        {
+            "q": "Define wasting disease of teeth.",
+            "a": "Any gradual loss of tooth substance with smooth, polished surfaces, regardless of mechanism [CCP p584]."
+        },
+        {
+            "q": "Name the four forms of wasting.",
+            "a": "Erosion, abrasion, attrition and abfraction [CCP p584]."
+        },
+        {
+            "q": "What is another name for erosion?",
+            "a": "Corrosion [CCP p584]."
+        },
+        {
+            "q": "What did Sognnaes call erosive lesions?",
+            "a": "Dentoalveolar ablations [CCP p584]."
+        },
+        {
+            "q": "Which salivary component is raised in erosion?",
+            "a": "Mucin [CCP p585]."
+        },
+        {
+            "q": "Define abrasion.",
+            "a": "Loss of tooth substance by mechanical wear other than mastication [CCP p585]."
+        },
+        {
+            "q": "Which brushing direction causes the worst abrasion?",
+            "a": "Horizontal, at right angles to the long axis [CCP p585]."
+        },
+        {
+            "q": "What does a shiny, curviplanar facet mean?",
+            "a": "Ongoing frictional activity [CCP p585]."
+        },
+        {
+            "q": "Which facets harm the periodontium more?",
+            "a": "Angular facets, because they direct force laterally [CCP p586]."
+        },
+        {
+            "q": "What causes abfraction?",
+            "a": "Occlusal loading with tooth flexure and microfractures at the cervical area [CCP p586]."
+        },
+        {
+            "q": "When is tooth mobility greatest?",
+            "a": "On arising in the morning [CCP p586]."
+        },
+        {
+            "q": "Describe the initial stage of mobility.",
+            "a": "Movement within the ligament at about 100 g, 0.05 to 0.10 mm [CCP p586]."
+        },
+        {
+            "q": "How far does an incisor move at 500 g?",
+            "a": "100 to 200 micrometers [CCP p586]."
+        },
+        {
+            "q": "Define grade III mobility.",
+            "a": "Severe faciolingual and mesiodistal mobility with vertical displacement [CCP p586]."
+        },
+        {
+            "q": "Does mobility always match bone loss?",
+            "a": "No, several factors combine [CCP p587]."
+        },
+        {
+            "q": "Give four causes of increased mobility.",
+            "a": "Bone loss, trauma from occlusion, spread of inflammation and pregnancy [CCP p587]."
+        },
+        {
+            "q": "What suggests trauma from occlusion?",
+            "a": "Mobility with a widened ligament space, angular bone loss, intrabony pockets and migration [CCP p587]."
+        },
+        {
+            "q": "What does tenderness on percussion indicate?",
+            "a": "Acute inflammation of the periodontal ligament [CCP p587]."
+        },
+        {
+            "q": "How do inflammatory lymph nodes feel?",
+            "a": "Enlarged, palpable, tender and fairly immobile [CCP p584]."
+        },
+        {
+            "q": "What does crossbite cause?",
+            "a": "Trauma from occlusion, food impaction and spreading of mandibular teeth [CCP p588]."
+        }
+    ],
+    "dx_ch35_pocket_probing_attachment": [
+        {
+            "q": "What is the only accurate way to detect a pocket?",
+            "a": "Careful exploration with a periodontal probe [CCP p590]."
+        },
+        {
+            "q": "What is biologic depth?",
+            "a": "Distance from gingival margin to the coronal end of the junctional epithelium, seen only in sections [CCP p591]."
+        },
+        {
+            "q": "What is probing depth?",
+            "a": "The distance to which a probe penetrates into the pocket [CCP p591]."
+        },
+        {
+            "q": "Name factors that affect probe penetration.",
+            "a": "Probe size, force, direction, tissue resistance, crown convexity and inflammation [CCP p591-p592; ECP p303]."
+        },
+        {
+            "q": "How far does the probe enter connective tissue in a pocket?",
+            "a": "About 0.3 mm apical to the junctional epithelium [CCP p592]."
+        },
+        {
+            "q": "What probing force is recommended?",
+            "a": "0.75 N [CCP p592; ECP p308]."
+        },
+        {
+            "q": "How large can interexaminer error be?",
+            "a": "As much as 2.1 mm, average 1.5 mm [CCP p592]."
+        },
+        {
+            "q": "How do you detect an interdental crater?",
+            "a": "Place the probe obliquely from facial and lingual under the contact [CCP p592]."
+        },
+        {
+            "q": "Which probe is used for furcations?",
+            "a": "Nabers probe [CCP p592]."
+        },
+        {
+            "q": "Pocket 6 mm, recession 2 mm: what is the attachment loss?",
+            "a": "8 mm [ECP p308]."
+        },
+        {
+            "q": "How is attachment loss found when the margin is on the crown?",
+            "a": "Subtract the distance from margin to cementoenamel junction from pocket depth [CCP p593]."
+        },
+        {
+            "q": "Why does attachment level matter more than pocket depth?",
+            "a": "It changes only with gain or loss of attachment [CCP p593]."
+        },
+        {
+            "q": "When do you check for delayed bleeding?",
+            "a": "30 to 60 seconds after probing [CCP p593]."
+        },
+        {
+            "q": "What does absence of bleeding on probing mean?",
+            "a": "It is an excellent predictor of periodontal stability [CCP p593]."
+        },
+        {
+            "q": "Which stain shows keratinized gingiva?",
+            "a": "Schiller's potassium iodide solution [CCP p594]."
+        },
+        {
+            "q": "How is the width of attached gingiva calculated?",
+            "a": "Total gingival width minus sulcus or pocket depth [CCP p594]."
+        },
+        {
+            "q": "When is attached gingiva insufficient?",
+            "a": "When stretching the lip or cheek moves the free gingival margin [CCP p594]."
+        },
+        {
+            "q": "How is pus tested for?",
+            "a": "Finger pressure on the marginal gingiva, rolling toward the crown [CCP p594]."
+        },
+        {
+            "q": "How often is suppuration found in diseased sites?",
+            "a": "In 3% to 5% [CCP p594]."
+        },
+        {
+            "q": "Which bacteria mark an active lesion?",
+            "a": "Spirochetes and motile bacteria [CCP p594]."
+        },
+        {
+            "q": "Which probe is used around implants, and why?",
+            "a": "A plastic probe, to avoid scratching the implant [CCP p593]."
+        },
+        {
+            "q": "Which explorers detect subgingival calculus?",
+            "a": "Sharp No. 17 or No. 3A [CCP p588]."
+        },
+        {
+            "q": "Which two indices suit dental practice?",
+            "a": "Gingival index of Loe and sulcus bleeding index of Muhlemann [CCP p588]."
+        }
+    ],
+    "dx_ch35_abscess_laboratory_psr": [
+        {
+            "q": "Define periodontal abscess.",
+            "a": "A localized accumulation of pus within the gingival wall of a periodontal pocket [CCP p594]."
+        },
+        {
+            "q": "How does an acute periodontal abscess look?",
+            "a": "An ovoid, red, smooth, shiny elevation along the lateral root [CCP p594]."
+        },
+        {
+            "q": "How does a chronic periodontal abscess present?",
+            "a": "As a sinus on the mucosa, usually without symptoms [CCP p595]."
+        },
+        {
+            "q": "What clinical evidence proves a periodontal origin?",
+            "a": "Continuity of the lesion with the gingival margin [CCP p595]."
+        },
+        {
+            "q": "What does a nonvital tooth suggest?",
+            "a": "A periapical lesion [CCP p597]."
+        },
+        {
+            "q": "What does a lateral radiolucency suggest?",
+            "a": "A periodontal abscess [CCP p597-p598]."
+        },
+        {
+            "q": "Do early acute abscesses show on radiographs?",
+            "a": "No [CCP p597]."
+        },
+        {
+            "q": "How does a gingival abscess differ?",
+            "a": "It is confined to the marginal gingiva and follows a foreign body in a healthy area [CCP p597]."
+        },
+        {
+            "q": "What is a sinus along the root in a child usually due to?",
+            "a": "Periapical infection of a deciduous tooth [CCP p597]."
+        },
+        {
+            "q": "Which mouthwash is avoided in a salt-free diet?",
+            "a": "Saline [CCP p598]."
+        },
+        {
+            "q": "Why do low-residue diets cause gingivitis?",
+            "a": "They lack cleansing action, so plaque collects [CCP p598]."
+        },
+        {
+            "q": "Who developed PSR?",
+            "a": "The American Academy of Periodontology and the American Dental Association [CCP p598]."
+        },
+        {
+            "q": "Describe the PSR probe.",
+            "a": "0.5 mm ball tip with a colored band from 3.5 to 5.5 mm [CCP p598]."
+        },
+        {
+            "q": "What is PSR code 2?",
+            "a": "Band visible, with bleeding, calculus and/or defective margins [CCP p598-p599]."
+        },
+        {
+            "q": "What is PSR code 3?",
+            "a": "The colored band is partly submerged [CCP p599]."
+        },
+        {
+            "q": "What is PSR code 4?",
+            "a": "The band disappears, depth over 5.5 mm [CCP p599]."
+        },
+        {
+            "q": "What does the asterisk record?",
+            "a": "Furcation involvement, mobility, mucogingival problem or recession of 3.5 mm or more [CCP p599]."
+        },
+        {
+            "q": "When does code 3 need a full-mouth examination?",
+            "a": "When two or more sextants score 3 [CCP p599]."
         }
     ]
 }
