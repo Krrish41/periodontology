@@ -8397,6 +8397,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Absolute in ECP (ECP p490)."
             }
         ]
+    },
+    "impl_ch77_guided_bone_regeneration": {
+        "title": "Which Graft Property?",
+        "types": [
+            {
+                "name": "Autograft",
+                "badge": "Conductive, inductive, osteogenic",
+                "hemodynamics": "Same individual",
+                "summary": "The only one with all three (CCP p1175)."
+            },
+            {
+                "name": "Allograft",
+                "badge": "Conductive, perhaps inductive",
+                "hemodynamics": "Same species",
+                "summary": "Young donors keep more BMP (CCP p1175)."
+            },
+            {
+                "name": "Xenograft",
+                "badge": "Conductive only",
+                "hemodynamics": "Different species",
+                "summary": "Scaffold (CCP p1175)."
+            },
+            {
+                "name": "Alloplast",
+                "badge": "Conductive only",
+                "hemodynamics": "Synthetic",
+                "summary": "Scaffold (CCP p1175)."
+            }
+        ]
+    },
+    "impl_ch77_ridge_augmentation": {
+        "title": "Match the Defect to the Repair",
+        "types": [
+            {
+                "name": "Small dehiscence, stable implant",
+                "badge": "Membrane and graft now",
+                "hemodynamics": "Simultaneous",
+                "summary": "Predictable (CCP p1180)."
+            },
+            {
+                "name": "Implant would lie outside bone",
+                "badge": "Augment first",
+                "hemodynamics": "6 months or longer",
+                "summary": "Staged (CCP p1177, p1180)."
+            },
+            {
+                "name": "Walled defect",
+                "badge": "Particulate graft",
+                "hemodynamics": "Fast vessels",
+                "summary": "Contained (CCP p1177)."
+            },
+            {
+                "name": "Narrow ridge, no walls",
+                "badge": "Monocortical block",
+                "hemodynamics": "Two screws",
+                "summary": "Horizontal gain (CCP p1178)."
+            }
+        ]
+    },
+    "impl_ch77_extraction_management": {
+        "title": "Choose the Timing",
+        "types": [
+            {
+                "name": "Good bone, no infection",
+                "badge": "Immediate possible",
+                "hemodynamics": "At extraction",
+                "summary": "Shortest treatment (CCP p1184-p1185)."
+            },
+            {
+                "name": "Subacute infection",
+                "badge": "Not immediate",
+                "hemodynamics": "Delayed or staged",
+                "summary": "Let it resolve (CCP p1185)."
+            },
+            {
+                "name": "No facial bone",
+                "badge": "Graft at extraction",
+                "hemodynamics": "Staged",
+                "summary": "Holds the ridge (CCP p1186)."
+            },
+            {
+                "name": "Soft tissue short",
+                "badge": "Delayed",
+                "hemodynamics": "About 2 months",
+                "summary": "Site closes itself (CCP p1185)."
+            }
+        ]
     }
 }
 
@@ -20295,6 +20382,219 @@ COMPARISON_PAIRS = [
                 "Stage 2"
             ]
         ]
+    },
+    {
+        "id": "comp_gtr_vs_gbr",
+        "title": "GTR vs GBR",
+        "table": [
+            [
+                "**Feature**",
+                "**Guided tissue regeneration**",
+                "**Guided bone regeneration**"
+            ],
+            [
+                "**Site**",
+                "Diseased root surface",
+                "Bone defect, no tooth"
+            ],
+            [
+                "**Target**",
+                "Bone, cementum, ligament",
+                "Bone only"
+            ],
+            [
+                "**Difficulty**",
+                "Harder",
+                "Theoretically easier"
+            ],
+            [
+                "**Principle**",
+                "Specific tissue exclusion",
+                "Specific tissue exclusion"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nonresorbable_vs_resorbable_barrier_membrane_in_gbr",
+        "title": "Nonresorbable vs Resorbable Barrier Membrane in GBR",
+        "table": [
+            [
+                "**Feature**",
+                "**Nonresorbable**",
+                "**Resorbable**"
+            ],
+            [
+                "**Example**",
+                "ePTFE, titanium-reinforced",
+                "PLA/PGA, collagen"
+            ],
+            [
+                "**Second surgery**",
+                "Needed for removal",
+                "Not needed"
+            ],
+            [
+                "**Barrier time**",
+                "As long as wanted",
+                "May end before bone is complete"
+            ],
+            [
+                "**Stiffness**",
+                "Good, best with titanium",
+                "Pliable, collapses"
+            ],
+            [
+                "**If exposed**",
+                "Must be removed",
+                "Not discussed here"
+            ]
+        ]
+    },
+    {
+        "id": "comp_osteoconduction_vs_osteoinduction_vs_osteogenesis",
+        "title": "Osteoconduction vs Osteoinduction vs Osteogenesis",
+        "table": [
+            [
+                "**Feature**",
+                "**Osteoconduction**",
+                "**Osteoinduction**",
+                "**Osteogenesis**"
+            ],
+            [
+                "**Mechanism**",
+                "Scaffold",
+                "Stimulates osteoprogenitors",
+                "Living osteoblasts in the graft"
+            ],
+            [
+                "**Mediator**",
+                "None",
+                "BMPs",
+                "Transplanted cells"
+            ],
+            [
+                "**Found in**",
+                "All graft types",
+                "Autograft, perhaps allograft",
+                "Autograft only"
+            ]
+        ]
+    },
+    {
+        "id": "comp_particulate_vs_monocortical_block_graft",
+        "title": "Particulate vs Monocortical Block Graft",
+        "table": [
+            [
+                "**Feature**",
+                "**Particulate**",
+                "**Block**"
+            ],
+            [
+                "**Revascularization**",
+                "Rapid",
+                "Slow in large blocks"
+            ],
+            [
+                "**Rigidity**",
+                "Poor, displaced easily",
+                "Good, screw fixed"
+            ],
+            [
+                "**Fixation**",
+                "Membrane with tacks or screws",
+                "Two fixation screws"
+            ],
+            [
+                "**Indication**",
+                "Walled defects, dehiscence, fenestration",
+                "Horizontal deficiency"
+            ]
+        ]
+    },
+    {
+        "id": "comp_implant_fenestration_vs_dehiscence",
+        "title": "Implant Fenestration vs Dehiscence",
+        "table": [
+            [
+                "**Feature**",
+                "**Fenestration**",
+                "**Dehiscence**"
+            ],
+            [
+                "**Coronal part of the implant**",
+                "Covered by bone",
+                "Exposed"
+            ],
+            [
+                "**Bone elsewhere**",
+                "Present",
+                "Sufficient on remaining surfaces"
+            ],
+            [
+                "**Treatment**",
+                "Membrane, with or without graft",
+                "Membrane, with or without graft"
+            ],
+            [
+                "**Risk of membrane exposure**",
+                "Least",
+                "Not ranked"
+            ]
+        ]
+    },
+    {
+        "id": "comp_immediate_vs_delayed_vs_staged_implant_placement",
+        "title": "Immediate vs Delayed vs Staged Implant Placement",
+        "table": [
+            [
+                "**Feature**",
+                "**Immediate**",
+                "**Delayed**",
+                "**Staged**"
+            ],
+            [
+                "**Time**",
+                "At extraction",
+                "About 2 months",
+                "4 to 6 months or longer"
+            ],
+            [
+                "**Soft tissue**",
+                "Deficient",
+                "Healed",
+                "Healed"
+            ],
+            [
+                "**Bone**",
+                "Open socket",
+                "Similar to extraction",
+                "Healed"
+            ],
+            [
+                "**Infection**",
+                "Contraindication if acute or subacute",
+                "Time to resolve",
+                "Resolved"
+            ],
+            [
+                "**Flap advancement**",
+                "Needed (two-stage implant)",
+                "Not needed",
+                "Not needed"
+            ],
+            [
+                "**Main merit**",
+                "Shortest treatment",
+                "Soft tissue closure",
+                "Vascularized bone, ideal position"
+            ],
+            [
+                "**Main drawback**",
+                "Later mucogingival surgery",
+                "Limited bone support",
+                "Long time"
+            ]
+        ]
     }
 ]
 
@@ -21852,6 +22152,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Taken before implant planning.",
         "diagnosis": "Template with metal spheres.",
         "viva_pearl": "Used to eliminate the distortion problem (ECP p490)."
+    },
+    {
+        "id": "spot_gbr_eptfe_exposed",
+        "title": "White Sheet Showing through a Healing Ridge",
+        "clue": "Ridge was grafted some weeks ago.",
+        "diagnosis": "Exposed ePTFE membrane.",
+        "viva_pearl": "It will not heal over; it must be removed (CCP p1174)."
+    },
+    {
+        "id": "spot_gbr_block_two_screws",
+        "title": "Bone Block on the Buccal Ridge with Two Screw Heads",
+        "clue": "Seen on reflecting the flap.",
+        "diagnosis": "Monocortical block graft.",
+        "viva_pearl": "Remove screws after about 6 months (CCP p1178)."
     }
 ]
 

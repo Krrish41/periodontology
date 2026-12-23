@@ -13965,6 +13965,261 @@ _SCHEMATICS = {
 <text x="551" y="325" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Torque</text>
 <text x="551" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">Too little: loosens</text>
 <text x="551" y="348" font-size="8.5" fill="#1e293b" text-anchor="middle">Too much: breaks</text>
+</svg>""",
+    "impl_ch77_guided_bone_regeneration": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Guided Bone Regeneration: Each Step Meets a Need (after CCP p1174, Table 77-1)</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Surgical procedure in bold, biologic requirement below it</text>
+<path d="M200,330 V210 H300 Q330,212 345,250 H440 V330 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.6" />
+<path d="M200,210 H300 Q330,212 345,250 H440" fill="none" stroke="#f59e0b" stroke-width="6" />
+<circle cx="316" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="325" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="334" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="343" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="352" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="361" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="370" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="379" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="388" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="397" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="415" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="424" cy="210" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="320.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="329.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="338.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="347.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="356.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="365.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="374.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="383.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="392.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="401.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="410.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="419.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="428.5" cy="217.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="316" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="325" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="334" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="343" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="352" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="361" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="370" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="379" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="388" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="397" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="415" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="424" cy="224.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="320.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="329.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="338.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="347.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="356.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="365.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="374.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="383.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="392.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="401.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="410.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="419.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="428.5" cy="231.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="316" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="325" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="334" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="343" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="352" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="361" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="370" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="379" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="388" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="397" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="406" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="415" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="424" cy="238.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<line x1="360" y1="246" x2="360" y2="266" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="385" y1="246" x2="385" y2="266" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="410" y1="246" x2="410" y2="266" stroke="#b91c1c" stroke-width="2.4"/>
+<line x1="392" y1="196" x2="392" y2="282" stroke="#334155" stroke-width="4"/>
+<rect x="384" y="192" width="16" height="6" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M286,206 Q300,186 330,184 H440 Q452,186 452,210 V290" fill="none" stroke="#15803d" stroke-width="3.4" />
+<circle cx="290" cy="206" r="4" fill="#334155" stroke="#334155" stroke-width="1.2" />
+<circle cx="446" cy="288" r="4" fill="#334155" stroke="#334155" stroke-width="1.2" />
+<path d="M200,206 V176 Q300,160 440,162 Q474,164 474,200 V330 H458 V204 Q456,180 438,178 Q320,176 284,200 L262,206 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.2" />
+<path d="M270,166 q8,18 16,-1" fill="none" stroke="#1d4ed8" stroke-width="2.4" />
+<rect x="16" y="70" width="152" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="92" y="91.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Flap, no tension</text>
+<text x="92" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Wound coverage</text>
+<line x1="170" y1="100" x2="262" y2="172" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="262,172 258.3,165.3 254.6,170.0" fill="#b91c1c"/>
+<rect x="16" y="150" width="152" height="48" fill="#f0f9ff" stroke="#0b3a5b" stroke-width="1.2" rx="5" />
+<text x="92" y="171.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Fixation tacks</text>
+<text x="92" y="183.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Stabilization</text>
+<line x1="170" y1="180" x2="284" y2="206" stroke="#0b3a5b" stroke-width="1.6"/>
+<polygon points="284,206 277.8,201.5 276.5,207.4" fill="#0b3a5b"/>
+<rect x="16" y="230" width="152" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="92" y="251.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Autogenous bone</text>
+<text x="92" y="263.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoblasts</text>
+<line x1="170" y1="250" x2="318" y2="228" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="318,228 310.6,226.1 311.5,232.0" fill="#b45309"/>
+<rect x="478" y="70" width="146" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="551" y="91.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Barrier membrane</text>
+<text x="551" y="103.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Confined space</text>
+<line x1="478" y1="100" x2="420" y2="182" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="420,182 426.5,178.0 421.6,174.6" fill="#15803d"/>
+<rect x="478" y="150" width="146" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5" />
+<text x="551" y="171.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Tenting screw, graft</text>
+<text x="551" y="183.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Space maintenance</text>
+<line x1="478" y1="180" x2="402" y2="196" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="402,196 409.5,197.5 408.2,191.6" fill="#6d28d9"/>
+<rect x="478" y="230" width="146" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="551" y="251.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cortical perforations</text>
+<text x="551" y="263.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood supply</text>
+<line x1="478" y1="262" x2="412" y2="260" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="412,260 418.9,263.2 419.1,257.2" fill="#b91c1c"/>
+<rect x="16" y="344" width="135.5" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="83.75" y="365" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Clot</text>
+<rect x="173.5" y="344" width="135.5" height="36" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="241.25" y="365" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Woven bone</text>
+<rect x="331" y="344" width="135.5" height="36" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="398.75" y="365" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Lamellar bone</text>
+<rect x="488.5" y="344" width="135.5" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="556.25" y="359.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Remodeling</text>
+<text x="556.25" y="371.5" font-size="8.5" fill="#1e293b" text-anchor="middle">secondary osteons</text>
+<line x1="151.5" y1="362" x2="173.5" y2="362" stroke="#475569" stroke-width="1.6"/>
+<polygon points="173.5,362 166.5,359.0 166.5,365.0" fill="#475569"/>
+<line x1="309" y1="362" x2="331" y2="362" stroke="#475569" stroke-width="1.6"/>
+<polygon points="331,362 324.0,359.0 324.0,365.0" fill="#475569"/>
+<line x1="466.5" y1="362" x2="488.5" y2="362" stroke="#475569" stroke-width="1.6"/>
+<polygon points="488.5,362 481.5,359.0 481.5,365.0" fill="#475569"/>
+</svg>""",
+    "impl_ch77_ridge_augmentation": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Horizontal Defects and Their Repair (after CCP p1177-p1180)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Facial views of the implant (A, B) and a section through the ridge (C)</text>
+<text x="110" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">A. Fenestration</text>
+<text x="320" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">B. Dehiscence</text>
+<text x="530" y="54" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">C. Block graft</text>
+<rect x="30" y="110" width="160" height="160" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="30" y="110" width="160" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="97" y="82" width="26" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<rect x="240" y="110" width="160" height="160" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="240" y="110" width="160" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="307" y="82" width="26" height="28" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M110,150 Q134,150 134,190 Q134,232 110,232 Q86,232 86,190 Q86,150 110,150 Z" fill="#fff" stroke="#b91c1c" stroke-width="1.6" />
+<path d="M99.0,156.0 L93.0,161.3 L99.0,166.6 L93.0,171.9 L99.0,177.2 L93.0,182.5 L99.0,187.8 L93.0,193.1 L99.0,198.4 L93.0,203.7 L99.0,209.0 L93.0,214.3 L101.2,226.0 L118.8,226.0 L127.0,214.3 L121.0,209.0 L127.0,203.7 L121.0,198.4 L127.0,193.1 L121.0,187.8 L127.0,182.5 L121.0,177.2 L127.0,171.9 L121.0,166.6 L127.0,161.3 L121.0,156.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M294,110 V190 Q296,222 320,222 Q344,222 346,190 V110 Z" fill="#fff" stroke="#b91c1c" stroke-width="1.6" />
+<path d="M309.0,112.0 L303.0,117.2 L309.0,122.4 L303.0,127.6 L309.0,132.8 L303.0,138.0 L309.0,143.2 L303.0,148.5 L309.0,153.7 L303.0,158.9 L309.0,164.1 L303.0,169.3 L309.0,174.5 L303.0,179.7 L309.0,184.9 L303.0,190.1 L309.0,195.3 L303.0,200.5 L311.2,212.0 L328.8,212.0 L337.0,200.5 L331.0,195.3 L337.0,190.1 L331.0,184.9 L337.0,179.7 L331.0,174.5 L337.0,169.3 L331.0,164.1 L337.0,158.9 L331.0,153.7 L337.0,148.5 L331.0,143.2 L337.0,138.0 L331.0,132.8 L337.0,127.6 L331.0,122.4 L337.0,117.2 L331.0,112.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<text x="110" y="136" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone at the crest</text>
+<text x="110" y="256" font-size="9" fill="#1e293b" text-anchor="middle">Implant head covered</text>
+<text x="320" y="246" font-size="9" fill="#1e293b" text-anchor="middle">Defect includes the</text>
+<text x="320" y="257.5" font-size="9" fill="#1e293b" text-anchor="middle">implant head</text>
+<path d="M490,270 V130 Q506,108 522,130 V270 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.6" />
+<rect x="523" y="128" width="34" height="84" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="0" />
+<line x1="566" y1="150" x2="498" y2="150" stroke="#334155" stroke-width="4"/>
+<rect x="562" y="144" width="6" height="12" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<line x1="566" y1="190" x2="498" y2="190" stroke="#334155" stroke-width="4"/>
+<rect x="562" y="184" width="6" height="12" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<path d="M560,122 Q578,170 562,222" fill="none" stroke="#15803d" stroke-width="3" />
+<text x="604" y="156" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Two</text>
+<text x="604" y="167.5" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">screws</text>
+<text x="604" y="214" font-size="9" fill="#15803d" text-anchor="middle">Membrane</text>
+<text x="604" y="225.5" font-size="9" fill="#15803d" text-anchor="middle">(optional)</text>
+<text x="470" y="200" font-size="9" fill="#1e293b" text-anchor="middle">Narrow</text>
+<text x="470" y="211.5" font-size="9" fill="#1e293b" text-anchor="middle">ridge</text>
+<text x="530" y="292" font-size="9" fill="#1e293b" text-anchor="middle">Bleeding points made first</text>
+<rect x="16" y="308" width="197.333" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="114.667" y="326" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Fenestration</text>
+<text x="114.667" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">Least risk of</text>
+<text x="114.667" y="349" font-size="8.5" fill="#1e293b" text-anchor="middle">membrane exposure</text>
+<rect x="221.333" y="308" width="197.333" height="52" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="320" y="326" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Dehiscence</text>
+<text x="320" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">Fill 82 percent with</text>
+<text x="320" y="349" font-size="8.5" fill="#1e293b" text-anchor="middle">membrane alone</text>
+<rect x="426.667" y="308" width="197.333" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="525.333" y="326" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Block, 6 months</text>
+<text x="525.333" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">Then remove screws</text>
+<text x="525.333" y="349" font-size="8.5" fill="#1e293b" text-anchor="middle">and place implant</text>
+<text x="320" y="376" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Small defect: graft with the implant.  Large defect: graft first, wait 6 months or longer.</text>
+</svg>""",
+    "impl_ch77_extraction_management": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">When to Place the Implant after Extraction (after CCP p1184-p1186)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Atraumatic extraction: no incision, no buccolingual force, section curved roots</text>
+<line x1="40" y1="66" x2="610" y2="66" stroke="#0b3a5b" stroke-width="3"/>
+<line x1="600" y1="66" x2="622" y2="66" stroke="#0b3a5b" stroke-width="3"/>
+<polygon points="622,66 615.0,63.0 615.0,69.0" fill="#0b3a5b"/>
+<circle cx="115" cy="66" r="6" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" />
+<text x="115" y="54" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">At extraction</text>
+<text x="115" y="90" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Immediate</text>
+<rect x="35" y="142" width="160" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="35" y="142" width="160" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<circle cx="320" cy="66" r="6" fill="#b45309" stroke="#b45309" stroke-width="1.2" />
+<text x="320" y="54" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">About 2 months</text>
+<text x="320" y="90" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">Delayed</text>
+<rect x="240" y="142" width="160" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="240" y="142" width="160" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<circle cx="525" cy="66" r="6" fill="#15803d" stroke="#15803d" stroke-width="1.2" />
+<text x="525" y="54" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">4 to 6 months or longer</text>
+<text x="525" y="90" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Staged</text>
+<rect x="445" y="142" width="160" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="445" y="142" width="160" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<path d="M85,142 V190 Q95,236 115,240 Q135,236 145,190 V142 Z" fill="#fecaca" stroke="#92400e" stroke-width="1.4" />
+<path d="M290,142 V190 Q300,236 320,240 Q340,236 350,190 V142 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4" />
+<circle cx="90" cy="148" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="97" cy="148" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="93.5" cy="153.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="90" cy="159.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="97" cy="159.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="93.5" cy="164.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="90" cy="170.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="97" cy="170.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="93.5" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="90" cy="181.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="97" cy="181.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="148" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="142" cy="148" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="138.5" cy="153.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="159.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="142" cy="159.2" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="138.5" cy="164.8" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="170.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="142" cy="170.4" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="138.5" cy="176" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="135" cy="181.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<circle cx="142" cy="181.6" r="2.8" fill="#fff7ed" stroke="#92400e" stroke-width="0.8" />
+<rect x="35" y="124" width="50" height="18" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<rect x="145" y="124" width="50" height="18" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<rect x="240" y="124" width="160" height="18" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<rect x="445" y="124" width="160" height="18" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<path d="M104.0,148.0 L98.0,153.3 L104.0,158.6 L98.0,163.9 L104.0,169.2 L98.0,174.6 L104.0,179.9 L98.0,185.2 L104.0,190.5 L98.0,195.8 L104.0,201.1 L98.0,206.4 L104.0,211.8 L98.0,217.1 L104.0,222.4 L98.0,227.7 L104.0,233.0 L98.0,238.3 L106.2,250.0 L123.8,250.0 L132.0,238.3 L126.0,233.0 L132.0,227.7 L126.0,222.4 L132.0,217.1 L126.0,211.8 L132.0,206.4 L126.0,201.1 L132.0,195.8 L126.0,190.5 L132.0,185.2 L126.0,179.9 L132.0,174.6 L126.0,169.2 L132.0,163.9 L126.0,158.6 L132.0,153.3 L126.0,148.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M309.0,148.0 L303.0,153.3 L309.0,158.6 L303.0,163.9 L309.0,169.2 L303.0,174.6 L309.0,179.9 L303.0,185.2 L309.0,190.5 L303.0,195.8 L309.0,201.1 L303.0,206.4 L309.0,211.8 L303.0,217.1 L309.0,222.4 L303.0,227.7 L309.0,233.0 L303.0,238.3 L311.2,250.0 L328.8,250.0 L337.0,238.3 L331.0,233.0 L337.0,227.7 L331.0,222.4 L337.0,217.1 L331.0,211.8 L337.0,206.4 L331.0,201.1 L337.0,195.8 L331.0,190.5 L337.0,185.2 L331.0,179.9 L337.0,174.6 L331.0,169.2 L337.0,163.9 L331.0,158.6 L337.0,153.3 L331.0,148.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M514.0,148.0 L508.0,153.3 L514.0,158.6 L508.0,163.9 L514.0,169.2 L508.0,174.6 L514.0,179.9 L508.0,185.2 L514.0,190.5 L508.0,195.8 L514.0,201.1 L508.0,206.4 L514.0,211.8 L508.0,217.1 L514.0,222.4 L508.0,227.7 L514.0,233.0 L508.0,238.3 L516.2,250.0 L533.8,250.0 L542.0,238.3 L536.0,233.0 L542.0,227.7 L536.0,222.4 L542.0,217.1 L536.0,211.8 L542.0,206.4 L536.0,201.1 L542.0,195.8 L536.0,190.5 L542.0,185.2 L536.0,179.9 L542.0,174.6 L536.0,169.2 L542.0,163.9 L536.0,158.6 L542.0,153.3 L536.0,148.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<text x="115" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle">Open socket, gaps grafted</text>
+<text x="320" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle">Gingiva closed, bone little changed</text>
+<text x="525" y="280" font-size="9.5" fill="#1e293b" text-anchor="middle">Bone and gingiva healed</text>
+<rect x="16" y="292" width="197.333" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="114.667" y="310.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">For</text>
+<text x="114.667" y="322.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Shortest treatment</text>
+<rect x="221.333" y="292" width="197.333" height="42" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="320" y="305" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">For</text>
+<text x="320" y="317" font-size="8.5" fill="#1e293b" text-anchor="middle">No flap advancement,</text>
+<text x="320" y="328" font-size="8.5" fill="#1e293b" text-anchor="middle">infection resolves</text>
+<rect x="426.667" y="292" width="197.333" height="42" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="525.333" y="305" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">For</text>
+<text x="525.333" y="317" font-size="8.5" fill="#1e293b" text-anchor="middle">Graft vascularized,</text>
+<text x="525.333" y="328" font-size="8.5" fill="#1e293b" text-anchor="middle">ideal position</text>
+<rect x="16" y="342" width="197.333" height="48" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="114.667" y="358" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Against</text>
+<text x="114.667" y="370" font-size="8.5" fill="#1e293b" text-anchor="middle">No soft tissue cover; not in</text>
+<text x="114.667" y="381" font-size="8.5" fill="#1e293b" text-anchor="middle">acute or subacute infection</text>
+<rect x="221.333" y="342" width="197.333" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="320" y="358" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Against</text>
+<text x="320" y="370" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone support as poor</text>
+<text x="320" y="381" font-size="8.5" fill="#1e293b" text-anchor="middle">as at extraction</text>
+<rect x="426.667" y="342" width="197.333" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="525.333" y="363.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Against</text>
+<text x="525.333" y="375.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Long healing time</text>
 </svg>"""
 }
 
@@ -30393,6 +30648,204 @@ FLASHCARDS = {
         {
             "q": "Name three stage 1 surgical complications.",
             "a": "Hemorrhage, neurosensory disturbance, implant malposition [ECP p494]."
+        }
+    ],
+    "impl_ch77_guided_bone_regeneration": [
+        {
+            "q": "What is the principle of GBR?",
+            "a": "Exclusion of soft tissue cells so that bone cells can fill a protected space [CCP p1174]."
+        },
+        {
+            "q": "Why is GBR easier than GTR?",
+            "a": "It regenerates only one tissue, bone [CCP p1174]."
+        },
+        {
+            "q": "How long are epithelium and connective tissue excluded in GTR?",
+            "a": "6 to 8 weeks [CCP p1174]."
+        },
+        {
+            "q": "Why is the cortex perforated?",
+            "a": "To provide blood supply [CCP p1174]."
+        },
+        {
+            "q": "What does micromotion do to healing?",
+            "a": "It disrupts blood supply and gives fibrous tissue instead of bone [CCP p1174]."
+        },
+        {
+            "q": "List the ideal properties of a barrier membrane.",
+            "a": "Biocompatibility, space maintenance, cell occlusiveness, good handling and resorbability [CCP p1174]."
+        },
+        {
+            "q": "When is a GBR ePTFE membrane usually removed?",
+            "a": "After 6 to 12 months [CCP p1174]."
+        },
+        {
+            "q": "What must be done with an exposed nonresorbable membrane?",
+            "a": "It must be removed [CCP p1174]."
+        },
+        {
+            "q": "Name two resorbable membrane materials.",
+            "a": "PLA/PGA copolymers and collagen [CCP p1175]."
+        },
+        {
+            "q": "Why are resorbable membranes supported by graft?",
+            "a": "They are pliable and collapse into the defect [CCP p1175]."
+        },
+        {
+            "q": "Which graft has all three properties?",
+            "a": "Autograft [CCP p1175]."
+        },
+        {
+            "q": "Which proteins drive osteoinduction?",
+            "a": "Bone morphogenic proteins [CCP p1175]."
+        },
+        {
+            "q": "Does donor age matter for DFDBA?",
+            "a": "Yes, young donor bone retains more BMP [CCP p1175]."
+        },
+        {
+            "q": "What is the usual graft particle size?",
+            "a": "100 to 1000 micrometers [CCP p1176]."
+        },
+        {
+            "q": "Above what temperature does bone die?",
+            "a": "47 degrees C [CCP p1176]."
+        },
+        {
+            "q": "What margin is kept from the incisor apices in chin harvesting?",
+            "a": "At least 5 mm [CCP p1176]."
+        },
+        {
+            "q": "What is witch's chin?",
+            "a": "Sagging of the chin after muscles are stripped beyond the inferior border [CCP p1176]."
+        }
+    ],
+    "impl_ch77_ridge_augmentation": [
+        {
+            "q": "How far away should vertical releasing incisions be?",
+            "a": "At least one tooth away from the graft site [CCP p1177]."
+        },
+        {
+            "q": "How far beyond the defect is the flap raised?",
+            "a": "At least 5 mm [CCP p1177]."
+        },
+        {
+            "q": "What gives the flap elasticity?",
+            "a": "A periosteal releasing incision [CCP p1177]."
+        },
+        {
+            "q": "When are sutures removed?",
+            "a": "About 10 to 14 days after surgery [CCP p1177]."
+        },
+        {
+            "q": "How long should no prosthesis be worn?",
+            "a": "2 to 3 weeks [CCP p1177]."
+        },
+        {
+            "q": "Give two advantages of particulate graft.",
+            "a": "Rapid revascularization and a larger osteoconductive surface [CCP p1177]."
+        },
+        {
+            "q": "Give two indications for particulate graft.",
+            "a": "Defects with multiple walls, and dehiscence or fenestration at placement [CCP p1177]."
+        },
+        {
+            "q": "Name intraoral sources of block graft.",
+            "a": "Mandibular symphysis and ramus [CCP p1178]."
+        },
+        {
+            "q": "When is block fixation hardware removed?",
+            "a": "After about 6 months [CCP p1178]."
+        },
+        {
+            "q": "Why are blocks limited to horizontal defects?",
+            "a": "Large blocks are hard to revascularize [CCP p1178]."
+        },
+        {
+            "q": "Define fenestration of an implant.",
+            "a": "Exposure of the axial surface that does not include the coronal aspect [CCP p1180]."
+        },
+        {
+            "q": "Define dehiscence of an implant.",
+            "a": "Exposure of part of the axial surface including the coronal aspect [CCP p1180]."
+        },
+        {
+            "q": "What must be achieved before simultaneous grafting?",
+            "a": "Good implant stability in native bone [CCP p1180]."
+        },
+        {
+            "q": "Which site has the highest risk of membrane exposure?",
+            "a": "The immediate extraction site [CCP p1180]."
+        },
+        {
+            "q": "Which complication harms implant survival most?",
+            "a": "Wound dehiscence [CCP p1181]."
+        },
+        {
+            "q": "How much bone forms under exposed membranes?",
+            "a": "0% to 62%, against 90% to 100% if covered [CCP p1181]."
+        },
+        {
+            "q": "Which augmentation is more predictable?",
+            "a": "Horizontal, compared with vertical [CCP p1181]."
+        }
+    ],
+    "impl_ch77_extraction_management": [
+        {
+            "q": "When does most bone loss follow extraction?",
+            "a": "In the first 6 to 24 months [CCP p1181, p1184]."
+        },
+        {
+            "q": "What is immediate implant placement?",
+            "a": "Placement at the time of extraction [CCP p1184]."
+        },
+        {
+            "q": "When is delayed placement done?",
+            "a": "About 2 months after extraction [CCP p1184]."
+        },
+        {
+            "q": "When is staged placement done?",
+            "a": "After 4 to 6 months or longer [CCP p1184]."
+        },
+        {
+            "q": "Which instrument severs the ligament atraumatically?",
+            "a": "A narrow flat instrument such as the Periotome [CCP p1184]."
+        },
+        {
+            "q": "Which force is avoided in extraction?",
+            "a": "Buccolingual, to protect the labial bone [CCP p1184]."
+        },
+        {
+            "q": "How is a multirooted tooth removed?",
+            "a": "Section it with a high-speed drill, cutting only tooth [CCP p1184]."
+        },
+        {
+            "q": "What is the main advantage of immediate placement?",
+            "a": "Reduced healing time [CCP p1184]."
+        },
+        {
+            "q": "Name a contraindication to immediate placement.",
+            "a": "Acute or subacute infection [CCP p1185]."
+        },
+        {
+            "q": "What is the main advantage of delayed placement?",
+            "a": "Soft tissue closure, so no flap advancement [CCP p1185]."
+        },
+        {
+            "q": "Does bone support improve much in 2 months?",
+            "a": "No, it is similar to that at extraction [CCP p1185]."
+        },
+        {
+            "q": "What is the main disadvantage of staged placement?",
+            "a": "The long healing time [CCP p1185]."
+        },
+        {
+            "q": "How is labial bone checked before extraction?",
+            "a": "By sounding with a periodontal probe under anesthesia [CCP p1185]."
+        },
+        {
+            "q": "What is done if the labial bone is missing?",
+            "a": "Bone graft at the time of extraction [CCP p1186]."
         }
     ]
 }

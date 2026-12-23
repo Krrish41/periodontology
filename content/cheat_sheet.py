@@ -1873,6 +1873,29 @@ Where **ECP** and **CCP** differ:
 | Long-term immunosuppressants | Absolute `[p490]` | Relative `[p1138]` |
 | Mandibular healing | 2 to 3 months `[p491]` | 2 to 4 months `[p1162]`; 4 months `[p1173]` |
 | Third group by form | Transosteal `[p489]` | Transmandibular `[Ch 73]` |"""
+            },
+            {
+                "title": "80. Implants, Ch 77 Bone Augmentation: GBR, Grafts & Timing",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **GBR needs** | Blood supply, stabilization, osteoblasts, confined space, space maintenance, wound coverage | `[CCP p1174]` |
+| **ePTFE removal** | 6 to 12 months; at once if exposed | `[CCP p1174]` |
+| **Autograft** | Conductive, inductive, osteogenic | `[CCP p1175]` |
+| **Particle size** | 100 to 1000 micrometers | `[CCP p1176]` |
+| **Chin harvest** | 5 mm from apices, border and foramen; 6 mm deep | `[CCP p1176]` |
+| **Flap** | 5 mm beyond the defect; releases one tooth away | `[CCP p1177]` |
+| **Sutures; prosthesis** | Out at 10 to 14 days; none for 2 to 3 weeks | `[CCP p1177]` |
+| **Block** | Two screws, about 6 months | `[CCP p1178]` |
+| **Covered or exposed membrane** | 90% to 100%; 0% to 62% bone | `[CCP p1181]` |
+| **Timing** | Immediate 0; delayed about 2 months; staged 4 to 6 months | `[CCP p1184]` |
+
+Points that do not agree inside **CCP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Healing before loading | 4 and 6 months `[p1173]` | 2 to 4 and 4 to 6 months `[p1162]` |
+| No appliance over the wound | 2 to 3 weeks `[p1177]` | 2 weeks or more `[p1177]` |
+| DFDBA | Osteoinductive `[p1175]` | Not osteoinductive `[p1175]` |"""
             }
         ],
         "comparisons": [],
