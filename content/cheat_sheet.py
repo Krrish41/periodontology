@@ -1829,6 +1829,29 @@ Points that do not agree inside **CCP Reference**:
 | Space between implants | About 3 mm `[p1167]` | About 2 mm `[p1135]` |
 | Keratinized tissue | Neither view proved `[p1137]` | Strong correlation with health in one study `[p1169]` |
 | Band left in the flap | About 2 mm `[p1169]` | 2 to 3 mm `[p1170]` |"""
+            },
+            {
+                "title": "78. Sterilization & Disinfection (ECP Ch 53): Temperatures, Strengths & Bins",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Hot air oven** | 160 C for 2 hours, 170 C for 1 hour | `[ECP p524]` |
+| **Autoclave** | 121 C, 15 psi, 15 minutes | `[ECP p525]` |
+| **Tyndallization** | 100 C, 20 minutes, 3 days | `[ECP p525]` |
+| **Pasteurization** | 63 C 30 minutes; 72 C 20 seconds; 82 C 3 seconds | `[ECP p525]` |
+| **Test spores** | Oven: Clostridium tetani; autoclave: Bacillus stearothermophilus | `[ECP p524, p526]` |
+| **Strengths** | Alcohol 60% to 70%, formalin 10%, glutaraldehyde 2%, phenol 1% | `[ECP p526-p528]` |
+| **Ethylene oxide** | Boils at 10.7 C; kills spores | `[ECP p527]` |
+| **Critical** | Pierces tissue: sterilize | `[ECP p528]` |
+| **Semicritical** | Enters the mouth: high level disinfection | `[ECP p528]` |
+| **Waste** | Yellow anatomical, red soiled, blue sharps, black drugs and chemicals | `[ECP p529]` |
+
+Points that do not agree inside **ECP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Antiseptic | Safe on skin and mucosa `[p522]` | Answer key of MCQ 1 marks "nonliving tissues" `[p530]`; probably a key error |
+| Gases | Includes beta-propiolactone `[p523 list]` | Flowchart gives plasma instead `[p523]` |
+| Browne's tube in the oven | Green after 1 hour at 160 C `[p524]` | Oven needs 2 hours at 160 C `[p524]` |"""
             }
         ],
         "comparisons": [],

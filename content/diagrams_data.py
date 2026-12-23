@@ -13554,6 +13554,130 @@ _SCHEMATICS = {
 <text x="551.0" y="318.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">One-stage implants</text>
 <text x="551.0" y="330.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Skip this surgery</text>
 <text x="320" y="366" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Less than 2 mm of keratinized tissue: start the flap from the lingual side</text>
+</svg>""",
+    "surg_ecp53_physical_sterilization": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Autoclave (after ECP p525, Figure 53.5)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Let the air escape before pressure builds; test with Bacillus stearothermophilus spores</text>
+<rect x="150" y="120" width="200" height="220" rx="8" fill="#cbd5e1" stroke="#334155" stroke-width="2"/><rect x="172" y="120" width="156" height="196" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/><rect x="172" y="272" width="156" height="44" fill="#7dd3fc"/><path d="M190,326 H310" stroke="#b91c1c" stroke-width="6" stroke-dasharray="14 6"/><path d="M178,258 H322" stroke="#334155" stroke-width="3" stroke-dasharray="10 4"/><rect x="138" y="106" width="224" height="16" rx="4" fill="#64748b" stroke="#334155"/>
+<rect x="186" y="230" width="58" height="26" rx="4" fill="#fef3c7" stroke="#b45309"/><rect x="256" y="230" width="58" height="26" rx="4" fill="#fef3c7" stroke="#b45309"/><rect x="212" y="200" width="72" height="26" rx="4" fill="#fef3c7" stroke="#b45309"/><path d="M196,190 q8,-10 0,-20 q-8,-10 0,-20" fill="none" stroke="#0369a1" stroke-width="2"/><path d="M250,190 q8,-10 0,-20 q-8,-10 0,-20" fill="none" stroke="#0369a1" stroke-width="2"/><path d="M304,190 q8,-10 0,-20 q-8,-10 0,-20" fill="none" stroke="#0369a1" stroke-width="2"/>
+<circle cx="250" cy="80" r="18" fill="#fff" stroke="#334155" stroke-width="2"/><path d="M250,80 L260,70 M250,98 V106" stroke="#b91c1c" stroke-width="2"/><rect x="176" y="82" width="10" height="24" fill="#94a3b8" stroke="#334155"/><path d="M168,82 H194" stroke="#334155" stroke-width="4"/><rect x="312" y="84" width="12" height="22" fill="#94a3b8" stroke="#334155"/><path d="M308,84 H328 L318,70 Z" fill="#94a3b8" stroke="#334155"/>
+<text x="86" y="84" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Discharge tap</text>
+<line x1="128" y1="82" x2="164" y2="84" stroke="#475569" stroke-width="1.6"/><polygon points="164,84 157.5,86.5 157.8,80.8" fill="#475569"/>
+<text x="250" y="54" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Pressure gauge</text>
+<text x="386" y="72" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Safety valve</text>
+<line x1="350" y1="74" x2="330" y2="78" stroke="#475569" stroke-width="1.6"/><polygon points="330,78 335.7,73.9 336.8,79.5" fill="#475569"/>
+<text x="80" y="220" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Packs on tray</text>
+<line x1="120" y1="218" x2="182" y2="238" stroke="#475569" stroke-width="1.6"/><polygon points="182,238 175.0,238.8 176.8,233.3" fill="#475569"/>
+<text x="84" y="292" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Water</text>
+<line x1="106" y1="290" x2="170" y2="292" stroke="#475569" stroke-width="1.6"/><polygon points="170,292 163.5,294.7 163.7,288.9" fill="#475569"/>
+<text x="84" y="330" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Heater</text>
+<line x1="108" y1="328" x2="184" y2="327" stroke="#475569" stroke-width="1.6"/><polygon points="184,327 177.6,329.9 177.6,324.2" fill="#475569"/>
+<rect x="400" y="110" width="220" height="62" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="131.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Autoclave: moist heat</text>
+<text x="510.0" y="143.9" font-size="8.5" fill="#1e293b" text-anchor="middle">121 C, 15 psi, 15 minutes</text>
+<text x="510.0" y="155.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Rubber, gowns, dressings</text>
+<rect x="400" y="184" width="220" height="62" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="205.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Hot air oven: dry heat</text>
+<text x="510.0" y="217.9" font-size="8.5" fill="#1e293b" text-anchor="middle">160 C 2 hours, or 170 C 1 hour</text>
+<text x="510.0" y="229.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Glass, oils, powders</text>
+<rect x="400" y="258" width="220" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="510.0" y="279.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Tyndallization</text>
+<text x="510.0" y="291.9" font-size="8.5" fill="#1e293b" text-anchor="middle">100 C, 20 minutes, 3 days</text>
+<text x="510.0" y="303.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Egg, serum or sugar media</text>
+</svg>""",
+    "surg_ecp53_chemical_disinfectants": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Chemical Agents and Bacterial Spores (after ECP p526-p528)</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Grouped by the sporicidal action stated in the text</text>
+<rect x="20" y="50" width="150" height="86" rx="6" fill="#15803d"/>
+<text x="95" y="97" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Kills spores</text>
+<rect x="182" y="50" width="138" height="86" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="251.0" y="83.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Ethylene oxide</text>
+<text x="251.0" y="95.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Boils at 10.7 C</text>
+<text x="251.0" y="107.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Plastic, rubber</text>
+<rect x="328" y="50" width="138" height="86" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="83.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Hypochlorites</text>
+<text x="397.0" y="95.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Chlorine compound</text>
+<text x="397.0" y="107.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Also kills viruses</text>
+<rect x="20" y="150" width="150" height="86" rx="6" fill="#b45309"/>
+<text x="95" y="197" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Moderate</text>
+<rect x="182" y="150" width="138" height="86" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="251.0" y="183.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Iodine</text>
+<text x="251.0" y="195.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Halogen</text>
+<text x="251.0" y="207.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Bactericidal</text>
+<rect x="328" y="150" width="138" height="86" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="183.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Iodophor</text>
+<text x="397.0" y="195.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Povidone iodine</text>
+<text x="397.0" y="207.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Betadine</text>
+<rect x="20" y="250" width="150" height="86" rx="6" fill="#b91c1c"/>
+<text x="95" y="297" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Does not kill spores</text>
+<rect x="182" y="250" width="138" height="86" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="251.0" y="283.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Ethyl alcohol</text>
+<text x="251.0" y="295.9" font-size="8.5" fill="#1e293b" text-anchor="middle">60% to 70%</text>
+<text x="251.0" y="307.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Not virucidal</text>
+<rect x="328" y="250" width="138" height="86" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="283.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Isopropyl alcohol</text>
+<text x="397.0" y="295.9" font-size="8.5" fill="#1e293b" text-anchor="middle">60% to 70%</text>
+<text x="397.0" y="307.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Not virucidal</text>
+<rect x="480" y="50" width="140" height="286" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="550.0" y="143.7" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Other strengths</text>
+<text x="550.0" y="155.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Glutaraldehyde 2%</text>
+<text x="550.0" y="167.2" font-size="8.5" fill="#1e293b" text-anchor="middle">(CIDEX)</text>
+<text x="550.0" y="178.7" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="550.0" y="190.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Formalin 10%</text>
+<text x="550.0" y="201.7" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="550.0" y="213.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Phenol 1%</text>
+<text x="550.0" y="224.7" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="550.0" y="236.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Beta-propiolactone</text>
+<text x="550.0" y="247.7" font-size="8.5" fill="#1e293b" text-anchor="middle">0.2%</text>
+</svg>""",
+    "surg_ecp53_instruments_waste": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Instrument Classes and Waste Colors (after ECP p528-p529)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Colors follow Table 53.2 of the book; current rules differ (extra)</text>
+<rect x="16" y="46" width="196" height="136" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="114" y="68" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">Critical</text>
+<text x="114" y="90" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Pierces tissue</text>
+<text x="114" y="112" font-size="10" fill="#1e293b" text-anchor="middle">Forceps, elevators, burs</text>
+<text x="114" y="126" font-size="10" fill="#1e293b" text-anchor="middle">needles, files</text>
+<rect x="34" y="144" width="160" height="26" rx="5" fill="#b91c1c"/>
+<text x="114" y="161" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Sterilize</text>
+<rect x="222" y="46" width="196" height="136" rx="6" fill="#fff7ed" stroke="#b45309" stroke-width="1.4"/>
+<text x="320" y="68" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">Semicritical</text>
+<text x="320" y="90" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Crosses the vermilion border</text>
+<text x="320" y="112" font-size="10" fill="#1e293b" text-anchor="middle">Mirror, handpiece</text>
+<text x="320" y="126" font-size="10" fill="#1e293b" text-anchor="middle">impression tray</text>
+<rect x="240" y="144" width="160" height="26" rx="5" fill="#b45309"/>
+<text x="320" y="161" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">High level disinfection</text>
+<rect x="428" y="46" width="196" height="136" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.4"/>
+<text x="526" y="68" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">Noncritical</text>
+<text x="526" y="90" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Stays outside the mouth</text>
+<text x="526" y="112" font-size="10" fill="#1e293b" text-anchor="middle">Chair, light handle</text>
+<text x="526" y="126" font-size="10" fill="#1e293b" text-anchor="middle">air/water syringe</text>
+<rect x="446" y="144" width="160" height="26" rx="5" fill="#15803d"/>
+<text x="526" y="161" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Surface disinfection</text>
+<path d="M30,222 H154 L142,318 H42 Z" fill="#facc15" stroke="#334155" stroke-width="1.5"/><rect x="24" y="208" width="136" height="14" rx="4" fill="#facc15" stroke="#334155" stroke-width="1.5"/>
+<text x="92" y="276" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Yellow</text>
+<text x="92" y="338" font-size="10" fill="#1e293b" text-anchor="middle">Human anatomical</text>
+<text x="92" y="352" font-size="10" fill="#1e293b" text-anchor="middle">Animal waste</text>
+<text x="92" y="366" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Incinerate, deep burial</text>
+<path d="M182,222 H306 L294,318 H194 Z" fill="#dc2626" stroke="#334155" stroke-width="1.5"/><rect x="176" y="208" width="136" height="14" rx="4" fill="#dc2626" stroke="#334155" stroke-width="1.5"/>
+<text x="244" y="276" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Red</text>
+<text x="244" y="338" font-size="10" fill="#1e293b" text-anchor="middle">Soiled cotton,</text>
+<text x="244" y="352" font-size="10" fill="#1e293b" text-anchor="middle">dressings, casts</text>
+<text x="244" y="366" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Incinerate, autoclave</text>
+<path d="M334,222 H458 L446,318 H346 Z" fill="#2563eb" stroke="#334155" stroke-width="1.5"/><rect x="328" y="208" width="136" height="14" rx="4" fill="#2563eb" stroke="#334155" stroke-width="1.5"/>
+<text x="396" y="276" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Blue</text>
+<text x="396" y="338" font-size="10" fill="#1e293b" text-anchor="middle">Sharps: needles,</text>
+<text x="396" y="352" font-size="10" fill="#1e293b" text-anchor="middle">blades, glass</text>
+<text x="396" y="366" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Disinfect and shred</text>
+<path d="M486,222 H610 L598,318 H498 Z" fill="#1f2937" stroke="#334155" stroke-width="1.5"/><rect x="480" y="208" width="136" height="14" rx="4" fill="#1f2937" stroke="#334155" stroke-width="1.5"/>
+<text x="548" y="276" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Black</text>
+<text x="548" y="338" font-size="10" fill="#1e293b" text-anchor="middle">Medicines, ash,</text>
+<text x="548" y="352" font-size="10" fill="#1e293b" text-anchor="middle">chemical waste</text>
+<text x="548" y="366" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Landfill</text>
+<text x="320" y="390" font-size="10" fill="#1e293b" text-anchor="middle">Red and yellow: microbiology waste.  Red and blue: tubing, catheters.</text>
 </svg>"""
 }
 
@@ -29626,6 +29750,180 @@ FLASHCARDS = {
         {
             "q": "How long should chewing load be avoided early on?",
             "a": "Particularly the first 4 to 8 weeks [CCP p1172]."
+        }
+    ],
+    "surg_ecp53_physical_sterilization": [
+        {
+            "q": "Define sterilization.",
+            "a": "Freeing an article of all living microorganisms, vegetative or spore [ECP p522]."
+        },
+        {
+            "q": "What is an antiseptic?",
+            "a": "A disinfectant safe on skin or mucous membrane that prevents infection [ECP p522]."
+        },
+        {
+            "q": "Bactericidal or bacteriostatic: which only stops multiplication?",
+            "a": "Bacteriostatic [ECP p522]."
+        },
+        {
+            "q": "What is the most reliable method of sterilization?",
+            "a": "Heat [ECP p523]."
+        },
+        {
+            "q": "How does dry heat kill?",
+            "a": "Protein denaturation, oxidative damage and electrolyte toxicity [ECP p523]."
+        },
+        {
+            "q": "Hot air oven time at 160 C?",
+            "a": "2 hours [ECP p524]."
+        },
+        {
+            "q": "Hot air oven time at 170 C?",
+            "a": "1 hour [ECP p524]."
+        },
+        {
+            "q": "Why cool the oven for 2 hours?",
+            "a": "Sudden cooling may crack the glassware [ECP p524]."
+        },
+        {
+            "q": "State the autoclave conditions.",
+            "a": "121 C, 15 psi, 15 minutes [ECP p525]."
+        },
+        {
+            "q": "What is tyndallization?",
+            "a": "Steam at 100 C for 20 minutes on three successive days [ECP p525]."
+        },
+        {
+            "q": "Why is boiling not used for surgical instruments?",
+            "a": "Many spores survive it [ECP p525]."
+        },
+        {
+            "q": "Which spores test an autoclave?",
+            "a": "Bacillus stearothermophilus [ECP p526]."
+        },
+        {
+            "q": "How are antibiotic solutions sterilized?",
+            "a": "By filtration [ECP p526]."
+        },
+        {
+            "q": "What is cold sterilization?",
+            "a": "Sterilization by gamma radiation [ECP p526]."
+        }
+    ],
+    "surg_ecp53_chemical_disinfectants": [
+        {
+            "q": "At what strength is alcohol used?",
+            "a": "60% to 70% in water [ECP p526]."
+        },
+        {
+            "q": "Does alcohol kill spores?",
+            "a": "No [ECP p526]."
+        },
+        {
+            "q": "What strength of glutaraldehyde is used?",
+            "a": "2% buffered solution [ECP p527]."
+        },
+        {
+            "q": "What is the trade name of glutaraldehyde?",
+            "a": "CIDEX [ECP p527]."
+        },
+        {
+            "q": "Give two uses of formalin.",
+            "a": "Preparing toxoids and preserving tissue [ECP p527]."
+        },
+        {
+            "q": "What is Savlon?",
+            "a": "Chlorhexidine and cetrimide [ECP p527]."
+        },
+        {
+            "q": "What is the active ingredient of Dettol?",
+            "a": "Chloroxylenol [ECP p527]."
+        },
+        {
+            "q": "What are iodophors?",
+            "a": "Compounds of iodine with surface active agents [ECP p527]."
+        },
+        {
+            "q": "Give an example of an iodophor.",
+            "a": "Betadine, with povidone iodine [ECP p527]."
+        },
+        {
+            "q": "Which halogen compound kills spores?",
+            "a": "Hypochlorite [ECP p527]."
+        },
+        {
+            "q": "How is formaldehyde gas generated?",
+            "a": "By adding potassium permanganate to formalin [ECP p527]."
+        },
+        {
+            "q": "What is the boiling point of ethylene oxide?",
+            "a": "10.7 C [ECP p527]."
+        },
+        {
+            "q": "What is ethylene oxide used for?",
+            "a": "Plastic, rubber, respirators, sutures, dental equipment [ECP p527]."
+        },
+        {
+            "q": "Name three factors that affect disinfectants.",
+            "a": "Concentration, duration of exposure and organic matter [ECP p528]."
+        }
+    ],
+    "surg_ecp53_instruments_waste": [
+        {
+            "q": "What does the CDC classification depend on?",
+            "a": "The risk of transmitting infection [ECP p528]."
+        },
+        {
+            "q": "What is a critical item?",
+            "a": "One used in surgery that pierces tissue [ECP p528]."
+        },
+        {
+            "q": "Give three critical instruments.",
+            "a": "Extraction forceps, elevators, burs [ECP p528]."
+        },
+        {
+            "q": "How are critical items processed?",
+            "a": "By sterilization [ECP p528]."
+        },
+        {
+            "q": "How is a mouth mirror classified?",
+            "a": "Semicritical [ECP p528]."
+        },
+        {
+            "q": "What do semicritical items need?",
+            "a": "High level disinfection [ECP p528]."
+        },
+        {
+            "q": "Classify the air/water syringe in this table.",
+            "a": "Noncritical [ECP p528]."
+        },
+        {
+            "q": "Name surface disinfectants for noncritical items.",
+            "a": "Phenolics, iodophors, quaternary ammonium compounds [ECP p528]."
+        },
+        {
+            "q": "How many waste categories does the table give?",
+            "a": "Ten [ECP p529]."
+        },
+        {
+            "q": "Which color is for sharps here?",
+            "a": "Blue [ECP p529]."
+        },
+        {
+            "q": "Which color is for human anatomical waste?",
+            "a": "Yellow [ECP p529]."
+        },
+        {
+            "q": "How is anatomical waste disposed of?",
+            "a": "Incineration or deep burial [ECP p529]."
+        },
+        {
+            "q": "Where does blood-stained cotton go?",
+            "a": "Red, soiled waste [ECP p529]."
+        },
+        {
+            "q": "Where does incineration ash go?",
+            "a": "Black, municipal landfill [ECP p529]."
         }
     ]
 }

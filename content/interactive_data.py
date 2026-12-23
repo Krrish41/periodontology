@@ -8223,6 +8223,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Before restoring (CCP p1171)."
             }
         ]
+    },
+    "surg_ecp53_physical_sterilization": {
+        "title": "Choose the Method",
+        "types": [
+            {
+                "name": "Gowns, rubber, dressings",
+                "badge": "Autoclave",
+                "hemodynamics": "121 C, 15 psi, 15 minutes",
+                "summary": "Let air escape (ECP p525)."
+            },
+            {
+                "name": "Glass syringes, oils, powders",
+                "badge": "Hot air oven",
+                "hemodynamics": "160 C for 2 hours",
+                "summary": "Must be dry (ECP p524)."
+            },
+            {
+                "name": "Serum, antibiotic solution",
+                "badge": "Filtration",
+                "hemodynamics": "Membrane or Seitz filter",
+                "summary": "Heat damages them (ECP p526)."
+            },
+            {
+                "name": "Plastic disposables",
+                "badge": "Gamma radiation",
+                "hemodynamics": "Cold sterilization",
+                "summary": "Commercial (ECP p526)."
+            }
+        ]
+    },
+    "surg_ecp53_chemical_disinfectants": {
+        "title": "Match the Agent",
+        "types": [
+            {
+                "name": "Skin before injection",
+                "badge": "Povidone iodine",
+                "hemodynamics": "Iodophor",
+                "summary": "Surface antiseptic (ECP p527)."
+            },
+            {
+                "name": "Endoscope",
+                "badge": "2% glutaraldehyde",
+                "hemodynamics": "CIDEX",
+                "summary": "Less irritant than formalin (ECP p527)."
+            },
+            {
+                "name": "Heart-lung machine",
+                "badge": "Ethylene oxide",
+                "hemodynamics": "Kills spores",
+                "summary": "Hazardous gas (ECP p527, p530)."
+            },
+            {
+                "name": "Operation theatre air",
+                "badge": "Formaldehyde gas",
+                "hemodynamics": "Permanganate plus formalin",
+                "summary": "Fumigation (ECP p527)."
+            }
+        ]
+    },
+    "surg_ecp53_instruments_waste": {
+        "title": "Sort the Item",
+        "types": [
+            {
+                "name": "Extraction forceps",
+                "badge": "Critical",
+                "hemodynamics": "Sterilize",
+                "summary": "Autoclave (ECP p528)."
+            },
+            {
+                "name": "Impression tray",
+                "badge": "Semicritical",
+                "hemodynamics": "High level disinfection",
+                "summary": "Enters the mouth (ECP p528)."
+            },
+            {
+                "name": "Used needle",
+                "badge": "Sharps, blue",
+                "hemodynamics": "Disinfect and shred",
+                "summary": "Category 4 (ECP p529)."
+            },
+            {
+                "name": "Blood-stained gauze",
+                "badge": "Soiled, red",
+                "hemodynamics": "Incinerate or autoclave",
+                "summary": "Category 6 (ECP p529)."
+            }
+        ]
     }
 }
 
@@ -19755,6 +19842,204 @@ COMPARISON_PAIRS = [
                 "Soft liner mandatory"
             ]
         ]
+    },
+    {
+        "id": "comp_hot_air_oven_vs_autoclave",
+        "title": "Hot Air Oven vs Autoclave",
+        "table": [
+            [
+                "**Feature**",
+                "**Hot air oven**",
+                "**Autoclave**"
+            ],
+            [
+                "**Heat**",
+                "Dry",
+                "Moist, under pressure"
+            ],
+            [
+                "**Conditions**",
+                "160 C 2 hours; 170 C 1 hour",
+                "121 C, 15 psi, 15 minutes"
+            ],
+            [
+                "**Kills by**",
+                "Protein denaturation, oxidation, electrolytes",
+                "Denaturation and coagulation"
+            ],
+            [
+                "**Rubber**",
+                "No, except silicone",
+                "Yes"
+            ],
+            [
+                "**Glass, oils, powders**",
+                "Yes",
+                "Oils and powders go to the oven"
+            ],
+            [
+                "**Test spore**",
+                "Clostridium tetani, nontoxigenic",
+                "Bacillus stearothermophilus"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sterilization_vs_disinfection",
+        "title": "Sterilization vs Disinfection",
+        "table": [
+            [
+                "**Feature**",
+                "**Sterilization**",
+                "**Disinfection**"
+            ],
+            [
+                "**Vegetative forms**",
+                "Killed",
+                "Pathogens killed or reduced"
+            ],
+            [
+                "**Spores**",
+                "Killed",
+                "Not necessarily killed"
+            ],
+            [
+                "**Example**",
+                "Autoclave",
+                "60% to 70% alcohol"
+            ],
+            [
+                "**Used for**",
+                "Critical instruments",
+                "Semicritical and noncritical items"
+            ]
+        ]
+    },
+    {
+        "id": "comp_formaldehyde_vs_glutaraldehyde",
+        "title": "Formaldehyde vs Glutaraldehyde",
+        "table": [
+            [
+                "**Feature**",
+                "**Formaldehyde**",
+                "**Glutaraldehyde**"
+            ],
+            [
+                "**Strength**",
+                "10% formalin",
+                "2% buffered"
+            ],
+            [
+                "**Toxicity, irritation**",
+                "More",
+                "Less"
+            ],
+            [
+                "**Uses**",
+                "Toxoids, vaccines, histology, fumigation",
+                "Endoscopes, plastic tubes, metal instruments"
+            ],
+            [
+                "**Trade name**",
+                "Not given",
+                "CIDEX"
+            ]
+        ]
+    },
+    {
+        "id": "comp_alcohol_vs_hypochlorite",
+        "title": "Alcohol vs Hypochlorite",
+        "table": [
+            [
+                "**Feature**",
+                "**Alcohol**",
+                "**Hypochlorite**"
+            ],
+            [
+                "**Bacteria**",
+                "Rapidly killed",
+                "Killed"
+            ],
+            [
+                "**Viruses**",
+                "Not killed (ECP)",
+                "Killed"
+            ],
+            [
+                "**Spores**",
+                "Not killed",
+                "Killed"
+            ],
+            [
+                "**Strength**",
+                "60% to 70%",
+                "Not given"
+            ]
+        ]
+    },
+    {
+        "id": "comp_critical_vs_semicritical_vs_noncritical",
+        "title": "Critical vs Semicritical vs Noncritical",
+        "table": [
+            [
+                "**Feature**",
+                "**Critical**",
+                "**Semicritical**",
+                "**Noncritical**"
+            ],
+            [
+                "**Contact**",
+                "Pierces tissue",
+                "Enters the mouth",
+                "Outside the mouth"
+            ],
+            [
+                "**Process**",
+                "Sterilization",
+                "High level disinfection",
+                "Surface disinfection"
+            ],
+            [
+                "**Example**",
+                "Elevator, bur",
+                "Mouth mirror",
+                "Chair controls"
+            ]
+        ]
+    },
+    {
+        "id": "comp_yellow_vs_red_vs_blue_vs_black",
+        "title": "Yellow vs Red vs Blue vs Black",
+        "table": [
+            [
+                "**Feature**",
+                "**Yellow**",
+                "**Red**",
+                "**Blue**",
+                "**Black**"
+            ],
+            [
+                "**Waste**",
+                "Anatomical, animal",
+                "Soiled",
+                "Sharps",
+                "Medicines, ash, chemicals"
+            ],
+            [
+                "**Shared with**",
+                "Category 3 (with red)",
+                "Categories 3 and 7",
+                "Category 7 (with red)",
+                "None"
+            ],
+            [
+                "**Treatment**",
+                "Incineration, deep burial",
+                "Incineration, autoclaving",
+                "Disinfect and shred",
+                "Landfill"
+            ]
+        ]
     }
 ]
 
@@ -21284,6 +21569,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Crown not yet made.",
         "diagnosis": "Healing abutment.",
         "viva_pearl": "One-stage surgery or after second-stage exposure (CCP p1163, p1171)."
+    },
+    {
+        "id": "spot_autoclave_unit",
+        "title": "Metal Cylinder with Pressure Gauge and Screw-Clamped Lid",
+        "clue": "Used for gowns and culture media.",
+        "diagnosis": "Autoclave.",
+        "viva_pearl": "121 C, 15 psi, 15 minutes (ECP p525)."
+    },
+    {
+        "id": "spot_browne_tube_green",
+        "title": "Small Sealed Tube Turned from Red to Green",
+        "clue": "Taken out with the instrument load.",
+        "diagnosis": "Browne's tube, a chemical indicator.",
+        "viva_pearl": "Shows 121 C was held for 15 minutes (ECP p526)."
     }
 ]
 
