@@ -54,7 +54,7 @@ CHAPTERS = [
 
 ### Printed Multiple Choice Question (ECP p331-p332)
 
-8. The level of the normal interproximal alveolar crest is related to the **position of the cementoenamel junction of the approximal teeth** (key a)."""
+- **MCQ 8:** The level of the normal interproximal alveolar crest is related to the **position of the cementoenamel junction of the approximal teeth** (key a)."""
             },
             {
                 "title": "2. Role and Limits of the Radiograph",
@@ -204,12 +204,12 @@ CHAPTERS = [
 
 ### Printed Multiple Choice Questions (ECP p331-p332)
 
-1. Gingivitis on the radiograph: **no observed changes** (key d).
-2. Radiographs are of great value because they reveal: printed key **thickening of lamina dura** (d). Question 6 below agrees that they do **not** show the morphology of bone deformities.
-6. Information that cannot be obtained: **morphology of bone deformities** (key d).
-7. Bone height is diagnosed accurately by **surgical exposure** (key c).
-9. Determined most accurately by radiographs alone: **anatomical root length** (key c).
-10. First radiographic sign of periodontitis: **loss of lamina dura** (key d)."""
+- **MCQ 1:** Gingivitis on the radiograph: **no observed changes** (key d).
+- **MCQ 2:** Radiographs are of great value because they reveal: printed key **thickening of lamina dura** (d). Question 6 below agrees that they do **not** show the morphology of bone deformities.
+- **MCQ 6:** Information that cannot be obtained: **morphology of bone deformities** (key d).
+- **MCQ 7:** Bone height is diagnosed accurately by **surgical exposure** (key c).
+- **MCQ 9:** Determined most accurately by radiographs alone: **anatomical root length** (key c).
+- **MCQ 10:** First radiographic sign of periodontitis: **loss of lamina dura** (key d)."""
             },
             {
                 "title": "2. Bone Loss: Amount and Distribution",

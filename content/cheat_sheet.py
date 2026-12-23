@@ -1457,6 +1457,31 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Crestal lamina dura lost | No diagnostic relevance `[p607]` | First radiographic sign, key `[p331-p332]` | CCP also lists it as the earliest change `[p605]` |
 | Best judged on radiographs alone | Abscess not reliable `[p608]` | Root length `[p332]`; abscess `[p308]` | The two ECP keys disagree |
 | Digital xerography advantage | Not covered | Less expensive, edge enhancement `[p324]` | ECP only |"""
+            },
+            {
+                "title": "60. Diagnosis, Ch 37 Advanced Techniques: Numbers, Kits & Conflicts",
+                "content": """| Parameter | Value | Source |
+|---|---|---|
+| Force that may make health bleed | Over **0.25 N** | `[CCP p621]` |
+| PerioTemp sensitivity | **0.1 C** | `[CCP p621; ECP p330]` |
+| Probe force: epithelium; osseous defects | **30 g**; **50 g** | `[CCP p622; ECP p322]` |
+| Florida tip; precision | **0.4 mm**; about **0.3 mm** against 0.82 mm manual | `[CCP p623]` |
+| Digital dose reduction | **One-third to half** | `[CCP p625]` |
+| Subtraction detects | **0.49 mm** of compact bone | `[CCP p626]` |
+| Culture limit | **1,000 to 10,000** cells | `[CCP p629]` |
+| Checkerboard | **40** species, **10,000** cells each | `[CCP p633]` |
+| PCR limit | **25 to 100** cells | `[CCP p635]` |
+| BANA positive | Shallow **10%**, deep **80% to 90%** | `[CCP p631]` |
+| Latex agglutination; FSEIA | **2 to 5 min**; **10 to 15 min** | `[CCP p631; ECP p328]`, `[ECP p329]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Bone loss before it shows | Over 30% of crestal bone mass `[p625]` | 30% to 60% of mineral `[p323]` | Both kept |
+| Meaning of DSR | Diagnostic subtraction radiography `[p626]` | Digital subtraction radiography `[p325]` | Same letters, different terms |
+| New bone in subtraction | Light in text `[p625]`; dark in Figure 37-11 `[p629]` | Light `[p325]` | Follow light = gain |
+| Culture detection limit | 1,000 to 10,000 `[p629]`; 10,000 to 100,000 `[p635]` | Not stated | Differs inside CCP |
+| PGE2 in active sites | Increased `[p637]` | Fivefold `[p329]` | ECP adds the figure |
+| Perioscan targets | T. forsythia, P. gingivalis, T. denticola, Capnocytophaga `[p631]` | Two different lists `[p326, p330]` | ECP Table 32.1 names A. actinomycetemcomitans |"""
             }
         ],
         "comparisons": [],

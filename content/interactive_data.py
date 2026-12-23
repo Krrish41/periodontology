@@ -6242,6 +6242,199 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Misses minor change (ECP p324)."
             }
         ]
+    },
+    "dx_ch37_clinical_advances_probes": {
+        "title": "Generations of Periodontal Probes",
+        "types": [
+            {
+                "name": "First",
+                "badge": "Conventional",
+                "hemodynamics": "Handheld",
+                "summary": "Marquis, UNC-15, WHO (ECP p322)."
+            },
+            {
+                "name": "Second",
+                "badge": "Pressure sensitive",
+                "hemodynamics": "Controlled force",
+                "summary": "Yeaple, Hunton (ECP p322)."
+            },
+            {
+                "name": "Third",
+                "badge": "Computerized",
+                "hemodynamics": "Stored data",
+                "summary": "Florida, Foster-Miller (ECP p322; CCP p623)."
+            },
+            {
+                "name": "Fourth",
+                "badge": "Three-dimensional",
+                "hemodynamics": "Sequential positions",
+                "summary": "Under development (ECP p322)."
+            },
+            {
+                "name": "Fifth",
+                "badge": "Ultrasound added",
+                "hemodynamics": "Noninvasive",
+                "summary": "Watts, 2000 (ECP p322)."
+            }
+        ]
+    },
+    "dx_ch37_radiographic_advances": {
+        "title": "Advanced Imaging Methods",
+        "types": [
+            {
+                "name": "Subtraction",
+                "badge": "Two digital films",
+                "hemodynamics": "Light gain, dark loss",
+                "summary": "Needs identical alignment (CCP p625-p626)."
+            },
+            {
+                "name": "CADIA",
+                "badge": "Video camera",
+                "hemodynamics": "Gray levels",
+                "summary": "More sensitive (CCP p627)."
+            },
+            {
+                "name": "Iodine-125",
+                "badge": "Gamma beam",
+                "hemodynamics": "Bone mass",
+                "summary": "Poor posteriorly (ECP p325)."
+            },
+            {
+                "name": "Photodensitometry",
+                "badge": "Aluminum scale",
+                "hemodynamics": "Furcations",
+                "summary": "Density of film (ECP p325)."
+            },
+            {
+                "name": "CT",
+                "badge": "Three planes",
+                "hemodynamics": "Osseous defects",
+                "summary": "Three-dimensional (ECP p325)."
+            },
+            {
+                "name": "Bone scan",
+                "badge": "Diphosphonate",
+                "hemodynamics": "Metabolism",
+                "summary": "Earliest stage (ECP p325)."
+            }
+        ]
+    },
+    "dx_ch37_microbiologic_analysis": {
+        "title": "Microbiologic Tests",
+        "types": [
+            {
+                "name": "Culture",
+                "badge": "Gold standard",
+                "hemodynamics": "Live bacteria only",
+                "summary": "Tests antibiotics (CCP p629)."
+            },
+            {
+                "name": "Microscopy",
+                "badge": "Morphotypes",
+                "hemodynamics": "Motility",
+                "summary": "No species (CCP p630)."
+            },
+            {
+                "name": "Immunofluorescence",
+                "badge": "Labeled antibody",
+                "hemodynamics": "No live cells needed",
+                "summary": "82% to 100% sensitive (CCP p631)."
+            },
+            {
+                "name": "ELISA",
+                "badge": "Enzyme color",
+                "hemodynamics": "Serum antibodies",
+                "summary": "Evalusite is chairside (CCP p631)."
+            },
+            {
+                "name": "Latex",
+                "badge": "Clumping",
+                "hemodynamics": "2 to 5 minutes",
+                "summary": "Research only (CCP p631)."
+            },
+            {
+                "name": "BANA",
+                "badge": "Trypsinlike enzyme",
+                "hemodynamics": "Orange red",
+                "summary": "Group test (CCP p631)."
+            }
+        ]
+    },
+    "dx_ch37_molecular_techniques": {
+        "title": "Molecular Tests",
+        "types": [
+            {
+                "name": "Whole genomic probe",
+                "badge": "DMDx, Omnigene",
+                "hemodynamics": "Cross-reaction",
+                "summary": "96% and 86% for one species (CCP p632)."
+            },
+            {
+                "name": "Oligonucleotide probe",
+                "badge": "20 to 30 bases",
+                "hemodynamics": "16S rRNA gene",
+                "summary": "More specific (CCP p632-p633)."
+            },
+            {
+                "name": "Checkerboard",
+                "badge": "40 species",
+                "hemodynamics": "10,000 cells",
+                "summary": "Research tool (CCP p633)."
+            },
+            {
+                "name": "Standard PCR",
+                "badge": "Presence only",
+                "hemodynamics": "25 to 100 cells",
+                "summary": "Qualitative (CCP p635)."
+            },
+            {
+                "name": "Real-time PCR",
+                "badge": "Quantity",
+                "hemodynamics": "Fluorescence",
+                "summary": "Expensive (CCP p635)."
+            }
+        ]
+    },
+    "dx_ch37_host_response_markers": {
+        "title": "Host Markers in GCF",
+        "types": [
+            {
+                "name": "AST",
+                "badge": "Dead cells",
+                "hemodynamics": "Periogard",
+                "summary": "Not specific to loss (CCP p637)."
+            },
+            {
+                "name": "Elastase",
+                "badge": "Neutrophil granules",
+                "hemodynamics": "Periocheck",
+                "summary": "Short-term value (CCP p637)."
+            },
+            {
+                "name": "Beta-glucuronidase",
+                "badge": "Neutrophil granules",
+                "hemodynamics": "Risk of loss",
+                "summary": "Two studies (CCP p637)."
+            },
+            {
+                "name": "MMP-8",
+                "badge": "Collagenase-2",
+                "hemodynamics": "Chairside stick",
+                "summary": "Falls after therapy (CCP p638)."
+            },
+            {
+                "name": "PGE2",
+                "badge": "Mediator",
+                "hemodynamics": "Active phases",
+                "summary": "Fivefold (CCP p637; ECP p329)."
+            },
+            {
+                "name": "Hydroxyproline",
+                "badge": "Breakdown product",
+                "hemodynamics": "Collagen",
+                "summary": "Raised (CCP p638)."
+            }
+        ]
     }
 }
 
@@ -13928,6 +14121,301 @@ COMPARISON_PAIRS = [
                 "Stored energy released by light"
             ]
         ]
+    },
+    {
+        "id": "comp_conventional_vs_pressure_sensitive_vs_computerized_probes",
+        "title": "Conventional vs Pressure-Sensitive vs Computerized Probes",
+        "table": [
+            [
+                "**Feature**",
+                "**First generation**",
+                "**Second generation**",
+                "**Third generation**"
+            ],
+            [
+                "**Force**",
+                "Not standardized",
+                "Controlled",
+                "Constant"
+            ],
+            [
+                "**Reading**",
+                "By eye",
+                "By eye",
+                "Electronic, stored in computer"
+            ],
+            [
+                "**Tactile sense**",
+                "Good",
+                "Reduced",
+                "Reduced"
+            ],
+            [
+                "**Example**",
+                "UNC-15, WHO",
+                "Yeaple, Hunton",
+                "Florida, Foster-Miller"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bleeding_on_probing_vs_subgingival_temperature_as_signs",
+        "title": "Bleeding on Probing vs Subgingival Temperature as Signs",
+        "table": [
+            [
+                "**Feature**",
+                "**Bleeding**",
+                "**Temperature**"
+            ],
+            [
+                "**Tool**",
+                "Probe or wooden cleaner",
+                "PerioTemp"
+            ],
+            [
+                "**Main value**",
+                "Absence means stability",
+                "Early inflammatory change"
+            ],
+            [
+                "**Confounder**",
+                "Smoking, force over 0.25 N",
+                "Smoking, depth, arch position"
+            ]
+        ]
+    },
+    {
+        "id": "comp_digital_subtraction_vs_cadia",
+        "title": "Digital Subtraction vs CADIA",
+        "table": [
+            [
+                "**Feature**",
+                "**Digital subtraction**",
+                "**CADIA**"
+            ],
+            [
+                "**Input**",
+                "Two superimposed digital images",
+                "Video camera reading of transmitted light"
+            ],
+            [
+                "**Output**",
+                "Light for gain, dark for loss",
+                "Numerical density change"
+            ],
+            [
+                "**Sensitivity**",
+                "High",
+                "Higher than digital subtraction"
+            ],
+            [
+                "**Alignment**",
+                "Must be almost identical",
+                "Parallelization errors can be corrected"
+            ]
+        ]
+    },
+    {
+        "id": "comp_conventional_film_vs_bone_scan",
+        "title": "Conventional Film vs Bone Scan",
+        "table": [
+            [
+                "**Feature**",
+                "**Conventional film**",
+                "**Nuclear medicine bone scan**"
+            ],
+            [
+                "**Shows**",
+                "Structure",
+                "Metabolism"
+            ],
+            [
+                "**Earliest detection**",
+                "After over 30% bone mass loss",
+                "Before structural change"
+            ]
+        ]
+    },
+    {
+        "id": "comp_culture_vs_immunoassay_vs_bana",
+        "title": "Culture vs Immunoassay vs BANA",
+        "table": [
+            [
+                "**Feature**",
+                "**Culture**",
+                "**Immunoassay**",
+                "**BANA**"
+            ],
+            [
+                "**Needs live bacteria**",
+                "Yes",
+                "No",
+                "Not stated"
+            ],
+            [
+                "**Antibiotic sensitivity**",
+                "Yes, only method",
+                "No",
+                "No"
+            ],
+            [
+                "**Speed**",
+                "Slow",
+                "Minutes for latex",
+                "Chairside kit"
+            ],
+            [
+                "**Detects**",
+                "Any cultivable species",
+                "Species with an available antibody",
+                "Trypsinlike enzyme group"
+            ]
+        ]
+    },
+    {
+        "id": "comp_direct_vs_indirect_immunofluorescence",
+        "title": "Direct vs Indirect Immunofluorescence",
+        "table": [
+            [
+                "**Feature**",
+                "**Direct**",
+                "**Indirect**"
+            ],
+            [
+                "**Steps**",
+                "One",
+                "Two"
+            ],
+            [
+                "**Label on**",
+                "Antibody to the bacterium",
+                "Second antibody against the first"
+            ]
+        ]
+    },
+    {
+        "id": "comp_phase_contrast_vs_dark_field_microscopy",
+        "title": "Phase-Contrast vs Dark-Field Microscopy",
+        "table": [
+            [
+                "**Feature**",
+                "**Phase contrast**",
+                "**Dark field**"
+            ],
+            [
+                "**Bacterium**",
+                "Dark",
+                "Light"
+            ],
+            [
+                "**Background**",
+                "Light",
+                "Dark"
+            ]
+        ]
+    },
+    {
+        "id": "comp_dna_probe_vs_pcr",
+        "title": "DNA Probe vs PCR",
+        "table": [
+            [
+                "**Feature**",
+                "**DNA probe**",
+                "**PCR**"
+            ],
+            [
+                "**Action**",
+                "Binds the target sequence",
+                "Copies the target sequence"
+            ],
+            [
+                "**Detection limit**",
+                "1,000 to 10,000 cells in the studies quoted",
+                "25 to 100 cells"
+            ],
+            [
+                "**Quantity**",
+                "Counts in checkerboard",
+                "Only with real-time PCR"
+            ]
+        ]
+    },
+    {
+        "id": "comp_standard_vs_real_time_pcr",
+        "title": "Standard vs Real-Time PCR",
+        "table": [
+            [
+                "**Feature**",
+                "**Standard**",
+                "**Real-time**"
+            ],
+            [
+                "**Result**",
+                "Qualitative",
+                "Quantitative"
+            ],
+            [
+                "**Reading**",
+                "Gel electrophoresis",
+                "Fluorescent signal"
+            ],
+            [
+                "**Cost**",
+                "Lower",
+                "Very expensive equipment"
+            ]
+        ]
+    },
+    {
+        "id": "comp_periogard_vs_periocheck_vs_pst",
+        "title": "Periogard vs Periocheck vs PST",
+        "table": [
+            [
+                "**Feature**",
+                "**Periogard**",
+                "**Periocheck**",
+                "**PST**"
+            ],
+            [
+                "**Sample**",
+                "GCF",
+                "GCF",
+                "Cheek cells"
+            ],
+            [
+                "**Detects**",
+                "AST",
+                "Neutral proteases",
+                "IL-1 gene polymorphism"
+            ],
+            [
+                "**Tells about**",
+                "Cell death",
+                "Matrix breakdown",
+                "Susceptibility"
+            ]
+        ]
+    },
+    {
+        "id": "comp_intracellular_vs_extracellular_collagen_breakdown",
+        "title": "Intracellular vs Extracellular Collagen Breakdown",
+        "table": [
+            [
+                "**Feature**",
+                "**Intracellular**",
+                "**Extracellular**"
+            ],
+            [
+                "**Occurs in**",
+                "Normal turnover, high in gingiva and ligament",
+                "Associated with metalloproteinase activity"
+            ],
+            [
+                "**Enzymes**",
+                "Lysosomal: elastase, cathepsins, beta-glucuronidase",
+                "Matrix metalloproteinases"
+            ]
+        ]
     }
 ]
 
@@ -15163,6 +15651,41 @@ SPOTTER_HOTSPOTS = [
         "clue": "Regular films missed the bone level.",
         "diagnosis": "Vertical bite-wing radiograph.",
         "viva_pearl": "For severe bone loss (CCP p602)."
+    },
+    {
+        "id": "spot_florida_probe_sleeve",
+        "title": "Thin Probe Tip Sliding Through a Metal Sleeve",
+        "clue": "A foot switch sends each reading to a computer.",
+        "diagnosis": "Florida Probe, a third-generation probe.",
+        "viva_pearl": "Tip 0.4 mm, constant spring force (CCP p623)."
+    },
+    {
+        "id": "spot_red_diode_probe",
+        "title": "Probe With a Red Light at Hot Pockets",
+        "clue": "It compares pocket and subgingival temperature.",
+        "diagnosis": "PerioTemp probe.",
+        "viva_pearl": "Sensitivity 0.1 C (CCP p621)."
+    },
+    {
+        "id": "spot_bana_orange_red",
+        "title": "Card Strip Turning Orange Red",
+        "clue": "Fast garnet was the last reagent.",
+        "diagnosis": "Positive BANA hydrolysis.",
+        "viva_pearl": "Trypsinlike enzyme of three or four species (CCP p631)."
+    },
+    {
+        "id": "spot_checkerboard_membrane",
+        "title": "Membrane With a Grid of Dark Signals",
+        "clue": "Forty species are read in one run.",
+        "diagnosis": "Checkerboard DNA-DNA hybridization.",
+        "viva_pearl": "Limit 10,000 cells of each (CCP p633)."
+    },
+    {
+        "id": "spot_periotron_jaws",
+        "title": "Paper Strip Between Two Metal Jaws",
+        "clue": "A number appears on the screen.",
+        "diagnosis": "Periotron reading of crevicular fluid.",
+        "viva_pearl": "It measures capacitance (CCP p636)."
     }
 ]
 

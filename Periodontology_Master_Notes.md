@@ -143,84 +143,89 @@
 138. [Radiographic Changes in Periodontitis: Bone Loss, Craters, Furcation, Periodontal Abscess & Localized Aggressive Periodontitis](#dx_ch36_changes_in_periodontitis) - *Diagnosis and Treatment Planning*
 139. [Radiographic Signs of Trauma from Occlusion, Additional Criteria & Skeletal Disturbances in the Jaws](#dx_ch36_tfo_skeletal_disturbances) - *Diagnosis and Treatment Planning*
 140. [Panoramic, Xeroradiographic & Digital Intraoral Radiography: Systems, Image Enhancement, Advantages](#dx_ch36_panoramic_digital_radiography) - *Diagnosis and Treatment Planning*
-141. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-142. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-143. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-144. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-145. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-146. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-147. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-148. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-149. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-150. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-151. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-152. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-153. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-154. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-155. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-156. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-157. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-158. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-159. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-160. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-161. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-162. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-163. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-164. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-165. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-166. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-167. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-168. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-169. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-170. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-171. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-172. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-173. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-174. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-175. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-176. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-177. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-178. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-179. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-180. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-181. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-182. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-183. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-184. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-185. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-186. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-187. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-188. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-189. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-190. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-191. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-192. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-193. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-194. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-195. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-196. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-197. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-198. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-199. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-200. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-201. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-202. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-203. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-204. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-205. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-206. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-207. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-208. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-209. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-210. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-211. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-212. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-213. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-214. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-215. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-216. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-217. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-218. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+141. [Limits of Conventional Diagnosis, Gingival Bleeding, Gingival Temperature & Generations of Periodontal Probes](#dx_ch37_clinical_advances_probes) - *Diagnosis and Treatment Planning*
+142. [Advances in Radiographic Assessment: Digital, Subtraction, CADIA, Densitometry, CT & Bone Scan](#dx_ch37_radiographic_advances) - *Diagnosis and Treatment Planning*
+143. [Microbiologic Analysis: Sampling, Culture, Microscopy, Immunodiagnostic & Enzymatic (BANA) Methods](#dx_ch37_microbiologic_analysis) - *Diagnosis and Treatment Planning*
+144. [Molecular Diagnosis: Nucleic Acid Probes, Checkerboard DNA-DNA Hybridization & Polymerase Chain Reaction](#dx_ch37_molecular_techniques) - *Diagnosis and Treatment Planning*
+145. [Characterizing the Host Response: Gingival Crevicular Fluid, Mediators, Host Enzymes, Tissue Breakdown Products & Chairside Kits](#dx_ch37_host_response_markers) - *Diagnosis and Treatment Planning*
+146. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+147. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+148. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+149. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+150. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+151. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+152. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+153. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+154. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+155. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+156. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+157. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+158. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+159. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+160. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+161. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+162. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+163. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+164. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+165. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+166. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+167. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+168. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+169. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+170. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+171. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+172. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+173. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+174. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+175. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+176. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+177. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+178. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+179. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+180. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+181. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+182. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+183. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+184. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+185. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+186. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+187. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+188. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+189. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+190. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+191. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+192. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+193. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+194. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+195. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+196. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+197. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+198. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+199. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+200. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+201. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+202. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+203. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+204. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+205. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+206. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+207. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+208. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+209. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+210. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+211. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+212. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+213. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+214. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+215. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+216. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+217. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+218. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+219. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+220. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+221. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+222. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+223. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -28849,7 +28854,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 ### Printed Multiple Choice Question (ECP p331-p332)
 
-8. The level of the normal interproximal alveolar crest is related to the **position of the cementoenamel junction of the approximal teeth** (key a).
+- **MCQ 8:** The level of the normal interproximal alveolar crest is related to the **position of the cementoenamel junction of the approximal teeth** (key a).
 
 
 #### 2. Role and Limits of the Radiograph
@@ -29011,12 +29016,12 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 ### Printed Multiple Choice Questions (ECP p331-p332)
 
-1. Gingivitis on the radiograph: **no observed changes** (key d).
-2. Radiographs are of great value because they reveal: printed key **thickening of lamina dura** (d). Question 6 below agrees that they do **not** show the morphology of bone deformities.
-6. Information that cannot be obtained: **morphology of bone deformities** (key d).
-7. Bone height is diagnosed accurately by **surgical exposure** (key c).
-9. Determined most accurately by radiographs alone: **anatomical root length** (key c).
-10. First radiographic sign of periodontitis: **loss of lamina dura** (key d).
+- **MCQ 1:** Gingivitis on the radiograph: **no observed changes** (key d).
+- **MCQ 2:** Radiographs are of great value because they reveal: printed key **thickening of lamina dura** (d). Question 6 below agrees that they do **not** show the morphology of bone deformities.
+- **MCQ 6:** Information that cannot be obtained: **morphology of bone deformities** (key d).
+- **MCQ 7:** Bone height is diagnosed accurately by **surgical exposure** (key c).
+- **MCQ 9:** Determined most accurately by radiographs alone: **anatomical root length** (key c).
+- **MCQ 10:** First radiographic sign of periodontitis: **loss of lamina dura** (key d).
 
 
 #### 2. Bone Loss: Amount and Distribution
@@ -29404,6 +29409,914 @@ Draw the wired sensor feeding the screen directly, and the phosphor plate going 
 - What can enhancement not correct? (Answer: A grossly overexposed or underexposed projection [CCP p617].)
 - Give three advantages of digital radiography. (Answer: Speed, low exposure and image manipulation with measurements [CCP p617].)
 - Is digital better than film for caries? (Answer: Most studies find it similar [CCP p617].)
+
+
+---
+
+<a id='dx_ch37_clinical_advances_probes'></a>
+## Limits of Conventional Diagnosis, Gingival Bleeding, Gingival Temperature & Generations of Periodontal Probes
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- One examination shows inflammation and past damage, not ongoing destruction, cause, susceptibility or likely response (CCP p619).
+- Susceptibility belongs to the whole person; the disease process is site specific and multifactorial (CCP p619).
+- Force above 0.25 N may make healthy sites bleed (CCP p621).
+- Absence of bleeding means stability with high probability, but not reliably in heavy smokers (CCP p621).
+- PerioTemp senses 0.1 C differences between pocket and subgingival temperature (CCP p621; ECP p330).
+- Probe generations: conventional, pressure sensitive, computerized, three-dimensional, ultrasonic (ECP p322).
+- Tip stays in junctional epithelium up to 30 g; 50 g is needed to diagnose osseous defects (CCP p622; ECP p322).
+- Florida Probe: 0.4 mm tip, constant force by coil springs, electronic reading to computer (CCP p623).
+
+> [!TIP]
+> **Clinical Pearl:** Smokers can look healthier than they are: they bleed less. After quitting, bleeding on probing doubled in one study even though plaque had fallen (CCP p621).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe in detail various advanced diagnostic aids. (ECP p331, repeated once)
+
+### Short Essay (5 marks)
+
+1. Generations of periodontal probes. (Predicted)
+2. Florida Probe. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Periotemp probe. (Predicted)
+2. Limitations of conventional probes. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p331-p332)
+
+- **MCQ 4:** Mobility of the tooth is measured using a **periodontometer** (key a).
+- **MCQ 5:** PERIOTEST detects **tooth mobility** (key b).
+- **MCQ 11:** Computed periodontal probe: **Florida probe** (key a).
+- **MCQ 13:** The Foster-Miller probe detects **CEJ and pocket depth** (key c).
+- **MCQ 16:** Oral malodor is detected by **gas chromatography** (key a).
+
+
+#### 2. Limits of Conventional Diagnosis
+
+`[CCP p619-p620]`
+
+- **Gingivitis:** inflammation without tissue destruction. **Periodontitis:** both; loss of connective tissue attachment starting at or just apical to the cementoenamel junction. Measured as **clinical attachment loss** or **radiographic bone loss**.
+- A single evaluation **cannot** reliably identify sites with ongoing destruction, nor the **cause**, the patient's **susceptibility**, whether disease is progressing or in remission, or whether therapy will succeed.
+- **Current view:** susceptibility relates to the **whole person**; the disease process is **site specific**, from pathogens, host response, and genetic, systemic and behavioral risk factors. So assess all of these.
+- **Why a single marker is hard to find:** disease can occur anywhere around any tooth; many bacteria can cause it; the host reaction is **not unique** to periodontal infection. Inflammation and evidence of past breakdown remain the standard.
+
+
+#### 3. Gingival Bleeding as a Diagnostic Sign
+
+`[CCP p621]`
+
+- Earliest clinical signs of gingivitis are **color and texture** changes, but bleeding is **more objective**. Without hygiene, bleeding rises as gingivitis develops over **2 to 3 weeks**.
+- It signals an inflammatory lesion in connective tissue at the **base of the sulcus**; severity rises with the size of the infiltrate.
+- **Disease activity:** Lang (retrospective): sites bleeding at **several visits** more often lost attachment. Controlled longitudinal studies found **no significant correlation**.
+- **Healthy sites** may bleed with force over **0.25 N** (Lang).
+- **Absence** means stability with high probability, but perhaps not in **heavy smokers**. Smoking **masks** bleeding; after quitting, bleeding on probing rose **twofold** although plaque fell. Reason: long-standing influence on vasculature and cellular metabolism, **not** nicotine vasoconstriction.
+
+
+#### 4. Gingival Temperature
+
+- **PerioTemp probe (Abiodent):** calculates the temperature **difference**, sensitivity **0.1 C**, between pocket and subgingival temperature; allows for core temperature. Hotter pockets light a **red diode** `[CCP p621; ECP p321, p330]`.
+- Diseased sites are **warmer**. Natural gradient: **posterior** warmer than anterior, **mandibular** warmer than maxillary `[CCP p621]`.
+- Rises with probing depth, perhaps from greater cellular activity. **Haffajee:** related to attachment loss in **shallow** pockets and to higher proportions of P. intermedia, P. micros, P. gingivalis, T. forsythia and A. actinomycetemcomitans. Cause or effect is unclear `[CCP p621-p622]`.
+- Consider **smoking and probing depth** when using it `[CCP p622]`.
+
+**Other clinical aids** `[ECP p321, p330]`: filter paper or **Periotron** (gingival fluid); **olfactometer** (odor); **mobilometer/periodontometer**, **Periotest** (tooth or implant mobility); PSR (see Ch 35).
+
+
+#### 5. Periodontal Probing: Value and Errors
+
+- Increased depth and attachment loss are **pathognomonic** for periodontitis. **Gold standard** for change: longitudinal **clinical attachment level** from the cementoenamel junction, or a relative level from a fixed point `[CCP p622]`.
+- Clinical depth does **not** equal histologic depth. **Inflamed** tissue lets the tip reach or pass the connective tissue attachment; **healed** gingiva resists. In **smokers** there is less penetration, so readings may be closer to the true depth `[CCP p622]`.
+- **Error sources:** technique, force, probe size, angle, calibration precision; calculus and overhangs. Standard deviation **0.5 to 1.3 mm** `[CCP p622]`. ECP adds intraexaminer and interexaminer reliability, discomfort, tooth contour `[ECP p322]`.
+- **Remedies:** pressure-sensitive probes; tips **under 1 mm**; **registration stents** (time-consuming, impractical) `[CCP p622]`.
+
+**Uses of probes** `[ECP p321-p322]`: pocket depth; plaque and inflammation; mucogingival relationship; recession; calculus; tooth irregularities; tissue characteristics; bleeding tendency; bone support in furcations; subgingival temperature.
+
+**Table 37-1: conventional probing against NIDCR criteria** `[CCP p623]`
+
+| Limitation | Conventional probing | NIDCR criteria |
+|---|---|---|
+| **Precision** | 1 mm | 0.1 mm |
+| **Range** | 12 mm | 10 mm |
+| **Probing force** | Nonstandardized | Constant and standardized |
+| **Applicability** | Noninvasive, easy to use | Noninvasive, lightweight, easy to use |
+| **Reach** | Easy access around all teeth | Easy access around all teeth |
+| **Angulation** | Subjective | Guidance system for proper angulation |
+| **Security** | Easily sterilized; simple stainless steel | Complete sterilization of parts entering the mouth; no biohazard or electric shock |
+| **Readout** | Voice dictation and writing | Direct electronic reading and digital output |
+
+- The text speaks of **nine** criteria; the table prints these eight rows, the security row holding two `[CCP p623]`.
+
+
+#### 6. Generations of Probes
+
+`[ECP p322]`
+
+| Generation | Type | Examples |
+|---|---|---|
+| **First** | Conventional, handheld | Marquis, UNC-15, Michigan "O", WHO |
+| **Second** | **Pressure sensitive** | Pressure probe (Van der Velden, printed "Vander Volden"), PSP, Borodontic, Hunton (disposable), Yeaple (dentinal hypersensitivity) |
+| **Third** | **Computerized** | Florida (Gibbs), Foster-Miller, Toronto automated, Interprobe, Periprobe |
+| **Fourth** (Watts, 2000) | **Three-dimensional**, sequential positions along the sulcus | Under development |
+| **Fifth** (Watts, 2000) | Fourth plus **ultrasound**; the only **noninvasive** one | Not named |
+
+**Conventional probes** `[ECP p322]`
+
+| Probe | Markings |
+|---|---|
+| **Marquis** | Color coded in 3 mm sections |
+| **UNC-15** | 15 mm long, every 1 mm; color at 5, 10 and 15 |
+| **Michigan "O" with Williams markings** | 1, 2, 3, 5, 7, 8, 9 as printed; 4 and 6 missing |
+| **Michigan "O"** | 3, 6 and 8 mm |
+| **WHO** | 0.5 mm ball; 3.5, 8.5, 11.5 mm; color 3.5 to 5.5 mm |
+| **Nabers** | Curved, blunt; furcations |
+
+- **Forces:** up to **30 g** the tip stays in junctional epithelium; up to **50 g** for osseous defects `[CCP p622; ECP p322]`.
+- **Limits of controlled-force probes:** less tactile sense, more discomfort, inaccurate with varying inflammation `[ECP p322]`.
+
+
+#### 7. Florida Probe and Other Electronic Systems
+
+**Florida Probe System** `[CCP p623]`
+
+1. **Parts:** handpiece, digital readout, foot switch, computer interface, computer.
+2. **Tip 0.4 mm** in diameter, moving through a **sleeve** whose edge is the reference.
+3. **Coil springs** give constant force. The foot switch sends the reading to the computer; no assistant needed.
+
+- **Problems:** no tactile sensitivity; fixed force everywhere; **underestimates deep** pockets.
+- **Precision:** with trained operators and the **double-pass** method, about **0.3 mm** against **0.82 mm** (0.52-1.30) by manual probing (Haffajee).
+- **Relative attachment level:** from occlusal surface (**disk probe**) or stent (**stent probe**); no information at a single visit; the reference may change `[CCP p625]`.
+- **Florida PASHA probe:** sleeve with a **0.125 mm edge** that catches the cementoenamel junction; long-term studies lacking `[CCP p625]`.
+
+**Others** `[CCP p623-p624]`: **Interprobe, Periprobe**: constant force, only slightly more reproducible. **Foster-Miller:** couples depth with **detection of the cementoenamel junction**. **Toronto Automated:** occlusal reference, **0.5 mm nickel-titanium wire** under air pressure, mercury-tilt sensor within **30 degrees**; needs reproducible head position, poor for second and third molars. ECP prints that both Foster-Miller and Toronto probes detect the cementoenamel junction `[ECP p322]`; CCP gives this only to Foster-Miller. ECP also lists the **Birek** probe and Florida disk probe, using the occlusal surface or incisal edge `[ECP p322]`.
+
+- **Implants:** plastic or titanium tips; Florida with titanium tip, Interprobe with disposable plastic tips `[ECP p323]`.
+- **Threshold of attachment loss** `[CCP p624]`: regression analysis, running medians, **tolerance method**, endpoint analysis, cumulative sum. Reported disease activity depends on the threshold chosen. The text states no commercially available automated probe measures the true clinical attachment level `[CCP p624-p625]`.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- **0.25 N**: more may make health bleed `[CCP p621]`.
+- **0.4 mm** Florida tip; **0.3 mm** precision `[CCP p623]`.
+- Only **fifth** generation is noninvasive `[ECP p322]`.
+
+
+#### 9. Must-Draw Diagram: Florida Probe and the Five Generations
+
+Draw the probe tip inside its sleeve on a tooth, linked to foot switch and computer, with a ladder of five generations `[CCP p623; ECP p322]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Conventional vs Pressure-Sensitive vs Computerized Probes
+
+| Feature | First generation | Second generation | Third generation |
+| --- | --- | --- | --- |
+| **Force** | Not standardized | Controlled | Constant |
+| **Reading** | By eye | By eye | Electronic, stored in computer |
+| **Tactile sense** | Good | Reduced | Reduced |
+| **Example** | UNC-15, WHO | Yeaple, Hunton | Florida, Foster-Miller |
+| **Source** | ECP p322; CCP p623 | ECP p322 | ECP p322; CCP p623 |
+
+
+##### Bleeding on Probing vs Subgingival Temperature as Signs
+
+| Feature | Bleeding | Temperature |
+| --- | --- | --- |
+| **Tool** | Probe or wooden cleaner | PerioTemp |
+| **Main value** | Absence means stability | Early inflammatory change |
+| **Confounder** | Smoking, force over 0.25 N | Smoking, depth, arch position |
+| **Source** | CCP p621 | CCP p621-p622 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Florida Probe tip and sleeve with the five generations of probes.
+
+
+### High-Yield Viva Voce Pearls
+- Why is conventional diagnosis limited? (Answer: It records inflammation and past damage, not ongoing destruction, cause or susceptibility [CCP p619].)
+- What force may make a healthy site bleed? (Answer: More than 0.25 N [CCP p621].)
+- What does absence of bleeding on probing indicate? (Answer: Periodontal stability with high probability, except perhaps in heavy smokers [CCP p621].)
+- What happens to bleeding after quitting smoking? (Answer: It increased twofold although plaque decreased [CCP p621].)
+- What does PerioTemp detect? (Answer: Pocket temperature differences of 0.1 C [CCP p621; ECP p330].)
+- Which sites are naturally warmer? (Answer: Posterior and mandibular sites [CCP p621].)
+- What is the gold standard for change in periodontal status? (Answer: Longitudinal measurement of clinical attachment level [CCP p622].)
+- Name the five generations of probes. (Answer: Conventional, pressure sensitive, computerized, three-dimensional and ultrasonic three-dimensional [ECP p322].)
+- Give two second generation probes. (Answer: Yeaple probe and Hunton probe [ECP p322].)
+- Who designed the Florida Probe? (Answer: Gibbs and colleagues [ECP p322].)
+- What is the diameter of the Florida Probe tip? (Answer: 0.4 mm [CCP p623].)
+- What gives constant force in the Florida Probe? (Answer: Coil springs inside the handpiece [CCP p623].)
+- What is the drawback of the Florida Probe in deep pockets? (Answer: It underestimates the depth [CCP p623].)
+- Which automated probe detects the cementoenamel junction? (Answer: Foster-Miller [CCP p624; ECP p331-p332].)
+- What force is needed to diagnose osseous defects? (Answer: Up to 50 g [CCP p622; ECP p322].)
+- Describe the WHO probe. (Answer: 0.5 mm ball tip, marks at 3.5, 8.5 and 11.5 mm, color band 3.5 to 5.5 mm [ECP p322].)
+- What does the Periotest measure? (Answer: Mobility of teeth or implants [ECP p330-p331].)
+- What precision does NIDCR require? (Answer: 0.1 mm [CCP p623].)
+- Which probe measures dentinal hypersensitivity? (Answer: Yeaple probe [ECP p322].)
+
+
+---
+
+<a id='dx_ch37_radiographic_advances'></a>
+## Advances in Radiographic Assessment: Digital, Subtraction, CADIA, Densitometry, CT & Bone Scan
+**Category:** Diagnosis and Treatment Planning | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- More than 30% of crestal bone mass must be lost before a change in height is seen: specific but not sensitive (CCP p625).
+- Digital radiography cuts the dose by one-third to half (CCP p625).
+- Subtraction removes unchanged structures and shows only change (CCP p626; ECP p325).
+- In subtraction, light areas mean bone gain and dark areas bone loss (CCP p625; ECP p325).
+- Subtraction detects a lesion of 0.49 mm of compact bone; conventional film needs one at least three times larger (CCP p626).
+- CADIA uses a video camera and gray levels; more sensitive than digital subtraction (CCP p627; ECP p325).
+- CT shows bone in coronal, axial and sagittal planes (ECP p325).
+- Bone scan detects metabolic change before structure alters (ECP p325).
+
+> [!TIP]
+> **Clinical Pearl:** Subtraction works only if both films are taken from almost the same position. That need for near-identical alignment is what keeps it out of everyday practice (CCP p626).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Advances in radiographic diagnosis of periodontal disease. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Digital subtraction radiography. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. CADIA. (Predicted)
+2. Nuclear medicine bone scan. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p331-p332)
+
+- **MCQ 12:** Three-dimensional view of alveolar bone defects: **spiral computed tomography** (key d).
+- **MCQ 14:** CADIA is used to assess **periodontal disease progression** (key d).
+
+
+#### 2. Limits of Conventional Radiographs
+
+`[CCP p625]`
+
+- Show interproximal bone, and what no other noninvasive method gives: **root length, root proximity, periapical lesions, remaining bone**. They do not show buccal and lingual bone shape accurately.
+- **Over 30%** of crestal bone mass must be lost before height change is recognized. **Very specific, lack sensitivity.** ECP figure: **30% to 60%** of mineral `[ECP p323]`.
+- Epidemiology measures cementoenamel junction to crest on **bite-wings**; threshold **1 to 3 mm**, most often **over 2 mm**.
+
+**Sources of variability**
+
+1. **Projection geometry**.
+2. **Contrast and density:** film processing, voltage, exposure time.
+3. **Masking** by other anatomic structures.
+
+- **Remedy:** standardized **long-cone paralleling**, film holder with an impression template and extension arm attached to the tube `[CCP p625]`.
+
+
+#### 3. Digital and Subtraction Radiography
+
+**Digital** `[CCP p625]`: images stored, manipulated, corrected for exposure; nearly equal to film; dose reduced by **one-third to half**; helps patient education.
+
+**Subtraction** `[CCP p625-p626; ECP p325]`
+
+1. Take **serial** films with a **paralleling** technique.
+2. Convert them to **digital** images and **superimpose** them.
+3. View on a screen: **lighter = bone gain, darker = bone loss**. Quantify by gray level.
+
+- The legend of Figure 37-11 says new bone is the **dark** area `[CCP p629]`, against the text; follow the text, which ECP repeats.
+- **Evidence:** high correlation with attachment change. **Grondahl:** near-perfect accuracy at **0.49 mm** of compact bone. **Hausmann:** crestal height difference of **0.87 mm**. **Jeffcoat:** strong relation to attachment loss by automated probe.
+- **Disadvantage:** needs almost **identical projection alignment**.
+- **Diagnostic subtraction radiography (DSR):** positioning device plus software that corrects **angular** discrepancy on an ordinary computer. More accurate than conventional film, **no different** from subtraction `[CCP p626-p627]`. In ECP, DSR means **digital subtraction radiography** `[ECP p325]`.
+
+
+#### 4. CADIA
+
+**Computer-assisted densitometric image analysis** `[CCP p627; ECP p325]`
+
+- A **video camera** measures light transmitted through a radiograph; signals become **gray levels**, stored and processed by computer. Parallelization errors can be corrected.
+- Objective, quantitative; **more sensitive** than digital subtraction, reproducible and accurate.
+- **Deas:** progressing lesions in **38%** of sites per patient, more than thought.
+
+
+#### 5. Densitometry, CT and Bone Scan
+
+`[ECP p325]`
+
+| Technique | Principle | Note |
+|---|---|---|
+| **Iodine-125 absorptiometry** | Nonradiographic; bone absorbs a low-energy **gamma beam** | High accuracy and precision; limited in **posterior** sites |
+| **Photodensitometric analysis** | Light through the film, compared with an **aluminum scale** (mm of aluminum equivalent) | Developed for bone resorption, especially **furcations** |
+| **Computed tomography** | Coronal, axial and sagittal planes | Osseous defects seen accurately |
+| **Nuclear medicine bone scan** | Intravenous **diphosphonate** radiopharmaceutical; uptake measured by semiconductor probe detector | Detects **metabolic** change, the earliest stage |
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- Light gain, dark loss `[CCP p625; ECP p325]`.
+- **0.49 mm** (Grondahl), **0.87 mm** (Hausmann), **38%** (Deas) `[CCP p626-p627]`.
+
+
+#### 7. Must-Draw Diagram: Subtraction Radiography
+
+Draw a baseline film minus a follow-up film giving a gray image with one light and one dark area `[CCP p625; ECP p325]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Digital Subtraction vs CADIA
+
+| Feature | Digital subtraction | CADIA |
+| --- | --- | --- |
+| **Input** | Two superimposed digital images | Video camera reading of transmitted light |
+| **Output** | Light for gain, dark for loss | Numerical density change |
+| **Sensitivity** | High | Higher than digital subtraction |
+| **Alignment** | Must be almost identical | Parallelization errors can be corrected |
+| **Source** | CCP p625-p626 | CCP p627; ECP p325 |
+
+
+##### Conventional Film vs Bone Scan
+
+| Feature | Conventional film | Nuclear medicine bone scan |
+| --- | --- | --- |
+| **Shows** | Structure | Metabolism |
+| **Earliest detection** | After over 30% bone mass loss | Before structural change |
+| **Source** | CCP p625 | ECP p325 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Baseline minus follow-up film giving a subtraction image.
+
+
+### High-Yield Viva Voce Pearls
+- How much bone must be lost to be seen on film? (Answer: More than 30% of crestal bone mass; 30% to 60% of mineral in the other book [CCP p625; ECP p323].)
+- Are conventional radiographs sensitive or specific? (Answer: Very specific but not sensitive [CCP p625; ECP p323].)
+- What dose reduction does digital radiography give? (Answer: One-third to half [CCP p625].)
+- What does subtraction radiography remove? (Answer: Unchanged anatomic structures [CCP p626; ECP p325].)
+- What does a light area mean in subtraction? (Answer: Bone gain [CCP p625; ECP p325].)
+- What lesion depth did Grondahl detect? (Answer: 0.49 mm of compact bone [CCP p626].)
+- What is the main drawback of subtraction? (Answer: The need for almost identical projection alignment [CCP p626].)
+- Expand CADIA. (Answer: Computer-assisted densitometric image analysis [CCP p627; ECP p325].)
+- What does CADIA measure? (Answer: Light transmitted through a radiograph, converted to gray levels [CCP p627].)
+- What is CADIA used for? (Answer: Periodontal disease progression [ECP p331-p332].)
+- What is iodine-125 absorptiometry? (Answer: Measurement of bone mass by absorption of a low-energy gamma beam [ECP p325].)
+- Which site is difficult for iodine-125 absorptiometry? (Answer: Posterior teeth [ECP p325].)
+- Which scale is used in photodensitometry? (Answer: An aluminum scale [ECP p325].)
+- Which agent is used in the bone scan? (Answer: A diphosphonate radiopharmaceutical [ECP p325].)
+- Which method gives a three-dimensional view? (Answer: Computed tomography [ECP p325, p331-p332].)
+
+
+---
+
+<a id='dx_ch37_microbiologic_analysis'></a>
+## Microbiologic Analysis: Sampling, Culture, Microscopy, Immunodiagnostic & Enzymatic (BANA) Methods
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Strong evidence of etiology: A. actinomycetemcomitans, P. gingivalis, T. forsythia (1996 workshop) (CCP p627).
+- Presence or absence of a pathogen cannot separate aggressive from chronic periodontitis (CCP p629).
+- Pool four samples, one from the deepest pocket of each quadrant (CCP p629).
+- Culture is the reference method and the only in vitro one that tests antibiotic susceptibility (CCP p629).
+- Culture grows only live bacteria; detection limit about 1,000 to 10,000 cells (CCP p629).
+- Dark-field microscopy cannot identify nonmotile pathogens or species of Treponema (CCP p630).
+- Immunoassays need no live bacteria; latex agglutination takes 2 to 5 minutes (CCP p631; ECP p328).
+- BANA detects a trypsinlike enzyme; fast garnet turns the product orange red (CCP p631; ECP p329).
+
+> [!TIP]
+> **Clinical Pearl:** A negative BANA test does not clear the site. It detects only a few organisms, and it can be positive at healthy sites (CCP p632).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Microbiologic aids in the diagnosis of periodontal disease. (Predicted)
+
+### Short Essay (5 marks)
+
+1. BANA test. (Predicted)
+2. Immunologic methods of identifying periodontal pathogens. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Latex agglutination. (Predicted)
+2. Advantages of culture. (Predicted)
+
+
+#### 2. Pathogens and Purpose of Testing
+
+- Over **300** species isolated from pockets, up to **40** from one site; few are associated with disease `[CCP p627]`.
+- **Strong evidence** (Socransky's criteria, world workshop **1996**): **A. actinomycetemcomitans, P. gingivalis, T. forsythia** (formerly Bacteroides forsythus). **Moderately strong:** C. rectus, E. nodatum, F. nucleatum, P. micros, P. intermedia, P. nigrescens, S. intermedius, spirochetes such as T. denticola `[CCP p627]`.
+- **Possible uses:** support diagnosis, indicate initiation and progression, find sites at higher risk, monitor therapy `[CCP p628]`. ECP: tests rest on **bacterial specificity**; the **predictive treatment model** combines clinical and microbiologic findings to recommend therapy `[ECP p325]`.
+
+**How useful are they?** `[CCP p628-p629]`
+
+- **Mombelli** review: presence or absence **cannot** separate aggressive from chronic periodontitis.
+- **Treatment planning:** one controlled study: microbial data led to **more systemic antibiotics, less surgery**; long-term outcome not reported.
+- **Monitoring:** **absence** predicts health better than presence predicts disease. In some studies levels above a **critical** value raised the risk of recurrence.
+
+
+#### 3. Sampling
+
+`[CCP p629-p630]`
+
+1. Dry the tooth and remove **supragingival plaque**.
+2. Place **three sterile endodontic paper points** to the base of the pocket.
+3. Put them in **anaerobic** transport medium and send at once.
+
+- **Mombelli:** pool **four** samples, each from the **deepest pocket of a quadrant**.
+- Other methods: nickel-plated curettes, scalers, irrigation, surgical excision. Specimens: blood, mucosa, pockets `[ECP p326]`.
+
+
+#### 4. Culture
+
+**Advantages** `[CCP p629]`: reference method (**gold standard**); relative and absolute **counts**; only in vitro method for **antibiotic susceptibility**.
+
+**Shortcomings** `[CCP p629-p630]`: grows only **live** bacteria, so strict sampling and transport; Treponema and T. forsythia are **fastidious**; low sensitivity, limit **1,000 to 10,000** bacteria; equipment, expertise, time, cost.
+
+**Media** `[ECP p327]`
+
+| Medium | Use |
+|---|---|
+| **Supportive** | Nonfastidious organisms only |
+| **Enriched** | Wide variety |
+| **Nonselective** | Most oral microorganisms, no inhibitors |
+| **Selective** | Dyes, antibiotics inhibit all but the one sought |
+
+**Anaerobic techniques** `[ECP p327]`: **jar** (80%-90% nitrogen, 5%-10% hydrogen, 5%-10% carbon dioxide); **PRAS** roll tubes (medium boiled, flushed with oxygen-free gas); **anaerobic chamber**; **enzyme reduction**. **Speciation:** **gas-liquid chromatography** (metabolic products as markers), DNA homology `[ECP p326-p327]`.
+
+
+#### 5. Direct Microscopy
+
+| Type | Principle `[ECP p326]` |
+|---|---|
+| **Light** | Stained or unstained; Gram-positive **violet**, Gram-negative **pink** |
+| **Phase contrast** | Bacterium **dark** on a light background |
+| **Dark field** | Bacterium **light** on a dark background; fresh, unstained |
+
+- **Advantages:** quick, easy, inexpensive screening of morphotypes. **Disadvantages:** cannot identify species; examine at once `[ECP p326]`.
+- Main pathogens (A. actinomycetemcomitans, P. gingivalis, T. forsythia, E. corrodens, Eubacterium) are **nonmotile**, and Treponema species look alike: an **unlikely** diagnostic test `[CCP p630]`.
+
+
+#### 6. Immunodiagnostic Methods
+
+Antibodies recognize specific **bacterial antigens** `[CCP p631]`.
+
+| Method | How it works | Remember |
+|---|---|---|
+| **Direct immunofluorescence** | Fluorescein-labeled antibody binds the antigen on a smear | Organism glows; absent, field dark `[ECP p327]` |
+| **Indirect immunofluorescence** | Second labeled antibody binds the first | Two steps; also quantifies `[CCP p631; ECP p328]` |
+| **Flow cytometry** | Labeled cells pass singly by **laminar flow** through a **laser** | Rapid; sophisticated, costly `[CCP p631; ECP p328-p329]` |
+| **ELISA** | Enzyme **color** reaction instead of radioisotope; alkaline phosphatase or horseradish peroxidase with a chromogen | Mainly **serum antibodies** `[CCP p631; ECP p328]` |
+| **Membrane assay (Evalusite)** | Membrane-bound antibody, colorimetric | Chairside; A. actinomycetemcomitans, P. gingivalis, P. intermedia; limit **100,000** for the first, **1,000,000** for P. gingivalis `[CCP p631]` |
+| **Latex agglutination** | Antibody-coated beads **clump** | **2 to 5 minutes**; research only `[CCP p631; ECP p328]` |
+
+- **Immunofluorescence accuracy** `[CCP p631]`: comparable to culture (Zambon); sensitivity **82%-100%** for A. actinomycetemcomitans, **91%-100%** for P. gingivalis; specificity **88%-92%** and **87%-89%**.
+- **Overall** `[CCP p631]`: higher sensitivity and specificity than culture for target organisms; no viable cells needed. Limits: number of antibodies, no antibiotic susceptibility, need of monoclonal antibodies, few controlled studies; detection limit like culture.
+
+
+#### 7. Enzymatic Methods: BANA
+
+- **T. forsythia, P. gingivalis, T. denticola, Capnocytophaga** share a **trypsinlike enzyme** `[CCP p631; ECP p329]`.
+- It hydrolyzes colorless **BANA** (N-benzoyl-DL-arginine-2-naphthylamide), releasing **beta-naphthylamide**, which turns **orange red** with **fast garnet**. Kit: **Perioscan** `[CCP p631; ECP p329]`.
+- **Loesche:** positive in **10%** of shallow and **80% to 90%** of deep pockets (7 mm). **Beck** used it as a risk indicator `[CCP p631]`.
+- A positive test suggests **T. denticola, P. gingivalis or both**. May be positive at healthy sites; a negative result does not rule out other pathogens `[CCP p632]`.
+
+**Filter separation enzyme immunoassay (FSEIA)** `[ECP p329]`: A. actinomycetemcomitans, P. intermedia, P. gingivalis; paper-point plaque mixed with reagent; colored reaction in **10 to 15 minutes**.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- **300** species, **40** per site, **3** strong pathogens `[CCP p627]`.
+- Only **culture** tests drugs `[CCP p629]`.
+- ECP lists Perioscan for A. actinomycetemcomitans, B. forsythus and P. gingivalis, and the BANA kit for B. forsythus, P. gingivalis and T. denticola `[ECP p326]`; its Table 32.2 gives P. gingivalis, T. denticola, T. forsythia and Capnocytophaga for PerioScan `[ECP p330]`.
+
+
+#### 9. Must-Draw Diagram: BANA and Immunofluorescence
+
+Draw the BANA reaction ending in orange red, and direct against indirect immunofluorescence `[CCP p631-p632; ECP p327-p329]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Culture vs Immunoassay vs BANA
+
+| Feature | Culture | Immunoassay | BANA |
+| --- | --- | --- | --- |
+| **Needs live bacteria** | Yes | No | Not stated |
+| **Antibiotic sensitivity** | Yes, only method | No | No |
+| **Speed** | Slow | Minutes for latex | Chairside kit |
+| **Detects** | Any cultivable species | Species with an available antibody | Trypsinlike enzyme group |
+| **Source** | CCP p629-p630 | CCP p631 | CCP p631-p632 |
+
+
+##### Direct vs Indirect Immunofluorescence
+
+| Feature | Direct | Indirect |
+| --- | --- | --- |
+| **Steps** | One | Two |
+| **Label on** | Antibody to the bacterium | Second antibody against the first |
+| **Source** | ECP p327; CCP p631 | ECP p328; CCP p631 |
+
+
+##### Phase-Contrast vs Dark-Field Microscopy
+
+| Feature | Phase contrast | Dark field |
+| --- | --- | --- |
+| **Bacterium** | Dark | Light |
+| **Background** | Light | Dark |
+| **Source** | ECP p326 | ECP p326 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** BANA color reaction with direct and indirect immunofluorescence.
+
+
+### High-Yield Viva Voce Pearls
+- Name the three pathogens with strong evidence. (Answer: A. actinomycetemcomitans, P. gingivalis and T. forsythia [CCP p627].)
+- Can bacteria separate aggressive from chronic periodontitis? (Answer: No, mere presence or absence cannot [CCP p629].)
+- How should subgingival samples be pooled? (Answer: Four samples, one from the deepest pocket of each quadrant [CCP p629].)
+- How is plaque sampled with paper points? (Answer: Supragingival plaque removed, three sterile points to the pocket base, then anaerobic transport [CCP p630].)
+- What is the gold standard of microbial diagnosis? (Answer: Bacterial culture [CCP p629; ECP p326].)
+- What can only culture assess in vitro? (Answer: Antibiotic susceptibility [CCP p629].)
+- What is the detection limit of culture? (Answer: About 1,000 to 10,000 bacteria [CCP p629].)
+- Why is dark-field microscopy a poor test? (Answer: Main pathogens are nonmotile and Treponema species cannot be separated [CCP p630].)
+- What gas mixture is used in the anaerobic jar? (Answer: 80-90% nitrogen, 5-10% hydrogen and 5-10% carbon dioxide [ECP p327].)
+- What color is a Gram-negative organism? (Answer: Pink [ECP p326].)
+- How long does latex agglutination take? (Answer: 2 to 5 minutes [CCP p631; ECP p328].)
+- What is the label in ELISA? (Answer: An enzyme giving a color reaction [CCP p631].)
+- Which organisms does Evalusite detect? (Answer: A. actinomycetemcomitans, P. gingivalis and P. intermedia [CCP p631; ECP p326, p330].)
+- Expand BANA. (Answer: N-benzoyl-DL-arginine-2-naphthylamide [CCP p631; ECP p329].)
+- What color shows a positive BANA test? (Answer: Orange red after fast garnet [CCP p631; ECP p329].)
+- How often are deep pockets BANA positive? (Answer: 80% to 90% [CCP p631].)
+- What is the drawback of a negative BANA test? (Answer: Other important pathogens may be present [CCP p632].)
+- How does flow cytometry separate cells? (Answer: By laminar flow through a narrow tube past a laser beam [CCP p631; ECP p328-p329].)
+
+
+---
+
+<a id='dx_ch37_molecular_techniques'></a>
+## Molecular Diagnosis: Nucleic Acid Probes, Checkerboard DNA-DNA Hybridization & Polymerase Chain Reaction
+**Category:** Diagnosis and Treatment Planning | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- A probe is a known, labeled nucleic acid that hybridizes with its complementary sequence (CCP p632).
+- Whole genomic probes may cross-react; most current probes are oligonucleotides of 20 to 30 nucleotides (CCP p632).
+- 16S rRNA gene probes avoid cross-reaction by using variable regions (CCP p633).
+- Checkerboard hybridization tests up to 40 species at once, detecting 10,000 cells of each (CCP p633).
+- PCR was developed in 1985 (CCP p634) and introduced by Kary Mullis (ECP p329).
+- Each PCR cycle: denaturation, primer hybridization, primer extension (CCP p634).
+- Taq polymerase, thermostable, from Thermus aquaticus, 1988 (CCP p634).
+- Standard PCR is qualitative; real-time PCR quantifies but is expensive (CCP p635).
+
+> [!TIP]
+> **Clinical Pearl:** PCR can find 25 to 100 cells, so it will be positive where culture is negative. That is a strength in research and a trap in the clinic, since it says "present", not "how many" (CCP p635).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Short Essay (5 marks)
+
+1. Write a short note on DNA probe. (ECP p331, repeated once)
+2. Polymerase chain reaction. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Checkerboard hybridization. (Predicted)
+2. Taq polymerase. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p331-p332)
+
+- **MCQ 3:** DNA probes **identify a particular microorganism** (key b).
+- **MCQ 15:** Recently advanced diagnosis of periodontal organisms: **nucleic acid probes** (key b).
+
+
+#### 2. Principle
+
+- Molecular tests analyze **DNA, RNA** or the structure and function of protein. They need extraction of bacterial DNA from plaque and specific fragments that recognize complementary target sequences `[CCP p632]`.
+- **Hybridization** `[CCP p632]`
+> "Hybridization refers to the pairing of complementary DNA strands to produce a double-stranded nucleic acid."
+
+
+#### 3. Nucleic Acid Probes
+
+**Definition** `[CCP p632]`
+> "A probe is a known nucleic acid molecule (DNA or RNA) from a specific microorganism artificially synthesized and labeled for its detection when placed with a plaque sample."
+
+**Procedure** `[ECP p327]`
+
+1. Denature the plaque to obtain **single-strand** bacterial DNA.
+2. Fix it on a membrane such as **nitrocellulose**.
+3. Incubate with the **labeled probe**, allow hybridization, wash.
+4. Read the **label**.
+
+| Probe | Features `[CCP p632-p633]` |
+|---|---|
+| **Whole genomic** | A. actinomycetemcomitans, P. gingivalis, P. intermedia, T. denticola (DMDx, Omnigene). Cross-reacts with homologous sequences |
+| **Oligonucleotide** | 20 to 30 nucleotides; most used now |
+| **16S rRNA gene** | Uses variable regions special to a species or genus |
+
+- **Van Steenberghe** (pure isolates): sensitivity **96%**, specificity **86%** for A. actinomycetemcomitans; **60%** and **82%** for P. gingivalis; both fell in clinical samples `[CCP p632-p633]`.
+- **Savitt:** **100%** for A. actinomycetemcomitans and P. intermedia, **91%** for P. gingivalis, at 1,000 cells. A. actinomycetemcomitans found in **70%** of localized aggressive samples by probe, **10%** by culture `[CCP p633]`.
+- Against immunofluorescence for P. gingivalis and T. forsythia, **immunofluorescence** detected more `[CCP p633]`.
+
+
+#### 4. Checkerboard DNA-DNA Hybridization
+
+`[CCP p633]`
+
+- **Socransky:** **40** oral species in a single test, many samples at once. Whole genomic **digoxigenin-labeled** probes; limit **10,000 cells** of each species.
+- **For:** epidemiologic and ecologic research; viable bacteria not needed. **Against:** sophisticated laboratory; not for routine diagnosis.
+- **Papapanou:** more positives than culture for P. gingivalis, P. intermedia, P. nigrescens, F. nucleatum and T. forsythia, with reasonable agreement.
+
+
+#### 5. Polymerase Chain Reaction
+
+**History:** developed in **1985** `[CCP p634]`; **Kary Mullis**, October 1985 `[ECP p329]`. A **target** sequence is amplified several million fold in a few hours `[ECP p329]`.
+
+**Steps** `[CCP p634]`
+
+1. **Isolate** the DNA.
+2. **Denaturation:** heat splits the double strand into single-stranded templates.
+3. **Primer hybridization (annealing):** two short primers bind opposite strands and flank the region.
+4. **Primer extension** by **DNA polymerase**.
+5. Repeat the **cycle**: exponential increase. Temperature is critical.
+6. Detect by **electrophoresis** in agarose gel with ethidium bromide (printed "ethidium-bromure").
+
+- **Taq polymerase** (1988), from **Thermus aquaticus**, is thermostable and allowed automation in **thermocyclers**.
+
+| Type | Gives | Limitation `[CCP p634-p635]` |
+|---|---|---|
+| **Standard** | Presence or absence; limit **25 to 100 cells**, against 10,000 to 100,000 for culture | **Qualitative** only |
+| **Endpoint quantitative** | Product at the saturated phase | Weak correlation with initial DNA |
+| **Real-time** | Fluorescence related to cell number; specific, reproducible | **Expensive** |
+
+- **Ashimoto:** eight pathogens; matched culture in **28%** (T. forsythia) to **71%** (A. actinomycetemcomitans). **Eick and Pfister:** multiplex PCR found P. gingivalis and T. forsythia more often than culture `[CCP p635]`. The culture limit here differs from the 1,000 to 10,000 given earlier `[CCP p629, p635]`.
+- **Uses named by ECP:** mutations of genetic disease (insertions, deletions, point mutations); tiny amounts of **HIV** `[ECP p329]`.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- **40** species, **10,000** cells `[CCP p633]`.
+- PCR **25 to 100** cells `[CCP p635]`.
+- ECP says PCR gives "a copy of the entire genome" and also "a specific fraction of a genome" `[ECP p329]`; the second matches CCP.
+
+
+#### 7. Must-Draw Diagram: PCR Cycle
+
+Draw one cycle: double strand, separated strands, primers bound, two double strands, with the doubling series beside it `[CCP p634]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### DNA Probe vs PCR
+
+| Feature | DNA probe | PCR |
+| --- | --- | --- |
+| **Action** | Binds the target sequence | Copies the target sequence |
+| **Detection limit** | 1,000 to 10,000 cells in the studies quoted | 25 to 100 cells |
+| **Quantity** | Counts in checkerboard | Only with real-time PCR |
+| **Source** | CCP p632-p633 | CCP p634-p635 |
+
+
+##### Standard vs Real-Time PCR
+
+| Feature | Standard | Real-time |
+| --- | --- | --- |
+| **Result** | Qualitative | Quantitative |
+| **Reading** | Gel electrophoresis | Fluorescent signal |
+| **Cost** | Lower | Very expensive equipment |
+| **Source** | CCP p634-p635 | CCP p635 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** One PCR cycle with primers and doubling of the target.
+
+
+### High-Yield Viva Voce Pearls
+- Define a nucleic acid probe. (Answer: A known, labeled DNA or RNA molecule from a specific microorganism used to detect it in plaque [CCP p632].)
+- What is hybridization? (Answer: Pairing of complementary DNA strands into a double strand [CCP p632].)
+- Why do whole genomic probes cross-react? (Answer: Different species share homologous sequences [CCP p632].)
+- How long are oligonucleotide probes? (Answer: 20 to 30 nucleotides [CCP p632].)
+- Which membrane is used for DNA probes? (Answer: Nitrocellulose [ECP p327].)
+- Which gene gives species-specific probes? (Answer: The 16S rRNA gene [CCP p633].)
+- How many species does the checkerboard test? (Answer: 40 [CCP p633].)
+- Who developed checkerboard hybridization? (Answer: Socransky and colleagues [CCP p633].)
+- Who introduced PCR? (Answer: Kary Mullis in 1985 [ECP p329; CCP p634].)
+- Name the three steps of a PCR cycle. (Answer: Denaturation, primer hybridization and primer extension [CCP p634].)
+- What is Taq polymerase? (Answer: A thermostable DNA polymerase from Thermus aquaticus [CCP p634].)
+- What is the detection limit of PCR? (Answer: 25 to 100 cells [CCP p635].)
+- What is the main limit of standard PCR? (Answer: It gives only qualitative information [CCP p635].)
+- Which PCR quantifies bacteria? (Answer: Real-time PCR [CCP p635].)
+- How is the PCR product seen? (Answer: By electrophoresis in agarose gel with ethidium bromide [CCP p634].)
+
+
+---
+
+<a id='dx_ch37_host_response_markers'></a>
+## Characterizing the Host Response: Gingival Crevicular Fluid, Mediators, Host Enzymes, Tissue Breakdown Products & Chairside Kits
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- More than 40 GCF components fall into three groups: host enzymes, tissue breakdown products, inflammatory mediators (CCP p636).
+- Paper strips are the commonest collection method; the Periotron reads change in capacitance (CCP p636).
+- Cytokines IL-1, IL-6, IL-8 and TNF-alpha correlate with severity, not with progression (CCP p636-p637).
+- PGE2 rises in active phases of untreated periodontitis (CCP p637); fivefold in active sites (ECP p329).
+- AST: Periogard kit, color with fast red after 10 minutes; cannot tell inflammation from attachment loss (CCP p637).
+- Elastase and neutral proteases: Periocheck (CCP p637; ECP p326, p330).
+- MMP-8 falls after successful treatment and a chairside stick can separate gingivitis from periodontitis (CCP p638).
+- No proven test yet predicts disease progression simply, safely and cost-effectively (CCP p638).
+
+> [!TIP]
+> **Clinical Pearl:** Most GCF markers tell you a site is inflamed, which the probe already told you. The unanswered question is whether that site will lose attachment, and no test yet has a gold standard to prove it (CCP p637-p638).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Gingival crevicular fluid as a diagnostic aid. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Chairside diagnostic kits. (Predicted)
+2. Matrix metalloproteinases as diagnostic markers. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Periotron. (Predicted)
+2. Aspartate aminotransferase test. (Predicted)
+
+
+#### 2. Purpose and Sources of Samples
+
+- Host tests might show the **destructive process**, current activity, rate, pattern, future breakdown and likely response, so that treatment can be **customized** `[CCP p635]`.
+- **Mediators** are specific (antibody to a pathogen) or less specific (inflammatory mediators, host enzymes, breakdown products) `[CCP p635]`.
+- **Sources** `[CCP p635]`: saliva, **gingival crevicular fluid (GCF)**, crevicular cells, serum, blood cells, urine. **Urine** matters only in **hypophosphatasia** of young children: **phosphoethanolamine** is diagnostic.
+
+**GCF** `[CCP p635-p636]`
+
+- Flow rises with clinical and histologic gingivitis. Over **40** components: **host-derived enzymes, tissue breakdown products, inflammatory mediators**.
+- **Collection:** paper strips (commonest), microcapillary tubes, micropipettes, microsyringes, plastic strips.
+- **Periotron:** remove saliva, place the strip in the sulcus for a standard time, put it between the jaws; the change in **capacitance** becomes a digital reading. Periotron **6000** is easiest and quickest. ECP: models 600, 6000, 8000; the **8000** has a wider range and also serves as a **sialometer** `[ECP p330]`.
+
+**Saliva** `[CCP p636]`: whole or from single glands, with or without stimulation; proposed markers include proteins, enzymes, host cells, **cortisol**, bacteria, volatile compounds, ions. No saliva-based test was available for practice.
+
+
+#### 3. Inflammatory Mediators
+
+- **Cytokines:** TNF-alpha, IL-1 alpha, IL-1 beta, IL-6, IL-8. They stimulate metalloproteinases and bone resorption; correlate with **status and severity, not progression** `[CCP p636-p637]`.
+- **PGE2:** cyclooxygenase product of arachidonic acid; resorbs bone; raised in **active** phases `[CCP p637]`. ECP: separates gingivitis from periodontitis, higher in aggressive than chronic, **fivefold** in active sites; measured by **radioisotope assay** `[ECP p329]`.
+- Complement fragments (**C3, C4**) in GCF are also studied `[ECP p329]`.
+
+
+#### 4. Host-Derived Enzymes
+
+Collagen is broken down by an **intracellular** route (phagocytosis; normal turnover) or **extracellular** (metalloproteinases) `[CCP p637]`.
+
+| Enzyme | Origin | Diagnostic value `[CCP p637-p638]` |
+|---|---|---|
+| **Aspartate aminotransferase (AST)** | Dead cells; also raised after myocardial infarction and in hepatitis | High with severe inflammation or recent loss; **cannot** separate the two |
+| **Alkaline phosphatase** | Osteoblasts, fibroblasts, neutrophils | Higher at diseased sites; one longitudinal study, not reproduced |
+| **Beta-glucuronidase** | Lysosomal, **primary (azurophilic) granules** of neutrophils | May **predict** patients at risk of losing attachment |
+| **Elastase** | Serine protease, primary granules | Higher in periodontitis; short-term predictive value |
+| **Cathepsins** | Acidic lysosomal enzymes | Correlate with severity, fall after therapy; no longitudinal study |
+| **Matrix metalloproteinases** | Zinc- and calcium-dependent; fibroblasts, macrophages | High levels with **low TIMP** in periodontitis |
+
+**AST kit (Periogard)** `[CCP p637]`: strip in **tromethamine hydrochloride buffer**; add **L-aspartic and alpha-ketoglutaric acids**; **10 minutes**; oxaloacetate and glutamate form; **fast red** gives color in proportion to AST. Kamma: positive scores correlated with pathogens in aggressive periodontitis.
+
+**Metalloproteinases** `[CCP p638]`: MMP-2 (gelatinase A), MMP-9 (gelatinase B), **MMP-8 (collagenase-2)**, MMP-13 (collagenase-3), MMP-3 (stromelysin-1). **MMP-8** is active in periodontitis GCF, linked to progressive loss, and falls after scaling and root planing; a **chairside stick** separates gingivitis from periodontitis.
+
+- ECP: **collagenase** correlates with activity; studied by **SDS-polyacrylamide gel electrophoresis** `[ECP p329]`.
+
+
+#### 5. Tissue Breakdown Products
+
+`[CCP p638]`
+
+- **Hydroxyproline** (collagen breakdown) and **glycosaminoglycans** (matrix degradation) rise in periodontitis.
+- **Osteocalcin** and **type I collagen peptides** correlated with bone loss in **beagle dogs**, with high positive predictive values; human longitudinal studies needed.
+- Matrix parts: collagen; proteoglycans (versican, decorin, biglycan, syndecan); noncollagen proteins (elastin, fibronectin, laminin, osteocalcin, osteopontin, bone sialoprotein, osteonectin, tenascin).
+
+
+#### 6. Kits and Devices (ECP Tables 32.1 and 32.2)
+
+**For bacteria and products** `[ECP p326]`
+
+| Assay | Kit | Detects |
+|---|---|---|
+| **Culture, biochemical (gold standard)** | Laboral; Prognostic | Seven species after culture; proteinase, elastase |
+| **ELISA** | Evalusite | A. actinomycetemcomitans, P. intermedia, P. gingivalis |
+| **Bacterial enzymes** | Perioscan; BANA periodontal test | Enzyme activity of pathogens |
+| **Bacterial toxins** | TOPAS | Toxins of anaerobic metabolism, GCF protein |
+| **Host enzymes** | Periocheck | Metalloproteinases, neutral proteases |
+| **Nucleic acid** | Affirm DP, BTD, OMTL, Omnigene | DNA of listed pathogens |
+
+**Chairside kits** `[ECP p330]`
+
+| Kit | Sample | Detects |
+|---|---|---|
+| **OmniGene** | Plaque | DNA of seven pathogens |
+| **Perio 2000** (diamond probe) | Pocket | Sulfide level: P. gingivalis, P. intermedia, T. forsythia |
+| **Prognos-Stik** | GCF | Elevated MMPs such as elastases |
+| **PerioCheck** | GCF | Neutral protease |
+| **PerioGard, Pocket Watch** | GCF | **AST** |
+| **PST** (susceptibility test) | Cheek cells | **IL-1 alpha and beta** gene polymorphism |
+
+**Other devices** `[ECP p330]`
+
+| Purpose | Device and technology |
+|---|---|
+| **Calculus detection only** | Perioscopy (fiberoptic endoscopy), DetecTar (spectro-optical), DIAGNOdent (autofluorescence) |
+| **Calculus detection and removal** | PerioScan (ultrasound), Key Laser 3 (laser) |
+| **Halitosis** | Halimeter (Rosenberg, 1991), Perio 2000; DIAGNOdent is also printed in this group |
+| **HIV** | OraSure: collects **oral mucosal transudate**, not saliva, for 2 to 5 minutes; HIV-1 antibodies; results for HIV-1 and HIV-2 in 20 minutes |
+
+- "PerioScan" names both a BANA card `[ECP p326, p330]` and an ultrasonic calculus device `[ECP p330]`.
+
+
+#### 7. Conclusion of the Evidence
+
+**Quote** `[CCP p638]`
+> "After all these years of intensive research, we still lack a proven diagnostic test that has demonstrated high predictive value for disease progression, has a proven impact on disease incidence and prevalence, and is simple, safe, and cost-effective."
+
+- A proven **gold standard** of progression is itself missing `[CCP p638]`.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- AST: heart, liver, gum `[CCP p637]`.
+- MMP-**8** is the front runner `[CCP p638]`.
+- PST samples **cheek cells**, not GCF `[ECP p330]`.
+
+
+#### 9. Must-Draw Diagram: GCF Sampling and Its Markers
+
+Draw a paper strip in the sulcus, the Periotron, and three groups of markers with an example kit for each `[CCP p636-p638; ECP p330]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Periogard vs Periocheck vs PST
+
+| Feature | Periogard | Periocheck | PST |
+| --- | --- | --- | --- |
+| **Sample** | GCF | GCF | Cheek cells |
+| **Detects** | AST | Neutral proteases | IL-1 gene polymorphism |
+| **Tells about** | Cell death | Matrix breakdown | Susceptibility |
+| **Source** | CCP p637; ECP p330 | CCP p637; ECP p330 | ECP p330 |
+
+
+##### Intracellular vs Extracellular Collagen Breakdown
+
+| Feature | Intracellular | Extracellular |
+| --- | --- | --- |
+| **Occurs in** | Normal turnover, high in gingiva and ligament | Associated with metalloproteinase activity |
+| **Enzymes** | Lysosomal: elastase, cathepsins, beta-glucuronidase | Matrix metalloproteinases |
+| **Source** | CCP p637 | CCP p637 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** GCF strip and Periotron with three groups of markers and their kits.
+
+
+### High-Yield Viva Voce Pearls
+- Name the three groups of GCF components. (Answer: Host-derived enzymes, tissue breakdown products and inflammatory mediators [CCP p636].)
+- What does the Periotron measure? (Answer: Change in capacitance of the wet strip, converted to GCF volume [CCP p636].)
+- What extra use has Periotron 8000? (Answer: Sialometer [ECP p330].)
+- When is urine useful? (Answer: In hypophosphatasia, for phosphoethanolamine [CCP p635].)
+- Do GCF cytokines predict progression? (Answer: No, they correlate with status and severity only [CCP p637].)
+- How does PGE2 behave in active sites? (Answer: It rises, fivefold according to ECP [CCP p637; ECP p329].)
+- Which kit detects AST? (Answer: Periogard [CCP p637; ECP p330].)
+- What dye is used in the AST kit? (Answer: Fast red [CCP p637].)
+- What is the weakness of the AST test? (Answer: It cannot separate inflamed sites from sites losing attachment [CCP p637].)
+- Where are elastase and beta-glucuronidase stored? (Answer: In primary granules of neutrophils [CCP p637].)
+- What does Periocheck detect? (Answer: Neutral proteases in GCF [CCP p637; ECP p330].)
+- What is MMP-8? (Answer: Collagenase-2 [CCP p638].)
+- Why is MMP-8 promising? (Answer: It is active in periodontitis and falls after treatment [CCP p638].)
+- What are TIMPs? (Answer: Tissue inhibitors of matrix metalloproteinases, low in periodontitis [CCP p637].)
+- Which breakdown product comes from collagen? (Answer: Hydroxyproline [CCP p638].)
+- What does PST test? (Answer: Polymorphism of the IL-1 alpha and beta genes in cheek cells [ECP p330].)
+- What does OraSure collect? (Answer: Oral mucosal transudate with HIV-1 antibodies [ECP p330].)
+- Is there a proven test for disease progression? (Answer: No [CCP p638].)
 
 
 ---
@@ -47689,6 +48602,32 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Crestal lamina dura lost | No diagnostic relevance `[p607]` | First radiographic sign, key `[p331-p332]` | CCP also lists it as the earliest change `[p605]` |
 | Best judged on radiographs alone | Abscess not reliable `[p608]` | Root length `[p332]`; abscess `[p308]` | The two ECP keys disagree |
 | Digital xerography advantage | Not covered | Less expensive, edge enhancement `[p324]` | ECP only |
+
+
+#### 60. Diagnosis, Ch 37 Advanced Techniques: Numbers, Kits & Conflicts
+
+| Parameter | Value | Source |
+|---|---|---|
+| Force that may make health bleed | Over **0.25 N** | `[CCP p621]` |
+| PerioTemp sensitivity | **0.1 C** | `[CCP p621; ECP p330]` |
+| Probe force: epithelium; osseous defects | **30 g**; **50 g** | `[CCP p622; ECP p322]` |
+| Florida tip; precision | **0.4 mm**; about **0.3 mm** against 0.82 mm manual | `[CCP p623]` |
+| Digital dose reduction | **One-third to half** | `[CCP p625]` |
+| Subtraction detects | **0.49 mm** of compact bone | `[CCP p626]` |
+| Culture limit | **1,000 to 10,000** cells | `[CCP p629]` |
+| Checkerboard | **40** species, **10,000** cells each | `[CCP p633]` |
+| PCR limit | **25 to 100** cells | `[CCP p635]` |
+| BANA positive | Shallow **10%**, deep **80% to 90%** | `[CCP p631]` |
+| Latex agglutination; FSEIA | **2 to 5 min**; **10 to 15 min** | `[CCP p631; ECP p328]`, `[ECP p329]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Bone loss before it shows | Over 30% of crestal bone mass `[p625]` | 30% to 60% of mineral `[p323]` | Both kept |
+| Meaning of DSR | Diagnostic subtraction radiography `[p626]` | Digital subtraction radiography `[p325]` | Same letters, different terms |
+| New bone in subtraction | Light in text `[p625]`; dark in Figure 37-11 `[p629]` | Light `[p325]` | Follow light = gain |
+| Culture detection limit | 1,000 to 10,000 `[p629]`; 10,000 to 100,000 `[p635]` | Not stated | Differs inside CCP |
+| PGE2 in active sites | Increased `[p637]` | Fivefold `[p329]` | ECP adds the figure |
+| Perioscan targets | T. forsythia, P. gingivalis, T. denticola, Capnocytophaga `[p631]` | Two different lists `[p326, p330]` | ECP Table 32.1 names A. actinomycetemcomitans |
 
 
 ### High-Yield Viva Voce Pearls

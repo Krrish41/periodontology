@@ -10827,6 +10827,470 @@ _SCHEMATICS = {
 <text x="526.0" y="301.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Gross overexposure</text>
 <text x="526.0" y="313.0" font-size="8.5" fill="#1e293b" text-anchor="middle">or underexposure</text>
 <text x="320" y="348" font-size="9" fill="#64748b" text-anchor="middle">Tools: exposure adjustment, sharpening, inversion, magnification</text>
+</svg>""",
+    "dx_ch37_clinical_advances_probes": """<svg viewBox="0 0 640 368" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="368" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Florida Probe and Five Generations (after CCP p621-p623, ECP p322)</text>
+<path d="M30,70 Q18,104 34,130 L48,236 L78,236 L78,60 Q50,50 30,70 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<line x1="28" y1="128" x2="78" y2="128" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="54" y="120" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">CEJ</text>
+<path d="M108,236 L108,206 L112,120 Q134,106 150,126 L156,236 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<rect x="84" y="56" width="18" height="58" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" rx="2"/>
+<rect x="90" y="114" width="6" height="82" fill="#334155" stroke="#334155" stroke-width="1.2" rx="1"/>
+<line x1="82" y1="114" x2="112" y2="114" stroke="#0369a1" stroke-width="2"/>
+<line x1="120" y1="114" x2="120" y2="194" stroke="#0369a1" stroke-width="1.6"/>
+<polygon points="120.0,194.0 122.9,187.6 117.1,187.6" fill="#0369a1"/>
+<line x1="96" y1="196" x2="124" y2="196" stroke="#0369a1" stroke-width="1"/>
+<text x="136" y="160" font-size="9" fill="#0369a1" text-anchor="middle" font-weight="bold">Depth</text>
+<text x="93" y="50" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sleeve</text>
+<text x="93" y="252" font-size="9.5" fill="#1e293b" text-anchor="middle">Tip 0.4 mm, constant spring force</text>
+<rect x="172" y="52" width="118" height="44" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="231.0" y="72.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Handpiece</text>
+<text x="231.0" y="84.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Coil springs</text>
+<line x1="231" y1="98" x2="231" y2="116" stroke="#475569" stroke-width="1.6"/>
+<polygon points="231.0,116.0 233.9,109.6 228.1,109.6" fill="#475569"/>
+<rect x="172" y="118" width="118" height="44" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="231.0" y="138.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Foot switch</text>
+<text x="231.0" y="150.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Sends the reading</text>
+<line x1="231" y1="164" x2="231" y2="182" stroke="#475569" stroke-width="1.6"/>
+<polygon points="231.0,182.0 233.9,175.6 228.1,175.6" fill="#475569"/>
+<rect x="172" y="184" width="118" height="44" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="231.0" y="204.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Computer</text>
+<text x="231.0" y="216.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Stores the data</text>
+<rect x="320" y="226" width="296" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="468.0" y="244.2" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">1st: conventional</text>
+<text x="468.0" y="256.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Marquis, UNC-15, WHO</text>
+<rect x="328" y="181" width="288" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="472.0" y="199.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2nd: pressure sensitive</text>
+<text x="472.0" y="211.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Yeaple, Hunton, Borodontic</text>
+<rect x="336" y="136" width="280" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="476.0" y="154.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">3rd: computerized</text>
+<text x="476.0" y="166.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Florida, Foster-Miller, Toronto</text>
+<rect x="344" y="91" width="272" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="109.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">4th: three-dimensional</text>
+<text x="480.0" y="121.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Under development</text>
+<rect x="352" y="46" width="264" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="484.0" y="64.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">5th: ultrasound added</text>
+<text x="484.0" y="76.2" font-size="8.5" fill="#1e293b" text-anchor="middle">The only noninvasive one</text>
+<rect x="16" y="282" width="196" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="303.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">30 g</text>
+<text x="114.0" y="315.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Tip stays in junctional</text>
+<text x="114.0" y="327.0" font-size="8.5" fill="#1e293b" text-anchor="middle">epithelium</text>
+<rect x="222" y="282" width="196" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="303.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">50 g</text>
+<text x="320.0" y="315.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Needed for osseous</text>
+<text x="320.0" y="327.0" font-size="8.5" fill="#1e293b" text-anchor="middle">defects</text>
+<rect x="428" y="282" width="196" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="303.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Over 0.25 N</text>
+<text x="526.0" y="315.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Healthy sites may</text>
+<text x="526.0" y="327.0" font-size="8.5" fill="#1e293b" text-anchor="middle">bleed</text>
+<text x="320" y="358" font-size="9" fill="#64748b" text-anchor="middle">Weak points: no tactile sense, deep pockets underestimated</text>
+</svg>""",
+    "dx_ch37_radiographic_advances": """<svg viewBox="0 0 640 356" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="356" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subtraction Radiography and Other Advances (after CCP p625-p627, ECP p325)</text>
+<rect x="16" y="56" width="150" height="160" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M44,138 L102,112 L122,112 L122,212 L44,212 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M25,100 L32,192 Q40,204 48,192 L55,100 Q58,80 52,66 L28,66 Q22,80 25,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M127,100 L134,192 Q142,204 150,192 L157,100 Q160,80 154,66 L130,66 Q124,80 127,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+
+<text x="91" y="234" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Baseline film</text>
+<text x="192" y="140" font-size="26" fill="#1e293b" text-anchor="middle" font-weight="bold">-</text>
+<rect x="216" y="56" width="150" height="160" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
+<path d="M244,116 L276,116 L322,146 L322,212 L244,212 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
+<path d="M225,100 L232,192 Q240,204 248,192 L255,100 Q258,80 252,66 L228,66 Q222,80 225,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+<path d="M327,100 L334,192 Q342,204 350,192 L357,100 Q360,80 354,66 L330,66 Q324,80 327,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
+
+<text x="291" y="234" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Follow-up film</text>
+<text x="394" y="140" font-size="26" fill="#1e293b" text-anchor="middle" font-weight="bold">=</text>
+<rect x="420" y="56" width="204" height="160" fill="#94a3b8" stroke="#475569" stroke-width="1.2" rx="4"/>
+<path d="M462,138 L506,112 L516,122 L466,160 Z" fill="#ffffff" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M532,112 L584,146 L584,172 L534,132 Z" fill="#0f172a" stroke="#0f172a" stroke-width="1.4"/>
+<text x="476" y="96" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="bold">Light: gain</text>
+<text x="566" y="194" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="bold">Dark: loss</text>
+<text x="522" y="234" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Only the change remains</text>
+<rect x="16" y="252" width="146" height="76" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="89.0" y="276.8" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">CADIA</text>
+<text x="89.0" y="288.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Video camera</text>
+<text x="89.0" y="300.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Gray levels</text>
+<text x="89.0" y="311.8" font-size="8.5" fill="#1e293b" text-anchor="middle">More sensitive</text>
+<rect x="170" y="252" width="146" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="243.0" y="276.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Densitometry</text>
+<text x="243.0" y="288.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Iodine-125 gamma beam</text>
+<text x="243.0" y="300.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Aluminum scale:</text>
+<text x="243.0" y="311.8" font-size="8.5" fill="#1e293b" text-anchor="middle">furcations</text>
+<rect x="324" y="252" width="146" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="282.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">CT</text>
+<text x="397.0" y="294.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Coronal, axial,</text>
+<text x="397.0" y="306.0" font-size="8.5" fill="#1e293b" text-anchor="middle">sagittal planes</text>
+<rect x="478" y="252" width="146" height="76" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="551.0" y="276.8" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Bone scan</text>
+<text x="551.0" y="288.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Diphosphonate tracer</text>
+<text x="551.0" y="300.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Metabolic change,</text>
+<text x="551.0" y="311.8" font-size="8.5" fill="#1e293b" text-anchor="middle">earliest stage</text>
+<text x="320" y="346" font-size="9" fill="#64748b" text-anchor="middle">Needs almost identical alignment; accurate at 0.49 mm of compact bone</text>
+</svg>""",
+    "dx_ch37_microbiologic_analysis": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Finding the Bacteria (after CCP p629-p632, ECP p327-p329)</text>
+<text x="320" y="48" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="bold">BANA test</text>
+<rect x="16" y="60" width="140" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
+<text x="86.0" y="84.2" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">BANA</text>
+<text x="86.0" y="96.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Colorless substrate</text>
+<line x1="158" y1="86" x2="236" y2="86" stroke="#b45309" stroke-width="2.2"/>
+<polygon points="236.0,86.0 229.6,83.1 229.6,88.9" fill="#b45309"/>
+<text x="197" y="78" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">Trypsinlike</text>
+<text x="197" y="102" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">enzyme</text>
+<rect x="240" y="60" width="150" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="315.0" y="84.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Beta-naphthylamide</text>
+<text x="315.0" y="96.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Released chromophore</text>
+<line x1="392" y1="86" x2="470" y2="86" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="470.0,86.0 463.6,83.1 463.6,88.9" fill="#b91c1c"/>
+<text x="431" y="78" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Fast garnet</text>
+<rect x="474" y="60" width="150" height="52" fill="#f97316" stroke="#c2410c" stroke-width="1.2" rx="5"/>
+<text x="549" y="91" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">Orange red</text>
+<text x="320" y="132" font-size="9.5" fill="#1e293b" text-anchor="middle">T. forsythia, P. gingivalis, T. denticola, Capnocytophaga</text>
+<line x1="16" y1="144" x2="624" y2="144" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="110" y="166" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Direct</text>
+<ellipse cx="110" cy="262" rx="56" ry="14" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="110" y="266" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bacterium</text>
+<line x1="73" y1="246" x2="80" y2="237" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="87" y1="246" x2="80" y2="237" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="80" y1="237" x2="80" y2="222" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="133" y1="246" x2="140" y2="237" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="147" y1="246" x2="140" y2="237" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="140" y1="237" x2="140" y2="222" stroke="#0369a1" stroke-width="2.4"/>
+<circle cx="80" cy="216" r="7" fill="#bef264" stroke="#4d7c0f" stroke-width="1.2"/>
+<circle cx="140" cy="216" r="7" fill="#bef264" stroke="#4d7c0f" stroke-width="1.2"/>
+<text x="110" y="200" font-size="9" fill="#1e293b" text-anchor="middle">Labeled antibody</text>
+<text x="110" y="292" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">One step</text>
+<text x="320" y="166" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Indirect</text>
+<ellipse cx="320" cy="262" rx="56" ry="14" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="320" y="266" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bacterium</text>
+<line x1="313" y1="246" x2="320" y2="237" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="327" y1="246" x2="320" y2="237" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="320" y1="237" x2="320" y2="222" stroke="#0369a1" stroke-width="2.4"/>
+<line x1="313" y1="220" x2="320" y2="211" stroke="#15803d" stroke-width="2.4"/>
+<line x1="327" y1="220" x2="320" y2="211" stroke="#15803d" stroke-width="2.4"/>
+<line x1="320" y1="211" x2="320" y2="196" stroke="#15803d" stroke-width="2.4"/>
+<circle cx="320" cy="190" r="7" fill="#bef264" stroke="#4d7c0f" stroke-width="1.2"/>
+<text x="334" y="236" font-size="9" fill="#1e293b" text-anchor="start">First antibody</text>
+<text x="334" y="208" font-size="9" fill="#1e293b" text-anchor="start">Second, labeled</text>
+<text x="320" y="292" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Two steps</text>
+<text x="530" y="166" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Latex agglutination</text>
+<circle cx="496" cy="204" r="13" fill="#fed7aa" stroke="#c2410c" stroke-width="1.2"/>
+<circle cx="534" cy="196" r="13" fill="#fed7aa" stroke="#c2410c" stroke-width="1.2"/>
+<circle cx="570" cy="212" r="13" fill="#fed7aa" stroke="#c2410c" stroke-width="1.2"/>
+<circle cx="512" cy="240" r="13" fill="#fed7aa" stroke="#c2410c" stroke-width="1.2"/>
+<circle cx="552" cy="246" r="13" fill="#fed7aa" stroke="#c2410c" stroke-width="1.2"/>
+<ellipse cx="515" cy="203" rx="7" ry="4" fill="#a78bfa" stroke="#6d28d9" stroke-width="1.2"/>
+<ellipse cx="552" cy="206" rx="7" ry="4" fill="#a78bfa" stroke="#6d28d9" stroke-width="1.2"/>
+<ellipse cx="504" cy="222" rx="4" ry="7" fill="#a78bfa" stroke="#6d28d9" stroke-width="1.2"/>
+<ellipse cx="532" cy="246" rx="7" ry="4" fill="#a78bfa" stroke="#6d28d9" stroke-width="1.2"/>
+<ellipse cx="562" cy="230" rx="4" ry="7" fill="#a78bfa" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="530" y="278" font-size="9.5" fill="#1e293b" text-anchor="middle">Beads clump</text>
+<text x="530" y="292" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">2 to 5 minutes</text>
+<rect x="16" y="306" width="300" height="50" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="329.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Culture: the gold standard</text>
+<text x="166.0" y="341.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Live bacteria only; the only test of antibiotic susceptibility</text>
+<rect x="326" y="306" width="298" height="50" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="329.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Sampling</text>
+<text x="475.0" y="341.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Paper points in the deepest pocket of each quadrant</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">A negative BANA test does not rule out other pathogens</text>
+</svg>""",
+    "dx_ch37_molecular_techniques": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Polymerase Chain Reaction (after CCP p633-p635, ECP p329)</text>
+<text x="94" y="54" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Target DNA</text>
+<line x1="24" y1="96" x2="159" y2="96" stroke="#0369a1" stroke-width="3"/>
+<line x1="29" y1="96" x2="29" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="38" y1="96" x2="38" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="47" y1="96" x2="47" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="56" y1="96" x2="56" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="65" y1="96" x2="65" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="74" y1="96" x2="74" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="83" y1="96" x2="83" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="92" y1="96" x2="92" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="101" y1="96" x2="101" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="110" y1="96" x2="110" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="119" y1="96" x2="119" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="128" y1="96" x2="128" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="137" y1="96" x2="137" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="146" y1="96" x2="146" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="155" y1="96" x2="155" y2="103" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="24" y1="112" x2="159" y2="112" stroke="#b91c1c" stroke-width="3"/>
+<line x1="29" y1="112" x2="29" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="38" y1="112" x2="38" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="47" y1="112" x2="47" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="56" y1="112" x2="56" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="65" y1="112" x2="65" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="74" y1="112" x2="74" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="83" y1="112" x2="83" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="92" y1="112" x2="92" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="101" y1="112" x2="101" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="110" y1="112" x2="110" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="119" y1="112" x2="119" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="128" y1="112" x2="128" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="137" y1="112" x2="137" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="146" y1="112" x2="146" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="155" y1="112" x2="155" y2="105" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="94" y="140" font-size="9" fill="#1e293b" text-anchor="middle">Double strand</text>
+<line x1="170" y1="104" x2="196" y2="104" stroke="#475569" stroke-width="2"/>
+<polygon points="196.0,104.0 189.6,101.1 189.6,106.9" fill="#475569"/>
+<text x="270" y="54" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1. Denaturation</text>
+<line x1="204" y1="78" x2="330" y2="78" stroke="#0369a1" stroke-width="3"/>
+<line x1="209" y1="78" x2="209" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="218" y1="78" x2="218" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="227" y1="78" x2="227" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="236" y1="78" x2="236" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="245" y1="78" x2="245" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="254" y1="78" x2="254" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="263" y1="78" x2="263" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="272" y1="78" x2="272" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="281" y1="78" x2="281" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="290" y1="78" x2="290" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="299" y1="78" x2="299" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="308" y1="78" x2="308" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="317" y1="78" x2="317" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="326" y1="78" x2="326" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="204" y1="132" x2="330" y2="132" stroke="#b91c1c" stroke-width="3"/>
+<line x1="209" y1="132" x2="209" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="218" y1="132" x2="218" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="227" y1="132" x2="227" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="236" y1="132" x2="236" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="245" y1="132" x2="245" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="254" y1="132" x2="254" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="263" y1="132" x2="263" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="272" y1="132" x2="272" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="281" y1="132" x2="281" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="290" y1="132" x2="290" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="299" y1="132" x2="299" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="308" y1="132" x2="308" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="317" y1="132" x2="317" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="326" y1="132" x2="326" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="268" y="156" font-size="9" fill="#1e293b" text-anchor="middle">Heat separates strands</text>
+<path d="M340,104 L356,104" fill="none" stroke="#475569" stroke-width="2"/>
+<line x1="340" y1="104" x2="362" y2="104" stroke="#475569" stroke-width="2"/>
+<polygon points="362.0,104.0 355.6,101.1 355.6,106.9" fill="#475569"/>
+<text x="490" y="54" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">2. Primers anneal</text>
+<line x1="376" y1="78" x2="592" y2="78" stroke="#0369a1" stroke-width="3"/>
+<line x1="381" y1="78" x2="381" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="390" y1="78" x2="390" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="399" y1="78" x2="399" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="408" y1="78" x2="408" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="417" y1="78" x2="417" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="426" y1="78" x2="426" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="435" y1="78" x2="435" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="444" y1="78" x2="444" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="453" y1="78" x2="453" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="462" y1="78" x2="462" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="471" y1="78" x2="471" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="480" y1="78" x2="480" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="489" y1="78" x2="489" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="498" y1="78" x2="498" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="507" y1="78" x2="507" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="516" y1="78" x2="516" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="525" y1="78" x2="525" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="534" y1="78" x2="534" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="543" y1="78" x2="543" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="552" y1="78" x2="552" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="561" y1="78" x2="561" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="570" y1="78" x2="570" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="579" y1="78" x2="579" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="588" y1="78" x2="588" y2="85" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="376" y1="132" x2="592" y2="132" stroke="#b91c1c" stroke-width="3"/>
+<line x1="381" y1="132" x2="381" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="390" y1="132" x2="390" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="399" y1="132" x2="399" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="408" y1="132" x2="408" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="417" y1="132" x2="417" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="426" y1="132" x2="426" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="435" y1="132" x2="435" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="444" y1="132" x2="444" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="453" y1="132" x2="453" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="462" y1="132" x2="462" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="471" y1="132" x2="471" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="480" y1="132" x2="480" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="489" y1="132" x2="489" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="498" y1="132" x2="498" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="507" y1="132" x2="507" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="516" y1="132" x2="516" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="525" y1="132" x2="525" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="534" y1="132" x2="534" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="543" y1="132" x2="543" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="552" y1="132" x2="552" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="561" y1="132" x2="561" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="570" y1="132" x2="570" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="579" y1="132" x2="579" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="588" y1="132" x2="588" y2="125" stroke="#b91c1c" stroke-width="1.6"/>
+<rect x="376" y="88" width="44" height="7" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<rect x="548" y="116" width="44" height="7" fill="#f59e0b" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<text x="484" y="156" font-size="9" fill="#1e293b" text-anchor="middle">Two primers flank the target</text>
+<line x1="484" y1="164" x2="484" y2="184" stroke="#475569" stroke-width="2"/>
+<polygon points="484.0,184.0 486.9,177.6 481.1,177.6" fill="#475569"/>
+<text x="490" y="200" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">3. Extension</text>
+<line x1="376" y1="216" x2="592" y2="216" stroke="#0369a1" stroke-width="3"/>
+<line x1="381" y1="216" x2="381" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="390" y1="216" x2="390" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="399" y1="216" x2="399" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="408" y1="216" x2="408" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="417" y1="216" x2="417" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="426" y1="216" x2="426" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="435" y1="216" x2="435" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="444" y1="216" x2="444" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="453" y1="216" x2="453" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="462" y1="216" x2="462" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="471" y1="216" x2="471" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="480" y1="216" x2="480" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="489" y1="216" x2="489" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="498" y1="216" x2="498" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="507" y1="216" x2="507" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="516" y1="216" x2="516" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="525" y1="216" x2="525" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="534" y1="216" x2="534" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="543" y1="216" x2="543" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="552" y1="216" x2="552" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="561" y1="216" x2="561" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="570" y1="216" x2="570" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="579" y1="216" x2="579" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="588" y1="216" x2="588" y2="223" stroke="#0369a1" stroke-width="1.6"/>
+<line x1="376" y1="232" x2="592" y2="232" stroke="#15803d" stroke-width="3"/>
+<line x1="381" y1="232" x2="381" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="390" y1="232" x2="390" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="399" y1="232" x2="399" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="408" y1="232" x2="408" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="417" y1="232" x2="417" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="426" y1="232" x2="426" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="435" y1="232" x2="435" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="444" y1="232" x2="444" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="453" y1="232" x2="453" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="462" y1="232" x2="462" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="471" y1="232" x2="471" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="480" y1="232" x2="480" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="489" y1="232" x2="489" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="498" y1="232" x2="498" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="507" y1="232" x2="507" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="516" y1="232" x2="516" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="525" y1="232" x2="525" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="534" y1="232" x2="534" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="543" y1="232" x2="543" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="552" y1="232" x2="552" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="561" y1="232" x2="561" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="570" y1="232" x2="570" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="579" y1="232" x2="579" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="588" y1="232" x2="588" y2="225" stroke="#15803d" stroke-width="1.6"/>
+<line x1="376" y1="254" x2="592" y2="254" stroke="#15803d" stroke-width="3"/>
+<line x1="376" y1="262" x2="592" y2="262" stroke="#b91c1c" stroke-width="3"/>
+<line x1="381" y1="262" x2="381" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="390" y1="262" x2="390" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="399" y1="262" x2="399" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="408" y1="262" x2="408" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="417" y1="262" x2="417" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="426" y1="262" x2="426" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="435" y1="262" x2="435" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="444" y1="262" x2="444" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="453" y1="262" x2="453" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="462" y1="262" x2="462" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="471" y1="262" x2="471" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="480" y1="262" x2="480" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="489" y1="262" x2="489" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="498" y1="262" x2="498" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="507" y1="262" x2="507" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="516" y1="262" x2="516" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="525" y1="262" x2="525" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="534" y1="262" x2="534" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="543" y1="262" x2="543" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="552" y1="262" x2="552" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="561" y1="262" x2="561" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="570" y1="262" x2="570" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="579" y1="262" x2="579" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="588" y1="262" x2="588" y2="255" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="484" y="284" font-size="9" fill="#1e293b" text-anchor="middle">Taq polymerase: two copies</text>
+<line x1="368" y1="238" x2="330" y2="238" stroke="#15803d" stroke-width="2"/>
+<polygon points="330.0,238.0 336.4,240.9 336.4,235.1" fill="#15803d"/>
+<rect x="26" y="233" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<text x="50" y="294" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">1</text>
+<rect x="102" y="228" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="102" y="238" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<text x="126" y="294" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">2</text>
+<rect x="178" y="218" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="178" y="228" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="178" y="238" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="178" y="248" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<text x="202" y="294" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">4</text>
+<rect x="254" y="198" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="254" y="208" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="254" y="218" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="254" y="228" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="254" y="238" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="254" y="248" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="254" y="258" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<rect x="254" y="268" width="48" height="6" fill="#86efac" stroke="#15803d" stroke-width="1.2" rx="1"/>
+<text x="278" y="294" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">8</text>
+<text x="164" y="184" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Each cycle doubles the target</text>
+<rect x="16" y="308" width="196" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="327.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Standard PCR</text>
+<text x="114.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">25 to 100 cells</text>
+<text x="114.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Present or absent only</text>
+<rect x="222" y="308" width="196" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="327.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Real-time PCR</text>
+<text x="320.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Fluorescence</text>
+<text x="320.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Counts, but expensive</text>
+<rect x="428" y="308" width="196" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="327.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Checkerboard</text>
+<text x="526.0" y="339.5" font-size="8.5" fill="#1e293b" text-anchor="middle">40 species in one test</text>
+<text x="526.0" y="351.0" font-size="8.5" fill="#1e293b" text-anchor="middle">10,000 cells of each</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Taq polymerase comes from Thermus aquaticus and survives heating</text>
+</svg>""",
+    "dx_ch37_host_response_markers": """<svg viewBox="0 0 640 366" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="366" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Crevicular Fluid as a Mirror of the Host (after CCP p635-p638, ECP p330)</text>
+<path d="M30,64 Q18,96 34,120 L50,250 L84,250 L84,56 Q50,46 30,64 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M92,250 L90,170 L98,116 Q118,98 134,122 L142,250 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M100,58 L110,58 L94,166 L86,164 Z" fill="#ffffff" stroke="#0b3a5b" stroke-width="1.6"/>
+<path d="M89.5,140 L98,141 L94,166 L86,164 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="1.4"/>
+<text x="128" y="74" font-size="9.5" fill="#0b3a5b" text-anchor="start" font-weight="bold">Paper strip</text>
+<text x="88" y="268" font-size="9.5" fill="#1e293b" text-anchor="middle">Fluid from the sulcus</text>
+<line x1="150" y1="130" x2="196" y2="130" stroke="#0369a1" stroke-width="2.2"/>
+<polygon points="196.0,130.0 189.6,127.1 189.6,132.9" fill="#0369a1"/>
+<rect x="200" y="84" width="110" height="96" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="8"/>
+<rect x="214" y="98" width="82" height="26" fill="#0f172a" stroke="#0f172a" stroke-width="1.2" rx="3"/>
+<text x="255" y="116" font-size="12" fill="#86efac" text-anchor="middle" font-weight="bold">0 6 0</text>
+<rect x="224" y="138" width="62" height="7" fill="#475569" stroke="#475569" stroke-width="1.2" rx="1"/>
+<rect x="224" y="152" width="62" height="7" fill="#475569" stroke="#475569" stroke-width="1.2" rx="1"/>
+<rect x="238" y="145" width="60" height="7" fill="#7dd3fc" stroke="#0369a1" stroke-width="1.2" rx="0"/>
+<text x="255" y="174" font-size="9" fill="#1e293b" text-anchor="middle">Jaws</text>
+<text x="255" y="198" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periotron</text>
+<text x="255" y="212" font-size="9" fill="#1e293b" text-anchor="middle">Reads capacitance</text>
+<text x="255" y="226" font-size="9" fill="#1e293b" text-anchor="middle">as fluid volume</text>
+<line x1="314" y1="118" x2="346" y2="76" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="346.0,76.0 339.9,79.4 344.4,82.8" fill="#b91c1c"/>
+<line x1="314" y1="130" x2="346" y2="154" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="346.0,154.0 342.6,147.9 339.2,152.4" fill="#b45309"/>
+<line x1="314" y1="142" x2="346" y2="232" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="346.0,232.0 346.5,225.0 341.2,226.9" fill="#6d28d9"/>
+<rect x="350" y="44" width="274" height="72" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="487.0" y="66.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Host-derived enzymes</text>
+<text x="487.0" y="78.8" font-size="8.5" fill="#1e293b" text-anchor="middle">AST: Periogard; proteases: Periocheck</text>
+<text x="487.0" y="90.2" font-size="8.5" fill="#1e293b" text-anchor="middle">MMP-8: chairside stick</text>
+<text x="487.0" y="101.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Elastase, beta-glucuronidase, cathepsins</text>
+<rect x="350" y="124" width="274" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="487.0" y="149.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Tissue breakdown products</text>
+<text x="487.0" y="161.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Hydroxyproline, glycosaminoglycans</text>
+<text x="487.0" y="173.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteocalcin, type I collagen peptides</text>
+<rect x="350" y="198" width="274" height="66" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="487.0" y="223.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Inflammatory mediators</text>
+<text x="487.0" y="235.5" font-size="8.5" fill="#1e293b" text-anchor="middle">IL-1, IL-6, IL-8, TNF-alpha: severity</text>
+<text x="487.0" y="247.0" font-size="8.5" fill="#1e293b" text-anchor="middle">PGE2: raised in active phases</text>
+<rect x="16" y="284" width="300" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="303.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Not from the sulcus</text>
+<text x="166.0" y="315.5" font-size="8.5" fill="#1e293b" text-anchor="middle">PST: cheek cells, IL-1 genes</text>
+<text x="166.0" y="327.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Urine: phosphoethanolamine, hypophosphatasia</text>
+<rect x="326" y="284" width="298" height="54" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="303.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Verdict</text>
+<text x="475.0" y="315.5" font-size="8.5" fill="#1e293b" text-anchor="middle">No proven test yet predicts progression</text>
+<text x="475.0" y="327.0" font-size="8.5" fill="#1e293b" text-anchor="middle">simply, safely and cheaply</text>
+<text x="320" y="356" font-size="9" fill="#64748b" text-anchor="middle">More than 40 components have been studied; the reading shown is only an example</text>
 </svg>"""
 }
 
@@ -23017,6 +23481,356 @@ FLASHCARDS = {
         {
             "q": "Is digital better than film for caries?",
             "a": "Most studies find it similar [CCP p617]."
+        }
+    ],
+    "dx_ch37_clinical_advances_probes": [
+        {
+            "q": "Why is conventional diagnosis limited?",
+            "a": "It records inflammation and past damage, not ongoing destruction, cause or susceptibility [CCP p619]."
+        },
+        {
+            "q": "What force may make a healthy site bleed?",
+            "a": "More than 0.25 N [CCP p621]."
+        },
+        {
+            "q": "What does absence of bleeding on probing indicate?",
+            "a": "Periodontal stability with high probability, except perhaps in heavy smokers [CCP p621]."
+        },
+        {
+            "q": "What happens to bleeding after quitting smoking?",
+            "a": "It increased twofold although plaque decreased [CCP p621]."
+        },
+        {
+            "q": "What does PerioTemp detect?",
+            "a": "Pocket temperature differences of 0.1 C [CCP p621; ECP p330]."
+        },
+        {
+            "q": "Which sites are naturally warmer?",
+            "a": "Posterior and mandibular sites [CCP p621]."
+        },
+        {
+            "q": "What is the gold standard for change in periodontal status?",
+            "a": "Longitudinal measurement of clinical attachment level [CCP p622]."
+        },
+        {
+            "q": "Name the five generations of probes.",
+            "a": "Conventional, pressure sensitive, computerized, three-dimensional and ultrasonic three-dimensional [ECP p322]."
+        },
+        {
+            "q": "Give two second generation probes.",
+            "a": "Yeaple probe and Hunton probe [ECP p322]."
+        },
+        {
+            "q": "Who designed the Florida Probe?",
+            "a": "Gibbs and colleagues [ECP p322]."
+        },
+        {
+            "q": "What is the diameter of the Florida Probe tip?",
+            "a": "0.4 mm [CCP p623]."
+        },
+        {
+            "q": "What gives constant force in the Florida Probe?",
+            "a": "Coil springs inside the handpiece [CCP p623]."
+        },
+        {
+            "q": "What is the drawback of the Florida Probe in deep pockets?",
+            "a": "It underestimates the depth [CCP p623]."
+        },
+        {
+            "q": "Which automated probe detects the cementoenamel junction?",
+            "a": "Foster-Miller [CCP p624; ECP p331-p332]."
+        },
+        {
+            "q": "What force is needed to diagnose osseous defects?",
+            "a": "Up to 50 g [CCP p622; ECP p322]."
+        },
+        {
+            "q": "Describe the WHO probe.",
+            "a": "0.5 mm ball tip, marks at 3.5, 8.5 and 11.5 mm, color band 3.5 to 5.5 mm [ECP p322]."
+        },
+        {
+            "q": "What does the Periotest measure?",
+            "a": "Mobility of teeth or implants [ECP p330-p331]."
+        },
+        {
+            "q": "What precision does NIDCR require?",
+            "a": "0.1 mm [CCP p623]."
+        },
+        {
+            "q": "Which probe measures dentinal hypersensitivity?",
+            "a": "Yeaple probe [ECP p322]."
+        }
+    ],
+    "dx_ch37_radiographic_advances": [
+        {
+            "q": "How much bone must be lost to be seen on film?",
+            "a": "More than 30% of crestal bone mass; 30% to 60% of mineral in the other book [CCP p625; ECP p323]."
+        },
+        {
+            "q": "Are conventional radiographs sensitive or specific?",
+            "a": "Very specific but not sensitive [CCP p625; ECP p323]."
+        },
+        {
+            "q": "What dose reduction does digital radiography give?",
+            "a": "One-third to half [CCP p625]."
+        },
+        {
+            "q": "What does subtraction radiography remove?",
+            "a": "Unchanged anatomic structures [CCP p626; ECP p325]."
+        },
+        {
+            "q": "What does a light area mean in subtraction?",
+            "a": "Bone gain [CCP p625; ECP p325]."
+        },
+        {
+            "q": "What lesion depth did Grondahl detect?",
+            "a": "0.49 mm of compact bone [CCP p626]."
+        },
+        {
+            "q": "What is the main drawback of subtraction?",
+            "a": "The need for almost identical projection alignment [CCP p626]."
+        },
+        {
+            "q": "Expand CADIA.",
+            "a": "Computer-assisted densitometric image analysis [CCP p627; ECP p325]."
+        },
+        {
+            "q": "What does CADIA measure?",
+            "a": "Light transmitted through a radiograph, converted to gray levels [CCP p627]."
+        },
+        {
+            "q": "What is CADIA used for?",
+            "a": "Periodontal disease progression [ECP p331-p332]."
+        },
+        {
+            "q": "What is iodine-125 absorptiometry?",
+            "a": "Measurement of bone mass by absorption of a low-energy gamma beam [ECP p325]."
+        },
+        {
+            "q": "Which site is difficult for iodine-125 absorptiometry?",
+            "a": "Posterior teeth [ECP p325]."
+        },
+        {
+            "q": "Which scale is used in photodensitometry?",
+            "a": "An aluminum scale [ECP p325]."
+        },
+        {
+            "q": "Which agent is used in the bone scan?",
+            "a": "A diphosphonate radiopharmaceutical [ECP p325]."
+        },
+        {
+            "q": "Which method gives a three-dimensional view?",
+            "a": "Computed tomography [ECP p325, p331-p332]."
+        }
+    ],
+    "dx_ch37_microbiologic_analysis": [
+        {
+            "q": "Name the three pathogens with strong evidence.",
+            "a": "A. actinomycetemcomitans, P. gingivalis and T. forsythia [CCP p627]."
+        },
+        {
+            "q": "Can bacteria separate aggressive from chronic periodontitis?",
+            "a": "No, mere presence or absence cannot [CCP p629]."
+        },
+        {
+            "q": "How should subgingival samples be pooled?",
+            "a": "Four samples, one from the deepest pocket of each quadrant [CCP p629]."
+        },
+        {
+            "q": "How is plaque sampled with paper points?",
+            "a": "Supragingival plaque removed, three sterile points to the pocket base, then anaerobic transport [CCP p630]."
+        },
+        {
+            "q": "What is the gold standard of microbial diagnosis?",
+            "a": "Bacterial culture [CCP p629; ECP p326]."
+        },
+        {
+            "q": "What can only culture assess in vitro?",
+            "a": "Antibiotic susceptibility [CCP p629]."
+        },
+        {
+            "q": "What is the detection limit of culture?",
+            "a": "About 1,000 to 10,000 bacteria [CCP p629]."
+        },
+        {
+            "q": "Why is dark-field microscopy a poor test?",
+            "a": "Main pathogens are nonmotile and Treponema species cannot be separated [CCP p630]."
+        },
+        {
+            "q": "What gas mixture is used in the anaerobic jar?",
+            "a": "80-90% nitrogen, 5-10% hydrogen and 5-10% carbon dioxide [ECP p327]."
+        },
+        {
+            "q": "What color is a Gram-negative organism?",
+            "a": "Pink [ECP p326]."
+        },
+        {
+            "q": "How long does latex agglutination take?",
+            "a": "2 to 5 minutes [CCP p631; ECP p328]."
+        },
+        {
+            "q": "What is the label in ELISA?",
+            "a": "An enzyme giving a color reaction [CCP p631]."
+        },
+        {
+            "q": "Which organisms does Evalusite detect?",
+            "a": "A. actinomycetemcomitans, P. gingivalis and P. intermedia [CCP p631; ECP p326, p330]."
+        },
+        {
+            "q": "Expand BANA.",
+            "a": "N-benzoyl-DL-arginine-2-naphthylamide [CCP p631; ECP p329]."
+        },
+        {
+            "q": "What color shows a positive BANA test?",
+            "a": "Orange red after fast garnet [CCP p631; ECP p329]."
+        },
+        {
+            "q": "How often are deep pockets BANA positive?",
+            "a": "80% to 90% [CCP p631]."
+        },
+        {
+            "q": "What is the drawback of a negative BANA test?",
+            "a": "Other important pathogens may be present [CCP p632]."
+        },
+        {
+            "q": "How does flow cytometry separate cells?",
+            "a": "By laminar flow through a narrow tube past a laser beam [CCP p631; ECP p328-p329]."
+        }
+    ],
+    "dx_ch37_molecular_techniques": [
+        {
+            "q": "Define a nucleic acid probe.",
+            "a": "A known, labeled DNA or RNA molecule from a specific microorganism used to detect it in plaque [CCP p632]."
+        },
+        {
+            "q": "What is hybridization?",
+            "a": "Pairing of complementary DNA strands into a double strand [CCP p632]."
+        },
+        {
+            "q": "Why do whole genomic probes cross-react?",
+            "a": "Different species share homologous sequences [CCP p632]."
+        },
+        {
+            "q": "How long are oligonucleotide probes?",
+            "a": "20 to 30 nucleotides [CCP p632]."
+        },
+        {
+            "q": "Which membrane is used for DNA probes?",
+            "a": "Nitrocellulose [ECP p327]."
+        },
+        {
+            "q": "Which gene gives species-specific probes?",
+            "a": "The 16S rRNA gene [CCP p633]."
+        },
+        {
+            "q": "How many species does the checkerboard test?",
+            "a": "40 [CCP p633]."
+        },
+        {
+            "q": "Who developed checkerboard hybridization?",
+            "a": "Socransky and colleagues [CCP p633]."
+        },
+        {
+            "q": "Who introduced PCR?",
+            "a": "Kary Mullis in 1985 [ECP p329; CCP p634]."
+        },
+        {
+            "q": "Name the three steps of a PCR cycle.",
+            "a": "Denaturation, primer hybridization and primer extension [CCP p634]."
+        },
+        {
+            "q": "What is Taq polymerase?",
+            "a": "A thermostable DNA polymerase from Thermus aquaticus [CCP p634]."
+        },
+        {
+            "q": "What is the detection limit of PCR?",
+            "a": "25 to 100 cells [CCP p635]."
+        },
+        {
+            "q": "What is the main limit of standard PCR?",
+            "a": "It gives only qualitative information [CCP p635]."
+        },
+        {
+            "q": "Which PCR quantifies bacteria?",
+            "a": "Real-time PCR [CCP p635]."
+        },
+        {
+            "q": "How is the PCR product seen?",
+            "a": "By electrophoresis in agarose gel with ethidium bromide [CCP p634]."
+        }
+    ],
+    "dx_ch37_host_response_markers": [
+        {
+            "q": "Name the three groups of GCF components.",
+            "a": "Host-derived enzymes, tissue breakdown products and inflammatory mediators [CCP p636]."
+        },
+        {
+            "q": "What does the Periotron measure?",
+            "a": "Change in capacitance of the wet strip, converted to GCF volume [CCP p636]."
+        },
+        {
+            "q": "What extra use has Periotron 8000?",
+            "a": "Sialometer [ECP p330]."
+        },
+        {
+            "q": "When is urine useful?",
+            "a": "In hypophosphatasia, for phosphoethanolamine [CCP p635]."
+        },
+        {
+            "q": "Do GCF cytokines predict progression?",
+            "a": "No, they correlate with status and severity only [CCP p637]."
+        },
+        {
+            "q": "How does PGE2 behave in active sites?",
+            "a": "It rises, fivefold according to ECP [CCP p637; ECP p329]."
+        },
+        {
+            "q": "Which kit detects AST?",
+            "a": "Periogard [CCP p637; ECP p330]."
+        },
+        {
+            "q": "What dye is used in the AST kit?",
+            "a": "Fast red [CCP p637]."
+        },
+        {
+            "q": "What is the weakness of the AST test?",
+            "a": "It cannot separate inflamed sites from sites losing attachment [CCP p637]."
+        },
+        {
+            "q": "Where are elastase and beta-glucuronidase stored?",
+            "a": "In primary granules of neutrophils [CCP p637]."
+        },
+        {
+            "q": "What does Periocheck detect?",
+            "a": "Neutral proteases in GCF [CCP p637; ECP p330]."
+        },
+        {
+            "q": "What is MMP-8?",
+            "a": "Collagenase-2 [CCP p638]."
+        },
+        {
+            "q": "Why is MMP-8 promising?",
+            "a": "It is active in periodontitis and falls after treatment [CCP p638]."
+        },
+        {
+            "q": "What are TIMPs?",
+            "a": "Tissue inhibitors of matrix metalloproteinases, low in periodontitis [CCP p637]."
+        },
+        {
+            "q": "Which breakdown product comes from collagen?",
+            "a": "Hydroxyproline [CCP p638]."
+        },
+        {
+            "q": "What does PST test?",
+            "a": "Polymorphism of the IL-1 alpha and beta genes in cheek cells [ECP p330]."
+        },
+        {
+            "q": "What does OraSure collect?",
+            "a": "Oral mucosal transudate with HIV-1 antibodies [ECP p330]."
+        },
+        {
+            "q": "Is there a proven test for disease progression?",
+            "a": "No [CCP p638]."
         }
     ]
 }
