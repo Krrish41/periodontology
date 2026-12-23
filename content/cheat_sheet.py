@@ -1697,6 +1697,25 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Azithromycin | 1.0 g, then 500 mg four times a day `[p758]` | 500 mg four times a day `[p264]`; once a day in NUG `[p233]` | Extra: once a day is usual |
 | Pulp in periodontal abscess | Vital `[p757]` | Vital or sometimes nonvital `[p214]` | Both kept |
 | Residual gingival lesion | Surgical access `[p759]` | Curettage or localized gingivectomy `[p214]` | Both kept |"""
+            },
+            {
+                "title": "72. Periodontal-Restorative, Ch 71 Preparing the Periodontium: Sequence & Numbers",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Two phases** | Control of active disease, then preprosthetic surgery | `[CCP p1080]` |
+| **Reevaluation** | 4 weeks | `[CCP p1081]` |
+| **Critical depth** | More than 5 mm: consider surgery | `[CCP p1081]` |
+| **Orthodontics** | After active disease is controlled | `[CCP p1082]` |
+| **Soft tissue graft** | Heal at least 2 months | `[CCP p1083]` |
+| **Biologic width** | 0.97 + 1.07 = 2.04 mm; sulcus 0.69 mm | `[CCP p1084-p1085]` |
+| **3 mm rule** | Gingival margin to bone crest; margin 0.5 mm in sulcus | `[CCP p1085]` |
+| **Caries or fracture** | 4 mm to the crest, 1 mm sound tooth | `[CCP p1085]` |
+| **Ridge defects** | Small: soft tissue; large or implant: hard tissue | `[CCP p1087]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Order in preprosthetic surgery | Crown lengthening third, ridge reconstruction fourth `[p1080]` | Ridge reconstruction third, crown lengthening fourth `[p510]` | Both kept |
+| When to recontour bone | Text: inadequate gingiva "and" less than 3 mm; legend: "or" `[p1085]` | Not covered | Either finding is enough |"""
             }
         ],
         "comparisons": [],

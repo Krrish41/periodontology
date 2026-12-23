@@ -12803,6 +12803,93 @@ _SCHEMATICS = {
 <line x1="336" y1="293" x2="400" y2="293" stroke="#475569" stroke-width="1.6"/><polygon points="400,293 393.6,295.9 393.6,290.1" fill="#475569"/>
 <text x="368" y="286" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">24 h</text>
 <text x="320" y="352" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Warm salt water rinses every 2 hours for gingival and pericoronal abscesses</text>
+</svg>""",
+    "resto_ch71_sequence_active_disease": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Preparing the Periodontium for Restorations (after CCP p1080-p1083)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Inflammation first, tissue form second, restoration last</text>
+<text x="160" y="52" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">1 Control of active disease</text>
+<text x="480" y="52" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">2 Preprosthetic surgery</text>
+<rect x="40" y="62" width="240" height="37" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="77.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1. Emergency treatment</text>
+<text x="160.0" y="89.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Endodontic or periodontal</text>
+<line x1="160" y1="99" x2="160" y2="109" stroke="#475569" stroke-width="1.6"/><polygon points="160,109 157.1,102.6 162.9,102.6" fill="#475569"/>
+<rect x="40" y="109" width="240" height="37" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="124.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">2. Extract hopeless teeth</text>
+<text x="160.0" y="136.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Provisional prosthesis</text>
+<line x1="160" y1="146" x2="160" y2="156" stroke="#475569" stroke-width="1.6"/><polygon points="160,156 157.1,149.6 162.9,149.6" fill="#475569"/>
+<rect x="40" y="156" width="240" height="37" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="171.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">3. Oral hygiene</text>
+<text x="160.0" y="183.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Alone fails over 5 mm</text>
+<line x1="160" y1="193" x2="160" y2="203" stroke="#475569" stroke-width="1.6"/><polygon points="160,203 157.1,196.6 162.9,196.6" fill="#475569"/>
+<rect x="40" y="203" width="240" height="37" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="218.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">4. Scaling and root planing</text>
+<text x="160.0" y="230.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Helps even deep pockets</text>
+<line x1="160" y1="240" x2="160" y2="250" stroke="#475569" stroke-width="1.6"/><polygon points="160,250 157.1,243.6 162.9,243.6" fill="#475569"/>
+<rect x="40" y="250" width="240" height="37" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="265.1" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">5. Reevaluation</text>
+<text x="160.0" y="277.1" font-size="8.5" fill="#1e293b" text-anchor="middle">After 4 weeks</text>
+<line x1="160" y1="287" x2="160" y2="297" stroke="#475569" stroke-width="1.6"/><polygon points="160,297 157.1,290.6 162.9,290.6" fill="#475569"/>
+<rect x="40" y="297" width="240" height="37" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="312.1" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">6. Periodontal surgery</text>
+<text x="160.0" y="324.1" font-size="8.5" fill="#1e293b" text-anchor="middle">If pockets stay over 5 mm</text>
+<line x1="160" y1="334" x2="160" y2="344" stroke="#475569" stroke-width="1.6"/><polygon points="160,344 157.1,337.6 162.9,337.6" fill="#475569"/>
+<rect x="40" y="344" width="240" height="37" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="160.0" y="359.1" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">7. Adjunctive orthodontics</text>
+<text x="160.0" y="371.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Disease controlled first</text>
+<rect x="360" y="62" width="240" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="80.7" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Mucogingival problems</text>
+<text x="480.0" y="92.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Grafts: heal at least 2 months</text>
+<rect x="360" y="118" width="240" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="136.7" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Ridge preservation</text>
+<text x="480.0" y="148.7" font-size="8.5" fill="#1e293b" text-anchor="middle">At extraction: socket graft, ovate pontic</text>
+<rect x="360" y="174" width="240" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="192.7" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Crown lengthening</text>
+<text x="480.0" y="204.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Keep 3 mm, gingival margin to crest</text>
+<rect x="360" y="230" width="240" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="248.7" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Ridge reconstruction</text>
+<text x="480.0" y="260.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Soft tissue, or bone for implants</text>
+<path d="M280,362 H320 V84 H352" fill="none" stroke="#475569" stroke-width="1.6"/>
+<line x1="344" y1="84" x2="358" y2="84" stroke="#475569" stroke-width="1.6"/><polygon points="358,84 351.6,86.9 351.6,81.1" fill="#475569"/>
+<line x1="480" y1="276" x2="480" y2="318" stroke="#475569" stroke-width="1.6"/><polygon points="480,318 477.1,311.6 482.9,311.6" fill="#475569"/>
+<rect x="360" y="320" width="240" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="480.0" y="341.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Final restoration</text>
+<text x="480.0" y="353.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Stable margins, predictable result</text>
+<text x="480.0" y="365.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Then maintenance</text>
+</svg>""",
+    "resto_ch71_preprosthetic_surgery": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Biologic Width and the 3 mm Rule (after CCP p1084-p1085)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale</text>
+<path d="M40,60 H130 V330 H40 Z" fill="#fde68a" stroke="#92400e"/><path d="M40,60 H130 V178 H40 Z" fill="#f8fafc" stroke="#475569"/><path d="M130,262 H190 V330 H130 Z" fill="#fcd34d" stroke="#b45309"/><path d="M130,262 V170 L138,124 Q190,140 190,200 V262 Z" fill="#fda4af" stroke="#be123c"/><rect x="130" y="216" width="9" height="46" fill="#7c3aed"/><rect x="130" y="170" width="9" height="46" fill="#0ea5e9"/><path d="M380,60 H470 V330 H380 Z" fill="#fde68a" stroke="#92400e"/><path d="M380,60 H470 V150 H380 Z" fill="#cbd5e1" stroke="#475569"/><path d="M470,262 H530 V330 H470 Z" fill="#fcd34d" stroke="#b45309"/><path d="M470,262 V170 L478,124 Q530,140 530,200 V262 Z" fill="#fda4af" stroke="#be123c"/><rect x="470" y="216" width="9" height="46" fill="#7c3aed"/><rect x="470" y="170" width="9" height="46" fill="#0ea5e9"/>
+<text x="130" y="50" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Dimensions</text>
+<text x="470" y="50" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Restoration margin</text>
+<path d="M198,126 H204 V168 H198" fill="none" stroke="#0b3a5b" stroke-width="1.6"/>
+<text x="209" y="150.0" font-size="9" fill="#0b3a5b" text-anchor="start" font-weight="bold">Sulcus 0.69 mm</text>
+<path d="M198,172 H204 V214 H198" fill="none" stroke="#0369a1" stroke-width="1.6"/>
+<text x="209" y="196.0" font-size="9" fill="#0369a1" text-anchor="start" font-weight="bold">Junctional epithelium 0.97 mm</text>
+<path d="M198,218 H204 V260 H198" fill="none" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="209" y="242.0" font-size="9" fill="#6d28d9" text-anchor="start" font-weight="bold">Connective tissue 1.07 mm</text>
+<text x="209" y="282" font-size="9" fill="#b91c1c" text-anchor="start" font-weight="bold">JE + CT = biologic width 2.04 mm</text>
+<text x="160" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="85" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<text x="500" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="425" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<text x="425" y="108" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Crown</text>
+<path d="M538,126 H546 V260 H538" fill="none" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="552" y="190" font-size="9" fill="#b91c1c" text-anchor="start" font-weight="bold">At least</text>
+<text x="552" y="202" font-size="9" fill="#b91c1c" text-anchor="start" font-weight="bold">3 mm</text>
+<text x="585" y="96" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Margin 0.5 mm</text>
+<text x="585" y="108" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">into the sulcus</text>
+<line x1="542" y1="104" x2="474" y2="149" stroke="#475569" stroke-width="1.6"/><polygon points="474,149 477.8,143.1 480.9,147.9" fill="#475569"/>
+<rect x="20" y="342" width="290" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="359.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Gingivectomy</text>
+<text x="165.0" y="371.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Over 3 mm of tissue above bone</text>
+<text x="165.0" y="383.4" font-size="8.5" fill="#1e293b" text-anchor="middle">and adequate attached gingiva</text>
+<rect x="330" y="342" width="290" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="359.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Flap and bone recontouring</text>
+<text x="475.0" y="371.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Under 3 mm, or inadequate attached gingiva</text>
+<text x="475.0" y="383.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Caries or fracture: 4 mm to the crest</text>
 </svg>"""
 }
 
@@ -27549,6 +27636,126 @@ FLASHCARDS = {
         {
             "q": "What is the definitive treatment of a pericoronal abscess?",
             "a": "Excise the overlying tissue or remove the tooth [CCP p759]."
+        }
+    ],
+    "resto_ch71_sequence_active_disease": [
+        {
+            "q": "What is the \"sine qua non\" of comprehensive dentistry?",
+            "a": "Periodontal health [CCP p1079]."
+        },
+        {
+            "q": "Name the two phases of preparing the periodontium.",
+            "a": "Control of active disease and preprosthetic surgery [CCP p1080]."
+        },
+        {
+            "q": "What is the first step in the sequence?",
+            "a": "Emergency treatment [CCP p1080]."
+        },
+        {
+            "q": "Which margin quality does healthy tissue give?",
+            "a": "A stable gingival margin less likely to shrink [CCP p1079]."
+        },
+        {
+            "q": "What may happen to teeth when inflammation resolves?",
+            "a": "They may reposition [CCP p1080]."
+        },
+        {
+            "q": "When are tissues reevaluated after scaling?",
+            "a": "After 4 weeks [CCP p1081]."
+        },
+        {
+            "q": "What is checked at reevaluation?",
+            "a": "Oral hygiene, soft tissue response and pocket depth [CCP p1081]."
+        },
+        {
+            "q": "At what depth is plaque control alone insufficient?",
+            "a": "Pockets deeper than 5 mm [CCP p1081]."
+        },
+        {
+            "q": "What is the risk of keeping hopeless teeth untreated?",
+            "a": "Bone loss on adjacent teeth [CCP p1081]."
+        },
+        {
+            "q": "When are margins refined on provisional restorations?",
+            "a": "After completion of active periodontal therapy [CCP p1081]."
+        },
+        {
+            "q": "When may orthodontics begin?",
+            "a": "Only after active periodontal disease is controlled [CCP p1082]."
+        },
+        {
+            "q": "Why postpone pocket surgery until after orthodontics?",
+            "a": "To use the positive bone changes of tooth movement [CCP p1082]."
+        },
+        {
+            "q": "Can teeth with old bone loss be moved safely?",
+            "a": "Yes, if periodontally healthy, without additional attachment loss [CCP p1082]."
+        },
+        {
+            "q": "Name two secondary local factors to correct.",
+            "a": "Overhanging margins and untreated caries [CCP p1080]."
+        }
+    ],
+    "resto_ch71_preprosthetic_surgery": [
+        {
+            "q": "Name the four groups of preprosthetic surgery.",
+            "a": "Mucogingival, ridge preservation, crown lengthening, ridge reconstruction [CCP p1080]."
+        },
+        {
+            "q": "How long to wait after soft tissue grafting?",
+            "a": "At least 2 months [CCP p1083]."
+        },
+        {
+            "q": "Define biologic width.",
+            "a": "The physiologic dimension of the junctional epithelium and connective tissue attachment [CCP p1084]."
+        },
+        {
+            "q": "What is its approximate size?",
+            "a": "About 2 mm, plus or minus 30% [CCP p1084]."
+        },
+        {
+            "q": "What is the average healthy sulcus depth?",
+            "a": "0.69 mm [CCP p1084]."
+        },
+        {
+            "q": "What follows infringement of the biologic width?",
+            "a": "Gingival inflammation, pocket formation and bone loss [CCP p1084-p1085]."
+        },
+        {
+            "q": "Minimum distance from gingival margin to bone crest?",
+            "a": "3.0 mm [CCP p1085]."
+        },
+        {
+            "q": "How far into the sulcus may the margin go?",
+            "a": "0.5 mm [CCP p1085]."
+        },
+        {
+            "q": "When is gingivectomy enough for crown lengthening?",
+            "a": "More than 3 mm of tissue above bone with adequate attached gingiva [CCP p1085]."
+        },
+        {
+            "q": "When must bone be recontoured?",
+            "a": "Less than 3 mm of tissue or inadequate attached gingiva [CCP p1085]."
+        },
+        {
+            "q": "What distance is needed below caries or a fracture?",
+            "a": "At least 4 mm to the bone crest [CCP p1085]."
+        },
+        {
+            "q": "Name three contraindications to crown lengthening.",
+            "a": "Unesthetic outcome, excessive bone removal on contiguous teeth, poor restorative risk [CCP p1086]."
+        },
+        {
+            "q": "What was grafted into the preserved socket?",
+            "a": "Deproteinized bovine bone and calcium sulfate [CCP p1083]."
+        },
+        {
+            "q": "How are small ridge defects under a pontic treated?",
+            "a": "Soft tissue ridge augmentation [CCP p1087]."
+        },
+        {
+            "q": "Which membrane covered the ridge bone graft?",
+            "a": "Nonresorbable titanium-reinforced membrane [CCP p1087]."
         }
     ]
 }

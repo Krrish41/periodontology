@@ -7556,6 +7556,64 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Antibiotic if nodes (CCP p759)."
             }
         ]
+    },
+    "resto_ch71_sequence_active_disease": {
+        "title": "Disease Control Steps",
+        "types": [
+            {
+                "name": "Emergency",
+                "badge": "Step 1",
+                "hemodynamics": "Endodontic or periodontal",
+                "summary": "Relieve symptoms, stabilize infection (CCP p1081)."
+            },
+            {
+                "name": "Hopeless teeth",
+                "badge": "Step 2",
+                "hemodynamics": "Extract, provisionalize",
+                "summary": "Protects adjacent bone (CCP p1081)."
+            },
+            {
+                "name": "Hygiene and root planing",
+                "badge": "Steps 3 and 4",
+                "hemodynamics": "Reduce inflammation",
+                "summary": "Works even in deep pockets (CCP p1081)."
+            },
+            {
+                "name": "Reevaluation",
+                "badge": "Step 5",
+                "hemodynamics": "4 weeks",
+                "summary": "Over 5 mm, consider surgery (CCP p1081)."
+            }
+        ]
+    },
+    "resto_ch71_preprosthetic_surgery": {
+        "title": "Which Preprosthetic Procedure?",
+        "types": [
+            {
+                "name": "Thin attached gingiva",
+                "badge": "Mucogingival graft",
+                "hemodynamics": "Heal 2 months",
+                "summary": "Before a crown or partial denture (CCP p1083)."
+            },
+            {
+                "name": "Tooth to be extracted",
+                "badge": "Ridge preservation",
+                "hemodynamics": "Socket graft",
+                "summary": "Ovate pontic 2 mm in socket (CCP p1083)."
+            },
+            {
+                "name": "Short crown",
+                "badge": "Crown lengthening",
+                "hemodynamics": "3 mm rule",
+                "summary": "Gingivectomy or flap with bone (CCP p1085)."
+            },
+            {
+                "name": "Ridge defect",
+                "badge": "Reconstruction",
+                "hemodynamics": "Soft or hard tissue",
+                "summary": "Hard tissue for implants (CCP p1087)."
+            }
+        ]
     }
 }
 
@@ -17679,6 +17737,130 @@ COMPARISON_PAIRS = [
                 "Canine with dehiscence and rough restoration"
             ]
         ]
+    },
+    {
+        "id": "comp_control_of_active_disease_vs_preprosthetic_surgery",
+        "title": "Control of Active Disease vs Preprosthetic Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Control of active disease**",
+                "**Preprosthetic surgery**"
+            ],
+            [
+                "**Aim**",
+                "Remove infection and inflammation",
+                "Give tissue form suited to the prosthesis"
+            ],
+            [
+                "**Order**",
+                "First",
+                "Second"
+            ],
+            [
+                "**Includes**",
+                "Emergency care to orthodontics, 7 steps",
+                "Mucogingival, ridge preservation, crown lengthening, ridge reconstruction"
+            ],
+            [
+                "**Decision point**",
+                "Reevaluation at 4 weeks",
+                "Healing, for example 2 months after soft tissue grafts"
+            ]
+        ]
+    },
+    {
+        "id": "comp_restoring_before_vs_after_periodontal_therapy",
+        "title": "Restoring before vs after Periodontal Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Before therapy**",
+                "**After therapy**"
+            ],
+            [
+                "**Gingival margin**",
+                "May shrink",
+                "Stable"
+            ],
+            [
+                "**Bleeding**",
+                "Disturbs procedures",
+                "Absent, more predictable result"
+            ],
+            [
+                "**Tooth position**",
+                "May shift as inflammation resolves",
+                "Settled"
+            ],
+            [
+                "**Tooth length**",
+                "May be inadequate",
+                "Can be corrected first"
+            ]
+        ]
+    },
+    {
+        "id": "comp_gingivectomy_vs_flap_with_bone_recontouring_in_crown_lengthening",
+        "title": "Gingivectomy vs Flap with Bone Recontouring in Crown Lengthening",
+        "table": [
+            [
+                "**Feature**",
+                "**Soft tissue only**",
+                "**Flap and bone**"
+            ],
+            [
+                "**Tissue above bone**",
+                "More than 3 mm",
+                "Less than 3 mm"
+            ],
+            [
+                "**Attached gingiva**",
+                "Adequate",
+                "Inadequate"
+            ],
+            [
+                "**Bone removed**",
+                "No",
+                "Yes"
+            ],
+            [
+                "**Technique**",
+                "Gingivectomy or flap",
+                "Flap with osseous recontouring"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ridge_preservation_vs_ridge_reconstruction",
+        "title": "Ridge Preservation vs Ridge Reconstruction",
+        "table": [
+            [
+                "**Feature**",
+                "**Preservation**",
+                "**Reconstruction**"
+            ],
+            [
+                "**Timing**",
+                "At extraction",
+                "After resorption has occurred"
+            ],
+            [
+                "**Aim**",
+                "Prevent collapse",
+                "Rebuild lost dimension"
+            ],
+            [
+                "**Methods**",
+                "Socket graft, ovate pontic 2 mm into socket",
+                "Soft tissue pouch graft, or bone graft with membrane"
+            ],
+            [
+                "**Healing in the cases shown**",
+                "8 weeks",
+                "8 months for the bone graft"
+            ]
+        ]
     }
 ]
 
@@ -19117,6 +19299,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "A narrow deep defect in one place.",
         "diagnosis": "Root fracture or failed endodontics.",
         "viva_pearl": "Trace with a probe; raise a flap to confirm (CCP p756-p757)."
+    },
+    {
+        "id": "spot_biologic_width_crown_inflammation",
+        "title": "Red Gingiva around a Well-Polished Crown",
+        "clue": "Margin lies deep, close to the bone crest.",
+        "diagnosis": "Infringement of the biologic width.",
+        "viva_pearl": "Keep 3 mm from gingival margin to crest (CCP p1085)."
+    },
+    {
+        "id": "spot_short_crown_adequate_gingiva",
+        "title": "Short Clinical Crown, Wide Attached Gingiva, 5 mm of Tissue above Bone",
+        "clue": "No bone needs to be removed.",
+        "diagnosis": "Crown lengthening by gingivectomy.",
+        "viva_pearl": "More than 3 mm of tissue with adequate attached gingiva (CCP p1085)."
     }
 ]
 

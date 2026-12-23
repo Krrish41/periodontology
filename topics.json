@@ -4921,18 +4921,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 114,
-    "readingTime": "114 min read",
+    "id": "preparing-the-periodontium-for-restorations-rationale-sequence-control-of-active-disease",
+    "title": "Preparing the Periodontium for Restorations: Rationale, Sequence & Control of Active Disease",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 260,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/preparing-the-periodontium-for-restorations-rationale-sequence-control-of-active-disease",
+    "order": 260,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "preparing-the-periodontium-for-restorations-rationale-sequence-control-of-active-disease"
+    ]
+  },
+  {
+    "id": "preprosthetic-periodontal-surgery-crown-lengthening-ridge-preservation-ridge-reconstruction",
+    "title": "Preprosthetic Periodontal Surgery: Crown Lengthening, Ridge Preservation & Ridge Reconstruction",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 261,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/preprosthetic-periodontal-surgery-crown-lengthening-ridge-preservation-ridge-reconstruction",
+    "order": 261,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "preprosthetic-periodontal-surgery-crown-lengthening-ridge-preservation-ridge-reconstruction"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 115,
+    "readingTime": "115 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 262,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 260,
+    "order": 262,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",
