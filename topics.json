@@ -5795,18 +5795,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 130,
-    "readingTime": "130 min read",
+    "id": "results-of-periodontal-treatment-control-of-gingivitis-attachment-loss",
+    "title": "Results of Periodontal Treatment: Control of Gingivitis & Attachment Loss",
+    "category": "Supportive Periodontal Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 306,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/results-of-periodontal-treatment-control-of-gingivitis-attachment-loss",
+    "order": 306,
+    "tags": [
+      "Supportive Periodontal Therapy",
+      "perio",
+      "results-of-periodontal-treatment-control-of-gingivitis-attachment-loss"
+    ]
+  },
+  {
+    "id": "tooth-mortality-in-treated-vs-untreated-periodontitis",
+    "title": "Tooth Mortality in Treated vs Untreated Periodontitis",
+    "category": "Supportive Periodontal Therapy",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 307,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/tooth-mortality-in-treated-vs-untreated-periodontitis",
+    "order": 307,
+    "tags": [
+      "Supportive Periodontal Therapy",
+      "perio",
+      "tooth-mortality-in-treated-vs-untreated-periodontitis"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 131,
+    "readingTime": "131 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 308,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 306,
+    "order": 308,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

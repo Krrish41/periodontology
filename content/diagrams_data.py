@@ -15258,6 +15258,104 @@ _SCHEMATICS = {
 <rect x="426" y="246" width="196" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
 <text x="524" y="267" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Abrasive paste</text>
 <text x="320" y="330" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">At every recall: probe, bleeding, pus, abutment, occlusion, stability</text>
+</svg>""",
+    "maint_ch83_prevention_attachment_loss": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Attachment Loss without Treatment (after CCP p1247-p1248)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Sri Lankan tea laborers, 480 men, no dental care</text>
+<line x1="80" y1="60" x2="80" y2="290" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="80" y1="290" x2="380" y2="290" stroke="#1e293b" stroke-width="1.6"/>
+<text x="68" y="294" font-size="9.5" fill="#1e293b" text-anchor="middle">0</text>
+<line x1="80" y1="290" x2="380" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="230" font-size="9.5" fill="#1e293b" text-anchor="middle">4</text>
+<line x1="80" y1="226" x2="380" y2="226" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="166" font-size="9.5" fill="#1e293b" text-anchor="middle">8</text>
+<line x1="80" y1="162" x2="380" y2="162" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="102" font-size="9.5" fill="#1e293b" text-anchor="middle">12</text>
+<line x1="80" y1="98" x2="380" y2="98" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="50" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Loss, mm</text>
+<text x="140" y="308" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Age 35</text>
+<text x="320" y="308" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Age 45</text>
+<line x1="140" y1="146" x2="320" y2="82" stroke="#b91c1c" stroke-width="3.4"/>
+<circle cx="140" cy="146" r="6" fill="#b91c1c" stroke="#334155" stroke-width="1.2" />
+<text x="140" y="134" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">9 mm</text>
+<circle cx="320" cy="82" r="6" fill="#b91c1c" stroke="#334155" stroke-width="1.2" />
+<text x="320" y="70" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">13 mm</text>
+<line x1="140" y1="226" x2="320" y2="178" stroke="#b45309" stroke-width="3.4"/>
+<circle cx="140" cy="226" r="6" fill="#b45309" stroke="#334155" stroke-width="1.2" />
+<text x="140" y="214" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">4 mm</text>
+<circle cx="320" cy="178" r="6" fill="#b45309" stroke="#334155" stroke-width="1.2" />
+<text x="320" y="166" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">7 mm</text>
+<text x="230" y="94" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Rapid, 8 percent</text>
+<text x="230" y="224" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Moderate, 81 percent</text>
+<circle cx="140" cy="278" r="6" fill="#15803d" stroke="#334155" stroke-width="1.2" />
+<text x="156" y="282" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">None, 11 percent: under 1 mm</text>
+<rect x="410" y="66" width="214" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="517" y="88.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Norway, regular care</text>
+<text x="517" y="100.5" font-size="8.5" fill="#1e293b" text-anchor="middle">near 40: just above 1.5 mm</text>
+<rect x="410" y="126" width="214" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="517" y="148.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Sri Lanka, no care</text>
+<text x="517" y="160.5" font-size="8.5" fill="#1e293b" text-anchor="middle">near 40: 4.50 mm</text>
+<rect x="410" y="186" width="214" height="50" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="517" y="208.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Hygiene and prophylaxis</text>
+<text x="517" y="220.5" font-size="8.5" fill="#1e293b" text-anchor="middle">0.08 mm in 3 years</text>
+<rect x="410" y="246" width="214" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="517" y="268.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Matched controls</text>
+<text x="517" y="280.5" font-size="8.5" fill="#1e293b" text-anchor="middle">0.30 mm in 3 years</text>
+<text x="320" y="346" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Untreated sites progress 20 to 30 times more often than well-maintained sites</text>
+</svg>""",
+    "maint_ch83_tooth_mortality": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Teeth Lost per 10 Years (after CCP p1252, Tables 83-3 and 83-4)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Loss is concentrated in a few patients</text>
+<text x="176" y="62" font-size="10" fill="#1e293b" text-anchor="end">Oliver</text>
+<rect x="184" y="50" width="17.28" height="15" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="0" />
+<text x="209.28" y="62" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">0.72</text>
+<text x="176" y="83" font-size="10" fill="#1e293b" text-anchor="end">Ross</text>
+<rect x="184" y="71" width="21.6" height="15" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="0" />
+<text x="213.6" y="83" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">0.9</text>
+<text x="176" y="104" font-size="10" fill="#1e293b" text-anchor="end">Hirschfeld, Wasserman</text>
+<rect x="184" y="92" width="24" height="15" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="0" />
+<text x="216" y="104" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">1.0</text>
+<text x="176" y="125" font-size="10" fill="#1e293b" text-anchor="end">McFall</text>
+<rect x="184" y="113" width="33.6" height="15" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="0" />
+<text x="225.6" y="125" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">1.4</text>
+<text x="176" y="146" font-size="10" fill="#1e293b" text-anchor="end">McLeod</text>
+<rect x="184" y="134" width="36" height="15" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="0" />
+<text x="228" y="146" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">1.5</text>
+<text x="176" y="167" font-size="10" fill="#1e293b" text-anchor="end">Kocher, treated</text>
+<rect x="184" y="155" width="38.4" height="15" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="0" />
+<text x="230.4" y="167" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">1.6</text>
+<text x="176" y="188" font-size="10" fill="#1e293b" text-anchor="end">Goldman</text>
+<rect x="184" y="176" width="38.4" height="15" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="0" />
+<text x="230.4" y="188" font-size="10" fill="#15803d" text-anchor="start" font-weight="bold">1.6</text>
+<text x="176" y="217" font-size="10" fill="#1e293b" text-anchor="end">Kocher, untreated</text>
+<rect x="184" y="205" width="120" height="15" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0" />
+<text x="312" y="217" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">5</text>
+<text x="176" y="238" font-size="10" fill="#1e293b" text-anchor="end">Loe, moderate</text>
+<rect x="184" y="226" width="120" height="15" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0" />
+<text x="312" y="238" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">5</text>
+<text x="176" y="259" font-size="10" fill="#1e293b" text-anchor="end">Becker</text>
+<rect x="184" y="247" width="144" height="15" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0" />
+<text x="336" y="259" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">6</text>
+<text x="176" y="280" font-size="10" fill="#1e293b" text-anchor="end">Loe, rapid</text>
+<rect x="184" y="268" width="384" height="15" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="0" />
+<text x="576" y="280" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">16</text>
+<text x="440" y="100" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">TREATED</text>
+<text x="480" y="226" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="bold">UNTREATED</text>
+<rect x="16" y="304" width="146" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="89" y="324.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Well maintained</text>
+<text x="89" y="336.5" font-size="8.5" fill="#1e293b" text-anchor="middle">83 percent of patients</text>
+<rect x="170" y="304" width="146" height="46" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="243" y="324.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Downhill</text>
+<text x="243" y="336.5" font-size="8.5" fill="#1e293b" text-anchor="middle">4-9 teeth lost</text>
+<rect x="324" y="304" width="146" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="397" y="324.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Extreme downhill</text>
+<text x="397" y="336.5" font-size="8.5" fill="#1e293b" text-anchor="middle">10-23 teeth lost</text>
+<rect x="478" y="304" width="146" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="551" y="324.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Furcation teeth</text>
+<text x="551" y="336.5" font-size="8.5" fill="#1e293b" text-anchor="middle">14 percent lost in 10 years</text>
+<text x="320" y="370" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">17 percent of patients had 69 percent of the periodontal tooth loss</text>
 </svg>"""
 }
 
@@ -32732,6 +32830,110 @@ FLASHCARDS = {
         {
             "q": "A treated patient shows localized breakdown. What first?",
             "a": "A general health review [ECP p500]."
+        }
+    ],
+    "maint_ch83_prevention_attachment_loss": [
+        {
+            "q": "How soon does gingivitis appear when brushing stops?",
+            "a": "After 9 to 21 days [CCP p1246]."
+        },
+        {
+            "q": "How soon does it resolve?",
+            "a": "About 1 week after plaque is removed [CCP p1246]."
+        },
+        {
+            "q": "What does this experiment prove?",
+            "a": "Plaque causes gingivitis and gingivitis is reversible [CCP p1246]."
+        },
+        {
+            "q": "Who were studied in Sri Lanka?",
+            "a": "480 male tea laborers with no dental care [CCP p1247]."
+        },
+        {
+            "q": "What was their mean attachment loss near 40?",
+            "a": "4.50 mm [CCP p1247]."
+        },
+        {
+            "q": "What was it in the Norwegian group?",
+            "a": "Slightly above 1.5 mm [CCP p1247]."
+        },
+        {
+            "q": "Name the three progression groups with percentages.",
+            "a": "Rapid 8%, moderate 81%, none 11% [CCP p1247]."
+        },
+        {
+            "q": "What was the attachment loss of the rapid group at 45?",
+            "a": "13 mm [CCP p1247]."
+        },
+        {
+            "q": "What did the California study show at 3 years?",
+            "a": "0.08 mm loss with care against 0.30 mm in controls [CCP p1248]."
+        },
+        {
+            "q": "Did the type of treatment matter in Michigan?",
+            "a": "No, progression stopped regardless of modality [CCP p1248]."
+        },
+        {
+            "q": "Why was there no untreated control for advanced disease?",
+            "a": "It would be unethical [CCP p1248]."
+        },
+        {
+            "q": "How much more often do untreated sites progress?",
+            "a": "20 to 30 times [CCP p1248]."
+        },
+        {
+            "q": "What was the major factor in Lindhe and Nyman's results?",
+            "a": "Meticulous plaque control [CCP p1248]."
+        }
+    ],
+    "maint_ch83_tooth_mortality": [
+        {
+            "q": "What is the ultimate test of periodontal treatment?",
+            "a": "Whether tooth loss can be prevented [CCP p1248]."
+        },
+        {
+            "q": "How many teeth do treated patients lose in 10 years?",
+            "a": "About 0.72 to 1.6 [CCP p1252]."
+        },
+        {
+            "q": "How many do untreated patients lose?",
+            "a": "5 to 6, or 16 with rapid progression [CCP p1252]."
+        },
+        {
+            "q": "Does scaling help if hygiene is poor?",
+            "a": "Yes, tooth loss still fell [CCP p1249]."
+        },
+        {
+            "q": "What share of teeth did Lindhe and Nyman's patients lose in 14 years?",
+            "a": "2.3% [CCP p1250]."
+        },
+        {
+            "q": "How many of Oliver's patients lost no tooth?",
+            "a": "78% [CCP p1251]."
+        },
+        {
+            "q": "What percentage of furcation teeth were lost in 10 years?",
+            "a": "14% [CCP p1251]."
+        },
+        {
+            "q": "What percentage of furcation teeth were lost over 22 years?",
+            "a": "31.6% [CCP p1251]."
+        },
+        {
+            "q": "Define downhill in Hirschfeld's study.",
+            "a": "4-9 teeth lost [CCP p1252]."
+        },
+        {
+            "q": "Define extreme downhill.",
+            "a": "10-23 teeth lost [CCP p1252]."
+        },
+        {
+            "q": "What does the 17% and 69% finding mean?",
+            "a": "A few patients account for most periodontal tooth loss [CCP p1252]."
+        },
+        {
+            "q": "How often were Oliver's patients recalled?",
+            "a": "Every 4.6 months on average [CCP p1251]."
         }
     ]
 }

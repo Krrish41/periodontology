@@ -8890,6 +8890,64 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Flap curettage, antibiotic (ECP p500)."
             }
         ]
+    },
+    "maint_ch83_prevention_attachment_loss": {
+        "title": "Which Study?",
+        "types": [
+            {
+                "name": "Students stop brushing",
+                "badge": "Loe, experimental gingivitis",
+                "hemodynamics": "9 to 21 days",
+                "summary": "Reversible (CCP p1246)."
+            },
+            {
+                "name": "Tea laborers, no care",
+                "badge": "Loe, Sri Lanka",
+                "hemodynamics": "Natural history",
+                "summary": "8, 81 and 11% (CCP p1247)."
+            },
+            {
+                "name": "Telephone workers",
+                "badge": "Suomi, California",
+                "hemodynamics": "0.08 against 0.30 mm",
+                "summary": "3 years (CCP p1248)."
+            },
+            {
+                "name": "75 advanced cases, strict plaque control",
+                "badge": "Lindhe and Nyman",
+                "hemodynamics": "Healthy at 14 years",
+                "summary": "Most sites (CCP p1248)."
+            }
+        ]
+    },
+    "maint_ch83_tooth_mortality": {
+        "title": "Predict the Outcome",
+        "types": [
+            {
+                "name": "Maintained, furcation molar",
+                "badge": "Likely kept 10 years",
+                "hemodynamics": "14% lost",
+                "summary": "Do not extract early (CCP p1251)."
+            },
+            {
+                "name": "Moderate disease, refuses care",
+                "badge": "About 5 to 6 teeth lost",
+                "hemodynamics": "Per 10 years",
+                "summary": "Untreated (CCP p1252)."
+            },
+            {
+                "name": "Lost 12 teeth over 22 years",
+                "badge": "Extreme downhill",
+                "hemodynamics": "10-23 teeth",
+                "summary": "Few patients (CCP p1252)."
+            },
+            {
+                "name": "Lost 1 tooth over 22 years",
+                "badge": "Well maintained",
+                "hemodynamics": "83% of patients",
+                "summary": "Fewer than 3 (CCP p1251)."
+            }
+        ]
     }
 }
 
@@ -21804,6 +21862,123 @@ COMPARISON_PAIRS = [
                 "Nonabrasive"
             ]
         ]
+    },
+    {
+        "id": "comp_norwegian_vs_sri_lankan_study_groups",
+        "title": "Norwegian vs Sri Lankan Study Groups",
+        "table": [
+            [
+                "**Feature**",
+                "**Norway**",
+                "**Sri Lanka**"
+            ],
+            [
+                "**Care**",
+                "Maximum conventional care",
+                "None"
+            ],
+            [
+                "**Mean loss near 40**",
+                "Just above 1.5 mm",
+                "4.50 mm"
+            ],
+            [
+                "**Interproximal loss per year**",
+                "0.08 mm",
+                "0.30 mm"
+            ],
+            [
+                "**Shows**",
+                "Effect of care",
+                "Natural history"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rapid_vs_moderate_vs_no_progression",
+        "title": "Rapid vs Moderate vs No Progression",
+        "table": [
+            [
+                "**Feature**",
+                "**Rapid**",
+                "**Moderate**",
+                "**None**"
+            ],
+            [
+                "**Share**",
+                "8%",
+                "81%",
+                "11%"
+            ],
+            [
+                "**Loss at 35**",
+                "9 mm",
+                "4 mm",
+                "Under 1 mm"
+            ],
+            [
+                "**Loss at 45**",
+                "13 mm",
+                "7 mm",
+                "Not given"
+            ]
+        ]
+    },
+    {
+        "id": "comp_treated_vs_untreated_periodontitis",
+        "title": "Treated vs Untreated Periodontitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Treated and maintained**",
+                "**Untreated**"
+            ],
+            [
+                "**Teeth lost per 10 years**",
+                "0.72 to 1.6",
+                "5 to 16"
+            ],
+            [
+                "**Sites progressing per year**",
+                "0.1% to 0.8%",
+                "1.9% to 3.2%"
+            ],
+            [
+                "**Pockets**",
+                "Stay shallow",
+                "Deepen"
+            ]
+        ]
+    },
+    {
+        "id": "comp_well_maintained_vs_downhill_vs_extreme_downhill",
+        "title": "Well Maintained vs Downhill vs Extreme Downhill",
+        "table": [
+            [
+                "**Feature**",
+                "**Well maintained**",
+                "**Downhill**",
+                "**Extreme downhill**"
+            ],
+            [
+                "**Share (Goldman)**",
+                "62%",
+                "28%",
+                "10%"
+            ],
+            [
+                "**Teeth per 10 years**",
+                "0.45",
+                "2.6",
+                "6.4"
+            ],
+            [
+                "**Teeth lost (Hirschfeld)**",
+                "Fewer than 3",
+                "4-9",
+                "10-23"
+            ]
+        ]
     }
 ]
 
@@ -23445,6 +23620,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "Patient stopped attending after year five.",
         "diagnosis": "Recurrent periodontitis from failure of maintenance.",
         "viva_pearl": "Without recall, distal molar lesions progress (CCP p1238)."
+    },
+    {
+        "id": "spot_results_graph_rapid_moderate",
+        "title": "Graph with a Steep Line to 13 mm and a Lower Line to 7 mm",
+        "clue": "Attachment loss at 35 and 45 years, untreated men.",
+        "diagnosis": "Natural history of periodontitis: rapid and moderate progression.",
+        "viva_pearl": "Loe et al., Sri Lanka; 11% did not progress (CCP p1247-p1248)."
     }
 ]
 

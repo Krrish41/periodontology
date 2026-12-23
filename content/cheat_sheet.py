@@ -1999,6 +1999,20 @@ Points the two books state differently:
 |---|---|---|
 | Recall visit | 14, 36 and 10 minutes `[CCP p1236]` | 7 and 35 minutes `[ECP p498]`; ERD 10-15 and MRI 30-40 `[ECP p499]` |
 | First recall | 3 months `[CCP p1236]` | 2-4 weeks; 3 months after three or four sessions `[ECP p499]` |"""
+            },
+            {
+                "title": "86. Maintenance, Ch 83 Results of Periodontal Treatment",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Experimental gingivitis** | Starts in 9 to 21 days; resolves in about 1 week | `[CCP p1246]` |
+| **Sri Lanka groups** | Rapid 8%, moderate 81%, none 11% | `[CCP p1247]` |
+| **Loss near 40** | Norway about 1.5 mm; Sri Lanka 4.50 mm | `[CCP p1247]` |
+| **Care against control** | 0.08 mm; 0.30 mm in 3 years | `[CCP p1248]` |
+| **Untreated sites** | Progress 20 to 30 times more | `[CCP p1248]` |
+| **Teeth lost, treated** | 0.72 to 1.6 per 10 years | `[CCP p1252]` |
+| **Teeth lost, untreated** | 5 to 16 per 10 years | `[CCP p1252]` |
+| **Furcation teeth lost** | 14% in 10 years; 31.6% in 22 years | `[CCP p1251]` |
+| **Who loses teeth** | 17% of patients, 69% of the loss | `[CCP p1252]` |"""
             }
         ],
         "comparisons": [],
