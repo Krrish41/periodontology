@@ -4959,18 +4959,151 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 115,
-    "readingTime": "115 min read",
+    "id": "restoration-margins-biologic-width-options-violation-evaluation-correction",
+    "title": "Restoration Margins & Biologic Width: Options, Violation, Evaluation & Correction",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 262,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/restoration-margins-biologic-width-options-violation-evaluation-correction",
+    "order": 262,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "restoration-margins-biologic-width-options-violation-evaluation-correction"
+    ]
+  },
+  {
+    "id": "margin-placement-rules-tissue-retraction-electrosurgery",
+    "title": "Margin Placement Rules, Tissue Retraction & Electrosurgery",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 263,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/margin-placement-rules-tissue-retraction-electrosurgery",
+    "order": 263,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "margin-placement-rules-tissue-retraction-electrosurgery"
+    ]
+  },
+  {
+    "id": "provisional-restorations-marginal-fit-crown-contour-debris-material-hypersensitivity",
+    "title": "Provisional Restorations, Marginal Fit, Crown Contour, Debris & Material Hypersensitivity",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 264,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/provisional-restorations-marginal-fit-crown-contour-debris-material-hypersensitivity",
+    "order": 264,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "provisional-restorations-marginal-fit-crown-contour-debris-material-hypersensitivity"
+    ]
+  },
+  {
+    "id": "interproximal-embrasures-the-interdental-papilla-open-embrasure-and-recession",
+    "title": "Interproximal Embrasures & the Interdental Papilla: Open Embrasure and Recession",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 265,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/interproximal-embrasures-the-interdental-papilla-open-embrasure-and-recession",
+    "order": 265,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "interproximal-embrasures-the-interdental-papilla-open-embrasure-and-recession"
+    ]
+  },
+  {
+    "id": "pontic-design-sanitary-ridge-lap-modified-ridge-lap-ovate",
+    "title": "Pontic Design: Sanitary, Ridge-Lap, Modified Ridge-Lap & Ovate",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 266,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/pontic-design-sanitary-ridge-lap-modified-ridge-lap-ovate",
+    "order": 266,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "pontic-design-sanitary-ridge-lap-modified-ridge-lap-ovate"
+    ]
+  },
+  {
+    "id": "occlusion-in-restorative-therapy-root-resected-teeth-anterior-esthetic-surgery",
+    "title": "Occlusion in Restorative Therapy, Root-Resected Teeth & Anterior Esthetic Surgery",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 267,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/occlusion-in-restorative-therapy-root-resected-teeth-anterior-esthetic-surgery",
+    "order": 267,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "occlusion-in-restorative-therapy-root-resected-teeth-anterior-esthetic-surgery"
+    ]
+  },
+  {
+    "id": "splints-in-periodontal-therapy-definition-classification-principles-indications",
+    "title": "Splints in Periodontal Therapy: Definition, Classification, Principles, Indications",
+    "category": "Periodontal-Restorative",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 268,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/splints-in-periodontal-therapy-definition-classification-principles-indications",
+    "order": 268,
+    "tags": [
+      "Periodontal-Restorative",
+      "perio",
+      "splints-in-periodontal-therapy-definition-classification-principles-indications"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 117,
+    "readingTime": "117 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 269,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 262,
+    "order": 269,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

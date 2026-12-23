@@ -1716,6 +1716,31 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 |---|---|---|---|
 | Order in preprosthetic surgery | Crown lengthening third, ridge reconstruction fourth `[p1080]` | Ridge reconstruction third, crown lengthening fourth `[p510]` | Both kept |
 | When to recontour bone | Text: inadequate gingiva "and" less than 3 mm; legend: "or" `[p1085]` | Not covered | Either finding is enough |"""
+            },
+            {
+                "title": "73. Periodontal-Restorative, Ch 72 Margins, Papilla, Pontics & Splints",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Biologic width** | 1.07 + 0.97 mm; range 0.75 to 4.3 mm | `[CCP p1091-p1092]` |
+| **Violation** | Margin less than 2 mm from bone on sounding | `[CCP p1092]` |
+| **Surgery** | Ideal width plus 0.5 mm | `[CCP p1092]` |
+| **Rapid extrusion** | Weekly fiberotomy, stabilize 12 weeks | `[CCP p1093]` |
+| **Rules 1, 2, 3** | 0.5 mm; half the sulcus; gingivectomy to 1.5 mm | `[CCP p1094]` |
+| **Cords** | Rule 1 two, Rule 2 three | `[CCP p1095-p1097]` |
+| **Papilla fill** | 5 mm always, 6 mm 56%, 7 mm 37% | `[CCP p1099]` |
+| **Ovate pontic** | Site 1.0 to 1.5 mm; bone 2 mm away; 2.5 mm in a fresh socket | `[CCP p1101-p1102]` |
+| **Anterior force** | One-ninth of a second molar | `[CCP p1104]` |
+| **Esthetic guide** | Bone 3 mm from its edge | `[CCP p1107]` |
+| **Splints** | Temporary under 6 months; double root area; around the arch | `[ECP p483]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Definition of biologic width | Space occupied by healthy gingival tissues above bone `[p1091]` | Soft tissue attachment between sulcus base and crest `[p511]` | Both kept |
+| Rule 1 depth | 0.5 mm below the crest `[p1094]` | "Below gingival tissue crest", no figure `[p511]` | 0.5 mm limit given elsewhere in ECP |
+| Undercontoured crown | No adverse effect `[p1098]` | "Considered ideal" `[p512]` | Both kept |
+| Ridge-lap undersurface | Concave in text, convex in a legend `[p1101]` | Convex `[p512]` | Concave fits a saddle form |
+| Pontic contact with mucosa | Accepted if smooth and convex `[p1101]` | Avoid or keep minimal `[p513]` | Both kept |
+| Equigingival margin and plaque | Old concern, not valid `[p1090-p1091]` | Text agrees `[p511]`; MCQ 4 treats "will retain more plaque" as correct `[p513]` | ECP text and key differ |"""
             }
         ],
         "comparisons": [],

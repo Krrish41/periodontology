@@ -7614,6 +7614,209 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Hard tissue for implants (CCP p1087)."
             }
         ]
+    },
+    "resto_ch72_biologic_width_margins": {
+        "title": "Violation: Find and Fix",
+        "types": [
+            {
+                "name": "Suspect",
+                "badge": "Inflamed gingiva at a crown",
+                "hemodynamics": "Margin 2 mm or less from bone",
+                "summary": "No other cause evident (CCP p1091)."
+            },
+            {
+                "name": "Confirm",
+                "badge": "Sound to bone",
+                "hemodynamics": "Less than 2 mm",
+                "summary": "One or more sites (CCP p1092)."
+            },
+            {
+                "name": "Surgery",
+                "badge": "Faster",
+                "hemodynamics": "Width plus 0.5 mm",
+                "summary": "If a longer crown looks better (CCP p1092)."
+            },
+            {
+                "name": "Extrusion",
+                "badge": "Interproximal site",
+                "hemodynamics": "Slow or rapid",
+                "summary": "Protects the papilla (CCP p1093)."
+            }
+        ]
+    },
+    "resto_ch72_margin_placement_retraction": {
+        "title": "Pick the Rule",
+        "types": [
+            {
+                "name": "1.0 to 1.5 mm",
+                "badge": "Rule 1",
+                "hemodynamics": "0.5 mm below crest",
+                "summary": "Two cords (CCP p1094-p1095)."
+            },
+            {
+                "name": "Over 1.5 mm",
+                "badge": "Rule 2",
+                "hemodynamics": "Half the sulcus",
+                "summary": "Three cords (CCP p1094, p1097)."
+            },
+            {
+                "name": "Over 2 mm, facial",
+                "badge": "Rule 3",
+                "hemodynamics": "Gingivectomy to 1.5 mm",
+                "summary": "Then Rule 1 (CCP p1094)."
+            },
+            {
+                "name": "Any depth",
+                "badge": "Healthy tissue first",
+                "hemodynamics": "No inflammation",
+                "summary": "Then measure (CCP p1094)."
+            }
+        ]
+    },
+    "resto_ch72_contour_fit_materials": {
+        "title": "Red Gingiva around a Crown: Why?",
+        "types": [
+            {
+                "name": "Bulky crown",
+                "badge": "Overcontour",
+                "hemodynamics": "Underprepared tooth",
+                "summary": "Remake with proper reduction (CCP p1098)."
+            },
+            {
+                "name": "Foreign body",
+                "badge": "Retained cement or cord",
+                "hemodynamics": "Explorer in sulcus",
+                "summary": "Remove and monitor (CCP p1098)."
+            },
+            {
+                "name": "Rough margin",
+                "badge": "Plaque retention",
+                "hemodynamics": "Any material",
+                "summary": "Polish; smoothness is essential (CCP p1098-p1099)."
+            },
+            {
+                "name": "Nickel alloy",
+                "badge": "Hypersensitivity",
+                "hemodynamics": "Uncommon",
+                "summary": "Change to precious alloy (CCP p1098)."
+            }
+        ]
+    },
+    "resto_ch72_embrasure_papilla": {
+        "title": "Contact to Bone Distance",
+        "types": [
+            {
+                "name": "5 mm or less",
+                "badge": "Papilla always fills",
+                "hemodynamics": "Safe",
+                "summary": "Keep contact here (CCP p1099)."
+            },
+            {
+                "name": "6 mm",
+                "badge": "56% fill",
+                "hemodynamics": "Uncertain",
+                "summary": "Warn the patient (extra); figure from CCP p1099."
+            },
+            {
+                "name": "7 mm",
+                "badge": "37% fill",
+                "hemodynamics": "Black triangle likely",
+                "summary": "Move the contact apically (CCP p1099-p1100)."
+            },
+            {
+                "name": "Narrow embrasure",
+                "badge": "Col, inflammation",
+                "hemodynamics": "Papilla squeezed",
+                "summary": "Widen the space (CCP p1099)."
+            }
+        ]
+    },
+    "resto_ch72_pontic_design": {
+        "title": "Four Pontics",
+        "types": [
+            {
+                "name": "Sanitary",
+                "badge": "3 mm above ridge",
+                "hemodynamics": "Easiest hygiene",
+                "summary": "Unesthetic, rarely used (CCP p1101)."
+            },
+            {
+                "name": "Full ridge-lap",
+                "badge": "Saddle",
+                "hemodynamics": "Uncleanable",
+                "summary": "Outdated (CCP p1102-p1103)."
+            },
+            {
+                "name": "Modified ridge-lap",
+                "badge": "Lingual open",
+                "hemodynamics": "Adequate hygiene",
+                "summary": "If ridge is inadequate (CCP p1103)."
+            },
+            {
+                "name": "Ovate",
+                "badge": "Receptor site",
+                "hemodynamics": "Ideal",
+                "summary": "2 mm of tissue over bone (CCP p1101-p1102)."
+            }
+        ]
+    },
+    "resto_ch72_occlusion_resected_esthetic": {
+        "title": "Occlusal Goals",
+        "types": [
+            {
+                "name": "Closure",
+                "badge": "Even contacts",
+                "hemodynamics": "All teeth together",
+                "summary": "Spreads force (CCP p1104)."
+            },
+            {
+                "name": "Movement",
+                "badge": "Anterior guidance",
+                "hemodynamics": "Posterior disclusion",
+                "summary": "One-ninth of molar force (CCP p1104)."
+            },
+            {
+                "name": "Height",
+                "badge": "Stable vertical dimension",
+                "hemodynamics": "Elevator length",
+                "summary": "Excess is undone by intrusion (CCP p1104)."
+            },
+            {
+                "name": "Reference",
+                "badge": "Centric relation",
+                "hemodynamics": "Most superior condyle",
+                "summary": "Reproducible (CCP p1104)."
+            }
+        ]
+    },
+    "resto_ecp46_splints": {
+        "title": "Splint Decision",
+        "types": [
+            {
+                "name": "Inflamed, mobile",
+                "badge": "Do not splint yet",
+                "hemodynamics": "Control plaque",
+                "summary": "Recheck mobility (CCP p1105)."
+            },
+            {
+                "name": "Occlusal trauma",
+                "badge": "Do not splint yet",
+                "hemodynamics": "Adjust the bite",
+                "summary": "Always first (CCP p1105; ECP p484)."
+            },
+            {
+                "name": "Still mobile, uncomfortable",
+                "badge": "Splint",
+                "hemodynamics": "Enough firm teeth",
+                "summary": "Double root area (CCP p1105; ECP p483)."
+            },
+            {
+                "name": "One sextant weak",
+                "badge": "Around the arch",
+                "hemodynamics": "Cross into the next sextant",
+                "summary": "Prevents collapse (ECP p483)."
+            }
+        ]
     }
 }
 
@@ -17861,6 +18064,403 @@ COMPARISON_PAIRS = [
                 "8 months for the bone graft"
             ]
         ]
+    },
+    {
+        "id": "comp_supragingival_vs_subgingival_margin",
+        "title": "Supragingival vs Subgingival Margin",
+        "table": [
+            [
+                "**Feature**",
+                "**Supragingival**",
+                "**Subgingival**"
+            ],
+            [
+                "**Periodontal impact**",
+                "Least",
+                "Greatest risk"
+            ],
+            [
+                "**Finishing and cleaning**",
+                "Accessible",
+                "Difficult"
+            ],
+            [
+                "**Impression**",
+                "No tissue manipulation",
+                "Needs retraction"
+            ],
+            [
+                "**Main reason to choose**",
+                "Health, whenever possible",
+                "Retention, caries or fracture, masking"
+            ]
+        ]
+    },
+    {
+        "id": "comp_slow_vs_rapid_orthodontic_extrusion",
+        "title": "Slow vs Rapid Orthodontic Extrusion",
+        "table": [
+            [
+                "**Feature**",
+                "**Slow**",
+                "**Rapid**"
+            ],
+            [
+                "**Force and time**",
+                "Low force, slow",
+                "Over several weeks"
+            ],
+            [
+                "**Bone and gingiva**",
+                "Follow the tooth",
+                "Held back by weekly fiberotomy"
+            ],
+            [
+                "**After movement**",
+                "Stabilize, then surgery",
+                "Stabilize at least 12 weeks, surgery only for coronal creep"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rule_1_vs_rule_2_margin",
+        "title": "Rule 1 vs Rule 2 Margin",
+        "table": [
+            [
+                "**Feature**",
+                "**Rule 1**",
+                "**Rule 2**"
+            ],
+            [
+                "**Sulcus**",
+                "1.5 mm or less",
+                "More than 1.5 mm"
+            ],
+            [
+                "**Margin depth**",
+                "0.5 mm",
+                "Half the sulcus depth"
+            ],
+            [
+                "**Deflection cords**",
+                "One, small diameter if thin tissue",
+                "Two, larger diameter"
+            ],
+            [
+                "**Total cords**",
+                "Two",
+                "Three"
+            ],
+            [
+                "**Electrosurgery**",
+                "Optional",
+                "Often required at 1.5 to 2.0 mm"
+            ]
+        ]
+    },
+    {
+        "id": "comp_correct_vs_incorrect_electrosurgery_tip",
+        "title": "Correct vs Incorrect Electrosurgery Tip",
+        "table": [
+            [
+                "**Feature**",
+                "**Correct**",
+                "**Incorrect**"
+            ],
+            [
+                "**Inclination**",
+                "Parallel to the preparation",
+                "Leaning away"
+            ],
+            [
+                "**Rest**",
+                "On the retraction cord",
+                "Not controlled"
+            ],
+            [
+                "**Tissue removed**",
+                "Minimal",
+                "Excess"
+            ]
+        ]
+    },
+    {
+        "id": "comp_overcontoured_vs_undercontoured_crown",
+        "title": "Overcontoured vs Undercontoured Crown",
+        "table": [
+            [
+                "**Feature**",
+                "**Overcontoured**",
+                "**Undercontoured**"
+            ],
+            [
+                "**Plaque**",
+                "Retained",
+                "Easily removed"
+            ],
+            [
+                "**Gingiva**",
+                "Inflamed",
+                "No adverse effect"
+            ],
+            [
+                "**Usual cause**",
+                "Inadequate tooth reduction",
+                "Flat design"
+            ],
+            [
+                "**Acceptability**",
+                "Avoid",
+                "Acceptable where esthetics is not critical; ECP calls it ideal"
+            ]
+        ]
+    },
+    {
+        "id": "comp_composite_resin_vs_glass_ionomer_near_the_gingiva",
+        "title": "Composite Resin vs Glass Ionomer near the Gingiva",
+        "table": [
+            [
+                "**Feature**",
+                "**Composite resin**",
+                "**Glass ionomer**"
+            ],
+            [
+                "**Finish**",
+                "Very smooth at first",
+                "Not described"
+            ],
+            [
+                "**In the mouth**",
+                "Becomes rough",
+                "Not described"
+            ],
+            [
+                "**Fluoride**",
+                "Not described",
+                "Released, may reduce adherence"
+            ],
+            [
+                "**Periodontal view**",
+                "Less favorable",
+                "More acceptable"
+            ]
+        ]
+    },
+    {
+        "id": "comp_open_embrasure_from_bone_loss_vs_tooth_form",
+        "title": "Open Embrasure from Bone Loss vs Tooth Form",
+        "table": [
+            [
+                "**Feature**",
+                "**Bone loss**",
+                "**Tooth form**"
+            ],
+            [
+                "**Papilla level**",
+                "Apical to neighbors",
+                "Level with neighbors"
+            ],
+            [
+                "**Interproximal bone**",
+                "Apical",
+                "Level"
+            ],
+            [
+                "**Problem**",
+                "Periodontal",
+                "Contact too coronal, tapered or diverging teeth"
+            ],
+            [
+                "**Correction**",
+                "Bone cannot be restored by shape alone (extra)",
+                "Move the contact to the papilla"
+            ]
+        ]
+    },
+    {
+        "id": "comp_wrong_vs_correct_closure_of_an_embrasure",
+        "title": "Wrong vs Correct Closure of an Embrasure",
+        "table": [
+            [
+                "**Feature**",
+                "**Supragingival addition**",
+                "**Subgingival emergence profile**"
+            ],
+            [
+                "**Margin**",
+                "Above the papilla",
+                "1.0 to 1.5 mm below its tip"
+            ],
+            [
+                "**Result**",
+                "Overhang",
+                "Convex, blended profile"
+            ],
+            [
+                "**Cleaning**",
+                "Floss cannot clean",
+                "Easy"
+            ]
+        ]
+    },
+    {
+        "id": "comp_ovate_vs_modified_ridge_lap_pontic",
+        "title": "Ovate vs Modified Ridge-Lap Pontic",
+        "table": [
+            [
+                "**Feature**",
+                "**Ovate**",
+                "**Modified ridge-lap**"
+            ],
+            [
+                "**Undersurface**",
+                "Convex",
+                "Concave facially"
+            ],
+            [
+                "**Site**",
+                "Receptor site in the ridge",
+                "Rests on the facial ridge"
+            ],
+            [
+                "**Esthetics**",
+                "Appears to emerge from tissue",
+                "Acceptable"
+            ],
+            [
+                "**Needs**",
+                "Adequate ridge or augmentation",
+                "Used if the ridge is inadequate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_sanitary_vs_full_ridge_lap_pontic",
+        "title": "Sanitary vs Full Ridge-Lap Pontic",
+        "table": [
+            [
+                "**Feature**",
+                "**Sanitary**",
+                "**Full ridge-lap**"
+            ],
+            [
+                "**Ridge relation**",
+                "3 mm away",
+                "Straddles the ridge"
+            ],
+            [
+                "**Cleaning**",
+                "Easiest",
+                "Uncleanable"
+            ],
+            [
+                "**Esthetics**",
+                "Poor",
+                "Better, but outdated design"
+            ],
+            [
+                "**Recommendation**",
+                "Rarely used",
+                "Never"
+            ]
+        ]
+    },
+    {
+        "id": "comp_computer_imaging_vs_resin_guide",
+        "title": "Computer Imaging vs Resin Guide",
+        "table": [
+            [
+                "**Feature**",
+                "**Computer imaging**",
+                "**Resin veneer guide**"
+            ],
+            [
+                "**Best for**",
+                "One or two teeth",
+                "Many anterior teeth, flap and bone surgery"
+            ],
+            [
+                "**Lip movement**",
+                "Not shown",
+                "Seen at try-in (extra)"
+            ],
+            [
+                "**Use in surgery**",
+                "None",
+                "Incision, bone level and suturing template"
+            ]
+        ]
+    },
+    {
+        "id": "comp_overhanging_vs_corrected_contour_after_root_resection",
+        "title": "Overhanging vs Corrected Contour after Root Resection",
+        "table": [
+            [
+                "**Feature**",
+                "**Uncorrected crown**",
+                "**Corrected crown**"
+            ],
+            [
+                "**Over the lost root**",
+                "Overhang",
+                "Straight line from margin"
+            ],
+            [
+                "**Plaque and food**",
+                "Trapped",
+                "Removable"
+            ],
+            [
+                "**Cleaning aid**",
+                "None fits",
+                "Interdental brush"
+            ]
+        ]
+    },
+    {
+        "id": "comp_temporary_vs_provisional_vs_permanent_splint",
+        "title": "Temporary vs Provisional vs Permanent Splint",
+        "table": [
+            [
+                "**Feature**",
+                "**Temporary**",
+                "**Provisional**",
+                "**Permanent**"
+            ],
+            [
+                "**Duration**",
+                "Less than 6 months",
+                "Months or several years",
+                "Indefinite"
+            ],
+            [
+                "**Examples**",
+                "Removable or fixed",
+                "Acrylic splints, metal bands",
+                "Removable or fixed, intra- or extracoronal"
+            ]
+        ]
+    },
+    {
+        "id": "comp_intracoronal_vs_extracoronal_splint",
+        "title": "Intracoronal vs Extracoronal Splint",
+        "table": [
+            [
+                "**Feature**",
+                "**Intracoronal**",
+                "**Extracoronal**"
+            ],
+            [
+                "**Position**",
+                "Within the crown (extra)",
+                "On its surface (extra)"
+            ],
+            [
+                "**Examples**",
+                "Composite with wire, inlays, nylon wire",
+                "Tooth-bonded plastic, night guard, welded bands"
+            ]
+        ]
     }
 ]
 
@@ -19313,6 +19913,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "No bone needs to be removed.",
         "diagnosis": "Crown lengthening by gingivectomy.",
         "viva_pearl": "More than 3 mm of tissue with adequate attached gingiva (CCP p1085)."
+    },
+    {
+        "id": "spot_open_gingival_embrasure",
+        "title": "Black Triangle between Upper Central Incisors, Papillae Level",
+        "clue": "Parallel roots, tapered crowns.",
+        "diagnosis": "Open embrasure caused by tooth form.",
+        "viva_pearl": "Move the contact to the papilla, margins 1.0 to 1.5 mm subgingival (CCP p1100)."
+    },
+    {
+        "id": "spot_ovate_pontic_site",
+        "title": "Pontic That Seems to Emerge from the Gingiva",
+        "clue": "Convex undersurface in a prepared site.",
+        "diagnosis": "Ovate pontic.",
+        "viva_pearl": "Keep 2 mm of tissue between pontic and bone (CCP p1102)."
+    },
+    {
+        "id": "spot_wire_composite_splint",
+        "title": "Lower Incisors Joined by Wire and Resin",
+        "clue": "Mobile teeth after periodontal therapy.",
+        "diagnosis": "Intracoronal or bonded wire and resin splint.",
+        "viva_pearl": "Occlusal therapy and inflammation control come first (CCP p1105; ECP p483)."
     }
 ]
 

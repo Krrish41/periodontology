@@ -12890,6 +12890,217 @@ _SCHEMATICS = {
 <text x="475.0" y="359.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Flap and bone recontouring</text>
 <text x="475.0" y="371.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Under 3 mm, or inadequate attached gingiva</text>
 <text x="475.0" y="383.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Caries or fracture: 4 mm to the crest</text>
+</svg>""",
+    "resto_ch72_biologic_width_margins": """<svg viewBox="0 0 640 412" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="412" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two Responses to a Margin Placed Too Deep (after CCP p1091-p1092)</text>
+<text x="320" y="402" font-size="9" fill="#64748b" text-anchor="middle">Biologic width: connective tissue 1.07 mm + junctional epithelium 0.97 mm</text>
+<path d="M110,200 H278 V330 H110 Z" fill="#fcd34d" stroke="#b45309"/><path d="M362,262 H530 V330 H362 Z" fill="#fcd34d" stroke="#b45309"/>
+<path d="M278,176 H362 L338,330 H302 Z" fill="#fde68a" stroke="#92400e"/><path d="M278,176 L268,60 Q320,44 372,60 L362,176 Z" fill="#e2e8f0" stroke="#475569"/>
+<path d="M110,200 V140 Q220,136 270,112 L278,176 V200 Z" fill="#ef4444" stroke="#991b1b"/><path d="M362,262 L362,200 L368,190 Q430,204 530,206 V262 Z" fill="#fda4af" stroke="#be123c"/>
+<path d="M530,206 V140 Q420,136 370,112" fill="none" stroke="#64748b" stroke-dasharray="5 4"/><path d="M362,200 H530" fill="none" stroke="#b45309" stroke-dasharray="5 4"/>
+<text x="320" y="120" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Crown</text>
+<text x="320" y="250" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<text x="150" y="230" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone unchanged</text>
+<text x="470" y="296" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone lost</text>
+<text x="170" y="170" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Inflamed gingiva</text>
+<text x="480" y="236" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Width re-formed</text>
+<text x="575" y="140" font-size="9" fill="#1e293b" text-anchor="middle">Old margin</text>
+<text x="577" y="192" font-size="9" fill="#1e293b" text-anchor="middle">Old crest</text>
+<line x1="250" y1="90" x2="276" y2="172" stroke="#475569" stroke-width="1.6"/><polygon points="276,172 271.3,166.8 276.8,165.0" fill="#475569"/>
+<text x="214" y="84" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Deep margin</text>
+<rect x="20" y="342" width="290" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="360.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">More common</text>
+<text x="165.0" y="372.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Inflammation persists, bone level looks unchanged</text>
+<rect x="330" y="342" width="290" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="360.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Thin bone, thin scalloped gingiva</text>
+<text x="475.0" y="372.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Bone loss and recession recreate the space</text>
+</svg>""",
+    "resto_ch72_margin_placement_retraction": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two-Cord Technique for a Rule 1 Margin (after CCP p1095-p1096)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Rule 2 (sulcus over 1.5 mm): two larger deflection cords, then a third impression cord</text>
+<path d="M30,70 H100 V310 H30 Z" fill="#fde68a" stroke="#92400e"/><path d="M100,70 V150 H82 V70 Z" fill="#f8fafc" stroke="none"/><path d="M82,70 V150 H100" fill="none" stroke="#b91c1c" stroke-width="2.4"/><path d="M100,310 V226 L102,150 Q150,158 164,196 V310 Z" fill="#fda4af" stroke="#be123c"/><path d="M100,270 H164 V310 H100 Z" fill="#fcd34d" stroke="#b45309"/><path d="M240,70 H310 V310 H240 Z" fill="#fde68a" stroke="#92400e"/><path d="M310,70 V174 H292 V70 Z" fill="#f8fafc" stroke="none"/><path d="M292,70 V174 H310" fill="none" stroke="#b91c1c" stroke-width="2.4"/><path d="M310,310 V226 L326,150 Q360,158 374,196 V310 Z" fill="#fda4af" stroke="#be123c"/><path d="M310,270 H374 V310 H310 Z" fill="#fcd34d" stroke="#b45309"/><circle cx="318" cy="184" r="8" fill="#0369a1" stroke="#ffffff"/><path d="M450,70 H520 V310 H450 Z" fill="#fde68a" stroke="#92400e"/><path d="M520,70 V174 H502 V70 Z" fill="#f8fafc" stroke="none"/><path d="M502,70 V174 H520" fill="none" stroke="#b91c1c" stroke-width="2.4"/><path d="M520,310 V226 L540,150 Q570,158 584,196 V310 Z" fill="#fda4af" stroke="#be123c"/><path d="M520,270 H584 V310 H520 Z" fill="#fcd34d" stroke="#b45309"/><circle cx="528" cy="198" r="8" fill="#0369a1" stroke="#ffffff"/><circle cx="528" cy="181" r="8" fill="#15803d" stroke="#ffffff"/>
+<text x="97" y="46" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">1 Prepare to the</text>
+<text x="97" y="59" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">free gingival margin</text>
+<text x="307" y="46" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">2 First cord, extend</text>
+<text x="307" y="59" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">margin to its top</text>
+<text x="517" y="46" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">3 Second cord,</text>
+<text x="517" y="59" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">remove it to impress</text>
+<text x="60" y="250" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<text x="132" y="296" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="270" y="250" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<text x="342" y="296" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="480" y="250" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<text x="552" y="296" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="202" y="140" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Margin</text>
+<line x1="186" y1="143" x2="104" y2="150" stroke="#b91c1c" stroke-width="1.6"/><polygon points="104,150 110.1,146.6 110.6,152.3" fill="#b91c1c"/>
+<text x="420" y="196" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">0.5 mm</text>
+<text x="420" y="207" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">deeper</text>
+<rect x="16" y="328" width="196" height="48" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="342.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Deflection cord (blue)</text>
+<text x="114.0" y="354.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Protects tissue, marks the margin</text>
+<text x="114.0" y="366.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Stays until the provisional is done</text>
+<rect x="222" y="328" width="196" height="48" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="342.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Impression cord (green)</text>
+<text x="320.0" y="354.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Between margin and tissue</text>
+<text x="320.0" y="366.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Removed for the impression</text>
+<rect x="428" y="328" width="196" height="48" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="342.9" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Electrosurgery</text>
+<text x="526.0" y="354.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Tip parallel to the tooth</text>
+<text x="526.0" y="366.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Resting on the cord</text>
+</svg>""",
+    "resto_ch72_contour_fit_materials": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Crown Contour and the Gingiva (after CCP p1098)</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Smooth surface, good margin finish and correct margin position matter most</text>
+<path d="M50,230 H170 V300 H50 Z" fill="#fcd34d" stroke="#b45309"/><path d="M86,180 H134 L124,300 H96 Z" fill="#fde68a" stroke="#92400e"/><path d="M86,182 Q46,160 62,112 Q80,76 110,82 Q140,76 158,112 Q174,160 134,182 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><path d="M50,230 V196 Q70,190 82,172 L88,230 Z M170,230 V196 Q150,190 138,172 L132,230 Z" fill="#ef4444" stroke="#be123c"/><path d="M260,230 H380 V300 H260 Z" fill="#fcd34d" stroke="#b45309"/><path d="M296,180 H344 L334,300 H306 Z" fill="#fde68a" stroke="#92400e"/><path d="M296,182 Q276,150 284,110 Q300,78 320,84 Q340,78 356,110 Q364,150 344,182 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><path d="M260,230 V196 Q280,190 292,172 L298,230 Z M380,230 V196 Q360,190 348,172 L342,230 Z" fill="#fda4af" stroke="#be123c"/><path d="M470,230 H590 V300 H470 Z" fill="#fcd34d" stroke="#b45309"/><path d="M506,180 H554 L544,300 H516 Z" fill="#fde68a" stroke="#92400e"/><path d="M506,182 L508,108 Q518,80 530,84 Q542,80 552,108 L554,182 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><path d="M470,230 V196 Q490,190 502,172 L508,230 Z M590,230 V196 Q570,190 558,172 L552,230 Z" fill="#fda4af" stroke="#be123c"/>
+<path d="M60,164 q12,16 24,10 q-6,-14 -22,-20 Z M160,164 q-12,16 -24,10 q6,-14 22,-20 Z" fill="#65a30d"/>
+<text x="110" y="52" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Overcontoured</text>
+<text x="320" y="52" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Ideal</text>
+<text x="530" y="52" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Undercontoured</text>
+<text x="196" y="150" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Plaque</text>
+<line x1="178" y1="152" x2="158" y2="166" stroke="#475569" stroke-width="1.6"/><polygon points="158,166 161.6,160.0 164.9,164.7" fill="#475569"/>
+<rect x="16" y="308" width="190" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="111.0" y="326.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Inflamed</text>
+<text x="111.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Cause: too little tooth reduction</text>
+<rect x="225" y="308" width="190" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="326.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Healthy</text>
+<text x="320.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Hygiene access, form, esthetics</text>
+<rect x="434" y="308" width="190" height="44" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="529.0" y="326.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">No adverse effect</text>
+<text x="529.0" y="338.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Flat is fine where esthetics allows</text>
+</svg>""",
+    "resto_ch72_embrasure_papilla": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Contact to Bone Distance and the Papilla (after CCP p1099)</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Black area: open gingival embrasure (black triangle)</text>
+<path d="M30,280 H190 V316 H30 Z" fill="#fcd34d" stroke="#b45309"/><path d="M110,180 Q86,214 84,280 H136 Q134,214 110,180 Z" fill="#0f172a"/><path d="M82,280 V200 Q96,198 110,180 Q124,198 138,200 V280 Z" fill="#fda4af" stroke="#be123c"/><path d="M110,76 H44 Q34,150 52,316 H80 Q86,220 110,180 Z M110,76 H176 Q186,150 168,316 H140 Q134,220 110,180 Z" fill="#fefce8" stroke="#475569" stroke-width="1.4"/>
+<text x="110" y="54" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">5 mm or less</text>
+<rect x="20" y="326" width="180" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="110.0" y="342.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Always fills</text>
+<text x="110.0" y="354.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Papilla in the embrasure</text>
+<path d="M107,180 H113 M110,180 V280 M107,280 H113" stroke="#15803d" stroke-width="2"/>
+<text x="110" y="172" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
+<text x="110" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<path d="M240,280 H400 V316 H240 Z" fill="#fcd34d" stroke="#b45309"/><path d="M320,160 Q296,194 294,280 H346 Q344,194 320,160 Z" fill="#0f172a"/><path d="M292,280 V216 Q306,214 320,196 Q334,214 348,216 V280 Z" fill="#fda4af" stroke="#be123c"/><path d="M320,76 H254 Q244,150 262,316 H290 Q296,200 320,160 Z M320,76 H386 Q396,150 378,316 H350 Q344,200 320,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.4"/>
+<text x="320" y="54" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">6 mm</text>
+<rect x="230" y="326" width="180" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="342.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">56% fill</text>
+<text x="320.0" y="354.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Papilla in the embrasure</text>
+<path d="M317,160 H323 M320,160 V280 M317,280 H323" stroke="#b45309" stroke-width="2"/>
+<text x="320" y="152" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
+<text x="320" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<path d="M450,280 H610 V316 H450 Z" fill="#fcd34d" stroke="#b45309"/><path d="M530,140 Q506,174 504,280 H556 Q554,174 530,140 Z" fill="#0f172a"/><path d="M502,280 V230 Q516,228 530,210 Q544,228 558,230 V280 Z" fill="#fda4af" stroke="#be123c"/><path d="M530,76 H464 Q454,150 472,316 H500 Q506,180 530,140 Z M530,76 H596 Q606,150 588,316 H560 Q554,180 530,140 Z" fill="#fefce8" stroke="#475569" stroke-width="1.4"/>
+<text x="530" y="54" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">7 mm</text>
+<rect x="440" y="326" width="180" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="530.0" y="342.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">37% fill</text>
+<text x="530.0" y="354.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Papilla in the embrasure</text>
+<path d="M527,140 H533 M530,140 V280 M527,280 H533" stroke="#b91c1c" stroke-width="2"/>
+<text x="530" y="132" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
+<text x="530" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+</svg>""",
+    "resto_ch72_pontic_design": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Pontic Designs in Section (after CCP p1101-p1102)</text>
+<text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">Facial on the left, lingual on the right of each ridge</text>
+<path d="M38,320 V214 Q38,176 84,172 Q130,176 130,214 V320 Z" fill="#fda4af" stroke="#be123c"/><path d="M52,320 V250 Q54,226 84,224 Q114,226 116,250 V320 Z" fill="#fcd34d" stroke="#b45309"/><path d="M56,84 Q84,74 112,84 L108,118 Q84,140 60,118 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="84" y="56" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Sanitary</text>
+<rect x="10" y="326" width="148" height="36" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="84.0" y="340.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3 mm from the ridge</text>
+<text x="84.0" y="352.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Easiest to clean, unesthetic</text>
+<text x="84" y="290" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<path d="M194,320 V214 Q194,176 240,172 Q286,176 286,214 V320 Z" fill="#fda4af" stroke="#be123c"/><path d="M208,320 V250 Q210,226 240,224 Q270,226 272,250 V320 Z" fill="#fcd34d" stroke="#b45309"/><path d="M212,84 Q240,74 268,84 L288,206 Q280,216 286,200 Q274,172 240,170 Q206,172 194,200 Q190,214 192,206 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="240" y="56" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Full ridge-lap</text>
+<rect x="166" y="326" width="148" height="36" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="240.0" y="340.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Saddle over the ridge</text>
+<text x="240.0" y="352.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Uncleanable, never use</text>
+<text x="240" y="290" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<path d="M352,320 V214 Q352,176 398,172 Q444,176 444,214 V320 Z" fill="#fda4af" stroke="#be123c"/><path d="M366,320 V250 Q368,226 398,224 Q428,226 430,250 V320 Z" fill="#fcd34d" stroke="#b45309"/><path d="M370,84 Q398,74 426,84 L424,150 Q416,170 398,170 Q364,172 352,200 Q348,212 350,204 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="398" y="56" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">Modified ridge-lap</text>
+<rect x="324" y="326" width="148" height="36" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="398.0" y="340.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Lingual saddle removed</text>
+<text x="398.0" y="352.6" font-size="8.5" fill="#1e293b" text-anchor="middle">If the ridge is inadequate</text>
+<text x="398" y="290" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<path d="M508,320 V206 Q508,172 520,168 Q528,196 550,198 Q574,196 588,178 Q600,184 600,214 V320 Z" fill="#fda4af" stroke="#be123c"/><path d="M522,320 V250 Q524,226 554,224 Q584,226 586,250 V320 Z" fill="#fcd34d" stroke="#b45309"/><path d="M526,84 Q554,74 582,84 L584,160 Q572,192 548,196 Q526,194 520,164 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="554" y="56" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Ovate</text>
+<rect x="480" y="326" width="148" height="36" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="554.0" y="340.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">In a receptor site</text>
+<text x="554.0" y="352.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Ideal form</text>
+<text x="554" y="290" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
+<path d="M124,132 H130 V170 H124 M600,198 H606 V224 H600" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<text x="147" y="154" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">3 mm</text>
+<text x="616" y="240" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">2 mm</text>
+</svg>""",
+    "resto_ch72_occlusion_resected_esthetic": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Crown Contour after Distobuccal Root Removal (after CCP p1105)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Facial view of a maxillary molar; palatal root not drawn</text>
+<path d="M50,220 H110 L122,300 H138 L156,224 Q200,240 270,220 V312 H50 Z" fill="#fcd34d" stroke="#b45309"/><path d="M104,150 H164 L156,220 L136,298 H124 L110,220 Z" fill="#fde68a" stroke="#92400e"/><path d="M100,80 Q160,68 220,80 Q230,112 216,150 H104 Q90,112 100,80 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><path d="M50,220 V190 Q86,186 105,172 L110,220 Z M156,224 L160,178 Q200,196 270,190 V220 Q200,240 156,224 Z" fill="#ef4444" stroke="#be123c"/><path d="M370,220 H430 L442,300 H458 L476,224 Q520,240 590,220 V312 H370 Z" fill="#fcd34d" stroke="#b45309"/><path d="M424,150 H484 L476,220 L456,298 H444 L430,220 Z" fill="#fde68a" stroke="#92400e"/><path d="M420,80 Q470,70 516,80 Q520,112 484,150 H424 Q410,112 420,80 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/><path d="M370,220 V190 Q406,186 425,172 L430,220 Z M476,224 L480,178 Q520,196 590,190 V220 Q520,240 476,224 Z" fill="#fda4af" stroke="#be123c"/><path d="M166,152 Q190,186 216,186 Q218,166 214,152 Z" fill="#65a30d"/>
+<path d="M494,166 L580,120" stroke="#334155" stroke-width="3"/><path d="M500,152 l8,22 M510,146 l8,22 M520,141 l8,22 M530,136 l8,22 M540,130 l8,22" stroke="#0369a1" stroke-width="2"/>
+<text x="160" y="54" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Not recontoured</text>
+<text x="480" y="54" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Recontoured</text>
+<text x="262" y="140" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Overhang</text>
+<line x1="240" y1="142" x2="220" y2="150" stroke="#475569" stroke-width="1.6"/><polygon points="220,150 224.9,145.0 227.0,150.3" fill="#475569"/>
+<text x="260" y="176" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Plaque, food</text>
+<text x="590" y="112" font-size="9" fill="#1e293b" text-anchor="middle">Interdental brush</text>
+<text x="124" y="190" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<text x="444" y="190" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Root</text>
+<rect x="20" y="324" width="290" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="165.0" y="343.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Overhang over the lost root</text>
+<text x="165.0" y="355.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Traps debris, gingival inflammation</text>
+<rect x="330" y="324" width="290" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="343.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Straight line from the margin</text>
+<text x="475.0" y="355.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Furcation roof removed, embrasure fluted</text>
+</svg>""",
+    "resto_ecp46_splints": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Splinting around the Arch (after ECP p483)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Healthy teeth in the splint: double the root surface area of the mobile teeth</text>
+<ellipse cx="60.9" cy="286.6" rx="15" ry="14" fill="#fef3c7" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="67.9" cy="227.0" rx="15" ry="14" fill="#fef3c7" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="81.5" cy="179.1" rx="15" ry="14" fill="#fef3c7" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="101.0" cy="140.5" rx="15" ry="14" fill="#fef3c7" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="125.5" cy="111.2" rx="11" ry="11" fill="#e0f2fe" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="153.8" cy="91.3" rx="11" ry="11" fill="#e0f2fe" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="184.3" cy="81.3" rx="11" ry="11" fill="#e0f2fe" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="215.7" cy="81.3" rx="11" ry="11" fill="#e0f2fe" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="246.2" cy="91.3" rx="11" ry="11" fill="#e0f2fe" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="274.5" cy="111.2" rx="11" ry="11" fill="#e0f2fe" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="299.0" cy="140.5" rx="15" ry="14" fill="#fecaca" stroke="#b91c1c" stroke-width="1.6"/>
+<ellipse cx="318.5" cy="179.1" rx="15" ry="14" fill="#fecaca" stroke="#b91c1c" stroke-width="1.6"/>
+<ellipse cx="332.1" cy="227.0" rx="15" ry="14" fill="#fef3c7" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="339.1" cy="286.6" rx="15" ry="14" fill="#fef3c7" stroke="#475569" stroke-width="1.6"/>
+<path d="M246.2,91.3 L274.5,111.2 L299.0,140.5 L318.5,179.1 L332.1,227.0 L339.1,286.6" fill="none" stroke="#15803d" stroke-width="5" stroke-linejoin="round" opacity="0.75"/>
+<text x="200" y="56" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Anterior sextant</text>
+<text x="200" y="372" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Posterior sextants on each side</text>
+<text x="200" y="236" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Tongue pushes</text>
+<text x="200" y="248" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">teeth buccally</text>
+<line x1="155" y1="240" x2="96" y2="240" stroke="#475569" stroke-width="1.6"/><polygon points="96,240 102.4,237.1 102.4,242.9" fill="#475569"/>
+<line x1="245" y1="240" x2="304" y2="240" stroke="#475569" stroke-width="1.6"/><polygon points="304,240 297.6,242.9 297.6,237.1" fill="#475569"/>
+<line x1="18" y1="264" x2="46" y2="264" stroke="#b91c1c" stroke-width="1.6"/><polygon points="46,264 39.6,266.9 39.6,261.1" fill="#b91c1c"/>
+<line x1="382" y1="264" x2="354" y2="264" stroke="#b91c1c" stroke-width="1.6"/><polygon points="354,264 360.4,261.1 360.4,266.9" fill="#b91c1c"/>
+<text x="370" y="256" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cheek</text>
+<text x="32" y="256" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cheek</text>
+<rect x="412" y="64" width="212" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="83.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Splint in one sextant only</text>
+<text x="518.0" y="95.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Can tilt lingually or outward</text>
+<text x="518.0" y="107.4" font-size="8.5" fill="#1e293b" text-anchor="middle">and collapse</text>
+<rect x="412" y="134" width="212" height="58" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="153.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Splint around the arch</text>
+<text x="518.0" y="165.9" font-size="8.5" fill="#1e293b" text-anchor="middle">A few teeth of the next sextant</text>
+<text x="518.0" y="177.4" font-size="8.5" fill="#1e293b" text-anchor="middle">are included (green line)</text>
+<rect x="412" y="204" width="212" height="70" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="224.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">First control</text>
+<text x="518.0" y="236.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Occlusal trauma</text>
+<text x="518.0" y="247.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Periodontal inflammation</text>
+<text x="518.0" y="259.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Then recheck mobility</text>
+<rect x="412" y="286" width="212" height="82" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="518.0" y="312.1" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">By time</text>
+<text x="518.0" y="324.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Temporary: under 6 months</text>
+<text x="518.0" y="335.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Provisional: months to years</text>
+<text x="518.0" y="347.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Permanent: indefinitely</text>
+<text x="200" y="390" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Red teeth: mobile</text>
 </svg>"""
 }
 
@@ -27756,6 +27967,396 @@ FLASHCARDS = {
         {
             "q": "Which membrane covered the ridge bone graft?",
             "a": "Nonresorbable titanium-reinforced membrane [CCP p1087]."
+        }
+    ],
+    "resto_ch72_biologic_width_margins": [
+        {
+            "q": "Name the three margin positions.",
+            "a": "Supragingival, equigingival and subgingival [CCP p1090]."
+        },
+        {
+            "q": "Which margin has least impact on the periodontium?",
+            "a": "Supragingival [CCP p1090]."
+        },
+        {
+            "q": "Who first measured the biologic width?",
+            "a": "Gargiulo, Wentz and Orban, 1961 [CCP p1091]."
+        },
+        {
+            "q": "Give the connective tissue attachment height.",
+            "a": "1.07 mm [CCP p1091]."
+        },
+        {
+            "q": "Give the junctional epithelium height.",
+            "a": "0.97 mm [CCP p1091]."
+        },
+        {
+            "q": "Is the sulcus part of the biologic width?",
+            "a": "No [CCP p1091]."
+        },
+        {
+            "q": "What is the commoner response to a deep margin?",
+            "a": "Persistent gingival inflammation with bone level unchanged [CCP p1091]."
+        },
+        {
+            "q": "Which gingiva recedes more easily?",
+            "a": "Highly scalloped, thin gingiva [CCP p1091]."
+        },
+        {
+            "q": "Why are radiographs limited in detecting violations?",
+            "a": "Line-angle violations are hidden by tooth superimposition [CCP p1092]."
+        },
+        {
+            "q": "What range did Vacek report?",
+            "a": "0.75 to 4.3 mm [CCP p1092]."
+        },
+        {
+            "q": "What is sounding to bone?",
+            "a": "Probing through anesthetized attachment to bone [CCP p1092]."
+        },
+        {
+            "q": "How much extra bone is removed as a safety zone?",
+            "a": "0.5 mm [CCP p1092]."
+        },
+        {
+            "q": "When is orthodontic extrusion indicated?",
+            "a": "Interproximal violation, or facial violation with a correct gingival level [CCP p1092-p1093]."
+        },
+        {
+            "q": "How long is a rapidly extruded tooth stabilized?",
+            "a": "At least 12 weeks [CCP p1093]."
+        }
+    ],
+    "resto_ch72_margin_placement_retraction": [
+        {
+            "q": "What guides the depth of an intracrevicular margin?",
+            "a": "The patient's sulcus depth [CCP p1093]."
+        },
+        {
+            "q": "What is needed before applying the rules?",
+            "a": "Healthy gingiva [CCP p1094]."
+        },
+        {
+            "q": "State Rule 1.",
+            "a": "Sulcus 1.5 mm or less: margin 0.5 mm below the crest [CCP p1094]."
+        },
+        {
+            "q": "State Rule 2.",
+            "a": "Sulcus over 1.5 mm: margin at half the sulcus depth [CCP p1094]."
+        },
+        {
+            "q": "State Rule 3.",
+            "a": "Sulcus over 2 mm: evaluate for gingivectomy to 1.5 mm, then Rule 1 [CCP p1094]."
+        },
+        {
+            "q": "How far does a probe enter healthy junctional epithelium?",
+            "a": "About 0.5 mm on average [CCP p1093]."
+        },
+        {
+            "q": "Where is the preparation stopped first?",
+            "a": "At the free gingival margin [CCP p1095]."
+        },
+        {
+            "q": "Where does the top of the first cord lie?",
+            "a": "At the level of the final margin [CCP p1095]."
+        },
+        {
+            "q": "How deep is the interproximal sulcus often?",
+            "a": "2.5 to 3.0 mm [CCP p1095]."
+        },
+        {
+            "q": "Which cord is removed for the impression?",
+            "a": "Only the top cord [CCP p1095]."
+        },
+        {
+            "q": "How many cords does Rule 2 use?",
+            "a": "Three [CCP p1097]."
+        },
+        {
+            "q": "How is the electrosurgery tip held?",
+            "a": "Parallel to the tooth, resting on the cord [CCP p1095]."
+        },
+        {
+            "q": "What happens if the tip leans away?",
+            "a": "Excess tissue is removed [CCP p1098]."
+        }
+    ],
+    "resto_ch72_contour_fit_materials": [
+        {
+            "q": "Name the three critical areas in provisional restorations.",
+            "a": "Marginal fit, crown contour and surface finish [CCP p1097]."
+        },
+        {
+            "q": "What may a poor provisional do to the gingiva?",
+            "a": "Cause inflammation, overgrowth or recession [CCP p1098]."
+        },
+        {
+            "q": "How open are significantly open margins?",
+            "a": "Several tenths of a millimeter [CCP p1098]."
+        },
+        {
+            "q": "What matters more than 20 against 100 micrometer fit?",
+            "a": "Marginal finish and margin location [CCP p1098]."
+        },
+        {
+            "q": "Give three functions of ideal contour.",
+            "a": "Hygiene access, gingival form, pleasing esthetics [CCP p1098]."
+        },
+        {
+            "q": "Which contour error causes gingival inflammation?",
+            "a": "Overcontouring [CCP p1098]."
+        },
+        {
+            "q": "What usually causes an overcontoured crown?",
+            "a": "Inadequate tooth preparation [CCP p1098]."
+        },
+        {
+            "q": "What does the gingival protection theory claim?",
+            "a": "Contour protects marginal gingiva from injury in mastication [ECP p512]."
+        },
+        {
+            "q": "Name three kinds of subgingival debris.",
+            "a": "Retraction cord, impression material, cement [CCP p1098]."
+        },
+        {
+            "q": "How is debris confirmed as the cause?",
+            "a": "Explore the sulcus, remove it and monitor the response [CCP p1098]."
+        },
+        {
+            "q": "Which metal is most often blamed for gingival reactions?",
+            "a": "Nickel [CCP p1098]."
+        },
+        {
+            "q": "What do tissues respond to more than composition?",
+            "a": "Surface roughness [CCP p1098]."
+        },
+        {
+            "q": "Why may glass ionomer suit the gingival area?",
+            "a": "It releases fluoride that can hinder bacterial adherence [ECP p512]."
+        }
+    ],
+    "resto_ch72_embrasure_papilla": [
+        {
+            "q": "What three things set papillary height?",
+            "a": "Bone level, biologic width and embrasure form [CCP p1099]."
+        },
+        {
+            "q": "How far is the free margin above facial bone?",
+            "a": "3 mm on average [CCP p1099]."
+        },
+        {
+            "q": "How far is the papilla tip above interproximal bone?",
+            "a": "4.5 to 5.0 mm on average [CCP p1099]."
+        },
+        {
+            "q": "At what contact to bone distance does the papilla always fill?",
+            "a": "5 mm or less [CCP p1099]."
+        },
+        {
+            "q": "What percentage fill at 6 mm?",
+            "a": "56% [CCP p1099]."
+        },
+        {
+            "q": "What percentage fill at 7 mm?",
+            "a": "37% [CCP p1099]."
+        },
+        {
+            "q": "Where should the ideal contact lie?",
+            "a": "2 to 3 mm coronal to the attachment [CCP p1099]."
+        },
+        {
+            "q": "What does a too narrow embrasure do?",
+            "a": "Papilla forms a col and becomes inflamed [CCP p1099]."
+        },
+        {
+            "q": "Two causes of an open embrasure?",
+            "a": "Bone loss, or contact too high coronally [CCP p1100]."
+        },
+        {
+            "q": "Which root position raises the contact?",
+            "a": "Diverging roots [CCP p1100]."
+        },
+        {
+            "q": "How far subgingival are margins carried to close it?",
+            "a": "1.0 to 1.5 mm [CCP p1100]."
+        },
+        {
+            "q": "How long should tissue adapt to the provisional?",
+            "a": "4 to 6 weeks [CCP p1100]."
+        },
+        {
+            "q": "What is left open in posterior recession cases?",
+            "a": "Space for an interdental brush [CCP p1101]."
+        }
+    ],
+    "resto_ch72_pontic_design": [
+        {
+            "q": "Name the four pontic designs.",
+            "a": "Sanitary, ridge-lap, modified ridge-lap, ovate [CCP p1101]."
+        },
+        {
+            "q": "Which pontic is ideal?",
+            "a": "Ovate [CCP p1101]."
+        },
+        {
+            "q": "How far is the sanitary pontic from the ridge?",
+            "a": "3 mm [CCP p1101]."
+        },
+        {
+            "q": "Why is the sanitary pontic rarely used?",
+            "a": "Unesthetic form and variable patient acceptance [CCP p1101]."
+        },
+        {
+            "q": "Which pontics have convex undersurfaces?",
+            "a": "Sanitary and ovate [CCP p1101]."
+        },
+        {
+            "q": "How is the receptor site created?",
+            "a": "With a diamond bur or electrosurgery [CCP p1101]."
+        },
+        {
+            "q": "How deep is it facially in esthetic areas?",
+            "a": "1.0 to 1.5 mm [CCP p1101]."
+        },
+        {
+            "q": "Minimum distance from pontic to bone?",
+            "a": "2 mm [CCP p1102]."
+        },
+        {
+            "q": "How far does the papilla recede after extraction?",
+            "a": "1.5 to 2.0 mm [CCP p1102]."
+        },
+        {
+            "q": "How deep is the pontic placed on the day of extraction?",
+            "a": "2.5 mm into the socket [CCP p1102]."
+        },
+        {
+            "q": "When is that extension reduced?",
+            "a": "At 4 weeks, to 1.0 to 1.5 mm [CCP p1102]."
+        },
+        {
+            "q": "Which design is never recommended?",
+            "a": "Full ridge-lap [CCP p1103]."
+        },
+        {
+            "q": "When is the modified ridge-lap acceptable?",
+            "a": "When the ridge is inadequate for an ovate pontic [CCP p1103]."
+        },
+        {
+            "q": "When is the soft tissue impression taken?",
+            "a": "4 to 6 weeks after the site is created [CCP p1102]."
+        }
+    ],
+    "resto_ch72_occlusion_resected_esthetic": [
+        {
+            "q": "Name the five occlusal goals in short.",
+            "a": "Even contacts, anterior guidance, functional harmony, stable vertical dimension, repeatable condylar position [CCP p1104]."
+        },
+        {
+            "q": "What fraction of second molar force reaches anterior teeth?",
+            "a": "About one-ninth [CCP p1104]."
+        },
+        {
+            "q": "Which lever system explains this?",
+            "a": "Class III [CCP p1104]."
+        },
+        {
+            "q": "Define centric relation as in this chapter.",
+            "a": "The most superior condylar position [CCP p1104]."
+        },
+        {
+            "q": "Which muscle does centric relation shut off?",
+            "a": "Lateral pterygoid [CCP p1104]."
+        },
+        {
+            "q": "What shows that guidance is in harmony?",
+            "a": "No fremitus or mobility, clear speech and comfort [CCP p1104]."
+        },
+        {
+            "q": "What happens if vertical dimension is raised too far?",
+            "a": "The patient closes it by intruding teeth [CCP p1104]."
+        },
+        {
+            "q": "Which foundation suits a root-resected tooth?",
+            "a": "One-piece cast post and core [CCP p1104]."
+        },
+        {
+            "q": "Why not a premade post?",
+            "a": "Thin roots leave no bulk for the core mesially and distally [CCP p1104]."
+        },
+        {
+            "q": "Why is floss inadequate on root trunks?",
+            "a": "It bridges across concavities [CCP p1105]."
+        },
+        {
+            "q": "When does esthetics matter after root resection?",
+            "a": "Mesiobuccal root of a maxillary molar with a broad smile [CCP p1105]."
+        },
+        {
+            "q": "Where is the esthetic surgical guide made?",
+            "a": "On a stone cast [CCP p1106]."
+        },
+        {
+            "q": "How far from the guide is bone placed?",
+            "a": "3 mm [CCP p1107]."
+        }
+    ],
+    "resto_ecp46_splints": [
+        {
+            "q": "Define a periodontal splint.",
+            "a": "An appliance for maintaining or stabilizing mobile teeth in their functional position [ECP p482]."
+        },
+        {
+            "q": "How long is a temporary splint worn?",
+            "a": "Less than 6 months [ECP p483]."
+        },
+        {
+            "q": "How long is a provisional splint worn?",
+            "a": "Months or several years [ECP p483]."
+        },
+        {
+            "q": "Name three intracoronal splints.",
+            "a": "Composite resin with wire, inlays, nylon wire [ECP p483]."
+        },
+        {
+            "q": "Name three extracoronal splints.",
+            "a": "Tooth-bonded plastic, night guard, welded bands [ECP p483]."
+        },
+        {
+            "q": "How much root surface should the healthy teeth have?",
+            "a": "Double that of the mobile teeth [ECP p483]."
+        },
+        {
+            "q": "What is splinting around the arch?",
+            "a": "Including a few teeth from the adjacent sextant [ECP p483]."
+        },
+        {
+            "q": "What must be treated before splinting?",
+            "a": "Occlusal trauma and periodontal inflammation [CCP p1105]."
+        },
+        {
+            "q": "Give the CCP indications for splinting.",
+            "a": "Increasing or uncomfortable mobility, migration, multiple abutments [CCP p1105]."
+        },
+        {
+            "q": "Name a harmful effect of immobilization.",
+            "a": "Ankylosis [ECP p482]."
+        },
+        {
+            "q": "Give two contraindications.",
+            "a": "Too few firm teeth and poor oral hygiene [ECP p484]."
+        },
+        {
+            "q": "Does splinting cure mobility?",
+            "a": "No, mobility returns to its level after removal [ECP p484]."
+        },
+        {
+            "q": "What do the connectors need?",
+            "a": "Adequate crown length and access for floss or brush [CCP p1105]."
+        },
+        {
+            "q": "How can one tooth in trauma harm the splint?",
+            "a": "The rigid splint acts as a lever and injures all its teeth [ECP p484]."
         }
     ]
 }
