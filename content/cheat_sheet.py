@@ -1919,6 +1919,18 @@ Points that do not agree inside **CCP Reference**:
 | Bone for simultaneous implant | Minimum 5 mm `[p1191, p1197]` | As little as 1 mm `[p1191]` |
 | DFDBA | Osteoinductive potential `[p1191]` | Not osteoinductive `[p1175]` |
 | Vertical gain | About 3 mm predictable `[p1197]` | More than 5 mm in one case `[p1198]` |"""
+            },
+            {
+                "title": "82. Implants, Ch 79 Computer-Assisted Implant Surgery",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Six steps** | Acquisition, identification, registration, navigation, accuracy, feedback | `[CCP p1202]` |
+| **Markers** | Anatomic or fiducial; three nonaligned | `[CCP p1202-p1203]` |
+| **Registration** | Image matched to patient; five methods | `[CCP p1203]` |
+| **Accuracy** | About 1 mm in one cubic meter | `[CCP p1203]` |
+| **Trackers** | Mechanical, magnetic (impractical), optical (preferred) | `[CCP p1203]` |
+| **Augmented reality** | 3D over the field; no more accurate than 2D | `[CCP p1205]` |
+| **Limits** | Cost, set-up time, training, three visible markers | `[CCP p1205]` |"""
             }
         ],
         "comparisons": [],

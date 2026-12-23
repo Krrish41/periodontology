@@ -8571,6 +8571,64 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Growth factors (CCP p1199)."
             }
         ]
+    },
+    "impl_ch79_cais_steps": {
+        "title": "Which Step Is It?",
+        "types": [
+            {
+                "name": "Scan with marker stent",
+                "badge": "Data acquisition",
+                "hemodynamics": "CT or CBCT",
+                "summary": "Step 1 (CCP p1202)."
+            },
+            {
+                "name": "Touching markers with a probe",
+                "badge": "Identification",
+                "hemodynamics": "Tracked probe",
+                "summary": "Step 2 (CCP p1202)."
+            },
+            {
+                "name": "Software finds the match",
+                "badge": "Registration",
+                "hemodynamics": "Three nonaligned points",
+                "summary": "Step 3 (CCP p1202-p1203)."
+            },
+            {
+                "name": "Drill stops by itself",
+                "badge": "Feedback",
+                "hemodynamics": "Deviation from plan",
+                "summary": "Step 6 (CCP p1202)."
+            }
+        ]
+    },
+    "impl_ch79_navigation_tracking": {
+        "title": "Choose the Tracker",
+        "types": [
+            {
+                "name": "Several instruments",
+                "badge": "Optical",
+                "hemodynamics": "Cameras and markers",
+                "summary": "Dependable (CCP p1203)."
+            },
+            {
+                "name": "Steel drill motors nearby",
+                "badge": "Not magnetic",
+                "hemodynamics": "Field distorted",
+                "summary": "Impractical (CCP p1203)."
+            },
+            {
+                "name": "One instrument only",
+                "badge": "Mechanical",
+                "hemodynamics": "Six-axis arm",
+                "summary": "Highly accurate (CCP p1203)."
+            },
+            {
+                "name": "Loose teeth",
+                "badge": "Bone screws as markers",
+                "hemodynamics": "Stable reference",
+                "summary": "Cortical screws (CCP p1204)."
+            }
+        ]
     }
 }
 
@@ -20853,6 +20911,135 @@ COMPARISON_PAIRS = [
                 "Autologous bone graft"
             ]
         ]
+    },
+    {
+        "id": "comp_acrylic_stent_vs_computer_assisted_implant_surgery",
+        "title": "Acrylic Stent vs Computer-Assisted Implant Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Acrylic stent**",
+                "**CAIS**"
+            ],
+            [
+                "**Guide**",
+                "Laboratory-made stent",
+                "Live tracking and guidance"
+            ],
+            [
+                "**Errors**",
+                "Fabrication, movement, use",
+                "Registration, data, components"
+            ],
+            [
+                "**Preparation**",
+                "Less",
+                "Greatest"
+            ],
+            [
+                "**Feedback**",
+                "None",
+                "Stops drill or gives a cue"
+            ]
+        ]
+    },
+    {
+        "id": "comp_anatomic_vs_fiducial_marker",
+        "title": "Anatomic vs Fiducial Marker",
+        "table": [
+            [
+                "**Feature**",
+                "**Anatomic**",
+                "**Fiducial**"
+            ],
+            [
+                "**Nature**",
+                "Natural",
+                "Artificial"
+            ],
+            [
+                "**Examples**",
+                "Teeth, bony landmarks",
+                "Tacks, pins, screws, stent markers"
+            ],
+            [
+                "**Need**",
+                "Well defined and stable",
+                "Well defined and stable"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mechanical_vs_magnetic_vs_optical_tracking",
+        "title": "Mechanical vs Magnetic vs Optical Tracking",
+        "table": [
+            [
+                "**Feature**",
+                "**Mechanical**",
+                "**Magnetic**",
+                "**Optical**"
+            ],
+            [
+                "**Parts**",
+                "Six-axis arm",
+                "Source and receiver",
+                "Two or three cameras, markers"
+            ],
+            [
+                "**Accuracy**",
+                "High",
+                "Lost near metal",
+                "High"
+            ],
+            [
+                "**Main limit**",
+                "One instrument at a time",
+                "Drill motors",
+                "Line of sight"
+            ],
+            [
+                "**Fit for CAIS**",
+                "Less desirable",
+                "Impractical",
+                "Preferred"
+            ]
+        ]
+    },
+    {
+        "id": "comp_side_viewer_vs_augmented_reality",
+        "title": "Side Viewer vs Augmented Reality",
+        "table": [
+            [
+                "**Feature**",
+                "**Side viewer**",
+                "**Augmented reality**"
+            ],
+            [
+                "**Image**",
+                "2D",
+                "3D over the field"
+            ],
+            [
+                "**Eyes on the field**",
+                "No",
+                "Yes"
+            ],
+            [
+                "**Learning**",
+                "Slower",
+                "Faster, more natural"
+            ],
+            [
+                "**Accuracy**",
+                "Same",
+                "Same"
+            ],
+            [
+                "**Weak point**",
+                "Looking away",
+                "Calibration, headset stability"
+            ]
+        ]
     }
 ]
 
@@ -22438,6 +22625,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Implant planned at the first molar.",
         "diagnosis": "Maxillary sinus septum.",
         "viva_pearl": "Raises the risk of membrane perforation (CCP p1189, p1196)."
+    },
+    {
+        "id": "spot_cais_fiducial_stent",
+        "title": "Occlusal Stent with Small Radiopaque Balls",
+        "clue": "Worn during the CT scan and again at surgery.",
+        "diagnosis": "Fiducial marker stent.",
+        "viva_pearl": "Links the image data to the patient (CCP p1202)."
+    },
+    {
+        "id": "spot_cais_infrared_handpiece",
+        "title": "Implant Handpiece Carrying a Cluster of Small Lights",
+        "clue": "Two cameras face the chair.",
+        "diagnosis": "Optical tracking with infrared markers.",
+        "viva_pearl": "Blocked line of sight stops tracking (CCP p1204)."
     }
 ]
 

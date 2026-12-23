@@ -14718,6 +14718,115 @@ _SCHEMATICS = {
 <text x="551" y="315" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">PRP</text>
 <text x="551" y="327" font-size="8.5" fill="#1e293b" text-anchor="middle">Own platelets, mixed</text>
 <text x="551" y="338" font-size="8.5" fill="#1e293b" text-anchor="middle">with autograft</text>
+</svg>""",
+    "impl_ch79_cais_steps": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Six Steps of Computer-Assisted Implant Surgery (after CCP p1202-p1203)</text>
+<text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">If registration is not validated, add more points or recheck the scan</text>
+<rect x="20" y="48" width="180" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="110" y="69" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Data acquisition</text>
+<text x="110" y="81" font-size="8.5" fill="#1e293b" text-anchor="middle">CT with markers;</text>
+<text x="110" y="92" font-size="8.5" fill="#1e293b" text-anchor="middle">stent worn in the scan</text>
+<rect x="230" y="48" width="180" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="320" y="69" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. Identification</text>
+<text x="320" y="81" font-size="8.5" fill="#1e293b" text-anchor="middle">Touch each marker with</text>
+<text x="320" y="92" font-size="8.5" fill="#1e293b" text-anchor="middle">the tracked probe</text>
+<rect x="440" y="48" width="180" height="58" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5" />
+<text x="530" y="69" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">3. Registration</text>
+<text x="530" y="81" font-size="8.5" fill="#1e293b" text-anchor="middle">Match image</text>
+<text x="530" y="92" font-size="8.5" fill="#1e293b" text-anchor="middle">with patient</text>
+<rect x="20" y="140" width="180" height="58" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="110" y="161" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">6. Feedback</text>
+<text x="110" y="173" font-size="8.5" fill="#1e293b" text-anchor="middle">Drill stops, or a</text>
+<text x="110" y="184" font-size="8.5" fill="#1e293b" text-anchor="middle">sound or light cue</text>
+<rect x="230" y="140" width="180" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="320" y="161" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">5. Accuracy</text>
+<text x="320" y="173" font-size="8.5" fill="#1e293b" text-anchor="middle">Touch teeth with the</text>
+<text x="320" y="184" font-size="8.5" fill="#1e293b" text-anchor="middle">drill to check</text>
+<rect x="440" y="140" width="180" height="58" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="530" y="161" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">4. Navigation</text>
+<text x="530" y="173" font-size="8.5" fill="#1e293b" text-anchor="middle">Drill guided to the</text>
+<text x="530" y="184" font-size="8.5" fill="#1e293b" text-anchor="middle">target in 3D</text>
+<line x1="200" y1="77" x2="230" y2="77" stroke="#475569" stroke-width="1.6"/>
+<polygon points="230,77 223.0,74.0 223.0,80.0" fill="#475569"/>
+<line x1="410" y1="77" x2="440" y2="77" stroke="#475569" stroke-width="1.6"/>
+<polygon points="440,77 433.0,74.0 433.0,80.0" fill="#475569"/>
+<line x1="530" y1="106" x2="530" y2="140" stroke="#475569" stroke-width="1.6"/>
+<polygon points="530,140 533.0,133.0 527.0,133.0" fill="#475569"/>
+<line x1="440" y1="169" x2="410" y2="169" stroke="#475569" stroke-width="1.6"/>
+<polygon points="410,169 417.0,172.0 417.0,166.0" fill="#475569"/>
+<line x1="230" y1="169" x2="200" y2="169" stroke="#475569" stroke-width="1.6"/>
+<polygon points="200,169 207.0,172.0 207.0,166.0" fill="#475569"/>
+<text x="170" y="224" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Good: three points in a wide triangle</text>
+<text x="470" y="224" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Poor: three points in a line</text>
+<path d="M90,340 V290 Q94,240 170,238 Q246,240 250,290 V340 H222 V296 Q218,266 170,266 Q122,266 118,296 V340 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.4" />
+<path d="M390,340 V290 Q394,240 470,238 Q546,240 550,290 V340 H522 V296 Q518,266 470,266 Q422,266 418,296 V340 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.4" />
+<path d="M170,252 L104,328 H236 Z" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="170" cy="252" r="6" fill="#15803d" stroke="#15803d" stroke-width="1.2" />
+<circle cx="104" cy="328" r="6" fill="#15803d" stroke="#15803d" stroke-width="1.2" />
+<circle cx="236" cy="328" r="6" fill="#15803d" stroke="#15803d" stroke-width="1.2" />
+<line x1="404" y1="280" x2="404" y2="330" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="404" cy="282" r="6" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" />
+<circle cx="404" cy="306" r="6" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" />
+<circle cx="404" cy="330" r="6" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" />
+<text x="470" y="312" font-size="9.5" fill="#b91c1c" text-anchor="middle">Match uncertain</text>
+<text x="170" y="312" font-size="9.5" fill="#15803d" text-anchor="middle">Match certain</text>
+</svg>""",
+    "impl_ch79_navigation_tracking": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Optical Navigation Set-Up (after CCP p1203-p1205)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Keep the line of sight between cameras and markers clear</text>
+<rect x="200" y="56" width="240" height="14" fill="#334155" stroke="#334155" stroke-width="1.2" rx="0" />
+<rect x="220" y="50" width="34" height="26" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<circle cx="237" cy="80" r="7" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2" />
+<rect x="390" y="50" width="34" height="26" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
+<circle cx="407" cy="80" r="7" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2" />
+<text x="320" y="50" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stereo cameras</text>
+<line x1="237" y1="88" x2="262" y2="176" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="237" y1="88" x2="388" y2="200" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="407" y1="88" x2="262" y2="176" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="407" y1="88" x2="388" y2="200" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M250,268 V240 Q254,216 320,214 Q386,216 390,240 V268 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.4" />
+<text x="320" y="250" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Jaw with implant site</text>
+<path d="M388,240 V206" fill="none" stroke="#334155" stroke-width="4" />
+<circle cx="380" cy="200" r="5" fill="#fff" stroke="#b91c1c" stroke-width="2" />
+<circle cx="396" cy="200" r="5" fill="#fff" stroke="#b91c1c" stroke-width="2" />
+<circle cx="388" cy="190" r="5" fill="#fff" stroke="#b91c1c" stroke-width="2" />
+<path d="M306,212 L300,188 L214,168 L218,156 L312,176 L318,212 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="254" cy="158" r="5" fill="#fff" stroke="#b91c1c" stroke-width="2" />
+<circle cx="270" cy="162" r="5" fill="#fff" stroke="#b91c1c" stroke-width="2" />
+<circle cx="262" cy="148" r="5" fill="#fff" stroke="#b91c1c" stroke-width="2" />
+<rect x="16" y="112" width="150" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="91" y="135.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Marked handpiece</text>
+<text x="91" y="147.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Tracked at all times</text>
+<line x1="166" y1="146" x2="214" y2="160" stroke="#475569" stroke-width="1.6"/>
+<polygon points="214,160 208.1,155.2 206.4,160.9" fill="#475569"/>
+<rect x="476" y="176" width="148" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="550" y="199.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Patient jig</text>
+<text x="550" y="211.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Moves with the jaw</text>
+<line x1="476" y1="202" x2="402" y2="202" stroke="#475569" stroke-width="1.6"/>
+<polygon points="402,202 409.0,205.0 409.0,199.0" fill="#475569"/>
+<rect x="486" y="60" width="128" height="78" fill="#0f172a" stroke="#334155" stroke-width="2" rx="4" />
+<path d="M506,120 V104 Q550,84 594,104 V120 Z" fill="#fcd34d" stroke="#334155" stroke-width="1.2" />
+<line x1="550" y1="72" x2="550" y2="116" stroke="#22c55e" stroke-width="2.4"/>
+<text x="550" y="152" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Screen: axis and target</text>
+<rect x="16" y="200" width="170" height="64" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5" />
+<text x="101" y="224" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Head-mounted viewer</text>
+<text x="101" y="236" font-size="8.5" fill="#1e293b" text-anchor="middle">3D data over the field;</text>
+<text x="101" y="247" font-size="8.5" fill="#1e293b" text-anchor="middle">same accuracy as 2D</text>
+<rect x="16" y="296" width="197.333" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="114.667" y="314" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Mechanical</text>
+<text x="114.667" y="326" font-size="8.5" fill="#1e293b" text-anchor="middle">Six-axis arm; poor with</text>
+<text x="114.667" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">several instruments</text>
+<rect x="221.333" y="296" width="197.333" height="52" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="320" y="314" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Magnetic</text>
+<text x="320" y="326" font-size="8.5" fill="#1e293b" text-anchor="middle">Drill motors disturb it:</text>
+<text x="320" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">impractical</text>
+<rect x="426.667" y="296" width="197.333" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="525.333" y="314" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Optical</text>
+<text x="525.333" y="326" font-size="8.5" fill="#1e293b" text-anchor="middle">Dependable; needs a</text>
+<text x="525.333" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">clear line of sight</text>
+<text x="320" y="370" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three markers must stay visible.  Accuracy needed: about 1 mm in one cubic meter.</text>
 </svg>"""
 }
 
@@ -31526,6 +31635,134 @@ FLASHCARDS = {
         {
             "q": "With which graft is PRP used?",
             "a": "Autologous bone [CCP p1199]."
+        }
+    ],
+    "impl_ch79_cais_steps": [
+        {
+            "q": "What does CAIS stand for?",
+            "a": "Computer-assisted implant surgery [CCP p1201]."
+        },
+        {
+            "q": "Name three recent advances in implant surgical technology.",
+            "a": "Imaging software, computer-generated guides, CAIS [CCP p1201]."
+        },
+        {
+            "q": "Why can an acrylic stent mislead?",
+            "a": "Fabrication errors, movement and varied use [CCP p1201]."
+        },
+        {
+            "q": "What three things must CAIS coordinate?",
+            "a": "The patient, the image data and the surgical instruments [CCP p1202]."
+        },
+        {
+            "q": "From which specialty did navigation surgery come?",
+            "a": "Neurosurgery [CCP p1202]."
+        },
+        {
+            "q": "List the six steps.",
+            "a": "Data acquisition, identification, registration, navigation, accuracy, feedback [CCP p1202]."
+        },
+        {
+            "q": "What is a fiducial marker?",
+            "a": "An artificial marker such as a pin, screw or stent marker [CCP p1202]."
+        },
+        {
+            "q": "Give two anatomic markers.",
+            "a": "Teeth and bony landmarks [CCP p1202]."
+        },
+        {
+            "q": "Define registration.",
+            "a": "Matching the geometry of the image data with the patient anatomy [CCP p1203]."
+        },
+        {
+            "q": "How many registration methods are listed?",
+            "a": "5 methods: point, line or curve, surface, volume and projective [CCP p1203]."
+        },
+        {
+            "q": "How many points are needed?",
+            "a": "Three nonaligned points [CCP p1203]."
+        },
+        {
+            "q": "Which arrangement is most accurate?",
+            "a": "An equilateral tripod [CCP p1203]."
+        },
+        {
+            "q": "What does the Hough transformation compare?",
+            "a": "Distances between points, to find matching triangles [CCP p1203]."
+        },
+        {
+            "q": "What is the main fault of the touch pointer?",
+            "a": "Points not in contact with the surface give a false map [CCP p1202]."
+        },
+        {
+            "q": "What is the merit of the ultrasound probe?",
+            "a": "It captures continuous bone data through the mucosa [CCP p1202]."
+        },
+        {
+            "q": "How can the system restrict deviation?",
+            "a": "It stops the drill or gives an audible or visual cue [CCP p1202]."
+        }
+    ],
+    "impl_ch79_navigation_tracking": [
+        {
+            "q": "What accuracy does computer-aided surgery require?",
+            "a": "About 1 mm in one cubic meter [CCP p1203]."
+        },
+        {
+            "q": "On which technology is real-time navigation based?",
+            "a": "Global positioning system [CCP p1203]."
+        },
+        {
+            "q": "Name three tracking systems.",
+            "a": "Mechanical, magnetic and optical [CCP p1203]."
+        },
+        {
+            "q": "Why is mechanical tracking less desirable?",
+            "a": "It is limited when several instruments or markers are used [CCP p1203]."
+        },
+        {
+            "q": "Why are magnetic trackers impractical?",
+            "a": "Drill motors and other metal disturb the magnetic field [CCP p1203]."
+        },
+        {
+            "q": "How does optical tracking find a marker?",
+            "a": "By stereovision from two or three cameras [CCP p1203]."
+        },
+        {
+            "q": "What is the weakness of infrared markers?",
+            "a": "Reflections and a blocked line of sight [CCP p1204]."
+        },
+        {
+            "q": "Name one advantage of natural-light cameras.",
+            "a": "They are less expensive [CCP p1204]."
+        },
+        {
+            "q": "What is used if teeth are loose?",
+            "a": "Cortical bone screws as markers [CCP p1204]."
+        },
+        {
+            "q": "What does augmented reality give the surgeon?",
+            "a": "A 3D view of target data over the surgical site [CCP p1205]."
+        },
+        {
+            "q": "Is augmented reality more accurate than a 2D viewer?",
+            "a": "No advantage in accuracy appears [CCP p1205]."
+        },
+        {
+            "q": "Give three advantages of CAIS.",
+            "a": "Better accuracy and safety, real-time information, minimal flap in some cases [CCP p1205]."
+        },
+        {
+            "q": "Give three limitations of CAIS.",
+            "a": "Cost, longer set-up and mandatory training [CCP p1205]."
+        },
+        {
+            "q": "How many markers must be visible?",
+            "a": "Three [CCP p1205]."
+        },
+        {
+            "q": "Which cases benefit most?",
+            "a": "Complex or difficult ones [CCP p1205]."
         }
     ]
 }
