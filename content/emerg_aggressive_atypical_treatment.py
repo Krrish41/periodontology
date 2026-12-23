@@ -579,7 +579,7 @@ CHAPTERS = [
 3. Lower dose of each through possible **synergy**.
 4. May prevent or delay **resistance**.
 
-| Combination | Use `[CCP p742]` |
+| Combination | Use (CCP p742) |
 |---|---|
 | Amoxicillin-clavulanate, or metronidazole-amoxicillin | A. actinomycetemcomitans |
 | Metronidazole-doxycycline | Prevention of **recurrent** periodontitis |

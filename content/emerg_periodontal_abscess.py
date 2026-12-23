@@ -55,7 +55,7 @@ CHAPTERS = [
                 "title": "2. Definition and Classification",
                 "content": """"The periodontal abscess is a localized purulent inflammation of the periodontal tissues." `[CCP p754]`
 
-| Type | Site `[CCP p754]` |
+| Type | Site (CCP p754) |
 |---|---|
 | **Gingival abscess** | Marginal gingival and interdental tissues |
 | **Periodontal abscess** | Contiguous to the periodontal **pocket**; may destroy ligament and alveolar bone |

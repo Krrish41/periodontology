@@ -99,7 +99,7 @@ CHAPTERS = [
                 "title": "5. Antibiotics: Who and What",
                 "content": """**Indication:** moderate or severe NUG **with local lymphadenopathy or other systemic signs or symptoms**. Not recommended without these `[CCP p747, p749]`.
 
-| Drug | **CCP Reference** `[CCP p747]` | **ECP Reference** `[ECP p233]` |
+| Drug | **CCP Reference** (CCP p747) | **ECP Reference** (ECP p233) |
 |---|---|---|
 | **Amoxicillin** | 500 mg every **6 hours for 10 days** | 500 mg **thrice daily** |
 | **Penicillin-sensitive: macrolide** | Erythromycin 500 mg every 6 hours | Azithromycin 500 mg once a day for 3 days |

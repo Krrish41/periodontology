@@ -477,7 +477,7 @@ CHAPTERS = [
 
 **Risk factors:** any immune compromise; long-term antibiotics, steroids or chemotherapy; diabetes mellitus, head and neck radiation and HIV (for acute pseudomembranous infection) `[CCP p724]`.
 
-| Form | Appearance `[CCP p724]` |
+| Form | Appearance (CCP p724) |
 |---|---|
 | **Pseudomembranous** | White lesions that **wipe away with gauze**, leaving an erythematous area |
 | **Chronic atrophic, denture wearer** | Erythema under a **maxillary denture**, with poor oral hygiene |
@@ -725,7 +725,7 @@ CHAPTERS = [
 2. Promotes remineralization of early lesions.
 3. Is bactericidal to plaque.
 
-| Product | Fluoride ion `[CCP p730]` |
+| Product | Fluoride ion (CCP p730) |
 |---|---|
 | Over-the-counter dentifrice, rinse, gel | **230 to 1500 ppm** |
 | Prescription 1.1% neutral sodium fluoride gel | **5000 ppm** |

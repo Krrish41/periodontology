@@ -34786,7 +34786,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Risk factors:** any immune compromise; long-term antibiotics, steroids or chemotherapy; diabetes mellitus, head and neck radiation and HIV (for acute pseudomembranous infection) `[CCP p724]`.
 
-| Form | Appearance `[CCP p724]` |
+| Form | Appearance (CCP p724) |
 |---|---|
 | **Pseudomembranous** | White lesions that **wipe away with gauze**, leaving an erythematous area |
 | **Chronic atrophic, denture wearer** | Erythema under a **maxillary denture**, with poor oral hygiene |
@@ -35051,7 +35051,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 2. Promotes remineralization of early lesions.
 3. Is bactericidal to plaque.
 
-| Product | Fluoride ion `[CCP p730]` |
+| Product | Fluoride ion (CCP p730) |
 |---|---|
 | Over-the-counter dentifrice, rinse, gel | **230 to 1500 ppm** |
 | Prescription 1.1% neutral sodium fluoride gel | **5000 ppm** |
@@ -35763,7 +35763,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 3. Lower dose of each through possible **synergy**.
 4. May prevent or delay **resistance**.
 
-| Combination | Use `[CCP p742]` |
+| Combination | Use (CCP p742) |
 |---|---|
 | Amoxicillin-clavulanate, or metronidazole-amoxicillin | A. actinomycetemcomitans |
 | Metronidazole-doxycycline | Prevention of **recurrent** periodontitis |
@@ -35946,7 +35946,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Indication:** moderate or severe NUG **with local lymphadenopathy or other systemic signs or symptoms**. Not recommended without these `[CCP p747, p749]`.
 
-| Drug | **CCP Reference** `[CCP p747]` | **ECP Reference** `[ECP p233]` |
+| Drug | **CCP Reference** (CCP p747) | **ECP Reference** (ECP p233) |
 |---|---|---|
 | **Amoxicillin** | 500 mg every **6 hours for 10 days** | 500 mg **thrice daily** |
 | **Penicillin-sensitive: macrolide** | Erythromycin 500 mg every 6 hours | Azithromycin 500 mg once a day for 3 days |
@@ -36521,7 +36521,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 "The periodontal abscess is a localized purulent inflammation of the periodontal tissues." `[CCP p754]`
 
-| Type | Site `[CCP p754]` |
+| Type | Site (CCP p754) |
 |---|---|
 | **Gingival abscess** | Marginal gingival and interdental tissues |
 | **Periodontal abscess** | Contiguous to the periodontal **pocket**; may destroy ligament and alveolar bone |
