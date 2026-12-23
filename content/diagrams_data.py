@@ -14827,6 +14827,177 @@ _SCHEMATICS = {
 <text x="525.333" y="326" font-size="8.5" fill="#1e293b" text-anchor="middle">Dependable; needs a</text>
 <text x="525.333" y="337" font-size="8.5" fill="#1e293b" text-anchor="middle">clear line of sight</text>
 <text x="320" y="370" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three markers must stay visible.  Accuracy needed: about 1 mm in one cubic meter.</text>
+</svg>""",
+    "impl_ch80_biomechanics_overload": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Load on an Implant and Arrangement of Implants (after CCP p1209-p1211)</text>
+<text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Nonaxial load matters most from about 20 degrees</text>
+<text x="105" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Axial load</text>
+<rect x="35" y="170" width="140" height="110" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="35" y="170" width="140" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="35" y="156" width="140" height="14" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<path d="M81,120 Q93,112 105,122 Q117,112 129,120 L119,156 H91 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M94.0,158.0 L88.0,163.4 L94.0,168.8 L88.0,174.2 L94.0,179.7 L88.0,185.1 L94.0,190.5 L88.0,195.9 L94.0,201.3 L88.0,206.8 L94.0,212.2 L88.0,217.6 L94.0,223.0 L88.0,228.4 L94.0,233.8 L88.0,239.2 L94.0,244.7 L88.0,250.1 L96.2,262.0 L113.8,262.0 L122.0,250.1 L116.0,244.7 L122.0,239.2 L116.0,233.8 L122.0,228.4 L116.0,223.0 L122.0,217.6 L116.0,212.2 L122.0,206.8 L116.0,201.3 L122.0,195.9 L116.0,190.5 L122.0,185.1 L116.0,179.7 L122.0,174.2 L116.0,168.8 L122.0,163.4 L116.0,158.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<text x="285" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Nonaxial load</text>
+<rect x="215" y="170" width="140" height="110" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="215" y="170" width="140" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="215" y="156" width="140" height="14" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<path d="M261,120 Q273,112 285,122 Q297,112 309,120 L299,156 H271 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M274.0,158.0 L268.0,163.4 L274.0,168.8 L268.0,174.2 L274.0,179.7 L268.0,185.1 L274.0,190.5 L268.0,195.9 L274.0,201.3 L268.0,206.8 L274.0,212.2 L268.0,217.6 L274.0,223.0 L268.0,228.4 L274.0,233.8 L268.0,239.2 L274.0,244.7 L268.0,250.1 L276.2,262.0 L293.8,262.0 L302.0,250.1 L296.0,244.7 L302.0,239.2 L296.0,233.8 L302.0,228.4 L296.0,223.0 L302.0,217.6 L296.0,212.2 L302.0,206.8 L296.0,201.3 L302.0,195.9 L296.0,190.5 L302.0,185.1 L296.0,179.7 L302.0,174.2 L296.0,168.8 L302.0,163.4 L296.0,158.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<line x1="105" y1="66" x2="105" y2="112" stroke="#15803d" stroke-width="3"/>
+<polygon points="105,112 108.0,105.0 102.0,105.0" fill="#15803d"/>
+<line x1="240" y1="72" x2="276" y2="112" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="276,112 273.5,104.8 269.1,108.8" fill="#b91c1c"/>
+<circle cx="265" cy="176" r="9" fill="none" stroke="#b91c1c" stroke-width="2.4" />
+<circle cx="305" cy="176" r="9" fill="none" stroke="#b91c1c" stroke-width="2.4" />
+<text x="285" y="296" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Stress at the neck</text>
+<text x="105" y="296" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Well tolerated</text>
+<text x="500" y="66" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">In a line: poor against torque</text>
+<rect x="390" y="78" width="220" height="66" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="24" />
+<circle cx="430" cy="111" r="11" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="500" cy="111" r="11" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="570" cy="111" r="11" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M430,111.0 L500,111.0 L570,111.0" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="500" y="180" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Staggered: stable base</text>
+<rect x="390" y="192" width="220" height="66" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="24" />
+<circle cx="430" cy="216" r="11" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="500" cy="234" r="11" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="570" cy="216" r="11" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M430,216.0 L500,234.0 L570,216.0 Z" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="16" y="328" width="108.8" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="70.4" y="353" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Excess load</text>
+<rect x="140.8" y="328" width="108.8" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="195.2" y="347.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Microdamage</text>
+<text x="195.2" y="359.5" font-size="8.5" fill="#1e293b" text-anchor="middle">cracks</text>
+<rect x="265.6" y="328" width="108.8" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5" />
+<text x="320" y="347.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Resorption</text>
+<text x="320" y="359.5" font-size="8.5" fill="#1e293b" text-anchor="middle">remodeling</text>
+<rect x="390.4" y="328" width="108.8" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="444.8" y="347.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bone loss</text>
+<text x="444.8" y="359.5" font-size="8.5" fill="#1e293b" text-anchor="middle">at the neck</text>
+<rect x="515.2" y="328" width="108.8" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="569.6" y="347.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Failure</text>
+<text x="569.6" y="359.5" font-size="8.5" fill="#1e293b" text-anchor="middle">vicious cycle</text>
+<line x1="124.8" y1="350" x2="140.8" y2="350" stroke="#475569" stroke-width="1.6"/>
+<polygon points="140.8,350 133.8,347.0 133.8,353.0" fill="#475569"/>
+<line x1="249.6" y1="350" x2="265.6" y2="350" stroke="#475569" stroke-width="1.6"/>
+<polygon points="265.6,350 258.6,347.0 258.6,353.0" fill="#475569"/>
+<line x1="374.4" y1="350" x2="390.4" y2="350" stroke="#475569" stroke-width="1.6"/>
+<polygon points="390.4,350 383.4,347.0 383.4,353.0" fill="#475569"/>
+<line x1="499.2" y1="350" x2="515.2" y2="350" stroke="#475569" stroke-width="1.6"/>
+<polygon points="515.2,350 508.2,347.0 508.2,353.0" fill="#475569"/>
+<text x="320" y="390" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone contact: posterior maxilla 30 to 60 percent, anterior mandible 65 to 90 percent</text>
+</svg>""",
+    "impl_ch80_edentulous_planning": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">A-P Spread and the Two-Implant Overdenture (after CCP p1213-p1215)</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Cantilever: text p1215 allows half the spread, 10 mm at most; the legend on p1213 prints twice the spread</text>
+<text x="160" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">A. Fixed: A-P spread (from above)</text>
+<text x="475" y="52" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">B. Overdenture (side view)</text>
+<path d="M50,280 V200 Q54,86 160,84 Q266,86 270,200 V280 H222 V204 Q218,134 160,132 Q102,134 98,204 V280 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" />
+<circle cx="74" cy="190" r="10" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="100" cy="128" r="10" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="160" cy="108" r="10" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="220" cy="128" r="10" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="246" cy="190" r="10" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<line x1="110" y1="108" x2="190" y2="108" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="60" y1="200" x2="260" y2="200" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="160" y1="120" x2="160" y2="199" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="160,199 163.0,192.0 157.0,192.0" fill="#b91c1c"/>
+<line x1="160" y1="185" x2="160" y2="109" stroke="#b91c1c" stroke-width="2.2"/>
+<polygon points="160,109 157.0,116.0 163.0,116.0" fill="#b91c1c"/>
+<text x="166" y="164" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">A-P spread</text>
+<line x1="246" y1="206" x2="246" y2="244" stroke="#6d28d9" stroke-width="2.4"/>
+<polygon points="246,244 249.0,237.0 243.0,237.0" fill="#6d28d9"/>
+<text x="160" y="236" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Distal cantilever</text>
+<line x1="206" y1="233" x2="240" y2="230" stroke="#6d28d9" stroke-width="1.4"/>
+<path d="M350,190 Q420,206 520,196 Q580,186 606,160 V262 Q480,284 350,262 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.4" />
+<path d="M346,172 Q420,186 520,178 Q576,170 600,146 L604,158 Q580,184 520,194 Q420,204 348,188 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.2" />
+<path d="M377.0,196.0 L371.0,201.0 L377.0,206.0 L371.0,211.0 L377.0,216.0 L371.0,221.0 L377.0,226.0 L371.0,231.0 L377.0,236.0 L371.0,241.0 L378.4,252.0 L389.6,252.0 L397.0,241.0 L391.0,236.0 L397.0,231.0 L391.0,226.0 L397.0,221.0 L391.0,216.0 L397.0,211.0 L391.0,206.0 L397.0,201.0 L391.0,196.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<circle cx="384" cy="178" r="7" fill="#fbbf24" stroke="#334155" stroke-width="1.2" />
+<text x="384" y="276" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Bar on two</text>
+<text x="384" y="288" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">anterior implants</text>
+<path d="M420,172.0 h24 v-30 q-12,8 -24,0 z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M450,169.6 h24 v-30 q-12,8 -24,0 z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M480,167.2 h24 v-30 q-12,8 -24,0 z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M510,164.8 h24 v-30 q-12,8 -24,0 z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M540,162.4 h24 v-30 q-12,8 -24,0 z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<path d="M570,160.0 h24 v-30 q-12,8 -24,0 z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<line x1="540" y1="88" x2="540" y2="126" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="540,126 543.0,119.0 537.0,119.0" fill="#b91c1c"/>
+<text x="540" y="80" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bite force</text>
+<path d="M392,120 Q360,130 362,164" fill="none" stroke="#15803d" stroke-width="2.4" />
+<line x1="362" y1="156" x2="364" y2="170" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="364,170 366.0,162.6 360.0,163.5" fill="#15803d"/>
+<text x="414" y="114" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Rotates on the bar</text>
+<line x1="520" y1="200" x2="520" y2="226" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="520,226 523.0,219.0 517.0,219.0" fill="#15803d"/>
+<line x1="586" y1="178" x2="586" y2="204" stroke="#15803d" stroke-width="2.4"/>
+<polygon points="586,204 589.0,197.0 583.0,197.0" fill="#15803d"/>
+<text x="520" y="242" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Buccal shelf</text>
+<text x="578" y="222" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Retromolar</text>
+<text x="578" y="233.5" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">pad</text>
+<rect x="16" y="312" width="146" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="89" y="332.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Fixed, maxilla</text>
+<text x="89" y="344.5" font-size="8.5" fill="#1e293b" text-anchor="middle">2 cm spread, 6 or more</text>
+<rect x="170" y="312" width="146" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="243" y="332.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Fixed, mandible</text>
+<text x="243" y="344.5" font-size="8.5" fill="#1e293b" text-anchor="middle">1 cm spread, 4 or more</text>
+<rect x="324" y="312" width="146" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="397" y="332.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Palateless upper</text>
+<text x="397" y="344.5" font-size="8.5" fill="#1e293b" text-anchor="middle">At least four implants</text>
+<rect x="478" y="312" width="146" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="551" y="332.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Atrophic lower</text>
+<text x="551" y="344.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Two-implant overdenture</text>
+</svg>""",
+    "impl_ch80_posterior_overload_prevention": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Posterior Implant Crowns: Safe and Unsafe Designs (after CCP p1216-p1219)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">If the safe rules cannot be met: removable partial denture</text>
+<text x="130" y="52" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">A. Safe crown</text>
+<text x="420" y="52" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">B. Tooth joined to an implant</text>
+<rect x="50" y="184" width="160" height="100" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="50" y="184" width="160" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="50" y="170" width="160" height="14" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<path d="M112.0,172.0 L106.0,177.6 L112.0,183.2 L106.0,188.7 L112.0,194.3 L106.0,199.9 L112.0,205.5 L106.0,211.1 L112.0,216.7 L106.0,222.2 L112.0,227.8 L106.0,233.4 L112.0,239.0 L106.0,244.6 L112.0,250.1 L106.0,255.7 L115.6,268.0 L144.4,268.0 L154.0,255.7 L148.0,250.1 L154.0,244.6 L148.0,239.0 L154.0,233.4 L148.0,227.8 L154.0,222.2 L148.0,216.7 L154.0,211.1 L148.0,205.5 L154.0,199.9 L148.0,194.3 L154.0,188.7 L148.0,183.2 L154.0,177.6 L148.0,172.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M104,120 Q117,114 130,120 Q143,114 156,120 L150,170 H110 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<line x1="130" y1="68" x2="130" y2="112" stroke="#15803d" stroke-width="3"/>
+<polygon points="130,112 133.0,105.0 127.0,105.0" fill="#15803d"/>
+<line x1="104" y1="102" x2="156" y2="102" stroke="#15803d" stroke-width="1.6"/>
+<text x="196" y="104" font-size="9" fill="#15803d" text-anchor="middle">Narrow</text>
+<text x="196" y="115.5" font-size="9" fill="#15803d" text-anchor="middle">table</text>
+<text x="62" y="126" font-size="9" fill="#15803d" text-anchor="middle">Flat</text>
+<text x="62" y="137.5" font-size="9" fill="#15803d" text-anchor="middle">cusps</text>
+<text x="192" y="240" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">10 mm</text>
+<text x="192" y="251.5" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">or more</text>
+<rect x="280" y="184" width="320" height="100" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
+<rect x="280" y="184" width="320" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
+<rect x="280" y="170" width="320" height="14" fill="#fda4af" stroke="#be123c" stroke-width="1.2" rx="0" />
+<path d="M322,184 Q330,250 350,268 Q370,250 378,184 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2" />
+<path d="M328,184 Q334,244 350,258 Q366,244 372,184 Z" fill="#fef3c7" stroke="#334155" stroke-width="1.2" />
+<path d="M517.0,172.0 L511.0,177.2 L517.0,182.5 L511.0,187.7 L517.0,192.9 L511.0,198.2 L517.0,203.4 L511.0,208.6 L517.0,213.9 L511.0,219.1 L517.0,224.3 L511.0,229.6 L517.0,234.8 L511.0,240.0 L517.0,245.3 L511.0,250.5 L519.6,262.0 L540.4,262.0 L549.0,250.5 L543.0,245.3 L549.0,240.0 L543.0,234.8 L549.0,229.6 L543.0,224.3 L549.0,219.1 L543.0,213.9 L549.0,208.6 L543.0,203.4 L549.0,198.2 L543.0,192.9 L549.0,187.7 L543.0,182.5 L549.0,177.2 L543.0,172.0 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2" />
+<path d="M322,128 H558 L548,172 H512 L504,158 H384 L376,184 H324 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+<line x1="350" y1="86" x2="350" y2="124" stroke="#b91c1c" stroke-width="3"/>
+<polygon points="350,124 353.0,117.0 347.0,117.0" fill="#b91c1c"/>
+<line x1="350" y1="192" x2="350" y2="232" stroke="#b91c1c" stroke-width="2.4"/>
+<polygon points="350,232 353.0,225.0 347.0,225.0" fill="#b91c1c"/>
+<text x="350" y="78" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Tooth sinks</text>
+<text x="530" y="116" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Implant does not</text>
+<text x="446" y="148" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Acts as a cantilever</text>
+<circle cx="530" cy="180" r="24" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="16" y="298" width="146" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="89" y="315.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Molar gap</text>
+<text x="89" y="327.5" font-size="8.5" fill="#1e293b" text-anchor="middle">One wide implant</text>
+<rect x="170" y="298" width="146" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
+<text x="243" y="315.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Last molar</text>
+<text x="243" y="327.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Two standard implants</text>
+<rect x="324" y="298" width="146" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5" />
+<text x="397" y="315.5" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Must join a tooth?</text>
+<text x="397" y="327.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Rigid link only</text>
+<rect x="478" y="298" width="146" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5" />
+<text x="551" y="315.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Any doubt</text>
+<text x="551" y="327.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Add a third implant</text>
+<text x="320" y="362" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Anchorage takes about 4 months: clot, vessels, bone cells, woven bone, lamellar bone, remodeling</text>
 </svg>"""
 }
 
@@ -31763,6 +31934,184 @@ FLASHCARDS = {
         {
             "q": "Which cases benefit most?",
             "a": "Complex or difficult ones [CCP p1205]."
+        }
+    ],
+    "impl_ch80_biomechanics_overload": [
+        {
+            "q": "What is the basic rule of implant biomechanics?",
+            "a": "Load-bearing capacity must be greater than the anticipated load [CCP p1208]."
+        },
+        {
+            "q": "Name the two types of overload failure.",
+            "a": "Mechanical and biologic [CCP p1208]."
+        },
+        {
+            "q": "What is the most devastating mechanical failure?",
+            "a": "Fracture of the implant [CCP p1208]."
+        },
+        {
+            "q": "What does implant movement indicate?",
+            "a": "Failure or loss of osseointegration [CCP p1208]."
+        },
+        {
+            "q": "Define bone appositional index.",
+            "a": "The percentage of bone-to-implant contact [CCP p1208]."
+        },
+        {
+            "q": "What is the index in the posterior maxilla?",
+            "a": "30% to 60% [CCP p1208]."
+        },
+        {
+            "q": "What is the index in the anterior mandible?",
+            "a": "65% to 90% [CCP p1208]."
+        },
+        {
+            "q": "Is lateral nerve repositioning advised?",
+            "a": "No, its morbidity is moderately high [CCP p1209]."
+        },
+        {
+            "q": "How many implants for posterior teeth?",
+            "a": "One for every missing tooth [CCP p1209]."
+        },
+        {
+            "q": "Which arrangement resists torque best?",
+            "a": "Nonlinear, staggered or curvilinear [CCP p1209]."
+        },
+        {
+            "q": "Where does nonaxial load concentrate stress?",
+            "a": "In cortical bone around the implant neck [CCP p1209]."
+        },
+        {
+            "q": "From what angle is load magnification a concern?",
+            "a": "20 degrees or more to the long axis [CCP p1211]."
+        },
+        {
+            "q": "Why are posterior cantilevers contraindicated?",
+            "a": "They torque the adjacent implant and cause bone loss [CCP p1210]."
+        },
+        {
+            "q": "Who proposed microdamage as the mechanism of overload?",
+            "a": "Brunski et al. [CCP p1209]."
+        },
+        {
+            "q": "What is tripodization?",
+            "a": "Offsetting the middle of three implants [CCP p1213]."
+        }
+    ],
+    "impl_ch80_edentulous_planning": [
+        {
+            "q": "Define anterior-posterior spread.",
+            "a": "Distance from the middle of the anterior implant to the posterior edge of the most posterior implants [CCP p1213]."
+        },
+        {
+            "q": "What spread is needed for a fixed maxillary prosthesis?",
+            "a": "2 cm with 6 or more implants [CCP p1213]."
+        },
+        {
+            "q": "What spread is needed in the mandible?",
+            "a": "1 cm with 4 or more implants [CCP p1213]."
+        },
+        {
+            "q": "What is combination syndrome?",
+            "a": "Destruction of the premaxilla by natural lower anterior teeth when lower posterior support is missing [CCP p1211-p1212]."
+        },
+        {
+            "q": "How many implants for a palateless maxillary overdenture?",
+            "a": "A minimum of four [CCP p1212]."
+        },
+        {
+            "q": "Name three reasons for a palateless denture.",
+            "a": "Taste and texture, gag reflex, large palatal tori [CCP p1212]."
+        },
+        {
+            "q": "Why is a fixed maxillary prosthesis often unsuitable?",
+            "a": "Resorption leaves poor lip support and a misplaced gingival margin [CCP p1212]."
+        },
+        {
+            "q": "What is the treatment of choice for the atrophic edentulous mandible?",
+            "a": "Two-implant-assisted overdenture [CCP p1214]."
+        },
+        {
+            "q": "Where does the load go in that denture?",
+            "a": "To the retromolar pad and buccal shelf [CCP p1214]."
+        },
+        {
+            "q": "What is ERA?",
+            "a": "Extracoronal resilient attachment [CCP p1214]."
+        },
+        {
+            "q": "Why must implants with individual attachments be parallel?",
+            "a": "For a proper path of insertion and less stress [CCP p1214]."
+        },
+        {
+            "q": "How long may a mandibular distal cantilever be?",
+            "a": "Up to half the A-P spread and not over 10 mm in the text [CCP p1215]."
+        },
+        {
+            "q": "What effect has a fixed lower prosthesis on posterior bone?",
+            "a": "It tends to stop resorption [CCP p1215]."
+        }
+    ],
+    "impl_ch80_posterior_overload_prevention": [
+        {
+            "q": "Where are implant success rates lowest?",
+            "a": "Short-span restorations in the posterior maxilla [CCP p1216]."
+        },
+        {
+            "q": "What is the minimum implant length posteriorly?",
+            "a": "10 mm [CCP p1216]."
+        },
+        {
+            "q": "What was the commonest problem with single mandibular molar implants?",
+            "a": "Loosening of the retaining screw [CCP p1216]."
+        },
+        {
+            "q": "How is that problem solved?",
+            "a": "With a wide-diameter implant [CCP p1216-p1217]."
+        },
+        {
+            "q": "Which crown dimension can the clinician control?",
+            "a": "The buccolingual width [CCP p1216]."
+        },
+        {
+            "q": "How is one missing molar in a distal extension restored?",
+            "a": "With two standard implants close together [CCP p1217]."
+        },
+        {
+            "q": "Give four ways to avoid overload.",
+            "a": "Axial placement, tooth positions, no cantilevers, no short implants [CCP p1218]."
+        },
+        {
+            "q": "What if the strategies cannot be met?",
+            "a": "Make a removable partial denture [CCP p1218]."
+        },
+        {
+            "q": "Why splint implant crowns?",
+            "a": "To share the load [CCP p1218]."
+        },
+        {
+            "q": "Why should implants not be joined to teeth?",
+            "a": "Teeth move and implants do not, giving a cantilever effect [CCP p1219]."
+        },
+        {
+            "q": "If joined, how?",
+            "a": "Rigidly [CCP p1219]."
+        },
+        {
+            "q": "Name two complications of joining them.",
+            "a": "Screw loosening and intrusion of the tooth [CCP p1219]."
+        },
+        {
+            "q": "When may an implant be loaded early?",
+            "a": "In good bone such as the anterior mandible, retaining an overdenture [CCP p1219]."
+        },
+        {
+            "q": "How long does implant anchorage take in humans?",
+            "a": "About 4 months [CCP p1219]."
+        },
+        {
+            "q": "What forms if an implant moves early?",
+            "a": "A fibrous connective tissue capsule [CCP p1219]."
         }
     ]
 }

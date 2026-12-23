@@ -1931,6 +1931,28 @@ Points that do not agree inside **CCP Reference**:
 | **Trackers** | Mechanical, magnetic (impractical), optical (preferred) | `[CCP p1203]` |
 | **Augmented reality** | 3D over the field; no more accurate than 2D | `[CCP p1205]` |
 | **Limits** | Cost, set-up time, training, three visible markers | `[CCP p1205]` |"""
+            },
+            {
+                "title": "83. Implants, Ch 80 Biomechanics & Prosthetic Planning",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Bone appositional index** | Posterior maxilla 30% to 60%; anterior mandible 65% to 90% | `[CCP p1208]` |
+| **Number** | One implant per missing tooth; three or more in the posterior maxilla | `[CCP p1209]` |
+| **Angle** | Trouble from 20 degrees | `[CCP p1211]` |
+| **A-P spread, fixed** | Maxilla 2 cm, 6 or more; mandible 1 cm, 4 or more | `[CCP p1213]` |
+| **Atrophic mandible** | Two-implant overdenture | `[CCP p1214]` |
+| **Minimum length** | 10 mm | `[CCP p1216]` |
+| **Single molar** | Wide diameter; two implants in a distal extension | `[CCP p1217]` |
+| **Tooth-implant link** | Avoid; rigid if needed | `[CCP p1219]` |
+| **Anchorage** | About 4 months | `[CCP p1219]` |
+
+Points that do not agree inside **CCP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Cantilever length | Half the A-P spread, not over 10 mm `[p1215]` | Not more than twice the A-P spread `[p1213]` |
+| Implants in the posterior mandible | One per missing tooth `[p1209]` | As few as two for a segment `[p1213]` |
+| Healing before load | About 4 months `[p1219]` | 2 to 4 months in the mandible `[p1162]` |"""
             }
         ],
         "comparisons": [],

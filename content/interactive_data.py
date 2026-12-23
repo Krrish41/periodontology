@@ -8629,6 +8629,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Cortical screws (CCP p1204)."
             }
         ]
+    },
+    "impl_ch80_biomechanics_overload": {
+        "title": "Spot the Overload Risk",
+        "types": [
+            {
+                "name": "Implant tilted 25 degrees",
+                "badge": "Load magnified",
+                "hemodynamics": "Neck stress",
+                "summary": "Limit is about 20 degrees (CCP p1211)."
+            },
+            {
+                "name": "Distal cantilever pontic",
+                "badge": "Contraindicated",
+                "hemodynamics": "Torque on the last implant",
+                "summary": "Posterior unilateral (CCP p1210)."
+            },
+            {
+                "name": "Three in a line",
+                "badge": "Less stable",
+                "hemodynamics": "Stagger them",
+                "summary": "Resists lateral load (CCP p1209)."
+            },
+            {
+                "name": "Two implants for four molars and premolars",
+                "badge": "Too few",
+                "hemodynamics": "One per tooth",
+                "summary": "Posterior maxilla (CCP p1209)."
+            }
+        ]
+    },
+    "impl_ch80_edentulous_planning": {
+        "title": "Choose the Prosthesis",
+        "types": [
+            {
+                "name": "Atrophic lower ridge",
+                "badge": "Two-implant overdenture",
+                "hemodynamics": "Bar or ball",
+                "summary": "Treatment of choice (CCP p1214)."
+            },
+            {
+                "name": "Gagging on the palate",
+                "badge": "Palateless overdenture",
+                "hemodynamics": "Four implants",
+                "summary": "Adequate spread (CCP p1212)."
+            },
+            {
+                "name": "Poor upper lip support",
+                "badge": "Overdenture",
+                "hemodynamics": "Not fixed",
+                "summary": "Flange fills the lip (CCP p1212)."
+            },
+            {
+                "name": "Wants fixed lower teeth",
+                "badge": "Four to six implants",
+                "hemodynamics": "1 cm spread",
+                "summary": "Implant supported (CCP p1215)."
+            }
+        ]
+    },
+    "impl_ch80_posterior_overload_prevention": {
+        "title": "Posterior Decisions",
+        "types": [
+            {
+                "name": "Missing first molar, sound neighbors",
+                "badge": "Wide implant",
+                "hemodynamics": "10 mm or longer",
+                "summary": "Conservative (CCP p1217)."
+            },
+            {
+                "name": "Missing last molar",
+                "badge": "Two standard implants",
+                "hemodynamics": "Close together",
+                "summary": "Splinted (CCP p1217)."
+            },
+            {
+                "name": "Implant beside a loose tooth",
+                "badge": "Keep separate",
+                "hemodynamics": "Independent crowns",
+                "summary": "No tooth link (CCP p1219)."
+            },
+            {
+                "name": "Bone only 7 mm high",
+                "badge": "Graft or partial denture",
+                "hemodynamics": "Not a short implant",
+                "summary": "Below 10 mm (CCP p1216, p1218)."
+            }
+        ]
     }
 }
 
@@ -21040,6 +21127,187 @@ COMPARISON_PAIRS = [
                 "Calibration, headset stability"
             ]
         ]
+    },
+    {
+        "id": "comp_axial_vs_nonaxial_implant_loading",
+        "title": "Axial vs Nonaxial Implant Loading",
+        "table": [
+            [
+                "**Feature**",
+                "**Axial**",
+                "**Nonaxial**"
+            ],
+            [
+                "**Direction**",
+                "Down the long axis",
+                "At an angle, important from 20 degrees"
+            ],
+            [
+                "**Stress**",
+                "Better tolerated",
+                "Concentrated at the neck"
+            ],
+            [
+                "**Result**",
+                "Bone maintained",
+                "Resorption, higher failure"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mechanical_vs_biologic_overload_failure",
+        "title": "Mechanical vs Biologic Overload Failure",
+        "table": [
+            [
+                "**Feature**",
+                "**Mechanical**",
+                "**Biologic**"
+            ],
+            [
+                "**What fails**",
+                "Screw, component, implant",
+                "Bone-implant contact"
+            ],
+            [
+                "**Sign**",
+                "Loosening, bending, fracture",
+                "Progressive bone loss"
+            ],
+            [
+                "**Worst outcome**",
+                "Implant fracture",
+                "Loss of osseointegration"
+            ]
+        ]
+    },
+    {
+        "id": "comp_implant_assisted_overdenture_vs_implant_supported_fixed_prosthesis",
+        "title": "Implant-Assisted Overdenture vs Implant-Supported Fixed Prosthesis",
+        "table": [
+            [
+                "**Feature**",
+                "**Assisted overdenture**",
+                "**Supported fixed**"
+            ],
+            [
+                "**Load carried by**",
+                "Denture-bearing tissue",
+                "Implants"
+            ],
+            [
+                "**Mandible: implants**",
+                "Two",
+                "Four, five or six"
+            ],
+            [
+                "**Maxilla: implants**",
+                "Four if palateless",
+                "Six or more"
+            ],
+            [
+                "**Lip support**",
+                "Good, from the flange",
+                "Often lacking in the maxilla"
+            ],
+            [
+                "**Hygiene, cost**",
+                "Easier, lower",
+                "Harder, higher"
+            ],
+            [
+                "**Chewing**",
+                "Good",
+                "Only slightly better"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bar_and_clip_vs_individual_attachments",
+        "title": "Bar and Clip vs Individual Attachments",
+        "table": [
+            [
+                "**Feature**",
+                "**Bar and clip**",
+                "**Individual attachments**"
+            ],
+            [
+                "**Connection**",
+                "Two implants joined",
+                "Each implant alone"
+            ],
+            [
+                "**Example**",
+                "Hader clip",
+                "Ball attachment"
+            ],
+            [
+                "**Parallel implants**",
+                "Not stressed",
+                "Essential"
+            ],
+            [
+                "**Simplicity**",
+                "More parts",
+                "Simple"
+            ]
+        ]
+    },
+    {
+        "id": "comp_rigid_vs_nonrigid_tooth_implant_connection",
+        "title": "Rigid vs Nonrigid Tooth-Implant Connection",
+        "table": [
+            [
+                "**Feature**",
+                "**Rigid**",
+                "**Nonrigid or semirigid**"
+            ],
+            [
+                "**Method**",
+                "Screw-retained attachment, cemented coping",
+                "Semiprecision attachment"
+            ],
+            [
+                "**Tooth intrusion**",
+                "Prevented",
+                "Increased"
+            ],
+            [
+                "**Screw loosening**",
+                "Much reduced",
+                "More"
+            ],
+            [
+                "**Advice**",
+                "Only if connection is unavoidable",
+                "Avoid"
+            ]
+        ]
+    },
+    {
+        "id": "comp_implant_vs_three_unit_bridge_for_a_missing_first_molar",
+        "title": "Implant vs Three-Unit Bridge for a Missing First Molar",
+        "table": [
+            [
+                "**Feature**",
+                "**Single implant**",
+                "**Three-unit bridge**"
+            ],
+            [
+                "**Best when neighbors are**",
+                "Sound or lightly restored",
+                "Heavily restored"
+            ],
+            [
+                "**Tooth reduction**",
+                "None",
+                "Both abutments"
+            ],
+            [
+                "**Key point**",
+                "Wide diameter",
+                "Suitable abutments"
+            ]
+        ]
     }
 ]
 
@@ -22639,6 +22907,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Two cameras face the chair.",
         "diagnosis": "Optical tracking with infrared markers.",
         "viva_pearl": "Blocked line of sight stops tracking (CCP p1204)."
+    },
+    {
+        "id": "spot_implant_bar_clip",
+        "title": "Metal Bar Joining Two Lower Front Implants",
+        "clue": "Denture has a plastic clip in the lingual flange.",
+        "diagnosis": "Bar and clip for an implant-assisted overdenture.",
+        "viva_pearl": "The denture rotates on the bar; tissue bears the load (CCP p1214)."
+    },
+    {
+        "id": "spot_implant_neck_saucer_cantilever",
+        "title": "Crater of Bone Loss at the Implant next to a Hanging Pontic",
+        "clue": "Posterior bridge on short implants.",
+        "diagnosis": "Implant overload from a cantilever.",
+        "viva_pearl": "Posterior cantilevers are contraindicated (CCP p1210, p1212)."
     }
 ]
 
