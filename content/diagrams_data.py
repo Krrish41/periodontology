@@ -11444,6 +11444,140 @@ _SCHEMATICS = {
 <text x="475.0" y="341.5" font-size="8.5" fill="#1e293b" text-anchor="middle">HAART: viral load fell, mortality fell by 34%</text>
 <text x="475.0" y="353.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Level 3 became level 1</text>
 <text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Most approved periodontal therapies belong to level 4</text>
+</svg>""",
+    "dx_ch40_types_overall_individual": """<svg viewBox="0 0 640 422" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="422" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Six Types of Prognosis (after CCP p654-p655, ECP p309-p310)</text>
+<rect x="16" y="46" width="98" height="70" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="65.0" y="67.8" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Excellent</text>
+<text x="65.0" y="79.8" font-size="8.5" fill="#1e293b" text-anchor="middle">No bone loss</text>
+<text x="65.0" y="91.2" font-size="8.5" fill="#1e293b" text-anchor="middle">No furcation</text>
+<text x="65.0" y="102.8" font-size="8.5" fill="#1e293b" text-anchor="middle">All factors good</text>
+<rect x="30" y="236" width="70" height="94" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<path d="M50,232 Q42,212 50,202 Q58,196 65,203 Q72,196 80,202 Q88,212 80,232 L76,318 Q72,324 70,316 L67,252 L63,252 L60,316 Q58,324 54,318 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<rect x="118" y="60" width="98" height="70" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.2" rx="5"/>
+<text x="167.0" y="81.8" font-size="9.5" fill="#4d7c0f" text-anchor="middle" font-weight="bold">Good</text>
+<text x="167.0" y="93.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Adequate bone</text>
+<text x="167.0" y="105.2" font-size="8.5" fill="#1e293b" text-anchor="middle">No furcation</text>
+<text x="167.0" y="116.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Maintainable</text>
+<rect x="132" y="236" width="70" height="94" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<path d="M152,232 Q144,212 152,202 Q160,196 167,203 Q174,196 182,202 Q190,212 182,232 L178,318 Q174,324 172,316 L169,252 L165,252 L162,316 Q160,324 156,318 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<rect x="220" y="74" width="98" height="70" fill="#ffffff" stroke="#a16207" stroke-width="1.2" rx="5"/>
+<text x="269.0" y="95.8" font-size="9.5" fill="#a16207" text-anchor="middle" font-weight="bold">Fair</text>
+<text x="269.0" y="107.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Less bone</text>
+<text x="269.0" y="119.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Grade I</text>
+<text x="269.0" y="130.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Some mobility</text>
+<rect x="234" y="247.7" width="70" height="82.30000000000001" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<path d="M254,232 Q246,212 254,202 Q262,196 269,203 Q276,196 284,202 Q292,212 284,232 L280,318 Q276,324 274,316 L271,252 L267,252 L264,316 Q262,324 258,318 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<rect x="322" y="88" width="98" height="70" fill="#ffffff" stroke="#c2410c" stroke-width="1.2" rx="5"/>
+<text x="371.0" y="109.8" font-size="9.5" fill="#c2410c" text-anchor="middle" font-weight="bold">Poor</text>
+<text x="371.0" y="121.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Moderate to</text>
+<text x="371.0" y="133.2" font-size="8.5" fill="#1e293b" text-anchor="middle">advanced loss</text>
+<text x="371.0" y="144.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Grade I and II</text>
+<rect x="336" y="263.3" width="70" height="66.69999999999999" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<path d="M356,232 Q348,212 356,202 Q364,196 371,203 Q378,196 386,202 Q394,212 386,232 L382,318 Q378,324 376,316 L373,252 L369,252 L366,316 Q364,324 360,318 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<rect x="424" y="102" width="98" height="70" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="473.0" y="123.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Questionable</text>
+<text x="473.0" y="135.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Advanced loss</text>
+<text x="473.0" y="147.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Grade II and III</text>
+<text x="473.0" y="158.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Inaccessible</text>
+<rect x="438" y="278.9" width="70" height="51.10000000000002" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<path d="M458,232 Q450,212 458,202 Q466,196 473,203 Q480,196 488,202 Q496,212 488,232 L484,318 Q480,324 478,316 L475,252 L471,252 L468,316 Q466,324 462,318 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<rect x="526" y="116" width="98" height="70" fill="#ffffff" stroke="#7f1d1d" stroke-width="1.2" rx="5"/>
+<text x="575.0" y="137.8" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Hopeless</text>
+<text x="575.0" y="149.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Advanced loss</text>
+<text x="575.0" y="161.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Extraction</text>
+<text x="575.0" y="172.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Uncontrolled</text>
+<rect x="540" y="294.5" width="70" height="35.5" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="1"/>
+<path d="M560,232 Q552,212 560,202 Q568,196 575,203 Q582,196 590,202 Q598,212 590,232 L586,318 Q582,324 580,316 L577,252 L573,252 L570,316 Q568,324 564,318 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<text x="320" y="348" font-size="9.5" fill="#1e293b" text-anchor="middle">Bone level around the tooth falls from left to right (schematic)</text>
+<rect x="16" y="360" width="200" height="34" fill="#dcfce7" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="116" y="381" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Reasonably certain: excellent, good</text>
+<rect x="222" y="360" width="300" height="34" fill="#ffedd5" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="372" y="381" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Provisional until Phase I is evaluated</text>
+<rect x="528" y="360" width="96" height="34" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="576" y="381" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Certain: hopeless</text>
+<text x="320" y="412" font-size="9" fill="#64748b" text-anchor="middle">Order of work: diagnosis, prognosis, treatment plan</text>
+</svg>""",
+    "dx_ch40_factors_in_prognosis": """<svg viewBox="0 0 640 406" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="406" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Factors That Decide Prognosis (after CCP p655-p662, ECP p310-p313)</text>
+<rect x="16" y="46" width="186" height="84" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="109.0" y="74.8" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Overall clinical</text>
+<text x="109.0" y="86.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Age, disease severity</text>
+<text x="109.0" y="98.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque control</text>
+<text x="109.0" y="109.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Compliance</text>
+<rect x="438" y="46" width="186" height="84" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="74.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Systemic, environmental</text>
+<text x="531.0" y="86.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Smoking, systemic disease</text>
+<text x="531.0" y="98.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Genetic factors</text>
+<text x="531.0" y="109.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Stress</text>
+<rect x="16" y="292" width="186" height="84" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="109.0" y="320.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Local</text>
+<text x="109.0" y="332.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque, calculus, margins</text>
+<text x="109.0" y="344.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Anatomy</text>
+<text x="109.0" y="355.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Mobility</text>
+<rect x="438" y="292" width="186" height="84" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="531.0" y="320.8" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Prosthetic, restorative</text>
+<text x="531.0" y="332.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Abutments, caries</text>
+<text x="531.0" y="344.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Nonvital teeth</text>
+<text x="531.0" y="355.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Root resorption</text>
+<rect x="228" y="262" width="184" height="116" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="2"/>
+<path d="M258,170 Q240,96 268,70 Q294,58 320,76 Q346,58 372,70 Q400,96 382,170 L366,336 Q356,352 346,336 L336,226 Q320,204 304,226 L294,336 Q284,352 274,336 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<path d="M258,170 Q240,96 268,70 Q294,58 320,76 Q346,58 372,70 Q400,96 382,170 Q350,176 328,176 L320,208 L312,176 Q290,176 258,170 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
+<circle cx="352" cy="208" r="8" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
+<path d="M273,206 Q283,250 280,300" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<line x1="320" y1="196" x2="214" y2="160" stroke="#0b3a5b" stroke-width="1"/>
+<text x="210" y="156" font-size="9.5" fill="#0b3a5b" text-anchor="end" font-weight="bold">Enamel projection</text>
+<text x="210" y="170" font-size="9" fill="#1e293b" text-anchor="end">28.6% and 17%</text>
+<line x1="361" y1="208" x2="426" y2="166" stroke="#0b3a5b" stroke-width="1"/>
+<text x="430" y="162" font-size="9.5" fill="#0b3a5b" text-anchor="start" font-weight="bold">Enamel pearl</text>
+<text x="430" y="176" font-size="9" fill="#1e293b" text-anchor="start">1.1% to 5.7% of molars</text>
+<line x1="275" y1="236" x2="214" y2="222" stroke="#0b3a5b" stroke-width="1"/>
+<text x="210" y="220" font-size="9.5" fill="#0b3a5b" text-anchor="end" font-weight="bold">Root concavity</text>
+<text x="210" y="234" font-size="9" fill="#1e293b" text-anchor="end">Hard to clean</text>
+<line x1="326" y1="222" x2="426" y2="222" stroke="#0b3a5b" stroke-width="1"/>
+<text x="430" y="220" font-size="9.5" fill="#0b3a5b" text-anchor="start" font-weight="bold">Furcation entrance</text>
+<text x="430" y="234" font-size="9" fill="#1e293b" text-anchor="start">Below curette width in 58%</text>
+<text x="320" y="396" font-size="9" fill="#64748b" text-anchor="middle">Attachment level counts for more than pocket depth</text>
+</svg>""",
+    "dx_ch40_diagnosis_and_prognosis": """<svg viewBox="0 0 640 386" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="386" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Diagnosis to Expected Prognosis (after CCP p662-p664, ECP p314-p315)</text>
+<text x="290" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Excellent</text>
+<text x="366" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Good</text>
+<text x="442" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Fair</text>
+<text x="518" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Poor</text>
+<text x="594" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Questionable</text>
+<line x1="328" y1="66" x2="328" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="404" y1="66" x2="404" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="480" y1="66" x2="480" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="556" y1="66" x2="556" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+<text x="16" y="91" font-size="10.5" fill="#15803d" text-anchor="start" font-weight="bold">Plaque-induced gingivitis</text>
+<line x1="16" y1="104" x2="624" y2="104" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="334" y="75" width="64" height="22" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="11"/>
+<text x="16" y="127" font-size="10.5" fill="#15803d" text-anchor="start" font-weight="bold">Chronic, slight to moderate</text>
+<line x1="16" y1="140" x2="624" y2="140" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="334" y="111" width="64" height="22" fill="#15803d" stroke="#15803d" stroke-width="1.2" rx="11"/>
+<text x="16" y="163" font-size="10.5" fill="#b45309" text-anchor="start" font-weight="bold">Chronic, severe</text>
+<line x1="16" y1="176" x2="624" y2="176" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="147" width="140" height="22" fill="#b45309" stroke="#b45309" stroke-width="1.2" rx="11"/>
+<text x="16" y="199" font-size="10.5" fill="#0369a1" text-anchor="start" font-weight="bold">Localized aggressive, early</text>
+<line x1="16" y1="212" x2="624" y2="212" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="258" y="183" width="64" height="22" fill="#0369a1" stroke="#0369a1" stroke-width="1.2" rx="11"/>
+<text x="16" y="235" font-size="10.5" fill="#0369a1" text-anchor="start" font-weight="bold">Localized aggressive, advanced</text>
+<line x1="16" y1="248" x2="624" y2="248" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="334" y="219" width="64" height="22" fill="#0369a1" stroke="#0369a1" stroke-width="1.2" rx="11"/>
+<text x="16" y="271" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="bold">Generalized aggressive</text>
+<line x1="16" y1="284" x2="624" y2="284" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="255" width="216" height="22" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="11"/>
+<text x="16" y="307" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="bold">With systemic disease</text>
+<line x1="16" y1="320" x2="624" y2="320" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="410" y="291" width="140" height="22" fill="#b91c1c" stroke="#b91c1c" stroke-width="1.2" rx="11"/>
+<text x="16" y="343" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="bold">NUG; fair if repeated</text>
+<line x1="16" y1="356" x2="624" y2="356" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="334" y="327" width="140" height="22" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.2" rx="11"/>
+<text x="320" y="376" font-size="9" fill="#64748b" text-anchor="middle">Expected under ideal conditions: irritants removed, patient cooperative</text>
 </svg>"""
 }
 
@@ -24174,6 +24308,188 @@ FLASHCARDS = {
         {
             "q": "Did chlorhexidine varnish prevent large cavities?",
             "a": "No, despite a 99.9% fall in mutans streptococci [CCP p651-p652]."
+        }
+    ],
+    "dx_ch40_types_overall_individual": [
+        {
+            "q": "Define prognosis.",
+            "a": "Prediction of the probable course, duration and outcome of a disease [CCP p654; ECP p309]."
+        },
+        {
+            "q": "When is prognosis established?",
+            "a": "After the diagnosis and before the treatment plan [CCP p654; ECP p309]."
+        },
+        {
+            "q": "Name the six types of prognosis.",
+            "a": "Excellent, good, fair, poor, questionable and hopeless [CCP p654-p655]."
+        },
+        {
+            "q": "Which types can be set accurately?",
+            "a": "Excellent, good and hopeless [CCP p655]."
+        },
+        {
+            "q": "What is a provisional prognosis?",
+            "a": "One held until Phase I therapy is completed and evaluated [CCP p655; ECP p310]."
+        },
+        {
+            "q": "Which furcation grade fits a fair prognosis?",
+            "a": "Grade I [CCP p654; ECP p309]."
+        },
+        {
+            "q": "Which furcation grades fit a questionable prognosis?",
+            "a": "Grades II and III [CCP p655; ECP p310]."
+        },
+        {
+            "q": "What marks an excellent prognosis?",
+            "a": "No bone loss, excellent gingiva, good cooperation, no systemic factors [CCP p654; ECP p309]."
+        },
+        {
+            "q": "Which is decided first, overall or tooth prognosis?",
+            "a": "Overall [CCP p655; ECP p313]."
+        },
+        {
+            "q": "How does prognosis differ from risk?",
+            "a": "Risk is the chance of getting a disease; prognosis is the outlook once it is present [CCP p654; ECP p309]."
+        },
+        {
+            "q": "Name two factors that affect both risk and prognosis.",
+            "a": "Diabetes and smoking [CCP p654; ECP p309]."
+        },
+        {
+            "q": "Which factor does not affect individual tooth prognosis?",
+            "a": "Age [ECP p315]."
+        },
+        {
+            "q": "With equal bone loss, who may do better?",
+            "a": "The patient with more inflammation [CCP p664]."
+        },
+        {
+            "q": "Can remission be told from exacerbation?",
+            "a": "No accurate method is available [CCP p664]."
+        }
+    ],
+    "dx_ch40_factors_in_prognosis": [
+        {
+            "q": "Name the four groups of prognostic factors.",
+            "a": "Overall clinical, systemic and environmental, local, prosthetic and restorative [CCP p655; ECP p310]."
+        },
+        {
+            "q": "Why is prognosis worse in the younger patient?",
+            "a": "The same destruction occurred in a shorter time [CCP p655; ECP p310]."
+        },
+        {
+            "q": "Is pocket depth or attachment level more important?",
+            "a": "Attachment level [CCP p656; ECP p315]."
+        },
+        {
+            "q": "Which bony defect has the best prognosis?",
+            "a": "Three-wall defect [ECP p315]."
+        },
+        {
+            "q": "What is the prognosis for a smoker with severe periodontitis?",
+            "a": "Poor to hopeless [CCP p656]."
+        },
+        {
+            "q": "What can quitting do in slight to moderate disease?",
+            "a": "Often upgrade the prognosis to good [CCP p656; ECP p311]."
+        },
+        {
+            "q": "How common are cervical enamel projections?",
+            "a": "28.6% of mandibular and 17% of maxillary molars [CCP p659]."
+        },
+        {
+            "q": "Where are most enamel pearls found?",
+            "a": "Maxillary third molars, 75% [CCP p659]."
+        },
+        {
+            "q": "How common is the intermediate bifurcation ridge?",
+            "a": "73% of mandibular first molars [CCP p659]."
+        },
+        {
+            "q": "Which teeth show the palatogingival groove?",
+            "a": "Maxillary lateral incisors, 5.6%, and central incisors, 3.4% [CCP p660]."
+        },
+        {
+            "q": "In what share of first molars is the furcation narrower than a curette?",
+            "a": "58% [CCP p660]."
+        },
+        {
+            "q": "Which furcation has the worst prognosis?",
+            "a": "Maxillary first premolar [CCP p660; ECP p315]."
+        },
+        {
+            "q": "Which root always has a furcal concavity?",
+            "a": "Mesial root of the mandibular first molar, 100% [CCP p661]."
+        },
+        {
+            "q": "Which mobility may be corrected?",
+            "a": "That due to inflammation or trauma from occlusion [CCP p661; ECP p312]."
+        },
+        {
+            "q": "Do treated nonvital teeth have a worse prognosis?",
+            "a": "No, it does not differ from vital teeth [CCP p662; ECP p313]."
+        },
+        {
+            "q": "Name the options when a patient will not cooperate.",
+            "a": "Refuse the case, or extract hopeless and poor teeth and scale the rest [CCP p656; ECP p311]."
+        }
+    ],
+    "dx_ch40_diagnosis_and_prognosis": [
+        {
+            "q": "What is the prognosis of plaque-induced gingivitis?",
+            "a": "Good, if irritants are removed and hygiene is maintained [CCP p662; ECP p314]."
+        },
+        {
+            "q": "On what does the prognosis of drug-influenced enlargement depend?",
+            "a": "Whether an alternative medication can be used [CCP p662; ECP p314]."
+        },
+        {
+            "q": "Name three drugs causing enlargement.",
+            "a": "Phenytoin, cyclosporine and nifedipine [CCP p662; ECP p314]."
+        },
+        {
+            "q": "Which vitamin deficiency may affect gingival prognosis?",
+            "a": "Vitamin C [CCP p663]."
+        },
+        {
+            "q": "What is the prognosis of slight to moderate chronic periodontitis?",
+            "a": "Generally good [CCP p663; ECP p315]."
+        },
+        {
+            "q": "What lowers the prognosis in chronic periodontitis?",
+            "a": "Furcation involvement, increasing mobility and noncompliance [CCP p663; ECP p315]."
+        },
+        {
+            "q": "What is the prognosis of early localized aggressive periodontitis?",
+            "a": "Excellent [CCP p663; ECP p315]."
+        },
+        {
+            "q": "What is the prognosis of generalized aggressive periodontitis?",
+            "a": "Fair, poor or questionable [CCP p663; ECP p315]."
+        },
+        {
+            "q": "What are the two common features of aggressive periodontitis?",
+            "a": "Rapid destruction in a healthy patient and familial aggregation [CCP p663; ECP p315]."
+        },
+        {
+            "q": "What is the prognosis in acquired neutropenia?",
+            "a": "Fair to poor unless corrected [CCP p663]."
+        },
+        {
+            "q": "Which enzyme is low in hypophosphatasia?",
+            "a": "Alkaline phosphatase [CCP p663]."
+        },
+        {
+            "q": "What is the prognosis of NUG?",
+            "a": "Good with control of plaque and secondary factors [CCP p664; ECP p314]."
+        },
+        {
+            "q": "What happens after repeated NUG episodes?",
+            "a": "The prognosis may drop to fair [CCP p664]."
+        },
+        {
+            "q": "What decides prognosis in dermatologic gingival lesions?",
+            "a": "Management of the skin disorder [CCP p663; ECP p314]."
         }
     ]
 }

@@ -151,84 +151,87 @@
 146. [Risk Terminology, Hill's Criteria & Risk Factors for Periodontal Disease: Smoking, Diabetes, Pathogenic Bacteria & Tooth Deposits](#dx_ch38_terminology_risk_factors) - *Diagnosis and Treatment Planning*
 147. [Risk Determinants, Risk Indicators, Risk Markers & Clinical Risk Assessment](#dx_ch38_determinants_clinical_assessment) - *Diagnosis and Treatment Planning*
 148. [Levels of Clinical Significance: Tangible vs Intangible Benefits, Size of Treatment Effect & the Four Levels](#dx_ch39_levels_of_significance) - *Diagnosis and Treatment Planning*
-149. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-150. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-151. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-152. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-153. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-154. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-155. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-156. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-157. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-158. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-159. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-160. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-161. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-162. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-163. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-164. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-165. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-166. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-167. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-168. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-169. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-170. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-171. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-172. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-173. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-174. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-175. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-176. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-177. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-178. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-179. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-180. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-181. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-182. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-183. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-184. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-185. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-186. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-187. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-188. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-189. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-190. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-191. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-192. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-193. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-194. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-195. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-196. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-197. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-198. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-199. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-200. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-201. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-202. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-203. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-204. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-205. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-206. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-207. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-208. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-209. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-210. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-211. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-212. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-213. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-214. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-215. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-216. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-217. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-218. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-219. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-220. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-221. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-222. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-223. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-224. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-225. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-226. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+149. [Prognosis: Definition, Prognosis vs Risk, Types, Overall vs Individual Tooth Prognosis & Reevaluation after Phase I](#dx_ch40_types_overall_individual) - *Diagnosis and Treatment Planning*
+150. [Factors in Determination of Prognosis: Overall Clinical, Systemic & Environmental, Local, Prosthetic & Restorative](#dx_ch40_factors_in_prognosis) - *Diagnosis and Treatment Planning*
+151. [Relationship between Diagnosis & Prognosis: Gingival Diseases, Periodontitis, Systemic & Necrotizing Disease](#dx_ch40_diagnosis_and_prognosis) - *Diagnosis and Treatment Planning*
+152. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+153. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+154. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+155. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+156. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+157. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+158. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+159. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+160. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+161. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+162. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+163. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+164. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+165. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+166. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+167. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+168. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+169. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+170. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+171. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+172. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+173. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+174. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+175. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+176. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+177. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+178. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+179. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+180. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+181. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+182. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+183. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+184. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+185. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+186. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+187. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+188. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+189. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+190. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+191. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+192. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+193. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+194. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+195. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+196. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+197. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+198. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+199. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+200. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+201. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+202. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+203. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+204. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+205. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+206. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+207. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+208. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+209. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+210. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+211. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+212. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+213. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+214. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+215. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+216. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+217. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+218. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+219. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+220. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+221. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+222. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+223. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+224. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+225. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+226. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+227. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+228. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+229. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -30876,6 +30879,520 @@ Draw a two by two grid: tangible and intangible down the side, large and small a
 
 ---
 
+<a id='dx_ch40_types_overall_individual'></a>
+## Prognosis: Definition, Prognosis vs Risk, Types, Overall vs Individual Tooth Prognosis & Reevaluation after Phase I
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Prognosis predicts the probable course, duration and outcome of a disease (CCP p654; ECP p309).
+- It is set after the diagnosis and before the treatment plan (CCP p654; ECP p309).
+- Six types: excellent, good, fair, poor, questionable, hopeless (CCP p654-p655).
+- Only excellent, good and hopeless can be fixed with reasonable accuracy (CCP p655).
+- A provisional prognosis is held until Phase I therapy is completed and evaluated (CCP p655; ECP p310).
+- Overall prognosis concerns the whole dentition; individual tooth prognosis follows and is affected by it (CCP p655; ECP p313).
+- Furcation: grade I fair; I and II poor; II and III questionable (CCP p654-p655).
+- With equal bone loss, the more inflamed patient may have the better prognosis (CCP p664).
+
+> [!TIP]
+> **Clinical Pearl:** When in doubt, call it provisional. Phase I therapy shows both how the tissue heals and whether the patient cooperates (CCP p655).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. What factors are considered in determining the overall prognosis of an individual? (ECP p315, repeated three times)
+2. Define prognosis. Describe its types. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Differences between prognosis and risk. (Predicted)
+2. Reevaluation of prognosis after Phase I therapy. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Hopeless prognosis. (Predicted)
+2. Provisional prognosis. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p315)
+
+- **MCQ 5:** Does not influence individual tooth prognosis: **age** (key d).
+
+
+#### 2. Definition; Prognosis vs Risk
+
+**Prognosis** `[CCP p654]`
+> "The prognosis is a prediction of the probable course, duration, and outcome of a disease based on a general knowledge of the pathogenesis of the disease and the presence of risk factors for the disease."
+
+- Established **after** diagnosis and **before** the treatment plan `[CCP p654; ECP p309]`. It rests on specific information about the disease and its treatment, and may be influenced by the clinician's **previous experience** `[CCP p654]`.
+
+| | Prognosis | Risk |
+|---|---|---|
+| **Deals with** | Course, duration, end of a disease and its response to treatment | Likelihood of getting a disease in a specified period |
+| **Factors** | **Prognostic factors** predict outcome **once disease is present** | **Risk factors** put a person at increased risk **of getting** it |
+
+- ECP Table 30.1 `[ECP p309]`. The two may be the same: **diabetes** and **smoking** raise risk and worsen prognosis `[CCP p654; ECP p309]`.
+
+
+#### 3. Types of Prognosis
+
+`[CCP p654-p655; ECP p309-p310]`
+
+| Type | Bone and tooth | Furcation | Maintenance, cooperation | Systemic or environmental factors |
+|---|---|---|---|---|
+| **Excellent** | **No bone loss**, excellent gingiva | None listed | Good cooperation | None |
+| **Good** | Adequate bone support | None listed | Causes controllable, dentition maintainable, adequate cooperation | None, or **well controlled** |
+| **Fair** | **Less than adequate** bone, some mobility | **Grade I** | Adequate maintenance possible, acceptable cooperation | Limited |
+| **Poor** | **Moderate to advanced** loss, mobility | **Grade I and II** | Difficult areas, doubtful cooperation | Present |
+| **Questionable** | **Advanced** loss, mobility | **Grade II and III** | **Inaccessible** areas | Present |
+| **Hopeless** | Advanced loss, **extraction indicated** | None listed | **Nonmaintainable** areas | **Uncontrolled** |
+
+- Excellent needs all its features; each other type needs **one or more**.
+- **Accuracy:** only excellent, good and hopeless are reasonably certain. Fair, poor and questionable depend on many interacting factors `[CCP p655]`.
+- **Provisional prognosis:** allows treatment of doubtful teeth in the hope of a favorable response `[CCP p655; ECP p310]`.
+
+
+#### 4. Overall vs Individual Tooth Prognosis
+
+`[CCP p655; ECP p313]`
+
+- **Overall** concerns the **dentition as a whole**. It answers:
+
+1. Should treatment be undertaken?
+2. Is treatment likely to succeed?
+3. Can the remaining teeth bear the added burden of a prosthesis?
+
+- **Its factors:** age, current severity, systemic factors, smoking, plaque, calculus and other local factors, compliance, prosthetic possibilities.
+- **Individual tooth** prognosis comes **after** the overall and is affected by it. With a poor overall prognosis, a questionable tooth would probably not be kept.
+- **Its factors:** plaque and calculus, subgingival restorations, anatomic factors, mobility, prosthetic and restorative factors.
+
+
+#### 5. Reevaluation after Phase I Therapy
+
+`[CCP p664; ECP p315]`
+
+- **Clear reduction** in depth and inflammation: favorable, perhaps better prognosis than assumed. **Inflammation not controlled:** overall prognosis may be unfavorable.
+- **Same bone loss, more inflammation:** may be the **better** case, since more of the destruction is due to **local irritants**.
+- Phase I also gives time to control **diabetes and smoking**.
+- Periodontitis is **episodic**. No method tells remission from exacerbation accurately. Active advanced lesions may quickly become hopeless; quiescent ones may be kept for long. Phase I at least temporarily changes the outlook, so **reanalyze** afterwards.
+- **No reliable algorithm** exists for prognosis: clinical judgment, sharpened by reviewing results, is needed.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- Sequence: **diagnosis, prognosis, treatment plan** `[CCP p654]`.
+- Furcations across the types: **I; I and II; II and III** `[CCP p654-p655]`.
+
+
+#### 7. Must-Draw Diagram: Scale of Prognosis
+
+Draw six steps from excellent to hopeless with bone loss and furcation grade on each `[CCP p654-p655]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Overall vs Individual Tooth Prognosis
+
+| Feature | Overall | Individual tooth |
+| --- | --- | --- |
+| **Concerns** | Whole dentition | One tooth |
+| **Order** | First | After the overall |
+| **Patient age** | Counts | Does not (ECP key) |
+| **Main question** | Should treatment be undertaken? | Should this tooth be kept? |
+| **Source** | CCP p655; ECP p313 | CCP p655; ECP p313, p315 |
+
+
+##### Questionable vs Hopeless Prognosis
+
+| Feature | Questionable | Hopeless |
+| --- | --- | --- |
+| **Bone loss** | Advanced | Advanced |
+| **Areas** | Inaccessible | Nonmaintainable |
+| **Systemic factors** | Present | Uncontrolled |
+| **Extraction** | May be delayed by a provisional prognosis | Indicated |
+| **Source** | CCP p655; ECP p310 | CCP p655; ECP p310 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Six-step scale from excellent to hopeless prognosis.
+
+
+### High-Yield Viva Voce Pearls
+- Define prognosis. (Answer: Prediction of the probable course, duration and outcome of a disease [CCP p654; ECP p309].)
+- When is prognosis established? (Answer: After the diagnosis and before the treatment plan [CCP p654; ECP p309].)
+- Name the six types of prognosis. (Answer: Excellent, good, fair, poor, questionable and hopeless [CCP p654-p655].)
+- Which types can be set accurately? (Answer: Excellent, good and hopeless [CCP p655].)
+- What is a provisional prognosis? (Answer: One held until Phase I therapy is completed and evaluated [CCP p655; ECP p310].)
+- Which furcation grade fits a fair prognosis? (Answer: Grade I [CCP p654; ECP p309].)
+- Which furcation grades fit a questionable prognosis? (Answer: Grades II and III [CCP p655; ECP p310].)
+- What marks an excellent prognosis? (Answer: No bone loss, excellent gingiva, good cooperation, no systemic factors [CCP p654; ECP p309].)
+- Which is decided first, overall or tooth prognosis? (Answer: Overall [CCP p655; ECP p313].)
+- How does prognosis differ from risk? (Answer: Risk is the chance of getting a disease; prognosis is the outlook once it is present [CCP p654; ECP p309].)
+- Name two factors that affect both risk and prognosis. (Answer: Diabetes and smoking [CCP p654; ECP p309].)
+- Which factor does not affect individual tooth prognosis? (Answer: Age [ECP p315].)
+- With equal bone loss, who may do better? (Answer: The patient with more inflammation [CCP p664].)
+- Can remission be told from exacerbation? (Answer: No accurate method is available [CCP p664].)
+
+
+---
+
+<a id='dx_ch40_factors_in_prognosis'></a>
+## Factors in Determination of Prognosis: Overall Clinical, Systemic & Environmental, Local, Prosthetic & Restorative
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Four groups: overall clinical, systemic and environmental, local, prosthetic and restorative (CCP p655; ECP p310).
+- For equal destruction, the older patient has the better prognosis (CCP p655; ECP p310).
+- Attachment level matters more than pocket depth (CCP p656).
+- Smokers: fair to poor in slight to moderate disease, poor to hopeless in severe disease (CCP p656).
+- Quitting may upgrade slight to moderate cases to good, severe cases to fair (CCP p656).
+- Cervical enamel projections: 28.6% of mandibular and 17% of maxillary molars (CCP p659).
+- In 58% of first molars the furcation entrance is narrower than a curette (CCP p660).
+- Maxillary first premolar furcations have the worst outlook (CCP p660; ECP p315).
+
+> [!TIP]
+> **Clinical Pearl:** Do not judge a tooth by the probe alone. A deep pocket with little attachment loss beats a shallow one on a root that has lost most of its support (CCP p656).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. What is prognosis? What factors are considered in determining individual prognosis of tooth? (ECP p315, repeated three times)
+
+### Short Essay (5 marks)
+
+1. Effect of smoking on prognosis. (Predicted)
+2. Anatomic factors affecting prognosis. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Cervical enamel projections. (Predicted)
+2. Palatogingival groove. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p315)
+
+- **MCQ 1:** Prognosis is best in **three wall defects** (key c).
+- **MCQ 2:** The worst furcation prognosis: **maxillary first premolar** (key c).
+- **MCQ 3:** Most significant for prognosis of an involved tooth: **attachment loss** (key b).
+- **MCQ 4:** Prognosis is poor when **the patient is uncooperative** (key b).
+
+
+#### 2. Classification of Factors
+
+**Box 40-1** `[CCP p655; ECP p310]`
+
+| Group | Factors |
+|---|---|
+| **Overall clinical** | Patient age, disease severity, plaque control, patient compliance |
+| **Systemic and environmental** | Smoking, systemic disease or condition, genetic factors, stress |
+| **Local** | Plaque and calculus; subgingival restorations; anatomic factors (short tapered roots, cervical enamel projections, enamel pearls, bifurcation ridges, root concavities, developmental grooves, root proximity, furcation involvement); tooth mobility |
+| **Prosthetic and restorative** | Abutment selection, caries, nonvital teeth, root resorption |
+
+
+#### 3. Overall Clinical Factors
+
+**Age:** with comparable attachment and bone, **older** is better. The younger patient lost it in a **shorter time**: aggressive disease, systemic disease or smoking; destruction exceeds natural repair `[CCP p655; ECP p310]`.
+
+**Disease severity:** record **pocket depth, attachment level, bone loss, type of defect** `[CCP p655-p656; ECP p310-p311]`.
+
+| Variable | Rule |
+|---|---|
+| **Pocket depth** | Less important than attachment, but deep pockets are a source of infection |
+| **Attachment level** | Shows root devoid of ligament. Worse if the base is **near the apex** or with **apical disease** (combined endodontic and periodontal therapy may still succeed) |
+| **Bone height** | Decides only extreme cases |
+| **Horizontal loss** | Depends on existing height; regeneration unlikely |
+| **Angular, intrabony** | Depends on contour and **number of walls**; excellent chance if favorable |
+| **One surface worse** | Look at the better surfaces: center of rotation nearer the **crown**, better force distribution, less mobility |
+
+- **No heroic retention:** keeping a hopeless tooth may harm its neighbors; extraction may partly **restore** their bone `[CCP p656; ECP p311]`.
+- **Plaque control:** daily removal by the patient is critical `[CCP p656]`.
+- **Compliance:** if the patient is unwilling or unable, (1) **refuse** the case, or (2) **extract** hopeless and poor teeth and scale and root plane the rest. Tell the patient and **record** it `[CCP p656; ECP p311]`.
+
+
+#### 4. Systemic and Environmental Factors
+
+**Smoking** `[CCP p656; ECP p311]`: may be the most important environmental factor; harms severity **and healing**.
+
+| Disease | Still smoking | After stopping |
+|---|---|---|
+| **Slight to moderate** | Fair to poor | **Good** |
+| **Severe** | Poor to hopeless | **Fair** |
+
+- ECP describes the upgrade as fair to good and poor to fair `[ECP p311]`.
+
+**Systemic disease** `[CCP p656-p658; ECP p311]`
+
+- **Diabetes:** well controlled, compliant, slight to moderate disease: **good**.
+- **Questionable** when surgery is needed but health forbids it. ECP states this for **uncontrolled diabetes**.
+- **Parkinson's disease** and similar limit hygiene; **electric toothbrushes** help.
+
+**Genetic factors** `[CCP p658-p659; ECP p311-p312]`
+
+- **IL-1** polymorphism raises IL-1 beta and the risk of severe generalized chronic periodontitis. **IgG2** titers, neutrophil **Fc gamma RII** receptors and **leukocyte adhesion deficiency type 1** matter in aggressive disease.
+- Genes cannot be altered, but detection helps: early prevention, adjunctive antibiotics or more frequent recall, early intervention in relatives.
+
+**Stress** and substance abuse alter the response `[CCP p659; ECP p312]`.
+
+
+#### 5. Local Factors
+
+**Plaque and calculus:** the **most important** local factor. **Subgingival restorations:** more plaque, inflammation and bone loss; size and duration of overhangs matter `[CCP p659; ECP p312]`.
+
+| Anatomic factor | Facts `[CCP p659-p661]` |
+|---|---|
+| **Short, tapered roots, large crowns** | Poor ratio, less support, injury by occlusal forces |
+| **Cervical enamel projections** | Flat enamel beyond the cementoenamel junction into the furcation; **28.6%** mandibular, **17%** maxillary molars; most often **buccal of maxillary second molars** |
+| **Enamel pearls** | Larger, round; **1.1% to 5.7%** of permanent molars, **75%** in maxillary third molars |
+| **Intermediate bifurcation ridge** | **73%** of mandibular first molars, mesial to distal root |
+| **Root concavities** | Marked on maxillary first premolar, mesiobuccal root of maxillary first molar, both roots of mandibular first molar, mandibular incisors. More attachment area, harder to clean |
+| **Developmental grooves** | Palatogingival: **5.6%** maxillary lateral, **3.4%** central incisors |
+| **Root proximity** | Interproximal access hard |
+| **Furcation** | Entrance narrower than a curette in **58%** of first molars |
+
+- Enamel on the root **interferes with attachment** and with regeneration `[CCP p659; ECP p312]`.
+- **Concavity on the furcal aspect** (Bower) `[CCP p661]`: maxillary first molar mesiobuccal **94%** (mean 0.3 mm), distobuccal **31%**, palatal **17%**; mandibular first molar mesial **100%** (0.7 mm), distal **99%**.
+- **Furcation access** `[CCP p660-p661]`: maxillary **first premolar** usually unfavorable; maxillary molars may improve by **resecting** a buccal root; mandibular first molars and buccal maxillary furcations with good access are better.
+
+**Tooth mobility** `[CCP p661-p662; ECP p312]`
+
+- **Causes:** bone loss, inflammation of the ligament, trauma from occlusion. The last two **may be corrected**; mobility from bone loss is **not likely** to be.
+- One study: pockets on mobile teeth respond less well. Another, with ideal plaque control: healing was similar. **Splinting** may help.
+
+
+#### 6. Prosthetic and Restorative Factors
+
+`[CCP p662; ECP p312-p313]`
+
+- Bone and attachment levels decide whether enough teeth can be saved for function, esthetics or as **abutments**. A **key tooth** may decide fixed or removable prosthesis.
+- With few teeth left, a treatable tooth may be **extracted** if it does not suit the prosthesis.
+- **Abutments** face stricter standards. A tooth with a **post** is more likely to fracture as distal abutment of a distal extension removable denture.
+- **Caries:** judge restoration and endodontics before periodontal treatment.
+- **Root resorption**, idiopathic or orthodontic: jeopardizes stability.
+- **Treated nonvital teeth:** prognosis does **not differ** from vital teeth; new attachment can occur.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- **Three-wall** defect: best `[ECP p315]`.
+- The more mobility is due to **bone loss**, the smaller the chance of restoring stability `[CCP p662]`.
+
+
+#### 8. Must-Draw Diagram: Factors of Prognosis
+
+Draw a molar with enamel projection, pearl, furcation and tapered root, beside the four groups of factors `[CCP p655, p659-p661]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cervical Enamel Projection vs Enamel Pearl
+
+| Feature | Cervical enamel projection | Enamel pearl |
+| --- | --- | --- |
+| **Shape** | Flat extension | Larger, round |
+| **Frequency** | 28.6% mandibular, 17% maxillary molars | 1.1% to 5.7% of molars |
+| **Favorite site** | Buccal, maxillary second molar | Maxillary third molar |
+| **Source** | CCP p659; ECP p312 | CCP p659; ECP p312 |
+
+
+##### Mobility from Inflammation or Trauma vs from Bone Loss
+
+| Feature | Inflammation or trauma | Bone loss |
+| --- | --- | --- |
+| **Correctable** | May be | Not likely |
+| **Prognosis** | Better | Worse |
+| **Source** | CCP p661; ECP p312 | CCP p661-p662; ECP p312 |
+
+
+##### Deep Pocket, Little Loss vs Shallow Pocket, Severe Loss
+
+| Feature | Deep pocket, little attachment loss | Shallow pocket, severe attachment loss |
+| --- | --- | --- |
+| **Support left** | More | Less |
+| **Prognosis** | Better | Worse |
+| **Source** | CCP p656; ECP p310 | CCP p656; ECP p310 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Molar with anatomic risk features beside the four groups of factors.
+
+
+### High-Yield Viva Voce Pearls
+- Name the four groups of prognostic factors. (Answer: Overall clinical, systemic and environmental, local, prosthetic and restorative [CCP p655; ECP p310].)
+- Why is prognosis worse in the younger patient? (Answer: The same destruction occurred in a shorter time [CCP p655; ECP p310].)
+- Is pocket depth or attachment level more important? (Answer: Attachment level [CCP p656; ECP p315].)
+- Which bony defect has the best prognosis? (Answer: Three-wall defect [ECP p315].)
+- What is the prognosis for a smoker with severe periodontitis? (Answer: Poor to hopeless [CCP p656].)
+- What can quitting do in slight to moderate disease? (Answer: Often upgrade the prognosis to good [CCP p656; ECP p311].)
+- How common are cervical enamel projections? (Answer: 28.6% of mandibular and 17% of maxillary molars [CCP p659].)
+- Where are most enamel pearls found? (Answer: Maxillary third molars, 75% [CCP p659].)
+- How common is the intermediate bifurcation ridge? (Answer: 73% of mandibular first molars [CCP p659].)
+- Which teeth show the palatogingival groove? (Answer: Maxillary lateral incisors, 5.6%, and central incisors, 3.4% [CCP p660].)
+- In what share of first molars is the furcation narrower than a curette? (Answer: 58% [CCP p660].)
+- Which furcation has the worst prognosis? (Answer: Maxillary first premolar [CCP p660; ECP p315].)
+- Which root always has a furcal concavity? (Answer: Mesial root of the mandibular first molar, 100% [CCP p661].)
+- Which mobility may be corrected? (Answer: That due to inflammation or trauma from occlusion [CCP p661; ECP p312].)
+- Do treated nonvital teeth have a worse prognosis? (Answer: No, it does not differ from vital teeth [CCP p662; ECP p313].)
+- Name the options when a patient will not cooperate. (Answer: Refuse the case, or extract hopeless and poor teeth and scale the rest [CCP p656; ECP p311].)
+
+
+---
+
+<a id='dx_ch40_diagnosis_and_prognosis'></a>
+## Relationship between Diagnosis & Prognosis: Gingival Diseases, Periodontitis, Systemic & Necrotizing Disease
+**Category:** Diagnosis and Treatment Planning | **Standard:** 10-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Age, severity, genetics and systemic disease serve both diagnosis and prognosis (CCP p662; ECP p313).
+- Plaque-induced gingivitis: good, if irritants go and the patient cooperates (CCP p662; ECP p314).
+- Drug-influenced enlargement depends on finding an alternative drug (CCP p662; ECP p314).
+- Chronic periodontitis, slight to moderate: generally good; severe or noncompliant: fair to poor (CCP p663).
+- Localized aggressive periodontitis found early: excellent (CCP p663; ECP p315).
+- Generalized aggressive periodontitis: fair, poor or questionable (CCP p663; ECP p315).
+- Periodontitis with systemic disease: fair to poor (CCP p663; ECP p314).
+- NUG: good; repeated episodes may lower it to fair (CCP p664).
+
+> [!TIP]
+> **Clinical Pearl:** Localized aggressive periodontitis sounds grim, yet caught early it carries an excellent prognosis. The strong antibody response keeps it local (CCP p663).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the prognosis of the various periodontal diseases. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Prognosis of aggressive periodontitis. (Predicted)
+2. Prognosis of gingival diseases. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Prognosis of drug-influenced gingival enlargement. (Predicted)
+2. Prognosis of necrotizing ulcerative gingivitis. (Predicted)
+
+
+#### 2. Why Diagnosis Suggests Prognosis
+
+- Age, severity, genetic susceptibility and systemic disease are criteria for both. So each diagnosis has an **expected prognosis under ideal conditions** `[CCP p662; ECP p313]`.
+
+
+#### 3. Prognosis in Gingival Disease
+
+`[CCP p662-p663; ECP p314]`
+
+| Disease | Prognosis depends on |
+|---|---|
+| **Plaque only** | **Good**, if irritants and plaque-retentive factors are removed, contours are healthy and hygiene is good. May occur on a periodontium with no loss or **nonprogressing** loss |
+| **Modified by systemic factors** (puberty, menstruation, pregnancy, diabetes, blood dyscrasias) | Plaque control **and** correction of the systemic factor. Little plaque may give marked inflammation |
+| **Drug-influenced enlargement** (phenytoin, cyclosporine, nifedipine) | An **alternative drug**. Plaque control limits but does not prevent it; surgery is usually needed; it recurs if the drug continues |
+| **Oral contraceptive associated** | Plaque control and whether the contraceptive is continued |
+| **Malnutrition** | Little evidence except severe **vitamin C** deficiency: severity, duration, reversal by supplements |
+| **Infections** (bacterial, fungal, viral) | Elimination of the infectious source |
+| **Dermatologic** (lichen planus, pemphigoid, pemphigus vulgaris, erythema multiforme, lupus erythematosus) | Management of the skin disorder |
+| **Allergic, toxic, foreign body, trauma** | Elimination of the cause |
+
+- ECP Table 30.2 leaves the prognosis box for the last row **empty**; the answer above is from CCP `[ECP p314; CCP p663]`.
+- In early experimental vitamin C deficiency, inflammation and bleeding were **independent of plaque** `[CCP p663]`.
+
+
+#### 4. Prognosis in Chronic and Aggressive Periodontitis
+
+| Form | Features | Prognosis |
+|---|---|---|
+| **Chronic, slight to moderate** | Slow; known local factors | Generally **good** if inflammation is controlled `[CCP p663; ECP p315]` |
+| **Chronic, severe** | Furcation, increasing mobility, noncompliance | **Fair to poor** `[CCP p663]` |
+| **Localized aggressive, early** | Around **puberty**; first molars and incisors; strong antibody response | **Excellent** with hygiene and systemic antibiotics `[CCP p663; ECP p315]` |
+| **Localized aggressive, advanced** | More loss | Can still be **good** with debridement, local and systemic antibiotics, regenerative therapy `[CCP p663; ECP p315]` |
+| **Generalized aggressive** | Usually under **30**; generalized interproximal loss; poor antibody response; often smokers | **Fair, poor or questionable**; consider systemic antibiotics `[CCP p663; ECP p315]` |
+
+- **Common to both aggressive forms:** (1) **rapid** loss in an otherwise healthy patient; (2) **familial aggregation**. Few deposits, but raised A. actinomycetemcomitans or P. gingivalis; phagocyte abnormalities; hyperresponsive monocytes `[CCP p663]`.
+- ECP says severe chronic disease is downgraded "from fair to poor" `[ECP p315]`; CCP says "to fair to poor" `[CCP p663]`.
+
+
+#### 5. Periodontitis with Systemic Disease
+
+`[CCP p663; ECP p314]`
+
+1. **Hematologic:** leukemia, acquired neutropenias.
+2. **Genetic:** familial and cyclic neutropenia, Down syndrome, Papillon-Lefevre syndrome, hypophosphatasia.
+
+- **Fair to poor** in: neutropenia unless corrected; leukocyte adhesion deficiency; **hypophosphatasia** (low alkaline phosphatase, early loss of teeth); **Ehlers-Danlos** syndrome.
+
+
+#### 6. Necrotizing Periodontal Disease
+
+`[CCP p663-p664; ECP p314]`
+
+- **NUG** (gingiva only): plaque plus stress, smoking, poor nutrition. Controlled: **good**. Tissue loss is not reversible; repeated episodes: **fair**.
+- **NUP** (ligament and bone too): in healthy patients, control plaque and secondary factors; in **HIV** and other immunocompromised patients, the systemic problem as well.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- Best: localized aggressive caught **early**, excellent `[CCP p663]`.
+- Papillon-Lefevre, Down, neutropenia: **fair to poor** `[ECP p314]`.
+
+
+#### 8. Must-Draw Diagram: Diagnosis to Prognosis
+
+Draw a chart with diagnoses down the side and the expected range of prognosis as bars `[CCP p662-p664]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Localized vs Generalized Aggressive Periodontitis: Prognosis
+
+| Feature | Localized | Generalized |
+| --- | --- | --- |
+| **Age** | Around puberty | Usually under 30 |
+| **Antibody response** | Strong | Poor |
+| **Prognosis** | Excellent if early, good if advanced and treated | Fair, poor or questionable |
+| **Source** | CCP p663; ECP p315 | CCP p663; ECP p315 |
+
+
+##### NUG vs NUP: Prognosis
+
+| Feature | NUG | NUP |
+| --- | --- | --- |
+| **Tissues** | Gingiva | Ligament and bone also |
+| **Prognosis** | Good; fair if repeated | Depends on local, secondary and systemic control |
+| **Source** | CCP p663-p664 | CCP p664; ECP p314 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Bars showing the expected prognosis for each periodontal diagnosis.
+
+
+### High-Yield Viva Voce Pearls
+- What is the prognosis of plaque-induced gingivitis? (Answer: Good, if irritants are removed and hygiene is maintained [CCP p662; ECP p314].)
+- On what does the prognosis of drug-influenced enlargement depend? (Answer: Whether an alternative medication can be used [CCP p662; ECP p314].)
+- Name three drugs causing enlargement. (Answer: Phenytoin, cyclosporine and nifedipine [CCP p662; ECP p314].)
+- Which vitamin deficiency may affect gingival prognosis? (Answer: Vitamin C [CCP p663].)
+- What is the prognosis of slight to moderate chronic periodontitis? (Answer: Generally good [CCP p663; ECP p315].)
+- What lowers the prognosis in chronic periodontitis? (Answer: Furcation involvement, increasing mobility and noncompliance [CCP p663; ECP p315].)
+- What is the prognosis of early localized aggressive periodontitis? (Answer: Excellent [CCP p663; ECP p315].)
+- What is the prognosis of generalized aggressive periodontitis? (Answer: Fair, poor or questionable [CCP p663; ECP p315].)
+- What are the two common features of aggressive periodontitis? (Answer: Rapid destruction in a healthy patient and familial aggregation [CCP p663; ECP p315].)
+- What is the prognosis in acquired neutropenia? (Answer: Fair to poor unless corrected [CCP p663].)
+- Which enzyme is low in hypophosphatasia? (Answer: Alkaline phosphatase [CCP p663].)
+- What is the prognosis of NUG? (Answer: Good with control of plaque and secondary factors [CCP p664; ECP p314].)
+- What happens after repeated NUG episodes? (Answer: The prognosis may drop to fair [CCP p664].)
+- What decides prognosis in dermatologic gingival lesions? (Answer: Management of the skin disorder [CCP p663; ECP p314].)
+
+
+---
+
 <a id='nonsurg_ch49_phase_i_objectives_sequence'></a>
 ## Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures
 **Category:** Nonsurgical Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -49214,6 +49731,31 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 - Large effect: **odds ratio 0.25 or smaller** `[CCP p650]`.
 - ECP has no chapter on this; it prints only the question `[ECP p308]`.
+
+
+#### 63. Diagnosis, Ch 40 Prognosis: Types, Numbers & Conflicts
+
+| Type | Bone | Furcation | Source |
+|---|---|---|---|
+| **Excellent** | No loss | None listed | `[CCP p654]` |
+| **Good** | Adequate | None listed | `[CCP p654]` |
+| **Fair** | Less than adequate | I | `[CCP p654]` |
+| **Poor** | Moderate to advanced loss | I and II | `[CCP p654-p655]` |
+| **Questionable** | Advanced loss | II and III | `[CCP p655]` |
+| **Hopeless** | Advanced loss, extract | None listed | `[CCP p655]` |
+
+| Parameter | Value | Source |
+|---|---|---|
+| Enamel projections | **28.6%** mandibular, **17%** maxillary molars | `[CCP p659]` |
+| Enamel pearls | **1.1% to 5.7%**; 75% maxillary third molars | `[CCP p659]` |
+| Bifurcation ridge | **73%** of mandibular first molars | `[CCP p659]` |
+| Furcation narrower than curette | **58%** of first molars | `[CCP p660]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Smoker, severe disease | Poor to hopeless `[p656]` | Range not given; upgrade "poor to fair" on quitting `[p311]` | CCP is fuller |
+| When surgery cannot be done | Questionable because of the patient's health in general `[p658]` | Uncontrolled diabetes `[p311]` | Both kept |
+| Severe chronic periodontitis | Downgraded to fair to poor `[p663]` | From fair to poor `[p315]` | Wording differs |
 
 
 ### High-Yield Viva Voce Pearls

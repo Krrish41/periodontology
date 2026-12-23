@@ -1511,6 +1511,30 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 - Large effect: **odds ratio 0.25 or smaller** `[CCP p650]`.
 - ECP has no chapter on this; it prints only the question `[ECP p308]`."""
+            },
+            {
+                "title": "63. Diagnosis, Ch 40 Prognosis: Types, Numbers & Conflicts",
+                "content": """| Type | Bone | Furcation | Source |
+|---|---|---|---|
+| **Excellent** | No loss | None listed | `[CCP p654]` |
+| **Good** | Adequate | None listed | `[CCP p654]` |
+| **Fair** | Less than adequate | I | `[CCP p654]` |
+| **Poor** | Moderate to advanced loss | I and II | `[CCP p654-p655]` |
+| **Questionable** | Advanced loss | II and III | `[CCP p655]` |
+| **Hopeless** | Advanced loss, extract | None listed | `[CCP p655]` |
+
+| Parameter | Value | Source |
+|---|---|---|
+| Enamel projections | **28.6%** mandibular, **17%** maxillary molars | `[CCP p659]` |
+| Enamel pearls | **1.1% to 5.7%**; 75% maxillary third molars | `[CCP p659]` |
+| Bifurcation ridge | **73%** of mandibular first molars | `[CCP p659]` |
+| Furcation narrower than curette | **58%** of first molars | `[CCP p660]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Smoker, severe disease | Poor to hopeless `[p656]` | Range not given; upgrade "poor to fair" on quitting `[p311]` | CCP is fuller |
+| When surgery cannot be done | Questionable because of the patient's health in general `[p658]` | Uncontrolled diabetes `[p311]` | Both kept |
+| Severe chronic periodontitis | Downgraded to fair to poor `[p663]` | From fair to poor `[p315]` | Wording differs |"""
             }
         ],
         "comparisons": [],

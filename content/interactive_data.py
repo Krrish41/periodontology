@@ -6534,6 +6534,123 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Small pocket reduction (CCP p652)."
             }
         ]
+    },
+    "dx_ch40_types_overall_individual": {
+        "title": "Types of Prognosis",
+        "types": [
+            {
+                "name": "Excellent",
+                "badge": "No bone loss",
+                "hemodynamics": "No furcation listed",
+                "summary": "All favorable (CCP p654)."
+            },
+            {
+                "name": "Good",
+                "badge": "Adequate bone",
+                "hemodynamics": "Systemic factors controlled",
+                "summary": "Maintainable (CCP p654)."
+            },
+            {
+                "name": "Fair",
+                "badge": "Some mobility",
+                "hemodynamics": "Grade I",
+                "summary": "Acceptable cooperation (CCP p654)."
+            },
+            {
+                "name": "Poor",
+                "badge": "Moderate to advanced loss",
+                "hemodynamics": "Grade I and II",
+                "summary": "Doubtful cooperation (CCP p654-p655)."
+            },
+            {
+                "name": "Questionable",
+                "badge": "Advanced loss",
+                "hemodynamics": "Grade II and III",
+                "summary": "Inaccessible areas (CCP p655)."
+            },
+            {
+                "name": "Hopeless",
+                "badge": "Advanced loss",
+                "hemodynamics": "Extraction",
+                "summary": "Uncontrolled factors (CCP p655)."
+            }
+        ]
+    },
+    "dx_ch40_factors_in_prognosis": {
+        "title": "Anatomic Factors in Numbers",
+        "types": [
+            {
+                "name": "Enamel projection",
+                "badge": "28.6% and 17%",
+                "hemodynamics": "Furcation",
+                "summary": "Blocks attachment (CCP p659)."
+            },
+            {
+                "name": "Enamel pearl",
+                "badge": "1.1% to 5.7%",
+                "hemodynamics": "Maxillary third molar",
+                "summary": "Round (CCP p659)."
+            },
+            {
+                "name": "Bifurcation ridge",
+                "badge": "73%",
+                "hemodynamics": "Mandibular first molar",
+                "summary": "Mesial to distal (CCP p659)."
+            },
+            {
+                "name": "Palatogingival groove",
+                "badge": "5.6%",
+                "hemodynamics": "Maxillary lateral",
+                "summary": "Plaque trap (CCP p660)."
+            },
+            {
+                "name": "Furcation entrance",
+                "badge": "58%",
+                "hemodynamics": "First molars",
+                "summary": "Narrower than a curette (CCP p660)."
+            }
+        ]
+    },
+    "dx_ch40_diagnosis_and_prognosis": {
+        "title": "Diagnosis and Expected Prognosis",
+        "types": [
+            {
+                "name": "Plaque gingivitis",
+                "badge": "Good",
+                "hemodynamics": "Cooperation",
+                "summary": "Reversible (CCP p662)."
+            },
+            {
+                "name": "Chronic, moderate",
+                "badge": "Good",
+                "hemodynamics": "Local factors",
+                "summary": "Control inflammation (CCP p663)."
+            },
+            {
+                "name": "Localized aggressive",
+                "badge": "Excellent if early",
+                "hemodynamics": "Antibiotics",
+                "summary": "Strong antibody (CCP p663)."
+            },
+            {
+                "name": "Generalized aggressive",
+                "badge": "Fair to questionable",
+                "hemodynamics": "Poor antibody",
+                "summary": "Under 30 (CCP p663)."
+            },
+            {
+                "name": "Systemic disease",
+                "badge": "Fair to poor",
+                "hemodynamics": "Host defect",
+                "summary": "Treat the disease (CCP p663)."
+            },
+            {
+                "name": "NUG",
+                "badge": "Good",
+                "hemodynamics": "Secondary factors",
+                "summary": "Fair if repeated (CCP p664)."
+            }
+        ]
     }
 }
 
@@ -14666,6 +14783,183 @@ COMPARISON_PAIRS = [
                 "Small pocket depth reduction"
             ]
         ]
+    },
+    {
+        "id": "comp_overall_vs_individual_tooth_prognosis",
+        "title": "Overall vs Individual Tooth Prognosis",
+        "table": [
+            [
+                "**Feature**",
+                "**Overall**",
+                "**Individual tooth**"
+            ],
+            [
+                "**Concerns**",
+                "Whole dentition",
+                "One tooth"
+            ],
+            [
+                "**Order**",
+                "First",
+                "After the overall"
+            ],
+            [
+                "**Patient age**",
+                "Counts",
+                "Does not (ECP key)"
+            ],
+            [
+                "**Main question**",
+                "Should treatment be undertaken?",
+                "Should this tooth be kept?"
+            ]
+        ]
+    },
+    {
+        "id": "comp_questionable_vs_hopeless_prognosis",
+        "title": "Questionable vs Hopeless Prognosis",
+        "table": [
+            [
+                "**Feature**",
+                "**Questionable**",
+                "**Hopeless**"
+            ],
+            [
+                "**Bone loss**",
+                "Advanced",
+                "Advanced"
+            ],
+            [
+                "**Areas**",
+                "Inaccessible",
+                "Nonmaintainable"
+            ],
+            [
+                "**Systemic factors**",
+                "Present",
+                "Uncontrolled"
+            ],
+            [
+                "**Extraction**",
+                "May be delayed by a provisional prognosis",
+                "Indicated"
+            ]
+        ]
+    },
+    {
+        "id": "comp_cervical_enamel_projection_vs_enamel_pearl",
+        "title": "Cervical Enamel Projection vs Enamel Pearl",
+        "table": [
+            [
+                "**Feature**",
+                "**Cervical enamel projection**",
+                "**Enamel pearl**"
+            ],
+            [
+                "**Shape**",
+                "Flat extension",
+                "Larger, round"
+            ],
+            [
+                "**Frequency**",
+                "28.6% mandibular, 17% maxillary molars",
+                "1.1% to 5.7% of molars"
+            ],
+            [
+                "**Favorite site**",
+                "Buccal, maxillary second molar",
+                "Maxillary third molar"
+            ]
+        ]
+    },
+    {
+        "id": "comp_mobility_from_inflammation_or_trauma_vs_from_bone_loss",
+        "title": "Mobility from Inflammation or Trauma vs from Bone Loss",
+        "table": [
+            [
+                "**Feature**",
+                "**Inflammation or trauma**",
+                "**Bone loss**"
+            ],
+            [
+                "**Correctable**",
+                "May be",
+                "Not likely"
+            ],
+            [
+                "**Prognosis**",
+                "Better",
+                "Worse"
+            ]
+        ]
+    },
+    {
+        "id": "comp_deep_pocket_little_loss_vs_shallow_pocket_severe_loss",
+        "title": "Deep Pocket, Little Loss vs Shallow Pocket, Severe Loss",
+        "table": [
+            [
+                "**Feature**",
+                "**Deep pocket, little attachment loss**",
+                "**Shallow pocket, severe attachment loss**"
+            ],
+            [
+                "**Support left**",
+                "More",
+                "Less"
+            ],
+            [
+                "**Prognosis**",
+                "Better",
+                "Worse"
+            ]
+        ]
+    },
+    {
+        "id": "comp_localized_vs_generalized_aggressive_periodontitis_prognosis",
+        "title": "Localized vs Generalized Aggressive Periodontitis: Prognosis",
+        "table": [
+            [
+                "**Feature**",
+                "**Localized**",
+                "**Generalized**"
+            ],
+            [
+                "**Age**",
+                "Around puberty",
+                "Usually under 30"
+            ],
+            [
+                "**Antibody response**",
+                "Strong",
+                "Poor"
+            ],
+            [
+                "**Prognosis**",
+                "Excellent if early, good if advanced and treated",
+                "Fair, poor or questionable"
+            ]
+        ]
+    },
+    {
+        "id": "comp_nug_vs_nup_prognosis",
+        "title": "NUG vs NUP: Prognosis",
+        "table": [
+            [
+                "**Feature**",
+                "**NUG**",
+                "**NUP**"
+            ],
+            [
+                "**Tissues**",
+                "Gingiva",
+                "Ligament and bone also"
+            ],
+            [
+                "**Prognosis**",
+                "Good; fair if repeated",
+                "Depends on local, secondary and systemic control"
+            ]
+        ]
     }
 ]
 
@@ -15964,6 +16258,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "Large and small across, tangible and intangible down.",
         "diagnosis": "Four levels of clinical significance.",
         "viva_pearl": "Level 1 is tangible and large (CCP p650)."
+    },
+    {
+        "id": "spot_palatogingival_groove_prognosis",
+        "title": "Groove on the Palatal Side of an Upper Lateral Incisor",
+        "clue": "A narrow deep pocket follows it.",
+        "diagnosis": "Palatogingival groove.",
+        "viva_pearl": "Seen in 5.6% of maxillary laterals; worsens prognosis (CCP p660-p661)."
+    },
+    {
+        "id": "spot_enamel_pearl_furcation",
+        "title": "Round Enamel Bead in the Furcation",
+        "clue": "Mostly on upper third molars.",
+        "diagnosis": "Enamel pearl.",
+        "viva_pearl": "Prevents attachment (CCP p659)."
+    },
+    {
+        "id": "spot_short_tapered_roots",
+        "title": "Large Crown on a Short Tapered Root",
+        "clue": "The bone may still be moderate.",
+        "diagnosis": "Poor crown-to-root ratio.",
+        "viva_pearl": "Prognosis is poor (CCP p659-p660)."
     }
 ]
 
