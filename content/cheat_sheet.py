@@ -1535,6 +1535,22 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Smoker, severe disease | Poor to hopeless `[p656]` | Range not given; upgrade "poor to fair" on quitting `[p311]` | CCP is fuller |
 | When surgery cannot be done | Questionable because of the patient's health in general `[p658]` | Uncontrolled diabetes `[p311]` | Both kept |
 | Severe chronic periodontitis | Downgraded to fair to poor `[p663]` | From fair to poor `[p315]` | Wording differs |"""
+            },
+            {
+                "title": "64. Diagnosis, Ch 41 Treatment Plan: Phases & Decisions",
+                "content": """| Phase | Name | Main work | Source |
+|---|---|---|---|
+| **Preliminary** | Emergency | Abscess, hopeless teeth | `[CCP p668; ECP p333]` |
+| **I** | Nonsurgical, etiotropic | Plaque control, scaling, root planing, caries, occlusion | `[CCP p668; ECP p333]` |
+| **II** | Surgical | Flaps, grafts, implants, endodontics | `[CCP p668; ECP p333-p334]` |
+| **III** | Restorative | Final restorations, prostheses | `[CCP p668; ECP p334]` |
+| **IV** | Maintenance | Recall, starts after Phase I | `[CCP p667-p668]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Name of Phase I | Nonsurgical `[p667-p668]` | Etiotropic `[p333]` | Same phase |
+| Number of the restorative phase | III in text, II printed in Box 41-1 `[p667-p668]` | III `[p334]` | Misprint in the CCP box |
+| Endodontic therapy | In Phase II `[p668]` | Not listed | CCP adds it |"""
             }
         ],
         "comparisons": [],

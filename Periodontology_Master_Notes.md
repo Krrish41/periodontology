@@ -154,84 +154,86 @@
 149. [Prognosis: Definition, Prognosis vs Risk, Types, Overall vs Individual Tooth Prognosis & Reevaluation after Phase I](#dx_ch40_types_overall_individual) - *Diagnosis and Treatment Planning*
 150. [Factors in Determination of Prognosis: Overall Clinical, Systemic & Environmental, Local, Prosthetic & Restorative](#dx_ch40_factors_in_prognosis) - *Diagnosis and Treatment Planning*
 151. [Relationship between Diagnosis & Prognosis: Gingival Diseases, Periodontitis, Systemic & Necrotizing Disease](#dx_ch40_diagnosis_and_prognosis) - *Diagnosis and Treatment Planning*
-152. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-153. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-154. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-155. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-156. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-157. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-158. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-159. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-160. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-161. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-162. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-163. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-164. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-165. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-166. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-167. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-168. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-169. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-170. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-171. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-172. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-173. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-174. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-175. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-176. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-177. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-178. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-179. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-180. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-181. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-182. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-183. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-184. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-185. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-186. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-187. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-188. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-189. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-190. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-191. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-192. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-193. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-194. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-195. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-196. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-197. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-198. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-199. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-200. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-201. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-202. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-203. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-204. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-205. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-206. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-207. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-208. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-209. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-210. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-211. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-212. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-213. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-214. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-215. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-216. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-217. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-218. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-219. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-220. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-221. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-222. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-223. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-224. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-225. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-226. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-227. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-228. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-229. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+152. [The Treatment Plan: Aim, Decisions, Extracting or Preserving a Tooth & Explaining the Plan to the Patient](#dx_ch41_plan_extract_or_preserve) - *Diagnosis and Treatment Planning*
+153. [Phases of Periodontal Therapy: Preliminary, Phase I to Phase IV, Reevaluation & Preferred Sequence](#dx_ch41_phases_and_sequence) - *Diagnosis and Treatment Planning*
+154. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+155. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+156. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+157. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+158. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+159. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+160. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+161. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+162. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+163. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+164. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+165. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+166. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+167. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+168. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+169. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+170. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+171. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+172. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+173. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+174. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+175. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+176. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+177. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+178. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+179. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+180. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+181. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+182. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+183. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+184. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+185. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+186. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+187. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+188. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+189. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+190. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+191. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+192. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+193. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+194. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+195. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+196. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+197. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+198. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+199. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+200. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+201. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+202. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+203. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+204. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+205. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+206. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+207. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+208. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+209. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+210. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+211. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+212. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+213. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+214. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+215. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+216. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+217. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+218. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+219. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+220. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+221. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+222. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+223. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+224. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+225. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+226. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+227. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+228. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+229. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+230. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+231. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -31393,6 +31395,355 @@ Draw a chart with diagnoses down the side and the expected range of prognosis as
 
 ---
 
+<a id='dx_ch41_plan_extract_or_preserve'></a>
+## The Treatment Plan: Aim, Decisions, Extracting or Preserving a Tooth & Explaining the Plan to the Patient
+**Category:** Diagnosis and Treatment Planning | **Standard:** 10-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- The treatment plan is the blueprint for case management (CCP p666; ECP p333).
+- Its aim is total treatment: all procedures coordinated for a well-functioning dentition in a healthy periodontium (CCP p666; ECP p333).
+- Except for emergencies, no treatment starts before the plan is made (CCP p666).
+- The primary goal is elimination of gingival inflammation and its causes (CCP p666).
+- Success is measured in years of healthy function, not in number of teeth kept (CCP p666).
+- Extract a tooth if painfully mobile, a source of acute abscesses during therapy, or of no use in the plan (CCP p667).
+- A tooth may be kept temporarily for posterior stops or anterior esthetics (CCP p667).
+- Tell the patient the diagnosis plainly, start positively and present one plan (CCP p667-p668).
+
+> [!TIP]
+> **Clinical Pearl:** Open the conversation with the teeth you can keep, not the ones you must take out. A list of extractions confirms the patient's fear that the mouth is hopeless (CCP p668).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Short Essay (5 marks)
+
+1. Write a short note on the treatment plan. (ECP p334, repeated once)
+2. Indications for extraction or temporary retention of a tooth in periodontal therapy. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Total treatment. (Predicted)
+2. How is a treatment plan explained to the patient? (Predicted)
+
+### Printed Multiple Choice Questions (ECP p334-p335)
+
+- **MCQ 1:** The tissue response to oral hygiene is best assessed by **reduced tendency to bleed on probing the gingival margin** (key c).
+- **MCQ 2:** Pocket depth 5 mm with recession 3 mm: loss of attachment **8 mm** (key a).
+- **MCQ 3:** The pocket is measured from the **base of the pocket to the free gingival margin** (key b).
+- **MCQ 4:** Standard well-tolerated force for evaluating pockets: **0.75 N** (key b).
+- **MCQ 5:** Drug that does **not** influence periodontal treatment planning: **diphenhydramine** (key c). The others listed are dexamethasone, dicoumarol and nitroglycerine.
+
+
+#### 2. Definition and Aim
+
+**Treatment plan** `[CCP p666]`
+> "The treatment plan is the blueprint for case management."
+
+**Aim** `[CCP p666]`
+> "The aim of the treatment plan is total treatment, that is, the coordination of all treatment procedures for the purpose of creating a well-functioning dentition in a healthy periodontal environment."
+
+- Made **after** diagnosis and prognosis. Unforeseen events may change it, but except for **emergencies** no treatment starts before it is established `[CCP p666]`.
+
+**Decisions it involves** `[CCP p666]`
+
+1. Teeth to be retained or extracted.
+2. Pocket therapy, surgical or nonsurgical.
+3. Occlusal correction: before, during or after pocket therapy.
+4. Implant therapy.
+5. Temporary restorations.
+6. Final restorations, and abutments if a fixed prosthesis is used.
+7. Orthodontic consultation; endodontic therapy.
+8. Esthetic considerations.
+9. Sequence of therapy.
+
+
+#### 3. Master Plan for Total Treatment
+
+- **Primary goal:** eliminate inflammation and correct what causes and perpetuates it: root irritants, pockets, gingival contours, mucogingival relationships, caries, faulty restorations `[CCP p666]`.
+- **Also consider** `[CCP p667]`:
+
+| Area | Point |
+|---|---|
+| **Esthetics** | Valued differently by age, gender, profession, social status; must not jeopardize health |
+| **Implants** | May be better than a questionable tooth |
+| **Consultation** | Orthodontist and prosthodontist in complex cases |
+| **Occlusion** | Adjustment, restorative, prosthetic and orthodontic work, splinting, bruxism and clenching habits |
+| **Systemic conditions** | May need precautions or change the response; involve the physician |
+| **Supportive care** | Hygiene instruction and regular checkups of periodontium and restorations |
+
+
+#### 4. Extracting or Preserving a Tooth
+
+- Value is measured in **years of healthy functioning of the entire dentition**, not number of teeth. No **heroic** attempt should endanger the rest `[CCP p666]`.
+- **Borderline** teeth add little and become sources of annoyance `[CCP p667]`.
+
+**Extract when** `[CCP p667]`
+
+1. It is so **mobile** that function is painful.
+2. It can cause **acute abscesses** during therapy.
+3. It has **no use** in the overall plan.
+
+**Retain temporarily when** `[CCP p667]`
+
+1. It maintains **posterior stops** until a prosthesis replaces it.
+2. It maintains posterior stops while **implants** are placed nearby; extract when the implant is exposed.
+3. It is in the **anterior esthetic** area, if neighbors are not jeopardized; avoids a temporary appliance.
+
+- Hopeless teeth can also be removed **during periodontal surgery** of neighboring teeth, saving appointments `[CCP p667]`.
+
+
+#### 5. Explaining the Plan to the Patient
+
+`[CCP p667-p668]`
+
+- **Be specific:** "You have gingivitis" or "You have periodontitis," then explain it, its treatment and prognosis. Avoid "trouble with your gums."
+- **Begin positively:** talk about teeth that can be kept. Do not dwell on loose ones.
+- **Present the plan as a unit:** not separate items to choose from. Restorations matter as much as removing pockets.
+
+**Why doing nothing is unwise** `[CCP p668-p669]`
+
+1. Periodontal disease is an **infection** and a risk factor for stroke, cardiovascular disease, pulmonary disease, diabetes and premature low-birth-weight babies, in some cases as dangerous as **smoking**.
+2. Restorations or bridges on **untreated** teeth are not feasible.
+3. Neglect loses the involved teeth and **shortens the life** of others.
+
+- Treatable: treat **promptly**. Not treatable: extract as promptly `[CCP p669]`.
+- Patients unconcerned about losing teeth are generally **not good candidates** `[CCP p669]`.
+
+
+#### 6. Viva Pearls & Rapid Review
+
+- **C-reactive protein** is one measure of systemic inflammation `[CCP p669]`.
+- Order: diagnosis, prognosis, **plan**, treatment `[CCP p666]`.
+
+
+#### 7. Must-Draw Diagram: Keep, Keep for Now, or Extract
+
+Draw three columns with one tooth each: retain, retain temporarily, extract `[CCP p666-p667]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Extract vs Retain Temporarily
+
+| Feature | Extract | Retain temporarily |
+| --- | --- | --- |
+| **Reasons** | Painful mobility, acute abscesses, no use | Posterior stops, anterior esthetics |
+| **When removed** | Early, or during nearby surgery | After treatment or implant exposure |
+| **Condition** | Harms the plan | Must not jeopardize adjacent teeth |
+| **Source** | CCP p667 | CCP p667 |
+
+
+##### Good vs Poor Way to Tell the Patient
+
+| Feature | Say | Avoid |
+| --- | --- | --- |
+| **Diagnosis** | You have periodontitis | You have trouble with your gums |
+| **Opening** | Teeth that can be kept | Teeth to be extracted |
+| **Plan** | One unit | Gums now, restorations later |
+| **Source** | CCP p667-p668 | CCP p667-p668 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Three columns: retain, retain temporarily, extract.
+
+
+### High-Yield Viva Voce Pearls
+- Define treatment plan. (Answer: The blueprint for case management [CCP p666; ECP p333].)
+- What is the aim of the treatment plan? (Answer: Total treatment [CCP p666; ECP p333].)
+- What may be treated before the plan is made? (Answer: Emergencies only [CCP p666].)
+- What is the primary goal of the plan? (Answer: Elimination of gingival inflammation and the conditions that cause it [CCP p666].)
+- How is the value of periodontal treatment measured? (Answer: In years of healthy function of the entire dentition [CCP p666].)
+- Name three indications for extraction. (Answer: Painful mobility, acute abscesses during therapy, no use in the plan [CCP p667].)
+- Why keep a hopeless posterior tooth for a time? (Answer: To maintain posterior stops [CCP p667].)
+- When is a tooth kept beside an implant removed? (Answer: When the implant is exposed [CCP p667].)
+- Why keep a hopeless anterior tooth for a time? (Answer: Esthetics, avoiding a temporary appliance [CCP p667].)
+- How should the talk with the patient begin? (Answer: On a positive note, with the teeth that can be retained [CCP p668].)
+- Name systemic diseases linked with periodontal disease. (Answer: Stroke, cardiovascular disease, pulmonary disease and diabetes [CCP p668].)
+- Which blood marker reflects systemic inflammation? (Answer: C-reactive protein [CCP p669].)
+- Which drug does not affect periodontal treatment planning in the printed question? (Answer: Diphenhydramine [ECP p335].)
+- Which patients are poor candidates for treatment? (Answer: Those not concerned about losing their teeth [CCP p669].)
+
+
+---
+
+<a id='dx_ch41_phases_and_sequence'></a>
+## Phases of Periodontal Therapy: Preliminary, Phase I to Phase IV, Reevaluation & Preferred Sequence
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Preliminary phase: emergencies and extraction of hopeless teeth (CCP p668; ECP p333).
+- Phase I is nonsurgical or etiotropic: it removes the causes (CCP p667-p668; ECP p333).
+- Phase II is surgical, including implants and endodontic therapy (CCP p668).
+- Phase III is restorative: final restorations and prostheses (CCP p668; ECP p334).
+- Phase IV is maintenance (CCP p668; ECP p334).
+- The order of work is not the order of numbers: IV follows I at once (CCP p667).
+- Surgical and restorative phases are done while the patient is on maintenance (CCP p667).
+- Reevaluate tissue response and compliance after each phase (CCP p669; ECP p334).
+
+> [!TIP]
+> **Clinical Pearl:** Maintenance is numbered fourth but starts second. If you wait for the crowns before recall begins, disease returns under your new work (CCP p667).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the phases of periodontal therapy and their preferred sequence. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Write a short note on maintenance care. (ECP p334, repeated twice)
+2. Write a short note on etiotropic phase. (ECP p334, repeated once)
+
+### Brief Answers (2-3 marks)
+
+1. Preliminary phase. (Predicted)
+2. Objectives of reevaluation. (Predicted)
+
+
+#### 2. Preliminary (Emergency) Phase
+
+`[CCP p668; ECP p333]`
+
+- **Emergencies:** dental or periapical, **periodontal**, other. ECP names dental or periapical abscess and periodontal abscess.
+- **Extraction of hopeless teeth** with provisional replacement if needed; may be postponed to a convenient time.
+
+
+#### 3. Phase I: Nonsurgical (Etiotropic)
+
+**Aim:** eliminate the **etiologic factors**; if successful, it **stops progression** of dental and periodontal disease `[CCP p667]`.
+
+`[CCP p668; ECP p333]`
+
+1. **Plaque control** and patient education.
+2. **Diet control** (in rampant caries).
+3. **Removal of calculus and root planing**.
+4. Correction of restorative and prosthetic **irritational factors**.
+5. **Excavation of caries**; restoration temporary or final, by prognosis and location.
+6. **Antimicrobial therapy**, local or systemic.
+7. **Occlusal therapy**.
+8. **Minor orthodontic movement**.
+9. **Provisional splinting** and prosthesis.
+
+- **Then recheck:** pocket depth and gingival inflammation; plaque, calculus, caries.
+
+
+#### 4. Phase II: Surgical
+
+CCP: periodontal therapy including **implants**; **endodontic therapy** `[CCP p668]`. ECP lists the procedures `[ECP p333-p334]`:
+
+| Group | Procedures |
+|---|---|
+| **Pocket reduction or elimination** | Gingivectomy, periodontal flap surgery, regenerative procedures |
+| **Periodontal plastic surgery** | Root coverage (connective tissue and epithelial grafts); widening attached gingiva |
+| **Preprosthetic surgery** | Crown lengthening with or without osseous recontouring; ridge augmentation |
+| **Osseous surgery** | Resective and regenerative |
+| **Implant surgery** | Guided bone regeneration, implant placement, sinus lift |
+
+- Ends with reevaluation `[ECP p334]`.
+
+
+#### 5. Phase III: Restorative
+
+`[CCP p668; ECP p334]`
+
+- Final restorations; fixed and removable prostheses; evaluation of response to restorative procedures; periodontal examination.
+- CCP's box prints "Phase II Therapy" for this phase; its text calls it **Phase III** `[CCP p667-p668]`.
+
+
+#### 6. Phase IV: Maintenance
+
+`[CCP p668; ECP p334]`
+
+- **Periodic recall**, checking: (1) plaque and calculus; (2) gingival condition: pockets, inflammation; (3) occlusion and tooth mobility; (4) other pathologic changes.
+- **Purpose:** preserve the results and prevent deterioration and recurrence `[CCP p667]`.
+- Interval set by the **patient's needs**; includes hygiene instruction and the status of restorations `[CCP p667]`.
+
+
+#### 7. Preferred Sequence
+
+**Figure 41-1; Flowchart 33.1** `[CCP p668; ECP p334]`
+
+1. **Emergency** phase.
+2. **Nonsurgical (etiotropic)** phase, Phase I.
+3. **Maintenance** phase, Phase IV, immediately.
+4. **Surgical** (II) and **restorative** (III) phases, entered from maintenance and returning to it; surgical leads to restorative.
+
+- The sequence covers the vast majority of cases but may vary `[CCP p667]`.
+
+
+#### 8. Objectives of Reevaluation
+
+`[ECP p334]`
+
+1. **Tissue response:** gingival inflammation, pocket depth, mobility.
+2. **Patient compliance:** plaque and bleeding index; review of oral hygiene index.
+3. **Plan** further therapy.
+
+- CCP: reevaluate at the end of **each phase** and modify the plan if needed `[CCP p669]`.
+
+
+#### 9. Viva Pearls & Rapid Review
+
+- **Etiotropic** means aimed at the cause: Phase **I** `[CCP p667; ECP p333]`.
+- Implant placement: Phase **II** `[CCP p668; ECP p334]`.
+
+
+#### 10. Must-Draw Diagram: Preferred Sequence of Therapy
+
+Draw emergency, nonsurgical and maintenance phases down the page, with surgical and restorative phases linked to maintenance by two-way arrows `[CCP p668; ECP p334]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Phase I vs Phase II Therapy
+
+| Feature | Phase I | Phase II |
+| --- | --- | --- |
+| **Other name** | Nonsurgical, etiotropic | Surgical |
+| **Aim** | Remove causes | Repair and improve tissues, rebuild lost structures |
+| **Includes** | Scaling, root planing, plaque control | Flaps, grafts, implants |
+| **Source** | CCP p667-p668; ECP p333 | CCP p667-p668; ECP p333-p334 |
+
+
+##### Phase III vs Phase IV Therapy
+
+| Feature | Phase III | Phase IV |
+| --- | --- | --- |
+| **Name** | Restorative | Maintenance |
+| **Work** | Final restorations, prostheses | Periodic rechecking |
+| **Starts** | After surgery, during maintenance | Immediately after Phase I |
+| **Source** | CCP p667-p668; ECP p334 | CCP p667-p668; ECP p334 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Emergency, nonsurgical, maintenance, with surgical and restorative phases linked by two-way arrows.
+
+
+### High-Yield Viva Voce Pearls
+- Name the phases of periodontal therapy. (Answer: Preliminary, nonsurgical, surgical, restorative and maintenance [CCP p668; ECP p333-p334].)
+- What is the etiotropic phase? (Answer: Phase I, nonsurgical therapy aimed at the causes [CCP p667; ECP p333].)
+- Which phase follows Phase I? (Answer: Phase IV, maintenance [CCP p667-p668; ECP p334].)
+- Which phase includes implant placement? (Answer: Phase II, surgical [CCP p668; ECP p334].)
+- Which phase includes final restorations? (Answer: Phase III [CCP p668; ECP p334].)
+- In which phase is occlusal therapy done? (Answer: Phase I [CCP p668; ECP p333].)
+- In which phase is minor orthodontic movement done? (Answer: Phase I [CCP p668; ECP p333].)
+- When are hopeless teeth extracted? (Answer: In the preliminary phase, or later if convenient [CCP p668; ECP p333].)
+- What is checked in maintenance? (Answer: Plaque, calculus, pockets, inflammation, occlusion, mobility [CCP p668; ECP p334].)
+- Why is maintenance begun early? (Answer: To preserve results and prevent recurrence [CCP p667].)
+- What are the objectives of reevaluation? (Answer: Assess tissue response and compliance, and plan further therapy [ECP p334].)
+- Where does crown lengthening belong? (Answer: Preprosthetic surgery, Phase II [ECP p334].)
+- What does successful Phase I therapy do? (Answer: It stops progression of dental and periodontal disease [CCP p667].)
+
+
+---
+
 <a id='nonsurg_ch49_phase_i_objectives_sequence'></a>
 ## Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures
 **Category:** Nonsurgical Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -49756,6 +50107,23 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Smoker, severe disease | Poor to hopeless `[p656]` | Range not given; upgrade "poor to fair" on quitting `[p311]` | CCP is fuller |
 | When surgery cannot be done | Questionable because of the patient's health in general `[p658]` | Uncontrolled diabetes `[p311]` | Both kept |
 | Severe chronic periodontitis | Downgraded to fair to poor `[p663]` | From fair to poor `[p315]` | Wording differs |
+
+
+#### 64. Diagnosis, Ch 41 Treatment Plan: Phases & Decisions
+
+| Phase | Name | Main work | Source |
+|---|---|---|---|
+| **Preliminary** | Emergency | Abscess, hopeless teeth | `[CCP p668; ECP p333]` |
+| **I** | Nonsurgical, etiotropic | Plaque control, scaling, root planing, caries, occlusion | `[CCP p668; ECP p333]` |
+| **II** | Surgical | Flaps, grafts, implants, endodontics | `[CCP p668; ECP p333-p334]` |
+| **III** | Restorative | Final restorations, prostheses | `[CCP p668; ECP p334]` |
+| **IV** | Maintenance | Recall, starts after Phase I | `[CCP p667-p668]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Name of Phase I | Nonsurgical `[p667-p668]` | Etiotropic `[p333]` | Same phase |
+| Number of the restorative phase | III in text, II printed in Box 41-1 `[p667-p668]` | III `[p334]` | Misprint in the CCP box |
+| Endodontic therapy | In Phase II `[p668]` | Not listed | CCP adds it |
 
 
 ### High-Yield Viva Voce Pearls

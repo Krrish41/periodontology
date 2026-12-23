@@ -6651,6 +6651,64 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Fair if repeated (CCP p664)."
             }
         ]
+    },
+    "dx_ch41_plan_extract_or_preserve": {
+        "title": "Tooth Decisions",
+        "types": [
+            {
+                "name": "Retain",
+                "badge": "Minimal doubt",
+                "hemodynamics": "Wide safety margin",
+                "summary": "Basis of the plan (CCP p666-p667)."
+            },
+            {
+                "name": "Retain temporarily",
+                "badge": "Posterior stops",
+                "hemodynamics": "Until replaced",
+                "summary": "Also anterior esthetics (CCP p667)."
+            },
+            {
+                "name": "Extract",
+                "badge": "Painful mobility",
+                "hemodynamics": "Acute abscess",
+                "summary": "No use in plan (CCP p667)."
+            }
+        ]
+    },
+    "dx_ch41_phases_and_sequence": {
+        "title": "Phases of Therapy",
+        "types": [
+            {
+                "name": "Preliminary",
+                "badge": "Emergencies",
+                "hemodynamics": "Hopeless teeth",
+                "summary": "First (CCP p668)."
+            },
+            {
+                "name": "Phase I",
+                "badge": "Etiotropic",
+                "hemodynamics": "Scaling, plaque control",
+                "summary": "Stops progression (CCP p667-p668)."
+            },
+            {
+                "name": "Phase IV",
+                "badge": "Maintenance",
+                "hemodynamics": "Recall",
+                "summary": "Starts right after Phase I (CCP p667)."
+            },
+            {
+                "name": "Phase II",
+                "badge": "Surgical",
+                "hemodynamics": "Flaps, implants",
+                "summary": "From maintenance (CCP p667-p668)."
+            },
+            {
+                "name": "Phase III",
+                "badge": "Restorative",
+                "hemodynamics": "Final prosthesis",
+                "summary": "After surgery (CCP p667-p668)."
+            }
+        ]
     }
 }
 
@@ -14960,6 +15018,110 @@ COMPARISON_PAIRS = [
                 "Depends on local, secondary and systemic control"
             ]
         ]
+    },
+    {
+        "id": "comp_extract_vs_retain_temporarily",
+        "title": "Extract vs Retain Temporarily",
+        "table": [
+            [
+                "**Feature**",
+                "**Extract**",
+                "**Retain temporarily**"
+            ],
+            [
+                "**Reasons**",
+                "Painful mobility, acute abscesses, no use",
+                "Posterior stops, anterior esthetics"
+            ],
+            [
+                "**When removed**",
+                "Early, or during nearby surgery",
+                "After treatment or implant exposure"
+            ],
+            [
+                "**Condition**",
+                "Harms the plan",
+                "Must not jeopardize adjacent teeth"
+            ]
+        ]
+    },
+    {
+        "id": "comp_good_vs_poor_way_to_tell_the_patient",
+        "title": "Good vs Poor Way to Tell the Patient",
+        "table": [
+            [
+                "**Feature**",
+                "**Say**",
+                "**Avoid**"
+            ],
+            [
+                "**Diagnosis**",
+                "You have periodontitis",
+                "You have trouble with your gums"
+            ],
+            [
+                "**Opening**",
+                "Teeth that can be kept",
+                "Teeth to be extracted"
+            ],
+            [
+                "**Plan**",
+                "One unit",
+                "Gums now, restorations later"
+            ]
+        ]
+    },
+    {
+        "id": "comp_phase_i_vs_phase_ii_therapy",
+        "title": "Phase I vs Phase II Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Phase I**",
+                "**Phase II**"
+            ],
+            [
+                "**Other name**",
+                "Nonsurgical, etiotropic",
+                "Surgical"
+            ],
+            [
+                "**Aim**",
+                "Remove causes",
+                "Repair and improve tissues, rebuild lost structures"
+            ],
+            [
+                "**Includes**",
+                "Scaling, root planing, plaque control",
+                "Flaps, grafts, implants"
+            ]
+        ]
+    },
+    {
+        "id": "comp_phase_iii_vs_phase_iv_therapy",
+        "title": "Phase III vs Phase IV Therapy",
+        "table": [
+            [
+                "**Feature**",
+                "**Phase III**",
+                "**Phase IV**"
+            ],
+            [
+                "**Name**",
+                "Restorative",
+                "Maintenance"
+            ],
+            [
+                "**Work**",
+                "Final restorations, prostheses",
+                "Periodic rechecking"
+            ],
+            [
+                "**Starts**",
+                "After surgery, during maintenance",
+                "Immediately after Phase I"
+            ]
+        ]
     }
 ]
 
@@ -16279,6 +16441,13 @@ SPOTTER_HOTSPOTS = [
         "clue": "The bone may still be moderate.",
         "diagnosis": "Poor crown-to-root ratio.",
         "viva_pearl": "Prognosis is poor (CCP p659-p660)."
+    },
+    {
+        "id": "spot_two_way_arrows_maintenance",
+        "title": "Flowchart with Two-Way Arrows at the Center",
+        "clue": "Surgical and restorative phases both return to it.",
+        "diagnosis": "Maintenance phase, Phase IV.",
+        "viva_pearl": "It starts right after Phase I (CCP p667-p668)."
     }
 ]
 

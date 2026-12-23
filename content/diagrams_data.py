@@ -11578,6 +11578,89 @@ _SCHEMATICS = {
 <line x1="16" y1="356" x2="624" y2="356" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="334" y="327" width="140" height="22" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.2" rx="11"/>
 <text x="320" y="376" font-size="9" fill="#64748b" text-anchor="middle">Expected under ideal conditions: irritants removed, patient cooperative</text>
+</svg>""",
+    "dx_ch41_plan_extract_or_preserve": """<svg viewBox="0 0 640 408" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="408" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Keep, Keep for Now, or Extract (after CCP p666-p668)</text>
+<text x="112" y="56" font-size="12.5" fill="#15803d" text-anchor="middle" font-weight="bold">Retain</text>
+<rect x="52" y="118" width="120" height="100" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="2"/>
+<g transform="rotate(0 112 174)"><path d="M94,114 Q84,90 94,78 Q103,71 112,80 Q121,71 130,78 Q140,90 130,114 L125,192 Q121,200 118,190 L115,132 L109,132 L106,190 Q103,200 99,192 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/></g>
+<rect x="16" y="232" width="192" height="76" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="112.0" y="256.8" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Retain</text>
+<text x="112.0" y="268.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Minimal doubt</text>
+<text x="112.0" y="280.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Wide margin of safety</text>
+<text x="112.0" y="291.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Basis of the whole plan</text>
+<text x="320" y="56" font-size="12.5" fill="#b45309" text-anchor="middle" font-weight="bold">Retain temporarily</text>
+<rect x="260" y="158" width="120" height="60" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="2"/>
+<g transform="rotate(0 320 174)"><path d="M302,114 Q292,90 302,78 Q311,71 320,80 Q329,71 338,78 Q348,90 338,114 L333,192 Q329,200 326,190 L323,132 L317,132 L314,190 Q311,200 307,192 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/></g>
+<rect x="224" y="232" width="192" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="256.8" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Retain temporarily</text>
+<text x="320.0" y="268.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Posterior stops until replaced</text>
+<text x="320.0" y="280.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Beside an implant until exposed</text>
+<text x="320.0" y="291.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Anterior esthetics</text>
+<text x="528" y="56" font-size="12.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Extract</text>
+<rect x="468" y="186" width="120" height="32" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="2"/>
+<g transform="rotate(9 528 174)"><path d="M510,114 Q500,90 510,78 Q519,71 528,80 Q537,71 546,78 Q556,90 546,114 L541,192 Q537,200 534,190 L531,132 L525,132 L522,190 Q519,200 515,192 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/></g>
+<rect x="432" y="232" width="192" height="76" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="528.0" y="256.8" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Extract</text>
+<text x="528.0" y="268.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Mobility makes function painful</text>
+<text x="528.0" y="280.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Acute abscesses in therapy</text>
+<text x="528.0" y="291.8" font-size="8.5" fill="#1e293b" text-anchor="middle">No use in the plan</text>
+<path d="M476,120 Q462,104 476,88" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<path d="M582,120 Q596,104 582,88" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<rect x="16" y="324" width="300" height="56" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="166.0" y="344.5" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tell the patient</text>
+<text x="166.0" y="356.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Name the disease; start with teeth to be kept;</text>
+<text x="166.0" y="368.0" font-size="8.5" fill="#1e293b" text-anchor="middle">one plan, not a menu</text>
+<rect x="326" y="324" width="298" height="56" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="475.0" y="344.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Doing nothing</text>
+<text x="475.0" y="356.5" font-size="8.5" fill="#1e293b" text-anchor="middle">An infection with systemic risks</text>
+<text x="475.0" y="368.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Shortens the life of the other teeth</text>
+<text x="320" y="398" font-size="9" fill="#64748b" text-anchor="middle">Success is counted in years of healthy function, not in number of teeth</text>
+</svg>""",
+    "dx_ch41_phases_and_sequence": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Preferred Sequence of Periodontal Therapy (after CCP p668, ECP p334)</text>
+<rect x="196" y="44" width="248" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="65.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Emergency phase</text>
+<text x="320.0" y="77.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Abscess, pain; hopeless teeth</text>
+<line x1="320" y1="92" x2="320" y2="110" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,110.0 322.9,103.6 317.1,103.6" fill="#475569"/>
+<rect x="196" y="112" width="248" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="133.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Phase I: nonsurgical, etiotropic</text>
+<text x="320.0" y="145.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque control, scaling, root planing</text>
+<text x="320.0" y="157.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Caries, occlusion, splinting</text>
+<line x1="320" y1="172" x2="320" y2="190" stroke="#475569" stroke-width="1.6"/>
+<polygon points="320.0,190.0 322.9,183.6 317.1,183.6" fill="#475569"/>
+<rect x="196" y="192" width="248" height="58" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="213.5" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Phase IV: maintenance</text>
+<text x="320.0" y="225.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Recall: plaque, pockets, mobility</text>
+<text x="320.0" y="237.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Starts right after Phase I</text>
+<line x1="214" y1="254" x2="150" y2="300" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="150.0,300.0 156.9,298.6 153.5,294.0" fill="#b45309"/>
+<line x1="170" y1="300" x2="234" y2="254" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="234.0,254.0 227.1,255.4 230.5,260.0" fill="#15803d"/>
+<line x1="426" y1="254" x2="490" y2="300" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="490.0,300.0 486.5,294.0 483.1,298.6" fill="#6d28d9"/>
+<line x1="470" y1="300" x2="406" y2="254" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="406.0,254.0 409.5,260.0 412.9,255.4" fill="#15803d"/>
+<rect x="16" y="304" width="230" height="64" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="131.0" y="328.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Phase II: surgical</text>
+<text x="131.0" y="340.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Flaps, grafts, osseous surgery</text>
+<text x="131.0" y="352.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Implants; endodontics</text>
+<line x1="248" y1="336" x2="392" y2="336" stroke="#475569" stroke-width="1.6"/>
+<polygon points="392.0,336.0 385.6,333.1 385.6,338.9" fill="#475569"/>
+<text x="320" y="328" font-size="9.5" fill="#1e293b" text-anchor="middle">then</text>
+<rect x="394" y="304" width="230" height="64" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="509.0" y="328.5" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Phase III: restorative</text>
+<text x="509.0" y="340.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Final restorations</text>
+<text x="509.0" y="352.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Fixed and removable prostheses</text>
+<text x="110" y="126" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Reevaluate after</text>
+<text x="110" y="142" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">every phase</text>
+<text x="110" y="158" font-size="9.5" fill="#1e293b" text-anchor="middle">Tissue and compliance</text>
+<text x="530" y="206" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Numbered fourth,</text>
+<text x="530" y="222" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">done second</text>
+<text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">Two-way arrows: the patient stays on maintenance between the other phases</text>
 </svg>"""
 }
 
@@ -24490,6 +24573,118 @@ FLASHCARDS = {
         {
             "q": "What decides prognosis in dermatologic gingival lesions?",
             "a": "Management of the skin disorder [CCP p663; ECP p314]."
+        }
+    ],
+    "dx_ch41_plan_extract_or_preserve": [
+        {
+            "q": "Define treatment plan.",
+            "a": "The blueprint for case management [CCP p666; ECP p333]."
+        },
+        {
+            "q": "What is the aim of the treatment plan?",
+            "a": "Total treatment [CCP p666; ECP p333]."
+        },
+        {
+            "q": "What may be treated before the plan is made?",
+            "a": "Emergencies only [CCP p666]."
+        },
+        {
+            "q": "What is the primary goal of the plan?",
+            "a": "Elimination of gingival inflammation and the conditions that cause it [CCP p666]."
+        },
+        {
+            "q": "How is the value of periodontal treatment measured?",
+            "a": "In years of healthy function of the entire dentition [CCP p666]."
+        },
+        {
+            "q": "Name three indications for extraction.",
+            "a": "Painful mobility, acute abscesses during therapy, no use in the plan [CCP p667]."
+        },
+        {
+            "q": "Why keep a hopeless posterior tooth for a time?",
+            "a": "To maintain posterior stops [CCP p667]."
+        },
+        {
+            "q": "When is a tooth kept beside an implant removed?",
+            "a": "When the implant is exposed [CCP p667]."
+        },
+        {
+            "q": "Why keep a hopeless anterior tooth for a time?",
+            "a": "Esthetics, avoiding a temporary appliance [CCP p667]."
+        },
+        {
+            "q": "How should the talk with the patient begin?",
+            "a": "On a positive note, with the teeth that can be retained [CCP p668]."
+        },
+        {
+            "q": "Name systemic diseases linked with periodontal disease.",
+            "a": "Stroke, cardiovascular disease, pulmonary disease and diabetes [CCP p668]."
+        },
+        {
+            "q": "Which blood marker reflects systemic inflammation?",
+            "a": "C-reactive protein [CCP p669]."
+        },
+        {
+            "q": "Which drug does not affect periodontal treatment planning in the printed question?",
+            "a": "Diphenhydramine [ECP p335]."
+        },
+        {
+            "q": "Which patients are poor candidates for treatment?",
+            "a": "Those not concerned about losing their teeth [CCP p669]."
+        }
+    ],
+    "dx_ch41_phases_and_sequence": [
+        {
+            "q": "Name the phases of periodontal therapy.",
+            "a": "Preliminary, nonsurgical, surgical, restorative and maintenance [CCP p668; ECP p333-p334]."
+        },
+        {
+            "q": "What is the etiotropic phase?",
+            "a": "Phase I, nonsurgical therapy aimed at the causes [CCP p667; ECP p333]."
+        },
+        {
+            "q": "Which phase follows Phase I?",
+            "a": "Phase IV, maintenance [CCP p667-p668; ECP p334]."
+        },
+        {
+            "q": "Which phase includes implant placement?",
+            "a": "Phase II, surgical [CCP p668; ECP p334]."
+        },
+        {
+            "q": "Which phase includes final restorations?",
+            "a": "Phase III [CCP p668; ECP p334]."
+        },
+        {
+            "q": "In which phase is occlusal therapy done?",
+            "a": "Phase I [CCP p668; ECP p333]."
+        },
+        {
+            "q": "In which phase is minor orthodontic movement done?",
+            "a": "Phase I [CCP p668; ECP p333]."
+        },
+        {
+            "q": "When are hopeless teeth extracted?",
+            "a": "In the preliminary phase, or later if convenient [CCP p668; ECP p333]."
+        },
+        {
+            "q": "What is checked in maintenance?",
+            "a": "Plaque, calculus, pockets, inflammation, occlusion, mobility [CCP p668; ECP p334]."
+        },
+        {
+            "q": "Why is maintenance begun early?",
+            "a": "To preserve results and prevent recurrence [CCP p667]."
+        },
+        {
+            "q": "What are the objectives of reevaluation?",
+            "a": "Assess tissue response and compliance, and plan further therapy [ECP p334]."
+        },
+        {
+            "q": "Where does crown lengthening belong?",
+            "a": "Preprosthetic surgery, Phase II [ECP p334]."
+        },
+        {
+            "q": "What does successful Phase I therapy do?",
+            "a": "It stops progression of dental and periodontal disease [CCP p667]."
         }
     ]
 }
