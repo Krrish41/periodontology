@@ -5301,18 +5301,75 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 120,
-    "readingTime": "120 min read",
+    "id": "implant-selection-general-principles-of-implant-surgery-one-stage-vs-two-stage",
+    "title": "Implant Selection & General Principles of Implant Surgery: One-Stage vs Two-Stage",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "perio",
     "portalName": "Periodontology Pro",
     "paper": "Year IV \u00b7 Periodontology",
     "chapter": 280,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/implant-selection-general-principles-of-implant-surgery-one-stage-vs-two-stage",
+    "order": 280,
+    "tags": [
+      "Implants",
+      "perio",
+      "implant-selection-general-principles-of-implant-surgery-one-stage-vs-two-stage"
+    ]
+  },
+  {
+    "id": "first-stage-implant-surgery-flap-drilling-sequence-placement-closure",
+    "title": "First-Stage Implant Surgery: Flap, Drilling Sequence, Placement & Closure",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 281,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/first-stage-implant-surgery-flap-drilling-sequence-placement-closure",
+    "order": 281,
+    "tags": [
+      "Implants",
+      "perio",
+      "first-stage-implant-surgery-flap-drilling-sequence-placement-closure"
+    ]
+  },
+  {
+    "id": "second-stage-exposure-surgery-one-stage-nonsubmerged-implant-placement",
+    "title": "Second-Stage Exposure Surgery & One-Stage Nonsubmerged Implant Placement",
+    "category": "Implants",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 282,
+    "type": "essay",
+    "url": "https://krrish41.github.io/periodontology/#/topic/second-stage-exposure-surgery-one-stage-nonsubmerged-implant-placement",
+    "order": 282,
+    "tags": [
+      "Implants",
+      "perio",
+      "second-stage-exposure-surgery-one-stage-nonsubmerged-implant-placement"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
+    "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 121,
+    "readingTime": "121 min read",
+    "portal": "perio",
+    "portalName": "Periodontology Pro",
+    "paper": "Year IV \u00b7 Periodontology",
+    "chapter": 283,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/periodontology/#/topic/rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-ccp-vs-ecp-conflicts-classifications",
-    "order": 280,
+    "order": 283,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "perio",

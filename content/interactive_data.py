@@ -8136,6 +8136,93 @@ CLASSIFICATION_PRESETS = {
                 "summary": "ALARA (CCP p1158)."
             }
         ]
+    },
+    "impl_ch76_principles_surgery": {
+        "title": "Choose Implant and Protocol",
+        "types": [
+            {
+                "name": "Simple case, good bone",
+                "badge": "One-stage",
+                "hemodynamics": "Healing abutment",
+                "summary": "No second surgery (CCP p1163)."
+            },
+            {
+                "name": "Grafting at placement",
+                "badge": "Two-stage",
+                "hemodynamics": "Cover screw, closed flap",
+                "summary": "Protected healing (CCP p1164)."
+            },
+            {
+                "name": "Anterior socket",
+                "badge": "Tapered threaded",
+                "hemodynamics": "Immediate placement",
+                "summary": "Less fenestration (CCP p1161)."
+            },
+            {
+                "name": "Poor-quality bone",
+                "badge": "Altered microtopography",
+                "hemodynamics": "Longer healing",
+                "summary": "Better success (CCP p1161, p1164)."
+            }
+        ]
+    },
+    "impl_ch76_first_stage_surgery": {
+        "title": "Drilling Decisions",
+        "types": [
+            {
+                "name": "Dense bone",
+                "badge": "Tap, small drill steps",
+                "hemodynamics": "3.0, 3.3, 4.2, 5.0 mm",
+                "summary": "Avoid binding (CCP p1167-p1168)."
+            },
+            {
+                "name": "Soft bone",
+                "badge": "Underprepare, no tap",
+                "hemodynamics": "Final drill half depth",
+                "summary": "More tightness (CCP p1168)."
+            },
+            {
+                "name": "Temporary denture worn",
+                "badge": "Countersink",
+                "hemodynamics": "Cover screw below crest",
+                "summary": "Avoid exposure (CCP p1167)."
+            },
+            {
+                "name": "Narrow crest, low height",
+                "badge": "Keep the bone",
+                "hemodynamics": "Augment width",
+                "summary": "Less than 10 mm (CCP p1164)."
+            }
+        ]
+    },
+    "impl_ch76_second_stage_one_stage": {
+        "title": "Uncovering the Implant",
+        "types": [
+            {
+                "name": "Wide keratinized tissue",
+                "badge": "Punch",
+                "hemodynamics": "Healing abutment",
+                "summary": "Simple (CCP p1169)."
+            },
+            {
+                "name": "About 2 mm",
+                "badge": "Partial-thickness flap",
+                "hemodynamics": "Suture facially to periosteum",
+                "summary": "Widens the band (CCP p1169, p1171)."
+            },
+            {
+                "name": "Less than 2 mm",
+                "badge": "Start lingually",
+                "hemodynamics": "Move the band facially",
+                "summary": "Split thickness (CCP p1169)."
+            },
+            {
+                "name": "Abutment not clearly seen",
+                "badge": "Periapical film",
+                "hemodynamics": "Confirms seating",
+                "summary": "Before restoring (CCP p1171)."
+            }
+        ]
     }
 }
 
@@ -19467,6 +19554,207 @@ COMPARISON_PAIRS = [
                 "Longer healing before loading"
             ]
         ]
+    },
+    {
+        "id": "comp_one_stage_vs_two_stage_implant_surgery",
+        "title": "One-Stage vs Two-Stage Implant Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**One-stage**",
+                "**Two-stage**"
+            ],
+            [
+                "**Synonym**",
+                "Nonsubmerged",
+                "Submerged"
+            ],
+            [
+                "**At first surgery**",
+                "Implant or abutment emerges",
+                "Cover screw under the flap"
+            ],
+            [
+                "**Second surgery**",
+                "Not needed",
+                "Needed for exposure"
+            ],
+            [
+                "**Head of implant**",
+                "2 to 3 mm above bone crest",
+                "Flush with the crest"
+            ],
+            [
+                "**Best for**",
+                "Simple cases, easier tissue management",
+                "Grafting, poor bone"
+            ],
+            [
+                "**Healing**",
+                "2 to 4 months mandible, 4 to 6 maxilla",
+                "The same"
+            ]
+        ]
+    },
+    {
+        "id": "comp_threaded_vs_cylindrical_implant",
+        "title": "Threaded vs Cylindrical Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Threaded**",
+                "**Cylindrical**"
+            ],
+            [
+                "**Site size**",
+                "Slightly smaller than threads",
+                "Nearly identical"
+            ],
+            [
+                "**Insertion**",
+                "Rotated",
+                "Pushed or tapped"
+            ],
+            [
+                "**Vertical stability**",
+                "Threads in the walls",
+                "Apical seating"
+            ],
+            [
+                "**Initial stability**",
+                "Usually superior",
+                "Press-fit"
+            ]
+        ]
+    },
+    {
+        "id": "comp_crestal_vs_remote_incision",
+        "title": "Crestal vs Remote Incision",
+        "table": [
+            [
+                "**Feature**",
+                "**Crestal**",
+                "**Remote**"
+            ],
+            [
+                "**Position**",
+                "On the crest, through keratinized mucosa",
+                "Away from the implant site"
+            ],
+            [
+                "**Bleeding, edema**",
+                "Less",
+                "More"
+            ],
+            [
+                "**Healing**",
+                "Faster",
+                "Slower"
+            ],
+            [
+                "**Use**",
+                "Most cases",
+                "Extensive augmentation"
+            ],
+            [
+                "**Suturing**",
+                "Simple",
+                "Layered"
+            ]
+        ]
+    },
+    {
+        "id": "comp_dense_vs_soft_bone_during_osteotomy",
+        "title": "Dense vs Soft Bone during Osteotomy",
+        "table": [
+            [
+                "**Feature**",
+                "**Dense bone**",
+                "**Soft bone**"
+            ],
+            [
+                "**Site**",
+                "Full size, small drill steps",
+                "Underprepared"
+            ],
+            [
+                "**Tap**",
+                "Prudent",
+                "Not recommended"
+            ],
+            [
+                "**Risk**",
+                "Heat, implant binding",
+                "Poor initial stability"
+            ],
+            [
+                "**Healing**",
+                "Shorter",
+                "Longer"
+            ]
+        ]
+    },
+    {
+        "id": "comp_punch_vs_partial_thickness_flap_exposure",
+        "title": "Punch vs Partial-Thickness Flap Exposure",
+        "table": [
+            [
+                "**Feature**",
+                "**Punch**",
+                "**Partial-thickness flap**"
+            ],
+            [
+                "**Keratinized tissue**",
+                "Must be sufficient",
+                "Used when inadequate"
+            ],
+            [
+                "**Effect on it**",
+                "Removes some",
+                "Increases the width"
+            ],
+            [
+                "**Sutures**",
+                "Not described",
+                "To the periosteum"
+            ],
+            [
+                "**Difficulty**",
+                "Simple",
+                "More demanding"
+            ]
+        ]
+    },
+    {
+        "id": "comp_flap_handling_two_stage_vs_one_stage",
+        "title": "Flap Handling: Two-Stage vs One-Stage",
+        "table": [
+            [
+                "**Feature**",
+                "**Two-stage**",
+                "**One-stage**"
+            ],
+            [
+                "**Implant head**",
+                "Flush with the crest",
+                "2 to 3 mm above"
+            ],
+            [
+                "**Soft tissue**",
+                "Kept thick",
+                "Thinned posteriorly"
+            ],
+            [
+                "**Closure**",
+                "Tension free over the implant",
+                "Adapted around the implant"
+            ],
+            [
+                "**Denture**",
+                "Must not press on the site",
+                "Soft liner mandatory"
+            ]
+        ]
     }
 ]
 
@@ -20982,6 +21270,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Implant planned in the posterior maxilla.",
         "diagnosis": "Chronic maxillary sinusitis.",
         "viva_pearl": "Treat before implants or sinus augmentation (CCP p1154-p1155)."
+    },
+    {
+        "id": "spot_implant_cover_screw_submerged",
+        "title": "Flat Screw in the Implant Head under a Flap",
+        "clue": "First-stage surgery just finished.",
+        "diagnosis": "Cover screw of a two-stage implant.",
+        "viva_pearl": "Flush with the ridge to avoid exposure (CCP p1166)."
+    },
+    {
+        "id": "spot_implant_healing_abutment",
+        "title": "Metal Cylinder Projecting through the Gingiva",
+        "clue": "Crown not yet made.",
+        "diagnosis": "Healing abutment.",
+        "viva_pearl": "One-stage surgery or after second-stage exposure (CCP p1163, p1171)."
     }
 ]
 

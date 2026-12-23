@@ -13444,6 +13444,116 @@ _SCHEMATICS = {
 <rect x="478" y="290" width="146" height="66" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
 <text x="551.0" y="319.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">4. Relate to the tooth</text>
 <text x="551.0" y="331.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Guide with markers</text>
+</svg>""",
+    "impl_ch76_principles_surgery": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">One-Stage and Two-Stage Implants (after CCP p1163, Figure 76-4)</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">All three heal without load: mandible 2 to 4 months, maxilla 4 to 6 months</text>
+<text x="115" y="58" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">One-stage: collar implant</text>
+<path d="M20,150 H210 V280 H20 Z" fill="#fcd34d" stroke="#b45309"/><path d="M20,150 H210 V160 H20 Z" fill="#f59e0b"/>
+<path d="M20,128 H95 V150 H20 Z" fill="#fda4af" stroke="#be123c"/><path d="M135,128 H210 V150 H135 Z" fill="#fda4af" stroke="#be123c"/><path d="M97,150 L93,116 H137 L133,150 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.4"/>
+<path d="M97.7,150 L91.0,155.5 L97.7,161 L91.0,166.5 L97.7,172 L91.0,177.5 L97.7,183 L91.0,188.5 L97.7,194 L91.0,199.5 L97.7,205 L91.0,210.5 L97.7,216 L91.0,221.5 L97.7,227 L91.0,232.5 L97.7,238 L91.0,243.5 L98.2,256 L131.8,256 L139.0,243.5 L132.3,238 L139.0,232.5 L132.3,227 L139.0,221.5 L132.3,216 L139.0,210.5 L132.3,205 L139.0,199.5 L132.3,194 L139.0,188.5 L132.3,183 L139.0,177.5 L132.3,172 L139.0,166.5 L132.3,161 L139.0,155.5 L132.3,150 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="320" y="58" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">One-stage: healing abutment</text>
+<path d="M225,150 H415 V280 H225 Z" fill="#fcd34d" stroke="#b45309"/><path d="M225,150 H415 V160 H225 Z" fill="#f59e0b"/>
+<path d="M225,128 H300 V150 H225 Z" fill="#fda4af" stroke="#be123c"/><path d="M340,128 H415 V150 H340 Z" fill="#fda4af" stroke="#be123c"/><path d="M302,150 L298,116 H342 L338,150 Z" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+<path d="M302.7,150 L296.0,155.5 L302.7,161 L296.0,166.5 L302.7,172 L296.0,177.5 L302.7,183 L296.0,188.5 L302.7,194 L296.0,199.5 L302.7,205 L296.0,210.5 L302.7,216 L296.0,221.5 L302.7,227 L296.0,232.5 L302.7,238 L296.0,243.5 L303.2,256 L336.8,256 L344.0,243.5 L337.3,238 L344.0,232.5 L337.3,227 L344.0,221.5 L337.3,216 L344.0,210.5 L337.3,205 L344.0,199.5 L337.3,194 L344.0,188.5 L337.3,183 L344.0,177.5 L337.3,172 L344.0,166.5 L337.3,161 L344.0,155.5 L337.3,150 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="525" y="58" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Two-stage: submerged</text>
+<path d="M430,150 H620 V280 H430 Z" fill="#fcd34d" stroke="#b45309"/><path d="M430,150 H620 V160 H430 Z" fill="#f59e0b"/>
+<path d="M430,124 H620 V150 H430 Z" fill="#fda4af" stroke="#be123c"/><rect x="511" y="144" width="28" height="7" rx="2" fill="#e2e8f0" stroke="#334155"/><path d="M517,120 Q525,134 533,120" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M507.7,150 L501.0,155.5 L507.7,161 L501.0,166.5 L507.7,172 L501.0,177.5 L507.7,183 L501.0,188.5 L507.7,194 L501.0,199.5 L507.7,205 L501.0,210.5 L507.7,216 L501.0,221.5 L507.7,227 L501.0,232.5 L507.7,238 L501.0,243.5 L508.2,256 L541.8,256 L549.0,243.5 L542.3,238 L549.0,232.5 L542.3,227 L549.0,221.5 L542.3,216 L549.0,210.5 L542.3,205 L549.0,199.5 L542.3,194 L549.0,188.5 L542.3,183 L549.0,177.5 L542.3,172 L549.0,166.5 L542.3,161 L549.0,155.5 L542.3,150 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
+<text x="115" y="104" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Collar above the crest</text>
+<text x="320" y="104" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Separate healing abutment</text>
+<text x="525" y="104" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Cover screw under sutured flap</text>
+<rect x="20" y="298" width="395" height="56" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="217.5" y="322.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">No second surgery</text>
+<text x="217.5" y="334.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Easier soft tissue management; implant head 2 to 3 mm above bone</text>
+<rect x="430" y="298" width="190" height="56" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="525.0" y="322.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Second surgery to expose</text>
+<text x="525.0" y="334.6" font-size="8.5" fill="#1e293b" text-anchor="middle">For grafting or poor bone</text>
+</svg>""",
+    "impl_ch76_first_stage_surgery": """<svg viewBox="0 0 640 430" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="430" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Osteotomy Sequence for a 4.0 mm Implant (after CCP p1164-p1168)</text>
+<text x="320" y="420" font-size="9" fill="#64748b" text-anchor="middle">Copious irrigation and a pumping motion with every drill</text>
+<path d="M20,106 H154 V192 H20 Z" fill="#fcd34d" stroke="#b45309"/><path d="M20,106 H154 V116 H20 Z" fill="#f59e0b"/>
+<path d="M81.0,106 V112 L87,116 L93.0,112 V106 Z" fill="#fff" stroke="#92400e"/><path d="M87,74 V102" stroke="#334155" stroke-width="4"/><circle cx="87" cy="108" r="6" fill="#94a3b8" stroke="#334155"/>
+<text x="87" y="58" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Round bur</text>
+<text x="87" y="69" font-size="9" fill="#1e293b" text-anchor="middle">Mark, 1 to 2 mm</text>
+<path d="M175,106 H309 V192 H175 Z" fill="#fcd34d" stroke="#b45309"/><path d="M175,106 H309 V116 H175 Z" fill="#f59e0b"/>
+<path d="M236.0,106 V168 L242,172 L248.0,168 V106 Z" fill="#fff" stroke="#92400e"/><path d="M237.5,74 H246.5 V166 L242,170 L237.5,166 Z" fill="#94a3b8" stroke="#334155"/>
+<text x="242" y="58" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">2. 2 mm twist</text>
+<text x="242" y="69" font-size="9" fill="#1e293b" text-anchor="middle">Depth and axis</text>
+<path d="M330,106 H464 V192 H330 Z" fill="#fcd34d" stroke="#b45309"/><path d="M330,106 H464 V116 H330 Z" fill="#f59e0b"/>
+<path d="M391.0,106 V168 L397,172 L403.0,168 V106 Z" fill="#fff" stroke="#92400e"/><path d="M393.0,80 H401.0 V166 L397,170 L393.0,166 Z" fill="#fbbf24" stroke="#334155"/>
+<text x="397" y="58" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">3. Guide pin</text>
+<text x="397" y="69" font-size="9" fill="#1e293b" text-anchor="middle">Angle, film</text>
+<path d="M485,106 H619 V192 H485 Z" fill="#fcd34d" stroke="#b45309"/><path d="M485,106 H619 V116 H485 Z" fill="#f59e0b"/>
+<path d="M546.0,106 V168 L552,172 L558.0,168 V106 Z" fill="#fff" stroke="#92400e"/><path d="M543,106 V130 H561 V106 Z" fill="#fff" stroke="#92400e"/><path d="M548.0,126 H556.0 V142 L552,146 L548.0,142 Z" fill="#cbd5e1" stroke="#334155"/><rect x="544" y="74" width="16" height="54" fill="#94a3b8" stroke="#334155"/>
+<text x="552" y="58" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">4. Pilot drill</text>
+<text x="552" y="69" font-size="9" fill="#1e293b" text-anchor="middle">Widens entrance</text>
+<path d="M20,266 H154 V352 H20 Z" fill="#fcd34d" stroke="#b45309"/><path d="M20,266 H154 V276 H20 Z" fill="#f59e0b"/>
+<path d="M77.0,266 V328 L87,332 L97.0,328 V266 Z" fill="#fff" stroke="#92400e"/><path d="M78.5,234 H95.5 V326 L87,330 L78.5,326 Z" fill="#94a3b8" stroke="#334155"/>
+<text x="87" y="218" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">5. 3 mm twist</text>
+<text x="87" y="229" font-size="9" fill="#1e293b" text-anchor="middle">Final width</text>
+<path d="M175,266 H309 V352 H175 Z" fill="#fcd34d" stroke="#b45309"/><path d="M175,266 H309 V276 H175 Z" fill="#f59e0b"/>
+<path d="M232.0,266 V328 L242,332 L252.0,328 V266 Z" fill="#fff" stroke="#92400e"/><path d="M226,266 L232,280 H252 L258,266 Z" fill="#fff" stroke="#92400e"/><path d="M227,250 V266 L233,278 H251 L257,266 V250 Z" fill="#94a3b8" stroke="#334155"/><rect x="237" y="234" width="10" height="16" fill="#94a3b8" stroke="#334155"/>
+<text x="242" y="218" font-size="10.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">6. Countersink</text>
+<text x="242" y="229" font-size="9" fill="#1e293b" text-anchor="middle">Optional flare</text>
+<path d="M330,266 H464 V352 H330 Z" fill="#fcd34d" stroke="#b45309"/><path d="M330,266 H464 V276 H330 Z" fill="#f59e0b"/>
+<path d="M379.7,273 L373.0,278.5 L379.7,284 L373.0,289.5 L379.7,295 L373.0,300.5 L379.7,306 L373.0,311.5 L379.7,317 L373.0,322.5 L380.2,336 L413.8,336 L421.0,322.5 L414.3,317 L421.0,311.5 L414.3,306 L421.0,300.5 L414.3,295 L421.0,289.5 L414.3,284 L421.0,278.5 L414.3,273 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><rect x="383" y="266" width="28" height="7" rx="2" fill="#e2e8f0" stroke="#334155"/>
+<text x="397" y="218" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">7. Implant</text>
+<text x="397" y="229" font-size="9" fill="#1e293b" text-anchor="middle">Cover screw</text>
+<path d="M485,266 H619 V352 H485 Z" fill="#fcd34d" stroke="#b45309"/><path d="M485,266 H619 V276 H485 Z" fill="#f59e0b"/>
+<path d="M534.7,273 L528.0,278.5 L534.7,284 L528.0,289.5 L534.7,295 L528.0,300.5 L534.7,306 L528.0,311.5 L534.7,317 L528.0,322.5 L535.2,336 L568.8,336 L576.0,322.5 L569.3,317 L576.0,311.5 L569.3,306 L576.0,300.5 L569.3,295 L576.0,289.5 L569.3,284 L576.0,278.5 L569.3,273 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><rect x="538" y="266" width="28" height="7" rx="2" fill="#e2e8f0" stroke="#334155"/>
+<path d="M485,248 H619 V266 H485 Z" fill="#fda4af" stroke="#be123c"/><path d="M544,246 Q552,260 560,246" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<text x="552" y="218" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">8. Closure</text>
+<text x="552" y="229" font-size="9" fill="#1e293b" text-anchor="middle">No tension</text>
+<rect x="20" y="360" width="196" height="44" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="118.0" y="378.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Drills</text>
+<text x="118.0" y="390.6" font-size="8.5" fill="#1e293b" text-anchor="middle">800 to 1200 rpm; wide 500 to 600</text>
+<rect x="222" y="360" width="196" height="44" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="378.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Tap and insertion</text>
+<text x="320.0" y="390.6" font-size="8.5" fill="#1e293b" text-anchor="middle">25 to 30 rpm; tap dense bone only</text>
+<rect x="424" y="360" width="196" height="44" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="522.0" y="378.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Spacing</text>
+<text x="522.0" y="390.6" font-size="8.5" fill="#1e293b" text-anchor="middle">3 mm apart, 7 mm center to center</text>
+</svg>""",
+    "impl_ch76_second_stage_one_stage": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Exposing a Submerged Implant (after CCP p1169-p1171)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Section through the ridge for B; view from above for A</text>
+<text x="160" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">A. Punch: enough keratinized tissue</text>
+<text x="470" y="54" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">B. Partial-thickness flap: too little</text>
+<rect x="30" y="80" width="260" height="170" rx="20" fill="#fb7185" stroke="#be123c"/><rect x="30" y="112" width="260" height="106" fill="#fecdd3" stroke="#be123c"/><circle cx="100" cy="165" r="24" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/><circle cx="100" cy="165" r="24" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-dasharray="5 3"/><path d="M92,165 H108 M100,157 V173" stroke="#334155" stroke-width="2"/><circle cx="220" cy="165" r="24" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/><circle cx="220" cy="165" r="24" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-dasharray="5 3"/><path d="M212,165 H228 M220,157 V173" stroke="#334155" stroke-width="2"/>
+<text x="160" y="128" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Wide keratinized tissue</text>
+<text x="160" y="210" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Circular cut over the cover screw</text>
+<text x="160" y="100" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Mucosa</text>
+<path d="M420,270 V176 Q470,146 520,176 V270 Z" fill="#fcd34d" stroke="#b45309"/><path d="M420,270 V176 Q470,146 520,176 V270" fill="none" stroke="#7c3aed" stroke-width="4"/><path d="M452.7,164 L446.0,169.5 L452.7,175 L446.0,180.5 L452.7,186 L446.0,191.5 L452.7,197 L446.0,202.5 L452.7,208 L446.0,213.5 L452.7,219 L446.0,224.5 L452.7,230 L446.0,235.5 L453.2,246 L486.8,246 L494.0,235.5 L487.3,230 L494.0,224.5 L487.3,219 L494.0,213.5 L487.3,208 L494.0,202.5 L487.3,197 L494.0,191.5 L487.3,186 L494.0,180.5 L487.3,175 L494.0,169.5 L487.3,164 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M456,164 L452,112 H488 L484,164 Z" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/><path d="M414,270 V184 Q418,164 430,158 L420,146 Q398,160 396,190 V270 Z" fill="#fecdd3" stroke="#be123c"/><path d="M526,270 V184 Q522,166 510,158 L520,146 Q542,160 544,190 V270 Z" fill="#fda4af" stroke="#be123c"/><path d="M400,196 L422,200" stroke="#1d4ed8" stroke-width="3"/>
+<text x="470" y="102" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Healing abutment</text>
+<text x="352" y="140" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Keratinized band</text>
+<text x="352" y="152" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">moved facially</text>
+<line x1="392" y1="150" x2="412" y2="160" stroke="#475569" stroke-width="1.6"/><polygon points="412,160 405.0,159.7 407.6,154.6" fill="#475569"/>
+<text x="350" y="214" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Suture to</text>
+<text x="350" y="226" font-size="9.5" fill="#1e293b" text-anchor="middle" font-weight="bold">periosteum</text>
+<line x1="378" y1="212" x2="398" y2="199" stroke="#475569" stroke-width="1.6"/><polygon points="398,199 394.2,204.9 391.1,200.1" fill="#475569"/>
+<text x="592" y="184" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Periosteum</text>
+<text x="592" y="196" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">left on bone</text>
+<line x1="562" y1="190" x2="524" y2="190" stroke="#6d28d9" stroke-width="1.6"/><polygon points="524,190 530.4,187.1 530.4,192.9" fill="#6d28d9"/>
+<text x="382" y="266" font-size="9" fill="#1e293b" text-anchor="middle">Facial</text>
+<text x="560" y="266" font-size="9" fill="#1e293b" text-anchor="middle">Lingual</text>
+<rect x="16" y="296" width="146" height="52" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="89.0" y="318.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Check seating</text>
+<text x="89.0" y="330.6" font-size="8.5" fill="#1e293b" text-anchor="middle">By eye or periapical film</text>
+<rect x="170" y="296" width="146" height="52" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="243.0" y="318.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Chlorhexidine</text>
+<text x="243.0" y="330.6" font-size="8.5" fill="#1e293b" text-anchor="middle">First 2 weeks</text>
+<rect x="324" y="296" width="146" height="52" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="397.0" y="318.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Suprastructure</text>
+<text x="397.0" y="330.6" font-size="8.5" fill="#1e293b" text-anchor="middle">From 2 to 4 weeks</text>
+<rect x="478" y="296" width="146" height="52" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="551.0" y="318.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">One-stage implants</text>
+<text x="551.0" y="330.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Skip this surgery</text>
+<text x="320" y="366" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Less than 2 mm of keratinized tissue: start the flap from the lingual side</text>
 </svg>"""
 }
 
@@ -29330,6 +29440,192 @@ FLASHCARDS = {
         {
             "q": "What does ALARA mean?",
             "a": "As low as reasonably achievable [CCP p1158]."
+        }
+    ],
+    "impl_ch76_principles_surgery": [
+        {
+            "q": "How is a threaded implant stabilized vertically?",
+            "a": "Its threads engage the walls of the osteotomy [CCP p1160]."
+        },
+        {
+            "q": "What stabilizes a cylindrical implant vertically?",
+            "a": "The apical end seated on the floor of the site [CCP p1161]."
+        },
+        {
+            "q": "Give two uses of tapered implants.",
+            "a": "Narrow apical sites and immediate placement in sockets [CCP p1161]."
+        },
+        {
+            "q": "Why must rough surfaces be fully in bone?",
+            "a": "Exposure leads to contamination and progressive bone loss [CCP p1161]."
+        },
+        {
+            "q": "Name three subtractive surface methods.",
+            "a": "Blasting, acid etching, both combined [CCP p1161]."
+        },
+        {
+            "q": "State the healing period in the mandible.",
+            "a": "2 to 4 months [CCP p1162]."
+        },
+        {
+            "q": "State the healing period in the maxilla.",
+            "a": "4 to 6 months [CCP p1162]."
+        },
+        {
+            "q": "What preoperative rinse is used?",
+            "a": "Chlorhexidine gluconate for 30 seconds [CCP p1162]."
+        },
+        {
+            "q": "Bone loss in the first year?",
+            "a": "1.0 to 1.5 mm [CCP p1162]."
+        },
+        {
+            "q": "Bone loss each year after that?",
+            "a": "0.1 mm or less [CCP p1162]."
+        },
+        {
+            "q": "Which jaw area has the lowest success?",
+            "a": "The posterior maxilla [CCP p1162]."
+        },
+        {
+            "q": "What is primary bone contact?",
+            "a": "Press-fit contact with native bone at placement [CCP p1163]."
+        },
+        {
+            "q": "Why does stability dip early?",
+            "a": "Primary areas remodel before secondary contact is enough [CCP p1163]."
+        },
+        {
+            "q": "When is two-stage surgery preferred?",
+            "a": "With simultaneous augmentation or poor bone [CCP p1163-p1164]."
+        }
+    ],
+    "impl_ch76_first_stage_surgery": [
+        {
+            "q": "Which incision is preferred in most cases?",
+            "a": "Crestal [CCP p1164]."
+        },
+        {
+            "q": "When is a remote incision used?",
+            "a": "When extensive bone augmentation is planned [CCP p1164]."
+        },
+        {
+            "q": "When is a knife-edge ridge preserved?",
+            "a": "When less than 10 mm of bone remains [CCP p1164]."
+        },
+        {
+            "q": "How deep does the first round bur go?",
+            "a": "1 to 2 mm [CCP p1167]."
+        },
+        {
+            "q": "What does the 2 mm twist drill establish?",
+            "a": "Depth and long axis [CCP p1167]."
+        },
+        {
+            "q": "What is the usual drilling speed?",
+            "a": "800 to 1200 rpm [CCP p1167]."
+        },
+        {
+            "q": "Why are drills pumped?",
+            "a": "To cool them and clear bone debris [CCP p1167]."
+        },
+        {
+            "q": "Space between adjacent implants?",
+            "a": "About 3 mm, or 7 mm center to center [CCP p1167]."
+        },
+        {
+            "q": "Describe the pilot drill.",
+            "a": "Noncutting 2 mm guide tip with a cutting 3 mm midsection [CCP p1167]."
+        },
+        {
+            "q": "Why countersink?",
+            "a": "To keep the cover screw below the crest, away from denture pressure [CCP p1167]."
+        },
+        {
+            "q": "When is bone tapped?",
+            "a": "In dense bone or for long implants in moderately dense bone [CCP p1167]."
+        },
+        {
+            "q": "Speed for tapping and insertion?",
+            "a": "25 to 30 rpm [CCP p1167]."
+        },
+        {
+            "q": "Speed for wide drills?",
+            "a": "500 to 600 rpm [CCP p1168]."
+        },
+        {
+            "q": "How is soft bone handled?",
+            "a": "Underprepare, final drill to about half depth [CCP p1168]."
+        },
+        {
+            "q": "Which layer is cut to free the flap?",
+            "a": "The periosteum [CCP p1168]."
+        },
+        {
+            "q": "Which suture combination is advised?",
+            "a": "Alternating horizontal mattress and interrupted [CCP p1168]."
+        },
+        {
+            "q": "What antibiotic regimen is given when needed?",
+            "a": "Amoxicillin 500 mg three times daily, 1 hour before and 1 week after [CCP p1168]."
+        }
+    ],
+    "impl_ch76_second_stage_one_stage": [
+        {
+            "q": "Give two objectives of second-stage surgery.",
+            "a": "Expose the implant safely and preserve keratinized tissue [CCP p1169]."
+        },
+        {
+            "q": "When is a punch incision suitable?",
+            "a": "When there is sufficient keratinized tissue [CCP p1169]."
+        },
+        {
+            "q": "What is done if keratinized tissue is inadequate?",
+            "a": "A partial-thickness repositioned flap [CCP p1169]."
+        },
+        {
+            "q": "What if less than 2 mm of keratinized tissue exists?",
+            "a": "Start the flap from the lingual part of the ridge [CCP p1169]."
+        },
+        {
+            "q": "Which structure is preserved in esthetic sites?",
+            "a": "The adjacent papilla [CCP p1169]."
+        },
+        {
+            "q": "Why does keratinized tissue widen after apical displacement?",
+            "a": "It grows over the exposed periosteum [CCP p1171]."
+        },
+        {
+            "q": "How is tissue over the cover screw removed?",
+            "a": "By gingivectomy with a sharp blade [CCP p1171]."
+        },
+        {
+            "q": "How is abutment seating confirmed?",
+            "a": "Visually or by a periapical film [CCP p1171]."
+        },
+        {
+            "q": "When can the suprastructure begin?",
+            "a": "About 2 to 4 weeks after exposure [CCP p1171]."
+        },
+        {
+            "q": "How far does a one-stage implant stand above bone?",
+            "a": "2 to 3 mm [CCP p1171]."
+        },
+        {
+            "q": "Which incision is used for one-stage placement?",
+            "a": "Always crestal, bisecting keratinized tissue [CCP p1171]."
+        },
+        {
+            "q": "Why are anterior flaps not thinned?",
+            "a": "To prevent the metal collar from showing [CCP p1171]."
+        },
+        {
+            "q": "What must be done to a denture over a one-stage implant?",
+            "a": "Soft lining [CCP p1172]."
+        },
+        {
+            "q": "How long should chewing load be avoided early on?",
+            "a": "Particularly the first 4 to 8 weeks [CCP p1172]."
         }
     ]
 }

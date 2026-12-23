@@ -1806,6 +1806,29 @@ Points that do not agree inside **CCP Reference**:
 | CBCT against CT dose | 50 to 100 times less `[p1151]` | Table values give about 29 to 167 times (calculated, extra) `[p1146]` |
 | Tomography dose | Low exposure `[p1146, Table 75-1]` | Similar to a full-mouth series `[p1154]` |
 | Need for cross sections | Before implants in any site `[p1158]` | Plain films may do in select cases `[p1158]`; almost all cases need 3D `[p1154]` |"""
+            },
+            {
+                "title": "77. Implants, Ch 76 Surgery: Drills, Speeds & Healing Times",
+                "content": """| Item | Must know | Source |
+|---|---|---|
+| **Drill order** | Round, 2 mm twist, pilot, 3 mm twist, countersink, tap | `[CCP p1167]` |
+| **Speeds** | Drill 800 to 1200; wide 500 to 600; tap and insert 25 to 30 rpm | `[CCP p1167-p1168]` |
+| **Spacing** | 3 mm between implants; 7 mm center to center | `[CCP p1167]` |
+| **Healing** | Mandible 2 to 4, maxilla 4 to 6 months | `[CCP p1162]` |
+| **Bone loss** | 1.0 to 1.5 mm in year one, then 0.1 mm or less a year | `[CCP p1162]` |
+| **Soft bone** | Underprepare, no tap | `[CCP p1167-p1168]` |
+| **Flap release** | Cut the periosteum | `[CCP p1168]` |
+| **Antibiotic, if needed** | Amoxicillin 500 mg three times daily, 1 hour before to 1 week after | `[CCP p1168]` |
+| **Exposure** | Punch if enough keratinized tissue; otherwise partial-thickness flap | `[CCP p1169]` |
+| **One-stage** | Head 2 to 3 mm above bone; soft liner | `[CCP p1171-p1172]` |
+
+Points that do not agree inside **CCP Reference**:
+
+| Topic | One reading | Other reading |
+|---|---|---|
+| Space between implants | About 3 mm `[p1167]` | About 2 mm `[p1135]` |
+| Keratinized tissue | Neither view proved `[p1137]` | Strong correlation with health in one study `[p1169]` |
+| Band left in the flap | About 2 mm `[p1169]` | 2 to 3 mm `[p1170]` |"""
             }
         ],
         "comparisons": [],
