@@ -1636,7 +1636,26 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 |---|---|---|---|
 | Older adults with teeth | Almost 70% have teeth `[p715]` | 42% have none `[p719]` | Different sources inside CCP |
 | Dentate at 65-69 | 75% in text `[p721]` | 74% in table `[p721]` | Rounding |
-| Attrition of healing | Healing capacity reduced `[p716]` | Healing not influenced by age `[p729]` | Tissue biology against clinical outcome |"""
+| Healing and age | Healing capacity reduced `[p716]` | Healing not influenced by age `[p729]` | Tissue biology against clinical outcome |"""
+            },
+            {
+                "title": "69. Special Patients, Ch 46 Aggressive and Atypical Periodontitis: Doses & Decisions",
+                "content": """| Situation | Regimen or action | Source |
+|---|---|---|
+| **Aggressive, first line** | Tetracycline 250 mg four times daily, at least 1 week, or doxycycline 100 mg/day | `[CCP p738; ECP p288]` |
+| **Surgery planned** | Begin antibiotic about 1 hour before | `[CCP p738]` |
+| **Resistant A. actinomycetemcomitans** | Metronidazole with amoxicillin | `[CCP p738]` |
+| **Refractory, gram-positive** | Amoxicillin 250 + clavulanate 125 mg three times daily, 14 days | `[CCP p741-p742]` |
+| **Refractory, T. forsythia** | Metronidazole 500 mg three times daily, 7 days | `[CCP p742]` |
+| **Refractory, susceptible flora** | Clindamycin 150 mg four times daily, 7 days | `[CCP p742]` |
+| **Full-mouth disinfection** | 24 hours, two visits; 1% gel, 0.2% rinse, 1% irrigation | `[CCP p739]` |
+| **Recall** | Up to 3 months; 3 to 4 weeks if active | `[CCP p740-p741]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Prognosis | Poorer than chronic periodontitis `[p733]` | No longer poor `[p288]` | Both kept |
+| Full-mouth disinfection steps | Rinse 0.2% 2 minutes; pocket irrigation 1% `[p739]` | Rinse with antimicrobial; home irrigation `[p288]` | CCP gives strengths |
+| Low-dose doxycycline target | Collagenase and gelatinase `[p740]` | "Collagen and gelatinase" `[p294]` | ECP wording is probably a misprint |"""
             }
         ],
         "comparisons": [],

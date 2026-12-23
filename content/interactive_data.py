@@ -7214,6 +7214,116 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Refer for support (CCP p730)."
             }
         ]
+    },
+    "emerg_ch46_aggressive_surgical": {
+        "title": "Surgical Choice",
+        "types": [
+            {
+                "name": "Vertical, many walls",
+                "badge": "Regenerate",
+                "hemodynamics": "Graft or membrane",
+                "summary": "80% fill in one case report (CCP p735)."
+            },
+            {
+                "name": "Healthy neighbor",
+                "badge": "Resection limited",
+                "hemodynamics": "Height discrepancy",
+                "summary": "Accept a less than ideal result (CCP p735)."
+            },
+            {
+                "name": "Horizontal, mobile",
+                "badge": "Nonsurgical",
+                "hemodynamics": "Surgery raises mobility",
+                "summary": "Weigh risk and benefit (CCP p735)."
+            },
+            {
+                "name": "Hopeless tooth",
+                "badge": "Extract early",
+                "hemodynamics": "Keeps bone",
+                "summary": "Plan an implant (CCP p740)."
+            }
+        ]
+    },
+    "emerg_ch46_aggressive_antimicrobials": {
+        "title": "Antibiotic by Flora",
+        "types": [
+            {
+                "name": "Gram-positive",
+                "badge": "Amoxicillin-clavulanate",
+                "hemodynamics": "Augmentin",
+                "summary": "Refractory cases too (CCP p739, p741)."
+            },
+            {
+                "name": "A. actinomycetemcomitans",
+                "badge": "Metronidazole-amoxicillin",
+                "hemodynamics": "Tetracycline",
+                "summary": "Combination if resistant (CCP p738-p739)."
+            },
+            {
+                "name": "Pseudomonads, enteric rods",
+                "badge": "Ciprofloxacin",
+                "hemodynamics": "With metronidazole",
+                "summary": "Nonoral organisms (CCP p739, p742)."
+            },
+            {
+                "name": "P. gingivalis",
+                "badge": "Azithromycin",
+                "hemodynamics": "Tetracycline",
+                "summary": "Also in refractory disease (CCP p739, p742)."
+            }
+        ]
+    },
+    "emerg_ch46_restorative_maintenance": {
+        "title": "Maintenance Guide",
+        "types": [
+            {
+                "name": "Stable, early",
+                "badge": "Up to 3 months",
+                "hemodynamics": "Full visit protocol",
+                "summary": "No signs, no pathogens (CCP p740)."
+            },
+            {
+                "name": "Active",
+                "badge": "3 to 4 weeks",
+                "hemodynamics": "Retreat",
+                "summary": "Microbial test if it persists (CCP p741)."
+            },
+            {
+                "name": "Young patient",
+                "badge": "More often",
+                "hemodynamics": "Faster disease",
+                "summary": "Adjust with control (CCP p741)."
+            }
+        ]
+    },
+    "emerg_ch46_refractory_nup_treatment": {
+        "title": "Nonresponding Case",
+        "types": [
+            {
+                "name": "Calculus left",
+                "badge": "Retreat",
+                "hemodynamics": "Inspect roots",
+                "summary": "First condition to rule out (CCP p741)."
+            },
+            {
+                "name": "Plaque",
+                "badge": "Reinforce hygiene",
+                "hemodynamics": "Compliance",
+                "summary": "Essential to success (CCP p741)."
+            },
+            {
+                "name": "Pulp infection",
+                "badge": "Endodontic care",
+                "hemodynamics": "Localized recurrence",
+                "summary": "Rule out early (CCP p741)."
+            },
+            {
+                "name": "True refractory",
+                "badge": "Antibiotic, culture",
+                "hemodynamics": "Physician",
+                "summary": "Diabetes or immune defect (CCP p742)."
+            }
+        ]
     }
 }
 
@@ -16633,6 +16743,234 @@ COMPARISON_PAIRS = [
                 "Above 90%"
             ]
         ]
+    },
+    {
+        "id": "comp_localized_vs_generalized_aggressive_periodontitis_outlook",
+        "title": "Localized vs Generalized Aggressive Periodontitis: Outlook",
+        "table": [
+            [
+                "**Feature**",
+                "**Localized**",
+                "**Generalized**"
+            ],
+            [
+                "**Spontaneous arrest**",
+                "May occur (burnout)",
+                "Rare"
+            ],
+            [
+                "**Number of teeth**",
+                "Fewer",
+                "More"
+            ],
+            [
+                "**Prognosis**",
+                "Better",
+                "Poorer"
+            ],
+            [
+                "**Surgical problem**",
+                "Height discrepancy with healthy neighbor",
+                "More teeth with advanced loss"
+            ]
+        ]
+    },
+    {
+        "id": "comp_resective_vs_regenerative_surgery",
+        "title": "Resective vs Regenerative Surgery",
+        "table": [
+            [
+                "**Feature**",
+                "**Resective**",
+                "**Regenerative**"
+            ],
+            [
+                "**Aim**",
+                "Reduce or eliminate the pocket",
+                "Rebuild lost support"
+            ],
+            [
+                "**Best defect**",
+                "Little height discrepancy",
+                "Vertical, multiple walls"
+            ],
+            [
+                "**Weakness**",
+                "Raises mobility, recession",
+                "Little evidence in aggressive disease"
+            ],
+            [
+                "**Avoid**",
+                "Severe horizontal loss, mobile teeth",
+                "Horizontal loss, furcations"
+            ]
+        ]
+    },
+    {
+        "id": "comp_quadrant_scaling_vs_full_mouth_disinfection",
+        "title": "Quadrant Scaling vs Full-Mouth Disinfection",
+        "table": [
+            [
+                "**Feature**",
+                "**Quadrant scaling**",
+                "**Full-mouth disinfection**"
+            ],
+            [
+                "**Timing**",
+                "One quadrant every 2 weeks",
+                "Whole mouth in 24 hours"
+            ],
+            [
+                "**Chlorhexidine**",
+                "Not part of the control",
+                "Tongue, rinse, pocket irrigation"
+            ],
+            [
+                "**Reinfection from untreated sites**",
+                "Possible",
+                "Reduced (rationale)"
+            ],
+            [
+                "**Result in deep pockets**",
+                "Smaller reduction",
+                "Greater reduction"
+            ]
+        ]
+    },
+    {
+        "id": "comp_empiric_antibiotic_vs_microbial_testing",
+        "title": "Empiric Antibiotic vs Microbial Testing",
+        "table": [
+            [
+                "**Feature**",
+                "**Empiric**",
+                "**Testing**"
+            ],
+            [
+                "**Basis**",
+                "Known effective combination",
+                "Culture and sensitivity"
+            ],
+            [
+                "**Cost**",
+                "Lower",
+                "Higher"
+            ],
+            [
+                "**Weakness**",
+                "May miss resistance",
+                "Laboratories disagree"
+            ],
+            [
+                "**Best use**",
+                "Usual practice",
+                "Nonresponding or progressing case"
+            ]
+        ]
+    },
+    {
+        "id": "comp_fixed_vs_removable_prosthesis_in_aggressive_periodontitis",
+        "title": "Fixed vs Removable Prosthesis in Aggressive Periodontitis",
+        "table": [
+            [
+                "**Feature**",
+                "**Extensive fixed prosthesis**",
+                "**Removable partial denture**"
+            ],
+            [
+                "**Advice**",
+                "Avoid as a rule",
+                "Preferred design"
+            ],
+            [
+                "**If a tooth is lost later**",
+                "Whole prosthesis may fail",
+                "A tooth can be added"
+            ]
+        ]
+    },
+    {
+        "id": "comp_transplantation_vs_implant",
+        "title": "Transplantation vs Implant",
+        "table": [
+            [
+                "**Feature**",
+                "**Third molar transplant**",
+                "**Dental implant**"
+            ],
+            [
+                "**Success**",
+                "Limited",
+                "Successful and predictable"
+            ],
+            [
+                "**Current place**",
+                "Not needed",
+                "Part of the overall plan"
+            ]
+        ]
+    },
+    {
+        "id": "comp_refractory_periodontitis_vs_nup",
+        "title": "Refractory Periodontitis vs NUP",
+        "table": [
+            [
+                "**Feature**",
+                "**Refractory**",
+                "**NUP**"
+            ],
+            [
+                "**Appearance**",
+                "Like ordinary periodontitis",
+                "Painful necrotic ulcers"
+            ],
+            [
+                "**Diagnosis**",
+                "By exclusion after good therapy",
+                "At presentation, with medical work-up"
+            ],
+            [
+                "**Host**",
+                "Unknown altered response",
+                "Usually compromised"
+            ],
+            [
+                "**Key step**",
+                "Retreat, then antibiotic by culture",
+                "Debride, irrigate, treat systemic cause"
+            ]
+        ]
+    },
+    {
+        "id": "comp_clindamycin_vs_amoxicillin_clavulanate",
+        "title": "Clindamycin vs Amoxicillin-Clavulanate",
+        "table": [
+            [
+                "**Feature**",
+                "**Clindamycin**",
+                "**Amoxicillin-clavulanate**"
+            ],
+            [
+                "**Dose**",
+                "150 mg four times daily, 7 days",
+                "250/125 mg three times daily, 14 days"
+            ],
+            [
+                "**Best flora**",
+                "Susceptible gram-negative flora",
+                "Gram-positive flora"
+            ],
+            [
+                "**Weak against**",
+                "A. actinomycetemcomitans, E. corrodens",
+                "Not stated"
+            ],
+            [
+                "**Warning**",
+                "Pseudomembranous colitis",
+                "Not stated here (extra: penicillin allergy)"
+            ]
+        ]
     }
 ]
 
@@ -18029,6 +18367,20 @@ SPOTTER_HOTSPOTS = [
         "clue": "Held in the sublingual area for about 5 seconds.",
         "diagnosis": "Xerostomia.",
         "viva_pearl": "Confirm by sialometry; normal whole saliva is 0.5 to 1.2 ml/min (CCP p726-p727)."
+    },
+    {
+        "id": "spot_vertical_defect_lateral_incisor",
+        "title": "Circumferential Bone Loss round One Lower Lateral Incisor",
+        "clue": "A healthy 19-year-old with loss confined to one incisor.",
+        "diagnosis": "Localized aggressive periodontitis.",
+        "viva_pearl": "Splint, open debridement and tetracycline-mixed allograft gave about 80% bone fill (CCP p735-p736)."
+    },
+    {
+        "id": "spot_persistent_pocket_refractory",
+        "title": "Attachment Loss Continuing after Good Therapy",
+        "clue": "Good hygiene, no residual calculus, vital pulps.",
+        "diagnosis": "Periodontitis refractory to treatment.",
+        "viva_pearl": "Culture, change the antibiotic, consult the physician (CCP p741-p742)."
     }
 ]
 

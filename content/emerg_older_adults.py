@@ -132,7 +132,7 @@ CHAPTERS = [
                     ["**Alveolar bone**", "Normal density", "Less dense, more resorption"],
                     ["**Cementum**", "Thinner", "Thicker"],
                     ["**Healing**", "Normal rate", "Slower and reduced"],
-                    ["**Source**", "Contrast implied by CCP p716", "CCP p716"]
+                    ["**Source**", "CCP p716 (by contrast)", "CCP p716"]
                 ]
             },
             {

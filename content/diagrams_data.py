@@ -12272,7 +12272,7 @@ _SCHEMATICS = {
 <text x="320" y="284" font-size="9" fill="#1e293b" text-anchor="middle">Less dense bone</text>
 <line x1="362" y1="284" x2="404" y2="284" stroke="#475569" stroke-width="1.6"/><polygon points="404,284 397.6,286.9 397.6,281.1" fill="#475569"/>
 <rect x="16" y="328" width="608" height="40" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
-<text x="320.0" y="344.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold"></text>
+<text x="320.0" y="344.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Function</text>
 <text x="320.0" y="356.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Slower renewal, abnormal T cells, reduced healing capacity and rate</text>
 </svg>""",
     "emerg_ch45_older_adult_status": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
@@ -12376,6 +12376,155 @@ _SCHEMATICS = {
 <rect x="428" y="324" width="196" height="50" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="526.0" y="345.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Risk habits</text>
 <text x="526.0" y="357.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Four steps; CAGE score 2</text>
+</svg>""",
+    "emerg_ch46_aggressive_surgical": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Resection and Regeneration beside a Healthy Tooth (after CCP p735)</text>
+<text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">Schematic. Regeneration evidence in aggressive disease is mostly case reports</text>
+<path d="M20,136 L170,136 L196,222 L204,272 H228 L236,222 L260,140 L306,140 V288 H20 Z" fill="#fcd34d" stroke="#b45309"/>
+<path d="M72,120 L88,250 Q98,262 108,250 L124,120 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><path d="M72,120 Q66,76 81.5,66 Q98,74 114.5,66 Q130,76 124,120 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/><path d="M190,120 L206,250 Q216,262 226,250 L242,120 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><path d="M190,120 Q184,76 199.5,66 Q216,74 232.5,66 Q248,76 242,120 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<path d="M20,136 V122 Q64,120 70,110 L72,136 Z M124,136 L126,110 Q157,124 188,112 L191,130 L176,136 Z M241,130 L244,112 Q256,122 306,124 V140 H256 Z" fill="#fda4af" stroke="#be123c"/>
+<path d="M334,136 L484,136 L510,222 L518,272 H542 L550,222 L574,140 L620,140 V288 H334 Z" fill="#fcd34d" stroke="#b45309"/>
+<path d="M484,138 L510,222 L518,262 H542 L550,222 L574,142 Z" fill="#bbf7d0" stroke="#15803d" stroke-dasharray="3 2"/>
+<path d="M386,120 L402,250 Q412,262 422,250 L438,120 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><path d="M386,120 Q380,76 395.5,66 Q412,74 428.5,66 Q444,76 438,120 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/><path d="M504,120 L520,250 Q530,262 540,250 L556,120 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><path d="M504,120 Q498,76 513.5,66 Q530,74 546.5,66 Q562,76 556,120 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<path d="M334,136 V122 Q378,120 384,110 L386,136 Z M438,136 L440,110 Q471,124 502,112 L505,130 L490,136 Z M555,130 L558,112 Q570,122 620,124 V140 H570 Z" fill="#fda4af" stroke="#be123c"/>
+<text x="163" y="52" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Height discrepancy</text>
+<text x="477" y="52" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Defect grafted</text>
+<text x="98" y="280" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Healthy</text>
+<text x="412" y="280" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Healthy</text>
+<text x="274" y="176" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Deep</text>
+<text x="274" y="188" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">pocket</text>
+<text x="588" y="176" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">Bone</text>
+<text x="588" y="188" font-size="9" fill="#15803d" text-anchor="middle" font-weight="bold">fill 80%</text>
+<rect x="16" y="298" width="196" height="72" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="114.0" y="324.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Resective</text>
+<text x="114.0" y="336.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Pocket may remain</text>
+<text x="114.0" y="348.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Mobility may increase</text>
+<rect x="222" y="298" width="196" height="72" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="320.0" y="324.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Regenerative</text>
+<text x="320.0" y="336.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Vertical, many-walled defect</text>
+<text x="320.0" y="348.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Graft with tetracycline</text>
+<rect x="428" y="298" width="196" height="72" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="526.0" y="324.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Poor candidates</text>
+<text x="526.0" y="336.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Horizontal bone loss</text>
+<text x="526.0" y="348.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Furcation, severe loss</text>
+</svg>""",
+    "emerg_ch46_aggressive_antimicrobials": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Antimicrobial Ladder and Full-Mouth Disinfection (after CCP p738-p739)</text>
+<text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Every step is added to mechanical therapy</text>
+<rect x="16" y="316" width="260" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="146.0" y="339.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1 Scaling and root planing</text>
+<text x="146.0" y="351.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Education, plaque control</text>
+<rect x="40" y="244" width="260" height="54" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="170.0" y="267.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">2 Tetracycline 250 mg, 4 times a day</text>
+<text x="170.0" y="279.6" font-size="8.5" fill="#1e293b" text-anchor="middle">At least 1 week; or doxycycline 100 mg/day</text>
+<rect x="64" y="172" width="260" height="54" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="194.0" y="195.7" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">3 Metronidazole with amoxicillin</text>
+<text x="194.0" y="207.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Resistance or poor response</text>
+<rect x="88" y="100" width="260" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="218.0" y="123.7" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">4 Microbial testing</text>
+<text x="218.0" y="135.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Destruction continues</text>
+<line x1="146" y1="313" x2="146" y2="301" stroke="#475569" stroke-width="1.6"/><polygon points="146,301 148.9,307.4 143.1,307.4" fill="#475569"/>
+<line x1="170" y1="241" x2="170" y2="229" stroke="#475569" stroke-width="1.6"/><polygon points="170,229 172.9,235.4 167.1,235.4" fill="#475569"/>
+<line x1="194" y1="169" x2="194" y2="157" stroke="#475569" stroke-width="1.6"/><polygon points="194,157 196.9,163.4 191.1,163.4" fill="#475569"/>
+<text x="180" y="66" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Antibiotics</text>
+<text x="494" y="66" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="bold">Full-mouth disinfection</text>
+<rect x="380" y="100" width="230" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="123.7" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Debride the whole mouth</text>
+<text x="495.0" y="135.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Two visits within 24 hours</text>
+<line x1="495" y1="156" x2="495" y2="170" stroke="#475569" stroke-width="1.6"/><polygon points="495,170 492.1,163.6 497.9,163.6" fill="#475569"/>
+<rect x="380" y="172" width="230" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="195.7" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Brush the tongue</text>
+<text x="495.0" y="207.7" font-size="8.5" fill="#1e293b" text-anchor="middle">1% chlorhexidine gel, 1 minute</text>
+<line x1="495" y1="228" x2="495" y2="242" stroke="#475569" stroke-width="1.6"/><polygon points="495,242 492.1,235.6 497.9,235.6" fill="#475569"/>
+<rect x="380" y="244" width="230" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="267.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Rinse</text>
+<text x="495.0" y="279.6" font-size="8.5" fill="#1e293b" text-anchor="middle">0.2% chlorhexidine, 2 minutes</text>
+<line x1="495" y1="300" x2="495" y2="314" stroke="#475569" stroke-width="1.6"/><polygon points="495,314 492.1,307.6 497.9,307.6" fill="#475569"/>
+<rect x="380" y="316" width="230" height="54" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="495.0" y="339.6" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Irrigate the pockets</text>
+<text x="495.0" y="351.6" font-size="8.5" fill="#1e293b" text-anchor="middle">1% chlorhexidine</text>
+</svg>""",
+    "emerg_ch46_restorative_maintenance": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Strategic Teeth and Recall (after CCP p740-p741)</text>
+<text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Lower arch. Green: most resistant to loss. Red: teeth often lost early</text>
+<path d="M70,250 C70,70 270,70 270,250" fill="none" stroke="#fcd34d" stroke-width="40" stroke-linecap="round"/><circle cx="71" cy="234" r="14" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="71" y="237" font-size="9" text-anchor="middle" fill="#1e293b">7</text><circle cx="269" cy="234" r="14" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="269" y="237" font-size="9" text-anchor="middle" fill="#1e293b">7</text><circle cx="79" cy="189" r="14" fill="#fca5a5" stroke="#475569" stroke-width="1.3"/><text x="79" y="192" font-size="9" text-anchor="middle" fill="#1e293b">6</text><circle cx="261" cy="189" r="14" fill="#fca5a5" stroke="#475569" stroke-width="1.3"/><text x="261" y="192" font-size="9" text-anchor="middle" fill="#1e293b">6</text><circle cx="95" cy="157" r="10" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="95" y="160" font-size="9" text-anchor="middle" fill="#1e293b">5</text><circle cx="245" cy="157" r="10" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="245" y="160" font-size="9" text-anchor="middle" fill="#1e293b">5</text><circle cx="112" cy="138" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="112" y="141" font-size="9" text-anchor="middle" fill="#1e293b">4</text><circle cx="228" cy="138" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="228" y="141" font-size="9" text-anchor="middle" fill="#1e293b">4</text><circle cx="130" cy="125" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="130" y="128" font-size="9" text-anchor="middle" fill="#1e293b">3</text><circle cx="210" cy="125" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="210" y="128" font-size="9" text-anchor="middle" fill="#1e293b">3</text><circle cx="149" cy="118" r="8" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="149" y="121" font-size="9" text-anchor="middle" fill="#1e293b">2</text><circle cx="191" cy="118" r="8" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="191" y="121" font-size="9" text-anchor="middle" fill="#1e293b">2</text><circle cx="163" cy="115" r="7" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="163" y="118" font-size="9" text-anchor="middle" fill="#1e293b">1</text><circle cx="177" cy="115" r="7" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="177" y="118" font-size="9" text-anchor="middle" fill="#1e293b">1</text>
+<text x="170" y="212" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Cuspids and first</text>
+<text x="170" y="226" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">premolars: strong</text>
+<rect x="330" y="50" width="294" height="84" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="477.0" y="77.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Restorative plan</text>
+<text x="477.0" y="89.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Extract hopeless teeth early</text>
+<text x="477.0" y="100.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Removable denture that can be added to</text>
+<text x="477.0" y="112.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Consider implants; save bone</text>
+<rect x="330" y="146" width="294" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="477.0" y="171.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Before maintenance</text>
+<text x="477.0" y="183.9" font-size="8.5" fill="#1e293b" text-anchor="middle">No clinical signs of disease</text>
+<text x="477.0" y="195.4" font-size="8.5" fill="#1e293b" text-anchor="middle">No periodontal pathogens</text>
+<line x1="50" y1="318" x2="600" y2="318" stroke="#475569" stroke-width="2"/>
+<circle cx="110" cy="318" r="7" fill="#b91c1c"/>
+<text x="110" y="304" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">3 to 4 weeks</text>
+<text x="110" y="342" font-size="10" fill="#1e293b" text-anchor="middle">Disease active</text>
+<circle cx="320" cy="318" r="7" fill="#15803d"/>
+<text x="320" y="304" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Up to 3 months</text>
+<text x="320" y="342" font-size="10" fill="#1e293b" text-anchor="middle">First period after therapy</text>
+<circle cx="520" cy="318" r="7" fill="#0369a1"/>
+<text x="520" y="304" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Adjusted</text>
+<text x="520" y="342" font-size="10" fill="#1e293b" text-anchor="middle">To hygiene and control</text>
+</svg>""",
+    "emerg_ch46_refractory_nup_treatment": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">When Periodontitis Does Not Respond (after CCP p741-p742)</text>
+<text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Loss must continue after good treatment before a case is called refractory</text>
+<rect x="16" y="46" width="400" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="216.0" y="63.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">No response to conventional therapy</text>
+<text x="216.0" y="75.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Look for a cause before changing the drug</text>
+<rect x="16" y="108" width="126" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="79.0" y="131.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Treatment</text>
+<text x="79.0" y="143.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Residual calculus?</text>
+<text x="79.0" y="155.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Retreat</text>
+<rect x="153" y="108" width="126" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="216.0" y="131.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Plaque</text>
+<text x="216.0" y="143.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Compliance poor?</text>
+<text x="216.0" y="155.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Reinforce</text>
+<rect x="290" y="108" width="126" height="66" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="353.0" y="131.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Pulp</text>
+<text x="353.0" y="143.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Endodontic lesion?</text>
+<text x="353.0" y="155.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat it</text>
+<line x1="79" y1="90" x2="79" y2="106" stroke="#475569" stroke-width="1.6"/><polygon points="79,106 76.1,99.6 81.9,99.6" fill="#475569"/>
+<line x1="79" y1="176" x2="79" y2="192" stroke="#475569" stroke-width="1.6"/><polygon points="79,192 76.1,185.6 81.9,185.6" fill="#475569"/>
+<line x1="216" y1="90" x2="216" y2="106" stroke="#475569" stroke-width="1.6"/><polygon points="216,106 213.1,99.6 218.9,99.6" fill="#475569"/>
+<line x1="216" y1="176" x2="216" y2="192" stroke="#475569" stroke-width="1.6"/><polygon points="216,192 213.1,185.6 218.9,185.6" fill="#475569"/>
+<line x1="353" y1="90" x2="353" y2="106" stroke="#475569" stroke-width="1.6"/><polygon points="353,106 350.1,99.6 355.9,99.6" fill="#475569"/>
+<line x1="353" y1="176" x2="353" y2="192" stroke="#475569" stroke-width="1.6"/><polygon points="353,192 350.1,185.6 355.9,185.6" fill="#475569"/>
+<rect x="16" y="194" width="400" height="42" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="216.0" y="211.7" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Loss still continues: refractory</text>
+<text x="216.0" y="223.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Good hygiene, no other infection</text>
+<line x1="216" y1="238" x2="216" y2="254" stroke="#475569" stroke-width="1.6"/><polygon points="216,254 213.1,247.6 218.9,247.6" fill="#475569"/>
+<rect x="16" y="256" width="400" height="66" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="216.0" y="279.9" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Debridement with an antibiotic</text>
+<text x="216.0" y="291.9" font-size="8.5" fill="#1e293b" text-anchor="middle">Amoxicillin-clavulanate, metronidazole or clindamycin</text>
+<text x="216.0" y="303.4" font-size="8.5" fill="#1e293b" text-anchor="middle">Intensive recall and home care</text>
+<line x1="216" y1="324" x2="216" y2="336" stroke="#475569" stroke-width="1.6"/><polygon points="216,336 213.1,329.6 218.9,329.6" fill="#475569"/>
+<rect x="16" y="338" width="400" height="42" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="216.0" y="355.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Culture and sensitivity; consult the physician</text>
+<text x="216.0" y="367.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Diabetes, immune deficiency</text>
+<rect x="434" y="46" width="190" height="334" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="529.0" y="140.7" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Necrotizing (NUP)</text>
+<text x="529.0" y="152.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Compromised host</text>
+<text x="529.0" y="164.2" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="529.0" y="175.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Exclude leukemia first</text>
+<text x="529.0" y="187.2" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="529.0" y="198.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Debride and irrigate</text>
+<text x="529.0" y="210.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Local anesthesia</text>
+<text x="529.0" y="221.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Ultrasonics, chlorhexidine</text>
+<text x="529.0" y="233.2" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="529.0" y="244.7" font-size="8.5" fill="#1e293b" text-anchor="middle">Antibiotic, analgesic</text>
+<text x="529.0" y="256.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Antifungal cover</text>
+<text x="529.0" y="267.6" font-size="8.5" fill="#1e293b" text-anchor="middle"></text>
+<text x="529.0" y="279.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Treat systemic cause</text>
+<text x="529.0" y="290.6" font-size="8.5" fill="#1e293b" text-anchor="middle">with the physician</text>
 </svg>"""
 }
 
@@ -26422,6 +26571,246 @@ FLASHCARDS = {
         {
             "q": "By how much can oral care cut intensive care mortality and morbidity?",
             "a": "42% [CCP p728]."
+        }
+    ],
+    "emerg_ch46_aggressive_surgical": [
+        {
+            "q": "How does aggressive periodontitis respond to conventional therapy?",
+            "a": "Unpredictably [CCP p733]."
+        },
+        {
+            "q": "Name three factors that decide prognosis.",
+            "a": "Localized or generalized extent, destruction at diagnosis, control of progression [CCP p733-p734]."
+        },
+        {
+            "q": "What is burnout?",
+            "a": "Unexplained spontaneous arrest of disease, known in localized forms [CCP p734]."
+        },
+        {
+            "q": "Which form has the poorer prognosis?",
+            "a": "Generalized [CCP p734]."
+        },
+        {
+            "q": "Why ask for old radiographs?",
+            "a": "To assess the rate of progression [CCP p734]."
+        },
+        {
+            "q": "Why examine younger siblings?",
+            "a": "Aggressive periodontitis shows familial aggregation [CCP p734]."
+        },
+        {
+            "q": "What makes up conventional therapy?",
+            "a": "Education, oral hygiene, scaling and root planing, frequent recall, with or without flap surgery [CCP p734]."
+        },
+        {
+            "q": "Why may resection fail in localized disease?",
+            "a": "A height discrepancy with the healthy adjacent tooth leaves a deep pocket [CCP p735]."
+        },
+        {
+            "q": "What is the risk of resection in horizontal bone loss?",
+            "a": "Increased tooth mobility [CCP p735]."
+        },
+        {
+            "q": "Which defect suits regeneration?",
+            "a": "A vertical intrabony defect with multiple walls [CCP p735]."
+        },
+        {
+            "q": "What bone fill did Dodson report?",
+            "a": "About 80% [CCP p735]."
+        },
+        {
+            "q": "How was the root conditioned in that case?",
+            "a": "With tetracycline solution [CCP p735]."
+        },
+        {
+            "q": "What does enamel matrix protein add in chronic periodontitis?",
+            "a": "1.3 mm attachment and 1.0 mm probing depth improvement [CCP p735]."
+        },
+        {
+            "q": "Does it help in aggressive periodontitis?",
+            "a": "No proven advantage [CCP p735]."
+        }
+    ],
+    "emerg_ch46_aggressive_antimicrobials": [
+        {
+            "q": "Why are systemic antibiotics used in aggressive periodontitis?",
+            "a": "A. actinomycetemcomitans invades tissue and reinfects pockets [CCP p735-p736]."
+        },
+        {
+            "q": "Give the Box 46-1 tetracycline dose.",
+            "a": "250 mg four times daily for at least 1 week [CCP p738]."
+        },
+        {
+            "q": "When should it start if surgery is planned?",
+            "a": "About 1 hour before surgery [CCP p738]."
+        },
+        {
+            "q": "What is the doxycycline alternative?",
+            "a": "100 mg per day [CCP p738]."
+        },
+        {
+            "q": "What was Genco's regimen?",
+            "a": "Tetracycline 250 mg four times daily for 14 days every 8 weeks [CCP p737]."
+        },
+        {
+            "q": "Which flap did Liljenberg and Lindhe use?",
+            "a": "Modified Widman flap [CCP p737]."
+        },
+        {
+            "q": "What is used for tetracycline-resistant A. actinomycetemcomitans?",
+            "a": "Metronidazole with amoxicillin [CCP p738]."
+        },
+        {
+            "q": "Which drug suits gram-positive flora?",
+            "a": "Amoxicillin-clavulanate [CCP p739]."
+        },
+        {
+            "q": "Which drug suits pseudomonads?",
+            "a": "Ciprofloxacin [CCP p739]."
+        },
+        {
+            "q": "How well did two laboratories agree on amoxicillin-metronidazole?",
+            "a": "80% [CCP p739]."
+        },
+        {
+            "q": "Within what time is full-mouth disinfection completed?",
+            "a": "24 hours, in two appointments [CCP p739]."
+        },
+        {
+            "q": "How is the tongue treated?",
+            "a": "1% chlorhexidine gel for 1 minute [CCP p739]."
+        },
+        {
+            "q": "What rinse is used?",
+            "a": "0.2% chlorhexidine for 2 minutes [CCP p739]."
+        },
+        {
+            "q": "What produces most of the benefit?",
+            "a": "Debridement within 24 hours rather than chlorhexidine [CCP p739]."
+        },
+        {
+            "q": "How does subantimicrobial doxycycline work?",
+            "a": "Controls matrix metalloproteinases, mainly collagenase and gelatinase [CCP p740]."
+        }
+    ],
+    "emerg_ch46_restorative_maintenance": [
+        {
+            "q": "What is the single premise of restorative treatment?",
+            "a": "Extract severely compromised teeth early and plan for future tooth loss [CCP p740]."
+        },
+        {
+            "q": "Which teeth are most resistant to loss?",
+            "a": "Lower cuspids and first premolars [CCP p740]."
+        },
+        {
+            "q": "Why do they resist loss?",
+            "a": "Single roots, no furcations, easy hygiene access [CCP p740]."
+        },
+        {
+            "q": "Which prosthesis should be avoided?",
+            "a": "An extensive fixed prosthesis [CCP p740]."
+        },
+        {
+            "q": "What must a removable partial denture allow?",
+            "a": "Addition of teeth [CCP p740]."
+        },
+        {
+            "q": "Where is preserving bone most critical?",
+            "a": "Posterior maxilla [CCP p740]."
+        },
+        {
+            "q": "Are implants contraindicated?",
+            "a": "No, they must be considered in the plan [CCP p740]."
+        },
+        {
+            "q": "What was transplanted to first molar sockets?",
+            "a": "Developing third molars, with limited success [CCP p740]."
+        },
+        {
+            "q": "What must be true before maintenance begins?",
+            "a": "No clinical signs of disease and no periodontal pathogens [CCP p740]."
+        },
+        {
+            "q": "What is the usual first recall interval?",
+            "a": "No longer than 3 months [CCP p740]."
+        },
+        {
+            "q": "How often is active disease monitored?",
+            "a": "Every 3 to 4 weeks [CCP p741]."
+        },
+        {
+            "q": "What was achieved in the 13-patient study?",
+            "a": "Arrest in 95% of initially affected lesions over 5 years [CCP p740]."
+        },
+        {
+            "q": "Which factors went with progressive sites?",
+            "a": "High P. gingivalis and T. denticola counts, acute episodes, tooth loss, smoking, stress [CCP p740]."
+        },
+        {
+            "q": "Which systemic complaints may occur?",
+            "a": "Weight loss, depression, malaise [CCP p741]."
+        }
+    ],
+    "emerg_ch46_refractory_nup_treatment": [
+        {
+            "q": "Is refractory periodontitis a separate disease?",
+            "a": "No, any form may be refractory [CCP p741]."
+        },
+        {
+            "q": "Name three conditions to rule out.",
+            "a": "Inadequate treatment, poor plaque control, endodontic infection [CCP p741]."
+        },
+        {
+            "q": "When may a case be called refractory?",
+            "a": "When loss continues after well-executed treatment with good hygiene and no other cause [CCP p741]."
+        },
+        {
+            "q": "When is an endodontic cause especially likely?",
+            "a": "In localized recurrent disease [CCP p741]."
+        },
+        {
+            "q": "Why may tetracycline fail?",
+            "a": "Previous use has selected resistant flora [CCP p741]."
+        },
+        {
+            "q": "Give the amoxicillin-clavulanate regimen.",
+            "a": "250 mg with 125 mg three times daily for 14 days [CCP p741-p742]."
+        },
+        {
+            "q": "Give the metronidazole regimen.",
+            "a": "500 mg three times daily for 7 days [CCP p742]."
+        },
+        {
+            "q": "Give the clindamycin regimen.",
+            "a": "150 mg four times daily for 7 days [CCP p742]."
+        },
+        {
+            "q": "What did clindamycin achieve?",
+            "a": "Active sites fell from 8% to 0.5% per year [CCP p742]."
+        },
+        {
+            "q": "What must patients on clindamycin report?",
+            "a": "Diarrhea, a sign of pseudomembranous colitis [CCP p742]."
+        },
+        {
+            "q": "Which lavage solution was used in sulci?",
+            "a": "10% povidone-iodine [CCP p742]."
+        },
+        {
+            "q": "Which combination suits pseudomonads?",
+            "a": "Metronidazole-ciprofloxacin [CCP p742]."
+        },
+        {
+            "q": "What must be ruled out before treating NUP?",
+            "a": "Hematologic disease such as leukemia [CCP p742]."
+        },
+        {
+            "q": "Why add antifungals in NUP?",
+            "a": "Antibiotics may cause fungal overgrowth [CCP p742]."
+        },
+        {
+            "q": "What does final success in NUP depend on?",
+            "a": "Resolving the predisposing systemic condition [CCP p742]."
         }
     ]
 }

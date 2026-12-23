@@ -173,84 +173,88 @@
 168. [The Older Adult: Demographics, Functional Categories, Nutrition, Depression, Dentate, Periodontal & Root Caries Status](#emerg_ch45_older_adult_status) - *Special Patients and Emergencies*
 169. [Xerostomia, Candidiasis & Dental-Medical Assessment of the Older Patient: Sialometry, History, Examination & Risk](#emerg_ch45_xerostomia_assessment) - *Special Patients and Emergencies*
 170. [Older Adults: Periodontal Treatment Planning, Chemotherapeutic Agents, Fluoride, Saliva Substitutes & Risk Reduction](#emerg_ch45_treatment_prevention) - *Special Patients and Emergencies*
-171. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-172. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-173. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-174. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-175. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-176. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-177. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-178. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-179. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-180. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-181. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-182. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-183. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-184. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-185. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-186. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-187. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-188. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-189. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-190. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-191. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-192. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-193. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-194. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-195. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-196. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-197. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-198. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-199. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-200. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-201. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-202. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-203. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-204. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-205. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-206. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-207. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-208. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-209. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-210. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-211. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-212. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-213. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-214. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-215. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-216. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-217. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-218. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-219. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-220. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-221. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-222. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-223. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-224. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-225. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-226. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-227. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-228. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-229. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-230. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-231. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-232. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-233. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-234. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-235. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-236. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-237. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-238. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-239. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-240. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-241. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-242. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-243. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-244. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-245. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-246. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-247. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-248. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+171. [Treating Aggressive Periodontitis I: Prognosis, Patient Education, Conventional, Resective & Regenerative Therapy](#emerg_ch46_aggressive_surgical) - *Special Patients and Emergencies*
+172. [Treating Aggressive Periodontitis II: Systemic Antibiotics, Microbial Testing, Local Delivery, Full-Mouth Disinfection & Host Modulation](#emerg_ch46_aggressive_antimicrobials) - *Special Patients and Emergencies*
+173. [Treating Aggressive Periodontitis III: Extraction Strategy, Restorative Planning, Implants & Periodontal Maintenance](#emerg_ch46_restorative_maintenance) - *Special Patients and Emergencies*
+174. [Refractory Periodontitis & Necrotizing Ulcerative Periodontitis: Diagnosis by Exclusion, Antibiotic Regimens & Coordinated Care](#emerg_ch46_refractory_nup_treatment) - *Special Patients and Emergencies*
+175. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+176. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+177. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+178. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+179. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+180. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+181. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+182. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+183. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+184. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+185. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+186. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+187. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+188. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+189. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+190. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+191. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+192. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+193. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+194. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+195. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+196. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+197. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+198. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+199. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+200. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+201. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+202. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+203. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+204. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+205. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+206. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+207. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+208. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+209. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+210. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+211. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+212. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+213. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+214. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+215. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+216. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+217. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+218. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+219. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+220. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+221. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+222. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+223. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+224. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+225. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+226. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+227. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+228. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+229. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+230. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+231. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+232. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+233. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+234. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+235. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+236. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+237. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+238. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+239. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+240. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+241. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+242. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+243. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+244. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+245. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+246. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+247. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+248. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+249. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+250. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+251. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+252. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -34406,7 +34410,7 @@ Draw a tooth with its attachment twice. Label the aged side: thin epithelium, re
 | **Alveolar bone** | Normal density | Less dense, more resorption |
 | **Cementum** | Thinner | Thicker |
 | **Healing** | Normal rate | Slower and reduced |
-| **Source** | Contrast implied by CCP p716 | CCP p716 |
+| **Source** | CCP p716 (by contrast) | CCP p716 |
 
 
 ##### Intrinsic vs Stochastic Change
@@ -35135,6 +35139,712 @@ Draw one assessment box leading to two arms: able to maintain (nonsurgical, then
 - What does CAGE stand for? (Answer: Cut down, annoyed, guilty, eye opener [CCP p730-p731].)
 - How long is nicotine replacement used? (Answer: 6 to 12 weeks, not more than 6 months [CCP p730].)
 - By how much can oral care cut intensive care mortality and morbidity? (Answer: 42% [CCP p728].)
+
+
+---
+
+<a id='emerg_ch46_aggressive_surgical'></a>
+## Treating Aggressive Periodontitis I: Prognosis, Patient Education, Conventional, Resective & Regenerative Therapy
+**Category:** Special Patients and Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Aggressive periodontitis responds unpredictably to conventional therapy; prognosis is poorer than in chronic periodontitis (CCP p733).
+- Prognosis depends on extent (generalized or localized), destruction at diagnosis, and control of progression (CCP p733-p734).
+- Localized disease may arrest spontaneously ("burnout"); generalized disease rarely does (CCP p734).
+- Early detection is critical: preventing destruction is more predictable than regenerating lost tissue (CCP p734).
+- Examine family members, especially younger siblings, because of familial aggregation (CCP p734).
+- Resective surgery is limited when neighboring teeth are unaffected, and may increase mobility (CCP p735).
+- Dodson: a 9 to 12 mm pocket reduced to 1 to 3 mm with about 80% bone fill (CCP p735).
+- Enamel matrix protein has no proven advantage in aggressive periodontitis (CCP p735).
+
+> [!TIP]
+> **Clinical Pearl:** Ask for old radiographs at the first visit. They show the rate of destruction now and give the baseline for judging treatment later (CCP p734).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the management of aggressive periodontitis. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Surgical therapy in localized aggressive periodontitis. (Predicted)
+2. Prognosis of aggressive periodontitis. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Burnout in aggressive periodontitis. (Predicted)
+2. Role of family members in management. (Predicted)
+
+
+#### 2. Why Aggressive Cases Are Difficult
+
+- Most common periodontitis responds predictably to oral hygiene instruction, nonsurgical debridement, surgery and maintenance. Aggressive and atypical forms do not, and they are infrequent `[CCP p733]`.
+- "Aggressive periodontitis, by definition, causes rapid destruction of the periodontal attachment apparatus and the supporting alveolar bone." `[CCP p733]`
+- **Host defects:** PMN dysfunction in some patients; a systemic disease such as neutropenia in a few. Most patients are otherwise **healthy**, and no single immunologic factor is common to all `[CCP p733]`.
+- Specific blood analyses are not recommended routinely, because the systemic change responsible cannot usually be identified `[CCP p734]`.
+
+
+#### 3. Prognosis
+
+Depends on three factors `[CCP p733-p734]`
+
+1. Whether disease is **generalized or localized**.
+2. **Degree of destruction** at diagnosis.
+3. Ability to **control future progression**.
+
+| Point | Localized | Generalized |
+|---|---|---|
+| **Spontaneous arrest** | Known ("burnout"); short rapid phase, then slow chronic phase | Rarely undergoes remission |
+| **Teeth affected** | Fewer | More |
+| **Prognosis** | Better | Poorer `[CCP p734]` |
+
+- ECP: prognosis is no longer poor with current therapy `[ECP p288]`.
+
+
+#### 4. Therapeutic Objectives
+
+**Early detection first.** Obtain old radiographs to assess the rate of progression `[CCP p734]`.
+
+**Essential considerations** `[CCP p734]`
+
+1. Control the infection.
+2. Arrest disease progression.
+3. Correct anatomic defects.
+4. Replace missing teeth.
+5. Maintain health with **frequent periodontal maintenance**.
+
+- **Educate the patient** on causes, risk factors and their own role: one of the most important parts of success.
+- **Educate and examine family**, especially **younger siblings**, because of familial aggregation.
+- **Science Transfer:** combine initial therapy, regenerative surgery, systemic antibiotics and host modulation, followed by comprehensive maintenance. Extraction, ridge maintenance surgery and implants also have a good prognosis `[CCP p734]`.
+
+
+#### 5. Conventional Periodontal Therapy
+
+- **Consists of** patient education, oral hygiene improvement, scaling and root planing, and frequent recall, with or without **flap surgery** `[CCP p734]`.
+- Alone, its response is **limited and unpredictable**. "The earlier the disease is diagnosed, the more conservative the therapy and the more predictable the outcome." `[CCP p734]`
+- Teeth with moderate to advanced loss are the hardest decision. Extract some; keep a tooth that is **pivotal** to the dentition if it can be treated `[CCP p735]`.
+- **ECP agrees:** standard therapy (scaling, curettage, flap with or without grafts, root amputation, hemisection, occlusal adjustment, strict plaque control) is unpredictable `[ECP p288]`.
+
+
+#### 6. Surgical Resective Therapy
+
+`[CCP p735]`
+
+- Can reduce or eliminate pocket depth.
+- **Problem in localized disease:** the neighbor is healthy. The gingiva follows the bone, so a **height discrepancy** between affected and unaffected teeth leaves a deep pocket despite surgery.
+- **Risk:** teeth already mobile may become worse. With **severe horizontal bone loss**, resective surgery raises mobility, and a **nonsurgical approach** may be better.
+- Weigh risk against benefit case by case.
+
+
+#### 7. Regenerative Therapy
+
+- Materials: **bone grafts, barrier membranes, wound-healing agents**. Best defects are **vertical intrabony defects with multiple osseous walls** `[CCP p735]`.
+- Most evidence is from **chronic** periodontitis `[CCP p735]`.
+
+**Landmark case: Dodson et al.** `[CCP p735-p736]`
+
+| Step | Detail |
+|---|---|
+| **Patient** | Healthy 19-year-old, localized aggressive disease, mandibular lateral incisor with bone left only at the apical few millimeters |
+| **Treatment** | Splinting, open-flap debridement, root conditioning with **tetracycline solution**, **allogenic bone graft** mixed with sterile saline and tetracycline powder |
+| **Result** | Probing depth 9 to 12 mm reduced to **1 to 3 mm**, 3 mm recession, about **80% bone fill**; re-entry at 1 year |
+| **Reasons for success** | Change from aggressive to chronic activity, stabilization before surgery, sound handling of hard and soft tissue, good postoperative care |
+
+- **Poor candidates:** severe loss, **horizontal** loss, **furcation** involvement `[CCP p735]`.
+
+**Enamel matrix protein (Emdogain)** `[CCP p735]`
+
+- Chronic periodontitis: mean gain of **1.3 mm** in attachment and **1.0 mm** in probing depth over flap debridement alone.
+- Aggressive periodontitis: one uncontrolled case report (15-year-old) and one split-mouth study (four aggressive, four chronic patients) with **no advantage**. Benefit is unknown.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- Prevent rather than regenerate.
+- Resect with care when the next tooth is healthy; regenerate when the defect is vertical and many-walled.
+
+
+#### 9. Must-Draw Diagram: Why Resection Fails beside a Healthy Tooth
+
+Draw a molar with a deep vertical defect beside a premolar with normal bone. Show the gingiva draped from high bone to low bone, leaving a deep pocket. Beside it draw the same defect filled with graft.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Localized vs Generalized Aggressive Periodontitis: Outlook
+
+| Feature | Localized | Generalized |
+| --- | --- | --- |
+| **Spontaneous arrest** | May occur (burnout) | Rare |
+| **Number of teeth** | Fewer | More |
+| **Prognosis** | Better | Poorer |
+| **Surgical problem** | Height discrepancy with healthy neighbor | More teeth with advanced loss |
+| **Source** | CCP p734-p735 | CCP p734-p735 |
+
+
+##### Resective vs Regenerative Surgery
+
+| Feature | Resective | Regenerative |
+| --- | --- | --- |
+| **Aim** | Reduce or eliminate the pocket | Rebuild lost support |
+| **Best defect** | Little height discrepancy | Vertical, multiple walls |
+| **Weakness** | Raises mobility, recession | Little evidence in aggressive disease |
+| **Avoid** | Severe horizontal loss, mobile teeth | Horizontal loss, furcations |
+| **Source** | CCP p735 | CCP p735 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Vertical defect beside a healthy tooth, with the draped gingiva and residual pocket, and the same defect after grafting.
+
+
+### High-Yield Viva Voce Pearls
+- How does aggressive periodontitis respond to conventional therapy? (Answer: Unpredictably [CCP p733].)
+- Name three factors that decide prognosis. (Answer: Localized or generalized extent, destruction at diagnosis, control of progression [CCP p733-p734].)
+- What is burnout? (Answer: Unexplained spontaneous arrest of disease, known in localized forms [CCP p734].)
+- Which form has the poorer prognosis? (Answer: Generalized [CCP p734].)
+- Why ask for old radiographs? (Answer: To assess the rate of progression [CCP p734].)
+- Why examine younger siblings? (Answer: Aggressive periodontitis shows familial aggregation [CCP p734].)
+- What makes up conventional therapy? (Answer: Education, oral hygiene, scaling and root planing, frequent recall, with or without flap surgery [CCP p734].)
+- Why may resection fail in localized disease? (Answer: A height discrepancy with the healthy adjacent tooth leaves a deep pocket [CCP p735].)
+- What is the risk of resection in horizontal bone loss? (Answer: Increased tooth mobility [CCP p735].)
+- Which defect suits regeneration? (Answer: A vertical intrabony defect with multiple walls [CCP p735].)
+- What bone fill did Dodson report? (Answer: About 80% [CCP p735].)
+- How was the root conditioned in that case? (Answer: With tetracycline solution [CCP p735].)
+- What does enamel matrix protein add in chronic periodontitis? (Answer: 1.3 mm attachment and 1.0 mm probing depth improvement [CCP p735].)
+- Does it help in aggressive periodontitis? (Answer: No proven advantage [CCP p735].)
+
+
+---
+
+<a id='emerg_ch46_aggressive_antimicrobials'></a>
+## Treating Aggressive Periodontitis II: Systemic Antibiotics, Microbial Testing, Local Delivery, Full-Mouth Disinfection & Host Modulation
+**Category:** Special Patients and Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- A. actinomycetemcomitans penetrates tissue and can reinfect the pocket, so systemic antibiotics are used (CCP p735-p736).
+- Box 46-1: tetracycline HCl 250 mg four times daily for at least 1 week with local mechanical therapy (CCP p738).
+- Before surgery the antibiotic starts about 1 hour earlier; doxycycline 100 mg/day is the alternative (CCP p738).
+- Genco: tetracycline 250 mg four times daily for 14 days every 8 weeks (CCP p737).
+- For tetracycline-resistant A. actinomycetemcomitans use metronidazole with amoxicillin (CCP p738).
+- Two laboratories agreed best (80%) on amoxicillin with metronidazole (CCP p739).
+- Full-mouth disinfection: debridement in two appointments within 24 hours with chlorhexidine (CCP p739).
+- Subantimicrobial-dose doxycycline restrains collagenase and gelatinase from neutrophils (CCP p740).
+
+> [!TIP]
+> **Clinical Pearl:** Antibiotics are an adjunct. Every regimen in this chapter is given with scaling and root planing, surgery or both (CCP p736-p738).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the role of antimicrobial therapy in aggressive periodontitis. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Full-mouth disinfection. (Predicted)
+2. Systemic tetracycline in aggressive periodontitis. (Predicted)
+3. Microbial testing: uses and limits. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Host modulation agents. (Predicted)
+2. Advantages of local drug delivery. (Predicted)
+
+
+#### 2. Rationale for Antibiotics
+
+- **A. actinomycetemcomitans** (Actinobacillus, now Aggregatibacter) stays in the tissue after therapy and **reinfects the pocket**. The discovery that it penetrates tissue in the late 1970s and early 1980s led to antibiotic use `[CCP p735-p736]`.
+- **Herrera (systematic review):** systemic antimicrobials with scaling and root planing beat scaling and root planing alone in attachment level, probing depth and risk of further loss. **Deep, progressive pockets** gain most `[CCP p736-p737]`.
+- **Haffajee (systematic review):** greater attachment gain with systemic antibiotics, similar for several types. Samples were too small to name the best drug `[CCP p738]`.
+
+
+#### 3. Tetracycline Regimens
+
+**Box 46-1** `[CCP p738]`
+
+1. **Tetracycline hydrochloride 250 mg four times daily for at least 1 week**, with local mechanical therapy.
+2. If surgery is indicated, begin about **1 hour before surgery**.
+3. **Doxycycline 100 mg/day** may be used instead.
+4. **Chlorhexidine rinses** for several weeks to enhance plaque control and healing.
+
+**Studies**
+
+| Study | Regimen | Result |
+|---|---|---|
+| **Genco** | 250 mg four times daily, **14 days every 8 weeks**, with scaling and root planing | Bone loss stopped; one third of defects gained bone at up to 18 months `[CCP p737]` |
+| **Liljenberg and Lindhe** | 250 mg four times daily, 2 weeks, **modified Widman flaps**, recall monthly for 6 months then every 3 months | Faster, fuller healing; maintained at 5 years `[CCP p737-p738]` |
+| **Barnett and Baker** | 1 g per day for 2 weeks, scaling, modified Widman flaps | Radiographic healing `[CCP p738]` |
+
+- ECP prints the same current approach: 250 mg four times daily for at least a week; doxycycline 100 mg/day; start 1 hour before surgery `[ECP p288]`.
+
+
+#### 4. Choosing the Antibiotic
+
+**Table 46-1** `[CCP p739]`
+
+| Associated microflora | Antibiotic of choice |
+|---|---|
+| Gram-positive organisms | **Amoxicillin-clavulanate potassium** (Augmentin) |
+| Gram-negative organisms | **Clindamycin** |
+| Nonoral gram-negative facultative rods, pseudomonads, staphylococci | **Ciprofloxacin** |
+| Black-pigmented bacteria and spirochetes | **Metronidazole** |
+| Prevotella intermedia, Porphyromonas gingivalis | **Tetracycline** |
+| **A. actinomycetemcomitans** | **Metronidazole-amoxicillin**, metronidazole-ciprofloxacin, or tetracycline |
+| P. gingivalis | **Azithromycin** |
+
+- **Tetracycline resistance** in A. actinomycetemcomitans: use **amoxicillin with metronidazole** `[CCP p738-p739]`.
+- Criteria for selection are not clear; decide on patient-related and disease-related factors `[CCP p738]`.
+
+
+#### 5. Microbial Testing
+
+- **For:** identifies the pathogen and its sensitivity; useful when resistant strains are suspected `[CCP p738-p739]`.
+- **Against:** paired samples from 20 patients sent to two laboratories gave variable bacteria and variable advice. Best agreement (**80%**) was on **amoxicillin with metronidazole**. Empiric use may be sounder and more cost-effective `[CCP p739]`.
+- **Test when** a case does not respond or destruction continues despite good therapy `[CCP p739]`.
+
+
+#### 6. Local Delivery
+
+- **Advantage:** smaller total dose, no systemic side effects, higher concentration at the target `[CCP p739]`.
+- **Forms:** solutions, gels, fibers, chips. Suited to localized infection `[CCP p739]`.
+
+
+#### 7. Full-Mouth Disinfection
+
+**Protocol (Quirynen)** `[CCP p739]`
+
+1. Full-mouth debridement in **two appointments within 24 hours**.
+2. Brush the tongue with **1% chlorhexidine gel for 1 minute**.
+3. Rinse with **0.2% chlorhexidine for 2 minutes**.
+4. Irrigate pockets with **1% chlorhexidine**.
+
+**Evidence** `[CCP p739]`
+
+- Ten patients with advanced chronic periodontitis: better than quadrant scaling at 2-week intervals at 1 and 2 months, most in pockets of **7 to 8 mm**; similar up to 6 months.
+- Results were **the same without chlorhexidine**, so the gain probably comes from completing debridement within 24 hours.
+- Aggressive periodontitis (De Soete): less probing depth and more attachment up to **8 months**; P. gingivalis and T. forsythia fell below detection.
+- ECP rationale: A. actinomycetemcomitans can translocate between sites and persons `[ECP p288]`.
+
+
+#### 8. Host Modulation
+
+- Differences in host response explain much of the difference in severity `[CCP p739-p740]`.
+- **Subantimicrobial-dose doxycycline (SDD)** controls activation of **matrix metalloproteinases**, chiefly **collagenase and gelatinase**, from infiltrating cells (mainly neutrophils) and resident cells. With repeated debridement it improved generalized aggressive periodontitis; over half the patients smoked `[CCP p740]`.
+- **Flurbiprofen, indomethacin, naproxen** may reduce inflammatory mediators. More research is needed `[CCP p740]`.
+
+
+#### 9. Viva Pearls & Rapid Review
+
+- "250, four times, one week at least, one hour before surgery."
+- Tongue 1% for 1 minute; mouth 0.2% for 2 minutes; pocket 1%.
+- Extra: tetracyclines are avoided in pregnancy and in children under 8 because of tooth staining; the chapter does not repeat this here.
+
+
+#### 10. Must-Draw Diagram: Antimicrobial Ladder
+
+Draw scaling and root planing at the base, tetracycline or doxycycline above it, metronidazole-amoxicillin for resistance or no response, and microbial testing at the top. Beside it list the four steps of full-mouth disinfection.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Quadrant Scaling vs Full-Mouth Disinfection
+
+| Feature | Quadrant scaling | Full-mouth disinfection |
+| --- | --- | --- |
+| **Timing** | One quadrant every 2 weeks | Whole mouth in 24 hours |
+| **Chlorhexidine** | Not part of the control | Tongue, rinse, pocket irrigation |
+| **Reinfection from untreated sites** | Possible | Reduced (rationale) |
+| **Result in deep pockets** | Smaller reduction | Greater reduction |
+| **Source** | CCP p739 | CCP p739; ECP p288 |
+
+
+##### Empiric Antibiotic vs Microbial Testing
+
+| Feature | Empiric | Testing |
+| --- | --- | --- |
+| **Basis** | Known effective combination | Culture and sensitivity |
+| **Cost** | Lower | Higher |
+| **Weakness** | May miss resistance | Laboratories disagree |
+| **Best use** | Usual practice | Nonresponding or progressing case |
+| **Source** | CCP p739 | CCP p739 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four-step antimicrobial ladder beside the four steps of full-mouth disinfection.
+
+
+### High-Yield Viva Voce Pearls
+- Why are systemic antibiotics used in aggressive periodontitis? (Answer: A. actinomycetemcomitans invades tissue and reinfects pockets [CCP p735-p736].)
+- Give the Box 46-1 tetracycline dose. (Answer: 250 mg four times daily for at least 1 week [CCP p738].)
+- When should it start if surgery is planned? (Answer: About 1 hour before surgery [CCP p738].)
+- What is the doxycycline alternative? (Answer: 100 mg per day [CCP p738].)
+- What was Genco's regimen? (Answer: Tetracycline 250 mg four times daily for 14 days every 8 weeks [CCP p737].)
+- Which flap did Liljenberg and Lindhe use? (Answer: Modified Widman flap [CCP p737].)
+- What is used for tetracycline-resistant A. actinomycetemcomitans? (Answer: Metronidazole with amoxicillin [CCP p738].)
+- Which drug suits gram-positive flora? (Answer: Amoxicillin-clavulanate [CCP p739].)
+- Which drug suits pseudomonads? (Answer: Ciprofloxacin [CCP p739].)
+- How well did two laboratories agree on amoxicillin-metronidazole? (Answer: 80% [CCP p739].)
+- Within what time is full-mouth disinfection completed? (Answer: 24 hours, in two appointments [CCP p739].)
+- How is the tongue treated? (Answer: 1% chlorhexidine gel for 1 minute [CCP p739].)
+- What rinse is used? (Answer: 0.2% chlorhexidine for 2 minutes [CCP p739].)
+- What produces most of the benefit? (Answer: Debridement within 24 hours rather than chlorhexidine [CCP p739].)
+- How does subantimicrobial doxycycline work? (Answer: Controls matrix metalloproteinases, mainly collagenase and gelatinase [CCP p740].)
+
+
+---
+
+<a id='emerg_ch46_restorative_maintenance'></a>
+## Treating Aggressive Periodontitis III: Extraction Strategy, Restorative Planning, Implants & Periodontal Maintenance
+**Category:** Special Patients and Emergencies | **Standard:** 10-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Premise of restorative care: extract severely compromised teeth early and plan for future tooth loss (CCP p740).
+- Keeping hopeless teeth costs bone needed for implants, above all in the posterior maxilla (CCP p740).
+- Lower cuspids and first premolars are generally most resistant to loss (CCP p740).
+- Avoid an extensive fixed prosthesis; design removable partial dentures so teeth can be added (CCP p740).
+- Implants must be considered in the overall plan; early fear of bone loss was unfounded (CCP p740).
+- Initial recall is generally no longer than 3 months (CCP p740).
+- When disease is thought active, monitor every 3 to 4 weeks (CCP p741).
+- With 3- to 4-month maintenance, progression was arrested in 95% of lesions at 5 years (CCP p740).
+
+> [!TIP]
+> **Clinical Pearl:** A hopeless tooth is not neutral. Each month it stays may remove bone the implant needs (CCP p740).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss restorative considerations and maintenance in aggressive periodontitis. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Supportive periodontal therapy in aggressive periodontitis. (Predicted)
+2. Dental implants in aggressive periodontitis. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Teeth most resistant to loss in aggressive periodontitis. (Predicted)
+2. Transplantation of third molars. (Predicted)
+
+
+#### 2. Extraction and Restorative Planning
+
+`[CCP p740]`
+
+1. Include **tooth replacement** in the plan from the start.
+2. **Extract severely compromised teeth early.** Their outcome is limited and keeping them causes further bone loss.
+3. **Preserve bone for implants**, above all where quality or volume is poor (**posterior maxilla**).
+4. Extraction sites usually heal **uneventfully**, and bone augmentation is predictable.
+5. **Identify the teeth with the best prognosis** and build on them. **Lower cuspids and first premolars** resist loss best: single roots, no furcations, easy access for hygiene.
+6. **Avoid extensive fixed prostheses.** Plan **removable partial dentures** to which teeth can be added.
+
+
+#### 3. Replacing Hopeless Teeth
+
+**Transplantation** `[CCP p740]`
+
+- **Developing third molars** moved into first molar sockets: **limited success**, now made unnecessary by implants. ECP reports the same `[ECP p288]`.
+
+**Dental implants** `[CCP p740]`
+
+- Used cautiously at first because of an **unfounded fear of bone loss**; evidence now supports them. They must be considered in the plan for patients with aggressive periodontitis.
+
+
+#### 4. Periodontal Maintenance
+
+**Entry condition:** stable disease, meaning **no clinical signs and no periodontal pathogens** `[CCP p740]`.
+
+**Each visit** `[CCP p740]`
+
+1. Medical history review.
+2. Ask about recent periodontal problems.
+3. Comprehensive periodontal and oral examination.
+4. Thorough root debridement.
+5. Prophylaxis.
+6. Oral hygiene review. If hygiene is poor, review it and show the plaque **before** debridement.
+
+**Interval** `[CCP p740-p741]`
+
+| Situation | Interval |
+|---|---|
+| First period after active therapy | Generally **no longer than 3 months** |
+| Disease thought to be active | Every **3 to 4 weeks** |
+| Younger patients | More frequent, as progression may be faster |
+| Later | Adjust to hygiene and disease control |
+
+- If activity persists despite good care and compliance, do **microbial testing** `[CCP p741]`.
+
+
+#### 5. Evidence for Maintenance
+
+| Study | Finding |
+|---|---|
+| **25 patients, 5 years, every 3 to 6 months** | Effectively maintained with clinical and microbiologic improvement `[CCP p740]` |
+| **13 patients, 5 years, every 3 to 4 months** (comprehensive mechanical, surgical and antimicrobial care) | Progression arrested in **95%** of lesions; 2% to 5% had discrete episodes of loss `[CCP p740]` |
+
+- **Factors at sites that still lost bone:** high bacterial counts (**P. gingivalis, Treponema denticola**), number of acute episodes, teeth lost, **smoking, stress** `[CCP p740]`.
+
+
+#### 6. Teamwork
+
+- Periodontist, general dentist, hygienist and physician work together for continuity and motivation `[CCP p741]`.
+- Watch general health: **weight loss, depression and malaise** are reported in generalized aggressive periodontitis `[CCP p741]`.
+- Keep reinforcing education on etiology and prevention `[CCP p741]`.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- 3 months is the ordinary ceiling; 3 to 4 weeks is for active disease. Do not mix the units.
+- "Extract early, add later": the denture is designed for future loss.
+
+
+#### 8. Must-Draw Diagram: Strategic Teeth and Recall Clock
+
+Draw a lower arch with cuspids and first premolars shaded as strong teeth and first molars marked for early extraction, beside a line showing recall at 3 to 4 weeks (active) and 3 months (stable).
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fixed vs Removable Prosthesis in Aggressive Periodontitis
+
+| Feature | Extensive fixed prosthesis | Removable partial denture |
+| --- | --- | --- |
+| **Advice** | Avoid as a rule | Preferred design |
+| **If a tooth is lost later** | Whole prosthesis may fail | A tooth can be added |
+| **Source** | CCP p740 (failure is an inference) | CCP p740 |
+
+
+##### Transplantation vs Implant
+
+| Feature | Third molar transplant | Dental implant |
+| --- | --- | --- |
+| **Success** | Limited | Successful and predictable |
+| **Current place** | Not needed | Part of the overall plan |
+| **Source** | CCP p740 | CCP p740 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Lower arch with strategic teeth shaded and a recall time line.
+
+
+### High-Yield Viva Voce Pearls
+- What is the single premise of restorative treatment? (Answer: Extract severely compromised teeth early and plan for future tooth loss [CCP p740].)
+- Which teeth are most resistant to loss? (Answer: Lower cuspids and first premolars [CCP p740].)
+- Why do they resist loss? (Answer: Single roots, no furcations, easy hygiene access [CCP p740].)
+- Which prosthesis should be avoided? (Answer: An extensive fixed prosthesis [CCP p740].)
+- What must a removable partial denture allow? (Answer: Addition of teeth [CCP p740].)
+- Where is preserving bone most critical? (Answer: Posterior maxilla [CCP p740].)
+- Are implants contraindicated? (Answer: No, they must be considered in the plan [CCP p740].)
+- What was transplanted to first molar sockets? (Answer: Developing third molars, with limited success [CCP p740].)
+- What must be true before maintenance begins? (Answer: No clinical signs of disease and no periodontal pathogens [CCP p740].)
+- What is the usual first recall interval? (Answer: No longer than 3 months [CCP p740].)
+- How often is active disease monitored? (Answer: Every 3 to 4 weeks [CCP p741].)
+- What was achieved in the 13-patient study? (Answer: Arrest in 95% of initially affected lesions over 5 years [CCP p740].)
+- Which factors went with progressive sites? (Answer: High P. gingivalis and T. denticola counts, acute episodes, tooth loss, smoking, stress [CCP p740].)
+- Which systemic complaints may occur? (Answer: Weight loss, depression, malaise [CCP p741].)
+
+
+---
+
+<a id='emerg_ch46_refractory_nup_treatment'></a>
+## Refractory Periodontitis & Necrotizing Ulcerative Periodontitis: Diagnosis by Exclusion, Antibiotic Regimens & Coordinated Care
+**Category:** Special Patients and Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Any form of periodontitis can be refractory; it is not a separate disease entity (CCP p741).
+- Exclude three things first: inadequate treatment, poor plaque control, endodontic infection (CCP p741).
+- Amoxicillin 250 mg with clavulanate 125 mg three times daily for 14 days cut attachment loss for 12 months (CCP p741-p742).
+- Metronidazole 500 mg three times daily for 7 days suits T. forsythia without A. actinomycetemcomitans (CCP p742).
+- Clindamycin 150 mg four times daily for 7 days cut active sites from 8% to 0.5% a year (CCP p742).
+- Stop clindamycin if diarrhea develops: risk of pseudomembranous colitis (CCP p742).
+- NUP usually signals an impaired host; treat with the physician and exclude leukemia first (CCP p742).
+- NUP care: local debridement, lavage, oral hygiene, ultrasonics with profuse irrigation (CCP p742).
+
+> [!TIP]
+> **Clinical Pearl:** Recheck your own work first. Subgingival calculus may be undetected or out of reach, and re-treatment may be the best way to be sure (CCP p741).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Discuss the management of periodontitis refractory to treatment. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Conditions to rule out before calling a case refractory. (Predicted)
+2. Treatment of necrotizing ulcerative periodontitis. (Predicted)
+3. Combination antibiotic therapy in periodontics. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Clindamycin in refractory periodontitis. (Predicted)
+2. Why use combined antibiotics. (Predicted)
+
+
+#### 2. Refractory Periodontitis: Meaning
+
+- Patients who **fail to respond to conventional therapy** have periodontitis "refractory" to treatment. It is **not a separate disease entity**; chronic or aggressive disease may be refractory `[CCP p741]`.
+- At first examination there are **no distinguishing features**, so initial treatment is conventional `[CCP p741]`.
+- **Full criterion:** loss of attachment and bone **continues after well-executed treatment in a patient with good oral hygiene and no other infections or etiologic factors** `[CCP p741]`.
+- ECP quotes "those cases, which do not respond to any treatment provided, whatever the thoroughness or frequency." `[ECP p293]`
+
+
+#### 3. Rule Out First
+
+`[CCP p741]`
+
+| Condition | What to do |
+|---|---|
+| **1. Inadequately treated periodontitis** | Look for undetected or inaccessible calculus; inspect all root surfaces; **re-treat** |
+| **2. Poor plaque control** | Assess daily plaque control and compliance |
+| **3. Endodontic infection** | Suspect especially in **localized recurrent** disease |
+
+
+#### 4. Refractory Periodontitis: Management
+
+`[CCP p741-p742]`
+
+1. **Frequent, intensive recall and home care** is the minimum.
+2. **Scaling and root planing** reduce bacterial mass, but major pathogens may persist.
+3. **Surgery** gives access, helps eliminate pathogens and shapes gingiva for plaque removal.
+4. **Systemic antibiotics** reinforce mechanical therapy.
+5. No response: **bacterial identification and susceptibility testing**, then a different drug.
+6. **Consult the physician** about immune deficiency or a metabolic problem such as **diabetes**.
+
+- **Resistance:** many have taken tetracycline before and harbor resistant flora, though some still benefit `[CCP p741]`.
+- ECP adds **local drug delivery** for localized lesions, and **host modulation** (low-dose doxycycline; flurbiprofen, indomethacin, naproxen) `[ECP p294]`.
+
+
+#### 5. Antibiotic Regimens
+
+| Drug | Regimen | Result or use |
+|---|---|---|
+| **Amoxicillin 250 mg + clavulanate 125 mg** | Three times daily, **14 days**, with scaling and root planing | Less attachment loss for at least 12 months; for gram-positive flora `[CCP p741-p742]` |
+| **Same capsule** | Every **6 hours, 2 weeks**, with intrasulcular **10% povidone-iodine** lavage and chlorhexidine twice daily | Effect persisted at about 34 months `[CCP p742]` |
+| **Metronidazole 500 mg** | Three times daily, **7 days** | Culture positive for **T. forsythia** without A. actinomycetemcomitans `[CCP p742]` |
+| **Clindamycin HCl 150 mg** | Four times daily, **7 days**, with scaling and root planing | Active sites fell from **8% to 0.5%** per year `[CCP p742]` |
+| **Azithromycin** | No dose printed | Especially with P. gingivalis `[CCP p742]` |
+| **Tetracycline HCl 250 mg** | Four times daily | ECP Table 27.2 `[ECP p294]` |
+
+- **Clindamycin** penetrates gingival fluid well but is not usually effective against **A. actinomycetemcomitans and Eikenella corrodens**. Danger: **pseudomembranous colitis** from Clostridium difficile; stop if diarrhea develops `[CCP p742]`.
+
+
+#### 6. Combination Antibiotic Therapy
+
+**Why** `[CCP p742]`
+
+1. Many putative pathogens, and no single drug kills all.
+2. Broader spectrum.
+3. Lower dose of each through possible **synergy**.
+4. May prevent or delay **resistance**.
+
+| Combination | Use `[CCP p742]` |
+|---|---|
+| Amoxicillin-clavulanate, or metronidazole-amoxicillin | A. actinomycetemcomitans |
+| Metronidazole-doxycycline | Prevention of **recurrent** periodontitis |
+| Metronidazole-ciprofloxacin | Recurrent cases with enteric rods and pseudomonads |
+| Amoxicillin-doxycycline | A. actinomycetemcomitans with P. gingivalis |
+
+
+#### 7. Necrotizing Ulcerative Periodontitis
+
+**Who:** rare, mostly in patients with a **compromised host**; incidence in HIV-positive and AIDS patients is reported as **0% to 6%** `[CCP p742]`.
+
+**Before treatment** `[CCP p742]`
+
+- Thorough medical history and comprehensive medical evaluation, with the **physician**.
+- **Rule out hematologic disease such as leukemia**, which can look similar.
+
+**Treatment** `[CCP p742]`
+
+1. **Local debridement** with scaling and root planing, under local anesthesia if painful.
+2. **Lavage**; **ultrasonic instrumentation with profuse irrigation** flushes deep lesions.
+3. **Oral hygiene instruction**, with **chlorhexidine**. If brushing is too painful, irrigate with diluted cleansing and antibacterial agents.
+4. **Topical antimicrobials, systemic antibiotics and analgesics** as signs and symptoms indicate.
+5. **Antifungal agents** prophylactically or after diagnosis: antibiotics may cause overgrowth of fungi and viruses.
+6. **Treat the systemic condition**, since success may depend on it. Coordinate HIV care with the physician.
+
+- ECP gives the same local steps `[ECP p293]`.
+
+
+#### 8. Conclusion of the Chapter
+
+- Best treatment appears to be **conventional therapy plus antimicrobial therapy (systemic, local or both) with close follow-up** `[CCP p743]`.
+- Antibiotic type, dose, duration and route remain unsettled and practice is somewhat **empiric**. Bacterial identification helps in patients who keep progressing. Host modulation is promising `[CCP p743]`.
+
+
+#### 9. Viva Pearls & Rapid Review
+
+- Exclude in order: **my treatment, the patient's plaque, the pulp.**
+- NUP: call the physician and check the blood before touching the lesion.
+
+
+#### 10. Must-Draw Diagram: Nonresponding Case Flowchart
+
+Draw a flowchart: no response, three exclusions, retreat; still no response, refractory; antibiotic with debridement; still none, culture and physician referral. Add a side box for necrotizing disease.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Refractory Periodontitis vs NUP
+
+| Feature | Refractory | NUP |
+| --- | --- | --- |
+| **Appearance** | Like ordinary periodontitis | Painful necrotic ulcers |
+| **Diagnosis** | By exclusion after good therapy | At presentation, with medical work-up |
+| **Host** | Unknown altered response | Usually compromised |
+| **Key step** | Retreat, then antibiotic by culture | Debride, irrigate, treat systemic cause |
+| **Source** | CCP p741 | CCP p742 |
+
+
+##### Clindamycin vs Amoxicillin-Clavulanate
+
+| Feature | Clindamycin | Amoxicillin-clavulanate |
+| --- | --- | --- |
+| **Dose** | 150 mg four times daily, 7 days | 250/125 mg three times daily, 14 days |
+| **Best flora** | Susceptible gram-negative flora | Gram-positive flora |
+| **Weak against** | A. actinomycetemcomitans, E. corrodens | Not stated |
+| **Warning** | Pseudomembranous colitis | Not stated here (extra: penicillin allergy) |
+| **Source** | CCP p739, p742 | CCP p739, p741-p742 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Flowchart for the nonresponding case with a side box for NUP.
+
+
+### High-Yield Viva Voce Pearls
+- Is refractory periodontitis a separate disease? (Answer: No, any form may be refractory [CCP p741].)
+- Name three conditions to rule out. (Answer: Inadequate treatment, poor plaque control, endodontic infection [CCP p741].)
+- When may a case be called refractory? (Answer: When loss continues after well-executed treatment with good hygiene and no other cause [CCP p741].)
+- When is an endodontic cause especially likely? (Answer: In localized recurrent disease [CCP p741].)
+- Why may tetracycline fail? (Answer: Previous use has selected resistant flora [CCP p741].)
+- Give the amoxicillin-clavulanate regimen. (Answer: 250 mg with 125 mg three times daily for 14 days [CCP p741-p742].)
+- Give the metronidazole regimen. (Answer: 500 mg three times daily for 7 days [CCP p742].)
+- Give the clindamycin regimen. (Answer: 150 mg four times daily for 7 days [CCP p742].)
+- What did clindamycin achieve? (Answer: Active sites fell from 8% to 0.5% per year [CCP p742].)
+- What must patients on clindamycin report? (Answer: Diarrhea, a sign of pseudomembranous colitis [CCP p742].)
+- Which lavage solution was used in sulci? (Answer: 10% povidone-iodine [CCP p742].)
+- Which combination suits pseudomonads? (Answer: Metronidazole-ciprofloxacin [CCP p742].)
+- What must be ruled out before treating NUP? (Answer: Hematologic disease such as leukemia [CCP p742].)
+- Why add antifungals in NUP? (Answer: Antibiotics may cause fungal overgrowth [CCP p742].)
+- What does final success in NUP depend on? (Answer: Resolving the predisposing systemic condition [CCP p742].)
 
 
 ---
@@ -53608,7 +54318,27 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 |---|---|---|---|
 | Older adults with teeth | Almost 70% have teeth `[p715]` | 42% have none `[p719]` | Different sources inside CCP |
 | Dentate at 65-69 | 75% in text `[p721]` | 74% in table `[p721]` | Rounding |
-| Attrition of healing | Healing capacity reduced `[p716]` | Healing not influenced by age `[p729]` | Tissue biology against clinical outcome |
+| Healing and age | Healing capacity reduced `[p716]` | Healing not influenced by age `[p729]` | Tissue biology against clinical outcome |
+
+
+#### 69. Special Patients, Ch 46 Aggressive and Atypical Periodontitis: Doses & Decisions
+
+| Situation | Regimen or action | Source |
+|---|---|---|
+| **Aggressive, first line** | Tetracycline 250 mg four times daily, at least 1 week, or doxycycline 100 mg/day | `[CCP p738; ECP p288]` |
+| **Surgery planned** | Begin antibiotic about 1 hour before | `[CCP p738]` |
+| **Resistant A. actinomycetemcomitans** | Metronidazole with amoxicillin | `[CCP p738]` |
+| **Refractory, gram-positive** | Amoxicillin 250 + clavulanate 125 mg three times daily, 14 days | `[CCP p741-p742]` |
+| **Refractory, T. forsythia** | Metronidazole 500 mg three times daily, 7 days | `[CCP p742]` |
+| **Refractory, susceptible flora** | Clindamycin 150 mg four times daily, 7 days | `[CCP p742]` |
+| **Full-mouth disinfection** | 24 hours, two visits; 1% gel, 0.2% rinse, 1% irrigation | `[CCP p739]` |
+| **Recall** | Up to 3 months; 3 to 4 weeks if active | `[CCP p740-p741]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Prognosis | Poorer than chronic periodontitis `[p733]` | No longer poor `[p288]` | Both kept |
+| Full-mouth disinfection steps | Rinse 0.2% 2 minutes; pocket irrigation 1% `[p739]` | Rinse with antimicrobial; home irrigation `[p288]` | CCP gives strengths |
+| Low-dose doxycycline target | Collagenase and gelatinase `[p740]` | "Collagen and gelatinase" `[p294]` | ECP wording is probably a misprint |
 
 
 ### High-Yield Viva Voce Pearls
