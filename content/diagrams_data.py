@@ -11291,6 +11291,116 @@ _SCHEMATICS = {
 <text x="475.0" y="315.5" font-size="8.5" fill="#1e293b" text-anchor="middle">No proven test yet predicts progression</text>
 <text x="475.0" y="327.0" font-size="8.5" fill="#1e293b" text-anchor="middle">simply, safely and cheaply</text>
 <text x="320" y="356" font-size="9" fill="#64748b" text-anchor="middle">More than 40 components have been studied; the reading shown is only an example</text>
+</svg>""",
+    "dx_ch38_terminology_risk_factors": """<svg viewBox="0 0 640 408" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="408" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Categories of Risk (after CCP p642-p643, ECP p317-p318)</text>
+<rect x="16" y="48" width="230" height="106" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="131.0" y="82.0" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Risk factors</text>
+<text x="131.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Longitudinal proof, before onset</text>
+<text x="131.0" y="105.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Smoking, diabetes</text>
+<text x="131.0" y="117.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Pathogenic bacteria</text>
+<text x="131.0" y="128.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Microbial tooth deposits</text>
+<rect x="394" y="48" width="230" height="106" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2" rx="5"/>
+<text x="509.0" y="82.0" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Risk determinants</text>
+<text x="509.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Cannot be modified</text>
+<text x="509.0" y="105.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Genetic factors, age, gender</text>
+<text x="509.0" y="117.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Socioeconomic status</text>
+<text x="509.0" y="128.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Stress</text>
+<rect x="16" y="214" width="230" height="106" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="131.0" y="248.0" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Risk indicators</text>
+<text x="131.0" y="260.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Cross-sectional studies only</text>
+<text x="131.0" y="271.5" font-size="8.5" fill="#1e293b" text-anchor="middle">HIV/AIDS</text>
+<text x="131.0" y="283.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Osteoporosis</text>
+<text x="131.0" y="294.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Infrequent dental visits</text>
+<rect x="394" y="214" width="230" height="106" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="509.0" y="248.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Risk markers</text>
+<text x="509.0" y="260.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Predict, but do not cause</text>
+<text x="509.0" y="271.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Previous history of</text>
+<text x="509.0" y="283.0" font-size="8.5" fill="#1e293b" text-anchor="middle">periodontal disease</text>
+<text x="509.0" y="294.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Bleeding on probing</text>
+<rect x="262" y="236" width="116" height="72" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="2"/>
+<path d="M262,204 Q284,186 292,198 L292,308 L262,308 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M378,204 Q356,186 348,198 L348,308 L378,308 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
+<path d="M292,196 Q278,150 290,112 Q304,96 320,108 Q336,96 350,112 Q362,150 348,196 L336,292 Q328,302 324,290 L320,232 L316,290 Q312,302 304,292 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
+<line x1="250" y1="128" x2="280" y2="148" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="280.0,148.0 276.3,142.1 273.1,146.8" fill="#b91c1c"/>
+<line x1="390" y1="128" x2="360" y2="148" stroke="#6d28d9" stroke-width="1.6"/>
+<polygon points="360.0,148.0 366.9,146.8 363.7,142.1" fill="#6d28d9"/>
+<line x1="250" y1="238" x2="286" y2="216" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="286.0,216.0 279.1,216.9 282.0,221.8" fill="#b45309"/>
+<line x1="390" y1="238" x2="354" y2="216" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="354.0,216.0 358.0,221.8 360.9,216.9" fill="#15803d"/>
+<text x="320" y="90" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal disease</text>
+<rect x="16" y="336" width="608" height="44" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="6"/>
+<text x="320" y="354" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hill's criteria: strength, consistency, temporal sequence, specificity,</text>
+<text x="320" y="370" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">dose-response, biological plausibility, experimental evidence</text>
+<text x="320" y="398" font-size="9" fill="#64748b" text-anchor="middle">Ask of each element: proven over time, changeable, or only a predictor?</text>
+</svg>""",
+    "dx_ch38_determinants_clinical_assessment": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Risk Assessment in Periodontal Therapy (after CCP p646-p647)</text>
+<rect x="16" y="46" width="250" height="46" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
+<text x="141.0" y="67.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">History and examination</text>
+<text x="141.0" y="79.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Medical, dental, periodontal</text>
+<line x1="141" y1="94" x2="141" y2="112" stroke="#475569" stroke-width="1.6"/>
+<polygon points="141.0,112.0 143.9,105.6 138.1,105.6" fill="#475569"/>
+<rect x="16" y="114" width="250" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
+<text x="141.0" y="135.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Identify the risk elements</text>
+<text x="141.0" y="147.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Factors and determinants</text>
+<line x1="141" y1="162" x2="141" y2="180" stroke="#475569" stroke-width="1.6"/>
+<polygon points="141.0,180.0 143.9,173.6 138.1,173.6" fill="#475569"/>
+<rect x="16" y="182" width="250" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
+<text x="141.0" y="203.2" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Therapy</text>
+<text x="141.0" y="215.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Nonsurgical and surgical</text>
+<line x1="90" y1="230" x2="76" y2="250" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="76.0,250.0 82.0,246.4 77.3,243.1" fill="#15803d"/>
+<line x1="192" y1="230" x2="206" y2="250" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="206.0,250.0 204.7,243.1 200.0,246.4" fill="#b45309"/>
+<rect x="16" y="252" width="120" height="40" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="76.0" y="270.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Positive</text>
+<text x="76.0" y="282.2" font-size="8.5" fill="#1e293b" text-anchor="middle">response</text>
+<rect x="146" y="252" width="120" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="206.0" y="270.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Negative</text>
+<text x="206.0" y="282.2" font-size="8.5" fill="#1e293b" text-anchor="middle">response</text>
+<line x1="76" y1="294" x2="76" y2="312" stroke="#15803d" stroke-width="1.6"/>
+<polygon points="76.0,312.0 78.9,305.6 73.1,305.6" fill="#15803d"/>
+<line x1="206" y1="294" x2="206" y2="312" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="206.0,312.0 208.9,305.6 203.1,305.6" fill="#b45309"/>
+<rect x="16" y="314" width="120" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
+<text x="76.0" y="335.2" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Maintenance</text>
+<text x="76.0" y="347.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Periodontal recall</text>
+<rect x="146" y="314" width="120" height="46" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
+<text x="206.0" y="335.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Reassess</text>
+<text x="206.0" y="347.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Risk elements</text>
+<path d="M268,337 L290,337 L290,137" fill="none" stroke="#b45309" stroke-width="2"/>
+<line x1="290" y1="137" x2="268" y2="137" stroke="#b45309" stroke-width="1.6"/>
+<polygon points="268.0,137.0 274.4,139.9 274.4,134.1" fill="#b45309"/>
+<rect x="316" y="46" width="308" height="34" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="67" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="bold">Smoking</text>
+<text x="424" y="67" font-size="10.5" fill="#1e293b" text-anchor="start">Cessation strategies</text>
+<rect x="316" y="86" width="308" height="34" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="107" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="bold">Diabetes</text>
+<text x="424" y="107" font-size="10.5" fill="#1e293b" text-anchor="start">Physician; glycemic control</text>
+<rect x="316" y="126" width="308" height="34" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="147" font-size="10.5" fill="#b91c1c" text-anchor="start" font-weight="bold">Bacteria</text>
+<text x="424" y="147" font-size="10.5" fill="#1e293b" text-anchor="start">Sampling; antibiotic testing</text>
+<rect x="316" y="166" width="308" height="34" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="187" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="bold">Genetics</text>
+<text x="424" y="187" font-size="10.5" fill="#1e293b" text-anchor="start">Family history; IL-1 genotype</text>
+<rect x="316" y="206" width="308" height="34" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="227" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="bold">Age</text>
+<text x="424" y="227" font-size="10.5" fill="#1e293b" text-anchor="start">Length of exposure</text>
+<rect x="316" y="246" width="308" height="34" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="267" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="bold">Gender</text>
+<text x="424" y="267" font-size="10.5" fill="#1e293b" text-anchor="start">Male; postmenopausal women</text>
+<rect x="316" y="286" width="308" height="34" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="307" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="bold">Socioeconomic</text>
+<text x="424" y="307" font-size="10.5" fill="#1e293b" text-anchor="start">Visits; dental awareness</text>
+<rect x="316" y="326" width="308" height="34" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="4"/>
+<text x="326" y="347" font-size="10.5" fill="#6d28d9" text-anchor="start" font-weight="bold">Stress</text>
+<text x="424" y="347" font-size="10.5" fill="#1e293b" text-anchor="start">Life events; coping</text>
+<text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">A poor response sends the clinician back to the risk list</text>
 </svg>"""
 }
 
@@ -23831,6 +23941,134 @@ FLASHCARDS = {
         {
             "q": "Is there a proven test for disease progression?",
             "a": "No [CCP p638]."
+        }
+    ],
+    "dx_ch38_terminology_risk_factors": [
+        {
+            "q": "Define risk.",
+            "a": "The probability that an individual will develop a specific disease in a given period [CCP p642; ECP p317]."
+        },
+        {
+            "q": "Which studies identify risk factors?",
+            "a": "Longitudinal studies [CCP p642]."
+        },
+        {
+            "q": "When must exposure to a risk factor occur?",
+            "a": "Before disease onset [CCP p642]."
+        },
+        {
+            "q": "What is a risk determinant?",
+            "a": "A risk factor that cannot be modified [CCP p642; ECP p317]."
+        },
+        {
+            "q": "What is a risk indicator?",
+            "a": "A probable risk factor seen in cross-sectional but not longitudinal studies [CCP p642; ECP p317]."
+        },
+        {
+            "q": "What is a risk marker?",
+            "a": "A factor associated with increased risk that does not cause disease [CCP p642; ECP p317]."
+        },
+        {
+            "q": "Name four risk factors.",
+            "a": "Tobacco smoking, diabetes, pathogenic bacteria and microbial tooth deposits [CCP p643]."
+        },
+        {
+            "q": "How many Hill's criteria are listed?",
+            "a": "Seven [ECP p317]."
+        },
+        {
+            "q": "Which option is not one of Hill's criteria?",
+            "a": "Reproducibility [ECP p320]."
+        },
+        {
+            "q": "Is smoking's effect independent of oral hygiene?",
+            "a": "Yes, and of age [CCP p642]."
+        },
+        {
+            "q": "How do former smokers respond to therapy?",
+            "a": "Similarly to nonsmokers [CCP p643]."
+        },
+        {
+            "q": "Which variable matters most in the diabetic patient?",
+            "a": "The level of diabetic control [CCP p643]."
+        },
+        {
+            "q": "Is quantity or quality of plaque more important?",
+            "a": "Quality [CCP p643; ECP p318]."
+        },
+        {
+            "q": "Name the three etiologic bacteria.",
+            "a": "A. actinomycetemcomitans, P. gingivalis and T. forsythia [CCP p643; ECP p318]."
+        },
+        {
+            "q": "How does calculus act?",
+            "a": "As a reservoir for bacterial plaque [CCP p643; ECP p318]."
+        },
+        {
+            "q": "Who grouped risk factors in 2006?",
+            "a": "Lamster [ECP p318]."
+        }
+    ],
+    "dx_ch38_determinants_clinical_assessment": [
+        {
+            "q": "Which genes were linked to severe chronic periodontitis?",
+            "a": "IL-1 alpha and IL-1 beta, in nonsmokers [CCP p644]."
+        },
+        {
+            "q": "Which antibody titer is genetically regulated?",
+            "a": "IgG2 against A. actinomycetemcomitans [CCP p644; ECP p319]."
+        },
+        {
+            "q": "Is periodontal disease inevitable with age?",
+            "a": "No [CCP p644]."
+        },
+        {
+            "q": "Why do older patients show more loss?",
+            "a": "Prolonged, cumulative exposure to other risk factors [CCP p644; ECP p319]."
+        },
+        {
+            "q": "Which gender has more attachment loss?",
+            "a": "Men [CCP p644; ECP p319]."
+        },
+        {
+            "q": "Is low socioeconomic status alone a risk?",
+            "a": "No, not after adjusting for smoking and poor oral hygiene [CCP p644]."
+        },
+        {
+            "q": "Which gingival disease rises with stress?",
+            "a": "Necrotizing ulcerative gingivitis [CCP p644; ECP p319]."
+        },
+        {
+            "q": "How does ECP classify stress?",
+            "a": "As a risk determinant [ECP p318, p320]."
+        },
+        {
+            "q": "Does osteoporosis initiate periodontitis?",
+            "a": "No, but it may aggravate progression [CCP p645; ECP p319]."
+        },
+        {
+            "q": "How long without dental visits raised the risk?",
+            "a": "Three or more years [CCP p645; ECP p319]."
+        },
+        {
+            "q": "Is HIV a proven risk factor?",
+            "a": "No, the evidence is not conclusive [CCP p645; ECP p319]."
+        },
+        {
+            "q": "Who is at greatest risk of future attachment loss?",
+            "a": "Patients with the most severe existing loss [CCP p645]."
+        },
+        {
+            "q": "When does bleeding predict attachment loss?",
+            "a": "When coupled with increasing pocket depth [CCP p645; ECP p319]."
+        },
+        {
+            "q": "What does a family history of early tooth loss suggest?",
+            "a": "Genetic predisposition to aggressive periodontitis [CCP p645-p646]."
+        },
+        {
+            "q": "What is done after a negative response to therapy?",
+            "a": "Reassess risk factors and determinants [CCP p646-p647]."
         }
     ]
 }

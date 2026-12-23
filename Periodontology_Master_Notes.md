@@ -148,84 +148,86 @@
 143. [Microbiologic Analysis: Sampling, Culture, Microscopy, Immunodiagnostic & Enzymatic (BANA) Methods](#dx_ch37_microbiologic_analysis) - *Diagnosis and Treatment Planning*
 144. [Molecular Diagnosis: Nucleic Acid Probes, Checkerboard DNA-DNA Hybridization & Polymerase Chain Reaction](#dx_ch37_molecular_techniques) - *Diagnosis and Treatment Planning*
 145. [Characterizing the Host Response: Gingival Crevicular Fluid, Mediators, Host Enzymes, Tissue Breakdown Products & Chairside Kits](#dx_ch37_host_response_markers) - *Diagnosis and Treatment Planning*
-146. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
-147. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
-148. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
-149. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
-150. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
-151. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
-152. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
-153. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
-154. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
-155. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
-156. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
-157. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
-158. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
-159. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
-160. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
-161. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
-162. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
-163. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
-164. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
-165. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
-166. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
-167. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
-168. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
-169. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
-170. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
-171. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
-172. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
-173. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
-174. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
-175. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
-176. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
-177. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
-178. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
-179. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
-180. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
-181. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
-182. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
-183. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
-184. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
-185. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
-186. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
-187. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
-188. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
-189. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
-190. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
-191. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
-192. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
-193. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
-194. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
-195. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
-196. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
-197. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
-198. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
-199. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
-200. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
-201. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
-202. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
-203. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
-204. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
-205. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
-206. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
-207. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
-208. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
-209. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
-210. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
-211. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
-212. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
-213. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
-214. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
-215. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
-216. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
-217. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
-218. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
-219. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
-220. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
-221. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
-222. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
-223. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+146. [Risk Terminology, Hill's Criteria & Risk Factors for Periodontal Disease: Smoking, Diabetes, Pathogenic Bacteria & Tooth Deposits](#dx_ch38_terminology_risk_factors) - *Diagnosis and Treatment Planning*
+147. [Risk Determinants, Risk Indicators, Risk Markers & Clinical Risk Assessment](#dx_ch38_determinants_clinical_assessment) - *Diagnosis and Treatment Planning*
+148. [Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures](#nonsurg_ch49_phase_i_objectives_sequence) - *Nonsurgical Therapy*
+149. [Phase I Periodontal Therapy: Results, Healing, Reevaluation & Decision to Refer for Specialist Treatment](#nonsurg_ch49_phase_i_healing_referral) - *Nonsurgical Therapy*
+150. [Plaque Control: Definition, Rationale, Manual Toothbrush Design & Powered Toothbrushes](#nonsurg_ch50_plaque_control_toothbrushes) - *Nonsurgical Therapy*
+151. [Toothbrushing Methods: Classification, Bass, Modified Bass, Stillman, Modified Stillman, Charters, Roll, Fones & Scrub](#nonsurg_ch50_toothbrushing_methods) - *Nonsurgical Therapy*
+152. [Dentifrices, Calculus Control Toothpastes, Caries Control & Disclosing Agents](#nonsurg_ch50_dentifrices_caries_disclosing) - *Nonsurgical Therapy*
+153. [Interdental Cleaning Aids: Embrasure Types, Dental Floss, Interdental Brushes, Wooden & Rubber Tips, Gingival Massage](#nonsurg_ch50_interdental_cleaning_aids) - *Nonsurgical Therapy*
+154. [Chemical Plaque Control: Antimicrobial Agents, Chlorhexidine, Essential Oils, Oral Irrigation & Anticalculus Agents](#nonsurg_ch50_chemical_plaque_control_irrigation) - *Nonsurgical Therapy*
+155. [Frequency of Plaque Removal, Patient Motivation & Education, Plaque Control Record & Bleeding Points Index](#nonsurg_ch50_motivation_education_scoring) - *Nonsurgical Therapy*
+156. [Periodontal Instruments: Parts, Classification, Probes & Explorers](#nonsurg_ch51_instrument_classification_diagnostic) - *Nonsurgical Therapy*
+157. [Scaling & Curettage Instruments: Sickles, Universal & Gracey Curettes, Hoes, Files, Chisels](#nonsurg_ch51_scalers_curettes) - *Nonsurgical Therapy*
+158. [Ultrasonic & Sonic Units, Dental Endoscope, Polishing & Surgical Instruments](#nonsurg_ch51_powered_polishing_surgical_instruments) - *Nonsurgical Therapy*
+159. [General Principles of Periodontal Instrumentation: Position, Grasp, Finger Rest, Adaptation, Angulation & Strokes](#nonsurg_ch51_principles_instrumentation) - *Nonsurgical Therapy*
+160. [Scaling & Root Planing: Definition, Rationale, Detection, Technique, Sextant Positions & Evaluation](#nonsurg_ch51_scaling_root_planing_technique) - *Nonsurgical Therapy*
+161. [Ultrasonic Scaling: Mechanism, Indications, Contraindications, Aerosol Control & Technique](#nonsurg_ch51_ultrasonic_scaling) - *Nonsurgical Therapy*
+162. [Instrument Sharpening: Tests of Sharpness, Stones, Principles & Technique for Each Instrument](#nonsurg_ch51_instrument_sharpening) - *Nonsurgical Therapy*
+163. [Chemotherapeutic Agents: Definitions, Classification, Rationale & Guidelines for Systemic Antibiotics](#nonsurg_ch52_chemotherapeutic_principles) - *Nonsurgical Therapy*
+164. [Systemic Antibiotics in Periodontal Therapy: Individual Drugs, Regimens, Serial & Combination Therapy](#nonsurg_ch52_systemic_antibiotics) - *Nonsurgical Therapy*
+165. [Local Drug Delivery in Periodontics: Indications, Classification, Products & Clinical Evidence](#nonsurg_ch52_local_drug_delivery) - *Nonsurgical Therapy*
+166. [Doxycycline Hyclate (Subantimicrobial Dose) & Nonsteroidal Antiinflammatory Drugs as Adjuncts](#nonsurg_ch52_sdd_nsaids) - *Nonsurgical Therapy*
+167. [Host Modulation Therapy: Definition, Rationale, Classification, Systemic, Local & Emerging Agents](#nonsurg_ch53_host_modulation_agents) - *Nonsurgical Therapy*
+168. [Subantimicrobial-Dose Doxycycline: Matrix Metalloproteinases, Mechanisms of Action & Clinical Evidence](#nonsurg_ch53_sdd_mechanism_evidence) - *Nonsurgical Therapy*
+169. [Host Modulation in Comprehensive Periodontal Management: Prescribing SDD, Sequencing & Treatment Algorithm](#nonsurg_ch53_sdd_clinical_protocol) - *Nonsurgical Therapy*
+170. [Sonic & Ultrasonic Instrumentation: Mechanism of Action, Types of Power Scaler, Tip Designs & Technique](#nonsurg_ch54_power_scalers_mechanism) - *Nonsurgical Therapy*
+171. [Power-Driven Scalers: Efficacy, Clinical Outcomes, Furcation Access, Hazards & Comparison With Hand Instruments](#nonsurg_ch54_power_scalers_outcomes) - *Nonsurgical Therapy*
+172. [Supragingival & Subgingival Irrigation: Professional and Home Delivery, Devices, Mechanism & Safety](#nonsurg_ch55_irrigation_principles) - *Nonsurgical Therapy*
+173. [Home Irrigation: Clinical Outcomes, Host Modulation, Irrigants & Patients With Special Considerations](#nonsurg_ch55_home_irrigation_outcomes) - *Nonsurgical Therapy*
+174. [Occlusal Evaluation: Terminology, Physiologic & Traumatic Occlusion, TMD Screening and Intraoral Examination](#nonsurg_ch56_occlusal_evaluation) - *Nonsurgical Therapy*
+175. [Occlusal Therapy: Interocclusal Appliances, Occlusal Adjustment (Coronoplasty) & Management of Trauma From Occlusion](#nonsurg_ch56_occlusal_therapy) - *Nonsurgical Therapy*
+176. [Orthodontics as an Adjunct to Periodontal Therapy: Benefits, Indications, Timing & Effects on the Periodontium](#nonsurg_ch57_ortho_benefits_effects) - *Nonsurgical Therapy*
+177. [Orthodontic Management of Osseous Defects: Craters, Three-Wall & Hemiseptal Defects, Furcations and Root Proximity](#nonsurg_ch57_ortho_osseous_defects) - *Nonsurgical Therapy*
+178. [Forced Eruption & Orthodontic Correction of Gingival Discrepancies: Uneven Margins, Abrasion and Open Embrasures](#nonsurg_ch57_forced_eruption_gingival) - *Nonsurgical Therapy*
+179. [Pulpoperiodontal Problems: Pulpal Disease, Pathways of Communication & Effects of Pulp and Periodontium on Each Other](#nonsurg_ch58_pulp_periodontium_pathways) - *Nonsurgical Therapy*
+180. [Endo-Perio Lesions: Classification, Differential Diagnosis, Treatment Sequence & Prognosis](#nonsurg_ch58_endo_perio_lesions) - *Nonsurgical Therapy*
+181. [Phase II Periodontal Therapy: Objectives, Classification, Results of Pocket Therapy & Pocket Elimination Versus Maintenance](#surg_ch59_phase_ii_objectives) - *Surgical Therapy*
+182. [Selecting the Surgical Method: Reevaluation, Critical Zones, Indications, Contraindications & Approaches to Specific Pocket Problems](#surg_ch59_selection_of_method) - *Surgical Therapy*
+183. [General Principles of Periodontal Surgery: Patient Preparation, Sedation, Tissue Management, Hemostasis & Hospital Surgery](#surg_ch60_general_principles) - *Surgical Therapy*
+184. [Periodontal Dressings (Packs): Functions, Types, Composition, Application, Removal & Postoperative Instructions](#surg_ch60_periodontal_dressings) - *Surgical Therapy*
+185. [Complications After Periodontal Surgery, Management of Postoperative Pain & Root Hypersensitivity](#surg_ch60_complications_hypersensitivity) - *Surgical Therapy*
+186. [Periodontal Surgical Instruments: Knives, Blades, Electrosurgery, Elevators, Chisels, Forceps & Needleholders](#surg_ch60_surgical_instruments) - *Surgical Therapy*
+187. [Surgical Anatomy of the Periodontium: Landmarks of the Mandible and Maxilla, Tori & Muscle Attachments](#surg_ch61_mandible_maxilla) - *Surgical Therapy*
+188. [Anatomic Spaces Near the Periodontal Surgical Field: Boundaries, Contents, Signs of Infection & Ludwig's Angina](#surg_ch61_anatomic_spaces) - *Surgical Therapy*
+189. [Gingival Curettage: Types, Rationale, Indications, Technique, ENAP, Healing & Current Status](#surg_ch62_gingival_curettage) - *Surgical Therapy*
+190. [Gingivectomy & Gingivoplasty: Definitions, Prerequisites, Indications, Surgical Technique & Healing](#surg_ch62_gingivectomy) - *Surgical Therapy*
+191. [Gingivectomy by Electrosurgery, Laser & Chemosurgery](#surg_ch62_electrosurgery_laser_chemosurgery) - *Surgical Therapy*
+192. [Treatment of Drug-Associated Gingival Enlargement: Drug Substitution, Plaque Control, Gingivectomy & Flap](#surg_ch63_drug_enlargement_treatment) - *Surgical Therapy*
+193. [Treatment of Inflammatory, Leukemic, Pregnancy & Pubertal Gingival Enlargement, and Recurrence](#surg_ch63_other_enlargements_recurrence) - *Surgical Therapy*
+194. [The Periodontal Flap: Definition, Indications, Classification & Flap Design](#surg_ch64_flap_classification) - *Surgical Therapy*
+195. [Incisions in Periodontal Flap Surgery & Elevation of the Flap](#surg_ch64_flap_incisions) - *Surgical Therapy*
+196. [Suturing in Periodontal Surgery: Principles, Materials, Needles, Knots & Techniques](#surg_ch64_suturing) - *Surgical Therapy*
+197. [Healing After Periodontal Flap Surgery](#surg_ch64_flap_healing) - *Surgical Therapy*
+198. [Modified Widman Flap & Choosing a Flap Technique for Pocket Therapy](#surg_ch65_modified_widman_flap) - *Surgical Therapy*
+199. [Undisplaced Flap & Palatal Flap: Technique Step by Step](#surg_ch65_undisplaced_palatal_flap) - *Surgical Therapy*
+200. [Apically Displaced Flap: Purpose, Technique & Aftercare](#surg_ch65_apically_displaced_flap) - *Surgical Therapy*
+201. [Flaps for Reconstructive Surgery: Papilla Preservation Flap & Conventional Crevicular Flap](#surg_ch65_reconstructive_flaps) - *Surgical Therapy*
+202. [Distal Molar Surgery: Maxillary Tuberosity & Mandibular Retromolar Pad](#surg_ch65_distal_molar_surgery) - *Surgical Therapy*
+203. [Osseous Surgery: Definition, Rationale, Normal Bone Form & Terminology](#surg_ch66_osseous_surgery_principles) - *Surgical Therapy*
+204. [Resective Osseous Surgery: Case Selection, Examination & Treatment Planning](#surg_ch66_case_selection_examination) - *Surgical Therapy*
+205. [Osseous Resection Technique: Four Steps, Cohen's Rules, Healing & Postoperative Care](#surg_ch66_resection_technique) - *Surgical Therapy*
+206. [New Attachment & Periodontal Regeneration: Definitions, Outcomes and Evaluation](#surg_ch67_new_attachment_evaluation) - *Surgical Therapy*
+207. [Nongraft New Attachment: Epithelial Removal, Guided Tissue Regeneration & Clot Stabilization](#surg_ch67_nongraft_gtr) - *Surgical Therapy*
+208. [Root Biomodification, Growth Factors & Enamel Matrix Proteins](#surg_ch67_root_biomodification) - *Surgical Therapy*
+209. [Bone Grafts in Periodontics: Terminology, Classification & Autografts](#surg_ch67_bone_grafts_autografts) - *Surgical Therapy*
+210. [Allografts, Xenografts, Nonbone Materials & Combined Techniques](#surg_ch67_allografts_alloplasts_combined) - *Surgical Therapy*
+211. [Furcation Involvement: Definition, Anatomy, Etiology & Local Factors](#surg_ch68_furcation_anatomy_etiology) - *Surgical Therapy*
+212. [Furcation Involvement: Classification, Clinical Features, Diagnosis & Prognosis](#surg_ch68_furcation_classification_diagnosis) - *Surgical Therapy*
+213. [Management of Furcation Involvement by Grade](#surg_ch68_furcation_treatment) - *Surgical Therapy*
+214. [Root Resection, Hemisection & Root Separation (Bicuspidization)](#surg_ch68_root_resection_hemisection) - *Surgical Therapy*
+215. [Mucogingival (Periodontal Plastic) Surgery: Definitions, Problems, Objectives & Selection](#surg_ch69_mucogingival_principles) - *Surgical Therapy*
+216. [Techniques to Increase Attached Gingiva: Free Gingival Graft, Healing & Apical Displacement](#surg_ch69_attached_gingiva_augmentation) - *Surgical Therapy*
+217. [Gingival Recession: Classification & Pedicle Flaps for Root Coverage](#surg_ch69_recession_pedicle_flaps) - *Surgical Therapy*
+218. [Root Coverage with Free Grafts, Subepithelial Connective Tissue Graft, Tunnel & GTR](#surg_ch69_connective_tissue_gtr_coverage) - *Surgical Therapy*
+219. [Frenectomy, Vestibular Deepening & Other Periodontal Plastic Procedures](#surg_ch69_frenum_vestibule_esthetic) - *Surgical Therapy*
+220. [Magnification Systems & Periodontal Microsurgery](#surg_ch70_microsurgery) - *Surgical Therapy*
+221. [Lasers in Periodontics: Principles, Types, Uses & Safety](#surg_ch70_lasers) - *Surgical Therapy*
+222. [Periodontal Tissue Engineering: Cells, Scaffolds & Gene Therapy](#surg_ch70_tissue_engineering) - *Surgical Therapy*
+223. [Platelet Concentrates: Platelet-Rich Plasma & Platelet-Rich Fibrin](#surg_ch70_platelet_concentrates) - *Surgical Therapy*
+224. [Photodynamic Therapy & Nanotechnology in Periodontics](#surg_ch70_photodynamic_nanotechnology) - *Surgical Therapy*
+225. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -30321,6 +30323,383 @@ Draw a paper strip in the sulcus, the Periotron, and three groups of markers wit
 
 ---
 
+<a id='dx_ch38_terminology_risk_factors'></a>
+## Risk Terminology, Hill's Criteria & Risk Factors for Periodontal Disease: Smoking, Diabetes, Pathogenic Bacteria & Tooth Deposits
+**Category:** Diagnosis and Treatment Planning | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Risk is the probability of developing a specific disease in a given period (CCP p642; ECP p317).
+- Risk factors are confirmed by longitudinal studies, and exposure must come before onset (CCP p642).
+- Risk determinants cannot be modified (CCP p642; ECP p317).
+- Risk indicators come from cross-sectional studies only (CCP p642; ECP p317).
+- Risk markers or predictors are associated with disease but do not cause it (CCP p642; ECP p317).
+- The four risk factors: smoking, diabetes, pathogenic bacteria, microbial tooth deposits (CCP p643).
+- Former smokers respond to therapy like nonsmokers (CCP p643).
+- Quality of plaque matters more than quantity for periodontitis (CCP p643; ECP p318).
+
+> [!TIP]
+> **Clinical Pearl:** Smoking is the risk factor worth chasing first. It harms the response to therapy, yet a former smoker responds much as a nonsmoker does, so quitting pays back (CCP p642-p643).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p320) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Define risk. Discuss the risk factors for periodontal disease. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Define risk, risk factors, risk indicators, risk markers and risk determinants. (ECP p320)
+2. Enumerate various risk factors for periodontal disease. (ECP p320)
+
+### Brief Answers (2-3 marks)
+
+1. Hill's criteria. (Predicted)
+2. Anatomic factors that favor plaque retention. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p320)
+
+- **MCQ 1:** Hill's criteria do not include **reproducibility** (key d).
+- **MCQ 2:** A systemic risk factor is **diabetes mellitus** (key b).
+- **MCQ 3:** Does not belong to risk factors: **stress** (key d).
+
+
+#### 2. Definitions
+
+**Risk** `[CCP p642]`
+> "Risk is the probability that an individual will develop a specific disease in a given period."
+
+**Risk factors** `[CCP p642]`
+> "Risk factors may be environmental, behavioral, or biologic factors that, when present, increase the likelihood that an individual will develop the disease."
+
+**Risk factor** `[ECP p317]`
+> "It is a characteristic, an aspect of behavior or an environmental exposure that is associated with an increased or decreased probability of an individual for developing a disease or experiencing a health status change."
+
+- Note the ECP wording: increased **or decreased** probability. CCP speaks only of increased likelihood.
+
+| Term | Meaning | How it is identified | Causes disease? |
+|---|---|---|---|
+| **Risk factor** | Environmental, behavioral or biologic; raises likelihood | **Longitudinal** studies; exposure **before** onset | Associated, but **not necessarily** causative `[ECP p317]` |
+| **Risk determinant** (background characteristic) | A risk factor that **cannot be modified** | As above | As above |
+| **Risk indicator** | **Probable or putative** risk factor | **Cross-sectional** studies, not confirmed longitudinally | Not confirmed |
+| **Risk marker** (predictor) | Associated with increased risk; predicts the future course `[ECP p319]` | Cross-sectional **and** longitudinal | **No** |
+
+- Table compiled from `[CCP p642; ECP p317, p319]`.
+- **Exposure** may be at a single time, at several separate times, or continuous. **Intervention** can help modify risk factors `[CCP p642]`.
+
+
+#### 3. Classification of Risk Elements
+
+**Box 38-1** `[CCP p643]`
+
+| Category | Members |
+|---|---|
+| **Risk factors** | Tobacco smoking, diabetes, pathogenic bacteria, microbial tooth deposits |
+| **Risk determinants** | Genetic factors, age, gender, socioeconomic status, stress |
+| **Risk indicators** | HIV/AIDS, osteoporosis, infrequent dental visits |
+| **Risk markers** | Previous history of periodontal disease, bleeding on probing |
+
+- **ECP Table 31.1** gives the same scheme but prints tobacco **chewing** where its text and CCP say smoking, and leaves out infrequent dental visits, which its text includes `[ECP p318-p319]`.
+
+**Lamster's grouping (2006), Flowchart 31.1** `[ECP p318]`
+
+| Group | Factors |
+|---|---|
+| **Microbial** | Specific periopathogens; pathogenic potential of the biofilm; total microbial burden |
+| **Systemic** | Diabetes mellitus; genetic; race, gender (male), ethnicity; osteoporosis; HIV infection; psychological factors |
+| **Behavioral** | Tobacco smoke and cigarette smoking; patient compliance |
+| **Local** | Faulty dental restorations; untreated dental disease; dental anatomy, malocclusion and furcations |
+
+- Here osteoporosis, HIV and genetics sit under risk factors; in Box 38-1 they are indicators or determinants.
+
+
+#### 4. Hill's Criteria
+
+Used to confirm a risk factor as part of the **causal** chain (printed "casual") `[ECP p317]`:
+
+1. **Strength** of association between factor and disease.
+2. **Consistency** in different populations.
+3. **Temporal sequence:** the factor precedes the disease.
+4. **Specificity** of association.
+5. **Dose-response** effect.
+6. **Biological plausibility**.
+7. **Experimental evidence**.
+
+
+#### 5. Tobacco Smoking and Diabetes
+
+**Smoking** `[CCP p642-p643; ECP p318]`
+
+- Well-established risk factor; a **direct relationship** with prevalence, **independent** of oral hygiene and age.
+- **Negative impact** on response to therapy; **former smokers** respond similarly to nonsmokers, so intervention works.
+
+**Diabetes** `[CCP p643; ECP p318]`
+
+- Prevalence and severity are significantly higher in **type 1 or type 2** diabetes; the **level of diabetic control** is an important variable.
+
+
+#### 6. Pathogenic Bacteria and Microbial Tooth Deposits
+
+- Plaque **causes gingivitis**, which oral hygiene reverses. For **periodontitis** a causal link has been harder to establish: patients with severe attachment loss may have **minimal** plaque `[CCP p643]`.
+- **Quality over quantity:** **A. actinomycetemcomitans** (often aggressive periodontitis), **P. gingivalis and T. forsythia** (often chronic) `[CCP p643]`.
+- **Evidence that they are causal** `[CCP p643]`
+
+1. Their elimination or suppression affects the success of therapy.
+2. There is a host response to them.
+3. Virulence factors are associated with them.
+4. Inoculation into animals induces periodontal disease.
+
+- **Moderate evidence:** C. rectus, E. nodatum, F. nucleatum, P. intermedia/nigrescens, P. micros, S. intermedius, T. denticola `[CCP p643]`.
+- **Anatomic factors:** furcations, root concavities, developmental grooves, cervical enamel projections, enamel pearls, bifurcation ridges. They harbor plaque and make instrumentation hard `[CCP p643; ECP p318]`.
+- **Restorative factors:** subgingival and overhanging margins increase plaque, inflammation and bone loss. Neither group is clearly defined as a risk factor, but both may affect **specific teeth** `[CCP p643]`.
+- **Calculus:** a **reservoir** for plaque. Some calculus in healthy people under routine care does little; it harms those without regular care and those with poorly controlled diabetes `[CCP p643; ECP p318]`.
+
+
+#### 7. Viva Pearls & Rapid Review
+
+- Factor: **longitudinal**. Indicator: **cross-sectional**. Determinant: **unchangeable**. Marker: **not a cause** `[CCP p642]`.
+- **Plaque is a prerequisite** for periodontal disease; risk factors change how much disease a given exposure produces. They may act as inhibitory, additive or synergistic `[CCP p644]`.
+
+
+#### 8. Must-Draw Diagram: Four Categories of Risk
+
+Draw four boxes around a tooth: factors, determinants, indicators, markers, each with its members `[CCP p643; ECP p318]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Risk Factor vs Risk Indicator
+
+| Feature | Risk factor | Risk indicator |
+| --- | --- | --- |
+| **Studies** | Longitudinal | Cross-sectional only |
+| **Status** | Established | Probable or putative |
+| **Examples** | Smoking, diabetes | HIV/AIDS, osteoporosis |
+| **Source** | CCP p642-p643 | CCP p642-p643; ECP p319 |
+
+
+##### Risk Determinant vs Risk Marker
+
+| Feature | Risk determinant | Risk marker |
+| --- | --- | --- |
+| **Meaning** | Cannot be modified | Predicts, does not cause |
+| **Examples** | Age, gender, genetics | Previous disease, bleeding on probing |
+| **Source** | CCP p642-p643; ECP p317 | CCP p642-p643; ECP p319 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Four categories of risk elements around a tooth.
+
+
+### High-Yield Viva Voce Pearls
+- Define risk. (Answer: The probability that an individual will develop a specific disease in a given period [CCP p642; ECP p317].)
+- Which studies identify risk factors? (Answer: Longitudinal studies [CCP p642].)
+- When must exposure to a risk factor occur? (Answer: Before disease onset [CCP p642].)
+- What is a risk determinant? (Answer: A risk factor that cannot be modified [CCP p642; ECP p317].)
+- What is a risk indicator? (Answer: A probable risk factor seen in cross-sectional but not longitudinal studies [CCP p642; ECP p317].)
+- What is a risk marker? (Answer: A factor associated with increased risk that does not cause disease [CCP p642; ECP p317].)
+- Name four risk factors. (Answer: Tobacco smoking, diabetes, pathogenic bacteria and microbial tooth deposits [CCP p643].)
+- How many Hill's criteria are listed? (Answer: Seven [ECP p317].)
+- Which option is not one of Hill's criteria? (Answer: Reproducibility [ECP p320].)
+- Is smoking's effect independent of oral hygiene? (Answer: Yes, and of age [CCP p642].)
+- How do former smokers respond to therapy? (Answer: Similarly to nonsmokers [CCP p643].)
+- Which variable matters most in the diabetic patient? (Answer: The level of diabetic control [CCP p643].)
+- Is quantity or quality of plaque more important? (Answer: Quality [CCP p643; ECP p318].)
+- Name the three etiologic bacteria. (Answer: A. actinomycetemcomitans, P. gingivalis and T. forsythia [CCP p643; ECP p318].)
+- How does calculus act? (Answer: As a reservoir for bacterial plaque [CCP p643; ECP p318].)
+- Who grouped risk factors in 2006? (Answer: Lamster [ECP p318].)
+
+
+---
+
+<a id='dx_ch38_determinants_clinical_assessment'></a>
+## Risk Determinants, Risk Indicators, Risk Markers & Clinical Risk Assessment
+**Category:** Diagnosis and Treatment Planning | **Standard:** 10-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- IL-1 gene changes were linked to severe chronic periodontitis in nonsmokers, but are only one of several genetic changes (CCP p644).
+- Periodontal disease is not an inevitable consequence of aging; loss reflects cumulative exposure (CCP p644).
+- Men lose more attachment than women, related to preventive practices rather than genes (CCP p644).
+- Low socioeconomic status alone does not raise periodontitis risk once smoking and hygiene are adjusted (CCP p644).
+- The evidence for HIV as a risk factor is not conclusive (CCP p645; ECP p319).
+- Osteoporosis does not initiate periodontitis but may aggravate it (CCP p645; ECP p319).
+- Bleeding with increasing pocket depth is an excellent predictor of loss; absence of bleeding indicates health (CCP p645).
+- After a negative response to therapy, reassess the risk elements (CCP p646-p647).
+
+> [!TIP]
+> **Clinical Pearl:** Periodontitis in a young patient is more worrying than the same loss in an older one: more years of exposure lie ahead, and an unchangeable genetic factor is often behind it (CCP p644).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Printed and Predicted)
+
+No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p320) are printed at the end of the ECP chapter; the rest are predicted.
+
+### Long Essay (10-15 marks)
+
+1. Describe the clinical risk assessment of a periodontal patient. (Predicted)
+
+### Short Essay (5 marks)
+
+1. Risk determinants for periodontal disease. (Predicted)
+2. Osteoporosis and HIV as risk indicators. (Predicted)
+
+### Brief Answers (2-3 marks)
+
+1. Bleeding on probing as a risk marker. (Predicted)
+2. Stress and periodontal disease. (Predicted)
+
+### Printed Multiple Choice Questions (ECP p320)
+
+- **MCQ 4:** Stress is a **risk determinant** (key b).
+- **MCQ 5:** A risk determinant is **genetics** (key a).
+
+
+#### 2. Genetic Factors
+
+`[CCP p643-p644; ECP p318-p319]`
+
+- **Twin studies:** genes influence gingivitis measures, probing depth, attachment loss and interproximal bone height. **Familial aggregation** in aggressive periodontitis.
+- **Kornman:** altered **IL-1 alpha and IL-1 beta** genes with severe chronic periodontitis in **nonsmokers**. Other studies found limited association, so its use in the general population may be limited.
+- **Also under genetic control:** neutrophil abnormalities; monocyte hyperresponsiveness to lipopolysaccharide in localized aggressive disease; Fc receptor alterations; titer of protective **IgG2** against A. actinomycetemcomitans.
+
+
+#### 3. Age, Gender, Socioeconomic Status
+
+**Age** `[CCP p644; ECP p319]`
+
+- Prevalence and severity rise with age, mainly from **prolonged exposure** to other risk factors. Subjects in lifelong preventive programs show **minimal** loss.
+- Medication, reduced immunity and altered nutrition may interact with other factors; CCP says this **remains to be determined**, ECP that it **may increase** susceptibility.
+
+**Gender** `[CCP p644; ECP p319]`
+
+- U.S. surveys since **1960:** men have more attachment loss, plaque and calculus. CCP relates it to **preventive practices**, not genes.
+
+**Socioeconomic status** `[CCP p644; ECP p319]`
+
+- Gingivitis and poor hygiene go with lower status through less **dental awareness** and fewer **visits**. After adjusting for smoking and hygiene, low status **alone** is not a risk.
+
+
+#### 4. Stress
+
+`[CCP p644-p645; ECP p319]`
+
+- **Necrotizing ulcerative gingivitis** increases during stress.
+- **Mechanism:** interferes with immune function; raises circulating hormones.
+- **Bereavement and divorce** go with greater prevalence. Financial strain, distress, depression and poor **coping** go with more attachment loss. Therapy-resistant patients are more stressed.
+- Listed as a **determinant** in Box 38-1, yet the text calls it a **putative risk factor** because data are limited `[CCP p643, p645]`.
+
+
+#### 5. Risk Indicators
+
+| Indicator | Evidence for | Evidence against `[CCP p645]` |
+|---|---|---|
+| **HIV/AIDS** | Early reports: severe destruction like necrotizing ulcerative periodontitis; loss rises with immunosuppression in some studies | Recent reports: no significant difference from controls; good home care maintains health. **Not conclusive** |
+| **Osteoporosis** | von Wowern: **12** women with and **14** without; more attachment loss with it. Reduced bone mass may aggravate disease | Kribbs: bone mass differed, periodontal status did not. Does **not initiate** periodontitis in animals |
+| **Infrequent dental visits** | One study: more severe periodontitis after **3 or more years** without a visit | Another: no more loss over **6 years**. Age differences may explain it |
+
+- ECP gives the same three and the 3-year figure `[ECP p319]`.
+
+
+#### 6. Risk Markers
+
+- **Previous history of disease:** most severe existing loss means the **greatest** future risk; those free of periodontitis have less `[CCP p645]`.
+- **Bleeding on probing:** the best clinical indicator of **inflammation**. **Alone** it does not predict loss; **with increasing pocket depth** it is an excellent predictor. **Absence** is an excellent sign of health `[CCP p645; ECP p319]`.
+
+
+#### 7. Clinical Risk Assessment
+
+**Box 38-2** `[CCP p646; ECP p319-p320]`
+
+| Source | Elements |
+|---|---|
+| **Demographic data** | Age (duration of exposure, postmenopausal women, evidence of aggressive disease); male gender (preventive practices, frequency of care); socioeconomic status (dental awareness, frequency of care) |
+| **Medical history** | Diabetes, tobacco smoking, HIV/AIDS, osteoporosis, stress |
+| **Dental history** | Family history of early tooth loss (genetic predisposition to aggressive disease); previous periodontal disease; frequency of care |
+| **Clinical examination** | Plaque (microbial sampling), calculus, bleeding on probing, extent of attachment loss (aggressive forms), tooth: plaque-retentive areas, anatomic and restorative factors |
+
+**From risk to treatment, Figure 38-1** `[CCP p646-p647]`
+
+1. **History and examination.**
+2. **Identify** risk factors and determinants, and act on each.
+3. **Nonsurgical and surgical therapy.**
+4. **Positive response:** periodontal maintenance. **Negative response:** reassess risk elements and return to step 2.
+
+| Risk element | Action or question `[CCP p647]` |
+|---|---|
+| **Smoking** | Cessation strategies |
+| **Diabetes** | Physician consultation; monitor glycemic control |
+| **Bacteria** | Microbial sampling; antibiotic susceptibility testing |
+| **Genetics** | Family history; IL-1 genotype |
+| **Age** | Length of exposure; aggressive disease; postmenopausal women |
+| **Gender** | Male; postmenopausal women |
+| **Socioeconomic status** | Frequency of visits; awareness |
+| **Stress** | Life events; coping mechanisms |
+
+- An **IL-1 positive** patient with severe chronic periodontitis may receive systemic antimicrobials and host modifiers `[CCP p646]`.
+- **Educate** the patient about the risk `[CCP p646]`.
+- Risk determinants have **not** been shown to affect short-term treatment outcome; smoking, diabetes, plaque quality and frequency of care do `[CCP p644]`.
+
+
+#### 8. Viva Pearls & Rapid Review
+
+- **3 years** without a visit `[CCP p645; ECP p319]`.
+- Osteoporosis **aggravates**, does not **initiate** `[CCP p645]`.
+
+
+#### 9. Must-Draw Diagram: Risk Assessment in Periodontal Therapy
+
+Draw the loop: history, identify risks, therapy, then maintenance or reassessment `[CCP p647]`. View the original schematic in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### HIV vs Osteoporosis as Risk Indicators
+
+| Feature | HIV/AIDS | Osteoporosis |
+| --- | --- | --- |
+| **Proposed mechanism** | Immune dysfunction | Reduced bone mass |
+| **Human evidence** | Conflicting | Conflicting |
+| **Role** | Not conclusive | Aggravates, does not initiate |
+| **Source** | CCP p645; ECP p319 | CCP p645; ECP p319 |
+
+
+##### Bleeding Alone vs Bleeding with Deepening Pocket
+
+| Feature | Bleeding alone | Bleeding with increasing depth |
+| --- | --- | --- |
+| **Tells** | Inflammation | Future attachment loss |
+| **Predictor** | No | Excellent |
+| **Source** | CCP p645 | CCP p645; ECP p319 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Risk assessment loop from history to maintenance or reassessment.
+
+
+### High-Yield Viva Voce Pearls
+- Which genes were linked to severe chronic periodontitis? (Answer: IL-1 alpha and IL-1 beta, in nonsmokers [CCP p644].)
+- Which antibody titer is genetically regulated? (Answer: IgG2 against A. actinomycetemcomitans [CCP p644; ECP p319].)
+- Is periodontal disease inevitable with age? (Answer: No [CCP p644].)
+- Why do older patients show more loss? (Answer: Prolonged, cumulative exposure to other risk factors [CCP p644; ECP p319].)
+- Which gender has more attachment loss? (Answer: Men [CCP p644; ECP p319].)
+- Is low socioeconomic status alone a risk? (Answer: No, not after adjusting for smoking and poor oral hygiene [CCP p644].)
+- Which gingival disease rises with stress? (Answer: Necrotizing ulcerative gingivitis [CCP p644; ECP p319].)
+- How does ECP classify stress? (Answer: As a risk determinant [ECP p318, p320].)
+- Does osteoporosis initiate periodontitis? (Answer: No, but it may aggravate progression [CCP p645; ECP p319].)
+- How long without dental visits raised the risk? (Answer: Three or more years [CCP p645; ECP p319].)
+- Is HIV a proven risk factor? (Answer: No, the evidence is not conclusive [CCP p645; ECP p319].)
+- Who is at greatest risk of future attachment loss? (Answer: Patients with the most severe existing loss [CCP p645].)
+- When does bleeding predict attachment loss? (Answer: When coupled with increasing pocket depth [CCP p645; ECP p319].)
+- What does a family history of early tooth loss suggest? (Answer: Genetic predisposition to aggressive periodontitis [CCP p645-p646].)
+- What is done after a negative response to therapy? (Answer: Reassess risk factors and determinants [CCP p646-p647].)
+
+
+---
+
 <a id='nonsurg_ch49_phase_i_objectives_sequence'></a>
 ## Phase I Periodontal Therapy: Objectives, Rationale, Treatment Sessions & Sequence of Procedures
 **Category:** Nonsurgical Therapy | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -48628,6 +49007,24 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Culture detection limit | 1,000 to 10,000 `[p629]`; 10,000 to 100,000 `[p635]` | Not stated | Differs inside CCP |
 | PGE2 in active sites | Increased `[p637]` | Fivefold `[p329]` | ECP adds the figure |
 | Perioscan targets | T. forsythia, P. gingivalis, T. denticola, Capnocytophaga `[p631]` | Two different lists `[p326, p330]` | ECP Table 32.1 names A. actinomycetemcomitans |
+
+
+#### 61. Diagnosis, Ch 38 Risk: Terms, Evidence & Conflicts
+
+| Term | One line | Examples | Source |
+|---|---|---|---|
+| **Risk factor** | Longitudinal proof, before onset | Smoking, diabetes, bacteria, deposits | `[CCP p642-p643]` |
+| **Risk determinant** | Cannot be modified | Genes, age, gender, status, stress | `[CCP p642-p643]` |
+| **Risk indicator** | Cross-sectional only | HIV, osteoporosis, few visits | `[CCP p642-p643]` |
+| **Risk marker** | Predicts, not a cause | Past disease, bleeding | `[CCP p642-p643]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Direction of risk | Increases likelihood `[p642]` | Increased or decreased probability `[p317]` | Definitions differ |
+| Tobacco in the table | Smoking `[p643]` | Chewing in Table 31.1; smoking in text `[p318]` | Probable slip in ECP |
+| Stress | Determinant in Box 38-1 `[p643]`; putative risk factor in text `[p645]` | Determinant `[p318-p320]` | Answer determinant for the printed MCQ |
+| Infrequent visits | Indicator `[p643]` | In text `[p319]`, missing from Table 31.1 `[p318]` | Include it |
+| Osteoporosis, HIV | Indicators `[p643]` | Indicators, but systemic risk factors in Lamster's list `[p318]` | Two schemes |
 
 
 ### High-Yield Viva Voce Pearls

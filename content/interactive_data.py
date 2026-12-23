@@ -6435,6 +6435,76 @@ CLASSIFICATION_PRESETS = {
                 "summary": "Raised (CCP p638)."
             }
         ]
+    },
+    "dx_ch38_terminology_risk_factors": {
+        "title": "Categories of Risk",
+        "types": [
+            {
+                "name": "Risk factor",
+                "badge": "Longitudinal",
+                "hemodynamics": "Modifiable",
+                "summary": "Smoking, diabetes (CCP p642-p643)."
+            },
+            {
+                "name": "Risk determinant",
+                "badge": "Background",
+                "hemodynamics": "Not modifiable",
+                "summary": "Age, gender, genetics (CCP p642-p643)."
+            },
+            {
+                "name": "Risk indicator",
+                "badge": "Cross-sectional",
+                "hemodynamics": "Putative",
+                "summary": "HIV, osteoporosis (CCP p642-p643)."
+            },
+            {
+                "name": "Risk marker",
+                "badge": "Predictor",
+                "hemodynamics": "Not a cause",
+                "summary": "Bleeding, past disease (CCP p642-p643)."
+            }
+        ]
+    },
+    "dx_ch38_determinants_clinical_assessment": {
+        "title": "Evidence on Each Risk Element",
+        "types": [
+            {
+                "name": "Genetics",
+                "badge": "Determinant",
+                "hemodynamics": "IL-1, IgG2",
+                "summary": "One of several changes (CCP p644)."
+            },
+            {
+                "name": "Age",
+                "badge": "Determinant",
+                "hemodynamics": "Cumulative exposure",
+                "summary": "Not inevitable (CCP p644)."
+            },
+            {
+                "name": "Stress",
+                "badge": "Determinant",
+                "hemodynamics": "Coping",
+                "summary": "Text calls it putative (CCP p645)."
+            },
+            {
+                "name": "HIV/AIDS",
+                "badge": "Indicator",
+                "hemodynamics": "Immune dysfunction",
+                "summary": "Not conclusive (CCP p645)."
+            },
+            {
+                "name": "Osteoporosis",
+                "badge": "Indicator",
+                "hemodynamics": "Bone mass",
+                "summary": "Aggravates (CCP p645)."
+            },
+            {
+                "name": "Bleeding",
+                "badge": "Marker",
+                "hemodynamics": "With depth",
+                "summary": "Excellent predictor (CCP p645)."
+            }
+        ]
     }
 }
 
@@ -14416,6 +14486,100 @@ COMPARISON_PAIRS = [
                 "Matrix metalloproteinases"
             ]
         ]
+    },
+    {
+        "id": "comp_risk_factor_vs_risk_indicator",
+        "title": "Risk Factor vs Risk Indicator",
+        "table": [
+            [
+                "**Feature**",
+                "**Risk factor**",
+                "**Risk indicator**"
+            ],
+            [
+                "**Studies**",
+                "Longitudinal",
+                "Cross-sectional only"
+            ],
+            [
+                "**Status**",
+                "Established",
+                "Probable or putative"
+            ],
+            [
+                "**Examples**",
+                "Smoking, diabetes",
+                "HIV/AIDS, osteoporosis"
+            ]
+        ]
+    },
+    {
+        "id": "comp_risk_determinant_vs_risk_marker",
+        "title": "Risk Determinant vs Risk Marker",
+        "table": [
+            [
+                "**Feature**",
+                "**Risk determinant**",
+                "**Risk marker**"
+            ],
+            [
+                "**Meaning**",
+                "Cannot be modified",
+                "Predicts, does not cause"
+            ],
+            [
+                "**Examples**",
+                "Age, gender, genetics",
+                "Previous disease, bleeding on probing"
+            ]
+        ]
+    },
+    {
+        "id": "comp_hiv_vs_osteoporosis_as_risk_indicators",
+        "title": "HIV vs Osteoporosis as Risk Indicators",
+        "table": [
+            [
+                "**Feature**",
+                "**HIV/AIDS**",
+                "**Osteoporosis**"
+            ],
+            [
+                "**Proposed mechanism**",
+                "Immune dysfunction",
+                "Reduced bone mass"
+            ],
+            [
+                "**Human evidence**",
+                "Conflicting",
+                "Conflicting"
+            ],
+            [
+                "**Role**",
+                "Not conclusive",
+                "Aggravates, does not initiate"
+            ]
+        ]
+    },
+    {
+        "id": "comp_bleeding_alone_vs_bleeding_with_deepening_pocket",
+        "title": "Bleeding Alone vs Bleeding with Deepening Pocket",
+        "table": [
+            [
+                "**Feature**",
+                "**Bleeding alone**",
+                "**Bleeding with increasing depth**"
+            ],
+            [
+                "**Tells**",
+                "Inflammation",
+                "Future attachment loss"
+            ],
+            [
+                "**Predictor**",
+                "No",
+                "Excellent"
+            ]
+        ]
     }
 ]
 
@@ -15686,6 +15850,27 @@ SPOTTER_HOTSPOTS = [
         "clue": "A number appears on the screen.",
         "diagnosis": "Periotron reading of crevicular fluid.",
         "viva_pearl": "It measures capacitance (CCP p636)."
+    },
+    {
+        "id": "spot_risk_former_smoker",
+        "title": "Patient Who Stopped Smoking Before Therapy",
+        "clue": "The response now matches that of a nonsmoker.",
+        "diagnosis": "Modified risk factor.",
+        "viva_pearl": "Smoking cessation is a treatment step (CCP p643, p646)."
+    },
+    {
+        "id": "spot_risk_family_tooth_loss",
+        "title": "Young Patient Whose Parent Lost Teeth Early",
+        "clue": "Family history is the clue.",
+        "diagnosis": "Genetic predisposition to aggressive periodontitis.",
+        "viva_pearl": "A determinant cannot be modified (CCP p642, p645-p646)."
+    },
+    {
+        "id": "spot_risk_bleeding_deepening",
+        "title": "Site That Bleeds and Deepens at Each Visit",
+        "clue": "Two signs together.",
+        "diagnosis": "High risk of future attachment loss.",
+        "viva_pearl": "Bleeding alone does not predict it (CCP p645)."
     }
 ]
 

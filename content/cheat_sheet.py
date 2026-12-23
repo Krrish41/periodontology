@@ -1482,6 +1482,23 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Culture detection limit | 1,000 to 10,000 `[p629]`; 10,000 to 100,000 `[p635]` | Not stated | Differs inside CCP |
 | PGE2 in active sites | Increased `[p637]` | Fivefold `[p329]` | ECP adds the figure |
 | Perioscan targets | T. forsythia, P. gingivalis, T. denticola, Capnocytophaga `[p631]` | Two different lists `[p326, p330]` | ECP Table 32.1 names A. actinomycetemcomitans |"""
+            },
+            {
+                "title": "61. Diagnosis, Ch 38 Risk: Terms, Evidence & Conflicts",
+                "content": """| Term | One line | Examples | Source |
+|---|---|---|---|
+| **Risk factor** | Longitudinal proof, before onset | Smoking, diabetes, bacteria, deposits | `[CCP p642-p643]` |
+| **Risk determinant** | Cannot be modified | Genes, age, gender, status, stress | `[CCP p642-p643]` |
+| **Risk indicator** | Cross-sectional only | HIV, osteoporosis, few visits | `[CCP p642-p643]` |
+| **Risk marker** | Predicts, not a cause | Past disease, bleeding | `[CCP p642-p643]` |
+
+| Topic | **CCP Reference** | **ECP Reference** | Note |
+|---|---|---|---|
+| Direction of risk | Increases likelihood `[p642]` | Increased or decreased probability `[p317]` | Definitions differ |
+| Tobacco in the table | Smoking `[p643]` | Chewing in Table 31.1; smoking in text `[p318]` | Probable slip in ECP |
+| Stress | Determinant in Box 38-1 `[p643]`; putative risk factor in text `[p645]` | Determinant `[p318-p320]` | Answer determinant for the printed MCQ |
+| Infrequent visits | Indicator `[p643]` | In text `[p319]`, missing from Table 31.1 `[p318]` | Include it |
+| Osteoporosis, HIV | Indicators `[p643]` | Indicators, but systemic risk factors in Lamster's list `[p318]` | Two schemes |"""
             }
         ],
         "comparisons": [],
