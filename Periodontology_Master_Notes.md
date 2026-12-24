@@ -42281,38 +42281,38 @@ No past question papers were available for this topic. Questions printed in **EC
 
 | Trial | Duration | Group | N | CAL change, 4-6 mm | CAL change, 7+ mm | PD reduction, 4-6 mm | PD reduction, 7+ mm |
 |---|---|---|---|---|---|---|---|
-| 1 | 9 months | SRP + SDD | 90 | 1.03 a | 1.55 a | 0.95 b | 1.68 b |
-| 1 | 9 months | SRP + placebo | 93 | 0.86 | 1.17 | 0.69 | 1.20 |
-| 2 | 36 weeks | SRP + SDD, in cycles | 27 | -0.15 a | -- | -- | -- |
-| 2 | 36 weeks | SRP + placebo | 39 | -0.80 | -- | -- | -- |
-| 3 | 9 months | SRP + SDD | 10 | 1.00 | 1.78 | 1.20 | 3.02 |
-| 3 | 9 months | SRP + placebo | 10 | 0.56 | 1.24 | 0.97 | 1.42 |
-| 4 | 9 months | SRP + SDD | 107 | 1.27 b | 2.09 a | 1.29 b | 2.31 b |
-| 4 | 9 months | SRP + placebo | 102 | 0.94 | 1.60 | 0.96 | 1.77 |
-| 5 | 9 months | SRP + SDD, nonsmokers | 66 | 1.29 b | 2.12 a | 1.33 b | 2.35 b |
-| 5 | 9 months | SRP + placebo, nonsmokers | 76 | 1.01 | 1.55 | 1.00 | 1.75 |
-| 5 | 9 months | SRP + SDD, smokers | 41 | 1.19 a | 2.02 | 1.19 | 2.25 |
-| 5 | 9 months | SRP + placebo, smokers | 26 | 0.85 | 1.88 | 0.93 | 1.89 |
+| 1. Caton et al, 2000 | 9 months | SRP + SDD | 90 | 1.03 a | 1.55 a | 0.95 b | 1.68 b |
+| 1. Caton et al, 2000 | 9 months | SRP + placebo | 93 | 0.86 | 1.17 | 0.69 | 1.20 |
+| 2. Golub et al, 2001 | 36 weeks | SRP + SDD, in cycles | 27 | -0.15 a | -- | -- | -- |
+| 2. Golub et al, 2001 | 36 weeks | SRP + placebo | 39 | -0.80 | -- | -- | -- |
+| 3. Novak et al, 2002 | 9 months | SRP + SDD | 10 | 1.00 | 1.78 | 1.20 | 3.02 |
+| 3. Novak et al, 2002 | 9 months | SRP + placebo | 10 | 0.56 | 1.24 | 0.97 | 1.42 |
+| 4. Preshaw et al, 2004 | 9 months | SRP + SDD | 107 | 1.27 b | 2.09 a | 1.29 b | 2.31 b |
+| 4. Preshaw et al, 2004 | 9 months | SRP + placebo | 102 | 0.94 | 1.60 | 0.96 | 1.77 |
+| 5. Trial 4 by smoking status | 9 months | SRP + SDD, nonsmokers | 66 | 1.29 b | 2.12 a | 1.33 b | 2.35 b |
+| 5. Trial 4 by smoking status | 9 months | SRP + placebo, nonsmokers | 76 | 1.01 | 1.55 | 1.00 | 1.75 |
+| 5. Trial 4 by smoking status | 9 months | SRP + SDD, smokers | 41 | 1.19 a | 2.02 | 1.19 | 2.25 |
+| 5. Trial 4 by smoking status | 9 months | SRP + placebo, smokers | 26 | 0.85 | 1.88 | 0.93 | 1.89 |
 
 **Percentage of sites improving** (sites with 6+ mm probing depth at baseline)
 
 | Trial | Group | CAL gain, 2 mm or more | CAL gain, 3 mm or more | PD reduction, 2 mm or more | PD reduction, 3 mm or more |
 |---|---|---|---|---|---|
-| 1 | SRP + SDD | 46 | 22 | 47 a | 22 a |
-| 1 | SRP + placebo | 38 | 16 | 35 | 13 |
-| 3 | SRP + SDD | 29 | 15 | 48 | 26 b |
-| 3 | SRP + placebo | 21 | 11 | 21 | 6 |
-| 4 | SRP + SDD | 58 a | 33 b | 62 b | 37 b |
-| 4 | SRP + placebo | 44 | 20 | 45 | 21 |
-| 5 | SRP + SDD, nonsmokers | 63 a | 37 b | 66 a | 42 b |
-| 5 | SRP + placebo, nonsmokers | 45 | 20 | 47 | 22 |
-| 5 | SRP + SDD, smokers | 50 | 27 | 59 a | 28 |
-| 5 | SRP + placebo, smokers | 42 | 20 | 39 | 18 |
+| 1. Caton et al, 2000 | SRP + SDD | 46 | 22 | 47 a | 22 a |
+| 1. Caton et al, 2000 | SRP + placebo | 38 | 16 | 35 | 13 |
+| 3. Novak et al, 2002 | SRP + SDD | 29 | 15 | 48 | 26 b |
+| 3. Novak et al, 2002 | SRP + placebo | 21 | 11 | 21 | 6 |
+| 4. Preshaw et al, 2004 | SRP + SDD | 58 a | 33 b | 62 b | 37 b |
+| 4. Preshaw et al, 2004 | SRP + placebo | 44 | 20 | 45 | 21 |
+| 5. Trial 4 by smoking status | SRP + SDD, nonsmokers | 63 a | 37 b | 66 a | 42 b |
+| 5. Trial 4 by smoking status | SRP + placebo, nonsmokers | 45 | 20 | 47 | 22 |
+| 5. Trial 4 by smoking status | SRP + SDD, smokers | 50 | 27 | 59 a | 28 |
+| 5. Trial 4 by smoking status | SRP + placebo, smokers | 42 | 20 | 39 | 18 |
 
-- **a** = one asterisk in print, **b** = two asterisks. The line giving their meaning is cut off in the staged page, so no probability value is stated here.
+- **a** = one asterisk in print, **b** = two asterisks. The line giving their meaning is cut off in the page; by convention one asterisk is P < 0.05 and two are P < 0.01 (presumed, not read).
 - **CAL** = clinical attachment level; a positive change is a gain, a negative change is a loss. **PD** = probing depth. **SRP** = scaling and root planing.
 - Trial 2 gave SDD in cycles separated by a **12-week period of no drug**; the table prints only its attachment change in 4-6 mm pockets, a loss in both groups.
-- **Study names could not be read:** the left edge of the table is cut off, so the trials are numbered here in printed order. No names have been filled in.
+- **Study names (extra, not read from the page):** the left edge of the table is cut off. The names were identified by matching group sizes, duration and results with the published trials. Trial 5 is trial 4 split by smoking status.
 
 
 #### 6. Viva Pearls & Rapid Review
@@ -62839,7 +62839,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | TNF-alpha | Proinflammatory `[p858, p865]` | Anti-inflammatory in Table 15.1, proinflammatory in text `[p181]` | **Proinflammatory** |
 | Bisphosphonates in humans | Better bone density `[p855]`, minor changes `[p856]` | Minimal clinical effect `[p183]` | **Better bone density, minor clinical change** |
 | Classification of agents | By route `[p854-p855]` | Preventing destruction or promoting healing `[p182]` | Both given |
-| SDD trials table | Table 53-1 `[p859]`: largest 9-month trial (107 against 102 patients), pockets 7+ mm: PD reduction **2.31** against **1.77 mm**, CAL gain **2.09** against **1.60 mm** | Not described | Study names cut off in the PDF, not read |
+| SDD trials table | Table 53-1 `[p859]`: largest 9-month trial (107 against 102 patients), pockets 7+ mm: PD reduction **2.31** against **1.77 mm**, CAL gain **2.09** against **1.60 mm** | Not described | The trial is Preshaw et al, 2004 (name matched from the published paper) |
 | Protocol and algorithm | Described `[p861-p863]` | Not described | CCP only |
 
 
