@@ -2,6 +2,13 @@
 
 *Comprehensive Clinical Periodontology Study Guide for Final-Year BDS (Year IV) Examinations based on primary references & Year IV University Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- **CCP** = Carranza's Clinical Periodontology, 10th edition (Newman, Takei, Klokkevold, Carranza). Printed page = page shown minus 40.
+- **ECP** = Essentials of Clinical Periodontology and Periodontics, 5th edition (Shantipriya Reddy). Printed page = page shown minus 26.
+
 ## Curriculum Table of Contents
 1. [The Gingiva: Definitions, Classification, Macroscopic Features & Clinical Landmarks](#norm_ch04_gingiva_macroscopic_features) - *Normal Periodontium*
 2. [Gingival Epithelium, Junctional Epithelium, GCF & Gingival Connective Tissue (Dentogingival Unit)](#norm_ch04_gingival_epithelium_je_gcf_connective_tissue) - *Normal Periodontium*
@@ -310,7 +317,7 @@
 305. [Maintenance of Dental Implants & Special Recall Patients](#maint_ch82_implant_special_recall) - *Supportive Periodontal Therapy*
 306. [Results of Periodontal Treatment: Control of Gingivitis & Attachment Loss](#maint_ch83_prevention_attachment_loss) - *Supportive Periodontal Therapy*
 307. [Tooth Mortality in Treated vs Untreated Periodontitis](#maint_ch83_tooth_mortality) - *Supportive Periodontal Therapy*
-308. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+308. [Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, Settled Answers & Classifications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -334,7 +341,7 @@
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 1. Define gingiva. Describe in detail its macroscopic and microscopic features, including the correlation of clinical and histologic features. (`*` ECP p60; Predicted)
@@ -384,7 +391,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 **Gingival Sulcus** `[ECP p35]`
 > "Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium."
 
-[NOTE] **Source discrepancy:** `ECP [p35]` prints "extends *apical* to the junctional epithelium," whereas `CCP [p96]` states the sulcus is the "shallow space that is *coronal* to the attachment of the junctional epithelium." Anatomically, the base of the sulcus is formed by the coronal surface of the junctional epithelium.
+[NOTE] **Answer:** the sulcus is **coronal** to the junctional epithelium. `ECP [p35]` prints "extends *apical* to the junctional epithelium," whereas `CCP [p96]` states the sulcus is the "shallow space that is *coronal* to the attachment of the junctional epithelium." Anatomically, the base of the sulcus is formed by the coronal surface of the junctional epithelium.
 
 **Attached Gingiva** `[ECP p35]`
 > "Attached gingiva can be defined as that part of the gingiva that is firm, resilient and tightly bound to the underlying periosteum of the alveolar bone."
@@ -467,7 +474,7 @@ Eruption continues throughout life in two coordinated phases:
 
 - Surrounds teeth in collar-like fashion; **~1 mm wide** `[CCP p86]`. Forms soft tissue wall of gingival sulcus; separable from tooth surface with a periodontal probe.
 - **Free gingival groove:** Shallow linear depression demarcating marginal from attached gingiva, roughly corresponding to the bottom of the gingival sulcus / CEJ.
- - **Conflict:** `CCP [p86]` states present in **~50%** of cases; `ECP [p35]` states present clinically in **30–40%** of adults, most pronounced on buccal surfaces of mandibular incisors and premolars, least seen in mandibular molars and maxillary premolars.
+ - **Answer: about 50% of cases.** `CCP [p86]` states present in **~50%** of cases; `ECP [p35]` states present clinically in **30–40%** of adults, most pronounced on buccal surfaces of mandibular incisors and premolars, least seen in mandibular molars and maxillary premolars.
 
 
 #### 10. Gingival Sulcus
@@ -629,7 +636,7 @@ Booklet description: Draw crown/enamel, root/dentin, CEJ, bone crest (~1–2 mm 
 - State the verbatim definition of Gingiva. (Answer: The gingiva is the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth. [CCP p86])
 - State the verbatim definition of Marginal Gingiva. (Answer: The marginal, or unattached, gingiva is the terminal edge or border of the gingiva surrounding the teeth in collarlike fashion. [CCP p86])
 - State the verbatim definition of Gingival Sulcus. (Answer: The gingival sulcus is the shallow crevice or space around the tooth bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva on the other side. [CCP p86])
-- State the verbatim definition of Gingival Sulcus. (Answer: Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium. [ECP p35] Note: note conflict: CCP p96 states coronal to JE.)
+- State the verbatim definition of Gingival Sulcus. (Answer: Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium. [ECP p35] Say coronal: the sulcus lies coronal to the JE, CCP p96; the printed word apical is a slip in ECP.)
 - State the verbatim definition of Attached Gingiva. (Answer: Attached gingiva can be defined as that part of the gingiva that is firm, resilient and tightly bound to the underlying periosteum of the alveolar bone. [ECP p35])
 - State the verbatim definition of Width of Attached Gingiva. (Answer: It is the distance between the mucogingival junction and the projection on the external surface of the bottom of the gingival sulcus or the periodontal pocket. [CCP p87; ECP p35])
 - State the verbatim definition of Interdental Gingiva. (Answer: The interdental gingiva occupies the gingival embrasure, which is the interproximal space beneath the area of tooth contact. [CCP p87])
@@ -684,7 +691,7 @@ Booklet description: Draw crown/enamel, root/dentin, CEJ, bone crest (~1–2 mm 
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 3. Discuss the distribution, anatomy, histology, and clinical importance of the gingival and periodontal ligament fiber groups. (`*` ECP p60)
@@ -771,7 +778,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 - **Light microscopy:** ~**1 µm** wide `[ECP p40]`, **PAS-positive** (glycoproteins/carbohydrates) and **argyrophilic** `[CCP p92]`.
 - **Electron microscopy (basal lamina):** **300–400 Å thick**, ~**400 Å** beneath basal layer `[CCP p92]` (lamina lucida ~**400 Å wide** `[ECP p40]`).
  - **Lamina lucida** (adjacent to basal cells): mainly **laminin** (glycoprotein); hemidesmosomes abut it.
- - **Lamina densa** (adjacent to CT): **type IV collagen** `[CCP p92; ECP p48]`. *(Conflict: `ECP [p43]` prints "Type II collagen is seen in the basement membrane" — flagged in Conflict Log.)*
+ - **Lamina densa** (adjacent to CT): **type IV collagen** `[CCP p92; ECP p48]`. *(`ECP [p43]` prints type II; the answer is type IV.)*
  - **Anchoring fibrils:** Connect basal lamina to reticular CT fibrils (forming loops around collagen bundles). `CCP [p92]` measures **750 nm in length**; `ECP [p42]` measures **20–40 nm in diameter**.
 - **Functions `[CCP p92; ECP p43]`:** Attachment of epithelium to CT; permeable to fluids / dynamic molecular sieve but barrier to particulate matter; role in embryogenesis and wound/injury response.
 
@@ -790,7 +797,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 
 - **Mitotic periodicity:** 24-hour cycle — **highest in morning, lowest in evening** `[CCP p96]`. Higher in nonkeratinized areas and gingivitis; no significant gender difference.
 - **Descending mitotic rate:** Buccal mucosa > hard palate > sulcular epithelium > junctional epithelium > outer marginal gingiva > attached gingiva `[CCP p96]`.
-- **Turnover time conflict:**
+- **Turnover time: gingiva 10-12 days, junctional epithelium 1-6 days** (about 1 month in humans by ECP):
  - `CCP [p96]` (experimental animals): Palate/tongue/cheek **5–6 days**; gingiva **10–12 days**; **junctional epithelium 1–6 days**.
  - `ECP [p40]`: Keratinocyte takes approximately **1 month** to reach the outer epithelial surface and desquamate.
 - **Gingival fluid (sulcular fluid / GCF) `[CCP p97]`:** Transudate (health, very small amount) or exudate (inflammation, increased flow). Contains CT, epithelial, inflammatory cell, serum, and microbial components (potential diagnostic/prognostic biomarker). **Main diffusion route:** basement membrane → wide intercellular spaces of JE → sulcus. **4 functions:** (1) cleanse sulcus; (2) plasma proteins improve epithelial adhesion to tooth; (3) antimicrobial properties; (4) antibody activity.
@@ -826,7 +833,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | | **Intergingival** | Mesiodistally in attached gingiva adjacent to BM | Support & contour attached gingiva |
 | | **Semicircular** | Mesial to distal surface of same tooth (half circle) | Marginal support |
 | | **Oxytalan** | Present in all periodontal CT | Function yet unknown (CCP: vascular regulation in PDL) |
-| | **Elastin** | Present in gingiva & PDL *(ECP p44; conflicts with ECP p49)*; abundant in alveolar mucosa | Elasticity |
+| | **Elastin** | Present in gingiva & PDL *(ECP p44; mature elastin is absent in the PDL, ECP p49)*; abundant in alveolar mucosa | Elasticity |
 
 ### Cellular Elements & Repair `[CCP p98–p99]`
 - **Fibroblasts:** Preponderant cell (mesenchymal origin); synthesize collagen, elastic fibers, GAGs/glycoproteins; degrade collagen via phagocytosis & collagenases; exhibit **fibroblast heterogeneity**.
@@ -858,7 +865,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | | Transseptal | Cementum to cementum over alveolar crest | Intertooth binding; no bone attachment |
 | *(Page et al.)* | Semicircular / Transgingival | Same tooth mesial→distal / diagonal adjacent tooth | Marginal & intertooth support |
 | **Gingival (ECP)** `[p44]` | **5 Principal:** Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal | Tooth/crest/periosteum/cuff/adjacent tooth | Support gingiva, protect PDL, maintain contact |
-| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(note elastin PDL conflict)* |
+| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(no mature elastin in the PDL)* |
 
 
 #### 11. Comparison: Oral vs Sulcular vs Junctional Epithelium
@@ -885,7 +892,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | | Transseptal | Cementum to cementum over alveolar crest | Intertooth binding; no bone attachment |
 | *(Page et al.)* | Semicircular / Transgingival | Same tooth mesial→distal / diagonal adjacent tooth | Marginal & intertooth support |
 | **Gingival (ECP)** `[p44]` | **5 Principal:** Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal | Tooth/crest/periosteum/cuff/adjacent tooth | Support gingiva, protect PDL, maintain contact |
-| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(note elastin PDL conflict)* |
+| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(no mature elastin in the PDL)* |
 
 
 #### High-Yield Viva Pearls: Examiner Q&A
@@ -944,7 +951,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 |  | Transseptal | Cementum to cementum over alveolar crest | Intertooth binding; no bone attachment |
 | *(Page et al.)* | Semicircular / Transgingival | Same tooth mesial→distal / diagonal adjacent tooth | Marginal & intertooth support |
 | **Gingival (ECP)** `[p44]` | **5 Principal:** Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal | Tooth/crest/periosteum/cuff/adjacent tooth | Support gingiva, protect PDL, maintain contact |
-| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(note elastin PDL conflict)* |
+| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(no mature elastin in the PDL)* |
 
 
 > [!IMPORTANT]
@@ -984,7 +991,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 - Gingival (CCP) [p97–p98]: Transseptal: course or attachment, and function? (Answer: Cementum to cementum over alveolar crest. Intertooth binding; no bone attachment)
 - (Page et al.): Semicircular / Transgingival: course or attachment, and function? (Answer: Same tooth mesial→distal / diagonal adjacent tooth. Marginal & intertooth support)
 - Gingival (ECP) [p44]: 5 Principal: Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal: course or attachment, and function? (Answer: Tooth/crest/periosteum/cuff/adjacent tooth. Support gingiva, protect PDL, maintain contact)
-- (Secondary — "6" heading, 8 listed): Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin: course or attachment, and function? (Answer: Attached/interdental gingiva & CT. Alignment, contour, elasticity (note elastin PDL conflict))
+- (Secondary — "6" heading, 8 listed): Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin: course or attachment, and function? (Answer: Attached/interdental gingiva & CT. Alignment, contour, elasticity (no mature elastin in the PDL))
 - Keratinocytes / Nonkeratinocytes? (Answer: 90% / 10% [ECP p38, p42])
 - Oral epithelium thickness? (Answer: 0.2–0.3 mm [CCP p92])
 - Basal lamina thickness / depth? (Answer: 300–400 Å thick, ~400 Å beneath basal layer (LM: ~1 µm) CCP [p92] / ECP [p40])
@@ -1018,7 +1025,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 2. Describe the structure, cellular composition, principal fiber groups, and functions of the periodontal ligament. (`***` ECP p60)
@@ -1052,7 +1059,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 - **Radiograph:** Radiolucent lining paralleling root surface `[ECP p46]`. Narrower in permanent than deciduous teeth; **absent in scleroderma** `[ECP p46]` (note: textbook states "absent" on p46; clinically widened PDL is classic in scleroderma — flagged as unsure note in report).
 - **Shape:** **Hourglass** — narrowest at **midroot** (fulcrum / axis of rotation). **Single-rooted teeth:** axis between **apical third and middle third** (also proposed: apex or coronal half of clinical root). **Multirooted teeth:** axis in **interradicular bone / furcation**.
 - **Physiologic mesial migration:** PDL is **thinner on the mesial root surface** than on the distal surface `[CCP p113; ECP p52]`.
-- **Width Conflict:** `CCP [p108]` = ~**0.2 mm** average. `ECP [p46]` = ~**0.25 mm ± 50%** (average range **0.15–0.38 mm**).
+- **Average width: about 0.2 mm.** `CCP [p108]` = ~**0.2 mm** average. `ECP [p46]` = ~**0.25 mm ± 50%** (average range **0.15–0.38 mm**).
 
 **Table 5-1 (Verified visually from `CCP [p113]`, Coolidge 1937 — 172 teeth, 15 human subjects):**
 
@@ -1092,7 +1099,7 @@ Principal fibers follow a **wavy course** in longitudinal section; terminal calc
 | **Apical** | Irregularly radiating from cementum to bone at apex *(absent on incompletely formed roots)* | Resist tipping/extrusion; **resist rotation** `[ECP p48]` |
 | **Interradicular** | Fan out from cementum to **interradicular bone** in furcation of multirooted teeth *(both texts print "to the tooth" — editorial typo for bone)* | Resist tipping, torque, vertical load in furcations |
 
-- **Elastic system fibers `[CCP p110–p111; ECP p49]`:** No mature elastin in PDL *(conflict: `ECP [p44]` says elastin is in gingiva and PDL, whereas `ECP [p49]` and `CCP [p110]` say PDL lacks mature elastin)*. Contains two immature forms: **oxytalan** (run vertically parallel to root, bend into cementum in cervical third; thought to **regulate vascular flow**; regenerate *de novo* in regenerated PDL) and **elaunin** (spelled "eluanin" in `CCP [p110]`). An elastic meshwork of elastin lamellae with peripheral oxytalan/elaunin has also been described `[CCP p111]`.
+- **Elastic system fibers `[CCP p110–p111; ECP p49]`:** No mature elastin in PDL *(`ECP [p44]` says elastin is in gingiva and PDL, whereas `ECP [p49]` and `CCP [p110]` say PDL lacks mature elastin)*. Contains two immature forms: **oxytalan** (run vertically parallel to root, bend into cementum in cervical third; thought to **regulate vascular flow**; regenerate *de novo* in regenerated PDL) and **elaunin** (spelled "eluanin" in `CCP [p110]`). An elastic meshwork of elastin lamellae with peripheral oxytalan/elaunin has also been described `[CCP p111]`.
 - **Reticular fibers:** Fine, immature, lattice-like collagen (type III).
 - **Indifferent fiber plexus:** Small collagen fibers running in all directions closely associated with principal fibers `[CCP p111; ECP p49]`.
 
@@ -1261,7 +1268,7 @@ Booklet description: Draw a two-rooted molar in its alveolar socket and label th
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 5. Define cementum. Classify cementum according to Schroeder (and Schroeder & Page), describe its structure and junctions, and enumerate causes of hypercementosis and cemental resorption. (`*` ECP p60)
@@ -1453,7 +1460,7 @@ Booklet description: Three cervical root cross-sections showing enamel (top), de
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 4. Describe the alveolar bone in health and disease, covering its parts, composition, cells, remodeling, and osseous defects. (`*` ECP p60)
@@ -1524,7 +1531,7 @@ Tooth-dependent structure (forms with eruption, gradually disappears after tooth
 - **Periosteum (outer bone):** Inner **osteogenic/cambium layer** (osteoblasts + osteoprogenitor cells) + outer **fibrous layer** (collagen, fibroblasts, vessels, nerves).
 - **Endosteum (internal cavities):** Single layer of osteoblasts / osteoprogenitor cells + scanty CT.
 - **Interdental septum:** Mesiodistal crest parallels a line joining adjacent CEJs.
- - **CEJ-to-crest distance conflict:** `CCP [p123]` = **0.75–1.49 mm (avg 1.08 mm)** in young adults; avg **2.81 mm** with age (may reflect disease). `ECP [p53]` = usually **2 mm below CEJ**.
+ - **CEJ-to-crest distance: 1 to 2 mm in health.** `CCP [p123]` = **0.75–1.49 mm (avg 1.08 mm)** in young adults; avg **2.81 mm** with age (may reflect disease). `ECP [p53]` = usually **2 mm below CEJ**.
  - **Missing cancellous bone:** `CCP [p122–p123]` = mand 2nd PM–1st M has cribriform+cancellous **85%**, cribriform only **15%**; max molars **66.6%** both, **20.8%** cribriform only, **12.5%** fenestration ("boneless window"). `ECP [p53]` = if interdental space **< 5 mm** ("kissing roots"), cancellous bone is frequently missing.
  - **Perforating canals of Zuckerkandl & Hirschfeld `[ECP p53]`:** Transmit interdental/interradicular arteries, veins, lymphatics, and nerves.
 - **Osseous topography:** Normal bone conforms to root prominence. **Labial version:** margin farther apical, thinned to **knife-edge**, accentuated arc. **Lingual version:** facial plate thicker, margin **blunt, rounded, horizontal**. **Acute root-bone angle** (palatal roots of maxillary molars): margin farther apical.
@@ -1632,7 +1639,7 @@ Booklet description: Two anterior teeth in facial bone: fenestration shows an is
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 6. Describe the development of the attachment apparatus (Hertwig's epithelial root sheath, cementum, PDL, alveolar bone, and junctional epithelium). (ECP p33; Predicted)
@@ -1734,7 +1741,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Short Essays / Short Notes (5 marks)
 6. Innervation and blood supply of the periodontal ligament and gingiva. (`*` ECP p60)
@@ -1849,7 +1856,7 @@ All trophic centers lie in the **trigeminal (semilunar) ganglion**.
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -1958,7 +1965,7 @@ The distance from the **mucogingival junction to the gingival margin** approxima
 | Decreased collagen fibers and mucopolysaccharides | `[ECP p64]` |
 | Decreased number of cementicles (MCQ key) | `[ECP p65]` |
 
-**Width of the ligament: reports conflict**
+**Width of the ligament: it follows function, narrower with little load and wider with heavy load**
 
 - CCP: reflects function. It **decreases if the tooth is unopposed** (hypofunction) and **increases with excessive occlusal loading** `[CCP p135]`.
 - ECP: **increases** because fewer teeth support the entire functional load; **decreases** with reduced strength of the masticatory musculature and continuous deposition of cementum and bone `[ECP p64]`.
@@ -1975,7 +1982,7 @@ The distance from the **mucogingival junction to the gingival margin** approxima
 - CCP: age is a **risk factor** for reduced bone mass in osteoporosis but **not causative**; distinguish it from physiologic aging `[CCP p136]`.
 - **Healing of extraction sockets appears unaffected by age**, and the success of osseointegrated implants does not appear age related `[CCP p136]`.
 - **Decalcified freeze-dried bone from donors over 50 years** had significantly **less osteogenic potential** than from younger donors `[CCP p136]`.
-- **Conflict kept:** healing capacity of bone is **reduced** in ECP `[ECP p64]`; the healing rate in sockets is **unaffected** in CCP `[CCP p136]`.
+- **Answer:** an extraction socket heals at a **normal rate** in old age; bone remodeling as a whole is slower. The books: healing capacity of bone is **reduced** in ECP `[ECP p64]`; the healing rate in sockets is **unaffected** in CCP `[CCP p136]`.
 
 
 #### 7. Viva Pearls & Rapid Review
@@ -2055,7 +2062,7 @@ Draw four teeth against fixed lines for the original gingival margin, original c
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10 marks)
 
@@ -2235,7 +2242,7 @@ Draw a flowchart: aging leads to tissue changes, plaque retention on exposed roo
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
+No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -2408,7 +2415,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 | Limits: English, Practice Guideline | 5 |
 | Limits: English, Randomized Controlled Trial | 2 (one compares clindamycin with erythromycin) |
 
-- **Conflict inside CCP, kept:** the text says the search narrowed to **39** articles `[CCP p56, p58]`; the figure shows **42** `[CCP p57]`.
+- **Answer: 39 articles**, as the text says `[CCP p56, p58]`; the figure shows **42** `[CCP p57]`.
 - **Outcome:** clindamycin was identified as the antibiotic of choice for this patient; **erythromycin is not recommended by the American Heart Association** as an alternative in penicillin allergy `[CCP p60]`.
 - **Extra (not in the source):** this reflects the guideline of the book's time (1997). The AHA has since stopped recommending clindamycin for dental prophylaxis (2021 statement); check the current guideline before prescribing.
 
@@ -2491,7 +2498,7 @@ Draw EBDM in the centre with its four inputs around it (scientific evidence, exp
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
+No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -2719,7 +2726,7 @@ Draw a pyramid from in vitro research at the base, through animal research, opin
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
+No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -2929,7 +2936,7 @@ Draw three rows. RCT: sample, random assignment, two exposure groups, then endpo
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
+No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -3185,7 +3192,7 @@ Draw the exposure and endpoint joined by the investigated association, with the 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
+No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
 
 ### Long Essay (10 marks)
 
@@ -3373,7 +3380,7 @@ Draw a flowchart: enroll and record baseline, send to an independent organizatio
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
+No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
 
 ### Long Essay (10 marks)
 
@@ -3541,7 +3548,7 @@ Draw the linear model (condition, treatment, outcome) in one row, and below it t
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
+No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -3764,7 +3771,7 @@ Draw condition branching to diagnosis and no diagnosis, each branching to treatm
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -3890,10 +3897,10 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - **Note 2, extent:** localized **less than 30%** of sites; generalized **more than 30%** of sites `[CCP p141; ECP p72]`.
 - **Note 2, severity by clinical attachment loss (CAL):** slight **1 to 2 mm**; moderate **3 to 4 mm**; severe **5 mm or more** `[CCP p141, p146]`, **more than 5 mm** `[ECP p72]`.
 
-**Conflicts kept**
+**Answers to give**
 
-- **Severe CAL:** 5 mm or more in CCP; more than 5 mm in ECP.
-- **Date:** the text of CCP gives the workshop as **1999** `[CCP p140, p144-p145]`; its Science Transfer box prints **1994** `[CCP p141]`. ECP gives 1999 `[ECP p70]`.
+- **Severe CAL: 5 mm or more** (CCP); ECP prints more than 5 mm.
+- **Date: 1999.** The text of CCP gives the workshop as **1999** `[CCP p140, p144-p145]`; its Science Transfer box prints **1994** `[CCP p141]`. ECP gives 1999 `[ECP p70]`.
 - **Endodontic lesions:** ECP names only "combined periodontic-endodontic lesions" `[ECP p72]`; CCP lists three.
 
 
@@ -3983,7 +3990,7 @@ Draw a tree from 'AAP 1999' to its eight groups with the divisions of each benea
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -4175,7 +4182,7 @@ Draw 'gingival diseases' dividing into plaque-induced (four groups) and non-plaq
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -4400,7 +4407,7 @@ Draw a decision path: inflamed gingiva; attachment loss present or absent; necro
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10 marks)
 
@@ -4566,7 +4573,7 @@ Draw three molars or premolars showing infection passing from apex to pocket, fr
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
+No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -4755,7 +4762,7 @@ Draw the tree of observational and experimental studies beside the seven-step RC
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
+No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
 
 ### Long Essay (10 marks)
 
@@ -4911,7 +4918,7 @@ Draw the table with cells A to D; mark sensitivity and specificity down the colu
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
+No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -5047,7 +5054,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Interdental bleeding index** (Caton and Polson) | Triangular soft wooden toothpick inserted from the facial, depressing the papilla up to **2 mm**, four times | 15 seconds | Bleeding sites / sites evaluated |
 | **Gingival bleeding index** (Ainamo and Bay) | Gentle probing of the crevice | 10 seconds | Percentage of margins examined |
 
-`[ECP p79]` The ECP list on p77 credits the sulcus bleeding index to "Muhlemann and Mazor"; the text on p79 says "Muhlemann and Son (1971)". Both kept.
+`[ECP p79]` The ECP list on p77 credits the sulcus bleeding index to "Muhlemann and Mazor"; the text on p79 says "Muhlemann and Son (1971)". **Answer: Muhlemann and Son, 1971.**
 
 | Score | Sulcus bleeding index | Papillary bleeding index |
 |---|---|---|
@@ -5131,7 +5138,7 @@ Draw a tooth with its facial margin, two papillae and lingual margin labeled, be
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
+No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -5366,7 +5373,7 @@ Draw two teeth, one with the margin on enamel and one with recession, marking th
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
+No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -5554,7 +5561,7 @@ Draw four crowns with debris covering none, one-third, two-thirds and more, for 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
+No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -5729,7 +5736,7 @@ Draw bars for gingival bleeding (54%), attachment loss over 3 mm (53.1%) with it
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
+No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -5914,7 +5921,7 @@ Draw paired bars for localized, generalized and incidental loss in African Ameri
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -6093,7 +6100,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
 - **Stratified, multilayered.** Gram-positive **cocci and short rods** at the tooth surface; gram-negative **rods, filaments and spirochetes** in the outer surface of mature plaque `[CCP p177]`.
 - **Corncob formation:** coccal cells attached along a central filament.
  - CCP: streptococci on filaments of *Bacterionema matruchotii* or *Actinomyces* `[CCP p183]`; the figure shows a central **gram-negative filamentous core** `[CCP p185]`.
- - ECP: a rod-shaped core such as *F. nucleatum* with streptococci `[ECP p96]`. Both kept.
+ - ECP: a rod-shaped core such as *F. nucleatum* with streptococci `[ECP p96]`. **Answer: a central rod or filament with cocci around it.**
 
 **Subgingival plaque** `[CCP p177-p178]`
 
@@ -6150,7 +6157,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
 - Biofilm sheds **antigens** (immune response) and releases **endotoxin** (inflammatory response), causing host tissue damage, and it protects its species from host defenses.
 - It resists **mechanical removal** and **antibiotics**.
 
-**Conflict kept:** microcolonies are "nonrandomly distributed" `[CCP p178]` but "randomly distributed" `[ECP p92]`. The bacterial share is **70-80%** of plaque `[ECP p94]` yet **15-20%** of a biofilm `[ECP p92]`.
+**Answer:** microcolonies are **nonrandomly** arranged. Bacteria are **70-80%** of plaque solids; 15-20% is their share of biofilm volume. The books: microcolonies are "nonrandomly distributed" `[CCP p178]` but "randomly distributed" `[ECP p92]`. The bacterial share is **70-80%** of plaque `[ECP p94]` yet **15-20%** of a biofilm `[ECP p92]`.
 
 - Biofilms also form on prostheses and implants; the flora around teeth and implants in partially edentulous patients is **strikingly similar** `[CCP p178]`.
 
@@ -6257,7 +6264,7 @@ Draw a tooth and pocket with tooth-attached, unattached and epithelium-associate
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -6273,7 +6280,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 ### Brief Answers (2-3 marks)
 
-1. Primary colonization of plaque is dominated by: `[ECP p106 MCQ 12, key (a) facultative aerobic gram-positive rods]` (see the conflict note in section 6)
+1. Primary colonization of plaque is dominated by: `[ECP p106 MCQ 12, key (a) facultative aerobic gram-positive rods]` (the better answer is cocci; see section 6)
 2. In deep older plaque: `[ECP p105 MCQ 2, key (a) streptococci and Actinomyces are replaced by rod-like organisms]`
 3. Bacteria in plaque are held together by: `[ECP p106 MCQ 15, key (d) hydrophobic forces, covalent bonds and van der Waals forces]`
 4. Which complex is associated with bleeding on probing? `[ECP p106 MCQ 16, key (a) red complex]`
@@ -6370,7 +6377,7 @@ Based on more than **13,000** plaque samples, **40** subgingival organisms and D
 - **Early colonizers:** independent, yellow or purple. **Secondary colonizers:** green, orange or red `[CCP p183]`.
 - **Red complex** is associated with **bleeding on probing** `[CCP p183]`.
 - **Trend from purple to red (Table 6.5):** gram-positive to gram-negative, aerobic to anaerobic, nonmotile to motile, health to disease `[ECP p100]`.
-- **Conflict kept:** the organisms ECP lists as **green** are those CCP calls **orange**; the ECP table names five colors in the text but prints no orange row, so the row label is probably missing. ECP also heads the red complex "motile", though both books describe *P. gingivalis* as nonmotile `[CCP p201; ECP p102]`.
+- **Answer:** **orange** complex: *F. nucleatum*, *P. intermedia*, *P. nigrescens*, *P. micros*, *Campylobacter*. **Red** complex: *P. gingivalis*, *T. forsythia*, *T. denticola*. The books: the organisms ECP lists as **green** are those CCP calls **orange**; the ECP table names five colors in the text but prints no orange row, so the row label is probably missing. ECP also heads the red complex "motile", though both books describe *P. gingivalis* as nonmotile `[CCP p201; ECP p102]`.
 
 
 #### 6. Growth Dynamics of Supragingival Plaque
@@ -6395,7 +6402,7 @@ Based on more than **13,000** plaque samples, **40** subgingival organisms and D
 - **At night** growth falls by about **50%**, because supragingival plaque feeds mainly on **saliva** `[CCP p186]`.
 - **Transition:** from an early aerobic, gram-positive **facultative** flora to an oxygen-deprived, gram-negative **anaerobic** one `[CCP p186]`.
 
-**Conflict kept:** ECP MCQ 12 gives **gram-positive rods** as the dominant primary colonizers `[ECP p106]`, while CCP names **streptococci**, gram-positive cocci, as the principal early colonizers `[CCP p181]`, and ECP itself says the first components are mainly **cocci** `[ECP p94]`.
+**Answer:** **streptococci (gram-positive cocci)** come first. The books: ECP MCQ 12 gives **gram-positive rods** as the dominant primary colonizers `[ECP p106]`, while CCP names **streptococci**, gram-positive cocci, as the principal early colonizers `[CCP p181]`, and ECP itself says the first components are mainly **cocci** `[ECP p94]`.
 
 
 #### 7. Factors That Change the Rate of Formation
@@ -6411,7 +6418,7 @@ Based on more than **13,000** plaque samples, **40** subgingival organisms and D
 | **Others** | Diet, chewing fibrous food, smoking, copper amalgam, tongue and palate brushing, colloid stability of bacteria, salivary antimicrobials, pellicle chemistry, retention depth of the dentogingival area | `[CCP p187-p188]` |
 | **ECP list** | Diet, **age**, salivary factors, oral hygiene, tooth alignment, systemic disease and host factors | `[ECP p93]` |
 
-- **Conflict kept:** ECP lists **age** as an influence `[ECP p93]`; CCP says recent papers clearly show it is not `[CCP p188]`.
+- **Answer:** age does **not** change the rate. The books: ECP lists **age** as an influence `[ECP p93]`; CCP says recent papers clearly show it is not `[CCP p188]`.
 - **No spontaneous tooth cleaning:** apples, carrots or a full dinner make a negligible difference to 4-day plaque `[CCP p188-p189]`.
 - **Strip experiment:** plaque on rough halves (Ra 2.0) was equal on cellulose acetate and Teflon; on smooth halves (Ra 0.1) the low-energy Teflon had less `[CCP p188]`.
 
@@ -6512,7 +6519,7 @@ Draw the tooth, the pellicle with receptors, early streptococci and Actinomyces,
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -6733,7 +6740,7 @@ Draw a biofilm with the five resistance mechanisms labeled, and the mouth as fiv
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -6997,7 +7004,7 @@ Draw three circles (susceptible host, pathogens, lack of beneficial bacteria) ov
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -7089,7 +7096,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - Around **puberty**, more often in **females**, at **permanent first molars and incisors**; defective **neutrophil** function is common. First signs may be seen around deciduous canines and second molars. Untreated, it often becomes generalized.
 - Flora: gram-negative, **capnophilic** and anaerobic rods. ***A. actinomycetemcomitans*** at almost all sites, up to **90%** of cultivable flora: the primary agent in most, not all, cases.
 - Also *P. gingivalis, E. corrodens, C. rectus, F. nucleatum, B. capillus, Eubacterium brachy, Capnocytophaga*, spirochetes, EBV-1 and HCMV.
-- **Conflict inside CCP, kept:** the text finds *P. gingivalis* at significant levels `[p198]`; Table 9-2 marks it only "occasionally isolated" `[p200]`.
+- **Answer:** *P. gingivalis* **is** found at significant levels. The books: the text finds *P. gingivalis* at significant levels `[p198]`; Table 9-2 marks it only "occasionally isolated" `[p200]`.
 
 **Lists given only by ECP** `[ECP p99-p100]`
 
@@ -7243,7 +7250,7 @@ Draw paired bars for gram-positive facultative and gram-negative rods in health,
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -7357,7 +7364,7 @@ CCP uses the older name *Actinobacillus*; both names mean the same organism.
 
 - *F. nucleatum* subspecies: *nucleatum, polymorphum, vincentii*, with *F. periodonticum* `[CCP p202]`; *fusiforme* and *vincentii* `[ECP p104]`.
 - *P. intermedia* strains: VPI 8944-like with **gingivitis**, VPI 4197-like (including ATCC 25611) with **periodontitis** `[ECP p104]`.
-- **Conflict kept:** *P. micros* is a **coccus** and **obligate anaerobe** (CCP) but **oval to rod-shaped** and **microaerophilic** (ECP).
+- **Answer:** a gram-positive **coccus** and **obligate anaerobe**. The books: *P. micros* is a **coccus** and **obligate anaerobe** (CCP) but **oval to rod-shaped** and **microaerophilic** (ECP).
 
 
 #### 7. Periodontal Vaccines and Future Advances
@@ -7449,7 +7456,7 @@ Draw each pathogen by shape (short rod with star-shaped colony, coccobacillus, s
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -7551,7 +7558,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 | **Sodium** | Trace | 1.5-2.5% |
 | **Fluoride** | Trace | 0.003-0.04% |
 
-- The two sets of figures are both kept. **Trace elements:** sodium, zinc, strontium, bromine, copper, manganese, tungsten, gold, aluminum, silicon, iron, fluorine `[CCP p212]`.
+- **Answer: calcium about 39%, phosphorus about 19%.** **Trace elements:** sodium, zinc, strontium, bromine, copper, manganese, tungsten, gold, aluminum, silicon, iron, fluorine `[CCP p212]`.
 
 **Crystal forms** (at least **two thirds** of the inorganic part is crystalline) `[CCP p212; ECP p110]`
 
@@ -7572,7 +7579,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 
 **Subgingival differences** `[CCP p212]`: **same** hydroxyapatite, more magnesium whitlockite, less brushite and octacalcium phosphate, **higher calcium to phosphate ratio**, more sodium with depth, no salivary proteins.
 
-- **Conflict kept:** CCP says hydroxyapatite content is the **same**; ECP MCQ 7 keys "contains **less** hydroxyapatite than supragingival calculus" `[ECP p119]`.
+- **Answer:** the content is the **same** above and below the margin. The books: CCP says hydroxyapatite content is the **same**; ECP MCQ 7 keys "contains **less** hydroxyapatite than supragingival calculus" `[ECP p119]`.
 
 
 #### 6. Attachment to the Tooth Surface
@@ -7666,7 +7673,7 @@ Draw a lower incisor with supragingival and subgingival calculus in a pocket, th
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -7853,7 +7860,7 @@ Draw plaque on a tooth with foci of calcification joining on the inner surface, 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -8086,7 +8093,7 @@ Draw the missing lower first molar with the tilted second molar, its distal cusp
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -8297,7 +8304,7 @@ Draw a central tooth and gingiva with radiating causes: crowding, open bite with
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -8332,7 +8339,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 - Linked with **necrotizing ulcerative gingivitis** as early as **1947**.
 - At equal plaque: more **deep pockets, attachment loss, furcation involvement and bone loss**, and more **calculus**. Inflammation tends to be **decreased**.
-- **Conflict kept:** CCP reports a tendency to **less** inflammation `[p225]`; ECP reports **more severe gingivitis** and periodontitis `[ECP p116]`.
+- **Answer:** smokers show **less** bleeding and redness because nicotine constricts vessels, but **more** destruction. The books: CCP reports a tendency to **less** inflammation `[p225]`; ECP reports **more severe gingivitis** and periodontitis `[ECP p116]`.
 - One of the most significant risk factors for the development and progression of periodontitis.
 
 
@@ -8477,7 +8484,7 @@ Draw two flowcharts: smoking to vascular, cellular, antibody and microbial effec
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -8649,7 +8656,7 @@ Draw six incisors or molars showing brown, tobacco, black, green, orange and int
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Neither book prints review questions for this chapter in these pages, so all the questions below are predicted.
+No past question papers were available for this topic. Neither book prints review questions for this chapter, so all the questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -8827,7 +8834,7 @@ Draw four boxes: a pedigree for segregation, MZ and DZ twin pairs, a chromosome 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Neither book prints review questions for this chapter in these pages, so all the questions below are predicted.
+No past question papers were available for this topic. Neither book prints review questions for this chapter, so all the questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -9013,7 +9020,7 @@ Draw the path of a neutrophil from vessel to pocket and mark where each disorder
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Neither book prints review questions for this chapter in these pages, so all the questions below are predicted.
+No past question papers were available for this topic. Neither book prints review questions for this chapter, so all the questions below are predicted.
 
 ### Short Essay (5 marks)
 
@@ -9177,7 +9184,7 @@ Draw chromosome 2 with the IL-1 cluster, an arrow to the monocyte making more IL
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Neither book prints review questions for this chapter in these pages, so all the questions below are predicted.
+No past question papers were available for this topic. Neither book prints review questions for this chapter, so all the questions below are predicted.
 
 ### Short Essay (5 marks)
 
@@ -9326,7 +9333,7 @@ Draw two bar charts: concordance in MZ (23%) and DZ (8%) twins, and tooth loss r
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -9492,7 +9499,7 @@ Draw the tooth and crevice with saliva, crevicular fluid flow, epithelial barrie
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -9699,7 +9706,7 @@ Draw the marrow stem cell dividing into myeloid and lymphoid arms, with the thym
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -9857,7 +9864,7 @@ Draw the classical and alternative arms meeting at C3 convertase, then C3b, C5 c
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -9971,7 +9978,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Secondary, specific** | Lysozyme, lactoferrin; released in under **30 seconds** | Lactoferrin, lysozyme, **azurocidin** |
 | **Tertiary** | Not listed (two main types) | Alkaline phosphatase, collagenase, gelatinase |
 
-- **Conflict kept:** azurocidin is azurophil in CCP, specific in ECP.
+- **Answer:** **azurophil** granule. The books: azurocidin is azurophil in CCP, specific in ECP.
 
 
 #### 7. Viva Pearls & Rapid Review
@@ -10055,7 +10062,7 @@ Draw a vessel with rolling, arrest and zipper steps, then the polarized neutroph
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -10179,7 +10186,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **IgD** | Unknown |
 | **IgE** | Immediate hypersensitivity |
 
-- **Conflict kept:** ECP Table 8.5 says IgM is **more** effective than IgG in opsonization `[p133]`; ECP text calls it **less** effective `[p128]`; CCP says IgM has **no direct** opsonization `[p265]`.
+- **Answer:** IgM does **not** opsonize directly; it does so by activating **complement**, which it does better than IgG. The books: ECP Table 8.5 says IgM is **more** effective than IgG in opsonization `[p133]`; ECP text calls it **less** effective `[p128]`; CCP says IgM has **no direct** opsonization `[p265]`.
 - IgD: ECP unknown; CCP believes it helps **B-cell responses** `[p265]`.
 - **IgA** is antiinflammatory: no complement, no direct opsonin; three times more is made daily than all others together `[CCP p265]`.
 - **Functions:** complement activation, opsonization, antigen binding, neutralizing viruses and toxins, hypersensitivity types I-III `[ECP p131]`.
@@ -10278,7 +10285,7 @@ Draw the presenting cell with MHC II and B7 facing the CD4 cell with its recepto
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -10466,7 +10473,7 @@ Draw the crevice, a Langerhans cell taking antigen to the lymph node, plasma cel
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -10685,7 +10692,7 @@ Draw the tooth, pocket and pocket wall; show attachment to tooth, plaque and epi
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -10910,7 +10917,7 @@ Draw a gram-negative bacterium with two arms: direct (metabolites, enzymes, leuk
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -11107,7 +11114,7 @@ Draw tooth, plaque, junctional epithelium with IL-8 and ICAM-1, a vessel releasi
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -11315,7 +11322,7 @@ Draw LPS acting on a macrophage; IL-1, TNF-alpha and PGE2 to the osteoclast on b
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -11387,7 +11394,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
 - **IL-1ra** also blocks that activation.
 - **IGF-I and PDGF** induce or augment periodontal repair; **combined**, they significantly enhance regeneration with **new bone and cementum** in nonhuman primates.
 
-**Conflict kept:** ECP lists **TGF-beta** among host-derived **bone-resorbing** agents `[ECP p164]`; CCP describes it as an **inhibitor** of osteoclast formation `[CCP p280]`. ECP elsewhere agrees that TGF and PDGF give matrix synthesis and attempts at repair `[ECP p165]`.
+**Answer:** TGF-beta **inhibits** bone resorption. The books: ECP lists **TGF-beta** among host-derived **bone-resorbing** agents `[ECP p164]`; CCP describes it as an **inhibitor** of osteoclast formation `[CCP p280]`. ECP elsewhere agrees that TGF and PDGF give matrix synthesis and attempts at repair `[ECP p165]`.
 
 
 #### 6. Viva Pearls & Rapid Review
@@ -11470,7 +11477,7 @@ Draw three overlapping phases (shutdown, angiogenesis, fibrogenesis) with their 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -11660,7 +11667,7 @@ Draw three panels (health, gingivitis, chronic periodontitis) showing flora, dom
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -11863,7 +11870,7 @@ Draw a flow: A. actinomycetemcomitans (leukotoxin, immunosuppressive factor) mee
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -12084,7 +12091,7 @@ Draw a bar chart of risk against never smokers: never 1, former 1.68, nine or fe
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -12269,7 +12276,7 @@ Draw tobacco smoke at the top with three arrows, to plaque (pathogens in shallow
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -12447,7 +12454,7 @@ Draw paired bars for smokers and nonsmokers: root planing 1.9 and 2.5 mm, open f
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
+No past question papers were available for this topic, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -12645,7 +12652,7 @@ Draw the cell membrane with TLR-2 and TLR-4 (with CD14 and MD-2), and TLR-9 with
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
+No past question papers were available for this topic, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
 
 ### Short Essay (5 marks)
 
@@ -12849,7 +12856,7 @@ Draw biofilm on the tooth, the epithelium sending IL-8 to neutrophils in a vesse
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
+No past question papers were available for this topic, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -13085,7 +13092,7 @@ Draw LPS above an osteoblast or stromal cell and a T cell, each carrying RANKL; 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and the CCP chapter prints no questions, so all the questions below are predicted. The questions printed in ECP Ch 15 (p184) are in the topic on host modulation agents.
+No past question papers were available for this topic, and the CCP chapter prints no questions, so all the questions below are predicted. The questions printed in ECP Ch 15 (p184) are in the topic on host modulation agents.
 
 ### Long Essay (10-15 marks)
 
@@ -13266,7 +13273,7 @@ Draw a beam on a triangular pivot. Load the disease side with risk factors, dest
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and the CCP chapter prints no questions, so all the questions below are predicted. The questions printed in ECP Ch 15 (p184) are in the topic on host modulation agents.
+No past question papers were available for this topic, and the CCP chapter prints no questions, so all the questions below are predicted. The questions printed in ECP Ch 15 (p184) are in the topic on host modulation agents.
 
 ### Short Essay (5 marks)
 
@@ -13429,7 +13436,7 @@ Draw the cascade from bacterial products through host cells to prostaglandins, c
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -13668,7 +13675,7 @@ Draw two columns, periodontal infection and diabetes, joined by arrows: endotoxi
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -13847,7 +13854,7 @@ Draw a curve of gingivitis severity rising from month 2 to 3, peaking at month 8
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -14072,7 +14079,7 @@ Draw bone marrow filled with leukemic cells and three outflows (fewer red cells,
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -14283,7 +14290,7 @@ Draw the path of a neutrophil from marrow to vessel to tissue to phagocytosis an
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -14431,7 +14438,7 @@ Draw stress acting on the brain, with one branch through pituitary ACTH, adrenal
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -14631,7 +14638,7 @@ Draw a mouth outline in the center with labelled lines to the tongue (B complex)
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -14810,7 +14817,7 @@ Draw two teeth in bone, one with normal lamina dura and trabeculae and one of hy
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -15022,7 +15029,7 @@ Draw a tooth with an ulcerated pocket, three arrows (bacteria, toxins, inflammat
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -15227,7 +15234,7 @@ Draw an artery in long section with a monocyte sticking, a foam cell in the inti
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -15368,7 +15375,7 @@ Draw two opposite paths after Figure 18-8: gram-negative periodontal infection, 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -15530,7 +15537,7 @@ Draw the mouth and uterus joined by a blood vessel; label the direct path (bacte
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p174) or (ECP p175) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -15671,7 +15678,7 @@ Draw a head and chest outline: stomach reflux and dental plaque both feeding the
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -15832,7 +15839,7 @@ Draw the chain protein, peptide, amino acid, gas, with a gram-negative anaerobe 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -16017,7 +16024,7 @@ Draw a head and trunk with the mouth largest (tongue, pockets, caries, dentures)
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -16236,7 +16243,7 @@ Draw a face in profile with four numbered sniff points (open mouth, expired brea
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p160) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -16394,7 +16401,7 @@ Draw a tongue and tooth as the source and four arrows: scraper (mechanical), rin
 - GCF is an inflammatory exudate, not a continuous transudate; in strictly normal gingiva little or no fluid can be collected (CCP Reference, p384). Brill first called it a "transudate" (CCP p384).
 - Brill and Krasse (1950s): fluorescein injected intramuscularly in dogs was recovered on filter paper strips in the sulcus within 3 minutes (CCP p384).
 - Collection: absorbing paper strips (intrasulcular, Brill technique; extrasulcular, Loe and Holm-Pedersen), twisted threads (Weinstein), micropipettes (capillarity), crevicular washings (CCP p385; ECP Reference, p190-p192).
-- Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-p386); 0.5-2.4 microlitres/day (ECP p191-p192).
+- Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-p386); total 0.5-2.4 mL per day (Challacombe; ECP p189).
 - Sulcular epithelium is permeable to substances up to 1000 kD; the route is intercellular (CCP p385). Intercellular spaces are 18% of JE and 12% of outer sulcular epithelium volume (ECP p189).
 - GCF glucose is 3 to 4 times serum glucose; total protein is much less than serum; more than 40 compounds analysed (CCP p386).
 - GCF rises with inflammation, coarse food, brushing, ovulation, pregnancy, hormonal contraceptives, smoking and after periodontal surgery; it is NOT increased by trauma from occlusion (CCP p387).
@@ -16407,7 +16414,7 @@ Draw a tongue and tooth as the source and four arrows: scraper (mechanical), rin
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Wordings below combine the review questions in **ECP Reference** `[ECP p196]` (`*` = number of times repeated in examinations) with predicted wordings for **CCP Reference** Ch 20.
+No past question papers were available for this topic. Wordings below combine the review questions in **ECP Reference** `[ECP p196]` (`*` = number of times repeated in examinations) with predicted wordings for **CCP Reference** Ch 20.
 
 ### Long Essay (10-15 marks)
 
@@ -16508,7 +16515,7 @@ Main hurdle: the **scarcity of material** obtainable from the sulcus `[CCP p385]
 | **Crevicular washings, method 2** | Two injection needles one within the other: inner (ejection) needle at the bottom of the pocket, outer (collecting) needle at the margin, drained by continuous suction (CCP). ECP: Skapski and Lehner, ejection and reaspiration of a known volume into an interdental crevice | `[CCP p385; ECP p192]` |
 | **Other methods** | Plastic strips, platinum loops; strips placed along the long axis or inserted into the sulcus and pressure applied | `[ECP p192]` |
 
-[NOTE] ECP states the extracrevicular strip technique "has subsequently never been used" `[ECP p190]`, while CCP presents the Loe and Holm-Pedersen extrasulcular placement as the way to minimise irritation `[CCP p385]`. Both kept.
+[NOTE] ECP states the extracrevicular strip technique "has subsequently never been used" `[ECP p190]`, while CCP presents the Loe and Holm-Pedersen extrasulcular placement as the way to minimise irritation `[CCP p385]`. **Answer: the extrasulcular strip irritates least; the intrasulcular strip is the one in common use.**
 
 **Advantages and disadvantages** `[ECP p191-p192]`
 
@@ -16539,9 +16546,9 @@ Main hurdle: the **scarcity of material** obtainable from the sulcus `[CCP p385]
 
 - **Cimasoni:** a strip **1.5 mm wide** inserted **1 mm** into the sulcus of slightly inflamed gingiva absorbs about **0.1 mg of GCF in 3 minutes** `[CCP p385]`.
 - **Challacombe (isotope dilution),** volunteers with mean gingival index below 1: mean GCF volume in proximal spaces of **molars 0.43-1.56 microlitres** `[CCP p385-p386; ECP p192]`; anterior teeth **0.24-0.43 microlitres per tooth** `[ECP p192]`.
-- Daily amount: **0.5-2.4 microlitres/day** (Challacombe) `[ECP p191, p192]`.
+- Daily amount: **0.5-2.4 mL per day** for the whole mouth (Challacombe) `[ECP p189]`.
 
-[NOTE] **Source discrepancy:** ECP prints "0.5-2.4 mL/day" in its Points to remember `[ECP p189]` but "0.5-2.4 µL/day" on `[ECP p191]` and `[p192]`. Both kept as printed.
+[NOTE] **Answer:** the unit is **mL per day**. ECP prints it correctly in its Points to remember `[ECP p189]`; the "µL/day" on `[ECP p191, p192]` is a unit slip, since one molar site alone holds up to 1.56 µL.
 
 
 #### 7. Composition of GCF
@@ -16751,7 +16758,7 @@ Draw a tooth with its sulcus and three filter strips: A intrasulcular (strip to 
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; wordings combine ECP review questions `[ECP p196]` (`*` = times repeated) with predicted wordings.
+No past question papers were available for this topic; wordings combine ECP review questions `[ECP p196]` (`*` = times repeated) with predicted wordings.
 
 ### Long Essay (10-15 marks)
 
@@ -16975,7 +16982,7 @@ Draw a flow of the defense layers: saliva (flow, IgA, lysozyme, lactoperoxidase,
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. The long essay below is the review question printed in **ECP Reference** `[ECP p200]`; others are predicted.
+No past question papers were available for this topic. The long essay below is the review question printed in **ECP Reference** `[ECP p200]`; others are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -17036,7 +17043,7 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
 | 3. Established lesion (14-21 days) | Same as early, with blood stasis | Proliferation, apical migration and lateral extension of JE; atrophic areas; plasma cells predominate; further collagen loss; raised acid and alkaline phosphatase, beta-glucuronidase and others | Changes in color, consistency, surface texture; bluish hue on the reddened gingiva |
 | 4. Advanced lesion | Same as early and established | Persistence of established features; extension into alveolar bone and PDL; all types of inflammatory cells; bone marrow converted to fibrous tissue | Periodontal pocket formation and associated changes |
 
-[NOTE] **Placement differences:** CCP lists "atrophic areas" under the early lesion; ECP lists them under the established lesion. CCP's text times the initial vascular changes "within 1 week and sometimes as early as 2 days" `[CCP p396]` against 2-4 days in its table. Both kept.
+[NOTE] **Placement differences:** CCP lists "atrophic areas" under the early lesion; ECP lists them under the established lesion. CCP's text times the initial vascular changes "within 1 week and sometimes as early as 2 days" `[CCP p396]` against 2-4 days in its table. **Answer: the initial lesion appears at 2-4 days.**
 
 
 #### 4. Pathophysiology: How Plaque Starts Gingival Inflammation
@@ -17243,7 +17250,7 @@ Draw four boxes in sequence (initial, early, established, advanced) listing time
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Wordings below are the review questions in **ECP Reference** `[ECP p210]` (`*` = times repeated in examinations) plus predicted ones.
+No past question papers were available for this topic. Wordings below are the review questions in **ECP Reference** `[ECP p210]` (`*` = times repeated in examinations) plus predicted ones.
 
 ### Long Essays (10-15 marks)
 
@@ -17576,7 +17583,7 @@ Draw three teeth showing marginal, papillary and diffuse involvement, and a flow
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`; wordings are predicted from **CCP Reference** Ch 22 and **ECP Reference** Ch 18.
+No past question papers were available for this topic; wordings are predicted from **CCP Reference** Ch 22 and **ECP Reference** Ch 18.
 
 ### Long Essay (10-15 marks)
 
@@ -17626,7 +17633,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 #### 3. Positions of the Gingiva & Types of Recession
 
-- **Normal position:** ECP Table 18.1 gives **1 mm above the CEJ** `[ECP p205]`; ECP text: normally attached to the tooth **at the CEJ** `[ECP p207]`. Both kept.
+- **Normal position:** ECP Table 18.1 gives **1 mm above the CEJ** `[ECP p205]`; ECP text: normally attached to the tooth **at the CEJ** `[ECP p207]`. **Answer: the margin lies about 1 mm above the CEJ; the attachment is at the CEJ.**
 - Disease: shifted **coronally (pseudopocket)** or **apically (recession)** `[ECP p207]`.
 - Severity is determined by the **actual position**, not the apparent one `[CCP p409]`.
 - In periodontal disease the inflamed pocket wall covers part of the denuded root: some recession is **hidden**, some **visible**; **total = sum of the two** `[CCP p409]`.
@@ -17688,7 +17695,7 @@ CCP Chapter 22 does not give a recession classification; both systems above are 
 - **Iatrogenic:** **primary trauma from occlusion has been reported** to cause recession; labial orthodontic movement; improper restorations.
 - **Physiologic:** aging, discarded for lack of evidence.
 
-[NOTE] **Source conflicts:** CCP says the mechanism of trauma from occlusion "has never been demonstrated" `[CCP p409]`; ECP lists primary trauma from occlusion as a reported iatrogenic cause `[ECP p208]`. ECP's own text names plaque-induced inflammation as primary `[ECP p208]`, while its MCQ key gives toothbrush trauma as the most common cause `[ECP p210]`. All are kept.
+[NOTE] **Answer:** recession has two leading causes, **plaque-induced inflammation** and **toothbrush trauma** (the single best MCQ answer). Trauma from occlusion is not a proven cause. The books: CCP says the mechanism of trauma from occlusion "has never been demonstrated" `[CCP p409]`; ECP lists primary trauma from occlusion as a reported iatrogenic cause `[ECP p208]`. ECP's own text names plaque-induced inflammation as primary `[ECP p208]`, while its MCQ key gives toothbrush trauma as the most common cause `[ECP p210]`.
 
 
 #### 6. Clinical Significance of Recession
@@ -17802,7 +17809,7 @@ Draw a tooth with the CEJ, the gingival margin (apparent position) and the base 
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Wordings below are the review questions in **ECP Reference** `[ECP p227]` (`*` = times repeated in examinations) plus predicted ones.
+No past question papers were available for this topic. Wordings below are the review questions in **ECP Reference** `[ECP p227]` (`*` = times repeated in examinations) plus predicted ones.
 
 ### Long Essay (10-15 marks)
 
@@ -17855,7 +17862,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **ECP chapter outline also groups** `[ECP p211]`: inflammatory; **noninflammatory (fibrotic) enlargement** (phenytoin-induced, idiopathic fibromatosis, combined enlargement); systemic; neoplastic; false.
 
-[NOTE] CCP keeps idiopathic enlargement outside its five numbered groups (as its own section); ECP numbers it as group 3. Both kept.
+[NOTE] CCP keeps idiopathic enlargement outside its five numbered groups (as its own section); ECP numbers it as group 3. **Answer: list it as its own type in either scheme.**
 
 
 #### 4. Classification by Location, Distribution & Grading
@@ -18516,7 +18523,7 @@ Source: `[ECP p221 Table 19.11]`.
 - Granulomatous disease of unknown etiology (ECP Table 19.12: may be impaired cell-mediated immunity); starts in the **20s or 30s**, predominantly in **blacks**; can involve almost any organ, including gingiva: **red, smooth, painless enlargement**.
 - Histology: discrete **noncaseating** whorls of epithelioid cells and multinucleated giant cells with peripheral mononuclear cells.
 
-[NOTE] CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19.12 calls them "Langerhans giant cells" `[ECP p224]`. Both kept.
+[NOTE] CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19.12 calls them "Langerhans giant cells" `[ECP p224]`. **Answer: Langhans giant cells** in a noncaseating granuloma; "Langerhans" is a spelling slip.
 
 
 #### 11. Viva Pearls & Rapid Review
@@ -19280,7 +19287,7 @@ From **ECP Reference** review questions `[ECP p237]` plus predicted ones.
 - **Etiology:** unknown; genetic predisposition, hematinic deficiency, immunologic abnormality, stress, food allergy, GI disorders; predisposing: hormonal disturbance, trauma, **cessation of smoking**, menstruation.
 - **Treatment:** topical lignocaine and benzocaine (mild); topical steroids **triamcinolone, clobetasol** (severe); systemic colchicine, pentoxifylline, dapsone, short bursts of systemic steroids, thalidomide.
 
-[NOTE] **Size and healing differ between the books:** CCP small ulcers 0.5-1 cm healing 7-10 days `[CCP p440]`; ECP minor aphthae under 5 mm healing 10-14 days `[ECP p235]`. Both kept.
+[NOTE] **Size and healing differ between the books:** CCP small ulcers 0.5-1 cm healing 7-10 days `[CCP p440]`; ECP minor aphthae under 5 mm healing 10-14 days `[ECP p235]`. **Answer: minor aphthae are under 1 cm and heal in 7 to 14 days without a scar.**
 
 
 #### 9. Viva Pearls & Rapid Review
@@ -19569,13 +19576,13 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 | Stippling | Appears about **3 years**; **35%** of children aged 5-15 `[CCP p444; ECP p240]`; **Bimstein et al.: 56.4%** at 1-10 years `[CCP p444]`; ECP: lacking because of shorter, flatter lamina propria papillae `[ECP p240]` | Absence is not a disease sign |
 | Interdental gingiva | Broad buccolingually, narrow mesiodistally; adult-like structure `[CCP p444]` | Follows deciduous tooth form |
 | Margins | Rounded, rolled from hyperemia and edema after eruption `[ECP p240]` | Physiologic |
-| Sulcus depth | Shallower than permanent; mean **2.1 mm (+/- 0.2)** `[CCP p444-p445]` / greater, from easy retraction `[ECP p240]` | Book conflict, both kept |
+| Sulcus depth | Shallower than permanent; mean **2.1 mm (+/- 0.2)** `[CCP p444-p445]` / greater, from easy retraction `[ECP p240]` | **Answer: about 2.1 mm**; it looks deeper because the margin retracts easily |
 | Attached gingiva | Widest at incisors, narrower over cuspids, wider over posterior molars; increases with age `[CCP p445]` | Recession in children may self-correct |
 | Free gingival collar | Fewer collagen bundles; easily retracted `[CCP p445]` | Probe gently |
 | Consistency | Flabbier: lower connective tissue density `[ECP p240]` | |
 | Cementum | Thinner, less dense; tendency to hyperplasia apical to the epithelial attachment `[ECP p241]` | |
 | PDL | Wider; fewer, less dense fibers; more hydration, blood and lymph `[CCP p445; ECP p241]` | |
-| Lamina dura | **Prominent** `[CCP p445]` / **thinner** `[ECP p241]` | Book conflict, both kept |
+| Lamina dura | **Prominent** `[CCP p445]` / **thinner** `[ECP p241]` | **Answer: prominent**, with a wide PDL space |
 | Bone | Larger marrow spaces, fewer trabeculae, less calcification; flat interdental crests within **1-2 mm of the CEJ** `[CCP p445; ECP p241]` | Normal flat septa on bite-wings |
 | Contacts | Less tight than permanent `[ECP p241]` | Food impaction |
 
@@ -19704,7 +19711,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 
 #### 11. Must-Draw Diagram: Child vs Adult Periodontium
 
-Draw two side-by-side columns comparing child and adult gingiva, sulcus, PDL, lamina dura and crestal bone, noting the book conflicts on sulcus depth and lamina dura `[CCP p444-p445; ECP p240-p241]`. View the vector diagram in the **Diagrams & Spotters** tab.
+Draw two side-by-side columns comparing child and adult gingiva, sulcus, PDL, lamina dura and crestal bone, with the sulcus at about 2.1 mm and a prominent lamina dura `[CCP p444-p445; ECP p240-p241]`. View the vector diagram in the **Diagrams & Spotters** tab.
 
 
 ### Structured Differential Diagnosis & Comparisons
@@ -20556,7 +20563,7 @@ Three presentations `[CCP p466]`: systemic, chronic cutaneous, subacute cutaneou
 - **Causes:** (1) **herpes simplex**, (2) **mycoplasma**, (3) **drugs** (sulfonamides, penicillins, phenylbutazone, phenytoin).
 - **Oral lesions** in **over 70%** of patients with skin involvement; rarely mouth only; multiple large shallow painful ulcers with red borders, entire mucosa in about **20%**; buccal mucosa and tongue most, then labial mucosa; floor, palate and gingiva less; rarely gingiva only; **hemorrhagic crusting of the vermilion** aids diagnosis.
 - **Histology:** liquefaction of upper epithelium, intraepithelial microvesicles **without acantholysis**, acanthosis, pseudoepitheliomatous hyperplasia, **necrotic keratinocytes**, basement membrane degeneration, dense infiltrate, edema, vascular dilation, deep perivascular chronic infiltrate with some neutrophils and eosinophils.
-- **IF negative** (value in ruling out others). ECP Table 22.1 lists DIF fibrin, C3 and cytoid bodies at BMZ `[ECP p252]`; both kept.
+- **IF negative** (value in ruling out others). ECP Table 22.1 lists DIF fibrin, C3 and cytoid bodies at BMZ `[ECP p252]`. **Answer: in lichen planus look for shaggy fibrin at the basement membrane zone.**
 - **Treatment:** no specific therapy; may resolve; mild: systemic and local **antihistamines**, topical anesthetics, debridement with an oxygenating agent; severe: **corticosteroids** (controversial). ECP: steroids; **acyclovir** for HSV-associated cases `[ECP p252]`.
 
 
@@ -20667,7 +20674,7 @@ Draw small epithelium sketches showing intercellular (pemphigus), linear BMZ (pe
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. The wording below is the review question list printed in **ECP Reference** `[ECP p264]` (asterisks show how often it has been repeated in examinations); the rest are predicted.
+No past question papers were available for this topic. The wording below is the review question list printed in **ECP Reference** `[ECP p264]` (asterisks show how often it has been repeated in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -20747,7 +20754,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **E. By disease activity** `[ECP p256]`: active pocket and inactive pocket (see topic 4).
 
-**CCP versus ECP:** CCP gives a two-type scheme (gingival and periodontal) with bone relationship and surface involvement; ECP lists five headings (morphology, relation to crestal bone, number of surfaces, soft tissue wall, disease activity) and adds the combined pocket. Both kept.
+**CCP versus ECP:** CCP gives a two-type scheme (gingival and periodontal) with bone relationship and surface involvement; ECP lists five headings (morphology, relation to crestal bone, number of surfaces, soft tissue wall, disease activity) and adds the combined pocket. **Answer: gingival or periodontal first, then the ECP headings.**
 
 
 #### 4. Clinical Features: Signs and Symptoms
@@ -21705,7 +21712,7 @@ Questions from **ECP Reference** `[ECP p264]`; the rest are predicted.
 
 ECP list of ways: deep extension from a pocket; lateral extension into the pocket wall; **tortuous pockets with a cul-de-sac**; **incomplete calculus removal** sealing the orifice; **treatment with systemic antibiotics along with root planing** in advanced periodontal patients may result in abscess formation; **impaction of foreign bodies**, especially oral hygiene aids (toothbrush bristle, piece of dental floss), termed **"oral hygiene abscess"**; **perforation of the lateral wall of the root in endodontic therapy**. Differences between gingival, periodontal and periapical abscess are discussed in ECP Chapter 19 (gingival enlargement) `[ECP p264]`.
 
-**Conflict kept:** CCP lists trauma or endodontic perforation (item 5); ECP adds systemic antibiotics with root planing and foreign-body "oral hygiene abscess"; both retained.
+**Answer: give the full list from both books.** CCP lists trauma or endodontic perforation (item 5); ECP adds systemic antibiotics with root planing and foreign-body "oral hygiene abscess".
 
 
 #### 4. Classification of Periodontal Abscess
@@ -21869,7 +21876,7 @@ Draw a pocket with (a) deep lateral extension along the root, (b) abscess in the
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. The review question printed in **ECP Reference** is "Write a short note on patterns of bone destruction" `***` `[ECP p276]`; the remainder are predicted.
+No past question papers were available for this topic. The review question printed in **ECP Reference** is "Write a short note on patterns of bone destruction" `***` `[ECP p276]`; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -22869,7 +22876,7 @@ Draw a mandibular molar in section showing grade I (incipient), II (cul-de-sac),
 
 #### 1. Likely Exam Questions (Predicted and Repeated)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints its own repeat-count asterisks (number of times asked in examinations); they are quoted below, and the remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints its own repeat-count asterisks (number of times asked in examinations); they are quoted below, and the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -23027,7 +23034,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - Most common sign: **mobility**; radiographic: wide PDL, thick lamina dura, **vertical** septal loss `[CCP p514]`.
 - WHO 1978 definition quoted exactly in the definition bank `[ECP p136]`.
 - ECP MCQ answers as printed: coronoplasty with signs of TFO (c); infrabony pocket from TFO (a); TFO does not affect epithelial attachment and gingiva (c); TFO refers to changes in the periodontium due to occlusal forces (c); most destructive load is horizontal (c); bone loss is vertical (b) `[ECP p142-p143]`.
-- **Printed-key conflict:** ECP MCQ 4 ("common sign of occlusal trauma") key reads (c) resorption of alveolar ridge, whereas CCP p514 names increased mobility as the most common sign (option a); recorded, not resolved `[ECP p142-p143; CCP p514]`.
+- **Answer: increased tooth mobility.** ECP MCQ 4 ("common sign of occlusal trauma") key reads (c) resorption of alveolar ridge, whereas CCP p514 names increased mobility as the most common sign (option a) `[ECP p142-p143; CCP p514]`.
 
 
 #### 7. Must-Draw Diagram: Primary vs Secondary Trauma from Occlusion
@@ -23746,7 +23753,7 @@ Draw a lateral arch view showing the missing mandibular first molar, mesial tilt
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
+No past question papers were available for this topic. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -23974,7 +23981,7 @@ Draw a lateral cross section: the articular eminence and fossa above, the biconc
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
+No past question papers were available for this topic. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -24229,7 +24236,7 @@ Draw a row of sagittal TMJ sketches: (A) pure rotation in the inferior space wit
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
+No past question papers were available for this topic. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -24430,7 +24437,7 @@ Draw a tree with orofacial pain at the root and the seven Box 30-1 headings as b
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
+No past question papers were available for this topic. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**.
 
 ### Long Essay (10-15 marks)
 
@@ -24697,7 +24704,7 @@ Draw a flowchart: history (Box 30-2) leads to the seven-part clinical examinatio
 - Three major characteristics: microbial plaque formation, periodontal inflammation, and loss of attachment and alveolar bone (CCP p534).
 - Pocket formation is usually a sequela unless gingival recession accompanies attachment loss, in which case pockets may stay shallow (CCP p534).
 - Site-specific disease: localized when less than 30% of sites show attachment and bone loss; generalized when 30% or more (CCP p536); ECP says more than 30% (ECP p280).
-- Severity by clinical attachment loss: slight 1 to 2 mm; moderate 3 to 4 mm; severe 5 mm or more (CCP p537). ECP prints severe as 7 mm or more (ECP p280): conflict kept.
+- Severity by clinical attachment loss: slight 1 to 2 mm; moderate 3 to 4 mm; severe 5 mm or more (CCP p537). Answer 5 mm; ECP prints 7 mm or more (ECP p280).
 - Bone loss pattern: vertical (angular defects, intrabony pockets) or horizontal (suprabony pockets) (CCP p536; ECP p279-p280).
 - Differential diagnosis from aggressive periodontitis: age, rate of progression, familial nature, and relative absence of local factors in the aggressive disease (CCP p535).
 
@@ -24708,7 +24715,7 @@ Draw a flowchart: history (Box 30-2) leads to the seven-part clinical examinatio
 
 #### 1. Likely Exam Questions (Predicted and Printed)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -24855,7 +24862,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 | **Moderate** | **3 to 4 mm** | About 3 to 4 mm; early to moderate furcation involvement, slight to moderate mobility; bone loss up to **40%** of the total periodontal attachment on the tooth |
 | **Severe** | **5 mm or more** | **7 mm or more**; furcation involvement up to **grade III**; excessive mobility; bone loss **more than 40%**, horizontal and angular defects |
 
-- **Conflict kept:** CCP puts the severe threshold at 5 mm or more clinical attachment loss; ECP prints 7 mm or more (`[CCP p537; ECP p280]`); both are quoted and neither is dropped. ECP MCQ 3 (key a) agrees with CCP for moderate `[ECP p283]`.
+- **Answer:** severe is **5 mm or more**, the AAP 1999 figure. The books: CCP puts the severe threshold at 5 mm or more clinical attachment loss; ECP prints 7 mm or more (`[CCP p537; ECP p280]`). ECP MCQ 3 (key a) agrees with CCP for moderate `[ECP p283]`.
 
 
 #### 5. Differential Diagnosis: Chronic vs Aggressive Periodontitis (as Stated in CCP Ch 31)
@@ -24980,7 +24987,7 @@ Draw two tooth rows: a localized pattern with a single vertical angular defect (
 
 #### 1. Likely Exam Questions (Predicted and Printed)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -25083,7 +25090,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Random walk model** | Similar to Brownian motion, observed at regular intervals |
 | **Autoregressive time series model** | A statistical model |
 
-- **Source conflict noted:** CCP and ECP name the same three models; ECP also gives examples (chronic adult periodontitis for the random burst; juvenile periodontitis for the asynchronous) that CCP does not give `[CCP p537; ECP p281]`.
+- **Same three models in both books:** CCP and ECP name the same three models; ECP also gives examples (chronic adult periodontitis for the random burst; juvenile periodontitis for the asynchronous) that CCP does not give `[CCP p537; ECP p281]`.
 
 
 #### 5. Prevalence and Prior History
@@ -25193,7 +25200,7 @@ Draw three graphs of attachment loss against time: a straight rising line (conti
 
 #### 1. Likely Exam Questions (Predicted and Printed)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -25317,7 +25324,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | Tooth loss risk, IL-1 genotype and smoking combined | **7.7 times** | Text, p539 |
 | Tooth loss risk, genetic profile that accentuates IL-1 production | **2.9 times**; **7.7 times** if also smokers | Science Transfer, p538 |
 
-- **Conflict kept inside CCP:** the Science Transfer box (p538) gives 2.9 times for the IL-1-accentuating profile, whereas the text (p539) gives 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 genotype negative; both are quoted, neither dropped `[CCP p538-p539]`.
+- **Answer:** **2.7 times** for the IL-1 genotype, **2.9 times** for heavy smokers without it. The books: the Science Transfer box (p538) gives 2.9 times for the IL-1-accentuating profile, whereas the text (p539) gives 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 genotype negative `[CCP p538-p539]`.
 - With more polymorphisms characterized, a **complex genotype** is likely to be identified for many clinical forms of periodontitis.
 
 
@@ -25407,7 +25414,7 @@ Draw a balance with the host response on one side and plaque (red complex, calcu
 - What suggests a genetic basis? (Answer: Familial destruction across generations, familial aggregation of aggressive periodontitis, monozygotic twin studies [CCP p539].)
 - Which gene polymorphism is associated with more aggressive disease? (Answer: IL-1alpha and IL-1beta, in subjects of Northern European origin [CCP p539].)
 - Tooth loss risk with the combined IL-1 genotype and smoking? (Answer: 7.7 times [CCP p539].)
-- State the conflicting IL-1 figures inside CCP. (Answer: Science Transfer: 2.9 times for the IL-1 profile; text: 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 negative [CCP p538-p539].)
+- How much does the IL-1 genotype raise the risk of tooth loss? (Answer: 2.7 times; 2.9 times for heavy smokers who are IL-1 negative. The Science Transfer box prints 2.9 for the genotype [CCP p538-p539].)
 - Nonsurgical therapy in ECP? (Answer: Scaling and root planing, adjunctive antimicrobials, plaque control instruction, removal of plaque-retentive factors [ECP p282].)
 - Surgical therapy in ECP? (Answer: Flap surgery, pocket elimination, regenerative therapy with bone grafts and barrier membranes [ECP p282].)
 - ECP risk factor summary? (Answer: Local (plaque and retentive factors), systemic (diabetes), environmental (smoking), genetic (no clear determinants) [ECP p281].)
@@ -25436,7 +25443,7 @@ Draw a balance with the host response on one side and plaque (red complex, calcu
 
 #### 1. Likely Exam Questions (Predicted and Printed)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -25489,7 +25496,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Types (ECP)** `[ECP p292]`: on the basis of relationship to AIDS, (1) **Non-AIDS type NUP** and (2) **AIDS-associated NUP**.
 
-- **Conflict kept:** ECP states extension from NUG as fact, and that non-AIDS NUP occurs after **repeated attacks of NUG** `[ECP p292-p293]`; CCP says there is **no evidence to date** to support progression of NUG to NUP or a single disease entity, although case reports show many clinical similarities `[CCP p540]`.
+- **Answer:** NUP **may** be an extension of NUG, but this is **not proven**. The books: ECP states extension from NUG as fact, and that non-AIDS NUP occurs after **repeated attacks of NUG** `[ECP p292-p293]`; CCP says there is **no evidence to date** to support progression of NUG to NUP or a single disease entity, although case reports show many clinical similarities `[CCP p540]`.
 
 
 #### 3. Background: Clinical and Microscopic Description of NUG
@@ -25679,7 +25686,7 @@ Draw two adjacent posterior teeth with a punched-out necrotic papilla covered by
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -25860,7 +25867,7 @@ Draw a flowchart: predisposing host factors (HIV, stress and cortisol, malnutrit
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -26030,7 +26037,7 @@ Draw attachment level against time: the recurrent line improves after therapy, s
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -26210,7 +26217,7 @@ Draw a central box, defective neutrophil number or function leading to severe pe
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -26282,7 +26289,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 2. **Stage 2:** lack of fibers allows rapid proliferation of the junctional epithelium along the root; **earliest signs of inflammation**.
 3. **Stage 3:** progressive inflammation with **deep infrabony pockets**.
 
-- **Conflict kept:** the workshop that rejected periodontosis is dated **1966** in CCP and **1996** in ECP.
+- **Answer:** **1966**. The books: the workshop that rejected periodontosis is dated **1966** in CCP and **1996** in ECP.
 
 
 #### 4. Clinical Characteristics
@@ -26435,7 +26442,7 @@ Draw the second premolar, first molar and second molar with an arc-shaped defect
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -26520,8 +26527,8 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 `[ECP p290 Table 26.2; CCP p547-p549]`
 
-- **Conflict kept inside ECP:** Table 26.2 gives abundant plaque and calculus in GAP `[ECP p290]`, whereas the ECP text `[ECP p288]` and CCP `[CCP p549]` describe minimal or small amounts of plaque inconsistent with destruction.
-- **Conflict kept on sex:** ECP finds no sex discrimination in GAP `[ECP p289]`; the U.S. survey in CCP found male teenagers more likely to be affected `[CCP p549]`.
+- **Answer:** plaque is **minimal** and out of proportion to the destruction. The books: Table 26.2 gives abundant plaque and calculus in GAP `[ECP p290]`, whereas the ECP text `[ECP p288]` and CCP `[CCP p549]` describe minimal or small amounts of plaque inconsistent with destruction.
+- **Answer:** no strong sex difference; do not use sex to diagnose it. The books: ECP finds no sex discrimination in GAP `[ECP p289]`; the U.S. survey in CCP found male teenagers more likely to be affected `[CCP p549]`.
 
 
 #### 6. Viva Pearls & Rapid Review
@@ -26583,7 +26590,7 @@ Draw two arch charts, one with only first molars and incisors shaded and one wit
 - Prevalence in U.S. adolescents? (Answer: 0.13% [CCP p549].)
 - Sri Lankan finding? (Answer: 8% had rapid progression, 0.1 to 1.0 mm loss yearly [CCP p549].)
 - Main organism in GAP according to ECP? (Answer: Porphyromonas gingivalis [ECP p289-p290].)
-- Conflict about plaque in GAP? (Answer: ECP Table 26.2 says abundant; ECP text and CCP say minimal or small amounts [ECP p288, p290; CCP p549].)
+- How much plaque is seen in GAP? (Answer: Minimal, out of proportion to the destruction [ECP p288; CCP p549]; ECP Table 26.2 prints abundant [ECP p290].)
 
 
 ---
@@ -26610,7 +26617,7 @@ Draw two arch charts, one with only first molars and incisors shaded and one wit
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -26779,7 +26786,7 @@ Draw a flowchart: genetic predisposition giving PMN chemotactic defect and hyper
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -26907,7 +26914,7 @@ Draw a flowchart: diagnosis; full mouth scaling and root planing with tetracycli
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -27105,7 +27112,7 @@ Draw a timeline from exposure through acute illness, seroconversion and asymptom
 - Four presentations: pseudomembranous, erythematous, hyperplastic, angular cheilitis (CCP p556; ECP p299).
 - Relapse: 30% within 4 weeks and 60% to 80% within 3 months (CCP p558).
 - Ketoconazole is contraindicated if AST is more than 2.5 times normal (CCP p560).
-- Oral hairy leukoplakia: lateral tongue borders, corrugated, does not rub off, associated with Epstein-Barr virus (CCP p560). ECP prints human papillomavirus as the cause (ECP p299): conflict kept.
+- Oral hairy leukoplakia: lateral tongue borders, corrugated, does not rub off, associated with Epstein-Barr virus (CCP p560). ECP prints human papillomavirus (ECP p299), the older belief; answer Epstein-Barr virus.
 - Before effective therapy, 83% of patients with hairy leukoplakia developed AIDS within 31 months (CCP p560).
 
 > [!TIP]
@@ -27115,7 +27122,7 @@ Draw a timeline from exposure through acute illness, seroconversion and asymptom
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -27213,7 +27220,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - Rinse with amphotericin B for several minutes, then **swallow**; it acts better against *C. albicans* than other species. Fluconazole suspension is reported more effective than liquid nystatin.
 - **Chlorhexidine** and **cetylpyridinium chloride** rinses may have prophylactic value; once-weekly systemic fluconazole is described for long-term prophylaxis.
 - **Ketoconazole:** may be the agent of choice when systemic therapy is required; may cause **liver damage**. Liver function tests at **baseline and at least monthly**; contraindicated if **AST is greater than 2.5 times normal**; absorption may be impaired by HIV gastropathy.
-- **Conflict kept:** CCP says ketoconazole may be the systemic agent of choice `[CCP p560]`; ECP calls **fluconazole 200 mg** once and twice daily the most preferred `[ECP p300]`.
+- **Answer:** **fluconazole**, 200 mg on day 1, then 100 mg daily. The books: CCP says ketoconazole may be the systemic agent of choice `[CCP p560]`; ECP calls **fluconazole 200 mg** once and twice daily the most preferred `[ECP p300]`.
 
 
 #### 5. Oral Hairy Leukoplakia (OHL)
@@ -27225,7 +27232,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **Microscopy** `[CCP p560]`: **hyperparakeratotic** surface with hairlike projections; **acanthosis**; **balloon cells** resembling koilocytes containing viral particles interpreted as **Epstein-Barr virus**; no dysplasia; little or no inflammatory infiltrate. *Candida* on the surface is a **secondary invader**, not the cause.
 
-**Etiology:** originally thought to be human papillomavirus; later evidence indicates **EBV** `[CCP p560]`. ECP prints "caused by human papillomavirus" `[ECP p299]`: **conflict kept**.
+**Etiology:** originally thought to be human papillomavirus; later evidence indicates **EBV** `[CCP p560]`. ECP prints "caused by human papillomavirus" `[ECP p299]`, which is the older belief. **Answer: EBV.**
 
 - **Pseudo-hairy leukoplakia:** clinically identical lesions in HIV-negative and EBV-negative individuals. OHL also occurs in EBV-infected, HIV-negative immunosuppressed patients (acute myelogenous leukemia, organ transplantation, extensive corticosteroids).
 
@@ -27324,7 +27331,7 @@ Draw a tongue with corrugated white lesions on both lateral borders labelled hai
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
 
 ### Short Notes (5 marks)
 
@@ -27478,7 +27485,7 @@ Draw two panels: KS with atypical vascular channels, spindle cells, extravasated
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
 
 ### Short Notes (5 marks)
 
@@ -27638,7 +27645,7 @@ Draw a flowchart: nonhealing ulcer in an HIV-positive patient; culture and biops
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -27845,7 +27852,7 @@ Draw four gingival panels in order: LGE (red marginal line), NUG (necrotic papil
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -27994,7 +28001,7 @@ Draw a flowchart: health status (CD4+, viral load, drugs, physician), infection 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -28285,7 +28292,7 @@ Draw the flowchart from history to treatment plan with the extraoral and intraor
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -28519,7 +28526,7 @@ Draw four teeth, one for each form of wasting, and a tooth held between two inst
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -28776,7 +28783,7 @@ Draw three teeth with the margin on the crown, at the cementoenamel junction and
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -28966,7 +28973,7 @@ Draw the ball-tipped probe with its colored band in five sulci, codes 0 to 4, wi
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -29129,7 +29136,7 @@ Draw the beam, film, crest and cementoenamel junction for both projections, and 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -29307,7 +29314,7 @@ Draw four septa in a row: normal, broken lamina dura with wedge, fingerlike proj
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -29445,7 +29452,7 @@ Draw three teeth: lamina dura lost with a widened space; thick lamina dura with 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) or (ECP p308) are printed at the end of the ECP chapters (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -29566,7 +29573,7 @@ Draw the wired sensor feeding the screen directly, and the phosphor plate going 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -29778,7 +29785,7 @@ Draw the probe tip inside its sleeve on a tooth, linked to foot switch and compu
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -29931,7 +29938,7 @@ Draw a baseline film minus a follow-up film giving a gray image with one light a
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -30121,7 +30128,7 @@ Draw the BANA reaction ending in orange red, and direct against indirect immunof
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -30282,7 +30289,7 @@ Draw one cycle: double strand, separated strands, primers bound, two double stra
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p331) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -30475,7 +30482,7 @@ Draw a paper strip in the sulcus, the Periotron, and three groups of markers wit
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p320) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p320) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -30667,7 +30674,7 @@ Draw four boxes around a tooth: factors, determinants, indicators, markers, each
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p320) are printed at the end of the ECP chapter; the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p320) are printed at the end of the ECP chapter; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -30852,7 +30859,7 @@ Draw the loop: history, identify risks, therapy, then maintenance or reassessmen
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. The question marked (ECP p308) is printed at the end of ECP Chapter 29 (each asterisk there means one repetition in examinations); the rest are predicted. ECP has no text on this subject, so every fact here is from CCP.
+No past question papers were available for this topic. The question marked (ECP p308) is printed at the end of ECP Chapter 29 (each asterisk there means one repetition in examinations); the rest are predicted. ECP has no text on this subject, so every fact here is from CCP.
 
 ### Short Essay (5 marks)
 
@@ -31027,7 +31034,7 @@ Draw a two by two grid: tangible and intangible down the side, large and small a
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -31188,7 +31195,7 @@ Draw six steps from excellent to hopeless with bone loss and furcation grade on 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -31393,7 +31400,7 @@ Draw a molar with enamel projection, pearl, furcation and tapered root, beside t
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p315) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -31542,7 +31549,7 @@ Draw a chart with diagnoses down the side and the expected range of prognosis as
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -31716,7 +31723,7 @@ Draw three columns with one tooth each: retain, retain temporarily, extract `[CC
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -31892,7 +31899,7 @@ Draw emergency, nonsurgical and maintenance phases down the page, with surgical 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p339) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p339) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -32075,7 +32082,7 @@ Draw local and systemic treatment leading to the response of four tissues and th
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p339) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
+No past question papers were available for this topic. Questions marked (ECP p339) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -32273,7 +32280,7 @@ Draw a healing pocket with arrows from epithelium, connective tissue, bone and l
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -32464,7 +32471,7 @@ Draw a 28-day axis with an estrogen peak just before ovulation, a second lower r
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -32503,7 +32510,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - Anterior inflammation may be worsened by **mouth breathing**, mainly in the third trimester, from pregnancy rhinitis `[CCP p679]`.
 - Status **before** pregnancy influences progression `[CCP p679]`.
 - ECP: bright red to **bluish red**, edematous, **pits on pressure**, sometimes a **raspberry-like** look; more crevicular fluid, pocket depth and mobility `[ECP p152]`.
-- **Course:** begins in the **2nd or 3rd month**, more severe by the **8th**, decreases in the **9th** `[ECP p152]`. CCP cites probing depth, bleeding sites and redness increasing **until 1 month postpartum** (Muramatsu and Takaesu) `[CCP p681]`. Both kept.
+- **Course:** begins in the **2nd or 3rd month**, more severe by the **8th**, decreases in the **9th** `[ECP p152]`. CCP cites probing depth, bleeding sites and redness increasing **until 1 month postpartum** (Muramatsu and Takaesu) `[CCP p681]`. **Answer: worst at month 8, falling after birth.**
 - The link between plaque and inflammation is **greater after parturition** than during pregnancy `[CCP p679-p680]`.
 
 
@@ -32667,7 +32674,7 @@ Draw three boxes (plaque change, immune change, hormone level) leading to one bo
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -32892,7 +32899,7 @@ Draw a three-part bar for the trimesters with the safe middle part marked, and a
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -33060,7 +33067,7 @@ Draw a tooth with recession and thin gingiva, list the changes, and add bars at 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -33098,7 +33105,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Stage 1** | 140 to 159 | or 90 to 99 | Inform; routine medical referral; monitor; minimize stress |
 | **Stage 2** | 160 or more | or 100 or more | Inform; medical referral; monitor. **Below 180 and below 110:** selective care (examination, prophylaxis, restorative, nonsurgical endodontics and periodontics). **180 or more, or diastolic 100 or more as printed:** immediate referral, emergency care only |
 
-- **Conflict inside CCP:** the emergency-only diastolic limit is **100** in the table (p691) but **110** in the text (p692). The table's own selective-care line also uses 110, so 100 looks like a misprint.
+- **Answer: emergency care only at a diastolic of 110 or more** (p692). The table prints **100** (p691). The table's own selective-care line also uses 110, so 100 looks like a misprint.
 - Classification uses the **average of two or more readings at two or more appointments**; the higher of the two values decides `[CCP p691-p692]`.
 - **Primary (essential): 95%**, no cause found. **Secondary: 5%**: renal disease, endocrinologic changes, neurogenic disorders `[CCP p692]`.
 - Untreated, it leads to coronary disease, angina, infarction, heart failure, stroke or kidney failure `[CCP p692]`.
@@ -33275,7 +33282,7 @@ Draw a vertical BP scale with four bands and a line at 180/110, beside a three-s
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -33454,7 +33461,7 @@ Draw a decision flow: risk group, allergy, able to swallow, drug and dose `[CCP 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -33653,7 +33660,7 @@ Draw: stop, check glucose, can the patient swallow; yes to 15 g sugar, no to dex
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -33849,7 +33856,7 @@ Draw a week strip with dialysis days and treatment on the day after, an arm with
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -34026,7 +34033,7 @@ Draw a time line with extractions 2 weeks before radiation, weekly care during i
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -34244,7 +34251,7 @@ Draw three INR steps with the procedures allowed, and a platelet scale marked at
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -34409,7 +34416,7 @@ Draw a fecal-oral branch (A, E) and a blood branch (B, C, D, G), then a small fl
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -34572,7 +34579,7 @@ Draw a tooth with its attachment twice. Label the aged side: thin epithelium, re
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -34840,7 +34847,7 @@ Draw three steps down from independent to frail to dependent, with dental access
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -35058,7 +35065,7 @@ Draw a blade wet only at its tip beside one wet along its end, then a small tabl
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -35270,7 +35277,7 @@ Draw one assessment box leading to two arms: able to maintain (nonsurgical, then
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -35448,7 +35455,7 @@ Draw a molar with a deep vertical defect beside a premolar with normal bone. Sho
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -35629,7 +35636,7 @@ Draw scaling and root planing at the base, tetracycline or doxycycline above it,
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -35786,7 +35793,7 @@ Draw a lower arch with cuspids and first premolars shaded as strong teeth and fi
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -35976,7 +35983,7 @@ Draw a flowchart: no response, three exclusions, retreat; still no response, ref
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -36167,7 +36174,7 @@ Draw a time line with boxes for the first, second and third visits, 4 weeks (sur
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -36319,7 +36326,7 @@ Draw four papillae in sequence: punched-out red crater, shiny reduced crater, co
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -36450,7 +36457,7 @@ Draw a partly erupted lower third molar twice. Incorrect: only the occlusal tip 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -36598,7 +36605,7 @@ Draw a day scale from onset to day 14. Mark the acyclovir window up to day 3, pa
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -36772,7 +36779,7 @@ Draw one molar with a gingival abscess at the margin, a periodontal abscess alon
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -36904,7 +36911,7 @@ Draw two teeth. Left: deep pocket, angular bone loss and swelling at the gingiva
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -37069,7 +37076,7 @@ Draw a swelling beside a root twice: a probe easing the pocket wall open so pus 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -37213,7 +37220,7 @@ Draw a map with the acute phase on the left and definitive care on the right for
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on Phase I therapy, so it prints no questions for it except one MCQ in its Chapter 35. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** has no chapter on Phase I therapy, so it prints no questions for it except one MCQ in its Chapter 35. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -37436,7 +37443,7 @@ Draw a seven-step flowchart from limited plaque control instruction to tissue re
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on Phase I therapy, so it prints no questions for it except one MCQ in its Chapter 35. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** has no chapter on Phase I therapy, so it prints no questions for it except one MCQ in its Chapter 35. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -37500,7 +37507,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 1. Time for both **epithelial and connective tissue healing**.
 2. Sufficient **practice with oral hygiene skills** to achieve maximum improvement.
 
-**Conflict kept on timing**
+**Answer on timing: about 4 weeks, and never before 2 weeks**
 
 - **CCP:** reevaluation **about 4 weeks** after completing scaling and root planing `[CCP p765]`.
 - **ECP:** clinical evaluation **not earlier than 2 weeks** postoperatively. Reepithelialization takes **1 to 2 weeks**; bleeding on probing after this interval is due to persistent inflammation from residual deposits. Positive changes often continue for **weeks or months**, so a longer period is indicated before deciding on further instrumentation or surgery `[ECP p358]`.
@@ -37629,7 +37636,7 @@ Draw a single-rooted tooth with the cementoenamel junction, the pocket base 5 mm
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -37783,7 +37790,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Hard** | 0.014 inch (0.4 mm) | 0.013-0.014 inch (No. 13, 14) | 0.014 inch: heavy forces, heavily keratinized gingiva |
 | **Extra-hard** | -- | 0.015 inch (No. 15) | 0.016 inch: extremely rare; may cause recession and cervical abrasion |
 
-**Conflict kept: which hardness?** CCP recommends **soft nylon** `[CCP p771]`, and the ECP MCQ key for healthy gingiva is soft `[ECP p375]`; ECP Table 37.1 calls **medium** the most preferred `[ECP p365]`.
+**Which hardness? Soft.** CCP recommends **soft nylon** `[CCP p771]`, and the ECP MCQ key for healthy gingiva is soft `[ECP p375]`; ECP Table 37.1 calls **medium** the most preferred `[ECP p365]`.
 
 **Evidence on soft bristles** `[CCP p771]`: more flexible, clean slightly below the margin with a sulcular technique, and reach farther onto proximal surfaces. Hard bristles are associated with **more recession**. The manner of use and the dentifrice abrasiveness matter **more than bristle hardness**; hardness does not significantly affect enamel wear.
 
@@ -37926,7 +37933,7 @@ Draw a toothbrush labelled handle, shank, head, toe, heel and tufts, with the AD
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -37959,7 +37966,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Horizontal** | Scrub | Reciprocating (scrub) |
 
 - These methods are **primarily of historical interest**. Controlled studies show **no clear superiority** for any method `[CCP p773]`.
-- **Conflict inside ECP:** Fones is listed as a **rotary** method `[ECP p365]`, but a later heading reads "Roll method/Fones technique" `[ECP p367]`. CCP keeps roll and Fones (circular) apart `[CCP p773]`.
+- **Answer:** Fones is the **circular** method; the roll method is separate. The books: Fones is listed as a **rotary** method `[ECP p365]`, but a later heading reads "Roll method/Fones technique" `[ECP p367]`. CCP keeps roll and Fones (circular) apart `[CCP p773]`.
 
 
 #### 3. Bass (Intrasulcular) Technique
@@ -38044,7 +38051,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 **Recommendation** `[CCP p774]`: patients will modify any technique; the goal is brushing **until the teeth are free of plaque**.
 
 
-#### 6. Choosing a Method; Conflicts Kept
+#### 6. Choosing a Method
 
 | Situation | Method | Source |
 |---|---|---|
@@ -38053,8 +38060,8 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | After periodontal surgery; receded papillae | Charters | `[ECP p367, p374]` |
 | Poor dexterity, caregivers | Powered brush | `[CCP p772; ECP p367]` |
 
-- **ECP MCQ 18, p374:** the method **least** likely to remove plaque at the gingival margin is keyed **(a) sulcular method**. This contradicts the text, where the **roll** method prevents removal of plaque from the sulcus area `[ECP p367]` and the Bass method concentrates on the cervical area `[ECP p365]`. Both are recorded; the text supports the roll stroke.
-- **Strokes:** several `[CCP p773]`; 20 `[ECP p365]`. **Teeth covered:** three to four `[CCP p773]`; three `[ECP p365]`.
+- **Least plaque removal at the margin: the roll method.** ECP MCQ 18, p374: the method **least** likely to remove plaque at the gingival margin is keyed **(a) sulcular method**. This contradicts the text, where the **roll** method prevents removal of plaque from the sulcus area `[ECP p367]` and the Bass method concentrates on the cervical area `[ECP p365]`.
+- **Bass, to remember:** about **20 short strokes** `[ECP p365]` (several `[CCP p773]`) over **three teeth** at a time `[ECP p365]` (three to four `[CCP p773]`).
 
 
 #### 7. Viva Pearls & Rapid Review
@@ -38137,7 +38144,7 @@ Draw three teeth with gingiva: Bass with bristles at 45 degrees entering the sul
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -38330,7 +38337,7 @@ Draw a bar divided into abrasives, humectants, water and minor ingredients with 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -38516,7 +38523,7 @@ Draw three pairs of teeth: papilla filling the embrasure with floss, moderate re
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -38706,7 +38713,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - Brown stain and taste change limit its use `[CCP p781, p785]`.
 - Triclosan needs **zinc citrate or copolymer** `[CCP p781]`.
 - No subgingival irrigation if **antibiotic premedication** is required `[CCP p780]`.
-- **Conflict kept:** ECP prints 70-90% plaque reduction for second generation agents `[ECP p371]`; CCP gives 45-61% for chlorhexidine `[CCP p781]`.
+- **Answer:** **45-61%** for chlorhexidine in long-term use; the higher range is for second generation agents as a class. The books: ECP prints 70-90% plaque reduction for second generation agents `[ECP p371]`; CCP gives 45-61% for chlorhexidine `[CCP p781]`.
 
 
 #### 9. Must-Draw Diagram: Pincushion Effect of Chlorhexidine
@@ -38788,7 +38795,7 @@ Draw a tooth surface with dicationic molecules standing on it, one positive end 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -38994,7 +39001,7 @@ Draw a row of boxes, each divided into four triangles for mesial, facial, distal
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -39230,7 +39237,7 @@ Draw an instrument labelled handle, shank and working end, and beside it the mar
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -39566,7 +39573,7 @@ Draw the cross sections side by side: sickle (triangle, pointed tip), universal 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -39809,7 +39816,7 @@ Draw the tip motion of the three powered scalers: magnetostrictive (ellipse, all
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -40145,7 +40152,7 @@ Draw a tooth in a pocket with four blade angulations: 0 degrees for insertion, 4
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -40444,7 +40451,7 @@ Draw the three steps of subgingival scaling: curette inserted with the face flus
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -40675,7 +40682,7 @@ Draw an ultrasonic tip on a root: side of the tip parallel to the surface (corre
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -40934,7 +40941,7 @@ Draw a curette blade in cross section with its face horizontal, the internal ang
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -40978,7 +40985,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 > **ECP:** "They are a form of antimicrobial agents produced by or obtained from microorganisms that have the capacity to kill other microorganisms or inhibit their growth." `[ECP p515]`
 
-- Conflict kept: **CCP** includes **synthetic** agents; **ECP** restricts the term to agents obtained **from microorganisms**.
+- **Answer:** strictly, an antibiotic comes **from a microorganism**; in practice the word also covers synthetic and semisynthetic drugs. The books: **CCP** includes **synthetic** agents; **ECP** restricts the term to agents obtained **from microorganisms**.
 
 **Antiseptic** `[CCP p839]`
 > "An antiseptic is a chemical antimicrobial agent applied topically or subgingivally to mucous membranes, wounds, or intact dermal surfaces to destroy microorganisms and inhibit their reproduction or metabolism."
@@ -41243,7 +41250,7 @@ Draw a time line with diagnosis and plaque sampling, debridement ending at day 0
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -41332,7 +41339,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | Agent | CCP Reference (p843) | ECP Reference (p517) |
 |---|---|---|
 | **Tetracycline** | 250 mg four times daily; inexpensive; four capsules a day reduce compliance | Same |
-| **Minocycline** | **200 mg/day for 1 week**, can be given twice daily; suppresses spirochetes and motile rods as well as scaling and root planing, up to **3 months**; eliminates spirochetes for up to **2 months** | **200 mg twice a day** for 1 week (conflict kept) |
+| **Minocycline** | **200 mg/day for 1 week**, can be given twice daily; suppresses spirochetes and motile rods as well as scaling and root planing, up to **3 months**; eliminates spirochetes for up to **2 months** | "200 mg twice a day" for 1 week; **give 100 mg twice a day, 200 mg in total** |
 | **Doxycycline** | 100 mg twice on day 1, then 100 mg once daily; 50 mg twice daily reduces gastrointestinal upset. **20 mg twice daily** as the collagenase-inhibiting dose | 100 mg twice on day 1, then 100 mg once daily **or** 50 mg twice daily for **4 days** |
 
 - **Minocycline:** less phototoxicity and renal toxicity than tetracycline, but may cause **reversible vertigo** `[CCP p843]`.
@@ -41424,8 +41431,8 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 **Clindamycin** `[CCP p844-p845]`
 
 - Effective against **anaerobes**; useful in **penicillin allergy** and in periodontitis refractory to tetracycline.
-- **Doses:** 150 mg four times daily for 10 days (Walker et al.); 300 mg **twice** daily for 8 days (Jorgensen and Slots, text p844). Table 52-2, from the same authors, prints 300 mg **three times** daily for 10 days `[CCP p840]`: conflict inside CCP, kept.
-- **Pseudomembranous colitis:** incidence is **higher with cephalosporins and ampicillin** `[CCP p844]`; associated with clindamycin **more often than other antibiotics** `[ECP p518]`: conflict kept.
+- **Doses:** 150 mg four times daily for 10 days (Walker et al.); 300 mg **twice** daily for 8 days (Jorgensen and Slots, text p844). Table 52-2, from the same authors, prints 300 mg **three times** daily for 10 days `[CCP p840]`. **Answer: 300 mg three times daily for 8 to 10 days.**
+- **Pseudomembranous colitis:** incidence is **higher with cephalosporins and ampicillin** `[CCP p844]`; associated with clindamycin **more often than other antibiotics** `[ECP p518]`. **Answer: clindamycin carries the highest risk for each course;** cephalosporins and ampicillin cause many cases because they are used more.
 - Not indicated with a **history of colitis**. Stop if diarrhea or cramping develops; if symptoms persist, refer to an internist.
 
 **Ciprofloxacin** `[CCP p845]`
@@ -41555,7 +41562,7 @@ Draw one bacterial cell and mark cell wall (penicillins), DNA (metronidazole) an
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -41782,7 +41789,7 @@ Draw a tooth with a periodontal pocket and show the coiled fiber, the syringe ge
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -41818,7 +41825,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 - **Safety:** no antiinfective effect, no detrimental shift of the normal flora, no overgrowth of resistant bacteria and no multiantibiotic resistance.
 
-**Conflict kept:** the ECP key names **Atridox** as the subantimicrobial product `[ECP p521 MCQ 4]`. CCP gives **Periostat** `[p846]`; Atridox is the **10% local gel** in both books `[CCP p848; ECP p520]`. The printed key is a probable slip.
+**Answer:** **Periostat** (doxycycline 20 mg twice daily). The books: the ECP key names **Atridox** as the subantimicrobial product `[ECP p521 MCQ 4]`. CCP gives **Periostat** `[p846]`; Atridox is the **10% local gel** in both books `[CCP p848; ECP p520]`. The printed key is a probable slip.
 
 
 #### 3. Pathogenesis Targeted by Host Modulation (Figure 52-3)
@@ -41920,7 +41927,7 @@ Draw membrane phospholipid, phospholipase A2, arachidonic acid and its two branc
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -41988,7 +41995,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | Proteolytic enzymes such as matrix metalloproteinases | -- |
 | Lipopolysaccharide, heat-shock proteins, toll-like receptors | -- |
 
-- **Conflict inside ECP, kept:** the table lists **TNF-alpha** as anti-inflammatory, but the text on the same page names it a **proinflammatory** cytokine; CCP also treats TNF-alpha as proinflammatory `[CCP p858, p865]`.
+- **Answer:** TNF-alpha is **proinflammatory**. The books: the table lists **TNF-alpha** as anti-inflammatory, but the text on the same page names it a **proinflammatory** cytokine; CCP also treats TNF-alpha as proinflammatory `[CCP p858, p865]`.
 
 
 #### 4. Targets and Classification of Host Modulatory Agents
@@ -42065,7 +42072,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - **Bone-seeking agents that inhibit bone resorption by disrupting osteoclast activity** `[CCP p855]`. Used to manage **osteoporosis** `[ECP p183]`.
 - **Mechanism:** unclear; interfere with **osteoblast** metabolism and secretion of lysosomal enzymes, and may have **anticollagenase** properties `[CCP p855]`. ECP: chelate cations and so inhibit matrix metalloproteinases and osteoclasts `[ECP p183]`.
 - **Animals:** alendronate increased bone density in natural periodontitis in beagles and reduced resorption in experimental periodontitis `[CCP p855]`.
-- **Humans, conflict kept:** enhanced alveolar bone status and density `[CCP p855]`, though only **minor changes** in periodontal parameters `[CCP p856]`; **minimal effect** on clinical parameters `[ECP p183]`.
+- **Humans: better bone density, little change in clinical measurements.** The books: enhanced alveolar bone status and density `[CCP p855]`, though only **minor changes** in periodontal parameters `[CCP p856]`; **minimal effect** on clinical parameters `[ECP p183]`.
 - **Unwanted effects** `[CCP p855]`: inhibited bone calcification, altered white cell counts, and **avascular necrosis of the jaws** with risk of bone necrosis after **extractions**.
 - None is approved for periodontal disease `[CCP p855]`.
 
@@ -42175,7 +42182,7 @@ Draw the pathway plaque, host cell, prostaglandins, cytokines and matrix metallo
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -42378,7 +42385,7 @@ Draw the gingiva beside a tooth with epithelium, connective tissue and alveolar 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
+No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -42580,7 +42587,7 @@ Draw the algorithm: diagnosis, three parallel arms, outcome at 3 months as good,
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no separate chapter on this topic; its questions on powered scaling are printed in its Chapter 36 and carry their page. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** has no separate chapter on this topic; its questions on powered scaling are printed in its Chapter 36 and carry their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -42648,7 +42655,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 - Sonic water comes through the same tubing as the dental handpiece `[CCP p869]`.
 
-**Conflict kept: frequency**
+**Frequency: ultrasonic about 20,000 to 45,000 cps, sonic about 2000 to 6500 cps.** The books:
 
 - **Ultrasonic:** 18,000 to 50,000 cps `[CCP p869; ECP p346 Table 35.3, p359]`; **20,000 to 45,000** `[CCP p800; ECP p346 text]`.
 - **Sonic:** 2000 to 6500 cps `[CCP p800, p869]`; **2,500 to 6,500** `[ECP p346]`.
@@ -42764,7 +42771,7 @@ Draw the stroke path of each scaler (orbital, linear, elliptic) with its active 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no separate chapter on this topic; its questions on powered scaling are printed in its Chapter 36 and carry their page. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** has no separate chapter on this topic; its questions on powered scaling are printed in its Chapter 36 and carry their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -42874,7 +42881,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - Magnetostrictive units inhibited atrial and ventricular pacing by **electromagnetic interference**; a **sonic** scaler did not (Miller et al.).
 - Newer pacemakers often have **bipolar titanium insulation**. Even so, avoid magnetostrictive units.
 
-**Conflict kept:** CCP p825 limits the risk to older pacemakers; this chapter advises avoiding magnetostrictive scalers in all pacemaker patients `[CCP p873]`; the ECP key names piezoelectric, magnetostrictive **and sonic** `[ECP p361-p362 MCQ 13]`.
+**Answer:** avoid **magnetostrictive** scalers, prefer piezoelectric or hand instruments, and ask the cardiologist. Modern shielded pacemakers are rarely affected (extra). The books: CCP p825 limits the risk to older pacemakers; this chapter advises avoiding magnetostrictive scalers in all pacemaker patients `[CCP p873]`; the ECP key names piezoelectric, magnetostrictive **and sonic** `[ECP p361-p362 MCQ 13]`.
 
 
 #### 6. Uses, Advantages and Limitations in Summary
@@ -42964,7 +42971,7 @@ Draw a bar chart of root substance loss for ultrasonic, sonic, hand and diamond 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no separate chapter on irrigation; its related questions are printed in its Chapter 37 and carry their page. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** has no separate chapter on irrigation; its related questions are printed in its Chapter 37 and carry their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -43059,7 +43066,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 **ECP on home devices** `[ECP p520]`: supragingival, maximum **4-5 mm**; subgingival, a blunt metal **cannula**, dependent on dexterity and able to injure; marginal, a hybrid jet tip with up to **90%** penetration in 6-mm pockets. **Pulsed** is better than constant.
 
-**Conflict kept across chapters:** the plaque control chapter gives subgingival irrigation about **half the pocket depth, up to 7 mm** `[CCP p780]`; this chapter gives 90% and 64% `[CCP p879]`.
+**Answer:** a home irrigator reaches about **half the pocket**; a marginal or subgingival tip reaches further. The books: the plaque control chapter gives subgingival irrigation about **half the pocket depth, up to 7 mm** `[CCP p780]`; this chapter gives 90% and 64% `[CCP p879]`.
 
 
 #### 6. Safety
@@ -43170,7 +43177,7 @@ Draw two teeth with pockets: a jet tip at the margin with impact and flushing zo
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no separate chapter on irrigation; its related questions are printed in its Chapter 37 and carry their page. The remainder are predicted.
+No past question papers were available for this topic. **ECP Reference** has no separate chapter on irrigation; its related questions are printed in its Chapter 37 and carry their page. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -43343,7 +43350,7 @@ Draw a paired bar chart of marginal bleeding and bleeding on probing for the thr
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -43557,7 +43564,7 @@ Draw a maxillary and mandibular molar in proximal view with contacts on the supp
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -43772,7 +43779,7 @@ Draw the flowchart from initial therapy through reevaluation to appliance and ad
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -43976,7 +43983,7 @@ Draw a tooth in its socket with a horizontal force: compressed ligament and reso
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -44154,7 +44161,7 @@ Draw a mesially tipped molar with a hemiseptal defect on its mesial side, then t
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -44335,7 +44342,7 @@ Draw a root fractured at the bone crest, then the same root erupted 4 mm, marked
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -44530,7 +44537,7 @@ Draw a molar with its pulp and label the apical foramen, lateral canal, furcatio
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -44756,7 +44763,7 @@ Draw the five lesions side by side on a single-rooted tooth with arrows for the 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -44994,7 +45001,7 @@ Draw five tooth-and-gingiva panels: active pocket, inactive pocket, long junctio
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -45200,7 +45207,7 @@ Draw the decision flowchart from reevaluation through the anterior and posterior
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -45465,7 +45472,7 @@ Draw the flowchart that matches the bleeding source to its control `[CCP p929-p9
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -45695,7 +45702,7 @@ Draw the arch with the facial strip hooked around the last molar, the lingual st
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -45914,7 +45921,7 @@ Draw exposed dentinal tubules with fluid movement towards the pulp, and the same
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -46073,7 +46080,7 @@ Draw the Kirkland and Orban knives and the three blades with their cutting edges
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and the **ECP Reference** has no chapter on this topic. All questions below are predicted.
+No past question papers were available for this topic, and the **ECP Reference** has no chapter on this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -46256,7 +46263,7 @@ Draw the lateral mandible with the canal, its two divisions and the mental foram
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and the **ECP Reference** has no chapter on this topic. All questions below are predicted.
+No past question papers were available for this topic, and the **ECP Reference** has no chapter on this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -46397,7 +46404,7 @@ Draw the frontal section showing the mylohyoid, the sublingual, submandibular an
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -46526,7 +46533,7 @@ Very limited; after scaling and root planing `[CCP p950-p951]`, `[ECP p390]`
 | **2 weeks** | Normal color, consistency, texture and contour, with good oral hygiene |
 
 
-#### 8. Current Concept and Conflicts
+#### 8. Current Concept and Answers
 
 **Current concept** `[ECP p391]`
 
@@ -46539,6 +46546,8 @@ Very limited; after scaling and root planing `[CCP p950-p951]`, `[ECP p390]`
 | **Pocket type** | Moderately deep intrabony, accessible `[CCP p950]` | Text agrees `[ECP p390]`; MCQ 2 key: shallow pockets with gingivitis `[ECP p392]` |
 | **Edematous pockets** | Scaling and root planing is the choice `[CCP p925]` | MCQ 3 key: curettage indicated `[ECP p392]` |
 | **Reepithelialization** | 2 to 7 days `[CCP p952]` | 2 to 7 days `[ECP p391]`; MCQ 1 key: 1 week `[ECP p392]` |
+
+**Answers to give:** scaling and root planing comes **first**; curettage is for a **moderately deep, accessible intrabony** pocket; an **edematous** pocket needs scaling and root planing only; reepithelialization takes **2 to 7 days**.
 
 
 #### 9. Viva Pearls & Rapid Review
@@ -46623,7 +46632,7 @@ Draw the pocket in three panels: gingival curettage lateral to the wall, subging
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -46880,7 +46889,7 @@ Draw a buccolingual section with the pocket, the pinpoint mark and the 45 degree
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -47047,7 +47056,7 @@ Draw the needle, loop, diamond, ball and bar electrodes with one use for each `[
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and the **ECP Reference** has no chapter on the treatment of enlargement in this batch. All questions below are predicted from the **CCP Reference** headings.
+No past question papers were available for this topic, and the **ECP Reference** has no separate chapter on the treatment of enlargement. All questions below are predicted from the **CCP Reference** headings.
 
 ### Long Essay (10-15 marks)
 
@@ -47256,7 +47265,7 @@ Draw the sequence: nonsurgical care with drug substitution, reevaluation, then g
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`, and the **ECP Reference** has no chapter on the treatment of enlargement in this batch. All questions below are predicted from the **CCP Reference** headings.
+No past question papers were available for this topic, and the **ECP Reference** has no separate chapter on the treatment of enlargement. All questions below are predicted from the **CCP Reference** headings.
 
 ### Short Essay (5 marks)
 
@@ -47437,7 +47446,7 @@ Draw a five-column chart of inflammatory, tumorlike, leukemic, pregnancy and pub
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -47646,7 +47655,7 @@ Draw two sections side by side: periosteum lifted with the flap, and periosteum 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -47830,7 +47839,7 @@ Draw a tooth, pocket and crest with the first, second and third incisions number
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -47984,7 +47993,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 - **Continuous mattress** (horizontal or vertical): the same path, with a mattress bite at each papilla `[ECP p384-p385]`; CCP uses it for diastemata and wide spaces `[CCP p973-p974]`.
 
 
-#### 9. Conflicts and Points to Watch
+#### 9. Points to Watch
 
 | Point | CCP Reference | ECP Reference |
 |---|---|---|
@@ -48083,7 +48092,7 @@ Draw the direct loop and figure-eight in section, and the sling and mattress fro
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -48136,7 +48145,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 `[CCP p976]`
 
 
-#### 5. Conflict: When Is Epithelial Healing Complete?
+#### 5. When Is Epithelial Healing Complete? At One Month
 
 - Text in both books: epithelial **attachment is established at 1 week** `[CCP p975]`, `[ECP p416]`.
 - Text in both books: **fully epithelialized** crevice with a **well-defined** attachment at **1 month** `[CCP p976]`, `[ECP p416]`.
@@ -48211,7 +48220,7 @@ Draw two parallel timelines, soft tissue above and bone below, from day 0 to 1 m
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -48383,7 +48392,7 @@ Draw one tooth section with the three internal bevel incisions numbered: modifie
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -48539,7 +48548,7 @@ Draw the undisplaced flap incision at the pocket base in thin and thick tissue, 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -48592,14 +48601,14 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 3. **Chlorhexidine** rinse, or topical with cotton-tipped applicators, for another **2 or 3 weeks**.
 
 
-#### 5. Conflicts Kept
+#### 5. Points Where the Question Key Differs
 
 | Point | Text | ECP question key |
 |---|---|---|
 | **Final position** | Approximately at the **tooth-bone junction** `[CCP p978]`, `[ECP p408, p413]` | **2 mm apical to the alveolar crest** `[ECP p417 MCQ 5]` |
 | **First incision** | **0.5 to 1.0 mm** `[CCP p978]`, `[ECP p408]`; about **1 mm** in the steps `[CCP p983]`, `[ECP p413]` | None |
 
-- In the answer, write the text position; give the key only if that multiple choice question is asked.
+- **Answer: the tooth-bone junction**, with a first incision **about 1 mm** from the margin. Choose "2 mm apical to the crest" only if that exact multiple choice question is asked.
 
 
 #### 6. Viva Pearls & Rapid Review
@@ -48672,7 +48681,7 @@ Draw the pocket with the first incision, then the flap moved to the tooth-bone j
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -48786,7 +48795,7 @@ Draw the palatal view: crevicular incisions round each tooth and a semilunar inc
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -48927,7 +48936,7 @@ Draw an occlusal view of the terminal molar in each jaw, with parallel incisions
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -49222,7 +49231,7 @@ Draw three pairs of teeth with a bone line in each: positive, flat and negative 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -49454,7 +49463,7 @@ Draw a flowchart from phase I therapy and reexamination to sounding, then to the
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -49737,7 +49746,7 @@ Draw the same two molars four times: craters with ledges, vertical grooves, blen
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -49971,7 +49980,7 @@ Draw a pocket in the center and four healed results around it: new attachment, l
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -50252,7 +50261,7 @@ Draw a tooth with an intrabony defect, a barrier between flap and bone, and arro
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -50487,7 +50496,7 @@ Draw two dentin surfaces side by side: root-planed with a smear layer, and acid-
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -50735,7 +50744,7 @@ Draw a tree of graft sources, with a second row for osteogenesis, osteoinduction
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -50798,7 +50807,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Anorganic bone** | Ox bone, organic part removed with **ethylenediamine**, autoclaved | Discarded `[CCP p1020]` |
 | **Bio-Oss** | Bovine bone with organic part removed; keeps **trabecular architecture and porosity** | In successful use `[CCP p1020]` |
 
-- **Conflict:** ECP says xenografts cause severe immunologic reactions, "therefore it is not used any longer" `[ECP p429]`. CCP says the older ones were discarded, but **Bio-Oss** is used successfully and causes no systemic immune response `[CCP p1020]`.
+- **Answer: xenografts are in current use** as deproteinized bovine bone. The books: ECP says xenografts cause severe immunologic reactions, "therefore it is not used any longer" `[ECP p429]`. CCP says the older ones were discarded, but **Bio-Oss** is used successfully and causes no systemic immune response `[CCP p1020]`.
 
 **Bio-Oss** `[CCP p1020-p1021]`
 
@@ -50953,7 +50962,7 @@ Draw three defects from contained to noncontained, with EMD alone, EMD plus graf
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -51142,7 +51151,7 @@ Draw a mandibular molar and label the CEJ, root trunk, furcation entrance, forni
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -51365,7 +51374,7 @@ Draw four mandibular molars, grades I to IV, with the bone level, soft tissue le
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -51560,7 +51569,7 @@ Draw a flowchart with one column for each grade: conservative therapy, flap with
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -51778,7 +51787,7 @@ Draw three panels: upper molar with the distobuccal root cut away, lower molar s
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -52025,7 +52034,7 @@ Draw a flowchart from the aim (width only, root coverage, frenum) through blood 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -52302,7 +52311,7 @@ Draw the recipient bed with periosteum, the sutured graft, and a time line of he
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -52562,7 +52571,7 @@ Draw four teeth with the mucogingival junction as a dashed line. Show the margin
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -52702,7 +52711,7 @@ ECP describes the technique with a flap raised **without vertical incisions**, a
 - One histologic case: **3.66 mm** new connective tissue attachment, **2.48 mm** new cementum and **1.84 mm** bone growth.
 
 
-#### 9. Conflicts Between the Books
+#### 9. Where the Books Differ: The Answer to Give
 
 | Point | **CCP Reference** | **ECP Reference** |
 |---|---|---|
@@ -52711,6 +52720,8 @@ ECP describes the technique with a flap raised **without vertical incisions**, a
 | Horizontal incision | 2 mm from the papilla tip `[CCP p1059]` | At or slightly coronal to the CEJ `[ECP p450]` |
 | Vertical incisions | Part of the Langer flap `[CCP p1059]` | Only in "Langer's technique", listed as a modification `[ECP p452]` |
 | Cover of the graft | At least half to two-thirds `[CCP p1060]` | No attempt to cover it completely `[ECP p452]` |
+
+**Answers to give:** keep the palatal incision **2-3 mm** from the margin, to protect the marginal gingiva; citric acid about **3 to 5 minutes**; the horizontal incision **at the CEJ**, leaving the papillae intact; vertical incisions belong to the **original Langer flap** and are left out in the envelope modification; cover **at least half to two-thirds** of the graft.
 
 
 #### 10. Viva Pearls & Rapid Review
@@ -52790,7 +52801,7 @@ Draw three sagittal views: the recession, the split flap with the connective tis
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -53032,7 +53043,7 @@ Draw two upper central incisors four times to show mucosal, gingival, papillary 
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -53241,7 +53252,7 @@ Draw the converging sight lines of loupes beside the parallel axes of the micros
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -53367,7 +53378,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Gain medium** | Solid state, gas, excimer, diode | Nd:YAG, Er:YAG, Er,Cr:YSGG, KTP; HeNe, argon, CO2; F2, ArF, KrCl, XeCl; GaAlAs, InGaAs |
 | **Oscillation** | Continuous; pulsed | CO2, diodes; CO2, diodes, Nd:YAG, Er:YAG, Er,Cr:YSGG, KTP |
 
-- **Conflict:** CCP calls CO2, Nd:YAG and diode lasers **high power** `[CCP p1075]`; the ECP table sets them beside the soft, low-output heading.
+- **Answer: CO2, Nd:YAG and diode are high power (surgical) lasers;** a diode is low power only when set for biostimulation. The books: CCP calls CO2, Nd:YAG and diode lasers **high power** `[CCP p1075]`; the ECP table sets them beside the soft, low-output heading.
 - ECP's note expands KTP as "krypton fluoride" `[ECP p540]`. **Extra:** the usual meaning is potassium titanyl phosphate.
 - **Soft-tissue lasers** in ECP's MCQ: argon, CO2, diode and Nd:YAG, but not Er:YAG `[ECP p544 MCQ 26]`. **Contact mode:** Ho:YAG and Nd:YAG `[ECP p544 MCQ 27]`.
 
@@ -53512,7 +53523,7 @@ Draw the spectrum with the main dental lasers and a tissue block showing reflect
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -53671,7 +53682,7 @@ Draw the four requirements around the regenerated tissue, with the three approac
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -53851,7 +53862,7 @@ Draw both tubes with their three layers, the percentages for PRP and the spin de
 
 #### 1. Likely Exam Questions (Printed and Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
+No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted.
 
 ### Short Essay (5 marks)
 
@@ -54041,7 +54052,7 @@ Draw the photosensitizer rising from the ground state to the singlet state, pass
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -54225,7 +54236,7 @@ Draw a vertical cylinder in a case, with water and heater below, a perforated tr
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -54389,7 +54400,7 @@ Draw three bars: kills spores (ethylene oxide, hypochlorites), partial (iodine),
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -54517,7 +54528,7 @@ Draw a mouth outline with three arrows: piercing gingiva (critical), entering th
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -54684,7 +54695,7 @@ Draw a flowchart. Left column: the seven steps of disease control, with "4 weeks
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -54876,7 +54887,7 @@ Draw a tooth with bone, connective tissue attachment 1.07 mm, junctional epithel
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -55051,7 +55062,7 @@ Draw a crowned incisor in bone. On one side the margin lies near bone with red i
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -55204,7 +55215,7 @@ Draw three stages: preparation level with the gingival margin; one deflection co
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -55352,7 +55363,7 @@ Draw three crowns in section with the gingiva. Overcontoured: bulge with plaque 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -55512,7 +55523,7 @@ Draw three pairs of teeth with contact to bone distances of 5, 6 and 7 mm. Fill 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -55543,7 +55554,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 Source: `[CCP p1101-p1103; ECP p512-p513]`.
 
 - Cleaning: draw **floss mesiodistally** along the undersurface; its shape decides the ease.
-- **Ridge-lap surface, print conflict:** the CCP text calls it **concave** (p1101, p1103), while the legend of Figure 72-37 and ECP call the entire surface **convex** (CCP p1101; ECP p512). Concave is consistent with a saddle over a convex ridge.
+- **Ridge-lap surface: concave**, which is why it cannot be cleaned. The CCP text calls it **concave** (p1101, p1103), while the legend of Figure 72-37 and ECP call the entire surface **convex** (CCP p1101; ECP p512). Concave is consistent with a saddle over a convex ridge.
 
 
 #### 3. Making the Receptor Site for an Ovate Pontic
@@ -55659,7 +55670,7 @@ Draw four cross-sections of a ridge: sanitary 3 mm above, full ridge-lap over bo
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -55806,7 +55817,7 @@ Draw a maxillary molar after removal of the distobuccal root: first with the ove
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -56006,7 +56017,7 @@ Draw an arch divided into two posterior sextants and one anterior. Show tongue a
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -56163,7 +56174,7 @@ Draw blade, pins, hollow cylinder, disk, screw and tapered screw side by side in
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -56323,7 +56334,7 @@ Draw titanium with a 10 nm oxide layer, then water and proteins, then a cell. Be
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -56359,7 +56370,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 - Woven bone grows by **apposition** from the bone wound and by **conduction** along the implant surface as a scaffold `[CCP p1117]`.
 - Resorption and formation are **coupled**. Formation needs a matrix that favors apatite in collagen; **osteocalcin** modulates crystal growth `[CCP p1116]`.
-- **Timing conflict inside CCP:** woven bone is replaced "after several months" (p1116), but starts to change "after 1 to 2 months" (p1117). Occlusal load is often allowed at **2 to 3 months**, when bone is still mostly woven `[CCP p1117]`.
+- **Answer:** woven bone starts to be replaced at **1 to 2 months** and needs **several months** to finish. The book: woven bone is replaced "after several months" (p1116), but starts to change "after 1 to 2 months" (p1117). Occlusal load is often allowed at **2 to 3 months**, when bone is still mostly woven `[CCP p1117]`.
 
 | Feature | Woven bone | Lamellar bone (CCP p1117) |
 |---|---|---|
@@ -56498,7 +56509,7 @@ Draw an implant thread at four stages: clot, osteoid and woven bone, lamellar bo
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -56530,7 +56541,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 Source: `[CCP p1122]`.
 
-- The apical edge of the epithelium lies **1.5 to 2.0 mm** from bone (p1122), and a probed attachment level reads about **1.5 mm** higher than bone (p1123). This does not match the "about 1 mm" connective tissue zone (p1122); quote both.
+- The apical edge of the epithelium lies **1.5 to 2.0 mm** from bone (p1122), and a probed attachment level reads about **1.5 mm** higher than bone (p1123). This does not match the "about 1 mm" connective tissue zone (p1122). **Answer: the epithelium ends about 1 to 2 mm above bone.**
 - In health epithelium does **not** grow down, so factors other than inserted fibers must control it `[CCP p1122]`.
 
 
@@ -56658,7 +56669,7 @@ Draw half a tooth and half an implant in the same bone. Tooth: ligament, perpend
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -56802,7 +56813,7 @@ Draw two edentulous mandibles. Left: five anterior implants, a framework bridge 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -56981,7 +56992,7 @@ Draw a gap between two teeth with one implant and 7 mm marked, a second gap with
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -57158,7 +57169,7 @@ Draw three columns: relative contraindications (diabetes, osteoporosis, immune, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -57325,7 +57336,7 @@ Draw an implant crown with a probe at 3 mm, a radiograph frame showing bone at t
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -57496,7 +57507,7 @@ Draw a mandible with a small rectangle (periapical), a band along the whole arch
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -57646,7 +57657,7 @@ Draw a head from above with a thin fan of x-rays and stacked slices for CT, and 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -57813,7 +57824,7 @@ Draw a panoramic view with good height above the canal, and beside it a cross se
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -57981,7 +57992,7 @@ Draw three implants in bone: (A) a one-piece collar through the gingiva, (B) an 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -58159,7 +58170,7 @@ Draw a row of bone blocks: round bur mark, 2 mm twist drill to full depth, guide
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -58310,7 +58321,7 @@ Draw (A) a circular punch over an implant in wide keratinized tissue, and (B) a 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -58528,7 +58539,7 @@ Draw a deficient ridge with cortical perforations, graft particles under a membr
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -58732,7 +58743,7 @@ Draw three facial views or sections: a fenestration with bone at the crest, a de
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -58901,7 +58912,7 @@ Draw a time line from extraction: implant at 0 (open socket, gap grafted), at ab
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -59062,7 +59073,7 @@ Draw a frontal section: orbit above, nasal cavity medially, sinus pyramid, orifi
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -59216,7 +59227,7 @@ Draw (A) crestal approach: osteotome in the implant site, floor fractured upward
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -59360,7 +59371,7 @@ Draw (A) an implant standing above a low ridge under a tented titanium-reinforce
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -59519,7 +59530,7 @@ Draw a six-box flowchart from CT with markers to feedback, with a small triangle
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -59675,7 +59686,7 @@ Draw two cameras above, lines of sight to markers on the handpiece and on the pa
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -59848,7 +59859,7 @@ Draw an implant with vertical load and even stress; one with an oblique load and
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -59874,7 +59885,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Maxilla** | 2 cm | 6 or more |
 | **Mandible** | 1 cm | 4 or more |
 
-**Conflict inside CCP on cantilever length:** the text allows distal cantilevers "up to **half** the A-P spread provided it does not exceed **10 mm**" (p1215); the legend says cantilever length "should not exceed **twice** the A-P spread" (p1213). Quote both; the text rule is the safer one.
+**Answer on cantilever length:** keep it **within 10 mm** and as short as possible; about **1.5 times the A-P spread** is the widely taught upper limit (extra). The book: the text allows distal cantilevers "up to **half** the A-P spread provided it does not exceed **10 mm**" (p1215); the legend says cantilever length "should not exceed **twice** the A-P spread" (p1213).
 
 
 #### 3. Edentulous Maxilla: When Implants Help
@@ -59993,7 +60004,7 @@ Draw (A) five mandibular implants in an arc with the A-P spread and a posterior 
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -60084,7 +60095,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 
 #### 7. Viva Pearls & Rapid Review
 
-- **Print conflict:** Box 80-3 bars implants under 10 mm; the legend of Figure 78-10 shows 8.5 mm posterior implants with vertical grafting `[CCP p1198, p1218]`.
+- **Answer: at least 10 mm** for a routine posterior implant; shorter ones only with grafting or splinting. The book: Box 80-3 bars implants under 10 mm; the legend of Figure 78-10 shows 8.5 mm posterior implants with vertical grafting `[CCP p1198, p1218]`.
 
 
 #### 8. Must-Draw Diagram: Posterior Guidelines
@@ -60160,7 +60171,7 @@ Draw a posterior implant crown in section with a narrow table, flat cusps and ax
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (Printed) come from the review list of the ECP Reference; the rest are predicted.
+No past question papers were available for this topic. Questions marked (Printed) come from the review list of the ECP Reference; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -60332,7 +60343,7 @@ Draw a cross section of the anterior mandible with a drill through the lingual p
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (Printed) come from the review list of the ECP Reference; the rest are predicted.
+No past question papers were available for this topic. Questions marked (Printed) come from the review list of the ECP Reference; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -60512,7 +60523,7 @@ Draw three implants: healthy; mucositis with swollen mucosa and normal bone; per
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (Printed) come from the review list of the ECP Reference; the rest are predicted.
+No past question papers were available for this topic. Questions marked (Printed) come from the review list of the ECP Reference; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -60652,7 +60663,7 @@ Draw a time line: placement, restoration, function. Put the four early causes be
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -60830,7 +60841,7 @@ Draw a jaw section four times: endosteal root form within bone, endosteal blade 
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -61019,7 +61030,7 @@ Draw four jaw cross-sections: type I all compact; type II thick cortex, dense co
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted.
+No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -61068,7 +61079,7 @@ No past question papers are staged in `materials/Periodontology/question_papers/
 | **Alcohol or drug** addiction | **Unrestored teeth**, poor oral hygiene |
 | Severe **psychologic** disorders | |
 
-**Conflict:** ECP lists uncontrolled diabetes and long-term immunosuppressants as **absolute** (p490). CCP lists poorly controlled diabetes and immunosuppressive medication as **relative** (p1138). Radiation is absolute in ECP, relative or absolute in CCP.
+**Answer:** treat uncontrolled diabetes, immunosuppression and recent radiation to the jaw as reasons to **defer** implants; once diabetes is controlled the contraindication is only **relative**. The books: ECP lists uncontrolled diabetes and long-term immunosuppressants as **absolute** (p490). CCP lists poorly controlled diabetes and immunosuppressive medication as **relative** (p1138). Radiation is absolute in ECP, relative or absolute in CCP.
 
 
 #### 4. Radiographs
@@ -61227,7 +61238,7 @@ Draw two teeth with one implant between them (7 mm), two teeth with two implants
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted.
+No past question papers were available for this topic. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -61434,7 +61445,7 @@ Draw Phase I, re-evaluation, then Phase IV as the central box, with Phase II and
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted.
+No past question papers were available for this topic. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -61616,7 +61627,7 @@ Draw two overlapping circles: A on the general dentist's side, C on the speciali
 
 #### 1. Likely Exam Questions
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted.
+No past question papers were available for this topic. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted.
 
 ### Short Essay (5 marks)
 
@@ -61741,7 +61752,7 @@ Draw an implant crown with a plastic curette on the abutment. List beside it wha
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -61896,7 +61907,7 @@ Draw a graph of attachment loss at ages 35 and 45 for the rapid and moderate gro
 
 #### 1. Likely Exam Questions (Predicted)
 
-No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted.
+No past question papers were available for this topic. All questions below are predicted.
 
 ### Short Essay (5 marks)
 
@@ -62028,7 +62039,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 ---
 
 <a id='chap_rapid_revision_cheat_sheet'></a>
-## Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, CCP vs ECP Conflicts & Classifications
+## Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, Settled Answers & Classifications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
 
 ### High-Yield Key Points
@@ -62040,13 +62051,13 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 - Bone about 65% inorganic; fenestration and dehiscence about 20% of teeth; mesial drift about 0.5 cm by age 40.
 
 > [!TIP]
-> **Clinical Pearl:** Wherever the two books differ, quote both with their acronym: the conflict log in this sheet lists every difference found between CCP Reference and ECP Reference for this chapter.
+> **Clinical Pearl:** Where the two books differ, the last column gives the answer to write. Both books stay beside it with their pages, so you can defend it.
 
 ### Comprehensive 15-Mark Structural Monograph
 
 #### 1. Master Numbers, Percentages & Names Table
 
-| Parameter | Exact Value / Name | Source & Conflict |
+| Parameter | Exact Value / Name | Source & Note |
 |---|---|---|
 | Marginal gingiva width | **~1 mm** | `[CCP p86]` |
 | Free gingival groove prevalence | **~50%** vs **30–40%** | `CCP [p86]` vs `ECP [p35]` |
@@ -62092,30 +62103,30 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Key Eponyms / Authors | **Gottlieb & Orban** (continuous eruption), **Waerhaug** (epithelial cuff, 1952), **Stern** (hemidesmosomes, 1962), **Listgarten** (cuticles), **Schroeder & Page** (cementum), **Nordland & Tarnow** (papilla height, 1988), **Hopewell-Smith** (hyaline layer), **Malassez** (1884, rests), **Hertwig** (HERS), **Sharpey** (fibers), **Howship** (lacunae), **Volkmann** & **Zuckerkandl–Hirschfeld** (canals), **Odland** (keratinosomes), **Birbeck** (granules), **Meissner / Krause / Ruffini** (receptors), **Karring** (CT graft determinism), **Dummett** (pigmentation) | Both texts |
 
 
-#### 2. CCP vs ECP Discrepancy / Conflict Log
+#### 2. Where the Books Differ: The Answer to Give
 
-| Topic | **CCP Reference** | **ECP Reference** | Editorial Note |
+| Topic | **CCP Reference** | **ECP Reference** | **Answer to give** |
 |---|---|---|---|
-| **Free gingival groove prevalence** | **~50%** of cases `[p86]` | **30–40%** of adults `[p35]` | Retain both |
-| **Gingival sulcus relation to JE** | **Coronal** to JE attachment `[p96]` | Prints "**apical** to JE" `[p35]` | Likely ECP typo; anatomically coronal |
+| **Free gingival groove prevalence** | **~50%** of cases `[p86]` | **30–40%** of adults `[p35]` | **About 50%** is the usual figure; 30-40% is the lower estimate |
+| **Gingival sulcus relation to JE** | **Coronal** to JE attachment `[p96]` | Prints "**apical** to JE" `[p35]` | **Coronal**; ECP "apical" is a slip |
 | **Gingival margin position** | "Just coronal to CEJ" `[p86]` | "**1 mm above CEJ**" `[p38]` | Consistent clinically |
-| **Posterior interdental papilla** | Flattened buccolingually `[p102]` | Tent-shaped `[p38]` / flattened `[p37]` | Retain both |
-| **Basal lamina collagen** | Lamina densa = **type IV** `[p92]` | `[p43]` says **type II**; `[p48]` says **type IV** | Internal ECP discrepancy; type IV is standard |
+| **Posterior interdental papilla** | Flattened buccolingually `[p102]` | Tent-shaped `[p38]` / flattened `[p37]` | **Tent-shaped with a col**; the tip flattens buccolingually |
+| **Basal lamina collagen** | Lamina densa = **type IV** `[p92]` | `[p43]` says **type II**; `[p48]` says **type IV** | **Type IV** |
 | **Anchoring fibrils size** | **750 nm length** `[p92]` | **20–40 nm diameter** `[p42]` | Different dimensions measured |
 | **JE layers (adult)** | **10–20 layers** (coronal 10–29 cells wide) `[p93]` | **15–20 layers** `[p41]` | Close overlap |
 | **Gingival epithelial turnover** | **10–12 days** (JE: **1–6 days**; palate/cheek/tongue: **5–6 days**) `[p96]` | **~1 month** transit time `[p40]` | Experimental animals vs human estimate |
-| **Gingival fiber classification** | **3 groups** + Page et al. (2) `[p97–p98]` | **5 principal** + "6 sets" secondary (**8 listed**) `[p43–p44]` | Keep both systems |
-| **Elastin in PDL** | **Absent** (oxytalan & elaunin only) `[p110]` | `[p44]` says **present**; `[p49]` says **absent** | Internal ECP conflict |
+| **Gingival fiber classification** | **3 groups** + Page et al. (2) `[p97–p98]` | **5 principal** + "6 sets" secondary (**8 listed**) `[p43–p44]` | **Use both:** 3 groups for the main answer, then the secondary fibers |
+| **Elastin in PDL** | **Absent** (oxytalan & elaunin only) `[p110]` | `[p44]` says **present**; `[p49]` says **absent** | **No mature elastin**; only oxytalan and elaunin |
 | **Nonkeratinocytes list** | 3 cell types (no % stated) `[p89]` | **~10%**; adds **inflammatory cells/lymphocytes** `[p42]` | Complementary |
-| **Average PDL width** | **~0.2 mm** `[p108]` | **0.25 mm ± 50%** (0.15–0.38 mm) `[p46]` | Retain both |
-| **Coolidge mid-age bracket** | **32–50 yrs** (avg 0.18 mm) `[p113]` | **32–52 yrs** (avg 0.18 mm) `[p46]` | Retain both |
+| **Average PDL width** | **~0.2 mm** `[p108]` | **0.25 mm ± 50%** (0.15–0.38 mm) `[p46]` | **About 0.2 mm**, range 0.15-0.38 mm |
+| **Coolidge mid-age bracket** | **32–50 yrs** (avg 0.18 mm) `[p113]` | **32–52 yrs** (avg 0.18 mm) `[p46]` | **32-50 years**; the width is the same in both |
 | **PDL apical fiber function** | Irregular radiating `[p110]` | Adds "**resist rotation**" `[p48]` | Complementary |
-| **Coiled nerve endings (midroot)** | **Meissner's mechanoreceptors** `[p114]` | `[p51]` unknown; `[p52]` Meissner's | Internal ECP discrepancy |
-| **CEJ-to-alveolar crest distance** | Young adults **0.75–1.49 mm (avg 1.08 mm)**; old **2.81 mm** `[p123]` | Usually **2 mm below CEJ** `[p53]` | Retain both |
+| **Coiled nerve endings (midroot)** | **Meissner's mechanoreceptors** `[p114]` | `[p51]` unknown; `[p52]` Meissner's | **Meissner's corpuscles** |
+| **CEJ-to-alveolar crest distance** | Young adults **0.75–1.49 mm (avg 1.08 mm)**; old **2.81 mm** `[p123]` | Usually **2 mm below CEJ** `[p53]` | **1 to 2 mm in health**; more than 2 mm suggests bone loss |
 | **Alveolar bone composition** | **2/3 inorganic, 1/3 organic** `[p121]` *(65% on p116)* | **65% inorganic, 35% organic** `[p53]` | Effectively ~65/35 |
 | **Missing cancellous septum rule** | Study % (15% mand, 20.8% max) `[p122–p123]` | Interdental space **< 5 mm** ("kissing roots") `[p53]` | Complementary |
 | **Cementum inorganic %** | **45–50%** `[p116]` | `[p57]` **46%**; `[p59]` **45–50%** | Agree within range |
-| **Cementum classification author** | **Schroeder** `[p115]` | **Schroeder & Page** `[p56]` | Tag both attributions |
+| **Cementum classification author** | **Schroeder** `[p115]` | **Schroeder & Page** `[p56]` | **Schroeder and Page**; often shortened to Schroeder |
 | **Bone resorption acids/enzymes** | Proton pump; **acid phosphatase, cathepsin** `[p121–p122]` | Adds **citric/lactic acids**, **collagenase, cathepsin B** `[p55]` | Complementary |
 
 
@@ -62130,7 +62141,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
  - **Type II:** Irregularly arranged, numerous trabeculae (common in **maxilla**).
 
 
-#### 4. Gingival Disease, Ch 20 Defense Mechanisms: Numbers & CCP vs ECP Conflicts
+#### 4. Gingival Disease, Ch 20 Defense Mechanisms: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62139,7 +62150,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Intercellular space volume | JE **18%**, outer sulcular epithelium **12%** | `[ECP p189]` |
 | GCF on a 1.5 mm strip, 1 mm deep | **~0.1 mg in 3 min** (Cimasoni) | `[CCP p385]` |
 | GCF volume, molar proximal space | **0.43-1.56 microlitres**; anterior **0.24-0.43**/tooth | `[CCP p386; ECP p192]` |
-| GCF per day | **0.5-2.4 microlitres/day** (ECP p191-p192) vs "mL/day" (ECP p189) | Internal ECP conflict |
+| GCF per day | **0.5-2.4 microlitres/day** (ECP p191-p192) vs "mL/day" (ECP p189) | **0.5-2.4 mL per day**; the microlitre print is a unit slip |
 | GCF glucose | **3-4x serum** | `[CCP p386]` |
 | GCF pH | **7.54-7.89** | `[ECP p190]` |
 | Compounds analysed | **> 40** | `[CCP p386]` |
@@ -62159,7 +62170,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Total protein | Much less than serum `[p386]` | Organic composition similar to serum `[p190]` | Keep both |
 
 
-#### 5. Gingival Disease, Ch 21 Gingival Inflammation: Stages, Numbers & Conflicts
+#### 5. Gingival Disease, Ch 21 Gingival Inflammation: Stages, Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62181,7 +62192,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Health-to-disease scheme | Four stages, advanced = periodontitis `[p395]` | Flowchart pairs clinical with histologic stages, omits established `[p200]` | Complementary |
 
 
-#### 6. Gingival Disease, Ch 22 Clinical Features & Recession: Numbers & Conflicts
+#### 6. Gingival Disease, Ch 22 Clinical Features & Recession: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62197,13 +62208,13 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Trauma from occlusion and recession | Mechanism never demonstrated `[p409]` | Primary TFO reported as iatrogenic cause `[p208]` | Keep both |
-| Main cause of recession | Several factors, brushing prominent in clean mouths `[p409]` | Text: plaque-induced inflammation primary `[p208]`; MCQ key: toothbrush trauma `[p210]` | ECP internal conflict |
+| Main cause of recession | Several factors, brushing prominent in clean mouths `[p409]` | Text: plaque-induced inflammation primary `[p208]`; MCQ key: toothbrush trauma `[p210]` | **Two leading causes:** faulty brushing in clean mouths, plaque inflammation elsewhere; single best MCQ answer: toothbrush trauma |
 | Stillman's cleft | Narrow triangular recession `[p410]` | Apostrophe-shaped; simple or compound `[p209]` | Complementary |
 | McCall festoon cause | Inflammatory; occlusal link never proved `[p410]` | MCQ key: trauma from occlusion `[p210]` | Keep both |
 | Metal line color | Black or bluish line `[p406]` | Specific colors by metal `[p207]` | Complementary |
 
 
-#### 7. Gingival Disease, Ch 23 Gingival Enlargement: Numbers & Conflicts
+#### 7. Gingival Disease, Ch 23 Gingival Enlargement: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62236,7 +62247,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Pregnancy organism | Prevotella intermedia `[p420]` | MCQ prints "Porphyromonas intermedius" `[p227]` | Old naming in ECP |
 
 
-#### 8. Gingival Disease, Ch 24 Acute Gingival Infections: Numbers & Conflicts
+#### 8. Gingival Disease, Ch 24 Acute Gingival Infections: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62262,13 +62273,13 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 |---|---|---|---|
 | Virus | HSV-1 `[p438]` | HSV-I and HSV-II `[p233]` | Keep both |
 | Constant flora | Prevotella intermedia `[p436]` | Bacteroides intermedius `[p231]` | Older name in ECP |
-| Linear erythema zone | Hyperemic CT = linear erythema `[p433]` | Prints "surface pseudomembrane" `[p232]` | Likely ECP misprint |
+| Linear erythema zone | Hyperemic CT = linear erythema `[p433]` | Prints "surface pseudomembrane" `[p232]` | **Linear erythema** between slough and normal gingiva; ECP print is a slip |
 | Aphthae size and healing | Small 0.5-1 cm, 7-10 d; large 1-3 cm `[p440]` | Minor under 5 mm, 10-14 d; major over 1 cm, up to 6 wk `[p235-p236]` | Keep both |
-| HSV size | - | "160-200 µm" `[p233]` and "100-200 μm" `[p234]` | ECP internal conflict |
+| HSV size | - | "160-200 µm" `[p233]` and "100-200 μm" `[p234]` | **About 200 nm**; the micrometre unit is a slip |
 | Vesicle sites | Soft palate `[p438]` | Hard palate `[p234]` | Keep both |
 
 
-#### 9. Gingival Disease, Ch 25 Childhood: Numbers & Conflicts
+#### 9. Gingival Disease, Ch 25 Childhood: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62296,7 +62307,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Herpes treatment in children | Hydration `[p449]` | Talbot's iodine, zinc chloride, dyclonine, chlortetracycline `[p243]`; acyclovir in Ch 20 `[p235]` | As printed |
 
 
-#### 10. Gingival Disease, Ch 26 Desquamative Gingivitis: Numbers & Conflicts
+#### 10. Gingival Disease, Ch 26 Desquamative Gingivitis: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62329,7 +62340,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Diagnostic flowchart | Figure 26-2 `[p453]` | Referred to but not printed `[p253]` | Noted |
 
 
-#### 11. Periodontal Disease, Ch 27 Periodontal Pocket: Numbers & Conflicts
+#### 11. Periodontal Disease, Ch 27 Periodontal Pocket: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62358,7 +62369,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Abscess drugs | None given `[p488-p489]` | Amoxicillin, clindamycin, azithromycin `[p264]` | ECP only |
 
 
-#### 12. Periodontal Disease, Ch 28 Bone Loss and Patterns: Numbers & Conflicts
+#### 12. Periodontal Disease, Ch 28 Bone Loss and Patterns: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62388,7 +62399,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | ECP Table 24.1 | -- | IFN-alpha row blank in the printed table `[p268]` | Noted |
 
 
-#### 13. Periodontal Disease, Ch 29 Trauma from Occlusion: Numbers & Conflicts
+#### 13. Periodontal Disease, Ch 29 Trauma from Occlusion: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62417,11 +62428,11 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Experimental groups | Eastman versus Gothenburg `[p513]` | Not described | CCP only |
 | Peri-implant tissue | Not discussed | Overload plus plaque may break down tissue `[p141]` | ECP only |
 | Treatment | Evaluate and treat as part of overall therapy `[p509]` | Six options listed `[p141]` | ECP fuller |
-| MCQ 4 key | Mobility is the most common sign `[p514]` | Printed key reads (c) resorption of ridge `[p143]` | Conflict recorded |
+| MCQ 4 key | Mobility is the most common sign `[p514]` | Printed key reads (c) resorption of ridge `[p143]` | **Increased tooth mobility** |
 | CCP Figure 29-9 | Graph day labels illegible in the extraction `[p512]` | -- | Unsure |
 
 
-#### 14. Periodontal Disease, Ch 30 Masticatory System Disorders: Numbers & Conflicts
+#### 14. Periodontal Disease, Ch 30 Masticatory System Disorders: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62446,7 +62457,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Printed typos | "Palpitation" and "trapezeius" in the printed text `[p527-p528]` | -- | Noted |
 
 
-#### 15. Periodontal Disease, Ch 31 Chronic Periodontitis: Numbers & Conflicts
+#### 15. Periodontal Disease, Ch 31 Chronic Periodontitis: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62463,19 +62474,19 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Generalized limit | 30% or more `[p536]` | More than 30% `[p280]` | Boundary differs |
-| Severe threshold | 5 mm or more `[p537]` | 7 mm or more `[p280]` | Conflict kept |
+| Severe threshold | 5 mm or more `[p537]` | 7 mm or more `[p280]` | **5 mm or more** (AAP 1999) |
 | Organisms | Red complex `[p537]` | P. gingivalis, P. intermedia, Capnocytophaga, A. actinomycetemcomitans, E. corrodens, C. rectus `[p279]`; also P. gingivalis, B. forsythus, T. denticola `[p281]` | ECP broader |
 | Models of progression | Three `[p537]` | Three plus five other models `[p281]` | ECP fuller |
 | Model examples | None | Random burst: chronic adult periodontitis; asynchronous: juvenile periodontitis `[p281]` | ECP only |
 | Continuous model | Slow, constant `[p537]` | Reported in longitudinal studies, not responsive to treatment `[p281]` | ECP adds |
-| IL-1 risk figures | Science Transfer 2.9 times `[p538]`; text 2.7 and 2.9 times `[p539]` | Not given | Conflict inside CCP |
+| IL-1 risk figures | Science Transfer 2.9 times `[p538]`; text 2.7 and 2.9 times `[p539]` | Not given | **2.7 times** for the genotype; 2.9 times for heavy smokers without it |
 | Treatment | Principle only `[p538]` | Nonsurgical and surgical lists `[p282]` | ECP only |
 | MCQ 2 key | Not applicable | Printed key (d) loss of lamina dura, option (b) is loss of crestal bone `[p282-p283]` | Recorded |
 | Flowchart 25.1, local factors | -- | Plaque accumulation, certain bacteria, connective tissue destruction, loss of attachment; modifying factors act on each step `[p282]` | ECP only |
 | Flowchart 25.2, host status | -- | Host defenses act on all five stages, from plaque accumulation to connective tissue destruction `[p282]` | ECP only |
 
 
-#### 16. Periodontal Disease, Ch 32 Necrotizing and Refractory Periodontitis: Numbers & Conflicts
+#### 16. Periodontal Disease, Ch 32 Necrotizing and Refractory Periodontitis: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62493,14 +62504,14 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| NUG to NUP | May be extension; no evidence to date `[p540]` | Extension of NUG stated as fact `[p292]` | Conflict kept |
+| NUG to NUP | May be extension; no evidence to date `[p540]` | Extension of NUG stated as fact `[p292]` | **Not proven**; NUP may be an extension of NUG |
 | Types of NUP | Not subdivided `[p541]` | Non-AIDS and AIDS-associated `[p292]` | ECP only |
-| Flora in HIV NUP | Murray versus Cobb `[p543]` | Not discussed | Conflict inside CCP |
+| Flora in HIV NUP | Murray versus Cobb `[p543]` | Not discussed | **Same anaerobes and spirochetes** as other periodontitis, plus Candida more often |
 | Refractory periodontitis | Not in this chapter | Full section `[p293-p294]` | ECP only |
 | Printed unit, organism | -- | Neutrophils "/mL" `[p296]`; "Staphylococcus intermedius" `[p294]` | Recorded as printed |
 
 
-#### 17. Periodontal Disease, Ch 33 Aggressive Periodontitis: Numbers & Conflicts
+#### 17. Periodontal Disease, Ch 33 Aggressive Periodontitis: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62518,18 +62529,18 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Workshop rejecting periodontosis | **1966** `[p546]` | **1996** `[p285]` | Conflict kept |
+| Workshop rejecting periodontosis | **1966** `[p546]` | **1996** `[p285]` | **1966**; ECP 1996 is a slip |
 | Gottlieb 1928 | Deep cementopathia `[p546]` | Cementopathia `[p284]` | Wording differs |
 | Wannenmacher 1938 | Parodontitis marginalis progressiva `[p546]` | Periodontitis marginalis progressiva `[p285]` | Wording differs |
-| GAP age | Under 30, may be older `[p549]` | Puberty to 35 `[p289]`; also under 30 `[p289]` | Conflict kept |
-| Plaque in GAP | Often small amounts `[p549]` | Minimal in text `[p288]`; abundant in Table 26.2 `[p290]` | Conflict inside ECP |
-| Sex in GAP | Male teenagers more often (U.S.) `[p549]` | No sex discrimination `[p289]` | Conflict kept |
-| Tetracycline length | -- | At least a week `[p288]`; 14 days in MCQ 8 `[p291]` | Conflict inside ECP |
+| GAP age | Under 30, may be older `[p549]` | Puberty to 35 `[p289]`; also under 30 `[p289]` | **Usually under 30**, but may be older |
+| Plaque in GAP | Often small amounts `[p549]` | Minimal in text `[p288]`; abundant in Table 26.2 `[p290]` | **Minimal**, out of proportion to the destruction |
+| Sex in GAP | Male teenagers more often (U.S.) `[p549]` | No sex discrimination `[p289]` | **No strong sex difference**; males slightly more in the U.S. survey |
+| Tetracycline length | -- | At least a week `[p288]`; 14 days in MCQ 8 `[p291]` | **250 mg four times daily for 14 days**; at least 1 week |
 | HLA A9, B15 | Associated `[p550]` | Not given | CCP only |
 | Treatment | Chapter 46, later batch | Full section `[p288]` | ECP only here |
 
 
-#### 18. Periodontal Disease, Ch 34 HIV Infection and the Periodontium: Numbers & Conflicts
+#### 18. Periodontal Disease, Ch 34 HIV Infection and the Periodontium: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62548,16 +62559,16 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Virus of hairy leukoplakia | Epstein-Barr virus; HPV was the original belief `[p560]` | Human papillomavirus `[p299]` | Conflict kept |
-| Systemic antifungal of choice | Ketoconazole may be `[p560]` | Fluconazole 200 mg most preferred `[p300]` | Conflict kept |
-| Fluconazole dose | 200 mg, then 100 mg daily `[p558]` | 200 mg once and twice daily `[p300]` | Conflict kept |
-| Recall | 2 to 3 months `[p568, p572]` | 4 weeks until stable, then 3 to 6 months `[p300]` | Conflict kept |
+| Virus of hairy leukoplakia | Epstein-Barr virus; HPV was the original belief `[p560]` | Human papillomavirus `[p299]` | **Epstein-Barr virus** |
+| Systemic antifungal of choice | Ketoconazole may be `[p560]` | Fluconazole 200 mg most preferred `[p300]` | **Fluconazole**; ketoconazole is no longer first choice because of liver toxicity (extra) |
+| Fluconazole dose | 200 mg, then 100 mg daily `[p558]` | 200 mg once and twice daily `[p300]` | **200 mg on day 1, then 100 mg daily** |
+| Recall | 2 to 3 months `[p568, p572]` | 4 weeks until stable, then 3 to 6 months `[p300]` | **Every 4 weeks until stable, then every 2 to 3 months** |
 | LGE extent | Localized or generalized `[p568]` | Generally all teeth `[p298]` | Differs |
 | Name | Linear gingival erythema `[p567]` | Linear gingivitis, also LGE `[p298-p299]` | Same lesion |
 | Klein et al. | Gingivitis 70%, moderate 27%, severe 27% as printed `[p570]` | -- | Adds to more than 100% |
 
 
-#### 19. Evidence-Based Practice, Ch 1 Introduction to EBDM: Numbers & Conflicts
+#### 19. Evidence-Based Practice, Ch 1 Introduction to EBDM: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62571,10 +62582,10 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Whole chapter | Chapter 1 | No matching chapter | CCP only |
-| Articles found in the case search | **39** in text `[p56, p58]`; **42** in Figure 1-3 `[p57]` | -- | Conflict inside CCP |
+| Articles found in the case search | **39** in text `[p56, p58]`; **42** in Figure 1-3 `[p57]` | -- | **39**, the figure used in the text |
 
 
-#### 20. Evidence-Based Practice, Ch 2 Assessing Evidence: Numbers & Conflicts
+#### 20. Evidence-Based Practice, Ch 2 Assessing Evidence: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62592,10 +62603,10 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Whole chapter | Chapter 2 | No matching chapter | CCP only |
-| Case reports and opinion as a level | Level 4 and level 5 in Ch 1 `[p56]` | -- | In Ch 2 level 5 is given to deductive inference `[p63]`; both kept |
+| Case reports and opinion as a level | Level 4 and level 5 in Ch 1 `[p56]` | -- | **The lowest levels, 4 and 5** |
 
 
-#### 21. Evidence-Based Practice, Ch 3 Implementing Evidence-Based Decisions: Numbers & Conflicts
+#### 21. Evidence-Based Practice, Ch 3 Implementing Evidence-Based Decisions: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62612,7 +62623,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Best evidence for diagnosis | SR of controlled trials in Ch 1 `[p57]`; cross-sectional studies in Ch 3 `[p82]` | -- | Difference inside CCP |
 
 
-#### 22. Normal Periodontium, Ch 6 Aging: Numbers & Conflicts
+#### 22. Normal Periodontium, Ch 6 Aging: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62625,15 +62636,15 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Bone healing | Socket healing unaffected by age `[p136]` | Healing capacity reduced `[p64]` | Conflict kept |
-| Osteoporosis | Age is a risk factor, not causative; separate from aging `[p136]` | Listed as an age change `[p63-p64]` | Conflict kept |
-| Collagen | Greater content in gingiva of older animals `[p135]` | Collagen fibers of the PDL decreased `[p64]` | Different tissues; both kept |
-| PDL width | Function: unopposed less, overloaded more `[p135]` | Fewer teeth more; weak muscles less `[p64]` | Both kept |
+| Bone healing | Socket healing unaffected by age `[p136]` | Healing capacity reduced `[p64]` | **Sockets heal at a normal rate**; remodeling capacity falls with age |
+| Osteoporosis | Age is a risk factor, not causative; separate from aging `[p136]` | Listed as an age change `[p63-p64]` | **A disease, not a normal age change**; age is a risk factor |
+| Collagen | Greater content in gingiva of older animals `[p135]` | Collagen fibers of the PDL decreased `[p64]` | **Different tissues, both true:** more in old gingiva, less in the PDL |
+| PDL width | Function: unopposed less, overloaded more `[p135]` | Fewer teeth more; weak muscles less `[p64]` | **Follows function** |
 | Epithelial cell rests | Decreased `[p135]` | Not given | CCP only |
 | Mast cells | Not given | Increased `[p64]` | ECP only |
 
 
-#### 23. Classification, Ch 7 AAP 1999: Numbers & Conflicts
+#### 23. Classification, Ch 7 AAP 1999: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62649,16 +62660,16 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Severe attachment loss | **5 mm or more** `[p141, p146]` | **More than 5 mm** `[p72]` | Conflict kept; ECP p280 gives 7 mm or more |
+| Severe attachment loss | **5 mm or more** `[p141, p146]` | **More than 5 mm** `[p72]` | **5 mm or more** |
 | Generalized extent | Over 30% `[p141, p146]`; 30% or more `[p536]` | Over 30% `[p72]` | Difference inside CCP |
-| Year of the workshop | 1999 in text `[p140]`; **1994** in the Science Transfer box `[p141]` | 1999 `[p70]` | Conflict inside CCP |
+| Year of the workshop | 1999 in text `[p140]`; **1994** in the Science Transfer box `[p141]` | 1999 `[p70]` | **1999** |
 | Endodontic lesions | Three types `[p141]` | "Combined periodontic-endodontic lesions" only `[p72]` | CCP fuller |
-| Abnormal color | Under gingival excess `[p148]` | Separate item `[p73]` | Both kept |
-| Refractory, juvenile periodontitis | Dropped `[p145]` | Still in Table 4.2 `[p73]`; dropped `[p74]` | Conflict inside ECP |
+| Abnormal color | Under gingival excess `[p148]` | Separate item `[p73]` | **A mucogingival condition** in AAP 1999 |
+| Refractory, juvenile periodontitis | Dropped `[p145]` | Still in Table 4.2 `[p73]`; dropped `[p74]` | **Both terms dropped in 1999** |
 | 1988, Genco, Ranney systems | Not given | Given `[p69-p70]` | ECP only |
 
 
-#### 24. Classification, Ch 8 Epidemiology and Indices: Numbers & Conflicts
+#### 24. Classification, Ch 8 Epidemiology and Indices: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62680,19 +62691,19 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Cross-sectional study | Descriptive `[p152]` | Listed under analytical `[p75]` | Conflict kept |
+| Cross-sectional study | Descriptive `[p152]` | Listed under analytical `[p75]` | **Descriptive**; analytical only when groups are compared |
 | Definition of epidemiology | Distribution and determinants, applied to control `[p151]` | Health and disease in populations and influences `[p75]` | Both quoted |
 | PI score 4 | Not in the box `[p160]` | When radiographs are available `[p80]` | ECP fuller |
-| PDI sites | Mesial, facial, distal, lingual `[p161]` | Buccal and mesial `[p81]` | Conflict kept |
-| Sulcus bleeding index author | -- | Muhlemann and Mazor `[p77]`; Muhlemann and Son `[p79]` | Conflict inside ECP |
-| PTNS class C pocket | -- | Over 5 mm in table; 5 mm or deeper in text `[p86]` | Conflict inside ECP |
+| PDI sites | Mesial, facial, distal, lingual `[p161]` | Buccal and mesial `[p81]` | **Mesial, facial, distal and lingual** |
+| Sulcus bleeding index author | -- | Muhlemann and Mazor `[p77]`; Muhlemann and Son `[p79]` | **Muhlemann and Son, 1971** |
+| PTNS class C pocket | -- | Over 5 mm in table; 5 mm or deeper in text `[p86]` | **Over 5 mm** |
 | Threshold for the 53% figure | Over 3 mm `[p162]`; 3 mm or more `[p165]` | -- | Difference inside CCP |
 | Table 8-2 | Lines shifted between columns `[p158]` | -- | Check the page |
 | Plaque, calculus, mobility, CPITN indices | Not described | Described `[p81-p86]` | ECP only |
 | Diagnostic tests, risk, surveys | Described `[p152-p169]` | Not described | CCP only |
 
 
-#### 25. Nonsurgical Therapy, Ch 49 Phase I Therapy: Numbers & Conflicts
+#### 25. Nonsurgical Therapy, Ch 49 Phase I Therapy: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62707,11 +62718,11 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Reevaluation | About **4 weeks** `[p765]` | Not earlier than **2 weeks**, longer before deciding on surgery `[p358]` | Conflict kept |
+| Reevaluation | About **4 weeks** `[p765]` | Not earlier than **2 weeks**, longer before deciding on surgery `[p358]` | **About 4 weeks**; never before 2 weeks |
 | Phase I therapy as a chapter | Chapter 49 | No chapter; scaling and root planing keyed as initial treatment `[p350]` | CCP fuller |
 
 
-#### 26. Nonsurgical Therapy, Ch 50 Plaque Control: Numbers & Conflicts
+#### 26. Nonsurgical Therapy, Ch 50 Plaque Control: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62732,20 +62743,20 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Definition | "regular removal of dental plaque" `[p768]` | "removal of microbial plaque" `[p363]` | Both quoted |
-| Preferred bristle | Soft `[p771]` | Medium in Table 37.1 `[p365]`; soft in MCQ 25 `[p375]` | Conflict kept |
-| Soft; extra-hard diameter | 0.007 inch `[p771]` | Soft 0.007-0.009; extra-hard 0.015 in text, 0.016 in table `[p365]` | Conflict inside ECP |
-| Rows of tufts | 3 or 4 `[p771]` | 2 to 4 `[p364]` | Conflict kept |
-| Bass: teeth and strokes | 3-4 teeth, several strokes `[p773]` | 3 teeth, 20 strokes `[p365]` | Conflict kept |
-| Fones | Circular `[p773]` | Rotary `[p365]`; headed with roll method `[p367]` | Conflict inside ECP |
-| Least plaque removal at the margin | -- | MCQ 18 key: sulcular method `[p374]`; text points to roll `[p367]` | Conflict inside ECP |
-| Calculus reduction by pyrophosphate | 30% or more `[p773]` | 10-50% `[p368]` | Both kept |
-| Plaque reduction, chlorhexidine group | 45-61% `[p781]` | 70-90% for second generation agents `[p371]` | Both kept |
-| Brushing time | 5-10 minutes; up to 30 `[p769, p784]` | 10-20 minutes at first, later 3-5 `[p365]` | Both kept |
+| Preferred bristle | Soft `[p771]` | Medium in Table 37.1 `[p365]`; soft in MCQ 25 `[p375]` | **Soft** |
+| Soft; extra-hard diameter | 0.007 inch `[p771]` | Soft 0.007-0.009; extra-hard 0.015 in text, 0.016 in table `[p365]` | **Soft 0.007 inch** (0.2 mm) |
+| Rows of tufts | 3 or 4 `[p771]` | 2 to 4 `[p364]` | **2 to 4**, usually 3 or 4 |
+| Bass: teeth and strokes | 3-4 teeth, several strokes `[p773]` | 3 teeth, 20 strokes `[p365]` | **3 teeth at a time, about 20 short strokes** |
+| Fones | Circular `[p773]` | Rotary `[p365]`; headed with roll method `[p367]` | **Circular** method; roll is a separate method |
+| Least plaque removal at the margin | -- | MCQ 18 key: sulcular method `[p374]`; text points to roll `[p367]` | **Roll method**; Bass is the best at the margin |
+| Calculus reduction by pyrophosphate | 30% or more `[p773]` | 10-50% `[p368]` | **About 30%**, supragingival only |
+| Plaque reduction, chlorhexidine group | 45-61% `[p781]` | 70-90% for second generation agents `[p371]` | **45-61%** |
+| Brushing time | 5-10 minutes; up to 30 `[p769, p784]` | 10-20 minutes at first, later 3-5 `[p365]` | **2 to 3 minutes twice daily** once skilled (extra); longer while learning |
 | Motivation, scoring, root caries | Described `[p780-p785]` | Not described | CCP only |
 | Addy's classification, anticalculus agents | Not described | Described `[p371-p373]` | ECP only |
 
 
-#### 27. Nonsurgical Therapy, Ch 51 Scaling & Root Planing: Numbers & Conflicts
+#### 27. Nonsurgical Therapy, Ch 51 Scaling & Root Planing: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62766,21 +62777,21 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Gracey offset | 60-70 in text `[p794]`; 60 in table `[p795]`; 70 in sharpening `[p829]` | 60-70 in text `[p344]`; 60 in table `[p345]`; 70 in MCQ key `[p349]` | Conflict inside both |
-| Ultrasonic frequency | 20,000-45,000 cps `[p800]` | 20,000-45,000 `[p346]`; 18,000-50,000 `[p346, p359]` | Conflict inside ECP |
-| Sonic frequency | 2000-6500 cps `[p800]` | 2,500-6,500 `[p346]` | Conflict kept |
-| Sickle below the margin | Small 204SD a few mm; Nevi 2 several mm `[p791]` | Not more than 1 mm `[p343]` | Conflict kept |
-| Insertion angle | As close to 0 as possible `[p809]` | 0-40 degrees `[p356]` | Both kept |
-| Types of stroke | Three `[p810]` | Four, with placement `[p356]` | Both kept |
-| Pacemaker | Older types only `[p825]` | Contraindicated; all scalers in MCQ 13 `[p360-p362]` | Conflict kept |
-| Bacterial killing by ultrasonics | Not by vibration; possibly heat `[p824]` | Cavitation lyses the cell wall `[p359]` | Conflict kept |
-| Active length of tip | 10 mm or more vibrates, small part contacts `[p825]` | Entire length active `[p360]` | Both kept |
-| Air-powder contraindications | Adds hemodialysis, sodium-restricted diet, infectious disease `[p803]` | Respiratory illness, hypertension, electrolyte drugs `[p347]` | Both kept |
+| Gracey offset | 60-70 in text `[p794]`; 60 in table `[p795]`; 70 in sharpening `[p829]` | 60-70 in text `[p344]`; 60 in table `[p345]`; 70 in MCQ key `[p349]` | **70 degrees** (60-70 accepted) |
+| Ultrasonic frequency | 20,000-45,000 cps `[p800]` | 20,000-45,000 `[p346]`; 18,000-50,000 `[p346, p359]` | **20,000 to 45,000 cps** for the working range; devices span 18,000-50,000 |
+| Sonic frequency | 2000-6500 cps `[p800]` | 2,500-6,500 `[p346]` | **2000 to 6500 cps** |
+| Sickle below the margin | Small 204SD a few mm; Nevi 2 several mm `[p791]` | Not more than 1 mm `[p343]` | **Mainly supragingival**; only thin types slightly below the margin |
+| Insertion angle | As close to 0 as possible `[p809]` | 0-40 degrees `[p356]` | **0 degrees**, as closed as possible |
+| Types of stroke | Three `[p810]` | Four, with placement `[p356]` | **Three:** exploratory, scaling, root planing; placement is only the first step |
+| Pacemaker | Older types only `[p825]` | Contraindicated; all scalers in MCQ 13 `[p360-p362]` | **Avoid magnetostrictive**, prefer piezoelectric or hand scaling, and ask the cardiologist; modern shielded pacemakers are rarely affected (extra) |
+| Bacterial killing by ultrasonics | Not by vibration; possibly heat `[p824]` | Cavitation lyses the cell wall `[p359]` | **Not proven in the pocket**; the benefit is debridement |
+| Active length of tip | 10 mm or more vibrates, small part contacts `[p825]` | Entire length active `[p360]` | **The last few millimeters** touch the tooth and do the work |
+| Air-powder contraindications | Adds hemodialysis, sodium-restricted diet, infectious disease `[p803]` | Respiratory illness, hypertension, electrolyte drugs `[p347]` | **Use the full list from both books** |
 | Surgical instruments | Not in this chapter | Described `[p347-p348]` | ECP only |
 | Sharpening technique, sextant positions | Described `[p819-p833]` | Not described | CCP only |
 
 
-#### 28. Nonsurgical Therapy, Ch 52 Chemotherapeutic Agents: Numbers & Conflicts
+#### 28. Nonsurgical Therapy, Ch 52 Chemotherapeutic Agents: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62800,16 +62811,16 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Antibiotic, definition | Natural, semisynthetic or synthetic `[p839]` | Produced by or obtained from microorganisms `[p515]` | Both quoted |
-| Minocycline | 200 mg/day, 1 week `[p843]` | 200 mg twice a day, 1 week `[p517]` | Conflict kept |
-| Metronidazole | 250 mg x 3, 7 days `[p843]`; 500 mg x 3, 8 days `[p840]` | 200 mg x 4 or 400 mg x 3, 1 week `[p517]` | Conflict, also inside CCP |
-| Clindamycin | 300 mg x 3, 10 days `[p840]`; 300 mg x 2, 8 days or 150 mg x 4, 10 days `[p844]` | No dose | Conflict inside CCP |
-| Colitis | Higher with cephalosporins and ampicillin `[p844]` | Clindamycin more often than others `[p518]` | Conflict kept |
-| Azithromycin | 500 mg, 4-7 days `[p840]`; loading dose then 250 mg `[p845]` | Not described | Conflict inside CCP |
+| Minocycline | 200 mg/day, 1 week `[p843]` | 200 mg twice a day, 1 week `[p517]` | **200 mg per day (100 mg twice), 1 week** |
+| Metronidazole | 250 mg x 3, 7 days `[p843]`; 500 mg x 3, 8 days `[p840]` | 200 mg x 4 or 400 mg x 3, 1 week `[p517]` | **500 mg three times daily for 8 days** (as adjunct); 250 mg three times daily for 7 days is the lower regimen |
+| Clindamycin | 300 mg x 3, 10 days `[p840]`; 300 mg x 2, 8 days or 150 mg x 4, 10 days `[p844]` | No dose | **300 mg three times daily for 8 to 10 days** |
+| Colitis | Higher with cephalosporins and ampicillin `[p844]` | Clindamycin more often than others `[p518]` | **Clindamycin has the highest risk**; cephalosporins next |
+| Azithromycin | 500 mg, 4-7 days `[p840]`; loading dose then 250 mg `[p845]` | Not described | **500 mg once daily for 4 to 7 days** |
 | Subantimicrobial product | Periostat `[p846]` | MCQ 4 key Atridox `[p521]` | Probable slip in ECP |
 | Generations, contraindications, interactions | Not described | Described `[p515-p519]` | ECP only |
 
 
-#### 29. Nonsurgical Therapy, Ch 53 Host Modulation: Numbers & Conflicts
+#### 29. Nonsurgical Therapy, Ch 53 Host Modulation: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62825,14 +62836,14 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Matrix metalloproteinases | Zinc-dependent `[p857]` | Zinc and calcium dependent `[p181]` | Both quoted |
-| TNF-alpha | Proinflammatory `[p858, p865]` | Anti-inflammatory in Table 15.1, proinflammatory in text `[p181]` | Conflict inside ECP |
-| Bisphosphonates in humans | Better bone density `[p855]`, minor changes `[p856]` | Minimal clinical effect `[p183]` | Both kept |
+| TNF-alpha | Proinflammatory `[p858, p865]` | Anti-inflammatory in Table 15.1, proinflammatory in text `[p181]` | **Proinflammatory** |
+| Bisphosphonates in humans | Better bone density `[p855]`, minor changes `[p856]` | Minimal clinical effect `[p183]` | **Better bone density, minor clinical change** |
 | Classification of agents | By route `[p854-p855]` | Preventing destruction or promoting healing `[p182]` | Both given |
 | SDD trials table | Table 53-1 `[p859]`: largest 9-month trial (107 against 102 patients), pockets 7+ mm: PD reduction **2.31** against **1.77 mm**, CAL gain **2.09** against **1.60 mm** | Not described | Study names cut off in the PDF, not read |
 | Protocol and algorithm | Described `[p861-p863]` | Not described | CCP only |
 
 
-#### 30. Nonsurgical Therapy, Ch 54 Sonic and Ultrasonic Instrumentation: Numbers & Conflicts
+#### 30. Nonsurgical Therapy, Ch 54 Sonic and Ultrasonic Instrumentation: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62845,14 +62856,14 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Ultrasonic frequency | 18,000-50,000 `[p869]`; 20,000-45,000 `[p800]` | Both ranges `[p346, p359]` | Conflict inside both |
-| Water effects | Streaming, turbulence, cavitation `[p869]` | Flushing, cavitation, streaming `[p359]` | Both kept |
-| Pacemaker | Avoid magnetostrictive; sonic had no effect `[p873]`; older types only `[p825]` | All three types in MCQ 13 `[p361-p362]` | Conflict kept |
-| Killing of pathogens | Studies disagree `[p870]` | Cavitation lyses the cell wall `[p359]` | Both kept |
+| Ultrasonic frequency | 18,000-50,000 `[p869]`; 20,000-45,000 `[p800]` | Both ranges `[p346, p359]` | **20,000 to 45,000 cps** for the working range; devices span 18,000-50,000 |
+| Water effects | Streaming, turbulence, cavitation `[p869]` | Flushing, cavitation, streaming `[p359]` | **Cooling, flushing, cavitation, acoustic streaming** |
+| Pacemaker | Avoid magnetostrictive; sonic had no effect `[p873]`; older types only `[p825]` | All three types in MCQ 13 `[p361-p362]` | **Avoid magnetostrictive**, prefer piezoelectric or hand scaling, and ask the cardiologist; modern shielded pacemakers are rarely affected (extra) |
+| Killing of pathogens | Studies disagree `[p870]` | Cavitation lyses the cell wall `[p359]` | **Not reliable**; debridement is what matters |
 | Fulcrum | Extraoral `[p873]` | Not stated for this chapter | CCP only |
 
 
-#### 31. Nonsurgical Therapy, Ch 55 Irrigation: Numbers & Conflicts
+#### 31. Nonsurgical Therapy, Ch 55 Irrigation: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62869,13 +62880,13 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Biofilm factor | 50-5000 times `[p877]`; 500 times `[p838]` | Not described | Both CCP figures kept |
-| Subgingival home penetration | 90% and 64% `[p879]`; half the pocket, up to 7 mm `[p780]` | 90% of 6 mm for the marginal device `[p520]` | Conflict inside CCP |
-| Supragingival penetration | About 50% of depth `[p879]` | Maximum 4-5 mm `[p520]` | Both kept |
-| Endocarditis risk | No clear answer, consult `[p880]`; avoid subgingival `[p780]` | Not described | Conflict inside CCP |
+| Subgingival home penetration | 90% and 64% `[p879]`; half the pocket, up to 7 mm `[p780]` | 90% of 6 mm for the marginal device `[p520]` | **About half the pocket, more with a marginal tip** |
+| Supragingival penetration | About 50% of depth `[p879]` | Maximum 4-5 mm `[p520]` | **About half the pocket** |
+| Endocarditis risk | No clear answer, consult `[p880]`; avoid subgingival `[p780]` | Not described | **Consult the physician; avoid subgingival irrigation in at-risk patients** |
 | Professional irrigation | No or minimal benefit `[p877]` | Little, if any, benefit `[p520]` | Agree |
 
 
-#### 32. Nonsurgical Therapy, Ch 56 Occlusal Evaluation and Therapy: Numbers & Conflicts
+#### 32. Nonsurgical Therapy, Ch 56 Occlusal Evaluation and Therapy: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62886,14 +62897,14 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Muscles palpated | Masseter, pterygoid, temporalis `[p888]` | Masseter, temporalis `[p503]` | Both kept |
+| Muscles palpated | Masseter, pterygoid, temporalis `[p888]` | Masseter, temporalis `[p503]` | **Masseter, temporalis and pterygoids** |
 | Coronoplasty | Benefits periodontitis when indicated `[p893]` | Rarely considered `[p503]` | Different emphasis |
-| Timing | Inflammation controlled `[p893]` | Inflammation and pockets eliminated `[p504]` | Both kept |
+| Timing | Inflammation controlled `[p893]` | Inflammation and pockets eliminated `[p504]` | **After inflammation is controlled** |
 | Wear facets | May indicate parafunction `[p888]` | MCQ 5 key: not an indication of grinding `[p504]` | Key is a probable slip |
-| Night guard | Manages bruxism `[p891]` | Redistributes forces; "prevent bruxism" not the key `[p504]` | Both kept |
+| Night guard | Manages bruxism `[p891]` | Redistributes forces; "prevent bruxism" not the key `[p504]` | **Protects the teeth from bruxism; does not cure it** |
 
 
-#### 33. Nonsurgical Therapy, Ch 57 Orthodontic Adjunct: Numbers & Conflicts
+#### 33. Nonsurgical Therapy, Ch 57 Orthodontic Adjunct: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62914,7 +62925,7 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Bacterial counts near bands | Not described | Anaerobes listed as increased, then "facultative microorganisms/anaerobes" as decreased `[p508]` | Ambiguous as printed |
 
 
-#### 34. Nonsurgical Therapy, Ch 58 Endo-Perio: Numbers & Conflicts
+#### 34. Nonsurgical Therapy, Ch 58 Endo-Perio: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62925,15 +62936,15 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Lateral canals | Mostly apical, few in the middle `[p913]` | More in the middle third `[p477]` | Conflict |
-| Effect of periodontitis on pulp | Rarely significant `[p913]` | Atrophic pulps `[p477]` | Both kept |
-| Infection through accessory canals | Significance unclear `[p913]` | Reported by many authors `[p477]` | Both kept |
-| True combined lesion | Endodontic lesion extends into a pocket `[p915]` | Independent lesions unite, usually periodontal origin `[p479]` | Conflict |
+| Lateral canals | Mostly apical, few in the middle `[p913]` | More in the middle third `[p477]` | **Most common in the apical third** |
+| Effect of periodontitis on pulp | Rarely significant `[p913]` | Atrophic pulps `[p477]` | **Rarely significant** until the apex is involved |
+| Infection through accessory canals | Significance unclear `[p913]` | Reported by many authors `[p477]` | **Possible but uncommon** |
+| True combined lesion | Endodontic lesion extends into a pocket `[p915]` | Independent lesions unite, usually periodontal origin `[p479]` | **Separate endodontic and periodontal lesions that join** |
 | "Retrograde periodontitis ... exceedingly rare" | Printed in the pulp section `[p913]`; p915 says pulpitis | Defined as pulp to periodontium `[p480]` | Probable CCP slip |
 | Developmental pathway MCQ 2 | Not described | Key (d); text supports (c) tooth fracture `[p481, p476]` | Probable key slip |
 
 
-#### 35. Surgical Therapy, Ch 59 Phase II Therapy: Numbers & Conflicts
+#### 35. Surgical Therapy, Ch 59 Phase II Therapy: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62946,13 +62957,13 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Time from Phase I to surgery | 1 to 3 months, up to 9 `[p924]` | 4 weeks, MCQ 2 key `[p387-p388]` | Both kept |
-| Intrabony pockets as an indication | Distal of last molars `[p925]` | Nonaccessible areas `[p376]` | Both kept |
+| Time from Phase I to surgery | 1 to 3 months, up to 9 `[p924]` | 4 weeks, MCQ 2 key `[p387-p388]` | **Reevaluate at 4 weeks; surgery from 1 to 3 months** |
+| Intrabony pockets as an indication | Distal of last molars `[p925]` | Nonaccessible areas `[p376]` | **Yes, where scaling cannot reach**, such as distal of last molars |
 | Contraindications | Not listed as such | Six listed `[p376]` | ECP only |
-| Implant surgery | Placement and site development `[p922]` | 1-stage and 2-stage `[p377]` | Both kept |
+| Implant surgery | Placement and site development `[p922]` | 1-stage and 2-stage `[p377]` | **Site development, then one-stage or two-stage placement** |
 
 
-#### 36. Surgical Therapy, Ch 60 General Principles: Numbers & Conflicts
+#### 36. Surgical Therapy, Ch 60 General Principles: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -62970,10 +62981,10 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Interval between surgeries | Biweekly or longer `[p937]` | Weekly or longer `[p387]` | Conflict |
-| Hospital indications | Adds hyperthyroidism, rheumatic fever `[p937]` | Heart disease, bleeding, steroids `[p387]` | Both kept |
+| Interval between surgeries | Biweekly or longer `[p937]` | Weekly or longer `[p387]` | **At least 1 week, usually 2** |
+| Hospital indications | Adds hyperthyroidism, rheumatic fever `[p937]` | Heart disease, bleeding, steroids `[p387]` | **Use the full list from both books** |
 | Syncope position | Supine, legs elevated `[p928]` | Same, called "anti-Trendelenburg" `[p386]` | Wording |
-| Persistent bleeding | Pressure, electrosurgery, electrocautery `[p934]` | Adds sutures `[p386]` | Both kept |
+| Persistent bleeding | Pressure, electrosurgery, electrocautery `[p934]` | Adds sutures `[p386]` | **Pressure first, then sutures or electrocautery** |
 | Coe-Pak fungicide | Lorothidol `[p931]` | Lorothiodol `[p379]` | Spelling |
 | Asbestos and tannic acid | Only says Coe-Pak has no asbestos `[p931]` | Lung disease, liver damage `[p379]` | ECP only |
 
@@ -62988,10 +62999,10 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Mental foramen | Halfway between lower border and alveolar margin | `[CCP p942]` |
 | Mental nerve | **Three** branches | `[CCP p942]` |
 
-- **ECP Reference** has no matching chapter, so there is no conflict to record.
+- **ECP Reference** has no matching chapter.
 
 
-#### 38. Surgical Therapy, Ch 62 Curettage and Gingivectomy: Numbers & Conflicts
+#### 38. Surgical Therapy, Ch 62 Curettage and Gingivectomy: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63007,12 +63018,12 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Curettage and root planing | Preceded by it `[p951]` | Followed by it `[p390]`; box says after it `[p391]` | Conflict |
-| Curettage, pocket type | Moderately deep intrabony `[p950]` | Same in text; MCQ 2 key: shallow with gingivitis `[p392]` | Key disagrees with text |
-| Edematous pockets | Scaling and root planing `[p925]` | MCQ 3 key: curettage `[p392]` | Both kept |
-| Current status of curettage | Indications very limited `[p950]` | No justifiable application, 1989 workshop `[p391]` | Both kept |
-| Gingivectomy definition | Excision of the gingiva `[p952]` | Excision of the pocket wall `[p393]` | Both kept |
-| Suprabony pockets | Wall fibrous and firm `[p952]` | Fibrous or edematous enlargement `[p393]` | Both kept |
+| Curettage and root planing | Preceded by it `[p951]` | Followed by it `[p390]`; box says after it `[p391]` | **Scaling and root planing first** |
+| Curettage, pocket type | Moderately deep intrabony `[p950]` | Same in text; MCQ 2 key: shallow with gingivitis `[p392]` | **Moderately deep intrabony, accessible area** |
+| Edematous pockets | Scaling and root planing `[p925]` | MCQ 3 key: curettage `[p392]` | **Scaling and root planing**, not curettage |
+| Current status of curettage | Indications very limited `[p950]` | No justifiable application, 1989 workshop `[p391]` | **No proven benefit over scaling and root planing** |
+| Gingivectomy definition | Excision of the gingiva `[p952]` | Excision of the pocket wall `[p393]` | **Excision of the soft tissue wall of the pocket** |
+| Suprabony pockets | Wall fibrous and firm `[p952]` | Fibrous or edematous enlargement `[p393]` | **Fibrous, firm wall**; edematous tissue should shrink first |
 
 
 #### 39. Surgical Therapy, Ch 63 Treatment of Gingival Enlargement: Numbers & Rules
@@ -63028,10 +63039,10 @@ Draw bars of teeth lost per 10 years: treated 0.72 to 1.6; untreated 5, 6 and 16
 | Antibiotics in leukemia | Evening before and **48 hours** after | `[CCP p964]` |
 | Pack after tumorlike excision | **1 week** | `[CCP p958]` |
 
-The **ECP Reference** has no matching chapter in this batch, so no conflict arises here.
+The **ECP Reference** has no matching chapter.
 
 
-#### 40. Surgical Therapy, Ch 64 The Periodontal Flap and Suturing: Numbers & Conflicts
+#### 40. Surgical Therapy, Ch 64 The Periodontal Flap and Suturing: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63046,14 +63057,14 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Internal bevel blade | #11 or #15 `[p969]` | No. 15 and No. 12 `[p404]` | Both kept |
-| Crevicular blade | #12D `[p969]` | No. 12B `[p404]` | Both kept |
-| Full-thickness flap, mucogingival use | Can be displaced `[p966]` | "Impossible" in Table 41.1 `[p402]` | Conflict |
+| Internal bevel blade | #11 or #15 `[p969]` | No. 15 and No. 12 `[p404]` | **No. 15** (No. 11 also used) |
+| Crevicular blade | #12D `[p969]` | No. 12B `[p404]` | **No. 12 series** (12B or 12D) |
+| Full-thickness flap, mucogingival use | Can be displaced `[p966]` | "Impossible" in Table 41.1 `[p402]` | **It can be displaced** once reflected past the mucogingival junction |
 | Epithelial healing | Attached 1 week, complete 1 month `[p975-p976]` | Same text; MCQ 8 key 4 weeks `[p417]` | Agrees with 1 month |
 | Suture knot | Flap without tension `[p971]` | Not too tight `[p378]`; MCQ 3 option (a) is also false `[p388]` | Key is (d) |
 
 
-#### 41. Surgical Therapy, Ch 65 The Flap Technique for Pocket Therapy: Numbers & Conflicts
+#### 41. Surgical Therapy, Ch 65 The Flap Technique for Pocket Therapy: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63069,14 +63080,14 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Final position, apical flap | Tooth-bone junction `[p978]` | Same in text `[p408, p413]`; MCQ 5 key: 2 mm apical to the crest `[p417]` | Key disagrees with text |
-| Bone in modified Widman | Not corrected unless it prevents adaptation `[p980]` | Not corrected `[p405]` | Both kept |
-| Undisplaced flap suture | Continuous sling `[p982]` | Continuous sling or interrupted `[p412]` | Both kept |
-| Tuberosity blade | #12B `[p988]` | No. 12 `[p414]` | Both kept |
-| Third incision, modified Widman | Curette or interproximal knife `[p980]` | Orban knife `[p405]` | Both kept |
+| Final position, apical flap | Tooth-bone junction `[p978]` | Same in text `[p408, p413]`; MCQ 5 key: 2 mm apical to the crest `[p417]` | **At the tooth-bone junction** |
+| Bone in modified Widman | Not corrected unless it prevents adaptation `[p980]` | Not corrected `[p405]` | **Not recontoured**, except where it stops flap adaptation |
+| Undisplaced flap suture | Continuous sling `[p982]` | Continuous sling or interrupted `[p412]` | **Continuous sling** |
+| Tuberosity blade | #12B `[p988]` | No. 12 `[p414]` | **No. 12 series** |
+| Third incision, modified Widman | Curette or interproximal knife `[p980]` | Orban knife `[p405]` | **Orban interdental knife** |
 
 
-#### 42. Surgical Therapy, Ch 66 Resective Osseous Surgery: Numbers & Conflicts
+#### 42. Surgical Therapy, Ch 66 Resective Osseous Surgery: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63091,12 +63102,12 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Furcations treated by steps 1 and 2 | Class I and early class II `[p997]` | Grade I and grade II `[p421]` | Both kept |
+| Furcations treated by steps 1 and 2 | Class I and early class II `[p997]` | Grade I and grade II `[p421]` | **Grade I and early grade II** |
 | Crater depth best for resection | 1-3 mm in the text `[p994]`; 1-2 mm in the Science Transfer box `[p1004]` | "Shallow crater formations" `[p420]` | Differs inside CCP |
 | Thick bony margins | Treated almost entirely by osteoplasty `[p997]` | Listed under ostectomy `[p419]` and under vertical grooving `[p421]` | Differs inside ECP |
 
 
-#### 43. Surgical Therapy, Ch 67 Reconstructive Periodontal Surgery: Numbers & Conflicts
+#### 43. Surgical Therapy, Ch 67 Reconstructive Periodontal Surgery: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63115,19 +63126,19 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Membrane extension | 3-4 mm apical, 2-3 mm lateral `[p1013]` | 2-3 mm on all sides `[p424]` | Both kept |
-| Citric acid time | 2 to 5 minutes `[p1014]` | 2-3 minutes `[p425]` | Both kept |
-| Curettage | As much as 50% of the epithelium persists `[p1012]` | Only 50% can be removed `[p423]` | Both kept |
-| Coronally displaced flap | A way to prevent epithelial migration `[p1012]` | A way to remove epithelium `[p423]` | Both kept |
-| Osteoinduction | Chemical process by BMPs `[p1016]` | Promotes cementogenesis, osteogenesis and new ligament `[p427]` | Quote both |
-| FDBA fill | Over 50% in 67% of defects `[p1019]` | Average 50% `[p429]` | Both kept |
-| Xenografts | Bio-Oss in successful use `[p1020]` | "not used any longer" `[p429]` | Direct conflict |
+| Membrane extension | 3-4 mm apical, 2-3 mm lateral `[p1013]` | 2-3 mm on all sides `[p424]` | **2-3 mm beyond the defect on every side**, 3-4 mm apically |
+| Citric acid time | 2 to 5 minutes `[p1014]` | 2-3 minutes `[p425]` | **2 to 3 minutes** at pH 1 |
+| Curettage | As much as 50% of the epithelium persists `[p1012]` | Only 50% can be removed `[p423]` | **About half of the epithelium is removed** |
+| Coronally displaced flap | A way to prevent epithelial migration `[p1012]` | A way to remove epithelium `[p423]` | **Prevents epithelial downgrowth** by moving the margin away |
+| Osteoinduction | Chemical process by BMPs `[p1016]` | Promotes cementogenesis, osteogenesis and new ligament `[p427]` | **New bone induced by BMPs** in the graft |
+| FDBA fill | Over 50% in 67% of defects `[p1019]` | Average 50% `[p429]` | **50% or more** in about two-thirds of defects |
+| Xenografts | Bio-Oss in successful use `[p1020]` | "not used any longer" `[p429]` | **In current use** (deproteinized bovine bone, Bio-Oss) |
 | Emdogain vehicle | Polypropylene liquid `[p1015]` | Propylene liquid `[p426]` | As printed |
-| GTR contraindication | Not given | Thickness of attached gingiva "< 5 mm" `[p424]` | Probable misprint |
-| Alloplastic graft, glossary | Not given | One entry repeats the allograft definition `[p574]` | Misprint |
+| GTR contraindication | Not given | Thickness of attached gingiva "< 5 mm" `[p424]` | **Thin, narrow attached gingiva**; "5 mm" cannot be right |
+| Alloplastic graft, glossary | Not given | One entry repeats the allograft definition `[p574]` | **Synthetic, inert graft material** |
 
 
-#### 44. Surgical Therapy, Ch 68 Furcation Involvement: Numbers & Conflicts
+#### 44. Surgical Therapy, Ch 68 Furcation Involvement: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63142,13 +63153,13 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Hemisection | Splitting a two-rooted tooth; same as bicuspidization `[p1036]` | Removal of a root with its part of the crown `[p470]`; glossary prints both `[p583]` | State both |
-| Enamel projections | 8.6% to 28.6% of molars `[p1034]` | About 15% of molars `[p466]` | Both kept |
-| Resection range | Grade II to IV `[p1035]` | Class II or III `[p470]`; also "severe grades II to IV" `[p470]` | Both kept |
+| Enamel projections | 8.6% to 28.6% of molars `[p1034]` | About 15% of molars `[p466]` | **About 15%** (range 8.6 to 28.6%) |
+| Resection range | Grade II to IV `[p1035]` | Class II or III `[p470]`; also "severe grades II to IV" `[p470]` | **Grades II to IV** |
 | Tarnow and Fletcher | Named only `[p1033]` | 7 mm falls in both B and C `[p467]` | As printed |
 | Tunnel preparation | Not described in this chapter | Not performed anymore `[p470]`, yet listed as an osteoplasty indication `[p418]` | Differs inside ECP |
 
 
-#### 45. Surgical Therapy, Ch 69 Periodontal Plastic Surgery: Numbers & Conflicts
+#### 45. Surgical Therapy, Ch 69 Periodontal Plastic Surgery: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63165,13 +63176,13 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 |---|---|---|---|
 | Strip width | 3-5 mm `[p1050]` | About 1 mm `[p438]` | State both |
 | Double-papilla flap | Results often poor `[p1058]` | Predictability fairly good `[p445]` | State both |
-| Palatal incision, connective tissue graft | 5-6 mm from margin `[p1060]` | 2-3 mm `[p450]` | Both kept |
-| Frenotomy | Incision `[p1063]` | Incision and relocation `[p456]` | Both kept |
-| Coronal flap | Mucoperiosteal `[p1058]` | Split at the ends, full apical to the recession `[p449]` | Both kept |
-| Free gingival graft on roots | Predictable coverage `[p1056]` | Lacks predictability `[p434]` | Both kept |
+| Palatal incision, connective tissue graft | 5-6 mm from margin `[p1060]` | 2-3 mm `[p450]` | **2-3 mm from the margin** |
+| Frenotomy | Incision `[p1063]` | Incision and relocation `[p456]` | **Incision and relocation**; frenectomy removes the whole frenum |
+| Coronal flap | Mucoperiosteal `[p1058]` | Split at the ends, full apical to the recession `[p449]` | **Split-full-split**, or full thickness when the tissue is thin |
+| Free gingival graft on roots | Predictable coverage `[p1056]` | Lacks predictability `[p434]` | **Less predictable** than a connective tissue graft |
 
 
-#### 46. Surgical Therapy, Ch 70 Recent Advances: Numbers & Conflicts
+#### 46. Surgical Therapy, Ch 70 Recent Advances: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63188,13 +63199,13 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Microsutures | 6-0 to 9-0 `[p1073]` | 7-0 to 10-0 `[p534]` | State both |
-| Useful loupe power | 3x to 4x `[p1071-p1072]` | Periodontists 3.5x-4.5x `[p533]` | Both kept |
-| CO2, Nd:YAG, diode | High power `[p1075]` | Printed beside soft, low output `[p540]` | Both kept |
-| Helium-neon wavelength | 637 nm `[p1075]` | 633 nm `[p535]` | Both kept |
-| Status of lasers | Not fully recommended `[p1070]` | Instrument of choice in many uses `[p539]` | Both kept |
+| Useful loupe power | 3x to 4x `[p1071-p1072]` | Periodontists 3.5x-4.5x `[p533]` | **3x to 4.5x** |
+| CO2, Nd:YAG, diode | High power `[p1075]` | Printed beside soft, low output `[p540]` | **High power** |
+| Helium-neon wavelength | 637 nm `[p1075]` | 633 nm `[p535]` | **633 nm** (632.8) |
+| Status of lasers | Not fully recommended `[p1070]` | Instrument of choice in many uses `[p539]` | **An adjunct**, not a replacement for scaling and root planing |
 
 
-#### 47. Etiology, Ch 9 Microbiology and Dental Plaque: Numbers & Conflicts
+#### 47. Etiology, Ch 9 Microbiology and Dental Plaque: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63211,20 +63222,20 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Species in the mouth | More than 500 `[p175, p177]`; at least 600 `[p192]` | About 400 `[p98]` | Conflict, also inside CCP |
-| Microcolonies | Nonrandomly distributed `[p178]` | Randomly distributed `[p92]` | Both kept |
-| Bacterial share | Not stated | 70-80% of plaque `[p94]`; 15-20% of biofilm `[p92]` | Conflict inside ECP |
+| Species in the mouth | More than 500 `[p175, p177]`; at least 600 `[p192]` | About 400 `[p98]` | **More than 500 in all** (about 400 in the pocket) |
+| Microcolonies | Nonrandomly distributed `[p178]` | Randomly distributed `[p92]` | **Nonrandomly distributed** |
+| Bacterial share | Not stated | 70-80% of plaque `[p94]`; 15-20% of biofilm `[p92]` | **70-80% of plaque solids are bacteria**; 15-20% is the cell share of a biofilm by volume |
 | Green complex | *E. corrodens*, Aa serotype a, *Capnocytophaga* `[p183]` | *Fusobacterium, Prevotella, Campylobacter* `[p100]` | ECP prints no orange row |
-| Red complex motility | *P. gingivalis, T. forsythia* nonmotile `[p201]` | Headed "motile" `[p100]`; *P. gingivalis* nonmotile `[p102]` | Both kept |
-| Corncob core | *B. matruchotii* or *Actinomyces* `[p183]` | *F. nucleatum* `[p96]` | Both kept |
-| Primary colonizers | Streptococci, cocci `[p181]` | Cocci `[p94]`; key says rods `[p106]` | ECP key disagrees with text |
-| Age and plaque rate | No influence `[p188]` | Influences `[p93]` | Conflict kept |
-| *P. micros* | Coccus, obligate anaerobe `[p202]` | Oval to rod, microaerophilic `[p104]` | Both kept |
+| Red complex motility | *P. gingivalis, T. forsythia* nonmotile `[p201]` | Headed "motile" `[p100]`; *P. gingivalis* nonmotile `[p102]` | **P. gingivalis and T. forsythia nonmotile**; T. denticola motile |
+| Corncob core | *B. matruchotii* or *Actinomyces* `[p183]` | *F. nucleatum* `[p96]` | **A rod or filament** with cocci around it |
+| Primary colonizers | Streptococci, cocci `[p181]` | Cocci `[p94]`; key says rods `[p106]` | **Gram-positive cocci (streptococci)**, with Actinomyces rods |
+| Age and plaque rate | No influence `[p188]` | Influences `[p93]` | **Age has no influence** |
+| *P. micros* | Coccus, obligate anaerobe `[p202]` | Oval to rod, microaerophilic `[p104]` | **Coccus, obligate anaerobe** |
 | *S. mutans* transfer study | On a dental inlay `[p191]` | "Dental implant" `[p101]` | Probable ECP slip |
 | Counts in sulci | 10^3 and 10^8 `[p177]` | Exponents lost in print `[p98]` | Use CCP |
 
 
-#### 48. Etiology, Ch 10 Calculus and Predisposing Factors: Numbers & Conflicts
+#### 48. Etiology, Ch 10 Calculus and Predisposing Factors: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63243,17 +63254,17 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Calcium; phosphorus | 39%; 19% `[p212]` | 27-29%; 16-18% `[p110]` | Both kept |
-| Subgingival hydroxyapatite | Same as supragingival `[p212]` | Less `[p119, key]` | Conflict kept |
-| Theories | Two `[p215]` | Three, with inhibition `[p111]` | Both kept |
-| Restoration factors | Seven `[p216-p217]` | Six `[p112]` | Both kept |
-| Inflammation in smokers | Tends to decrease `[p225]` | More severe gingivitis `[p116]` | Conflict kept |
-| Oral hygiene and calculus | Plaque removal impossible `[p216]` | "Enable" proper hygiene `[p111]` | Probable ECP misprint |
+| Calcium; phosphorus | 39%; 19% `[p212]` | 27-29%; 16-18% `[p110]` | **About 39% and 19%** of the mineral part |
+| Subgingival hydroxyapatite | Same as supragingival `[p212]` | Less `[p119, key]` | **Same as supragingival** |
+| Theories | Two `[p215]` | Three, with inhibition `[p111]` | **Two groups**, mineral precipitation and seeding; inhibition as the third |
+| Restoration factors | Seven `[p216-p217]` | Six `[p112]` | **Use the longer list of seven** |
+| Inflammation in smokers | Tends to decrease `[p225]` | More severe gingivitis `[p116]` | **Less visible bleeding and redness, more destruction** |
+| Oral hygiene and calculus | Plaque removal impossible `[p216]` | "Enable" proper hygiene `[p111]` | **Calculus prevents** proper plaque removal |
 | Calculus inhibitors | Not listed | Diphosphonate listed `[p111]`; key excludes di-phosphates `[p119]` | Triclosan is not in the list |
 | Green stain | Not discussed | Boys 65%, girls 63% `[p118]` | As printed |
 
 
-#### 49. Etiology, Ch 11 Genetic Factors: Numbers & Conflicts
+#### 49. Etiology, Ch 11 Genetic Factors: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63273,12 +63284,12 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 |---|---|---|---|
 | Inheritance of aggressive periodontitis | Recessive: Finland `[CCP p239]` | Dominant: largest United States study `[CCP p239]` | Unsettled |
 | IL-1 genotype and smoking | Risk only in nonsmokers (Kornman) `[CCP p245]` | Risk only in smokers `[CCP p245]` | Unsettled |
-| Family likeness | Shared environment (Hawaii) `[CCP p243]` | Shared genes (twins) `[CCP p243]` | Both kept |
+| Family likeness | Shared environment (Hawaii) `[CCP p243]` | Shared genes (twins) `[CCP p243]` | **Both genes and shared environment** |
 | Segregation analysis | Separate from twin studies `[CCP p235]` | Twin study under the same entry `[ECP p593]` | CCP and ECP differ |
 | HLA-DR4 | More prevalent (Katz) `[CCP p240]` | No association `[CCP p240]` | Unsettled |
 
 
-#### 50. Etiology, Ch 12 Immunity and Inflammation: Numbers & Conflicts
+#### 50. Etiology, Ch 12 Immunity and Inflammation: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63293,21 +63304,21 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Neutrophil size | 9-10 micrometers `[p250]` | 10-15 `[p129]` | Both kept |
-| Complement opsonin | iC3b `[p254]` | C3b `[p123]` | Both kept |
+| Neutrophil size | 9-10 micrometers `[p250]` | 10-15 `[p129]` | **10-15 micrometers** |
+| Complement opsonin | iC3b `[p254]` | C3b `[p123]` | **C3b, and iC3b** after it is cut |
 | Lytic components | C5b-C9 `[p256]` | Text C1-C9; flowchart C5-C9 `[p123]` | ECP differs from itself |
-| Neutrophil granules | Two main types `[p259]` | Three types `[p126]` | Both kept |
-| Azurocidin | Azurophil granule `[p259]` | Specific granule `[p126]` | Conflict kept |
-| IL-4 source | Th2, a CD4 subset `[p264]` | TS (CD8) cells `[p128]` | Conflict kept |
-| IgM as opsonin | No direct opsonization `[p265]` | Less than IgG `[p128]`; more than IgG `[p133]` | Conflict, also inside ECP |
-| IgG2 as opsonin | Yes `[p261]`; no `[p265]` | IgG in general `[p126]` | Conflict inside CCP |
-| IgD | Helps B-cell response `[p265]` | Unknown `[p133]` | Both kept |
-| C3 level | 1.6 mg/ml `[p254]`; 1.2-1.3 `[p255]` | Not stated | Conflict inside CCP |
-| NK cell size | 15 micrometers or more `[p253]`; 8-15 `[p250]` | Not stated | Conflict inside CCP |
+| Neutrophil granules | Two main types `[p259]` | Three types `[p126]` | **Azurophil and specific**; gelatinase granules as the third |
+| Azurocidin | Azurophil granule `[p259]` | Specific granule `[p126]` | **Azurophil granule** |
+| IL-4 source | Th2, a CD4 subset `[p264]` | TS (CD8) cells `[p128]` | **Th2 (CD4) cells** |
+| IgM as opsonin | No direct opsonization `[p265]` | Less than IgG `[p128]`; more than IgG `[p133]` | **Not directly**; it opsonizes through complement |
+| IgG2 as opsonin | Yes `[p261]`; no `[p265]` | IgG in general `[p126]` | **Weak**; IgG1 and IgG3 are the strong opsonins |
+| IgD | Helps B-cell response `[p265]` | Unknown `[p133]` | **B-cell receptor** that helps B-cell responses |
+| C3 level | 1.6 mg/ml `[p254]`; 1.2-1.3 `[p255]` | Not stated | **About 1.2-1.3 mg/ml** |
+| NK cell size | 15 micrometers or more `[p253]`; 8-15 `[p250]` | Not stated | **Large lymphocytes, about 15 micrometers** |
 | Oral species | More than 500 `[p175]` | Over 300 `[p121]`; about 400 `[p98]` | All kept |
 
 
-#### 51. Etiology, Ch 13 Host-Microbe Interaction: Numbers & Conflicts
+#### 51. Etiology, Ch 13 Host-Microbe Interaction: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63325,16 +63336,16 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Endotoxin name | LPS `[p273]` | LOS, "previously termed" LPS `[p163]` | Both kept |
-| TGF-beta and bone | Inhibits osteoclast formation `[p280]` | Listed as a bone-resorbing agent `[p164]` | Conflict kept |
+| Endotoxin name | LPS `[p273]` | LOS, "previously termed" LPS `[p163]` | **LPS**; LOS is the short-chain form in many oral species |
+| TGF-beta and bone | Inhibits osteoclast formation `[p280]` | Listed as a bone-resorbing agent `[p164]` | **Inhibits resorption** |
 | Bacterial collagenase | Not a major factor in progression `[p279]` | Listed among enzymes that contribute `[p163]` | Emphasis differs |
-| First colonizer on the tooth | A. viscosus and P. gingivalis `[p269]` | A. viscosus `[p163]` | Both kept |
+| First colonizer on the tooth | A. viscosus and P. gingivalis `[p269]` | A. viscosus `[p163]` | **Streptococci and Actinomyces**; P. gingivalis comes later |
 | Phagocytosis receptor and opsonin | iC3b through CR3, IgG `[p277]` | Not stated in this chapter | See Ch 12 |
 | IL-10 | Depresses inflammation `[p280]` | B cells to plasma cells; lowers monocyte response `[p166]` | Agree in part |
-| IgG2 | Dominant antibody in LAP `[p284]` | Not stated | See Ch 12 for the opsonin conflict |
+| IgG2 | Dominant antibody in LAP `[p284]` | Not stated | See Ch 12 for its opsonin role |
 
 
-#### 52. Etiology, Ch 14 Smoking: Numbers & Conflicts
+#### 52. Etiology, Ch 14 Smoking: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63352,17 +63363,17 @@ The **ECP Reference** has no matching chapter in this batch, so no conflict aris
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Heavy smoker | 20 or more a day `[p295]` | More than 20 `[p177]` | Both kept |
-| Light smoker | 19 or fewer `[p295]` | Less than 19 `[p177]` | Both kept |
-| Overall risk | 4 times; range 1.5 to 7.3 `[p292]` | 2 to 6 times (key) `[p179]` | Both kept |
+| Heavy smoker | 20 or more a day `[p295]` | More than 20 `[p177]` | **20 or more a day** |
+| Light smoker | 19 or fewer `[p295]` | Less than 19 `[p177]` | **19 or fewer a day** |
+| Overall risk | 4 times; range 1.5 to 7.3 `[p292]` | 2 to 6 times (key) `[p179]` | **2 to 6 times** |
 | Pathogen named | Eikenella nodatum `[p293]` | Eubacterium nodatum `[p176]` | CCP name probably a slip |
-| Fusobacterium line | F. nucleatum ss. vincentii `[p293]` | F. nucleatum and Borrelia vincentii `[p176]` | Both kept |
-| Deep pockets | Raised in the table; no difference at 4 mm or more in the text `[p293]` | Raised `[p177]` | Conflict inside CCP |
+| Fusobacterium line | F. nucleatum ss. vincentii `[p293]` | F. nucleatum and Borrelia vincentii `[p176]` | **F. nucleatum**, raised in smokers |
+| Deep pockets | Raised in the table; no difference at 4 mm or more in the text `[p293]` | Raised `[p177]` | **More deep pockets in smokers** |
 | Hygiene | Rate of plaque unchanged `[p293]` | Rate unchanged, yet poorer hygiene `[p177, p178]` | Rate is not amount |
-| Refractory periodontitis | No longer a class `[p296]` | Term still used `[p176]` | Both kept |
+| Refractory periodontitis | No longer a class `[p296]` | Term still used `[p176]` | **No longer a separate class** since 1999 |
 
 
-#### 53. Etiology, Ch 15 Molecular Biology: Numbers & Conflicts
+#### 53. Etiology, Ch 15 Molecular Biology: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63380,15 +63391,15 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | One statement | Other statement | Note |
 |---|---|---|---|
-| TLR-3 ligand | Double-stranded RNA `[p300]` | CpG DNA also `[p305]` | Both kept |
+| TLR-3 ligand | Double-stranded RNA `[p300]` | CpG DNA also `[p305]` | **Double-stranded RNA**; CpG DNA is the TLR-9 ligand |
 | TLR for P. gingivalis LPS | TLR-2 `[p300]` | TLR-4 in earlier fibroblast data `[p300]` | Newer data favor TLR-2 |
 | CD14 on gingival fibroblasts | Absent, soluble CD14 used `[p300]` | Membrane CD14 present `[p301]` | Heterogeneous cells |
 | Cementoblast RANKL under LPS | Listed as a mediator `[p304]` | Decreased `[p304]` | Table against text |
 | TGF-beta and GM-CSF | Proinflammatory `[p306]` | Antiinflammatory `[p306]` | In both lists |
-| Systemic agent in diabetics | "MMP administration" `[p309]` | MMP inhibitors `[p309]` | Probable misprint |
+| Systemic agent in diabetics | "MMP administration" `[p309]` | MMP inhibitors `[p309]` | **MMP inhibitor** (low-dose doxycycline) |
 
 
-#### 54. Etiology, Ch 16 Host Modulation Concept: Numbers & Conflicts
+#### 54. Etiology, Ch 16 Host Modulation Concept: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63402,13 +63413,13 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | Other view | Note |
 |---|---|---|---|
-| PST test | Periodontal screening test `[p319]` | Periodontitis susceptibility trait test `[ECP p330]` | Both kept |
+| PST test | Periodontal screening test `[p319]` | Periodontitis susceptibility trait test `[ECP p330]` | **IL-1 genotype test** for susceptibility |
 | Severe periodontitis | 14% and 23% by age `[p321]` | 8% to 15% of Western adults `[CCP p853]` | Different surveys |
-| IL-1 beta after root planing | No change `[p320]` | Decreases after therapy `[CCP p307]` | Conflict inside CCP |
+| IL-1 beta after root planing | No change `[p320]` | Decreases after therapy `[CCP p307]` | **Falls after successful therapy** |
 | Adjunct on prostaglandins | NSAIDs and low-dose doxycycline `[p319]` | See the drugs in Ch 53 | Figure 16-3 |
 
 
-#### 55. Periodontal Medicine, Ch 17 Systemic Disorders & Stress: Numbers & Conflicts
+#### 55. Periodontal Medicine, Ch 17 Systemic Disorders & Stress: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63429,18 +63440,18 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Definition of diabetes | Chronic hyperglycemia `[p325]` | Glucose intolerance `[p149]` | Both kept |
+| Definition of diabetes | Chronic hyperglycemia `[p325]` | Glucose intolerance `[p149]` | **Chronic hyperglycemia** from lack of insulin or resistance to it |
 | Diabetes prevalence | 5.9% `[p325]`; 5% to 9% `[p347]` | Not stated | Differs inside CCP |
-| AGE flowchart start | Hyperglycemia `[p327]` | "Chronic hypoglycemia" `[p150]` | ECP misprint |
-| Pregnancy organism | P. intermedia `[p329]` | Bacteroides melaninogenicus (key) `[p154]` | Both kept |
+| AGE flowchart start | Hyperglycemia `[p327]` | "Chronic hypoglycemia" `[p150]` | **Chronic hyperglycemia** |
+| Pregnancy organism | P. intermedia `[p329]` | Bacteroides melaninogenicus (key) `[p154]` | **Prevotella intermedia** (old name Bacteroides melaninogenicus ss. intermedius) |
 | Vitamin C mechanisms | Several lack evidence `[p343-p344]` | Listed without limits `[p145]` | Emphasis differs |
-| Vitamin D radiograph | Seen in osteomalacic animals `[p342]` | Given as the general sign `[p146]` | Both kept |
+| Vitamin D radiograph | Seen in osteomalacic animals `[p342]` | Given as the general sign `[p146]` | **Ground-glass bone, lost lamina dura**; shown in animals |
 | Papillon-Lefevre neutrophils | No significant change `[p339]` | Not stated | CCP also lists it as secondary neutrophil impairment `[p337]` |
-| Chediak-Higashi | Aggressive periodontitis `[p338]` | Severe gingival inflammation `[p148]` | Both kept |
+| Chediak-Higashi | Aggressive periodontitis `[p338]` | Severe gingival inflammation `[p148]` | **Severe inflammation with early aggressive bone loss** |
 | Sex hormones and teeth | Mobility unchanged in menstruation `[p328]` | Not stated | Raised in pregnancy |
 
 
-#### 56. Periodontal Medicine, Ch 18 Periodontal Infection & Systemic Health: Numbers & Conflicts
+#### 56. Periodontal Medicine, Ch 18 Periodontal Infection & Systemic Health: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63461,15 +63472,15 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| COPD longitudinal study | More than **1100** men `[p364]` | More than **100** men `[p174]` | Both kept; ECP probably dropped a digit |
-| Nosocomial pneumonia | Oral hygiene lowers it, five trials `[p366]` | No published study shows more risk in periodontal disease `[p174]` | Different questions; both kept |
+| COPD longitudinal study | More than **1100** men `[p364]` | More than **100** men `[p174]` | **More than 1100 men**; ECP dropped a digit |
+| Nosocomial pneumonia | Oral hygiene lowers it, five trials `[p366]` | No published study shows more risk in periodontal disease `[p174]` | **Oral hygiene lowers the risk** |
 | COPD | Evidence insufficient `[p365]` | To be confirmed by further research `[p174]` | Agree in effect |
-| Origin of the theory | William Hunter, 1900 `[p353]` | W. D. Miller and Hunter `[p169]` | Both kept |
+| Origin of the theory | William Hunter, 1900 `[p353]` | W. D. Miller and Hunter `[p169]` | **Miller, 1891, then Hunter, 1900** |
 | TNF-alpha and PGE2 paragraph | Under pregnancy `[p363]` | Printed under stroke `[p173]` | ECP misplaced |
 | CHD causality | Unclear `[p356]` | Studies "support the concept" of a risk factor `[p170]` | CCP also prints this sentence |
 
 
-#### 57. Periodontal Medicine, Ch 19 Oral Malodor: Numbers, Tests & Conflicts
+#### 57. Periodontal Medicine, Ch 19 Oral Malodor: Numbers, Tests & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63488,16 +63499,16 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Oral origin | 85% `[p370, p378]` | At least 90% `[p157]` | Both kept |
+| Oral origin | 85% `[p370, p378]` | At least 90% `[p157]` | **About 85 to 90%** |
 | Organoleptic scale | 0 to 5 `[p374]` | 1 to 5 `[p158]` | Say which scale you use |
-| Halitophobia | Imaginary breath odor `[p371]` | Belief that persists after treatment `[p157]` | Both kept |
-| Preparation | 4 hours fasting for Halimeter `[p375]` | 2 hours without eating for tests `[p158]` | Both kept |
+| Halitophobia | Imaginary breath odor `[p371]` | Belief that persists after treatment `[p157]` | **Belief in bad breath that is not there and persists after treatment** |
+| Preparation | 4 hours fasting for Halimeter `[p375]` | 2 hours without eating for tests `[p158]` | **Fast 4 hours** for the Halimeter; at least 2 for others |
 | Halimeter and mercaptan | Measures both sulfides `[p375]` | Mercaptan not easily recorded `[p158]` | Differs |
 | Kidney odor | Ammonium-like `[p373]`; fish `[p375]` | Fish `[p157]` | Differs inside CCP |
 | Odor power | Text: others need 25 to 100 times `[p373]` | Not stated | CCP Table 19-1 gives butyrate 10, skatole 8 `[p374]` |
 
 
-#### 58. Diagnosis, Ch 35 Clinical Diagnosis: Numbers, Codes & Conflicts
+#### 58. Diagnosis, Ch 35 Clinical Diagnosis: Numbers, Codes & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63516,12 +63527,12 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 |---|---|---|---|
 | Survey films | Text: at least 14 + 4; Figure 35-1: 16 + 4 `[p582-p583]` | IOPA, OPG `[p304]` | Differs inside CCP |
 | Probe in healthy sulcus | Two thirds (dogs); Figure 35-18: one-third to half `[p592]` | Not stated | Differs inside CCP |
-| Types of periodontitis | Chronic, aggressive, prepubertal, LAP, NUP `[p581]` | Chronic adult, aggressive, refractory/recurrent `[p304]` | Both kept |
+| Types of periodontitis | Chronic, aggressive, prepubertal, LAP, NUP `[p581]` | Chronic adult, aggressive, refractory/recurrent `[p304]` | **AAP 1999:** chronic, aggressive, systemic, necrotizing |
 | Best seen on radiographs alone | Early abscess shows no change `[p597]` | Key: periodontal abscess `[p308]` | ECP key doubtful |
-| Furcation grades | See Ch 68 | "I, II, III and V" `[p304]` | ECP misprint likely |
+| Furcation grades | See Ch 68 | "I, II, III and V" `[p304]` | **I, II, III and IV** |
 
 
-#### 59. Diagnosis, Ch 36 Radiographic Aids: Numbers & Conflicts
+#### 59. Diagnosis, Ch 36 Radiographic Aids: Numbers & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63534,14 +63545,14 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Crest to cementoenamel junction | **2 mm** by consensus `[p603]` | **0.4 to 1.9 mm** `[p324]` | Both kept |
+| Crest to cementoenamel junction | **2 mm** by consensus `[p603]` | **0.4 to 1.9 mm** `[p324]` | **Up to 2 mm** is normal |
 | Loss before it shows | 0.5 to 1.0 mm of cortex `[p604]` | 30% to 60% of mineral `[p323]` | Different measures |
 | Crestal lamina dura lost | No diagnostic relevance `[p607]` | First radiographic sign, key `[p331-p332]` | CCP also lists it as the earliest change `[p605]` |
-| Best judged on radiographs alone | Abscess not reliable `[p608]` | Root length `[p332]`; abscess `[p308]` | The two ECP keys disagree |
+| Best judged on radiographs alone | Abscess not reliable `[p608]` | Root length `[p332]`; abscess `[p308]` | **Root length** (amount of bone and root support) |
 | Digital xerography advantage | Not covered | Less expensive, edge enhancement `[p324]` | ECP only |
 
 
-#### 60. Diagnosis, Ch 37 Advanced Techniques: Numbers, Kits & Conflicts
+#### 60. Diagnosis, Ch 37 Advanced Techniques: Numbers, Kits & Settled Answers
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -63559,7 +63570,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Bone loss before it shows | Over 30% of crestal bone mass `[p625]` | 30% to 60% of mineral `[p323]` | Both kept |
+| Bone loss before it shows | Over 30% of crestal bone mass `[p625]` | 30% to 60% of mineral `[p323]` | **30% or more of the mineral** |
 | Meaning of DSR | Diagnostic subtraction radiography `[p626]` | Digital subtraction radiography `[p325]` | Same letters, different terms |
 | New bone in subtraction | Light in text `[p625]`; dark in Figure 37-11 `[p629]` | Light `[p325]` | Follow light = gain |
 | Culture detection limit | 1,000 to 10,000 `[p629]`; 10,000 to 100,000 `[p635]` | Not stated | Differs inside CCP |
@@ -63567,7 +63578,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Perioscan targets | T. forsythia, P. gingivalis, T. denticola, Capnocytophaga `[p631]` | Two different lists `[p326, p330]` | ECP Table 32.1 names A. actinomycetemcomitans |
 
 
-#### 61. Diagnosis, Ch 38 Risk: Terms, Evidence & Conflicts
+#### 61. Diagnosis, Ch 38 Risk: Terms, Evidence & Settled Answers
 
 | Term | One line | Examples | Source |
 |---|---|---|---|
@@ -63598,7 +63609,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 - ECP has no chapter on this; it prints only the question `[ECP p308]`.
 
 
-#### 63. Diagnosis, Ch 40 Prognosis: Types, Numbers & Conflicts
+#### 63. Diagnosis, Ch 40 Prognosis: Types, Numbers & Settled Answers
 
 | Type | Bone | Furcation | Source |
 |---|---|---|---|
@@ -63619,7 +63630,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Smoker, severe disease | Poor to hopeless `[p656]` | Range not given; upgrade "poor to fair" on quitting `[p311]` | CCP is fuller |
-| When surgery cannot be done | Questionable because of the patient's health in general `[p658]` | Uncontrolled diabetes `[p311]` | Both kept |
+| When surgery cannot be done | Questionable because of the patient's health in general `[p658]` | Uncontrolled diabetes `[p311]` | **Prognosis becomes questionable** |
 | Severe chronic periodontitis | Downgraded to fair to poor `[p663]` | From fair to poor `[p315]` | Wording differs |
 
 
@@ -63636,11 +63647,11 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Name of Phase I | Nonsurgical `[p667-p668]` | Etiotropic `[p333]` | Same phase |
-| Number of the restorative phase | III in text, II printed in Box 41-1 `[p667-p668]` | III `[p334]` | Misprint in the CCP box |
+| Number of the restorative phase | III in text, II printed in Box 41-1 `[p667-p668]` | III `[p334]` | **Phase III** |
 | Endodontic therapy | In Phase II `[p668]` | Not listed | CCP adds it |
 
 
-#### 65. Diagnosis, Ch 42 Rationale & Healing: Terms, Outcomes & Conflicts
+#### 65. Diagnosis, Ch 42 Rationale & Healing: Terms, Outcomes & Settled Answers
 
 | Term | One line | Source |
 |---|---|---|
@@ -63664,7 +63675,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Systemic antibiotics | Aggressive periodontitis `[p671]` | Text: aggressive `[p337]`; MCQ key: also diabetes and ANUG `[p339]` | Key and text differ |
 
 
-#### 66. Special Patients, Ch 43 The Female Patient: Stages, Drugs & Conflicts
+#### 66. Special Patients, Ch 43 The Female Patient: Stages, Drugs & Settled Answers
 
 | Stage | Hallmark | Action | Source |
 |---|---|---|---|
@@ -63676,7 +63687,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Course of pregnancy gingivitis | Changes rise until 1 month postpartum `[p681]` | Worst by 8th month, less in 9th `[p152]` | Both kept |
+| Course of pregnancy gingivitis | Changes rise until 1 month postpartum `[p681]` | Worst by 8th month, less in 9th `[p152]` | **Starts month 2 to 3, worst at month 8**, falls after birth |
 | Crevicular exudate in menses | Increased exudate `[p678]` | Exudate increased, fluid flow not affected `[p152]` | Wording differs |
 | Treatment around menses | Closer monitoring, rinses, recall `[p678]` | No active treatment `[p152]` | CCP is fuller |
 | Wedge height | 6 inches `[p682]`; 5 to 6 inches `[p705]` | Not given | Differs inside CCP |
@@ -63699,12 +63710,12 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | **Warfarin** | INR under 3.0, 2.0 to 2.5, 1.5 to 2.0 | `[CCP p707]` |
 | **Platelets** | Scaling over 60,000; surgery over 80,000 | `[CCP p708]` |
 
-| Doubtful print or conflict | As printed | Reading |
+| Point to correct | As printed | Correct answer |
 |---|---|---|
-| Emergency-only diastolic | 100 in table `[CCP p691]` | 110 in text `[CCP p692]` |
-| Adrenal crisis sign | Hypertension `[CCP p700]` | Text says vascular collapse: hypotension |
-| Urea nitrogen, creatinine | Do not treat if under 60 or 1.5 `[CCP p701]` | Signs look reversed |
-| Platelets in liver disease | Less than 80,000 `[CCP p707]` | More than 80,000 `[CCP p708]` |
+| Emergency-only diastolic | 100 in table `[CCP p691]` | **110 mm Hg or more** |
+| Adrenal crisis sign | Hypertension `[CCP p700]` | **Hypotension** |
+| Urea nitrogen, creatinine | Do not treat if under 60 or 1.5 `[CCP p701]` | **Do not treat if over 60 or 1.5** |
+| Platelets in liver disease | Less than 80,000 `[CCP p707]` | **Surgery only above 80,000** |
 | Leukemia bleeding | Pressure, topical agents `[CCP p708]` | Peroxide, thrombin, 15 to 20 minutes `[ECP p224]` |
 
 
@@ -63745,9 +63756,9 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Prognosis | Poorer than chronic periodontitis `[p733]` | No longer poor `[p288]` | Both kept |
+| Prognosis | Poorer than chronic periodontitis `[p733]` | No longer poor `[p288]` | **Poorer than chronic periodontitis**, but good when caught early and treated with antibiotics |
 | Full-mouth disinfection steps | Rinse 0.2% 2 minutes; pocket irrigation 1% `[p739]` | Rinse with antimicrobial; home irrigation `[p288]` | CCP gives strengths |
-| Low-dose doxycycline target | Collagenase and gelatinase `[p740]` | "Collagen and gelatinase" `[p294]` | ECP wording is probably a misprint |
+| Low-dose doxycycline target | Collagenase and gelatinase `[p740]` | "Collagen and gelatinase" `[p294]` | **Collagenase and gelatinase** |
 
 
 #### 70. Emergencies, Ch 47 Acute Gingival Disease: Doses, Days & Steps
@@ -63764,11 +63775,11 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Amoxicillin in NUG | 500 mg every 6 hours, 10 days `[p747]` | 500 mg thrice daily `[p233]` | Both kept |
-| Metronidazole in NUG | 500 mg twice daily, 7 days `[p747]` | 200 or 400 mg twice daily, 7 days `[p233]` | Both kept |
-| Interdental cleaning, first visit | Floss and interdental cleaners painful `[p747]` | Interdental aids recommended `[p233]` | Both kept |
+| Amoxicillin in NUG | 500 mg every 6 hours, 10 days `[p747]` | 500 mg thrice daily `[p233]` | **500 mg three times daily**, only with systemic signs |
+| Metronidazole in NUG | 500 mg twice daily, 7 days `[p747]` | 200 or 400 mg twice daily, 7 days `[p233]` | **400 to 500 mg twice daily for 7 days** |
+| Interdental cleaning, first visit | Floss and interdental cleaners painful `[p747]` | Interdental aids recommended `[p233]` | **Avoid at the painful stage**; add it once pain settles |
 | Visits in NUG | Three `[p746-p747]` | Five `[p233]` | ECP splits follow-up |
-| Acyclovir course | 7 days `[p751]` | 5 to 7 days `[p235]` | Both kept |
+| Acyclovir course | 7 days `[p751]` | 5 to 7 days `[p235]` | **7 days** |
 
 
 #### 71. Emergencies, Ch 48 Periodontal Abscess: Tests, Doses & Steps
@@ -63787,10 +63798,10 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Amoxicillin loading dose | 1.0 g `[p758]` | None printed `[p264]` | Both kept |
+| Amoxicillin loading dose | 1.0 g `[p758]` | None printed `[p264]` | **1.0 g, then 500 mg three times daily for 3 days** |
 | Azithromycin | 1.0 g, then 500 mg four times a day `[p758]` | 500 mg four times a day `[p264]`; once a day in NUG `[p233]` | Extra: once a day is usual |
-| Pulp in periodontal abscess | Vital `[p757]` | Vital or sometimes nonvital `[p214]` | Both kept |
-| Residual gingival lesion | Surgical access `[p759]` | Curettage or localized gingivectomy `[p214]` | Both kept |
+| Pulp in periodontal abscess | Vital `[p757]` | Vital or sometimes nonvital `[p214]` | **Usually vital** |
+| Residual gingival lesion | Surgical access `[p759]` | Curettage or localized gingivectomy `[p214]` | **Surgical access and removal of the cause** |
 
 
 #### 72. Periodontal-Restorative, Ch 71 Preparing the Periodontium: Sequence & Numbers
@@ -63809,7 +63820,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Order in preprosthetic surgery | Crown lengthening third, ridge reconstruction fourth `[p1080]` | Ridge reconstruction third, crown lengthening fourth `[p510]` | Both kept |
+| Order in preprosthetic surgery | Crown lengthening third, ridge reconstruction fourth `[p1080]` | Ridge reconstruction third, crown lengthening fourth `[p510]` | **Crown lengthening before ridge reconstruction** |
 | When to recontour bone | Text: inadequate gingiva "and" less than 3 mm; legend: "or" `[p1085]` | Not covered | Either finding is enough |
 
 
@@ -63831,11 +63842,11 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Definition of biologic width | Space occupied by healthy gingival tissues above bone `[p1091]` | Soft tissue attachment between sulcus base and crest `[p511]` | Both kept |
+| Definition of biologic width | Space occupied by healthy gingival tissues above bone `[p1091]` | Soft tissue attachment between sulcus base and crest `[p511]` | **Junctional epithelium plus connective tissue attachment**, about 2 mm |
 | Rule 1 depth | 0.5 mm below the crest `[p1094]` | "Below gingival tissue crest", no figure `[p511]` | 0.5 mm limit given elsewhere in ECP |
-| Undercontoured crown | No adverse effect `[p1098]` | "Considered ideal" `[p512]` | Both kept |
+| Undercontoured crown | No adverse effect `[p1098]` | "Considered ideal" `[p512]` | **Safer than an overcontoured crown** |
 | Ridge-lap undersurface | Concave in text, convex in a legend `[p1101]` | Convex `[p512]` | Concave fits a saddle form |
-| Pontic contact with mucosa | Accepted if smooth and convex `[p1101]` | Avoid or keep minimal `[p513]` | Both kept |
+| Pontic contact with mucosa | Accepted if smooth and convex `[p1101]` | Avoid or keep minimal `[p513]` | **Light, smooth, convex and cleanable** |
 | Equigingival margin and plaque | Old concern, not valid `[p1090-p1091]` | Text agrees `[p511]`; MCQ 4 treats "will retain more plaque" as correct `[p513]` | ECP text and key differ |
 
 
