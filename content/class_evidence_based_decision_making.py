@@ -10,7 +10,7 @@ Essay topics:
 2. Levels and Sources of Evidence, Systematic versus Literature Reviews, Appraisal and Outcome Evaluation
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**."""
+_NO_PAPERS = """No past question papers were available for this topic, and **ECP Reference** has no chapter on this topic; every wording below is **predicted**."""
 
 CHAPTERS = [
     {
@@ -200,7 +200,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 | Limits: English, Practice Guideline | 5 |
 | Limits: English, Randomized Controlled Trial | 2 (one compares clindamycin with erythromycin) |
 
-- **Conflict inside CCP, kept:** the text says the search narrowed to **39** articles `[CCP p56, p58]`; the figure shows **42** `[CCP p57]`.
+- **Answer: 39 articles**, as the text says `[CCP p56, p58]`; the figure shows **42** `[CCP p57]`.
 - **Outcome:** clindamycin was identified as the antibiotic of choice for this patient; **erythromycin is not recommended by the American Heart Association** as an alternative in penicillin allergy `[CCP p60]`.
 - **Extra (not in the source):** this reflects the guideline of the book's time (1997). The AHA has since stopped recommending clindamycin for dental prophylaxis (2021 statement); check the current guideline before prescribing."""
             },

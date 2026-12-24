@@ -16,7 +16,7 @@ Essay topics:
 7. Splints in Periodontal Therapy
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted."""
 
 CHAPTERS = [
     {
@@ -654,7 +654,7 @@ Source: `[CCP p1099]`.
 Source: `[CCP p1101-p1103; ECP p512-p513]`.
 
 - Cleaning: draw **floss mesiodistally** along the undersurface; its shape decides the ease.
-- **Ridge-lap surface, print conflict:** the CCP text calls it **concave** (p1101, p1103), while the legend of Figure 72-37 and ECP call the entire surface **convex** (CCP p1101; ECP p512). Concave is consistent with a saddle over a convex ridge."""
+- **Ridge-lap surface: concave**, which is why it cannot be cleaned. The CCP text calls it **concave** (p1101, p1103), while the legend of Figure 72-37 and ECP call the entire surface **convex** (CCP p1101; ECP p512). Concave is consistent with a saddle over a convex ridge."""
             },
             {
                 "title": "3. Making the Receptor Site for an Ovate Pontic",

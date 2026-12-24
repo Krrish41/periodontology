@@ -598,7 +598,7 @@ Source: `[CCP p453-p454 Table 26-1]` (read from the page images)."""
 - **Causes:** (1) **herpes simplex**, (2) **mycoplasma**, (3) **drugs** (sulfonamides, penicillins, phenylbutazone, phenytoin).
 - **Oral lesions** in **over 70%** of patients with skin involvement; rarely mouth only; multiple large shallow painful ulcers with red borders, entire mucosa in about **20%**; buccal mucosa and tongue most, then labial mucosa; floor, palate and gingiva less; rarely gingiva only; **hemorrhagic crusting of the vermilion** aids diagnosis.
 - **Histology:** liquefaction of upper epithelium, intraepithelial microvesicles **without acantholysis**, acanthosis, pseudoepitheliomatous hyperplasia, **necrotic keratinocytes**, basement membrane degeneration, dense infiltrate, edema, vascular dilation, deep perivascular chronic infiltrate with some neutrophils and eosinophils.
-- **IF negative** (value in ruling out others). ECP Table 22.1 lists DIF fibrin, C3 and cytoid bodies at BMZ `[ECP p252]`; both kept.
+- **IF negative** (value in ruling out others). ECP Table 22.1 lists DIF fibrin, C3 and cytoid bodies at BMZ `[ECP p252]`. **Answer: in lichen planus look for shaggy fibrin at the basement membrane zone.**
 - **Treatment:** no specific therapy; may resolve; mild: systemic and local **antihistamines**, topical anesthetics, debridement with an oxygenating agent; severe: **corticosteroids** (controversial). ECP: steroids; **acyclovir** for HSV-associated cases `[ECP p252]`."""
             },
             {

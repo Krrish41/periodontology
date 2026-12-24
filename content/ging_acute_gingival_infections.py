@@ -470,7 +470,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
 - **Etiology:** unknown; genetic predisposition, hematinic deficiency, immunologic abnormality, stress, food allergy, GI disorders; predisposing: hormonal disturbance, trauma, **cessation of smoking**, menstruation.
 - **Treatment:** topical lignocaine and benzocaine (mild); topical steroids **triamcinolone, clobetasol** (severe); systemic colchicine, pentoxifylline, dapsone, short bursts of systemic steroids, thalidomide.
 
-[NOTE] **Size and healing differ between the books:** CCP small ulcers 0.5-1 cm healing 7-10 days `[CCP p440]`; ECP minor aphthae under 5 mm healing 10-14 days `[ECP p235]`. Both kept."""
+[NOTE] **Size and healing differ between the books:** CCP small ulcers 0.5-1 cm healing 7-10 days `[CCP p440]`; ECP minor aphthae under 5 mm healing 10-14 days `[ECP p235]`. **Answer: minor aphthae are under 1 cm and heal in 7 to 14 days without a scar.**"""
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",

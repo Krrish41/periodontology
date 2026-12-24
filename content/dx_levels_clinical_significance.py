@@ -9,7 +9,7 @@ Essay topic:
 1. Levels of Clinical Significance: Tangible and Intangible Benefits, Size of Effect and the Four Levels
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. The question marked (ECP p308) is printed at the end of ECP Chapter 29 (each asterisk there means one repetition in examinations); the rest are predicted. ECP has no text on this subject, so every fact here is from CCP."""
+_NO_PAPERS = """No past question papers were available for this topic. The question marked (ECP p308) is printed at the end of ECP Chapter 29 (each asterisk there means one repetition in examinations); the rest are predicted. ECP has no text on this subject, so every fact here is from CCP."""
 
 CHAPTERS = [
     {

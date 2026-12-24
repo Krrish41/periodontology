@@ -11,7 +11,7 @@ Essay topics:
 3. Maintenance of Implants and Special Recall Patients
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked (Printed) come from the review list of the ECP Reference, where a star means repeated in examinations; the rest are predicted."""
 
 CHAPTERS = [
     {

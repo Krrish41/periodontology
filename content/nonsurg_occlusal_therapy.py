@@ -10,7 +10,7 @@ Essay topics:
 2. Occlusal Therapy: Interocclusal Appliances and Occlusal Adjustment (Coronoplasty)
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {

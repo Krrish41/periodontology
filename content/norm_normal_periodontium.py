@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+                "content": """No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 1. Define gingiva. Describe in detail its macroscopic and microscopic features, including the correlation of clinical and histologic features. (`*` ECP p60; Predicted)
@@ -52,7 +52,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions & Terminology (Verbatim, Both Books)",
-                "content": "**Periodontium** `[ECP p29]`\n> \"tissues investing and supporting the teeth\" (Greek *peri* = \"around\", *odont* = \"tooth\"). Composed of alveolar bone, root cementum, periodontal ligament (supporting tissues), and gingiva (investing tissue).\n\n**Periodontology & Periodontics** `[ECP p29]`\n> \"The clinical science that deals with the periodontium in health and disease is called periodontology. The branch of dentistry concerned with prevention and treatment of periodontal disease is termed periodontics or periodontia.\"\n\n**Dentoperiodontal Unit** `[ECP p34]`\n> \"Periodontium is the functional unit of tissues supporting the tooth including gingiva, the periodontal ligament (PDL), the cementum and the alveolar process. The tooth and periodontium are together called as the dentoperiodontal unit.\"\n\n**Normal Periodontium** `[CCP p108]`\n> \"The normal periodontium provides the support necessary to maintain teeth in function. It consists of four principal components: gingiva, periodontal ligament, cementum, and alveolar bone.\"\n\n**Gingiva** `[CCP p86]`\n> \"The gingiva is the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth.\"\n\n**Gingiva** `[ECP p34]`\n> \"Gingiva is the part of the oral mucosa (masticatory mucosa) that covers the alveolar process of the jaws and surrounds the necks of the teeth.\"\n\n**Marginal (Unattached / Free) Gingiva** `[CCP p86]`\n> \"The marginal, or unattached, gingiva is the terminal edge or border of the gingiva surrounding the teeth in collarlike fashion.\"\n\n**Marginal (Free / Unattached) Gingiva** `[ECP p35]`\n> \"Marginal gingiva is also called free gingiva or unattached gingiva; it can be defined as the terminal edge or border of the gingiva surrounding the teeth in a collar-like fashion.\"\n\n**Gingival Sulcus** `[CCP p86]`\n> \"The gingival sulcus is the shallow crevice or space around the tooth bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva on the other side.\"\n\n**Gingival Sulcus** `[ECP p35]`\n> \"Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium.\"\n\n[NOTE] **Source discrepancy:** `ECP [p35]` prints \"extends *apical* to the junctional epithelium,\" whereas `CCP [p96]` states the sulcus is the \"shallow space that is *coronal* to the attachment of the junctional epithelium.\" Anatomically, the base of the sulcus is formed by the coronal surface of the junctional epithelium.\n\n**Attached Gingiva** `[ECP p35]`\n> \"Attached gingiva can be defined as that part of the gingiva that is firm, resilient and tightly bound to the underlying periosteum of the alveolar bone.\"\n\n**Width of Attached Gingiva** `[CCP p87; ECP p35]`\n> \"It is the distance between the mucogingival junction and the projection on the external surface of the bottom of the gingival sulcus or the periodontal pocket.\" `[CCP p87]` (Should **not** be confused with width of **keratinized gingiva**, which also includes the marginal gingiva.)\n\n**Interdental Gingiva** `[CCP p87]`\n> \"The interdental gingiva occupies the gingival embrasure, which is the interproximal space beneath the area of tooth contact.\"\n\n**Oral Repigmentation** `[CCP p102]`\n> \"Oral repigmentation refers to the clinical reappearance of melanin pigment after a period of clinical depigmentation of the oral mucosa resulting from chemical, thermal, surgical, pharmacologic, or idiopathic factors.\"\n\n**Gingival Recession (Atrophy)** `[CCP p104]`\n> \"Exposure of the tooth by the apical migration of the gingiva is called gingival recession, or atrophy.\""
+                "content": "**Periodontium** `[ECP p29]`\n> \"tissues investing and supporting the teeth\" (Greek *peri* = \"around\", *odont* = \"tooth\"). Composed of alveolar bone, root cementum, periodontal ligament (supporting tissues), and gingiva (investing tissue).\n\n**Periodontology & Periodontics** `[ECP p29]`\n> \"The clinical science that deals with the periodontium in health and disease is called periodontology. The branch of dentistry concerned with prevention and treatment of periodontal disease is termed periodontics or periodontia.\"\n\n**Dentoperiodontal Unit** `[ECP p34]`\n> \"Periodontium is the functional unit of tissues supporting the tooth including gingiva, the periodontal ligament (PDL), the cementum and the alveolar process. The tooth and periodontium are together called as the dentoperiodontal unit.\"\n\n**Normal Periodontium** `[CCP p108]`\n> \"The normal periodontium provides the support necessary to maintain teeth in function. It consists of four principal components: gingiva, periodontal ligament, cementum, and alveolar bone.\"\n\n**Gingiva** `[CCP p86]`\n> \"The gingiva is the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth.\"\n\n**Gingiva** `[ECP p34]`\n> \"Gingiva is the part of the oral mucosa (masticatory mucosa) that covers the alveolar process of the jaws and surrounds the necks of the teeth.\"\n\n**Marginal (Unattached / Free) Gingiva** `[CCP p86]`\n> \"The marginal, or unattached, gingiva is the terminal edge or border of the gingiva surrounding the teeth in collarlike fashion.\"\n\n**Marginal (Free / Unattached) Gingiva** `[ECP p35]`\n> \"Marginal gingiva is also called free gingiva or unattached gingiva; it can be defined as the terminal edge or border of the gingiva surrounding the teeth in a collar-like fashion.\"\n\n**Gingival Sulcus** `[CCP p86]`\n> \"The gingival sulcus is the shallow crevice or space around the tooth bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva on the other side.\"\n\n**Gingival Sulcus** `[ECP p35]`\n> \"Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium.\"\n\n[NOTE] **Answer:** the sulcus is **coronal** to the junctional epithelium. `ECP [p35]` prints \"extends *apical* to the junctional epithelium,\" whereas `CCP [p96]` states the sulcus is the \"shallow space that is *coronal* to the attachment of the junctional epithelium.\" Anatomically, the base of the sulcus is formed by the coronal surface of the junctional epithelium.\n\n**Attached Gingiva** `[ECP p35]`\n> \"Attached gingiva can be defined as that part of the gingiva that is firm, resilient and tightly bound to the underlying periosteum of the alveolar bone.\"\n\n**Width of Attached Gingiva** `[CCP p87; ECP p35]`\n> \"It is the distance between the mucogingival junction and the projection on the external surface of the bottom of the gingival sulcus or the periodontal pocket.\" `[CCP p87]` (Should **not** be confused with width of **keratinized gingiva**, which also includes the marginal gingiva.)\n\n**Interdental Gingiva** `[CCP p87]`\n> \"The interdental gingiva occupies the gingival embrasure, which is the interproximal space beneath the area of tooth contact.\"\n\n**Oral Repigmentation** `[CCP p102]`\n> \"Oral repigmentation refers to the clinical reappearance of melanin pigment after a period of clinical depigmentation of the oral mucosa resulting from chemical, thermal, surgical, pharmacologic, or idiopathic factors.\"\n\n**Gingival Recession (Atrophy)** `[CCP p104]`\n> \"Exposure of the tooth by the apical migration of the gingiva is called gingival recession, or atrophy.\""
             },
             {
                 "title": "3. Three Zones of the Oral Mucosa",
@@ -113,7 +113,7 @@ CHAPTERS = [
                 "title": "9. Marginal (Free) Gingiva",
                 "content": """- Surrounds teeth in collar-like fashion; **~1 mm wide** `[CCP p86]`. Forms soft tissue wall of gingival sulcus; separable from tooth surface with a periodontal probe.
 - **Free gingival groove:** Shallow linear depression demarcating marginal from attached gingiva, roughly corresponding to the bottom of the gingival sulcus / CEJ.
-  - **Conflict:** `CCP [p86]` states present in **~50%** of cases; `ECP [p35]` states present clinically in **30–40%** of adults, most pronounced on buccal surfaces of mandibular incisors and premolars, least seen in mandibular molars and maxillary premolars."""
+  - **Answer: about 50% of cases.** `CCP [p86]` states present in **~50%** of cases; `ECP [p35]` states present clinically in **30–40%** of adults, most pronounced on buccal surfaces of mandibular incisors and premolars, least seen in mandibular molars and maxillary premolars."""
             },
             {
                 "title": "10. Gingival Sulcus",
@@ -270,7 +270,7 @@ CHAPTERS = [
             "State the verbatim definition of Gingiva. (Answer: The gingiva is the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth. [CCP p86])",
             "State the verbatim definition of Marginal Gingiva. (Answer: The marginal, or unattached, gingiva is the terminal edge or border of the gingiva surrounding the teeth in collarlike fashion. [CCP p86])",
             "State the verbatim definition of Gingival Sulcus. (Answer: The gingival sulcus is the shallow crevice or space around the tooth bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva on the other side. [CCP p86])",
-            "State the verbatim definition of Gingival Sulcus. (Answer: Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium. [ECP p35] Note: note conflict: CCP p96 states coronal to JE.)",
+            "State the verbatim definition of Gingival Sulcus. (Answer: Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium. [ECP p35] Say coronal: the sulcus lies coronal to the JE, CCP p96; the printed word apical is a slip in ECP.)",
             "State the verbatim definition of Attached Gingiva. (Answer: Attached gingiva can be defined as that part of the gingiva that is firm, resilient and tightly bound to the underlying periosteum of the alveolar bone. [ECP p35])",
             "State the verbatim definition of Width of Attached Gingiva. (Answer: It is the distance between the mucogingival junction and the projection on the external surface of the bottom of the gingival sulcus or the periodontal pocket. [CCP p87; ECP p35])",
             "State the verbatim definition of Interdental Gingiva. (Answer: The interdental gingiva occupies the gingival embrasure, which is the interproximal space beneath the area of tooth contact. [CCP p87])",
@@ -322,7 +322,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+                "content": """No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 3. Discuss the distribution, anatomy, histology, and clinical importance of the gingival and periodontal ligament fiber groups. (`*` ECP p60)
@@ -401,7 +401,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 - **Light microscopy:** ~**1 µm** wide `[ECP p40]`, **PAS-positive** (glycoproteins/carbohydrates) and **argyrophilic** `[CCP p92]`.
 - **Electron microscopy (basal lamina):** **300–400 Å thick**, ~**400 Å** beneath basal layer `[CCP p92]` (lamina lucida ~**400 Å wide** `[ECP p40]`).
   - **Lamina lucida** (adjacent to basal cells): mainly **laminin** (glycoprotein); hemidesmosomes abut it.
-  - **Lamina densa** (adjacent to CT): **type IV collagen** `[CCP p92; ECP p48]`. *(Conflict: `ECP [p43]` prints "Type II collagen is seen in the basement membrane" — flagged in Conflict Log.)*
+  - **Lamina densa** (adjacent to CT): **type IV collagen** `[CCP p92; ECP p48]`. *(`ECP [p43]` prints type II; the answer is type IV.)*
   - **Anchoring fibrils:** Connect basal lamina to reticular CT fibrils (forming loops around collagen bundles). `CCP [p92]` measures **750 nm in length**; `ECP [p42]` measures **20–40 nm in diameter**.
 - **Functions `[CCP p92; ECP p43]`:** Attachment of epithelium to CT; permeable to fluids / dynamic molecular sieve but barrier to particulate matter; role in embryogenesis and wound/injury response."""
             },
@@ -418,7 +418,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
                 "title": "7. Epithelial Renewal & Gingival Crevicular Fluid (GCF)",
                 "content": """- **Mitotic periodicity:** 24-hour cycle — **highest in morning, lowest in evening** `[CCP p96]`. Higher in nonkeratinized areas and gingivitis; no significant gender difference.
 - **Descending mitotic rate:** Buccal mucosa > hard palate > sulcular epithelium > junctional epithelium > outer marginal gingiva > attached gingiva `[CCP p96]`.
-- **Turnover time conflict:**
+- **Turnover time: gingiva 10-12 days, junctional epithelium 1-6 days** (about 1 month in humans by ECP):
   - `CCP [p96]` (experimental animals): Palate/tongue/cheek **5–6 days**; gingiva **10–12 days**; **junctional epithelium 1–6 days**.
   - `ECP [p40]`: Keratinocyte takes approximately **1 month** to reach the outer epithelial surface and desquamate.
 - **Gingival fluid (sulcular fluid / GCF) `[CCP p97]`:** Transudate (health, very small amount) or exudate (inflammation, increased flow). Contains CT, epithelial, inflammatory cell, serum, and microbial components (potential diagnostic/prognostic biomarker). **Main diffusion route:** basement membrane → wide intercellular spaces of JE → sulcus. **4 functions:** (1) cleanse sulcus; (2) plasma proteins improve epithelial adhesion to tooth; (3) antimicrobial properties; (4) antibody activity."""
@@ -453,7 +453,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | | **Intergingival** | Mesiodistally in attached gingiva adjacent to BM | Support & contour attached gingiva |
 | | **Semicircular** | Mesial to distal surface of same tooth (half circle) | Marginal support |
 | | **Oxytalan** | Present in all periodontal CT | Function yet unknown (CCP: vascular regulation in PDL) |
-| | **Elastin** | Present in gingiva & PDL *(ECP p44; conflicts with ECP p49)*; abundant in alveolar mucosa | Elasticity |
+| | **Elastin** | Present in gingiva & PDL *(ECP p44; mature elastin is absent in the PDL, ECP p49)*; abundant in alveolar mucosa | Elasticity |
 
 ### Cellular Elements & Repair `[CCP p98–p99]`
 - **Fibroblasts:** Preponderant cell (mesenchymal origin); synthesize collagen, elastic fibers, GAGs/glycoproteins; degrade collagen via phagocytosis & collagenases; exhibit **fibroblast heterogeneity**.
@@ -483,7 +483,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | | Transseptal | Cementum to cementum over alveolar crest | Intertooth binding; no bone attachment |
 | *(Page et al.)* | Semicircular / Transgingival | Same tooth mesial→distal / diagonal adjacent tooth | Marginal & intertooth support |
 | **Gingival (ECP)** `[p44]` | **5 Principal:** Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal | Tooth/crest/periosteum/cuff/adjacent tooth | Support gingiva, protect PDL, maintain contact |
-| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(note elastin PDL conflict)* |"""
+| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(no mature elastin in the PDL)* |"""
             },
             {
                 "title": "11. Comparison: Oral vs Sulcular vs Junctional Epithelium",
@@ -508,7 +508,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | | Transseptal | Cementum to cementum over alveolar crest | Intertooth binding; no bone attachment |
 | *(Page et al.)* | Semicircular / Transgingival | Same tooth mesial→distal / diagonal adjacent tooth | Marginal & intertooth support |
 | **Gingival (ECP)** `[p44]` | **5 Principal:** Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal | Tooth/crest/periosteum/cuff/adjacent tooth | Support gingiva, protect PDL, maintain contact |
-| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(note elastin PDL conflict)* |"""
+| *(Secondary — "6" heading, 8 listed)* | Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin | Attached/interdental gingiva & CT | Alignment, contour, elasticity *(no mature elastin in the PDL)* |"""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
@@ -607,7 +607,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
                         "*(Secondary — \"6\" heading, 8 listed)*",
                         "Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin",
                         "Attached/interdental gingiva & CT",
-                        "Alignment, contour, elasticity *(note elastin PDL conflict)*"
+                        "Alignment, contour, elasticity *(no mature elastin in the PDL)*"
                     ]
                 ]
             }
@@ -646,7 +646,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
             "Gingival (CCP) [p97–p98]: Transseptal: course or attachment, and function? (Answer: Cementum to cementum over alveolar crest. Intertooth binding; no bone attachment)",
             "(Page et al.): Semicircular / Transgingival: course or attachment, and function? (Answer: Same tooth mesial→distal / diagonal adjacent tooth. Marginal & intertooth support)",
             "Gingival (ECP) [p44]: 5 Principal: Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal: course or attachment, and function? (Answer: Tooth/crest/periosteum/cuff/adjacent tooth. Support gingiva, protect PDL, maintain contact)",
-            "(Secondary — \"6\" heading, 8 listed): Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin: course or attachment, and function? (Answer: Attached/interdental gingiva & CT. Alignment, contour, elasticity (note elastin PDL conflict))",
+            "(Secondary — \"6\" heading, 8 listed): Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin: course or attachment, and function? (Answer: Attached/interdental gingiva & CT. Alignment, contour, elasticity (no mature elastin in the PDL))",
             "Keratinocytes / Nonkeratinocytes? (Answer: 90% / 10% [ECP p38, p42])",
             "Oral epithelium thickness? (Answer: 0.2–0.3 mm [CCP p92])",
             "Basal lamina thickness / depth? (Answer: 300–400 Å thick, ~400 Å beneath basal layer (LM: ~1 µm) CCP [p92] / ECP [p40])",
@@ -677,7 +677,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+                "content": """No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 2. Describe the structure, cellular composition, principal fiber groups, and functions of the periodontal ligament. (`***` ECP p60)
@@ -709,7 +709,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 - **Radiograph:** Radiolucent lining paralleling root surface `[ECP p46]`. Narrower in permanent than deciduous teeth; **absent in scleroderma** `[ECP p46]` (note: textbook states "absent" on p46; clinically widened PDL is classic in scleroderma — flagged as unsure note in report).
 - **Shape:** **Hourglass** — narrowest at **midroot** (fulcrum / axis of rotation). **Single-rooted teeth:** axis between **apical third and middle third** (also proposed: apex or coronal half of clinical root). **Multirooted teeth:** axis in **interradicular bone / furcation**.
 - **Physiologic mesial migration:** PDL is **thinner on the mesial root surface** than on the distal surface `[CCP p113; ECP p52]`.
-- **Width Conflict:** `CCP [p108]` = ~**0.2 mm** average. `ECP [p46]` = ~**0.25 mm ± 50%** (average range **0.15–0.38 mm**).
+- **Average width: about 0.2 mm.** `CCP [p108]` = ~**0.2 mm** average. `ECP [p46]` = ~**0.25 mm ± 50%** (average range **0.15–0.38 mm**).
 
 **Table 5-1 (Verified visually from `CCP [p113]`, Coolidge 1937 — 172 teeth, 15 human subjects):**
 
@@ -747,7 +747,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 | **Apical** | Irregularly radiating from cementum to bone at apex *(absent on incompletely formed roots)* | Resist tipping/extrusion; **resist rotation** `[ECP p48]` |
 | **Interradicular** | Fan out from cementum to **interradicular bone** in furcation of multirooted teeth *(both texts print "to the tooth" — editorial typo for bone)* | Resist tipping, torque, vertical load in furcations |
 
-- **Elastic system fibers `[CCP p110–p111; ECP p49]`:** No mature elastin in PDL *(conflict: `ECP [p44]` says elastin is in gingiva and PDL, whereas `ECP [p49]` and `CCP [p110]` say PDL lacks mature elastin)*. Contains two immature forms: **oxytalan** (run vertically parallel to root, bend into cementum in cervical third; thought to **regulate vascular flow**; regenerate *de novo* in regenerated PDL) and **elaunin** (spelled "eluanin" in `CCP [p110]`). An elastic meshwork of elastin lamellae with peripheral oxytalan/elaunin has also been described `[CCP p111]`.
+- **Elastic system fibers `[CCP p110–p111; ECP p49]`:** No mature elastin in PDL *(`ECP [p44]` says elastin is in gingiva and PDL, whereas `ECP [p49]` and `CCP [p110]` say PDL lacks mature elastin)*. Contains two immature forms: **oxytalan** (run vertically parallel to root, bend into cementum in cervical third; thought to **regulate vascular flow**; regenerate *de novo* in regenerated PDL) and **elaunin** (spelled "eluanin" in `CCP [p110]`). An elastic meshwork of elastin lamellae with peripheral oxytalan/elaunin has also been described `[CCP p111]`.
 - **Reticular fibers:** Fine, immature, lattice-like collagen (type III).
 - **Indifferent fiber plexus:** Small collagen fibers running in all directions closely associated with principal fibers `[CCP p111; ECP p49]`."""
             },
@@ -928,7 +928,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+                "content": """No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 5. Define cementum. Classify cementum according to Schroeder (and Schroeder & Page), describe its structure and junctions, and enumerate causes of hypercementosis and cemental resorption. (`*` ECP p60)
@@ -1105,7 +1105,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+                "content": """No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 4. Describe the alveolar bone in health and disease, covering its parts, composition, cells, remodeling, and osseous defects. (`*` ECP p60)
@@ -1147,7 +1147,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
                 "content": """- **Periosteum (outer bone):** Inner **osteogenic/cambium layer** (osteoblasts + osteoprogenitor cells) + outer **fibrous layer** (collagen, fibroblasts, vessels, nerves).
 - **Endosteum (internal cavities):** Single layer of osteoblasts / osteoprogenitor cells + scanty CT.
 - **Interdental septum:** Mesiodistal crest parallels a line joining adjacent CEJs.
-  - **CEJ-to-crest distance conflict:** `CCP [p123]` = **0.75–1.49 mm (avg 1.08 mm)** in young adults; avg **2.81 mm** with age (may reflect disease). `ECP [p53]` = usually **2 mm below CEJ**.
+  - **CEJ-to-crest distance: 1 to 2 mm in health.** `CCP [p123]` = **0.75–1.49 mm (avg 1.08 mm)** in young adults; avg **2.81 mm** with age (may reflect disease). `ECP [p53]` = usually **2 mm below CEJ**.
   - **Missing cancellous bone:** `CCP [p122–p123]` = mand 2nd PM–1st M has cribriform+cancellous **85%**, cribriform only **15%**; max molars **66.6%** both, **20.8%** cribriform only, **12.5%** fenestration ("boneless window"). `ECP [p53]` = if interdental space **<5 mm** ("kissing roots"), cancellous bone is frequently missing.
   - **Perforating canals of Zuckerkandl & Hirschfeld `[ECP p53]`:** Transmit interdental/interradicular arteries, veins, lymphatics, and nerves.
 - **Osseous topography:** Normal bone conforms to root prominence. **Labial version:** margin farther apical, thinned to **knife-edge**, accentuated arc. **Lingual version:** facial plate thicker, margin **blunt, rounded, horizontal**. **Acute root-bone angle** (palatal roots of maxillary molars): margin farther apical.
@@ -1251,7 +1251,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+                "content": """No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Long Essays (10–15 marks)
 6. Describe the development of the attachment apparatus (Hertwig's epithelial root sheath, cementum, PDL, alveolar bone, and junctional epithelium). (ECP p33; Predicted)
@@ -1342,7 +1342,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
+                "content": """No past question papers were available for this topic; questions below combine the review questions and repetition markers (`*` = times repeated in examinations) listed in **ECP Reference** `[ECP p33, p60]` with predicted exam wordings covering **CCP Reference** Ch 4–5.
 
 ### Short Essays / Short Notes (5 marks)
 6. Innervation and blood supply of the periodontal ligament and gingiva. (`*` ECP p60)

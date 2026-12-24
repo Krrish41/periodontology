@@ -11,7 +11,7 @@ Essay topics:
 3. Bone Destruction: LPS, Cytokines, the RANKL-RANK-OPG System and Therapy
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic, the CCP chapter prints no questions and ECP has no matching chapter, so all the questions below are predicted."""
 
 CHAPTERS = [
     {

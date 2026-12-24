@@ -11,7 +11,7 @@ Essay topics:
 3. Smoking and the Response to Periodontal Therapy
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked (ECP p179) are printed at the end of the ECP chapter; the rest are predicted."""
 
 CHAPTERS = [
     {

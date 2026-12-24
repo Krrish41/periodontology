@@ -14,7 +14,7 @@ Essay topics:
 6. Cytokines, Hypersensitivity and Immunology of Periodontal Disease
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -640,7 +640,7 @@ Sources: `[CCP p249; ECP p121-p122]`
 | **Secondary, specific** | Lysozyme, lactoferrin; released in under **30 seconds** | Lactoferrin, lysozyme, **azurocidin** |
 | **Tertiary** | Not listed (two main types) | Alkaline phosphatase, collagenase, gelatinase |
 
-- **Conflict kept:** azurocidin is azurophil in CCP, specific in ECP."""
+- **Answer:** **azurophil** granule. The books: azurocidin is azurophil in CCP, specific in ECP."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
@@ -835,7 +835,7 @@ Sources: `[CCP p249; ECP p121-p122]`
 | **IgD** | Unknown |
 | **IgE** | Immediate hypersensitivity |
 
-- **Conflict kept:** ECP Table 8.5 says IgM is **more** effective than IgG in opsonization `[p133]`; ECP text calls it **less** effective `[p128]`; CCP says IgM has **no direct** opsonization `[p265]`.
+- **Answer:** IgM does **not** opsonize directly; it does so by activating **complement**, which it does better than IgG. The books: ECP Table 8.5 says IgM is **more** effective than IgG in opsonization `[p133]`; ECP text calls it **less** effective `[p128]`; CCP says IgM has **no direct** opsonization `[p265]`.
 - IgD: ECP unknown; CCP believes it helps **B-cell responses** `[p265]`.
 - **IgA** is antiinflammatory: no complement, no direct opsonin; three times more is made daily than all others together `[CCP p265]`.
 - **Functions:** complement activation, opsonization, antigen binding, neutralizing viruses and toxins, hypersensitivity types I-III `[ECP p131]`."""

@@ -11,7 +11,7 @@ Essay topics:
 3. CDC Classification of Dental Instruments and Biomedical Waste
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted."""
 
 CHAPTERS = [
     {

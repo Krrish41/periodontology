@@ -10,7 +10,7 @@ Essay topics:
 2. Home Irrigation: Clinical Outcomes, Agents and Special Patients
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no separate chapter on irrigation; its related questions are printed in its Chapter 37 and carry their page. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** has no separate chapter on irrigation; its related questions are printed in its Chapter 37 and carry their page. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -124,7 +124,7 @@ CHAPTERS = [
 
 **ECP on home devices** `[ECP p520]`: supragingival, maximum **4-5 mm**; subgingival, a blunt metal **cannula**, dependent on dexterity and able to injure; marginal, a hybrid jet tip with up to **90%** penetration in 6-mm pockets. **Pulsed** is better than constant.
 
-**Conflict kept across chapters:** the plaque control chapter gives subgingival irrigation about **half the pocket depth, up to 7 mm** `[CCP p780]`; this chapter gives 90% and 64% `[CCP p879]`."""
+**Answer:** a home irrigator reaches about **half the pocket**; a marginal or subgingival tip reaches further. The books: the plaque control chapter gives subgingival irrigation about **half the pocket depth, up to 7 mm** `[CCP p780]`; this chapter gives 90% and 64% `[CCP p879]`."""
             },
             {
                 "title": "6. Safety",

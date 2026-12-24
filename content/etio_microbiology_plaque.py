@@ -14,7 +14,7 @@ Essay topics:
 6. Key Periodontal Pathogens, Virulence Factors and Vaccines
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -211,7 +211,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
 - **Stratified, multilayered.** Gram-positive **cocci and short rods** at the tooth surface; gram-negative **rods, filaments and spirochetes** in the outer surface of mature plaque `[CCP p177]`.
 - **Corncob formation:** coccal cells attached along a central filament.
   - CCP: streptococci on filaments of *Bacterionema matruchotii* or *Actinomyces* `[CCP p183]`; the figure shows a central **gram-negative filamentous core** `[CCP p185]`.
-  - ECP: a rod-shaped core such as *F. nucleatum* with streptococci `[ECP p96]`. Both kept.
+  - ECP: a rod-shaped core such as *F. nucleatum* with streptococci `[ECP p96]`. **Answer: a central rod or filament with cocci around it.**
 
 **Subgingival plaque** `[CCP p177-p178]`
 
@@ -266,7 +266,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
 - Biofilm sheds **antigens** (immune response) and releases **endotoxin** (inflammatory response), causing host tissue damage, and it protects its species from host defenses.
 - It resists **mechanical removal** and **antibiotics**.
 
-**Conflict kept:** microcolonies are "nonrandomly distributed" `[CCP p178]` but "randomly distributed" `[ECP p92]`. The bacterial share is **70-80%** of plaque `[ECP p94]` yet **15-20%** of a biofilm `[ECP p92]`.
+**Answer:** microcolonies are **nonrandomly** arranged. Bacteria are **70-80%** of plaque solids; 15-20% is their share of biofilm volume. The books: microcolonies are "nonrandomly distributed" `[CCP p178]` but "randomly distributed" `[ECP p92]`. The bacterial share is **70-80%** of plaque `[ECP p94]` yet **15-20%** of a biofilm `[ECP p92]`.
 
 - Biofilms also form on prostheses and implants; the flora around teeth and implants in partially edentulous patients is **strikingly similar** `[CCP p178]`."""
             },
@@ -380,7 +380,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
 
 ### Brief Answers (2-3 marks)
 
-1. Primary colonization of plaque is dominated by: `[ECP p106 MCQ 12, key (a) facultative aerobic gram-positive rods]` (see the conflict note in section 6)
+1. Primary colonization of plaque is dominated by: `[ECP p106 MCQ 12, key (a) facultative aerobic gram-positive rods]` (the better answer is cocci; see section 6)
 2. In deep older plaque: `[ECP p105 MCQ 2, key (a) streptococci and Actinomyces are replaced by rod-like organisms]`
 3. Bacteria in plaque are held together by: `[ECP p106 MCQ 15, key (d) hydrophobic forces, covalent bonds and van der Waals forces]`
 4. Which complex is associated with bleeding on probing? `[ECP p106 MCQ 16, key (a) red complex]`
@@ -473,7 +473,7 @@ Adhesion occurs between bacteria and clean tooth, pellicle, same species, differ
 - **Early colonizers:** independent, yellow or purple. **Secondary colonizers:** green, orange or red `[CCP p183]`.
 - **Red complex** is associated with **bleeding on probing** `[CCP p183]`.
 - **Trend from purple to red (Table 6.5):** gram-positive to gram-negative, aerobic to anaerobic, nonmotile to motile, health to disease `[ECP p100]`.
-- **Conflict kept:** the organisms ECP lists as **green** are those CCP calls **orange**; the ECP table names five colors in the text but prints no orange row, so the row label is probably missing. ECP also heads the red complex "motile", though both books describe *P. gingivalis* as nonmotile `[CCP p201; ECP p102]`."""
+- **Answer:** **orange** complex: *F. nucleatum*, *P. intermedia*, *P. nigrescens*, *P. micros*, *Campylobacter*. **Red** complex: *P. gingivalis*, *T. forsythia*, *T. denticola*. The books: the organisms ECP lists as **green** are those CCP calls **orange**; the ECP table names five colors in the text but prints no orange row, so the row label is probably missing. ECP also heads the red complex "motile", though both books describe *P. gingivalis* as nonmotile `[CCP p201; ECP p102]`."""
             },
             {
                 "title": "6. Growth Dynamics of Supragingival Plaque",
@@ -497,7 +497,7 @@ Adhesion occurs between bacteria and clean tooth, pellicle, same species, differ
 - **At night** growth falls by about **50%**, because supragingival plaque feeds mainly on **saliva** `[CCP p186]`.
 - **Transition:** from an early aerobic, gram-positive **facultative** flora to an oxygen-deprived, gram-negative **anaerobic** one `[CCP p186]`.
 
-**Conflict kept:** ECP MCQ 12 gives **gram-positive rods** as the dominant primary colonizers `[ECP p106]`, while CCP names **streptococci**, gram-positive cocci, as the principal early colonizers `[CCP p181]`, and ECP itself says the first components are mainly **cocci** `[ECP p94]`."""
+**Answer:** **streptococci (gram-positive cocci)** come first. The books: ECP MCQ 12 gives **gram-positive rods** as the dominant primary colonizers `[ECP p106]`, while CCP names **streptococci**, gram-positive cocci, as the principal early colonizers `[CCP p181]`, and ECP itself says the first components are mainly **cocci** `[ECP p94]`."""
             },
             {
                 "title": "7. Factors That Change the Rate of Formation",
@@ -512,7 +512,7 @@ Adhesion occurs between bacteria and clean tooth, pellicle, same species, differ
 | **Others** | Diet, chewing fibrous food, smoking, copper amalgam, tongue and palate brushing, colloid stability of bacteria, salivary antimicrobials, pellicle chemistry, retention depth of the dentogingival area | `[CCP p187-p188]` |
 | **ECP list** | Diet, **age**, salivary factors, oral hygiene, tooth alignment, systemic disease and host factors | `[ECP p93]` |
 
-- **Conflict kept:** ECP lists **age** as an influence `[ECP p93]`; CCP says recent papers clearly show it is not `[CCP p188]`.
+- **Answer:** age does **not** change the rate. The books: ECP lists **age** as an influence `[ECP p93]`; CCP says recent papers clearly show it is not `[CCP p188]`.
 - **No spontaneous tooth cleaning:** apples, carrots or a full dinner make a negligible difference to 4-day plaque `[CCP p188-p189]`.
 - **Strip experiment:** plaque on rough halves (Ra 2.0) was equal on cellulose acetate and Teflon; on smooth halves (Ra 0.1) the low-energy Teflon had less `[CCP p188]`."""
             },
@@ -1148,7 +1148,7 @@ All three end in **periodontal tissue damage**. About **30** of nearly 400 speci
 - Around **puberty**, more often in **females**, at **permanent first molars and incisors**; defective **neutrophil** function is common. First signs may be seen around deciduous canines and second molars. Untreated, it often becomes generalized.
 - Flora: gram-negative, **capnophilic** and anaerobic rods. ***A. actinomycetemcomitans*** at almost all sites, up to **90%** of cultivable flora: the primary agent in most, not all, cases.
 - Also *P. gingivalis, E. corrodens, C. rectus, F. nucleatum, B. capillus, Eubacterium brachy, Capnocytophaga*, spirochetes, EBV-1 and HCMV.
-- **Conflict inside CCP, kept:** the text finds *P. gingivalis* at significant levels `[p198]`; Table 9-2 marks it only "occasionally isolated" `[p200]`.
+- **Answer:** *P. gingivalis* **is** found at significant levels. The books: the text finds *P. gingivalis* at significant levels `[p198]`; Table 9-2 marks it only "occasionally isolated" `[p200]`.
 
 **Lists given only by ECP** `[ECP p99-p100]`
 
@@ -1401,7 +1401,7 @@ CCP uses the older name *Actinobacillus*; both names mean the same organism."""
 
 - *F. nucleatum* subspecies: *nucleatum, polymorphum, vincentii*, with *F. periodonticum* `[CCP p202]`; *fusiforme* and *vincentii* `[ECP p104]`.
 - *P. intermedia* strains: VPI 8944-like with **gingivitis**, VPI 4197-like (including ATCC 25611) with **periodontitis** `[ECP p104]`.
-- **Conflict kept:** *P. micros* is a **coccus** and **obligate anaerobe** (CCP) but **oval to rod-shaped** and **microaerophilic** (ECP)."""
+- **Answer:** a gram-positive **coccus** and **obligate anaerobe**. The books: *P. micros* is a **coccus** and **obligate anaerobe** (CCP) but **oval to rod-shaped** and **microaerophilic** (ECP)."""
             },
             {
                 "title": "7. Periodontal Vaccines and Future Advances",

@@ -11,7 +11,7 @@ Essay topics:
 2. Host Modulatory Therapy: Risk Factors, Points of Intervention and Systemic Links
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`, and the CCP chapter prints no questions, so all the questions below are predicted. The questions printed in ECP Ch 15 (p184) are in the topic on host modulation agents."""
+_NO_PAPERS = """No past question papers were available for this topic, and the CCP chapter prints no questions, so all the questions below are predicted. The questions printed in ECP Ch 15 (p184) are in the topic on host modulation agents."""
 
 CHAPTERS = [
     {

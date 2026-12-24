@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. The wording below is the review question list printed in **ECP Reference** `[ECP p264]` (asterisks show how often it has been repeated in examinations); the rest are predicted.
+                "content": """No past question papers were available for this topic. The wording below is the review question list printed in **ECP Reference** `[ECP p264]` (asterisks show how often it has been repeated in examinations); the rest are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -112,7 +112,7 @@ CHAPTERS = [
 
 **E. By disease activity** `[ECP p256]`: active pocket and inactive pocket (see topic 4).
 
-**CCP versus ECP:** CCP gives a two-type scheme (gingival and periodontal) with bone relationship and surface involvement; ECP lists five headings (morphology, relation to crestal bone, number of surfaces, soft tissue wall, disease activity) and adds the combined pocket. Both kept."""
+**CCP versus ECP:** CCP gives a two-type scheme (gingival and periodontal) with bone relationship and surface involvement; ECP lists five headings (morphology, relation to crestal bone, number of surfaces, soft tissue wall, disease activity) and adds the combined pocket. **Answer: gingival or periodontal first, then the ECP headings.**"""
             },
             {
                 "title": "4. Clinical Features: Signs and Symptoms",
@@ -1015,7 +1015,7 @@ CCP adds: in deep pockets with bone loss, initial therapy is followed by surgica
 
 ECP list of ways: deep extension from a pocket; lateral extension into the pocket wall; **tortuous pockets with a cul-de-sac**; **incomplete calculus removal** sealing the orifice; **treatment with systemic antibiotics along with root planing** in advanced periodontal patients may result in abscess formation; **impaction of foreign bodies**, especially oral hygiene aids (toothbrush bristle, piece of dental floss), termed **"oral hygiene abscess"**; **perforation of the lateral wall of the root in endodontic therapy**. Differences between gingival, periodontal and periapical abscess are discussed in ECP Chapter 19 (gingival enlargement) `[ECP p264]`.
 
-**Conflict kept:** CCP lists trauma or endodontic perforation (item 5); ECP adds systemic antibiotics with root planing and foreign-body "oral hygiene abscess"; both retained."""
+**Answer: give the full list from both books.** CCP lists trauma or endodontic perforation (item 5); ECP adds systemic antibiotics with root planing and foreign-body "oral hygiene abscess"."""
             },
             {
                 "title": "4. Classification of Periodontal Abscess",

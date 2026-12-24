@@ -14,7 +14,7 @@ Essay topics:
 6. Frequency, Motivation, Education and Scoring Systems
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -187,7 +187,7 @@ CHAPTERS = [
 | **Hard** | 0.014 inch (0.4 mm) | 0.013-0.014 inch (No. 13, 14) | 0.014 inch: heavy forces, heavily keratinized gingiva |
 | **Extra-hard** | -- | 0.015 inch (No. 15) | 0.016 inch: extremely rare; may cause recession and cervical abrasion |
 
-**Conflict kept: which hardness?** CCP recommends **soft nylon** `[CCP p771]`, and the ECP MCQ key for healthy gingiva is soft `[ECP p375]`; ECP Table 37.1 calls **medium** the most preferred `[ECP p365]`.
+**Which hardness? Soft.** CCP recommends **soft nylon** `[CCP p771]`, and the ECP MCQ key for healthy gingiva is soft `[ECP p375]`; ECP Table 37.1 calls **medium** the most preferred `[ECP p365]`.
 
 **Evidence on soft bristles** `[CCP p771]`: more flexible, clean slightly below the margin with a sulcular technique, and reach farther onto proximal surfaces. Hard bristles are associated with **more recession**. The manner of use and the dentifrice abrasiveness matter **more than bristle hardness**; hardness does not significantly affect enamel wear.
 
@@ -352,7 +352,7 @@ CHAPTERS = [
 | **Horizontal** | Scrub | Reciprocating (scrub) |
 
 - These methods are **primarily of historical interest**. Controlled studies show **no clear superiority** for any method `[CCP p773]`.
-- **Conflict inside ECP:** Fones is listed as a **rotary** method `[ECP p365]`, but a later heading reads "Roll method/Fones technique" `[ECP p367]`. CCP keeps roll and Fones (circular) apart `[CCP p773]`."""
+- **Answer:** Fones is the **circular** method; the roll method is separate. The books: Fones is listed as a **rotary** method `[ECP p365]`, but a later heading reads "Roll method/Fones technique" `[ECP p367]`. CCP keeps roll and Fones (circular) apart `[CCP p773]`."""
             },
             {
                 "title": "3. Bass (Intrasulcular) Technique",
@@ -434,7 +434,7 @@ CHAPTERS = [
 **Recommendation** `[CCP p774]`: patients will modify any technique; the goal is brushing **until the teeth are free of plaque**."""
             },
             {
-                "title": "6. Choosing a Method; Conflicts Kept",
+                "title": "6. Choosing a Method",
                 "content": """| Situation | Method | Source |
 |---|---|---|
 | Periodontal disease | Sulcular (Bass) | `[CCP p773; ECP p374]` |
@@ -442,8 +442,8 @@ CHAPTERS = [
 | After periodontal surgery; receded papillae | Charters | `[ECP p367, p374]` |
 | Poor dexterity, caregivers | Powered brush | `[CCP p772; ECP p367]` |
 
-- **ECP MCQ 18, p374:** the method **least** likely to remove plaque at the gingival margin is keyed **(a) sulcular method**. This contradicts the text, where the **roll** method prevents removal of plaque from the sulcus area `[ECP p367]` and the Bass method concentrates on the cervical area `[ECP p365]`. Both are recorded; the text supports the roll stroke.
-- **Strokes:** several `[CCP p773]`; 20 `[ECP p365]`. **Teeth covered:** three to four `[CCP p773]`; three `[ECP p365]`."""
+- **Least plaque removal at the margin: the roll method.** ECP MCQ 18, p374: the method **least** likely to remove plaque at the gingival margin is keyed **(a) sulcular method**. This contradicts the text, where the **roll** method prevents removal of plaque from the sulcus area `[ECP p367]` and the Bass method concentrates on the cervical area `[ECP p365]`.
+- **Bass, to remember:** about **20 short strokes** `[ECP p365]` (several `[CCP p773]`) over **three teeth** at a time `[ECP p365]` (three to four `[CCP p773]`)."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
@@ -1054,7 +1054,7 @@ CHAPTERS = [
 - Brown stain and taste change limit its use `[CCP p781, p785]`.
 - Triclosan needs **zinc citrate or copolymer** `[CCP p781]`.
 - No subgingival irrigation if **antibiotic premedication** is required `[CCP p780]`.
-- **Conflict kept:** ECP prints 70-90% plaque reduction for second generation agents `[ECP p371]`; CCP gives 45-61% for chlorhexidine `[CCP p781]`."""
+- **Answer:** **45-61%** for chlorhexidine in long-term use; the higher range is for second generation agents as a class. The books: ECP prints 70-90% plaque reduction for second generation agents `[ECP p371]`; CCP gives 45-61% for chlorhexidine `[CCP p781]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Pincushion Effect of Chlorhexidine",

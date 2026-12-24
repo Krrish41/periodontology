@@ -12,7 +12,7 @@ Essay topics:
 4. Treatment of Aggressive Periodontitis (ECP)
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints one long essay, two short essays and ten MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -105,7 +105,7 @@ CHAPTERS = [
 2. **Stage 2:** lack of fibers allows rapid proliferation of the junctional epithelium along the root; **earliest signs of inflammation**.
 3. **Stage 3:** progressive inflammation with **deep infrabony pockets**.
 
-- **Conflict kept:** the workshop that rejected periodontosis is dated **1966** in CCP and **1996** in ECP."""
+- **Answer:** **1966**. The books: the workshop that rejected periodontosis is dated **1966** in CCP and **1996** in ECP."""
             },
             {
                 "title": "4. Clinical Characteristics",
@@ -328,8 +328,8 @@ CHAPTERS = [
 
 `[ECP p290 Table 26.2; CCP p547-p549]`
 
-- **Conflict kept inside ECP:** Table 26.2 gives abundant plaque and calculus in GAP `[ECP p290]`, whereas the ECP text `[ECP p288]` and CCP `[CCP p549]` describe minimal or small amounts of plaque inconsistent with destruction.
-- **Conflict kept on sex:** ECP finds no sex discrimination in GAP `[ECP p289]`; the U.S. survey in CCP found male teenagers more likely to be affected `[CCP p549]`."""
+- **Answer:** plaque is **minimal** and out of proportion to the destruction. The books: Table 26.2 gives abundant plaque and calculus in GAP `[ECP p290]`, whereas the ECP text `[ECP p288]` and CCP `[CCP p549]` describe minimal or small amounts of plaque inconsistent with destruction.
+- **Answer:** no strong sex difference; do not use sex to diagnose it. The books: ECP finds no sex discrimination in GAP `[ECP p289]`; the U.S. survey in CCP found male teenagers more likely to be affected `[CCP p549]`."""
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
@@ -386,7 +386,7 @@ CHAPTERS = [
             "Prevalence in U.S. adolescents? (Answer: 0.13% [CCP p549].)",
             "Sri Lankan finding? (Answer: 8% had rapid progression, 0.1 to 1.0 mm loss yearly [CCP p549].)",
             "Main organism in GAP according to ECP? (Answer: Porphyromonas gingivalis [ECP p289-p290].)",
-            "Conflict about plaque in GAP? (Answer: ECP Table 26.2 says abundant; ECP text and CCP say minimal or small amounts [ECP p288, p290; CCP p549].)"
+            "How much plaque is seen in GAP? (Answer: Minimal, out of proportion to the destruction [ECP p288; CCP p549]; ECP Table 26.2 prints abundant [ECP p290].)"
         ]
     },
     {

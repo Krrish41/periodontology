@@ -11,7 +11,7 @@ Essay topics:
 3. Risk Factors for Chronic Periodontitis: Local, Systemic, Environmental and Behavioral, Genetic; Treatment Considerations
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints two review questions and four MCQs for this chapter (no repeat-count asterisks); they are quoted below, and the remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -26,7 +26,7 @@ CHAPTERS = [
             "Three major characteristics: microbial plaque formation, periodontal inflammation, and loss of attachment and alveolar bone (CCP p534).",
             "Pocket formation is usually a sequela unless gingival recession accompanies attachment loss, in which case pockets may stay shallow (CCP p534).",
             "Site-specific disease: localized when less than 30% of sites show attachment and bone loss; generalized when 30% or more (CCP p536); ECP says more than 30% (ECP p280).",
-            "Severity by clinical attachment loss: slight 1 to 2 mm; moderate 3 to 4 mm; severe 5 mm or more (CCP p537). ECP prints severe as 7 mm or more (ECP p280): conflict kept.",
+            "Severity by clinical attachment loss: slight 1 to 2 mm; moderate 3 to 4 mm; severe 5 mm or more (CCP p537). Answer 5 mm; ECP prints 7 mm or more (ECP p280).",
             "Bone loss pattern: vertical (angular defects, intrabony pockets) or horizontal (suprabony pockets) (CCP p536; ECP p279-p280).",
             "Differential diagnosis from aggressive periodontitis: age, rate of progression, familial nature, and relative absence of local factors in the aggressive disease (CCP p535)."
         ],
@@ -179,7 +179,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 | **Moderate** | **3 to 4 mm** | About 3 to 4 mm; early to moderate furcation involvement, slight to moderate mobility; bone loss up to **40%** of the total periodontal attachment on the tooth |
 | **Severe** | **5 mm or more** | **7 mm or more**; furcation involvement up to **grade III**; excessive mobility; bone loss **more than 40%**, horizontal and angular defects |
 
-- **Conflict kept:** CCP puts the severe threshold at 5 mm or more clinical attachment loss; ECP prints 7 mm or more (`[CCP p537; ECP p280]`); both are quoted and neither is dropped. ECP MCQ 3 (key a) agrees with CCP for moderate `[ECP p283]`."""
+- **Answer:** severe is **5 mm or more**, the AAP 1999 figure. The books: CCP puts the severe threshold at 5 mm or more clinical attachment loss; ECP prints 7 mm or more (`[CCP p537; ECP p280]`). ECP MCQ 3 (key a) agrees with CCP for moderate `[ECP p283]`."""
             },
             {
                 "title": "5. Differential Diagnosis: Chronic vs Aggressive Periodontitis (as Stated in CCP Ch 31)",
@@ -396,7 +396,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 | **Random walk model** | Similar to Brownian motion, observed at regular intervals |
 | **Autoregressive time series model** | A statistical model |
 
-- **Source conflict noted:** CCP and ECP name the same three models; ECP also gives examples (chronic adult periodontitis for the random burst; juvenile periodontitis for the asynchronous) that CCP does not give `[CCP p537; ECP p281]`."""
+- **Same three models in both books:** CCP and ECP name the same three models; ECP also gives examples (chronic adult periodontitis for the random burst; juvenile periodontitis for the asynchronous) that CCP does not give `[CCP p537; ECP p281]`."""
             },
             {
                 "title": "5. Prevalence and Prior History",
@@ -618,7 +618,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 | Tooth loss risk, IL-1 genotype and smoking combined | **7.7 times** | Text, p539 |
 | Tooth loss risk, genetic profile that accentuates IL-1 production | **2.9 times**; **7.7 times** if also smokers | Science Transfer, p538 |
 
-- **Conflict kept inside CCP:** the Science Transfer box (p538) gives 2.9 times for the IL-1-accentuating profile, whereas the text (p539) gives 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 genotype negative; both are quoted, neither dropped `[CCP p538-p539]`.
+- **Answer:** **2.7 times** for the IL-1 genotype, **2.9 times** for heavy smokers without it. The books: the Science Transfer box (p538) gives 2.9 times for the IL-1-accentuating profile, whereas the text (p539) gives 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 genotype negative `[CCP p538-p539]`.
 - With more polymorphisms characterized, a **complex genotype** is likely to be identified for many clinical forms of periodontitis."""
             },
             {
@@ -702,7 +702,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             "What suggests a genetic basis? (Answer: Familial destruction across generations, familial aggregation of aggressive periodontitis, monozygotic twin studies [CCP p539].)",
             "Which gene polymorphism is associated with more aggressive disease? (Answer: IL-1alpha and IL-1beta, in subjects of Northern European origin [CCP p539].)",
             "Tooth loss risk with the combined IL-1 genotype and smoking? (Answer: 7.7 times [CCP p539].)",
-            "State the conflicting IL-1 figures inside CCP. (Answer: Science Transfer: 2.9 times for the IL-1 profile; text: 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 negative [CCP p538-p539].)",
+            "How much does the IL-1 genotype raise the risk of tooth loss? (Answer: 2.7 times; 2.9 times for heavy smokers who are IL-1 negative. The Science Transfer box prints 2.9 for the genotype [CCP p538-p539].)",
             "Nonsurgical therapy in ECP? (Answer: Scaling and root planing, adjunctive antimicrobials, plaque control instruction, removal of plaque-retentive factors [ECP p282].)",
             "Surgical therapy in ECP? (Answer: Flap surgery, pocket elimination, regenerative therapy with bone grafts and barrier membranes [ECP p282].)",
             "ECP risk factor summary? (Answer: Local (plaque and retentive factors), systemic (diabetes), environmental (smoking), genetic (no clear determinants) [ECP p281].)"

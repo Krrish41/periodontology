@@ -3410,7 +3410,7 @@ CLASSIFICATION_PRESETS = {
             },
             {
                 "name": "Bicuspidization",
-                "badge": "Both kept",
+                "badge": "Both roots stay",
                 "hemodynamics": "Lower molar",
                 "summary": "Root separation (CCP p1036; ECP p470)."
             },
@@ -9062,19 +9062,19 @@ COMPARISON_PAIRS = [
     },
     {
         "id": "comp_ccp_ecp_conflict_log",
-        "title": "CCP Reference vs ECP Reference: Discrepancy Log",
+        "title": "Where the Books Differ: The Answer to Give",
         "table": [
             [
                 "**Free gingival groove prevalence**",
                 "**~50%** of cases `[p86]`",
                 "**30–40%** of adults `[p35]`",
-                "Retain both"
+                "**About 50%** is the usual figure; 30-40% is the lower estimate"
             ],
             [
                 "**Gingival sulcus relation to JE**",
                 "**Coronal** to JE attachment `[p96]`",
                 "Prints \"**apical** to JE\" `[p35]`",
-                "Likely ECP typo; anatomically coronal"
+                "**Coronal**; ECP \"apical\" is a slip"
             ],
             [
                 "**Gingival margin position**",
@@ -9086,13 +9086,13 @@ COMPARISON_PAIRS = [
                 "**Posterior interdental papilla**",
                 "Flattened buccolingually `[p102]`",
                 "Tent-shaped `[p38]` / flattened `[p37]`",
-                "Retain both"
+                "**Tent-shaped with a col**; the tip flattens buccolingually"
             ],
             [
                 "**Basal lamina collagen**",
                 "Lamina densa = **type IV** `[p92]`",
                 "`[p43]` says **type II**; `[p48]` says **type IV**",
-                "Internal ECP discrepancy; type IV is standard"
+                "**Type IV**"
             ],
             [
                 "**Anchoring fibrils size**",
@@ -9116,13 +9116,13 @@ COMPARISON_PAIRS = [
                 "**Gingival fiber classification**",
                 "**3 groups** + Page et al. (2) `[p97–p98]`",
                 "**5 principal** + \"6 sets\" secondary (**8 listed**) `[p43–p44]`",
-                "Keep both systems"
+                "**Use both:** 3 groups for the main answer, then the secondary fibers"
             ],
             [
                 "**Elastin in PDL**",
                 "**Absent** (oxytalan & elaunin only) `[p110]`",
                 "`[p44]` says **present**; `[p49]` says **absent**",
-                "Internal ECP conflict"
+                "**No mature elastin**; only oxytalan and elaunin"
             ],
             [
                 "**Nonkeratinocytes list**",
@@ -9134,13 +9134,13 @@ COMPARISON_PAIRS = [
                 "**Average PDL width**",
                 "**~0.2 mm** `[p108]`",
                 "**0.25 mm ± 50%** (0.15–0.38 mm) `[p46]`",
-                "Retain both"
+                "**About 0.2 mm**, range 0.15-0.38 mm"
             ],
             [
                 "**Coolidge mid-age bracket**",
                 "**32–50 yrs** (avg 0.18 mm) `[p113]`",
                 "**32–52 yrs** (avg 0.18 mm) `[p46]`",
-                "Retain both"
+                "**32-50 years**; the width is the same in both"
             ],
             [
                 "**PDL apical fiber function**",
@@ -9152,13 +9152,13 @@ COMPARISON_PAIRS = [
                 "**Coiled nerve endings (midroot)**",
                 "**Meissner's mechanoreceptors** `[p114]`",
                 "`[p51]` unknown; `[p52]` Meissner's",
-                "Internal ECP discrepancy"
+                "**Meissner's corpuscles**"
             ],
             [
                 "**CEJ-to-alveolar crest distance**",
                 "Young adults **0.75–1.49 mm (avg 1.08 mm)**; old **2.81 mm** `[p123]`",
                 "Usually **2 mm below CEJ** `[p53]`",
-                "Retain both"
+                "**1 to 2 mm in health**; more than 2 mm suggests bone loss"
             ],
             [
                 "**Alveolar bone composition**",
@@ -9182,7 +9182,7 @@ COMPARISON_PAIRS = [
                 "**Cementum classification author**",
                 "**Schroeder** `[p115]`",
                 "**Schroeder & Page** `[p56]`",
-                "Tag both attributions"
+                "**Schroeder and Page**; often shortened to Schroeder"
             ],
             [
                 "**Bone resorption acids/enzymes**",
@@ -23632,33 +23632,33 @@ SPOTTER_HOTSPOTS = [
 
 EXAM_RUBRIC_CRITERIA = [
     {
-        "section": "1. Verbatim Definitions (Both Books)",
+        "section": "1. Definitions",
         "weight": "2 Marks",
-        "criteria": "Exact CCP and ECP definitions with acronym and page; both quoted when they differ."
+        "criteria": "The textbook definition word for word, with its author."
     },
     {
         "section": "2. Classifications",
         "weight": "3 Marks",
-        "criteria": "Nordland and Tarnow, Schroeder and Schroeder and Page, fiber classifications, Listgarten, with all classes."
+        "criteria": "Each classification with its author and every class described."
     },
     {
-        "section": "3. Anatomy, Histology & Landmarks",
+        "section": "3. Anatomy, Histology or Pathogenesis",
         "weight": "4 Marks",
-        "criteria": "Structure, cells, fibers and numbers for gingiva, JE, PDL, cementum and alveolar bone; each landmark with its significance."
+        "criteria": "Structure, cells, fibers, mediators or sequence of events, whichever the topic asks for."
     },
     {
-        "section": "4. CCP versus ECP Conflicts & Numbers",
+        "section": "4. Clinical Features, Technique & Management",
         "weight": "2 Marks",
-        "criteria": "Free gingival groove 50% versus 30-40%, PDL width, JE turnover, CEJ-to-crest distance, quoted with the source acronym."
+        "criteria": "What is seen or measured, then treatment steps in order with instruments or drugs."
     },
     {
-        "section": "5. Comparisons & Viva Pearls",
+        "section": "5. Comparisons & Numbers",
         "weight": "2 Marks",
-        "criteria": "Attached gingiva versus alveolar mucosa, oral versus sulcular versus junctional epithelium, fenestration versus dehiscence."
+        "criteria": "Differences in a table, and exact widths, depths, doses or times."
     },
     {
-        "section": "6. Must-Draw Labelled Schematics",
+        "section": "6. Labelled Diagram",
         "weight": "2 Marks",
-        "criteria": "Gingival landmarks, six PDL fiber groups, CEJ configurations, fenestration and dehiscence."
+        "criteria": "A neat, labelled drawing of the structure, defect or technique."
     }
 ]

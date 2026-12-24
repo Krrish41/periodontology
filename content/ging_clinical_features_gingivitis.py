@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. Wordings below are the review questions in **ECP Reference** `[ECP p210]` (`*` = times repeated in examinations) plus predicted ones.
+                "content": """No past question papers were available for this topic. Wordings below are the review questions in **ECP Reference** `[ECP p210]` (`*` = times repeated in examinations) plus predicted ones.
 
 ### Long Essays (10-15 marks)
 
@@ -346,7 +346,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; wordings are predicted from **CCP Reference** Ch 22 and **ECP Reference** Ch 18.
+                "content": """No past question papers were available for this topic; wordings are predicted from **CCP Reference** Ch 22 and **ECP Reference** Ch 18.
 
 ### Long Essay (10-15 marks)
 
@@ -394,7 +394,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
             },
             {
                 "title": "3. Positions of the Gingiva & Types of Recession",
-                "content": """- **Normal position:** ECP Table 18.1 gives **1 mm above the CEJ** `[ECP p205]`; ECP text: normally attached to the tooth **at the CEJ** `[ECP p207]`. Both kept.
+                "content": """- **Normal position:** ECP Table 18.1 gives **1 mm above the CEJ** `[ECP p205]`; ECP text: normally attached to the tooth **at the CEJ** `[ECP p207]`. **Answer: the margin lies about 1 mm above the CEJ; the attachment is at the CEJ.**
 - Disease: shifted **coronally (pseudopocket)** or **apically (recession)** `[ECP p207]`.
 - Severity is determined by the **actual position**, not the apparent one `[CCP p409]`.
 - In periodontal disease the inflamed pocket wall covers part of the denuded root: some recession is **hidden**, some **visible**; **total = sum of the two** `[CCP p409]`.
@@ -453,7 +453,7 @@ CCP Chapter 22 does not give a recession classification; both systems above are 
 - **Iatrogenic:** **primary trauma from occlusion has been reported** to cause recession; labial orthodontic movement; improper restorations.
 - **Physiologic:** aging, discarded for lack of evidence.
 
-[NOTE] **Source conflicts:** CCP says the mechanism of trauma from occlusion "has never been demonstrated" `[CCP p409]`; ECP lists primary trauma from occlusion as a reported iatrogenic cause `[ECP p208]`. ECP's own text names plaque-induced inflammation as primary `[ECP p208]`, while its MCQ key gives toothbrush trauma as the most common cause `[ECP p210]`. All are kept."""
+[NOTE] **Answer:** recession has two leading causes, **plaque-induced inflammation** and **toothbrush trauma** (the single best MCQ answer). Trauma from occlusion is not a proven cause. The books: CCP says the mechanism of trauma from occlusion "has never been demonstrated" `[CCP p409]`; ECP lists primary trauma from occlusion as a reported iatrogenic cause `[ECP p208]`. ECP's own text names plaque-induced inflammation as primary `[ECP p208]`, while its MCQ key gives toothbrush trauma as the most common cause `[ECP p210]`."""
             },
             {
                 "title": "6. Clinical Significance of Recession",

@@ -12,7 +12,7 @@ Essay topics:
 3. Implant Treatment Planning, Surgery and Surgical Complications
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted."""
 
 CHAPTERS = [
     {
@@ -421,7 +421,7 @@ The words in brackets are explanations added as extra.
 | **Alcohol or drug** addiction | **Unrestored teeth**, poor oral hygiene |
 | Severe **psychologic** disorders | |
 
-**Conflict:** ECP lists uncontrolled diabetes and long-term immunosuppressants as **absolute** (p490). CCP lists poorly controlled diabetes and immunosuppressive medication as **relative** (p1138). Radiation is absolute in ECP, relative or absolute in CCP."""
+**Answer:** treat uncontrolled diabetes, immunosuppression and recent radiation to the jaw as reasons to **defer** implants; once diabetes is controlled the contraindication is only **relative**. The books: ECP lists uncontrolled diabetes and long-term immunosuppressants as **absolute** (p490). CCP lists poorly controlled diabetes and immunosuppressive medication as **relative** (p1138). Radiation is absolute in ECP, relative or absolute in CCP."""
             },
             {
                 "title": "4. Radiographs",

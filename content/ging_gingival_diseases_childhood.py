@@ -81,13 +81,13 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 | Stippling | Appears about **3 years**; **35%** of children aged 5-15 `[CCP p444; ECP p240]`; **Bimstein et al.: 56.4%** at 1-10 years `[CCP p444]`; ECP: lacking because of shorter, flatter lamina propria papillae `[ECP p240]` | Absence is not a disease sign |
 | Interdental gingiva | Broad buccolingually, narrow mesiodistally; adult-like structure `[CCP p444]` | Follows deciduous tooth form |
 | Margins | Rounded, rolled from hyperemia and edema after eruption `[ECP p240]` | Physiologic |
-| Sulcus depth | Shallower than permanent; mean **2.1 mm (+/- 0.2)** `[CCP p444-p445]` / greater, from easy retraction `[ECP p240]` | Book conflict, both kept |
+| Sulcus depth | Shallower than permanent; mean **2.1 mm (+/- 0.2)** `[CCP p444-p445]` / greater, from easy retraction `[ECP p240]` | **Answer: about 2.1 mm**; it looks deeper because the margin retracts easily |
 | Attached gingiva | Widest at incisors, narrower over cuspids, wider over posterior molars; increases with age `[CCP p445]` | Recession in children may self-correct |
 | Free gingival collar | Fewer collagen bundles; easily retracted `[CCP p445]` | Probe gently |
 | Consistency | Flabbier: lower connective tissue density `[ECP p240]` | |
 | Cementum | Thinner, less dense; tendency to hyperplasia apical to the epithelial attachment `[ECP p241]` | |
 | PDL | Wider; fewer, less dense fibers; more hydration, blood and lymph `[CCP p445; ECP p241]` | |
-| Lamina dura | **Prominent** `[CCP p445]` / **thinner** `[ECP p241]` | Book conflict, both kept |
+| Lamina dura | **Prominent** `[CCP p445]` / **thinner** `[ECP p241]` | **Answer: prominent**, with a wide PDL space |
 | Bone | Larger marrow spaces, fewer trabeculae, less calcification; flat interdental crests within **1-2 mm of the CEJ** `[CCP p445; ECP p241]` | Normal flat septa on bite-wings |
 | Contacts | Less tight than permanent `[ECP p241]` | Food impaction |
 
@@ -208,7 +208,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             },
             {
                 "title": "11. Must-Draw Diagram: Child vs Adult Periodontium",
-                "content": "Draw two side-by-side columns comparing child and adult gingiva, sulcus, PDL, lamina dura and crestal bone, noting the book conflicts on sulcus depth and lamina dura `[CCP p444-p445; ECP p240-p241]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw two side-by-side columns comparing child and adult gingiva, sulcus, PDL, lamina dura and crestal bone, with the sulcus at about 2.1 mm and a prominent lamina dura `[CCP p444-p445; ECP p240-p241]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [

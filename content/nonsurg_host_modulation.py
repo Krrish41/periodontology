@@ -14,7 +14,7 @@ Essay topics:
 3. Clinical Use of SDD in Comprehensive Periodontal Management
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -103,7 +103,7 @@ CHAPTERS = [
 | Proteolytic enzymes such as matrix metalloproteinases | -- |
 | Lipopolysaccharide, heat-shock proteins, toll-like receptors | -- |
 
-- **Conflict inside ECP, kept:** the table lists **TNF-alpha** as anti-inflammatory, but the text on the same page names it a **proinflammatory** cytokine; CCP also treats TNF-alpha as proinflammatory `[CCP p858, p865]`."""
+- **Answer:** TNF-alpha is **proinflammatory**. The books: the table lists **TNF-alpha** as anti-inflammatory, but the text on the same page names it a **proinflammatory** cytokine; CCP also treats TNF-alpha as proinflammatory `[CCP p858, p865]`."""
             },
             {
                 "title": "4. Targets and Classification of Host Modulatory Agents",
@@ -177,7 +177,7 @@ CHAPTERS = [
                 "content": """- **Bone-seeking agents that inhibit bone resorption by disrupting osteoclast activity** `[CCP p855]`. Used to manage **osteoporosis** `[ECP p183]`.
 - **Mechanism:** unclear; interfere with **osteoblast** metabolism and secretion of lysosomal enzymes, and may have **anticollagenase** properties `[CCP p855]`. ECP: chelate cations and so inhibit matrix metalloproteinases and osteoclasts `[ECP p183]`.
 - **Animals:** alendronate increased bone density in natural periodontitis in beagles and reduced resorption in experimental periodontitis `[CCP p855]`.
-- **Humans, conflict kept:** enhanced alveolar bone status and density `[CCP p855]`, though only **minor changes** in periodontal parameters `[CCP p856]`; **minimal effect** on clinical parameters `[ECP p183]`.
+- **Humans: better bone density, little change in clinical measurements.** The books: enhanced alveolar bone status and density `[CCP p855]`, though only **minor changes** in periodontal parameters `[CCP p856]`; **minimal effect** on clinical parameters `[ECP p183]`.
 - **Unwanted effects** `[CCP p855]`: inhibited bone calcification, altered white cell counts, and **avascular necrosis of the jaws** with risk of bone necrosis after **extractions**.
 - None is approved for periodontal disease `[CCP p855]`."""
             },

@@ -11,7 +11,7 @@ Essay topics:
 3. Vertical Bone Augmentation, Distraction Osteogenesis and Growth Factors
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. All questions below are predicted."""
 
 CHAPTERS = [
     {

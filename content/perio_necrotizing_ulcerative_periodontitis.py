@@ -13,7 +13,7 @@ Essay topics:
 4. Periodontitis as a Manifestation of Systemic Disease
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; an asterisk in ECP shows the number of times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -88,7 +88,7 @@ CHAPTERS = [
 
 **Types (ECP)** `[ECP p292]`: on the basis of relationship to AIDS, (1) **Non-AIDS type NUP** and (2) **AIDS-associated NUP**.
 
-- **Conflict kept:** ECP states extension from NUG as fact, and that non-AIDS NUP occurs after **repeated attacks of NUG** `[ECP p292-p293]`; CCP says there is **no evidence to date** to support progression of NUG to NUP or a single disease entity, although case reports show many clinical similarities `[CCP p540]`."""
+- **Answer:** NUP **may** be an extension of NUG, but this is **not proven**. The books: ECP states extension from NUG as fact, and that non-AIDS NUP occurs after **repeated attacks of NUG** `[ECP p292-p293]`; CCP says there is **no evidence to date** to support progression of NUG to NUP or a single disease entity, although case reports show many clinical similarities `[CCP p540]`."""
             },
             {
                 "title": "3. Background: Clinical and Microscopic Description of NUG",

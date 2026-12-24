@@ -15,7 +15,7 @@ Essay topics:
 7. Microbiology and Immunology of Aggressive and Necrotizing Disease and Abscess
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (this chapter prints no asterisks); the remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -902,7 +902,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
 - **IL-1ra** also blocks that activation.
 - **IGF-I and PDGF** induce or augment periodontal repair; **combined**, they significantly enhance regeneration with **new bone and cementum** in nonhuman primates.
 
-**Conflict kept:** ECP lists **TGF-beta** among host-derived **bone-resorbing** agents `[ECP p164]`; CCP describes it as an **inhibitor** of osteoclast formation `[CCP p280]`. ECP elsewhere agrees that TGF and PDGF give matrix synthesis and attempts at repair `[ECP p165]`."""
+**Answer:** TGF-beta **inhibits** bone resorption. The books: ECP lists **TGF-beta** among host-derived **bone-resorbing** agents `[ECP p164]`; CCP describes it as an **inhibitor** of osteoclast formation `[CCP p280]`. ECP elsewhere agrees that TGF and PDGF give matrix synthesis and attempts at repair `[ECP p165]`."""
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",

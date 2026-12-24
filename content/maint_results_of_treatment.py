@@ -10,7 +10,7 @@ Essay topics:
 2. Tooth Mortality in Treated and Untreated Patients
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. All questions below are predicted."""
 
 CHAPTERS = [
     {

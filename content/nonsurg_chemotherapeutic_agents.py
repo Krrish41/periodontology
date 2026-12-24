@@ -12,7 +12,7 @@ Essay topics:
 4. Subantimicrobial-Dose Doxycycline and NSAIDs
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page; the remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page; the remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -78,7 +78,7 @@ CHAPTERS = [
 
 > **ECP:** "They are a form of antimicrobial agents produced by or obtained from microorganisms that have the capacity to kill other microorganisms or inhibit their growth." `[ECP p515]`
 
-- Conflict kept: **CCP** includes **synthetic** agents; **ECP** restricts the term to agents obtained **from microorganisms**.
+- **Answer:** strictly, an antibiotic comes **from a microorganism**; in practice the word also covers synthetic and semisynthetic drugs. The books: **CCP** includes **synthetic** agents; **ECP** restricts the term to agents obtained **from microorganisms**.
 
 **Antiseptic** `[CCP p839]`
 > "An antiseptic is a chemical antimicrobial agent applied topically or subgingivally to mucous membranes, wounds, or intact dermal surfaces to destroy microorganisms and inhibit their reproduction or metabolism."
@@ -416,7 +416,7 @@ CHAPTERS = [
                 "content": """| Agent | CCP Reference (p843) | ECP Reference (p517) |
 |---|---|---|
 | **Tetracycline** | 250 mg four times daily; inexpensive; four capsules a day reduce compliance | Same |
-| **Minocycline** | **200 mg/day for 1 week**, can be given twice daily; suppresses spirochetes and motile rods as well as scaling and root planing, up to **3 months**; eliminates spirochetes for up to **2 months** | **200 mg twice a day** for 1 week (conflict kept) |
+| **Minocycline** | **200 mg/day for 1 week**, can be given twice daily; suppresses spirochetes and motile rods as well as scaling and root planing, up to **3 months**; eliminates spirochetes for up to **2 months** | "200 mg twice a day" for 1 week; **give 100 mg twice a day, 200 mg in total** |
 | **Doxycycline** | 100 mg twice on day 1, then 100 mg once daily; 50 mg twice daily reduces gastrointestinal upset. **20 mg twice daily** as the collagenase-inhibiting dose | 100 mg twice on day 1, then 100 mg once daily **or** 50 mg twice daily for **4 days** |
 
 - **Minocycline:** less phototoxicity and renal toxicity than tetracycline, but may cause **reversible vertigo** `[CCP p843]`.
@@ -505,8 +505,8 @@ CHAPTERS = [
                 "content": """**Clindamycin** `[CCP p844-p845]`
 
 - Effective against **anaerobes**; useful in **penicillin allergy** and in periodontitis refractory to tetracycline.
-- **Doses:** 150 mg four times daily for 10 days (Walker et al.); 300 mg **twice** daily for 8 days (Jorgensen and Slots, text p844). Table 52-2, from the same authors, prints 300 mg **three times** daily for 10 days `[CCP p840]`: conflict inside CCP, kept.
-- **Pseudomembranous colitis:** incidence is **higher with cephalosporins and ampicillin** `[CCP p844]`; associated with clindamycin **more often than other antibiotics** `[ECP p518]`: conflict kept.
+- **Doses:** 150 mg four times daily for 10 days (Walker et al.); 300 mg **twice** daily for 8 days (Jorgensen and Slots, text p844). Table 52-2, from the same authors, prints 300 mg **three times** daily for 10 days `[CCP p840]`. **Answer: 300 mg three times daily for 8 to 10 days.**
+- **Pseudomembranous colitis:** incidence is **higher with cephalosporins and ampicillin** `[CCP p844]`; associated with clindamycin **more often than other antibiotics** `[ECP p518]`. **Answer: clindamycin carries the highest risk for each course;** cephalosporins and ampicillin cause many cases because they are used more.
 - Not indicated with a **history of colitis**. Stop if diarrhea or cramping develops; if symptoms persist, refer to an internist.
 
 **Ciprofloxacin** `[CCP p845]`
@@ -875,7 +875,7 @@ CHAPTERS = [
 
 - **Safety:** no antiinfective effect, no detrimental shift of the normal flora, no overgrowth of resistant bacteria and no multiantibiotic resistance.
 
-**Conflict kept:** the ECP key names **Atridox** as the subantimicrobial product `[ECP p521 MCQ 4]`. CCP gives **Periostat** `[p846]`; Atridox is the **10% local gel** in both books `[CCP p848; ECP p520]`. The printed key is a probable slip."""
+**Answer:** **Periostat** (doxycycline 20 mg twice daily). The books: the ECP key names **Atridox** as the subantimicrobial product `[ECP p521 MCQ 4]`. CCP gives **Periostat** `[p846]`; Atridox is the **10% local gel** in both books `[CCP p848; ECP p520]`. The printed key is a probable slip."""
             },
             {
                 "title": "3. Pathogenesis Targeted by Host Modulation (Figure 52-3)",

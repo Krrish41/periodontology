@@ -12,7 +12,7 @@ Essay topics:
 4. Abscess Diagnosis, Laboratory Aids and Periodontal Screening and Recording
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked (ECP p308) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted."""
 
 CHAPTERS = [
     {

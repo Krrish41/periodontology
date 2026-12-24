@@ -10,7 +10,7 @@ Essay topics:
 2. Phase I Therapy: Results, Healing, Reevaluation and Decision to Refer
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on Phase I therapy, so it prints no questions for it except one MCQ in its Chapter 35. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** has no chapter on Phase I therapy, so it prints no questions for it except one MCQ in its Chapter 35. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -305,7 +305,7 @@ CHAPTERS = [
 1. Time for both **epithelial and connective tissue healing**.
 2. Sufficient **practice with oral hygiene skills** to achieve maximum improvement.
 
-**Conflict kept on timing**
+**Answer on timing: about 4 weeks, and never before 2 weeks**
 
 - **CCP:** reevaluation **about 4 weeks** after completing scaling and root planing `[CCP p765]`.
 - **ECP:** clinical evaluation **not earlier than 2 weeks** postoperatively. Reepithelialization takes **1 to 2 weeks**; bleeding on probing after this interval is due to persistent inflammation from residual deposits. Positive changes often continue for **weeks or months**, so a longer period is indicated before deciding on further instrumentation or surgery `[ECP p358]`.

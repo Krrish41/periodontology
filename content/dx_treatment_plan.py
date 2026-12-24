@@ -10,7 +10,7 @@ Essay topics:
 2. Phases of Periodontal Therapy and Preferred Sequence
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked (ECP p334) are printed at the end of the ECP chapter (each asterisk there means one repetition in examinations); the rest are predicted."""
 
 CHAPTERS = [
     {

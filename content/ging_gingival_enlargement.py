@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. Wordings below are the review questions in **ECP Reference** `[ECP p227]` (`*` = times repeated in examinations) plus predicted ones.
+                "content": """No past question papers were available for this topic. Wordings below are the review questions in **ECP Reference** `[ECP p227]` (`*` = times repeated in examinations) plus predicted ones.
 
 ### Long Essay (10-15 marks)
 
@@ -84,7 +84,7 @@ CHAPTERS = [
 
 **ECP chapter outline also groups** `[ECP p211]`: inflammatory; **noninflammatory (fibrotic) enlargement** (phenytoin-induced, idiopathic fibromatosis, combined enlargement); systemic; neoplastic; false.
 
-[NOTE] CCP keeps idiopathic enlargement outside its five numbered groups (as its own section); ECP numbers it as group 3. Both kept."""
+[NOTE] CCP keeps idiopathic enlargement outside its five numbered groups (as its own section); ECP numbers it as group 3. **Answer: list it as its own type in either scheme.**"""
             },
             {
                 "title": "4. Classification by Location, Distribution & Grading",
@@ -708,7 +708,7 @@ Source: `[ECP p221 Table 19.11]`."""
 - Granulomatous disease of unknown etiology (ECP Table 19.12: may be impaired cell-mediated immunity); starts in the **20s or 30s**, predominantly in **blacks**; can involve almost any organ, including gingiva: **red, smooth, painless enlargement**.
 - Histology: discrete **noncaseating** whorls of epithelioid cells and multinucleated giant cells with peripheral mononuclear cells.
 
-[NOTE] CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19.12 calls them "Langerhans giant cells" `[ECP p224]`. Both kept."""
+[NOTE] CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19.12 calls them "Langerhans giant cells" `[ECP p224]`. **Answer: Langhans giant cells** in a noncaseating granuloma; "Langerhans" is a spelling slip."""
             },
             {
                 "title": "11. Viva Pearls & Rapid Review",

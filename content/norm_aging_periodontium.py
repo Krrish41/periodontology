@@ -10,7 +10,7 @@ Essay topics:
 2. Aging, Plaque, Immune Response, Disease Progression, Response to Treatment and Implants
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints two short essays and four MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints two short essays and four MCQs for this chapter; the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -137,7 +137,7 @@ The distance from the **mucogingival junction to the gingival margin** approxima
 | Decreased collagen fibers and mucopolysaccharides | `[ECP p64]` |
 | Decreased number of cementicles (MCQ key) | `[ECP p65]` |
 
-**Width of the ligament: reports conflict**
+**Width of the ligament: it follows function, narrower with little load and wider with heavy load**
 
 - CCP: reflects function. It **decreases if the tooth is unopposed** (hypofunction) and **increases with excessive occlusal loading** `[CCP p135]`.
 - ECP: **increases** because fewer teeth support the entire functional load; **decreases** with reduced strength of the masticatory musculature and continuous deposition of cementum and bone `[ECP p64]`.
@@ -154,7 +154,7 @@ The distance from the **mucogingival junction to the gingival margin** approxima
 - CCP: age is a **risk factor** for reduced bone mass in osteoporosis but **not causative**; distinguish it from physiologic aging `[CCP p136]`.
 - **Healing of extraction sockets appears unaffected by age**, and the success of osseointegrated implants does not appear age related `[CCP p136]`.
 - **Decalcified freeze-dried bone from donors over 50 years** had significantly **less osteogenic potential** than from younger donors `[CCP p136]`.
-- **Conflict kept:** healing capacity of bone is **reduced** in ECP `[ECP p64]`; the healing rate in sockets is **unaffected** in CCP `[CCP p136]`."""
+- **Answer:** an extraction socket heals at a **normal rate** in old age; bone remodeling as a whole is slower. The books: healing capacity of bone is **reduced** in ECP `[ECP p64]`; the healing rate in sockets is **unaffected** in CCP `[CCP p136]`."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",

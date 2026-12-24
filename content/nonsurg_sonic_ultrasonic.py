@@ -10,7 +10,7 @@ Essay topics:
 2. Power Scalers: Efficacy, Clinical Outcomes, Hazards and Comparison with Hand Instruments
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no separate chapter on this topic; its questions on powered scaling are printed in its Chapter 36 and carry their page. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** has no separate chapter on this topic; its questions on powered scaling are printed in its Chapter 36 and carry their page. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -98,7 +98,7 @@ CHAPTERS = [
 
 - Sonic water comes through the same tubing as the dental handpiece `[CCP p869]`.
 
-**Conflict kept: frequency**
+**Frequency: ultrasonic about 20,000 to 45,000 cps, sonic about 2000 to 6500 cps.** The books:
 
 - **Ultrasonic:** 18,000 to 50,000 cps `[CCP p869; ECP p346 Table 35.3, p359]`; **20,000 to 45,000** `[CCP p800; ECP p346 text]`.
 - **Sonic:** 2000 to 6500 cps `[CCP p800, p869]`; **2,500 to 6,500** `[ECP p346]`."""
@@ -310,7 +310,7 @@ CHAPTERS = [
 - Magnetostrictive units inhibited atrial and ventricular pacing by **electromagnetic interference**; a **sonic** scaler did not (Miller et al.).
 - Newer pacemakers often have **bipolar titanium insulation**. Even so, avoid magnetostrictive units.
 
-**Conflict kept:** CCP p825 limits the risk to older pacemakers; this chapter advises avoiding magnetostrictive scalers in all pacemaker patients `[CCP p873]`; the ECP key names piezoelectric, magnetostrictive **and sonic** `[ECP p361-p362 MCQ 13]`."""
+**Answer:** avoid **magnetostrictive** scalers, prefer piezoelectric or hand instruments, and ask the cardiologist. Modern shielded pacemakers are rarely affected (extra). The books: CCP p825 limits the risk to older pacemakers; this chapter advises avoiding magnetostrictive scalers in all pacemaker patients `[CCP p873]`; the ECP key names piezoelectric, magnetostrictive **and sonic** `[ECP p361-p362 MCQ 13]`."""
             },
             {
                 "title": "6. Uses, Advantages and Limitations in Summary",

@@ -12,7 +12,7 @@ Essay topics:
 4. Soft Tissue Interface and Comparison with the Natural Tooth
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted."""
 
 CHAPTERS = [
     {
@@ -360,7 +360,7 @@ Source: `[CCP p1115, p1119]`.
 
 - Woven bone grows by **apposition** from the bone wound and by **conduction** along the implant surface as a scaffold `[CCP p1117]`.
 - Resorption and formation are **coupled**. Formation needs a matrix that favors apatite in collagen; **osteocalcin** modulates crystal growth `[CCP p1116]`.
-- **Timing conflict inside CCP:** woven bone is replaced "after several months" (p1116), but starts to change "after 1 to 2 months" (p1117). Occlusal load is often allowed at **2 to 3 months**, when bone is still mostly woven `[CCP p1117]`.
+- **Answer:** woven bone starts to be replaced at **1 to 2 months** and needs **several months** to finish. The book: woven bone is replaced "after several months" (p1116), but starts to change "after 1 to 2 months" (p1117). Occlusal load is often allowed at **2 to 3 months**, when bone is still mostly woven `[CCP p1117]`.
 
 | Feature | Woven bone | Lamellar bone (CCP p1117) |
 |---|---|---|
@@ -519,7 +519,7 @@ Source: `[CCP p1120-p1121]`.
 
 Source: `[CCP p1122]`.
 
-- The apical edge of the epithelium lies **1.5 to 2.0 mm** from bone (p1122), and a probed attachment level reads about **1.5 mm** higher than bone (p1123). This does not match the "about 1 mm" connective tissue zone (p1122); quote both.
+- The apical edge of the epithelium lies **1.5 to 2.0 mm** from bone (p1122), and a probed attachment level reads about **1.5 mm** higher than bone (p1123). This does not match the "about 1 mm" connective tissue zone (p1122). **Answer: the epithelium ends about 1 to 2 mm above bone.**
 - In health epithelium does **not** grow down, so factors other than inserted fibers must control it `[CCP p1122]`."""
             },
             {

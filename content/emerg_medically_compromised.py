@@ -16,7 +16,7 @@ Essay topics:
 7. Hepatitis, HIV and Tuberculosis
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted."""
 
 CHAPTERS = [
     {
@@ -75,7 +75,7 @@ CHAPTERS = [
 | **Stage 1** | 140 to 159 | or 90 to 99 | Inform; routine medical referral; monitor; minimize stress |
 | **Stage 2** | 160 or more | or 100 or more | Inform; medical referral; monitor. **Below 180 and below 110:** selective care (examination, prophylaxis, restorative, nonsurgical endodontics and periodontics). **180 or more, or diastolic 100 or more as printed:** immediate referral, emergency care only |
 
-- **Conflict inside CCP:** the emergency-only diastolic limit is **100** in the table (p691) but **110** in the text (p692). The table's own selective-care line also uses 110, so 100 looks like a misprint.
+- **Answer: emergency care only at a diastolic of 110 or more** (p692). The table prints **100** (p691). The table's own selective-care line also uses 110, so 100 looks like a misprint.
 - Classification uses the **average of two or more readings at two or more appointments**; the higher of the two values decides `[CCP p691-p692]`.
 - **Primary (essential): 95%**, no cause found. **Secondary: 5%**: renal disease, endocrinologic changes, neurogenic disorders `[CCP p692]`.
 - Untreated, it leads to coronary disease, angina, infarction, heart failure, stroke or kidney failure `[CCP p692]`."""

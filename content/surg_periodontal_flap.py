@@ -13,7 +13,7 @@ Essay topics:
 4. Healing After Flap Surgery
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -547,7 +547,7 @@ CHAPTERS = [
 - **Continuous mattress** (horizontal or vertical): the same path, with a mattress bite at each papilla `[ECP p384-p385]`; CCP uses it for diastemata and wide spaces `[CCP p973-p974]`."""
             },
             {
-                "title": "9. Conflicts and Points to Watch",
+                "title": "9. Points to Watch",
                 "content": """| Point | CCP Reference | ECP Reference |
 |---|---|---|
 | **Gut** | Monofilament `[CCP p971]` | Listed as natural absorbable; filament type not stated `[ECP p378]` |
@@ -687,7 +687,7 @@ CHAPTERS = [
 `[CCP p976]`"""
             },
             {
-                "title": "5. Conflict: When Is Epithelial Healing Complete?",
+                "title": "5. When Is Epithelial Healing Complete? At One Month",
                 "content": """- Text in both books: epithelial **attachment is established at 1 week** `[CCP p975]`, `[ECP p416]`.
 - Text in both books: **fully epithelialized** crevice with a **well-defined** attachment at **1 month** `[CCP p976]`, `[ECP p416]`.
 - MCQ 8 key: **4 weeks** `[ECP p417]`, which matches the 1 month stage."""

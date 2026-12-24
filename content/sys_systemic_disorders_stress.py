@@ -15,7 +15,7 @@ Essay topics:
 7. Other Endocrine, Cardiac, Metabolic and Metal Disorders
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked (ECP p154) are printed at the end of the ECP chapter (an asterisk there means repeated in examinations); the rest are predicted."""
 
 CHAPTERS = [
     {

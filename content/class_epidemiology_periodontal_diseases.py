@@ -15,7 +15,7 @@ Essay topics:
 7. Risk Factors for Chronic Periodontitis and Epidemiology of Aggressive Periodontitis
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints seven MCQs and no essays for this chapter; essay questions below are predicted."""
 
 CHAPTERS = [
     {
@@ -488,7 +488,7 @@ CHAPTERS = [
 | **Interdental bleeding index** (Caton and Polson) | Triangular soft wooden toothpick inserted from the facial, depressing the papilla up to **2 mm**, four times | 15 seconds | Bleeding sites / sites evaluated |
 | **Gingival bleeding index** (Ainamo and Bay) | Gentle probing of the crevice | 10 seconds | Percentage of margins examined |
 
-`[ECP p79]` The ECP list on p77 credits the sulcus bleeding index to "Muhlemann and Mazor"; the text on p79 says "Muhlemann and Son (1971)". Both kept.
+`[ECP p79]` The ECP list on p77 credits the sulcus bleeding index to "Muhlemann and Mazor"; the text on p79 says "Muhlemann and Son (1971)". **Answer: Muhlemann and Son, 1971.**
 
 | Score | Sulcus bleeding index | Papillary bleeding index |
 |---|---|---|

@@ -13,7 +13,7 @@ Essay topics:
 5. Photodynamic Therapy and Nanotechnology
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -351,7 +351,7 @@ CHAPTERS = [
 | **Gain medium** | Solid state, gas, excimer, diode | Nd:YAG, Er:YAG, Er,Cr:YSGG, KTP; HeNe, argon, CO2; F2, ArF, KrCl, XeCl; GaAlAs, InGaAs |
 | **Oscillation** | Continuous; pulsed | CO2, diodes; CO2, diodes, Nd:YAG, Er:YAG, Er,Cr:YSGG, KTP |
 
-- **Conflict:** CCP calls CO2, Nd:YAG and diode lasers **high power** `[CCP p1075]`; the ECP table sets them beside the soft, low-output heading.
+- **Answer: CO2, Nd:YAG and diode are high power (surgical) lasers;** a diode is low power only when set for biostimulation. The books: CCP calls CO2, Nd:YAG and diode lasers **high power** `[CCP p1075]`; the ECP table sets them beside the soft, low-output heading.
 - ECP's note expands KTP as "krypton fluoride" `[ECP p540]`. **Extra:** the usual meaning is potassium titanyl phosphate.
 - **Soft-tissue lasers** in ECP's MCQ: argon, CO2, diode and Nd:YAG, but not Er:YAG `[ECP p544 MCQ 26]`. **Contact mode:** Ho:YAG and Nd:YAG `[ECP p544 MCQ 27]`."""
             },

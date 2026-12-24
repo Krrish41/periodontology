@@ -14,7 +14,7 @@ Essay topics:
 6. Materia Alba, Food Debris and Dental Stains
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed in **ECP Reference** carry their page (its asterisks count how often a question was repeated in examinations); the remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -135,7 +135,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 | **Sodium** | Trace | 1.5-2.5% |
 | **Fluoride** | Trace | 0.003-0.04% |
 
-- The two sets of figures are both kept. **Trace elements:** sodium, zinc, strontium, bromine, copper, manganese, tungsten, gold, aluminum, silicon, iron, fluorine `[CCP p212]`.
+- **Answer: calcium about 39%, phosphorus about 19%.** **Trace elements:** sodium, zinc, strontium, bromine, copper, manganese, tungsten, gold, aluminum, silicon, iron, fluorine `[CCP p212]`.
 
 **Crystal forms** (at least **two thirds** of the inorganic part is crystalline) `[CCP p212; ECP p110]`
 
@@ -156,7 +156,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 
 **Subgingival differences** `[CCP p212]`: **same** hydroxyapatite, more magnesium whitlockite, less brushite and octacalcium phosphate, **higher calcium to phosphate ratio**, more sodium with depth, no salivary proteins.
 
-- **Conflict kept:** CCP says hydroxyapatite content is the **same**; ECP MCQ 7 keys "contains **less** hydroxyapatite than supragingival calculus" `[ECP p119]`."""
+- **Answer:** the content is the **same** above and below the margin. The books: CCP says hydroxyapatite content is the **same**; ECP MCQ 7 keys "contains **less** hydroxyapatite than supragingival calculus" `[ECP p119]`."""
             },
             {
                 "title": "6. Attachment to the Tooth Surface",
@@ -865,7 +865,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 
 - Linked with **necrotizing ulcerative gingivitis** as early as **1947**.
 - At equal plaque: more **deep pockets, attachment loss, furcation involvement and bone loss**, and more **calculus**. Inflammation tends to be **decreased**.
-- **Conflict kept:** CCP reports a tendency to **less** inflammation `[p225]`; ECP reports **more severe gingivitis** and periodontitis `[ECP p116]`.
+- **Answer:** smokers show **less** bleeding and redness because nicotine constricts vessels, but **more** destruction. The books: CCP reports a tendency to **less** inflammation `[p225]`; ECP reports **more severe gingivitis** and periodontitis `[ECP p116]`.
 - One of the most significant risk factors for the development and progression of periodontitis."""
             },
             {

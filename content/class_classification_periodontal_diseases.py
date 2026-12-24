@@ -12,7 +12,7 @@ Essay topics:
 4. Abscesses, Endodontic-Periodontal Lesions, Developmental or Acquired Deformities and Occlusal Trauma
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints one short essay and four MCQs for this chapter; the asterisk shows how many times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -157,10 +157,10 @@ CHAPTERS = [
 - **Note 2, extent:** localized **less than 30%** of sites; generalized **more than 30%** of sites `[CCP p141; ECP p72]`.
 - **Note 2, severity by clinical attachment loss (CAL):** slight **1 to 2 mm**; moderate **3 to 4 mm**; severe **5 mm or more** `[CCP p141, p146]`, **more than 5 mm** `[ECP p72]`.
 
-**Conflicts kept**
+**Answers to give**
 
-- **Severe CAL:** 5 mm or more in CCP; more than 5 mm in ECP.
-- **Date:** the text of CCP gives the workshop as **1999** `[CCP p140, p144-p145]`; its Science Transfer box prints **1994** `[CCP p141]`. ECP gives 1999 `[ECP p70]`.
+- **Severe CAL: 5 mm or more** (CCP); ECP prints more than 5 mm.
+- **Date: 1999.** The text of CCP gives the workshop as **1999** `[CCP p140, p144-p145]`; its Science Transfer box prints **1994** `[CCP p141]`. ECP gives 1999 `[ECP p70]`.
 - **Endodontic lesions:** ECP names only "combined periodontic-endodontic lesions" `[ECP p72]`; CCP lists three."""
             },
             {

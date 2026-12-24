@@ -10,7 +10,7 @@ Essay topics:
 2. Treatment of Inflammatory, Leukemic, Pregnancy and Pubertal Enlargement, and Recurrence
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`, and the **ECP Reference** has no chapter on the treatment of enlargement in this batch. All questions below are predicted from the **CCP Reference** headings."""
+_NO_PAPERS = """No past question papers were available for this topic, and the **ECP Reference** has no separate chapter on the treatment of enlargement. All questions below are predicted from the **CCP Reference** headings."""
 
 CHAPTERS = [
     {

@@ -34,7 +34,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. The review question printed in **ECP Reference** is "Write a short note on patterns of bone destruction" `***` `[ECP p276]`; the remainder are predicted.
+                "content": """No past question papers were available for this topic. The review question printed in **ECP Reference** is "Write a short note on patterns of bone destruction" `***` `[ECP p276]`; the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 

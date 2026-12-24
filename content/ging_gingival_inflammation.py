@@ -30,7 +30,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. The long essay below is the review question printed in **ECP Reference** `[ECP p200]`; others are predicted.
+                "content": """No past question papers were available for this topic. The long essay below is the review question printed in **ECP Reference** `[ECP p200]`; others are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -89,7 +89,7 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
 | 3. Established lesion (14-21 days) | Same as early, with blood stasis | Proliferation, apical migration and lateral extension of JE; atrophic areas; plasma cells predominate; further collagen loss; raised acid and alkaline phosphatase, beta-glucuronidase and others | Changes in color, consistency, surface texture; bluish hue on the reddened gingiva |
 | 4. Advanced lesion | Same as early and established | Persistence of established features; extension into alveolar bone and PDL; all types of inflammatory cells; bone marrow converted to fibrous tissue | Periodontal pocket formation and associated changes |
 
-[NOTE] **Placement differences:** CCP lists "atrophic areas" under the early lesion; ECP lists them under the established lesion. CCP's text times the initial vascular changes "within 1 week and sometimes as early as 2 days" `[CCP p396]` against 2-4 days in its table. Both kept."""
+[NOTE] **Placement differences:** CCP lists "atrophic areas" under the early lesion; ECP lists them under the established lesion. CCP's text times the initial vascular changes "within 1 week and sometimes as early as 2 days" `[CCP p396]` against 2-4 days in its table. **Answer: the initial lesion appears at 2-4 days.**"""
             },
             {
                 "title": "4. Pathophysiology: How Plaque Starts Gingival Inflammation",

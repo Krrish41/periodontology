@@ -12,7 +12,7 @@ Essay topics:
 3. Gingivectomy by Electrosurgery, Laser and Chemosurgery
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -158,7 +158,7 @@ CHAPTERS = [
 | **2 weeks** | Normal color, consistency, texture and contour, with good oral hygiene |"""
             },
             {
-                "title": "8. Current Concept and Conflicts",
+                "title": "8. Current Concept and Answers",
                 "content": """**Current concept** `[ECP p391]`
 
 - **1989 World Workshop in Clinical Periodontics:** curettage has "no justifiable application in the treatment of Chronic Periodontitis".
@@ -169,7 +169,9 @@ CHAPTERS = [
 | **Order** | "always be preceded by scaling and root planing" `[CCP p951]` | "always be followed by scaling and root planing" `[ECP p390]`; its summary box says "after scaling and root planing" `[ECP p391]` |
 | **Pocket type** | Moderately deep intrabony, accessible `[CCP p950]` | Text agrees `[ECP p390]`; MCQ 2 key: shallow pockets with gingivitis `[ECP p392]` |
 | **Edematous pockets** | Scaling and root planing is the choice `[CCP p925]` | MCQ 3 key: curettage indicated `[ECP p392]` |
-| **Reepithelialization** | 2 to 7 days `[CCP p952]` | 2 to 7 days `[ECP p391]`; MCQ 1 key: 1 week `[ECP p392]` |"""
+| **Reepithelialization** | 2 to 7 days `[CCP p952]` | 2 to 7 days `[ECP p391]`; MCQ 1 key: 1 week `[ECP p392]` |
+
+**Answers to give:** scaling and root planing comes **first**; curettage is for a **moderately deep, accessible intrabony** pocket; an **edematous** pocket needs scaling and root planing only; reepithelialization takes **2 to 7 days**."""
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",

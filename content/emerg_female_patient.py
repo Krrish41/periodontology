@@ -12,7 +12,7 @@ Essay topics:
 4. Oral Contraceptives and Menopause
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions marked with an ECP page are printed in that book; the rest are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions marked with an ECP page are printed in that book; the rest are predicted."""
 
 CHAPTERS = [
     {
@@ -249,7 +249,7 @@ CHAPTERS = [
 - Anterior inflammation may be worsened by **mouth breathing**, mainly in the third trimester, from pregnancy rhinitis `[CCP p679]`.
 - Status **before** pregnancy influences progression `[CCP p679]`.
 - ECP: bright red to **bluish red**, edematous, **pits on pressure**, sometimes a **raspberry-like** look; more crevicular fluid, pocket depth and mobility `[ECP p152]`.
-- **Course:** begins in the **2nd or 3rd month**, more severe by the **8th**, decreases in the **9th** `[ECP p152]`. CCP cites probing depth, bleeding sites and redness increasing **until 1 month postpartum** (Muramatsu and Takaesu) `[CCP p681]`. Both kept.
+- **Course:** begins in the **2nd or 3rd month**, more severe by the **8th**, decreases in the **9th** `[ECP p152]`. CCP cites probing depth, bleeding sites and redness increasing **until 1 month postpartum** (Muramatsu and Takaesu) `[CCP p681]`. **Answer: worst at month 8, falling after birth.**
 - The link between plaque and inflammation is **greater after parturition** than during pregnancy `[CCP p679-p680]`."""
             },
             {

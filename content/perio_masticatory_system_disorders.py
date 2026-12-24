@@ -13,7 +13,7 @@ Essay topics:
 4. Comprehensive Evaluation of the Masticatory System: History, Clinical Examination, Deprogramming, Imaging and Diagnostic Decision Making
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** has no chapter on this topic, so no repeat-count asterisks exist; every wording below is **predicted**."""
 
 CHAPTERS = [
     {

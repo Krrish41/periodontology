@@ -16,8 +16,8 @@ Essay topics:
 7. Instrument Sharpening
 """
 
-_NO_PAPERS_35 = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
-_NO_PAPERS_36 = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS_35 = """No past question papers were available for this topic. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS_36 = """No past question papers were available for this topic. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {

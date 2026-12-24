@@ -11,7 +11,7 @@ Essay topics:
 3. Posterior Restorations, Avoiding Overload, Tooth-Implant Connection and Early Loading
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. All questions below are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. All questions below are predicted."""
 
 CHAPTERS = [
     {
@@ -217,7 +217,7 @@ CHAPTERS = [
 | **Maxilla** | 2 cm | 6 or more |
 | **Mandible** | 1 cm | 4 or more |
 
-**Conflict inside CCP on cantilever length:** the text allows distal cantilevers "up to **half** the A-P spread provided it does not exceed **10 mm**" (p1215); the legend says cantilever length "should not exceed **twice** the A-P spread" (p1213). Quote both; the text rule is the safer one."""
+**Answer on cantilever length:** keep it **within 10 mm** and as short as possible; about **1.5 times the A-P spread** is the widely taught upper limit (extra). The book: the text allows distal cantilevers "up to **half** the A-P spread provided it does not exceed **10 mm**" (p1215); the legend says cantilever length "should not exceed **twice** the A-P spread" (p1213)."""
             },
             {
                 "title": "3. Edentulous Maxilla: When Implants Help",
@@ -410,7 +410,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- **Print conflict:** Box 80-3 bars implants under 10 mm; the legend of Figure 78-10 shows 8.5 mm posterior implants with vertical grafting `[CCP p1198, p1218]`."""
+                "content": """- **Answer: at least 10 mm** for a routine posterior implant; shorter ones only with grafting or splinting. The book: Box 80-3 bars implants under 10 mm; the legend of Figure 78-10 shows 8.5 mm posterior implants with vertical grafting `[CCP p1198, p1218]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Posterior Guidelines",

@@ -15,7 +15,7 @@ Essay topics:
 6. Periodontal Treatment Protocol for the HIV-Positive Patient
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints one short essay (one asterisk, meaning it was repeated in examinations) and six MCQs for this chapter. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -227,7 +227,7 @@ CHAPTERS = [
             "Four presentations: pseudomembranous, erythematous, hyperplastic, angular cheilitis (CCP p556; ECP p299).",
             "Relapse: 30% within 4 weeks and 60% to 80% within 3 months (CCP p558).",
             "Ketoconazole is contraindicated if AST is more than 2.5 times normal (CCP p560).",
-            "Oral hairy leukoplakia: lateral tongue borders, corrugated, does not rub off, associated with Epstein-Barr virus (CCP p560). ECP prints human papillomavirus as the cause (ECP p299): conflict kept.",
+            "Oral hairy leukoplakia: lateral tongue borders, corrugated, does not rub off, associated with Epstein-Barr virus (CCP p560). ECP prints human papillomavirus (ECP p299), the older belief; answer Epstein-Barr virus.",
             "Before effective therapy, 83% of patients with hairy leukoplakia developed AIDS within 31 months (CCP p560)."
         ],
         "clinical_pearl": "Oral candidiasis in a patient with no apparent predisposing cause should alert the clinician to possible HIV infection, and a biopsy suggestive of hairy leukoplakia should dictate HIV testing whatever the size of the lesion: small lesions are as diagnostically significant as extensive ones (CCP p557, p560).",
@@ -329,7 +329,7 @@ CHAPTERS = [
 - Rinse with amphotericin B for several minutes, then **swallow**; it acts better against *C. albicans* than other species. Fluconazole suspension is reported more effective than liquid nystatin.
 - **Chlorhexidine** and **cetylpyridinium chloride** rinses may have prophylactic value; once-weekly systemic fluconazole is described for long-term prophylaxis.
 - **Ketoconazole:** may be the agent of choice when systemic therapy is required; may cause **liver damage**. Liver function tests at **baseline and at least monthly**; contraindicated if **AST is greater than 2.5 times normal**; absorption may be impaired by HIV gastropathy.
-- **Conflict kept:** CCP says ketoconazole may be the systemic agent of choice `[CCP p560]`; ECP calls **fluconazole 200 mg** once and twice daily the most preferred `[ECP p300]`."""
+- **Answer:** **fluconazole**, 200 mg on day 1, then 100 mg daily. The books: CCP says ketoconazole may be the systemic agent of choice `[CCP p560]`; ECP calls **fluconazole 200 mg** once and twice daily the most preferred `[ECP p300]`."""
             },
             {
                 "title": "5. Oral Hairy Leukoplakia (OHL)",
@@ -340,7 +340,7 @@ CHAPTERS = [
 
 **Microscopy** `[CCP p560]`: **hyperparakeratotic** surface with hairlike projections; **acanthosis**; **balloon cells** resembling koilocytes containing viral particles interpreted as **Epstein-Barr virus**; no dysplasia; little or no inflammatory infiltrate. *Candida* on the surface is a **secondary invader**, not the cause.
 
-**Etiology:** originally thought to be human papillomavirus; later evidence indicates **EBV** `[CCP p560]`. ECP prints "caused by human papillomavirus" `[ECP p299]`: **conflict kept**.
+**Etiology:** originally thought to be human papillomavirus; later evidence indicates **EBV** `[CCP p560]`. ECP prints "caused by human papillomavirus" `[ECP p299]`, which is the older belief. **Answer: EBV.**
 
 - **Pseudo-hairy leukoplakia:** clinically identical lesions in HIV-negative and EBV-negative individuals. OHL also occurs in EBV-infected, HIV-negative immunosuppressed patients (acute myelogenous leukemia, organ transplantation, extensive corticosteroids).
 

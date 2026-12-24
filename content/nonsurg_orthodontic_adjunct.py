@@ -11,7 +11,7 @@ Essay topics:
 3. Forced Eruption and Orthodontic Correction of Gingival Discrepancies
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page. The remainder are predicted."""
 
 CHAPTERS = [
     {

@@ -33,7 +33,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. **ECP Reference** prints its own repeat-count asterisks (number of times asked in examinations); they are quoted below, and the remainder are predicted.
+                "content": """No past question papers were available for this topic. **ECP Reference** prints its own repeat-count asterisks (number of times asked in examinations); they are quoted below, and the remainder are predicted.
 
 ### Long Essay (10-15 marks)
 
@@ -186,7 +186,7 @@ CHAPTERS = [
 - Most common sign: **mobility**; radiographic: wide PDL, thick lamina dura, **vertical** septal loss `[CCP p514]`.
 - WHO 1978 definition quoted exactly in the definition bank `[ECP p136]`.
 - ECP MCQ answers as printed: coronoplasty with signs of TFO (c); infrabony pocket from TFO (a); TFO does not affect epithelial attachment and gingiva (c); TFO refers to changes in the periodontium due to occlusal forces (c); most destructive load is horizontal (c); bone loss is vertical (b) `[ECP p142-p143]`.
-- **Printed-key conflict:** ECP MCQ 4 ("common sign of occlusal trauma") key reads (c) resorption of alveolar ridge, whereas CCP p514 names increased mobility as the most common sign (option a); recorded, not resolved `[ECP p142-p143; CCP p514]`."""
+- **Answer: increased tooth mobility.** ECP MCQ 4 ("common sign of occlusal trauma") key reads (c) resorption of alveolar ridge, whereas CCP p514 names increased mobility as the most common sign (option a) `[ECP p142-p143; CCP p514]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Primary vs Secondary Trauma from Occlusion",

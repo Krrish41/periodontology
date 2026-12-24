@@ -12,7 +12,7 @@ Essay topics:
 4. Chronic Periodontitis: Family and Twin Studies, Clinical Implications and Future
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Neither book prints review questions for this chapter in these pages, so all the questions below are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Neither book prints review questions for this chapter, so all the questions below are predicted."""
 
 CHAPTERS = [
     {

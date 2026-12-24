@@ -13,7 +13,7 @@ Essay topics:
 5. Distal Molar Surgery
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -388,13 +388,13 @@ CHAPTERS = [
 3. **Chlorhexidine** rinse, or topical with cotton-tipped applicators, for another **2 or 3 weeks**."""
             },
             {
-                "title": "5. Conflicts Kept",
+                "title": "5. Points Where the Question Key Differs",
                 "content": """| Point | Text | ECP question key |
 |---|---|---|
 | **Final position** | Approximately at the **tooth-bone junction** `[CCP p978]`, `[ECP p408, p413]` | **2 mm apical to the alveolar crest** `[ECP p417 MCQ 5]` |
 | **First incision** | **0.5 to 1.0 mm** `[CCP p978]`, `[ECP p408]`; about **1 mm** in the steps `[CCP p983]`, `[ECP p413]` | None |
 
-- In the answer, write the text position; give the key only if that multiple choice question is asked."""
+- **Answer: the tooth-bone junction**, with a first incision **about 1 mm** from the margin. Choose "2 mm apical to the crest" only if that exact multiple choice question is asked."""
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",

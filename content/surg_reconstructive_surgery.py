@@ -14,7 +14,7 @@ Essay topics:
 5. Allografts, Xenografts, Alloplasts and Combined Techniques
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -1034,7 +1034,7 @@ CHAPTERS = [
 | **Anorganic bone** | Ox bone, organic part removed with **ethylenediamine**, autoclaved | Discarded `[CCP p1020]` |
 | **Bio-Oss** | Bovine bone with organic part removed; keeps **trabecular architecture and porosity** | In successful use `[CCP p1020]` |
 
-- **Conflict:** ECP says xenografts cause severe immunologic reactions, "therefore it is not used any longer" `[ECP p429]`. CCP says the older ones were discarded, but **Bio-Oss** is used successfully and causes no systemic immune response `[CCP p1020]`.
+- **Answer: xenografts are in current use** as deproteinized bovine bone. The books: ECP says xenografts cause severe immunologic reactions, "therefore it is not used any longer" `[ECP p429]`. CCP says the older ones were discarded, but **Bio-Oss** is used successfully and causes no systemic immune response `[CCP p1020]`.
 
 **Bio-Oss** `[CCP p1020-p1021]`
 

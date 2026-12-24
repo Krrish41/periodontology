@@ -13,7 +13,7 @@ Essay topics:
 5. Frenum, Vestibule and Other Esthetic Procedures
 """
 
-_NO_PAPERS = """No past question papers are staged in `materials/Periodontology/question_papers/`. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. Questions printed at the end of the **ECP Reference** chapter are listed with their page; its asterisks show how often a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -900,14 +900,16 @@ CHAPTERS = [
 - One histologic case: **3.66 mm** new connective tissue attachment, **2.48 mm** new cementum and **1.84 mm** bone growth."""
             },
             {
-                "title": "9. Conflicts Between the Books",
+                "title": "9. Where the Books Differ: The Answer to Give",
                 "content": """| Point | **CCP Reference** | **ECP Reference** |
 |---|---|---|
 | Palatal incision from the margin | 5-6 mm `[CCP p1060]` | 2-3 mm `[ECP p450]` |
 | Citric acid time | 5 minutes, free gingival graft `[CCP p1056]` | 2-3 minutes, connective tissue graft `[ECP p450]` |
 | Horizontal incision | 2 mm from the papilla tip `[CCP p1059]` | At or slightly coronal to the CEJ `[ECP p450]` |
 | Vertical incisions | Part of the Langer flap `[CCP p1059]` | Only in "Langer's technique", listed as a modification `[ECP p452]` |
-| Cover of the graft | At least half to two-thirds `[CCP p1060]` | No attempt to cover it completely `[ECP p452]` |"""
+| Cover of the graft | At least half to two-thirds `[CCP p1060]` | No attempt to cover it completely `[ECP p452]` |
+
+**Answers to give:** keep the palatal incision **2-3 mm** from the margin, to protect the marginal gingiva; citric acid about **3 to 5 minutes**; the horizontal incision **at the CEJ**, leaving the papillae intact; vertical incisions belong to the **original Langer flap** and are left out in the envelope modification; cover **at least half to two-thirds** of the graft."""
             },
             {
                 "title": "10. Viva Pearls & Rapid Review",

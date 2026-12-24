@@ -21,7 +21,7 @@ CHAPTERS = [
             "GCF is an inflammatory exudate, not a continuous transudate; in strictly normal gingiva little or no fluid can be collected (CCP Reference, p384). Brill first called it a \"transudate\" (CCP p384).",
             "Brill and Krasse (1950s): fluorescein injected intramuscularly in dogs was recovered on filter paper strips in the sulcus within 3 minutes (CCP p384).",
             "Collection: absorbing paper strips (intrasulcular, Brill technique; extrasulcular, Loe and Holm-Pedersen), twisted threads (Weinstein), micropipettes (capillarity), crevicular washings (CCP p385; ECP Reference, p190-p192).",
-            "Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-p386); 0.5-2.4 microlitres/day (ECP p191-p192).",
+            "Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-p386); total 0.5-2.4 mL per day (Challacombe; ECP p189).",
             "Sulcular epithelium is permeable to substances up to 1000 kD; the route is intercellular (CCP p385). Intercellular spaces are 18% of JE and 12% of outer sulcular epithelium volume (ECP p189).",
             "GCF glucose is 3 to 4 times serum glucose; total protein is much less than serum; more than 40 compounds analysed (CCP p386).",
             "GCF rises with inflammation, coarse food, brushing, ovulation, pregnancy, hormonal contraceptives, smoking and after periodontal surgery; it is NOT increased by trauma from occlusion (CCP p387).",
@@ -31,7 +31,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`. Wordings below combine the review questions in **ECP Reference** `[ECP p196]` (`*` = number of times repeated in examinations) with predicted wordings for **CCP Reference** Ch 20.
+                "content": """No past question papers were available for this topic. Wordings below combine the review questions in **ECP Reference** `[ECP p196]` (`*` = number of times repeated in examinations) with predicted wordings for **CCP Reference** Ch 20.
 
 ### Long Essay (10-15 marks)
 
@@ -128,7 +128,7 @@ CHAPTERS = [
 | **Crevicular washings, method 2** | Two injection needles one within the other: inner (ejection) needle at the bottom of the pocket, outer (collecting) needle at the margin, drained by continuous suction (CCP). ECP: Skapski and Lehner, ejection and reaspiration of a known volume into an interdental crevice | `[CCP p385; ECP p192]` |
 | **Other methods** | Plastic strips, platinum loops; strips placed along the long axis or inserted into the sulcus and pressure applied | `[ECP p192]` |
 
-[NOTE] ECP states the extracrevicular strip technique "has subsequently never been used" `[ECP p190]`, while CCP presents the Loe and Holm-Pedersen extrasulcular placement as the way to minimise irritation `[CCP p385]`. Both kept.
+[NOTE] ECP states the extracrevicular strip technique "has subsequently never been used" `[ECP p190]`, while CCP presents the Loe and Holm-Pedersen extrasulcular placement as the way to minimise irritation `[CCP p385]`. **Answer: the extrasulcular strip irritates least; the intrasulcular strip is the one in common use.**
 
 **Advantages and disadvantages** `[ECP p191-p192]`
 
@@ -158,9 +158,9 @@ CHAPTERS = [
 
 - **Cimasoni:** a strip **1.5 mm wide** inserted **1 mm** into the sulcus of slightly inflamed gingiva absorbs about **0.1 mg of GCF in 3 minutes** `[CCP p385]`.
 - **Challacombe (isotope dilution),** volunteers with mean gingival index below 1: mean GCF volume in proximal spaces of **molars 0.43-1.56 microlitres** `[CCP p385-p386; ECP p192]`; anterior teeth **0.24-0.43 microlitres per tooth** `[ECP p192]`.
-- Daily amount: **0.5-2.4 microlitres/day** (Challacombe) `[ECP p191, p192]`.
+- Daily amount: **0.5-2.4 mL per day** for the whole mouth (Challacombe) `[ECP p189]`.
 
-[NOTE] **Source discrepancy:** ECP prints "0.5-2.4 mL/day" in its Points to remember `[ECP p189]` but "0.5-2.4 µL/day" on `[ECP p191]` and `[p192]`. Both kept as printed."""
+[NOTE] **Answer:** the unit is **mL per day**. ECP prints it correctly in its Points to remember `[ECP p189]`; the "µL/day" on `[ECP p191, p192]` is a unit slip, since one molar site alone holds up to 1.56 µL."""
             },
             {
                 "title": "7. Composition of GCF",
@@ -357,7 +357,7 @@ Acid phosphatase; alkaline phosphatase; aminopeptidases; chondroitin sulfatase; 
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
-                "content": """No past question papers are staged in `materials/Periodontology/question_papers/`; wordings combine ECP review questions `[ECP p196]` (`*` = times repeated) with predicted wordings.
+                "content": """No past question papers were available for this topic; wordings combine ECP review questions `[ECP p196]` (`*` = times repeated) with predicted wordings.
 
 ### Long Essay (10-15 marks)
 

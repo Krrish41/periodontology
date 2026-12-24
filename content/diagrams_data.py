@@ -754,7 +754,7 @@ _SCHEMATICS = {
 <text x="337.0" y="142.5" font-size="9.5" fill="#1e293b">adults (CCP p123)</text>
 <text x="337.0" y="156.0" font-size="9.5" fill="#1e293b">Established lesion: plasma cells (CCP p399)</text>
 <text x="337.0" y="169.5" font-size="9.5" fill="#1e293b">More plasma cells than children (ECP p241)</text>
-<text x="320" y="219" font-size="9" fill="#64748b" text-anchor="middle">Book conflicts on sulcus depth and lamina dura are kept with their tags</text>
+<text x="320" y="219" font-size="9" fill="#64748b" text-anchor="middle">Answer: sulcus about 2.1 mm; lamina dura prominent</text>
 </svg>""",
     "ging_ch25_periodontitis_children_syndromes": """<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="230" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
