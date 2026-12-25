@@ -17,8 +17,8 @@ CHAPTERS = [
             "Attached gingiva: widest at maxillary incisors (3.5-4.5 mm), narrowest at mandibular first premolar (1.8 mm) (CCP p87).",
             "JE: 0.25-1.35 mm long; turnover 1-6 days (CCP p96) versus about 1 month (ECP p40); lacks K4/K13 and K6/K16.",
             "PDL width: about 0.2 mm (CCP) versus 0.25 mm +/- 50% (ECP); six principal fiber groups, oblique largest.",
-            "Cementum inorganic 45-50%; CEJ overlap 60-65%, butt 30%, gap 5-10%; cementum five types: AAC, AEFC, CMSC, CIFC, intermediate.",
-            "Bone about 65% inorganic; fenestration and dehiscence about 20% of teeth; mesial drift about 0.5 cm by age 40."
+            "Cementum: inorganic 45-50%; CEJ overlap 60-65%, butt 30%, gap 5-10%; cementum five types: AAC, AEFC, CMSC, CIFC, intermediate.",
+            "Bone: about 65% inorganic; fenestration and dehiscence about 20% of teeth; mesial drift about 0.5 cm by age 40."
         ],
         "clinical_pearl": "Where the two books differ, the last column gives the answer to write. Both books stay beside it with their pages, so you can defend it.",
         "sections": [
