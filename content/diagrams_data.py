@@ -261,8 +261,8 @@ _SCHEMATICS = {
 <text x="437.0" y="129.0" font-size="9.5" fill="#1e293b">3. Periosteal / cortical vessels</text>
 <text x="320" y="179" font-size="9" fill="#64748b" text-anchor="middle">Lymph: mandibular incisors to submental; maxillary palatal to deep cervical; the rest to submandibular nodes</text>
 </svg>""",
-    "ging_ch20_gingival_crevicular_fluid": """<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
-<rect x="0" y="0" width="640" height="250" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+    "ging_ch20_gingival_crevicular_fluid": """<svg viewBox="0 0 640 272" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="272" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
 <text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Placement of Filter Strips for GCF Collection (CCP p385; ECP p190)</text>
 <g transform="translate(40,36)">
 <path d="M20,10 Q45,-6 70,10 L70,150 Q45,170 20,150 Z" fill="#fefce8" stroke="#92400e" stroke-width="1.4"/>
@@ -299,7 +299,7 @@ _SCHEMATICS = {
 <text x="0" y="192" font-size="10.5" font-weight="bold" fill="#0f172a">C. Extrasulcular</text>
 <text x="0" y="206" font-size="9" fill="#334155">No contact with epithelium</text>
 </g>
-<text x="320" y="240" font-size="9" fill="#64748b" text-anchor="middle">Enamel (blue), root (cream), gingiva (pink), junctional epithelium (dark pink), filter strip (white, blue outline)</text>
+<text x="320" y="262" font-size="9" fill="#64748b" text-anchor="middle">Enamel (blue), root (cream), gingiva (pink), junctional epithelium (dark pink), filter strip (white, blue outline)</text>
 </svg>""",
     "ging_ch20_defense_mechanisms_leukocytes_saliva": """<svg viewBox="0 0 640 229" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="229" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
@@ -575,15 +575,15 @@ _SCHEMATICS = {
 <text x="337.0" y="129.0" font-size="9.5" fill="#1e293b">Neoplastic: benign and malignant tumors</text>
 <text x="320" y="192" font-size="9" fill="#64748b" text-anchor="middle">Pregnancy tumor and pyogenic granuloma look alike; history separates them (CCP p423)</text>
 </svg>""",
-    "ging_ch23_neoplastic_false_enlargement": """<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
-<rect x="0" y="0" width="640" height="250" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
+    "ging_ch23_neoplastic_false_enlargement": """<svg viewBox="0 0 640 278" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="640" height="278" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
 <text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">True Gingival Tumor vs False Enlargement (CCP p424-p428)</text>
 <g transform="translate(40,50)">
 <rect x="0" y="110" width="240" height="50" fill="#e7e5e4" stroke="#57534e"/>
 <text x="120" y="142" font-size="10" fill="#57534e" text-anchor="middle">Alveolar bone (normal contour)</text>
 <path d="M0,110 L80,110 Q90,40 120,36 Q150,40 160,110 L240,110 L240,95 L0,95 Z" fill="#fecdd3" stroke="#be123c"/>
 <ellipse cx="120" cy="70" rx="30" ry="26" fill="#fb7185" fill-opacity="0.7" stroke="#9f1239"/>
-<text x="120" y="74" font-size="9.5" fill="#ffffff" text-anchor="middle">Mass in gingiva</text>
+<text x="120" y="69" font-size="9.5" fill="#ffffff" text-anchor="middle">Mass in</text><text x="120" y="81" font-size="9.5" fill="#ffffff" text-anchor="middle">gingiva</text>
 <text x="120" y="180" font-size="10.5" font-weight="bold" fill="#0f172a" text-anchor="middle">True enlargement</text>
 <text x="120" y="194" font-size="9" fill="#334155" text-anchor="middle">Fibroma, papilloma, PGCG, carcinoma</text>
 </g>
@@ -595,7 +595,7 @@ _SCHEMATICS = {
 <text x="120" y="180" font-size="10.5" font-weight="bold" fill="#0f172a" text-anchor="middle">False enlargement</text>
 <text x="120" y="194" font-size="9" fill="#334155" text-anchor="middle">Normal gingiva over enlarged bone</text>
 </g>
-<text x="320" y="238" font-size="9" fill="#64748b" text-anchor="middle">Developmental enlargement: gingiva over the enamel bulge of erupting teeth; treat inflammation, do not resect</text>
+<text x="320" y="266" font-size="9" fill="#64748b" text-anchor="middle">Developmental enlargement: gingiva over the enamel bulge of erupting teeth; treat inflammation, do not resect</text>
 </svg>""",
     "ging_ch24_necrotizing_ulcerative_gingivitis": """<svg viewBox="0 0 640 288" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="288" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
@@ -1076,7 +1076,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch28_bone_destruction_inflammation": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathways of Spread of Gingival Inflammation into the Supporting Tissues (CCP p493-p495 Figure 28-4; ECP p267)</text>
+<text x="320" y="24" font-size="11" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathways of Spread of Gingival Inflammation into the Supporting Tissues (CCP p493-p495 Figure 28-4; ECP p267)</text>
 <rect x="14" y="36" width="300" height="215" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="164.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Interproximal pathway</text>
 <rect x="30" y="64" width="270" height="34" fill="#fbcfe8" stroke="#be185d"/><text x="165" y="85" font-size="9" fill="#9d174d" text-anchor="middle">gingiva (interdental papilla, inflamed)</text>
@@ -1092,7 +1092,7 @@ _SCHEMATICS = {
 <text x="476.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Facial and lingual pathway</text>
 <rect x="344" y="64" width="150" height="30" fill="#fbcfe8" stroke="#be185d"/><text x="419" y="83" font-size="9" fill="#9d174d" text-anchor="middle">gingiva</text>
 <path d="M344,94 L400,94 L394,206 L350,206 Z" fill="#fde68a" stroke="#b45309"/><text x="372" y="150" font-size="9" fill="#92400e" text-anchor="middle">tooth</text>
-<rect x="404" y="126" width="26" height="100" fill="#fef9c3" stroke="#a16207"/><text x="417" y="240" font-size="8" fill="#a16207" text-anchor="middle">PDL</text>
+<rect x="404" y="126" width="26" height="100" fill="#fef9c3" stroke="#a16207"/><text x="417" y="180" font-size="8" fill="#a16207" text-anchor="middle">PDL</text>
 <rect x="436" y="126" width="60" height="100" fill="#e2e8f0" stroke="#64748b"/><text x="466" y="180" font-size="9" fill="#475569" text-anchor="middle">bone</text>
 <line x1="500" y1="94" x2="500" y2="226" stroke="#0e7490" stroke-width="3"/><text x="560" y="180" font-size="9" fill="#0e7490" text-anchor="middle">outer periosteum</text>
 <line x1="512" y1="100" x2="512" y2="140" stroke="#b91c1c" stroke-width="1.8"/><polygon points="512,140 509.0,133.7 515.0,133.7" fill="#b91c1c"/><text x="526" y="124" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
@@ -1194,7 +1194,7 @@ _SCHEMATICS = {
 <rect x="221" y="188" width="197" height="142" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
 <text x="319.5" y="204" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">Osseous crater</text>
 <polygon points="241,248 281,248 299,280 343,280 359,248 401,248 401,308 241,308" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
-<text x="321" y="300" font-size="8.5" fill="#334155" text-anchor="middle">facial and lingual walls enclose a concavity</text>
+<text x="321" y="300" font-size="7.9" fill="#334155" text-anchor="middle">facial and lingual walls enclose a concavity</text>
 <rect x="428" y="188" width="197" height="142" fill="#ffffff" stroke="#0e7490" stroke-width="1.6" rx="6"/>
 <text x="526.5" y="204" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Reversed architecture</text>
 <polygon points="448,248 476,248 498,284 558,284 578,248 608,248 608,308 448,308" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
@@ -1247,7 +1247,7 @@ _SCHEMATICS = {
 <path d="M520,92 L576,92 L570,108 L552,108 L544,108 L526,108 Z" fill="#fde68a" stroke="#b45309"/>
 <path d="M522,100 L544,108 L518,226 L504,226 Z" fill="#fde68a" stroke="#b45309"/>
 <path d="M574,100 L552,108 L578,226 L592,226 Z" fill="#fde68a" stroke="#b45309"/>
-<line x1="486" y1="132" x2="610" y2="132" stroke="#be185d" stroke-width="2" stroke-dasharray="4 2"/><text x="548" y="150" font-size="8" fill="#9d174d" text-anchor="middle">gingiva receded</text>
+<line x1="486" y1="132" x2="610" y2="132" stroke="#be185d" stroke-width="2" stroke-dasharray="4 2"/><text stroke="#f1f5f9" stroke-width="4" paint-order="stroke" x="548" y="150" font-size="8" fill="#9d174d" text-anchor="middle">gingiva receded</text>
 <text x="548" y="238" font-size="8.5" fill="#334155" text-anchor="middle">As III with recession</text>
 <text x="320" y="258" font-size="8.5" fill="#64748b" text-anchor="middle">Buccal view of a mandibular molar: bone fill between the roots falls from grade I to III; probe horizontally and vertically (CCP p503)</text>
 
@@ -1263,7 +1263,7 @@ _SCHEMATICS = {
 <line x1="38" y1="80" x2="84" y2="94" stroke="#b91c1c" stroke-width="3"/>
 <polygon points="84,89 90,96 80,98" fill="#b91c1c"/>
 <text x="30" y="64" font-size="8.5" fill="#b91c1c">excess force</text>
-<text x="60" y="142" font-size="7.5" fill="#334155" text-anchor="middle">normal bone height</text>
+<text x="62.5" y="142" font-size="6.6" fill="#334155" text-anchor="middle">normal bone height</text>
 <text x="112.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Normal periodontium: no attachment loss, no pocket</text>
 <rect x="221" y="36" width="197" height="222" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
 <text x="319.5" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">B  Secondary TFO</text>
@@ -1273,7 +1273,7 @@ _SCHEMATICS = {
 <line x1="245" y1="80" x2="291" y2="94" stroke="#b91c1c" stroke-width="3"/>
 <polygon points="291,89 297,96 287,98" fill="#b91c1c"/>
 <text x="237" y="64" font-size="8.5" fill="#b91c1c">same force</text>
-<text x="266" y="186" font-size="7.5" fill="#334155" text-anchor="middle">reduced bone height</text>
+<text x="271" y="186" font-size="7" fill="#334155" text-anchor="middle">reduced bone height</text>
 <text x="319.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Healthy gingiva, reduced support, force now traumatic</text>
 <rect x="428" y="36" width="197" height="222" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="526.5" y="52" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">C  Secondary TFO</text>
@@ -1285,7 +1285,7 @@ _SCHEMATICS = {
 <line x1="452" y1="80" x2="498" y2="94" stroke="#b91c1c" stroke-width="3"/>
 <polygon points="498,89 504,96 494,98" fill="#b91c1c"/>
 <text x="444" y="64" font-size="8.5" fill="#b91c1c">excess force</text>
-<text x="473" y="186" font-size="7.5" fill="#334155" text-anchor="middle">reduced bone height</text>
+<text x="478" y="186" font-size="7" fill="#334155" text-anchor="middle">reduced bone height</text>
 <text x="526.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Marginal periodontitis with pockets plus force</text>
 <text x="320" y="292" font-size="9" fill="#64748b" text-anchor="middle">Four factors: magnitude, direction, duration, frequency; lateral and torque forces injure most (CCP p507)</text>
 </svg>""",
@@ -1341,15 +1341,17 @@ _SCHEMATICS = {
 <line x1="120" y1="128" x2="250" y2="128" stroke="#334155" stroke-width="1.4" stroke-dasharray="5 3"/>
 <text x="190" y="123" font-size="7.5" fill="#334155" text-anchor="middle">transseptal and dentoalveolar fibers</text>
 <rect x="120" y="150" width="14" height="100" fill="#fde68a" stroke="#b45309"/>
-<text x="150" y="168" font-size="8" fill="#92400e">PDL</text>
+<text transform="translate(130 222) rotate(-90)" font-size="8.5" fill="#92400e" text-anchor="middle">PDL</text>
 <polygon points="134,150 250,150 250,250 134,250" fill="#e2e8f0" stroke="#64748b"/>
 <text x="200" y="232" font-size="9" fill="#334155" text-anchor="middle">alveolar bone</text>
 <line x1="170" y1="132" x2="208" y2="158" stroke="#0369a1" stroke-width="2.4"/>
 <polygon points="204,152 212,160 201,162" fill="#0369a1"/>
-<text x="196" y="176" font-size="8" fill="#0369a1" font-weight="bold">A  to bone: horizontal loss</text>
+<text x="196" y="173" font-size="8" fill="#0369a1" text-anchor="middle" font-weight="bold">A  to bone:</text>
+<text x="196" y="183" font-size="8" fill="#0369a1" text-anchor="middle" font-weight="bold">horizontal loss</text>
 <line x1="127" y1="132" x2="127" y2="176" stroke="#b91c1c" stroke-width="2.4"/>
 <polygon points="123,172 131,172 127,182" fill="#b91c1c"/>
-<text x="196" y="196" font-size="8" fill="#b91c1c" font-weight="bold">B  into PDL: angular defect</text>
+<text x="196" y="199" font-size="8" fill="#b91c1c" text-anchor="middle" font-weight="bold">B  into PDL:</text>
+<text x="196" y="209" font-size="8" fill="#b91c1c" text-anchor="middle" font-weight="bold">angular defect</text>
 <line x1="256" y1="70" x2="268" y2="70" stroke="#334155"/>
 <line x1="268" y1="70" x2="268" y2="140" stroke="#334155"/>
 <line x1="256" y1="140" x2="268" y2="140" stroke="#334155"/>
@@ -1404,7 +1406,8 @@ _SCHEMATICS = {
 <text x="200" y="212" font-size="8.5" fill="#0369a1">premolars drift distally</text>
 <line x1="300" y1="130" x2="268" y2="148" stroke="#0369a1" stroke-width="2.4"/>
 <polygon points="270,142 272,150 264,150" fill="#0369a1"/>
-<text x="292" y="124" font-size="8.5" fill="#0369a1">2nd and 3rd molars tilt mesially</text>
+<text x="292" y="113" font-size="8.5" fill="#0369a1">2nd and 3rd</text>
+<text x="292" y="124" font-size="8.5" fill="#0369a1">molars tilt mesially</text>
 <line x1="54" y1="214" x2="82" y2="214" stroke="#15803d" stroke-width="2.4"/>
 <polygon points="82,210 90,214 82,218" fill="#15803d"/>
 <text x="40" y="228" font-size="8.5" fill="#15803d">lower incisors tilt lingually</text>
@@ -1430,14 +1433,15 @@ _SCHEMATICS = {
 <path d="M60,60 L150,60 Q190,60 215,84 Q240,106 300,106 L380,106 L380,72 L300,72 L300,60 L400,60 L400,50 L60,50 Z" fill="#e2e8f0" stroke="#64748b"/>
 <path d="M150,60 Q190,60 215,84 Q240,106 300,106" fill="none" stroke="#475569" stroke-width="2"/>
 <text x="110" y="76" font-size="8.5" fill="#334155" text-anchor="middle">articular fossa</text>
-<text x="330" y="94" font-size="8.5" fill="#334155" text-anchor="middle">articular eminence (posterior slope)</text>
+<text x="340" y="86" font-size="8.5" fill="#334155" text-anchor="middle">articular eminence</text>
+<text x="340" y="98" font-size="8.5" fill="#334155" text-anchor="middle">(posterior slope)</text>
 <path d="M170,128 Q200,112 232,128 Q252,142 266,170 Q232,152 200,154 Q176,152 170,128 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
 <text x="218" y="143" font-size="8" fill="#92400e" text-anchor="middle">biconcave disc</text>
 <line x1="150" y1="116" x2="290" y2="116" stroke="#0369a1" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="140" y="112" font-size="7.5" fill="#0369a1" text-anchor="end">superior cavity</text>
 <text x="140" y="164" font-size="7.5" fill="#0369a1" text-anchor="end">inferior cavity</text>
 <ellipse cx="226" cy="190" rx="38" ry="30" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
-<text x="226" y="194" font-size="9" fill="#92400e" text-anchor="middle" font-weight="bold">condyle head</text>
+<text x="226" y="181" font-size="8.6" fill="#92400e" text-anchor="middle" font-weight="bold">condyle head</text>
 <path d="M170,128 L150,172 L180,200 L188,190" fill="#fecaca" stroke="#b91c1c"/>
 <text x="130" y="180" font-size="8" fill="#b91c1c" text-anchor="end">retrodiscal tissue</text>
 <text x="130" y="192" font-size="7.5" fill="#b91c1c" text-anchor="end">(vascular, elastic)</text>
@@ -1445,16 +1449,16 @@ _SCHEMATICS = {
 <text x="168" y="250" font-size="7.5" fill="#334155" text-anchor="end">discal ligament to posterior condyle</text>
 <line x1="330" y1="150" x2="262" y2="148" stroke="#15803d" stroke-width="2.4"/>
 <polygon points="266,143 256,148 266,154" fill="#15803d"/>
-<text x="334" y="147" font-size="8.5" fill="#15803d" font-weight="bold">superior lateral pterygoid</text>
-<text x="334" y="159" font-size="7.5" fill="#15803d">(disc and condyle; with elevators)</text>
+<text x="336" y="138" font-size="8.5" fill="#15803d" font-weight="bold">superior lateral</text><text x="336" y="149" font-size="8.5" fill="#15803d" font-weight="bold">pterygoid</text>
+<text x="336" y="160" font-size="7.5" fill="#15803d">(disc and condyle;</text><text x="336" y="170" font-size="7.5" fill="#15803d">with elevators)</text>
 <line x1="330" y1="198" x2="262" y2="196" stroke="#7c3aed" stroke-width="2.4"/>
 <polygon points="266,191 256,196 266,202" fill="#7c3aed"/>
-<text x="334" y="196" font-size="8.5" fill="#7c3aed" font-weight="bold">inferior lateral pterygoid</text>
-<text x="334" y="208" font-size="7.5" fill="#7c3aed">(depresses, protrudes)</text>
+<text x="336" y="194" font-size="8.5" fill="#7c3aed" font-weight="bold">inferior lateral</text><text x="336" y="205" font-size="8.5" fill="#7c3aed" font-weight="bold">pterygoid</text>
+<text x="336" y="216" font-size="7.5" fill="#7c3aed">(depresses, protrudes)</text>
 <line x1="226" y1="220" x2="226" y2="270" stroke="#334155" stroke-width="5"/>
 <text x="238" y="268" font-size="8" fill="#334155">ramus</text>
 <circle cx="214" cy="190" r="3" fill="#b91c1c"/>
-<text x="360" y="250" font-size="7.5" fill="#b91c1c">red dot: medial pole, hinge axis</text>
+<text x="336" y="246" font-size="7.5" fill="#b91c1c">red dot: medial pole,</text><text x="336" y="256" font-size="7.5" fill="#b91c1c">hinge axis</text>
 <rect x="426" y="36" width="200" height="248" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
 <text x="526" y="54" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Muscles of mastication</text>
 <text x="436" y="76" font-size="8.5" fill="#1e293b" font-weight="bold">Elevators</text>
@@ -1646,7 +1650,7 @@ _SCHEMATICS = {
 <text x="476" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Generalized, horizontal loss</text>
 <rect x="336" y="130" width="280" height="66" fill="#e2e8f0" stroke="#64748b"/>
 <rect x="369" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="369,88 395,88 387,150 377,150" fill="#fde68a" stroke="#b45309"/><rect x="429" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="429,88 455,88 447,150 437,150" fill="#fde68a" stroke="#b45309"/><rect x="489" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="489,88 515,88 507,150 497,150" fill="#fde68a" stroke="#b45309"/><rect x="549" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="549,88 575,88 567,150 557,150" fill="#fde68a" stroke="#b45309"/>
-<text x="476" y="186" font-size="8.5" fill="#334155" text-anchor="middle">Uniform bone loss: suprabony pockets; 30% or more of sites (ECP: more than 30%)</text>
+<text x="476" y="175" font-size="8.5" fill="#334155" text-anchor="middle">Uniform bone loss: suprabony pockets;</text><text x="476" y="188" font-size="8.5" fill="#334155" text-anchor="middle">30% or more of sites (ECP: more than 30%)</text>
 <rect x="14" y="216" width="612" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="320" y="232" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Severity by clinical attachment loss</text>
 <rect x="30" y="242" width="180" height="30" fill="#dcfce7" stroke="#15803d"/>
@@ -5097,8 +5101,8 @@ _SCHEMATICS = {
 <path d="M238,212 Q250,212 246,200" fill="none" stroke="#b91c1c" stroke-width="3"/>
 <circle cx="245" cy="198" r="5" fill="#334155" stroke="#0f172a" stroke-width="1.2"/>
 <path d="M80,108 Q100,164 206,176" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="6,3"/>
-<line x1="117" y1="267" x2="126" y2="200" stroke="#64748b" stroke-width="0.9"/>
-<text x="120" y="270" font-size="9" fill="#b91c1c" text-anchor="start">Mandibular canal: nearest to apices at the third molar</text>
+<line x1="157" y1="259" x2="126" y2="200" stroke="#64748b" stroke-width="0.9"/>
+<text x="160" y="262" font-size="9" fill="#b91c1c" text-anchor="start">Mandibular canal: nearest to apices</text><text x="160" y="273" font-size="9" fill="#b91c1c" text-anchor="start">at the third molar</text>
 <line x1="342" y1="285" x2="250" y2="201" stroke="#64748b" stroke-width="0.9"/>
 <text x="345" y="288" font-size="9" fill="#1e293b" text-anchor="start">Mental foramen</text>
 <line x1="17" y1="285" x2="96" y2="150" stroke="#64748b" stroke-width="0.9"/>
@@ -5761,8 +5765,9 @@ _SCHEMATICS = {
 <text x="527.0" y="255" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Negative (reversed)</text>
 <text x="527.0" y="267.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Interdental bone is apical</text>
 <text x="527.0" y="279.0" font-size="8.5" fill="#1e293b" text-anchor="middle">to radicular bone</text>
-<line x1="536" y1="218" x2="520" y2="142" stroke="#64748b" stroke-width="0.9"/>
-<text x="536" y="215" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Widow&#x27;s peak</text>
+<line x1="526" y1="196" x2="520" y2="142" stroke="#64748b" stroke-width="0.9"/>
+<text x="527" y="207" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Widow&#x27;s</text>
+<text x="527" y="217" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">peak</text>
 <text x="320.0" y="320" font-size="9" fill="#64748b" text-anchor="middle">White: crown. Yellow: root. Gray: bone. Resection aims for the positive form</text>
 </svg>""",
     "surg_ch66_case_selection_examination": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
@@ -7251,12 +7256,12 @@ _SCHEMATICS = {
 </g>
 <text x="76" y="112" font-size="9.5" fill="#0c4a6e" text-anchor="middle" font-weight="bold">Susceptible</text>
 <text x="76" y="124" font-size="9.5" fill="#0c4a6e" text-anchor="middle" font-weight="bold">host</text>
-<text x="198" y="112" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Pathogens in</text>
-<text x="198" y="124" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">numbers</text>
+<text x="193" y="112" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Pathogens in</text>
+<text x="193" y="124" font-size="9.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">numbers</text>
 <text x="136" y="218" font-size="9.5" fill="#713f12" text-anchor="middle" font-weight="bold">Few beneficial</text>
 <text x="136" y="230" font-size="9.5" fill="#713f12" text-anchor="middle" font-weight="bold">bacteria</text>
 <text x="136" y="154" font-size="9.5" fill="#111827" text-anchor="middle" font-weight="bold">Active</text>
-<text x="136" y="166" font-size="9.5" fill="#111827" text-anchor="middle" font-weight="bold">disease</text>
+<text stroke="#f7e7b1" stroke-width="4" paint-order="stroke" x="136" y="166" font-size="9.5" fill="#111827" text-anchor="middle" font-weight="bold">disease</text>
 <rect x="20" y="268" width="232" height="38" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
 <text x="136.0" y="283" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Nonspecific (Theilade): all plaque</text>
 <text x="136.0" y="295" font-size="8.5" fill="#1e293b" text-anchor="middle">Bulk decides</text>
@@ -8545,7 +8550,7 @@ _SCHEMATICS = {
 <path d="M16,44 L96,44 L92,340 L16,340 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <text x="52" y="200" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
 <path d="M95,56 Q122,70 116,130 L104,176 L94,176 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.4"/>
-<text x="108" y="48" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Plaque</text>
+<text x="113" y="48" font-size="8.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Plaque</text>
 <path d="M190,70 Q150,76 142,120 L94,262 L94,286 L126,270 L172,150 L190,120 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/>
 <path d="M190,70 L440,70 L440,340 L93,340 L94,286 L126,270 L172,150 L190,120 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
 <rect x="110" y="300" width="250" height="40" fill="#fde68a" stroke="#a16207" stroke-width="1.2" rx="6"/>
@@ -9778,7 +9783,7 @@ _SCHEMATICS = {
 <path d="M252,112 Q320,90 388,112 L380,136 Q320,118 260,136 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
 <path d="M260,248 Q320,272 380,248 L388,224 Q320,248 252,224 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
 <path d="M270,222 Q270,160 320,158 Q370,160 370,222 Q320,244 270,222 Z" fill="#f472b6" stroke="#9d174d" stroke-width="1.4"/>
-<line x1="320" y1="166" x2="320" y2="226" stroke="#9d174d" stroke-width="1.2"/>
+<path d="M320,166 V188 M320,206 V226" fill="none" stroke="#9d174d" stroke-width="1.2"/>
 <text x="320" y="200" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Tongue</text>
 <rect x="14" y="44" width="180" height="58" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="104.0" y="65.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Vitamin A: epithelium</text>
@@ -11878,12 +11883,12 @@ _SCHEMATICS = {
 <g transform="rotate(-20 470 216)"><ellipse cx="470" cy="216" rx="96" ry="54" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><rect x="457" y="230" width="26" height="26" rx="5" fill="#e2e8f0" stroke="#475569"/><circle cx="436" cy="200" r="30" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/><circle cx="490" cy="221" r="9" fill="#1d4ed8"/><circle cx="453" cy="222" r="7" fill="#dc2626"/></g>
 <polygon points="520,284 588,284 588,226" fill="#cbd5e1" stroke="#475569"/><line x1="350" y1="285" x2="600" y2="285" stroke="#475569" stroke-width="2"/><line x1="56" y1="272" x2="284" y2="272" stroke="#475569" stroke-width="2"/>
 <text x="176" y="203" font-size="9" fill="#9d174d" text-anchor="middle" font-weight="bold">Uterus</text>
-<text x="262" y="250" font-size="9" fill="#1d4ed8" text-anchor="middle">Vena cava flat</text>
-<line x1="236" y1="243" x2="202" y2="224" stroke="#1d4ed8" stroke-width="1.6"/><polygon points="202,224 209.0,224.6 206.2,229.6" fill="#1d4ed8"/>
+<text x="280" y="250" font-size="9" fill="#1d4ed8" text-anchor="middle">Vena cava flat</text>
+<line x1="248" y1="247" x2="202" y2="224" stroke="#1d4ed8" stroke-width="1.6"/><polygon points="202,224 209.0,224.6 206.2,229.6" fill="#1d4ed8"/>
 <text x="432" y="212" font-size="9" fill="#9d174d" text-anchor="middle" font-weight="bold">Uterus</text>
 <text x="566" y="278" font-size="9" fill="#1e293b" text-anchor="middle">Wedge</text>
-<text x="560" y="190" font-size="9" fill="#1d4ed8" text-anchor="middle">Vena cava open</text>
-<line x1="536" y1="195" x2="497" y2="212" stroke="#1d4ed8" stroke-width="1.6"/><polygon points="497,212 501.7,206.8 504.0,212.1" fill="#1d4ed8"/>
+<text x="599" y="190" font-size="9" fill="#1d4ed8" text-anchor="middle">Vena cava open</text>
+<line x1="566" y1="188" x2="497" y2="212" stroke="#1d4ed8" stroke-width="1.6"/><polygon points="497,212 501.7,206.8 504.0,212.1" fill="#1d4ed8"/>
 <rect x="36" y="306" width="250" height="68" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="161.0" y="325.1" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Supine hypotensive syndrome</text>
 <text x="161.0" y="337.1" font-size="8.5" fill="#1e293b" text-anchor="middle">Venous return falls</text>
@@ -12705,7 +12710,7 @@ _SCHEMATICS = {
 <text x="110" y="56" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">Gingival</text>
 <text x="316" y="56" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontal</text>
 <text x="524" y="56" font-size="12" fill="#6d28d9" text-anchor="middle" font-weight="bold">Pericoronal</text>
-<text x="394" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Calculus left</text>
+<text x="389" y="262" font-size="9" fill="#1e293b" text-anchor="middle">Calculus left</text>
 <line x1="372" y1="254" x2="347" y2="180" stroke="#475569" stroke-width="1.6"/><polygon points="347,180 351.7,185.1 346.3,187.0" fill="#475569"/>
 <rect x="16" y="294" width="196" height="70" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="114.0" y="319.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Margin or papilla</text>
@@ -12981,7 +12986,7 @@ _SCHEMATICS = {
 <text x="110.0" y="342.6" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Always fills</text>
 <text x="110.0" y="354.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Papilla in the embrasure</text>
 <path d="M107,180 H113 M110,180 V280 M107,280 H113" stroke="#15803d" stroke-width="2"/>
-<text x="110" y="172" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
+<text stroke="#fefce8" stroke-width="4" paint-order="stroke" x="110" y="172" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
 <text x="110" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
 <path d="M240,280 H400 V316 H240 Z" fill="#fcd34d" stroke="#b45309"/><path d="M320,160 Q296,194 294,280 H346 Q344,194 320,160 Z" fill="#0f172a"/><path d="M292,280 V216 Q306,214 320,196 Q334,214 348,216 V280 Z" fill="#fda4af" stroke="#be123c"/><path d="M320,76 H254 Q244,150 262,316 H290 Q296,200 320,160 Z M320,76 H386 Q396,150 378,316 H350 Q344,200 320,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.4"/>
 <text x="320" y="54" font-size="12" fill="#b45309" text-anchor="middle" font-weight="bold">6 mm</text>
@@ -12989,7 +12994,7 @@ _SCHEMATICS = {
 <text x="320.0" y="342.6" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">56% fill</text>
 <text x="320.0" y="354.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Papilla in the embrasure</text>
 <path d="M317,160 H323 M320,160 V280 M317,280 H323" stroke="#b45309" stroke-width="2"/>
-<text x="320" y="152" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
+<text stroke="#fefce8" stroke-width="4" paint-order="stroke" x="320" y="152" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
 <text x="320" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
 <path d="M450,280 H610 V316 H450 Z" fill="#fcd34d" stroke="#b45309"/><path d="M530,140 Q506,174 504,280 H556 Q554,174 530,140 Z" fill="#0f172a"/><path d="M502,280 V230 Q516,228 530,210 Q544,228 558,230 V280 Z" fill="#fda4af" stroke="#be123c"/><path d="M530,76 H464 Q454,150 472,316 H500 Q506,180 530,140 Z M530,76 H596 Q606,150 588,316 H560 Q554,180 530,140 Z" fill="#fefce8" stroke="#475569" stroke-width="1.4"/>
 <text x="530" y="54" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">7 mm</text>
@@ -12997,7 +13002,7 @@ _SCHEMATICS = {
 <text x="530.0" y="342.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">37% fill</text>
 <text x="530.0" y="354.6" font-size="8.5" fill="#1e293b" text-anchor="middle">Papilla in the embrasure</text>
 <path d="M527,140 H533 M530,140 V280 M527,280 H533" stroke="#b91c1c" stroke-width="2"/>
-<text x="530" y="132" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
+<text stroke="#fefce8" stroke-width="4" paint-order="stroke" x="530" y="132" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Contact</text>
 <text x="530" y="302" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Bone</text>
 </svg>""",
     "resto_ch72_pontic_design": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
@@ -13267,7 +13272,7 @@ _SCHEMATICS = {
 <path d="M490,176 Q540,158 590,176 V296 H490 Z" fill="#fcd34d" stroke="#b45309"/><path d="M482,176 Q540,142 598,176 L590,180 Q540,160 490,180 Z" fill="#fda4af" stroke="#be123c"/><path d="M521.3,170 L514.0,175.5 L521.3,181 L514.0,186.5 L521.3,192 L514.0,197.5 L521.3,203 L514.0,208.5 L521.3,214 L514.0,219.5 L521.3,225 L514.0,230.5 L521.3,236 L514.0,241.5 L521.8,256 L558.2,256 L566.0,241.5 L558.7,236 L566.0,230.5 L558.7,225 L566.0,219.5 L558.7,214 L566.0,208.5 L558.7,203 L566.0,197.5 L558.7,192 L566.0,186.5 L558.7,181 L566.0,175.5 L558.7,170 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
 <text x="540" y="112" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">6 to 7 mm wide</text>
 <path d="M490,122 V134 M590,122 V134 M490,128 H590" stroke="#b91c1c" stroke-width="1.8"/>
-<text x="540" y="280" font-size="8.2" fill="#1e293b" text-anchor="middle" font-weight="bold">1 to 1.5 mm bone all round</text>
+<text x="540" y="280" font-size="7.4" fill="#1e293b" text-anchor="middle" font-weight="bold">1 to 1.5 mm bone all round</text>
 <text x="540" y="54" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Ridge section</text>
 <rect x="16" y="310" width="196" height="76" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="114.0" y="333.1" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">By diameter</text>
@@ -14906,7 +14911,7 @@ _SCHEMATICS = {
 <polygon points="160,199 163.0,192.0 157.0,192.0" fill="#b91c1c"/>
 <line x1="160" y1="185" x2="160" y2="109" stroke="#b91c1c" stroke-width="2.2"/>
 <polygon points="160,109 157.0,116.0 163.0,116.0" fill="#b91c1c"/>
-<text x="166" y="164" font-size="10" fill="#b91c1c" text-anchor="start" font-weight="bold">A-P spread</text>
+<text x="164" y="174" font-size="9.2" fill="#b91c1c" text-anchor="start" font-weight="bold">A-P spread</text>
 <line x1="246" y1="206" x2="246" y2="244" stroke="#6d28d9" stroke-width="2.4"/>
 <polygon points="246,244 249.0,237.0 243.0,237.0" fill="#6d28d9"/>
 <text x="160" y="236" font-size="9.5" fill="#6d28d9" text-anchor="middle" font-weight="bold">Distal cantilever</text>
@@ -15199,7 +15204,7 @@ _SCHEMATICS = {
 <circle cx="250" cy="160" r="100" fill="#dcfce7" stroke="#15803d" stroke-width="2.4" />
 <circle cx="390" cy="160" r="100" fill="none" stroke="#b91c1c" stroke-width="2.4" />
 <path d="M320,88.6 A100,100 0 0 1 320,231.4 A100,100 0 0 1 320,88.6 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
-<line x1="320" y1="52" x2="320" y2="270" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M320,52 V120 M320,190 V270" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
 <text x="210" y="146" font-size="26" fill="#15803d" text-anchor="middle" font-weight="bold">A</text>
 <text x="320" y="146" font-size="26" fill="#b45309" text-anchor="middle" font-weight="bold">B</text>
 <text x="430" y="146" font-size="26" fill="#b91c1c" text-anchor="middle" font-weight="bold">C</text>
