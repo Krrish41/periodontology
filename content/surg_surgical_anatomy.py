@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 61 Surgical Anatomy of the Periodontium and Related Structures (CCP Reference, PDF pages 942-948)
 ECP Reference has no matching chapter.
 

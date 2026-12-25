@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section J, Periodontal Emergencies
+Periodontology: Part 7, Section J, Periodontal Emergencies
 Chapter 47 Treatment of Acute Gingival Disease (CCP Reference, PDF pages 746-753)
 with the treatment pages of ECP Reference Chapter 20 (PDF pages 233, 235-237).
 

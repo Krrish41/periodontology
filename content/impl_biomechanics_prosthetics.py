@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 8, Oral Implantology
+Periodontology: Part 8, Oral Implantology
 Chapter 80 Biomechanics, Treatment Planning, and Prosthetic Considerations (CCP Reference, PDF pages 1207-1221)
 ECP Reference has no matching chapter.
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 5, Relationship Between Periodontal Disease and Systemic Health
+Periodontology: Part 5, Relationship Between Periodontal Disease and Systemic Health
 Chapter 17 Influence of Systemic Disorders and Stress on the Periodontium (CCP Reference, PDF pages 324-347; references to p351)
 merged with ECP Reference Chapter 10 Role of Systemic Diseases in the Etiology of Periodontal Diseases (PDF pages 144-155).
 

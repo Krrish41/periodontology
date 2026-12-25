@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 54 Sonic and Ultrasonic Instrumentation (CCP Reference, PDF pages 868-873; references p873-p875)
 ECP Reference has no separate chapter; related statements are taken from its Chapters 35 and 36 (PDF pages 346, 359-362)
 

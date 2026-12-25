@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 34 Pathology and Management of Periodontal Problems in Patients with HIV Infection
 (CCP Reference, PDF pages 553-579) merged with
 Chapter 28 AIDS and the Periodontium (ECP Reference, PDF pages 297-301)

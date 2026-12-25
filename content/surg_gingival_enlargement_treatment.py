@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 63 Treatment of Gingival Enlargement (CCP Reference, PDF pages 958-965)
 The ECP Reference has no matching chapter in this batch.
 

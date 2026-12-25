@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 8, Oral Implantology
+Periodontology: Part 8, Oral Implantology
 Chapter 79 Recent Advances in Implant Surgical Technology (CCP Reference, PDF pages 1201-1206)
 ECP Reference has no matching chapter.
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 50 Plaque Control for the Periodontal Patient (CCP Reference, PDF pages 768-785; references to p788)
 merged with Chapter 37 Plaque Control (ECP Reference, PDF pages 363-375)
 

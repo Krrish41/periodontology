@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
+Periodontology: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
 Chapter 40 Determination of Prognosis (CCP Reference, PDF pages 654-665)
 merged with ECP Reference Chapter 30 Determination of Prognosis (PDF pages 309-316).
 

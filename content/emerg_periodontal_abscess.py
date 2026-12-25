@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section J, Periodontal Emergencies
+Periodontology: Part 7, Section J, Periodontal Emergencies
 Chapter 48 Treatment of Periodontal Abscess (CCP Reference, PDF pages 754-761)
 with ECP Reference Table 19.7 and the abscess treatment pages (PDF pages 213-214, 264).
 

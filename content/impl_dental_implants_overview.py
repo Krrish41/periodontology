@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Oral Implantology
+Periodontology: Oral Implantology
 ECP Reference Chapter 47 Dental Implants: Periodontal Considerations (PDF pages 486-496)
 Compared with CCP Reference Chapters 73 to 77. The peri-implant disease part (ECP p494-p496)
 is merged with CCP Chapter 81.

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
+Periodontology: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
 Chapter 38 Risk Assessment (CCP Reference, PDF pages 642-648)
 merged with ECP Reference Chapter 31 Related Risk Factors Associated with Periodontal Diseases (PDF pages 317-320).
 

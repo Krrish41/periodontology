@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 2, The Normal Periodontium
+Periodontology: Part 2, The Normal Periodontium
 Chapter 6 Aging and the Periodontium (CCP Reference, PDF pages 133-137; references p137-p138)
 merged with Chapter 3 Periodontal Structures in Aging Humans (ECP Reference, PDF pages 63-65)
 

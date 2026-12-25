@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section I, Gingival Disease
+Periodontology: Part 6 Section I, Gingival Disease
 Chapter 20 Defense Mechanisms of the Gingiva (CCP Reference, PDF pages 384-394)
 merged with Chapter 16 Defense Mechanisms of the Gingiva (ECP Reference, PDF pages 187-197)
 

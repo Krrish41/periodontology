@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 55 Supragingival and Subgingival Irrigation (CCP Reference, PDF pages 876-883; references p883-p884)
 ECP Reference has no separate chapter; related statements are taken from its Chapters 37 and 52 (PDF pages 373, 520)
 

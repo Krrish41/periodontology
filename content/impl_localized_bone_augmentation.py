@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 8, Oral Implantology
+Periodontology: Part 8, Oral Implantology
 Chapter 77 Localized Bone Augmentation and Implant Site Development (CCP Reference, PDF pages 1173-1187)
 ECP Reference has no matching chapter.
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 62 Gingival Surgical Techniques (CCP Reference, PDF pages 949-956; references p956-p957)
 Merged with ECP Reference Chapter 39 Gingival Curettage (PDF pages 389-392)
 and ECP Reference Chapter 40 Gingivectomy (PDF pages 393-400)

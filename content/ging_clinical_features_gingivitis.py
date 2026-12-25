@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section I, Gingival Disease
+Periodontology: Part 6 Section I, Gingival Disease
 Chapter 22 Clinical Features of Gingivitis (CCP Reference, PDF pages 402-412)
 merged with Chapter 18 Clinical Features of Gingivitis (ECP Reference, PDF pages 202-210)
 

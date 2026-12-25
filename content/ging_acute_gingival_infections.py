@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section I, Gingival Disease
+Periodontology: Part 6 Section I, Gingival Disease
 Chapter 24 Acute Gingival Infections (CCP Reference, PDF pages 431-443)
 merged with Chapter 20 Acute Gingival Infections (ECP Reference, PDF pages 229-239)
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 68 Furcation: Involvement and Treatment (CCP Reference, PDF pages 1031-1044)
 Merged with ECP Reference Chapter 44 Furcation Involvement and Its Management (PDF pages 465-475)
 

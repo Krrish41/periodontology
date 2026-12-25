@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 8, Oral Implantology
+Periodontology: Part 8, Oral Implantology
 Chapter 81 Implant-Related Complications and Failures (CCP Reference, PDF pages 1222-1232)
 merged with the peri-implant part of Chapter 47 (ECP Reference, PDF pages 494-496)
 

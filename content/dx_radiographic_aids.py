@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
+Periodontology: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
 Chapter 36 Radiographic Aids in the Diagnosis of Periodontal Disease (CCP Reference, PDF pages 601-617)
 merged with the radiographic part of ECP Reference Chapter 32 Various Aids Including Advanced Diagnostic Techniques (PDF pages 323-325, 331-332).
 The advanced radiographic techniques of ECP Chapter 32 (subtraction, CADIA, CT, bone scan) are with CCP Chapter 37.

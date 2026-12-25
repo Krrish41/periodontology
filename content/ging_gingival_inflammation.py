@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section I, Gingival Disease
+Periodontology: Part 6 Section I, Gingival Disease
 Chapter 21 Gingival Inflammation (CCP Reference, PDF pages 395-401)
 merged with Chapter 17 Gingival Inflammation (ECP Reference, PDF pages 198-201)
 

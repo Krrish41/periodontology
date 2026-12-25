@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section I, Special Patients
+Periodontology: Part 7, Section I, Special Patients
 Chapter 44 Periodontal Treatment of Medically Compromised Patients (CCP Reference, PDF pages 690-714)
 with the leukemia section of ECP Reference Chapter 19 (PDF page 224).
 The pregnancy section of this chapter (CCP pages 704-705) is in the Chapter 43 module.

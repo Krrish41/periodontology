@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 60 General Principles of Periodontal Surgery (CCP Reference, PDF pages 927-940; references p940-p941)
 Merged with ECP Reference Chapter 38 (PDF pages 377-388)
 Suturing from ECP Reference Chapter 38 (p378-p385) is in the Chapter 64 module.

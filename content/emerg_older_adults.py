@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section I, Special Patients
+Periodontology: Part 7, Section I, Special Patients
 Chapter 45 Periodontal Treatment for Older Adults (CCP Reference, PDF pages 715-732).
 
 Essay topics:

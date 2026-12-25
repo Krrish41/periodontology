@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 53 Host Modulation Agents (CCP Reference, PDF pages 853-866; references p866-p867)
 merged with Chapter 15 Host Modulation in Periodontal Therapy (ECP Reference, PDF pages 180-184)
 

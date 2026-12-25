@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 30 Masticatory System Disorders (CCP Reference, PDF pages 520-529; references p530-p533)
 ECP Reference has no matching chapter; the overlap with TMJ topics in Oral Surgery and Oral Medicine
 and Radiology is noted in the cheat sheet.

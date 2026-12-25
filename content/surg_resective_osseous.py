@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 66 Resective Osseous Surgery (CCP Reference, PDF pages 990-1007)
 Merged with the resective part of ECP Reference Chapter 42 Osseous Surgery (PDF pages 418-421, 430)
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 2, The Normal Periodontium
+Periodontology: Part 2, The Normal Periodontium
 Chapters 4 and 5 (CCP Reference, PDF pages 86-132) merged with Chapters 1 and 2 (ECP Reference, PDF pages 29-62)
 
 Essay topics:

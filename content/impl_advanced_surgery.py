@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 8, Oral Implantology
+Periodontology: Part 8, Oral Implantology
 Chapter 78 Advanced Implant Surgical Procedures (CCP Reference, PDF pages 1188-1200)
 ECP Reference has no matching chapter.
 

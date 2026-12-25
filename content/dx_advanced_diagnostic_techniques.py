@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
+Periodontology: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
 Chapter 37 Advanced Diagnostic Techniques (CCP Reference, PDF pages 619-638)
 merged with ECP Reference Chapter 32 Various Aids Including Advanced Diagnostic Techniques (PDF pages 321-332).
 The plain radiographic part of ECP Chapter 32 (periapical, bite-wing, OPG, xeroradiography) is with CCP Chapter 36.

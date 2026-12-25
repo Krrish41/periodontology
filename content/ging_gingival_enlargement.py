@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section I, Gingival Disease
+Periodontology: Part 6 Section I, Gingival Disease
 Chapter 23 Gingival Enlargement (CCP Reference, PDF pages 413-430)
 merged with Chapter 19 Gingival Enlargement (ECP Reference, PDF pages 211-228)
 

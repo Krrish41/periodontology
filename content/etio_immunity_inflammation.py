@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 12 Immunity and Inflammation: Basic Concepts (CCP Reference, PDF pages 249-266; references to p267)
 merged with Chapter 8 Host Response: Basic Concepts (ECP Reference, PDF pages 121-134)
 

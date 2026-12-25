@@ -1,2 +1,2 @@
 # -*- coding: utf-8 -*-
-"""Content package for Periodontology Pro."""
+"""Content package for Periodontology."""

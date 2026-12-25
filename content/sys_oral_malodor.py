@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 5, Relationship Between Periodontal Disease and Systemic Health
+Periodontology: Part 5, Relationship Between Periodontal Disease and Systemic Health
 Chapter 19 Oral Malodor (CCP Reference, PDF pages 370-380; references to p382)
 merged with ECP Reference Chapter 11 Oral Malodor (PDF pages 156-161).
 

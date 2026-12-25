@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 49 Phase I Periodontal Therapy (CCP Reference, PDF pages 762-767; references p767)
 ECP Reference has no matching chapter; related statements are taken from its Chapters 35 to 37 (PDF pages 350, 358, 370)
 

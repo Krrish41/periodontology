@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 58 The Periodontic-Endodontic Continuum (CCP Reference, PDF pages 911-919; references p919-p920)
 Merged with ECP Reference Chapter 45 Pulpoperiodontal Problems (PDF pages 476-481)
 

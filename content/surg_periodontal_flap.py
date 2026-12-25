@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 64 The Periodontal Flap (CCP Reference, PDF pages 966-976)
 Merged with ECP Reference Chapter 41 Periodontal Flap (PDF pages 401-417; flap techniques are in the Chapter 65 module)
 and the suturing section of ECP Reference Chapter 38 (PDF pages 378-385)

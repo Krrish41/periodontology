@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section V, Periodontal-Restorative Interrelationships
+Periodontology: Part 7, Section V, Periodontal-Restorative Interrelationships
 Chapter 71 Preparation of the Periodontium for Restorative Dentistry (CCP Reference, PDF pages 1079-1089)
 with the treatment sequence of ECP Reference Chapter 51 (PDF page 510).
 

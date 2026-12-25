@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 70 Recent Advances in Surgical Technology (CCP Reference, PDF pages 1070-1078)
 Merged with ECP Reference Chapter 54 Miscellaneous Topics (PDF pages 531-545)
 

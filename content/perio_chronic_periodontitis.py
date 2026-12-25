@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 31 Chronic Periodontitis (CCP Reference, PDF pages 534-539)
 merged with Chapter 25 Chronic Periodontitis (ECP Reference, PDF pages 278-283)
 

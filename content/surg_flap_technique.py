@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 65 The Flap Technique for Pocket Therapy (CCP Reference, PDF pages 977-989)
 Merged with the flap techniques of ECP Reference Chapter 41 Periodontal Flap (PDF pages 404-417)
 

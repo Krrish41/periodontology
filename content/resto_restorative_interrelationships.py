@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section V, Periodontal-Restorative Interrelationships
+Periodontology: Part 7, Section V, Periodontal-Restorative Interrelationships
 Chapter 72 Restorative Interrelationships (CCP Reference, PDF pages 1090-1109)
 with ECP Reference Chapter 51 Periodontal-Restorative Interrelationship (PDF pages 510-513)
 and ECP Reference Chapter 46 Splints in Periodontal Therapy (PDF pages 482-485).

@@ -1,4 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Curriculum chapters for Periodontology Pro (populated module by module)."""
+"""Curriculum chapters for Periodontology (populated module by module)."""
 
 CHAPTERS = []

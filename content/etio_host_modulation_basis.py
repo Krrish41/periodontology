@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 16 Host Modulation (CCP Reference, PDF pages 315-321; references to p322)
 The matching ECP Reference chapter (Ch 15, PDF pages 180-184) and the drugs themselves (CCP Ch 53)
 are in nonsurg_host_modulation.py and are not repeated here.

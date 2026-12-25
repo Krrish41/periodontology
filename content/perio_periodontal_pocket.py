@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 27 The Periodontal Pocket (CCP Reference, PDF pages 474-490)
 merged with Chapter 23 Periodontal Pocket (ECP Reference, PDF pages 255-265)
 

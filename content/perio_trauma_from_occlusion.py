@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 29 Periodontal Response to External Forces (CCP Reference, PDF pages 507-519)
 merged with Chapter 9 Trauma from Occlusion (ECP Reference, PDF pages 135-143)
 

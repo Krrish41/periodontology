@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 13 Microbial Interactions with the Host in Periodontal Diseases (CCP Reference, PDF pages 268-285; references to p290)
 merged with Chapter 12 Pathogenesis of Periodontal Diseases (ECP Reference, PDF pages 162-167)
 

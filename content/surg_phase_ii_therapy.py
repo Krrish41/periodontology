@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 59 Phase II Periodontal Therapy (CCP Reference, PDF pages 921-926; references p926)
 Merged with the indications, contraindications, objectives and classification in
 ECP Reference Chapter 38 (PDF pages 376-377)

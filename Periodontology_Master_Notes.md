@@ -1,4 +1,4 @@
-# Periodontology Pro: Master Notes
+# Periodontology: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,8 +6,8 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- **CCP** = Carranza's Clinical Periodontology, 10th edition (Newman, Takei, Klokkevold, Carranza). Printed page = page shown minus 40.
-- **ECP** = Essentials of Clinical Periodontology and Periodontics, 5th edition (Shantipriya Reddy). Printed page = page shown minus 26.
+- **Carranza's Clinical Periodontology, 10th edition** (CCP), Newman, Takei, Klokkevold, Carranza. Printed page = page shown minus 40.
+- **Essentials of Clinical Periodontology and Periodontics, 5th edition** (ECP), Shantipriya Reddy. Printed page = page shown minus 26.
 
 ## Contents
 

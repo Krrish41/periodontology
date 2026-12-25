@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 28 Bone Loss and Patterns of Bone Destruction (CCP Reference, PDF pages 492-504)
 merged with Chapter 24 Bone Loss and Patterns of Bone Destruction (ECP Reference, PDF pages 266-277)
 

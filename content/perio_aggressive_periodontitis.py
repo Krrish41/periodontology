@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 33 Aggressive Periodontitis (CCP Reference, PDF pages 546-552)
 merged with Chapter 26 Aggressive Periodontitis (ECP Reference, PDF pages 284-291)
 

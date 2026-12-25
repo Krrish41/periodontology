@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 8, Oral Implantology
+Periodontology: Part 8, Oral Implantology
 Chapter 76 Standard Implant Surgical Procedures (CCP Reference, PDF pages 1160-1172)
 The matching ECP Reference chapter (Chapter 47, from PDF page 486) is read with batch J2.
 

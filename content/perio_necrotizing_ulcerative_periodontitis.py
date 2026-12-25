@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section II, Periodontal Disease
+Periodontology: Part 6 Section II, Periodontal Disease
 Chapter 32 Necrotizing Ulcerative Periodontitis (CCP Reference, PDF pages 540-545)
 merged with Chapter 27 Necrotizing Ulcerative Periodontitis, Refractory Periodontitis and
 Periodontitis as a Manifestation of Systemic Diseases (ECP Reference, PDF pages 292-296)

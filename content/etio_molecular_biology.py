@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 15 Molecular Biology of the Host-Microbe Interaction in Periodontal Diseases
 (CCP Reference, PDF pages 299-309; references to p314). ECP Reference has no matching chapter.
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 14 Smoking and Periodontal Disease (CCP Reference, PDF pages 291-296; references to p298)
 merged with ECP Reference Chapter 14 Smoking and Periodontal Disease (PDF pages 176-179).
 

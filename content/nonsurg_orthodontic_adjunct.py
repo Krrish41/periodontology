@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 57 Adjunctive Role of Orthodontic Therapy (CCP Reference, PDF pages 896-910)
 Merged with ECP Reference Chapter 50 (PDF pages 505-509)
 

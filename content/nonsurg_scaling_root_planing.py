@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 51 Scaling and Root Planing (CCP Reference, PDF pages 789-833; references to p837)
 merged with Chapter 35 Periodontal Instrumentarium (ECP Reference, PDF pages 340-350)
 and Chapter 36 Principles of Periodontal Instrumentation (ECP Reference, PDF pages 351-362)

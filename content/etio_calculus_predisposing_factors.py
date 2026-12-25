@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 10 The Role of Dental Calculus and Other Predisposing Factors (CCP Reference, PDF pages 210-227; references to p232)
 merged with Chapter 7 Calculus and Other Etiological Factors (ECP Reference, PDF pages 108-120)
 

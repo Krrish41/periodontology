@@ -1,6 +1,6 @@
 {
-  "name": "Periodontology Pro | BDS Clinical Vault",
-  "short_name": "Periodontology Pro",
+  "name": "Periodontology | BDS Clinical Vault",
+  "short_name": "Periodontology",
   "description": "Gingiva and periodontium in health, plaque and calculus, pocket and bone loss patterns, indices, scaling and root planing, flap surgery, and regeneration.",
   "start_url": "./index.html",
   "scope": "./",

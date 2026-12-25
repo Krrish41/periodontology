@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section I, Special Patients
+Periodontology: Part 7, Section I, Special Patients
 Chapter 43 Periodontal Therapy in the Female Patient (CCP Reference, PDF pages 676-689)
 with the gonads section of ECP Reference Chapter 10 (PDF pages 152-153).
 

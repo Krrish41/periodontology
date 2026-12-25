@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 3, Classification and Epidemiology
+Periodontology: Part 3, Classification and Epidemiology
 Chapter 8 Epidemiology of Gingival and Periodontal Diseases (CCP Reference, PDF pages 150-169; references p169-172)
 merged with Chapter 5 Epidemiology of Gingival and Periodontal Diseases (ECP Reference, PDF pages 75-87)
 

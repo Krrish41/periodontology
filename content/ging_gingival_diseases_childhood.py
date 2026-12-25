@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section I, Gingival Disease
+Periodontology: Part 6 Section I, Gingival Disease
 Chapter 25 Gingival Diseases in Childhood (CCP Reference, PDF pages 444-450)
 merged with Chapter 21 Periodontal Diseases in Children and Young Adolescents (ECP Reference, PDF pages 240-248)
 

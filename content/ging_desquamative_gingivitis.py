@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 6 Section I, Gingival Disease
+Periodontology: Part 6 Section I, Gingival Disease
 Chapter 26 Desquamative Gingivitis (CCP Reference, PDF pages 451-473)
 merged with Chapter 22 Desquamative Gingivitis (ECP Reference, PDF pages 249-254)
 

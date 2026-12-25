@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 9, Periodontal Maintenance
+Periodontology: Part 9, Periodontal Maintenance
 Chapter 83 Results of Periodontal Treatment (CCP Reference, PDF pages 1246-1255)
 ECP Reference has no matching chapter.
 

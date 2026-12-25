@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 69 Periodontal Plastic and Esthetic Surgery (CCP Reference, PDF pages 1045-1069)
 Merged with ECP Reference Chapter 43 Mucogingival Surgery (PDF pages 432-462)
 

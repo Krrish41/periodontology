@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 56 Occlusal Evaluation and Therapy (CCP Reference, PDF pages 885-894; references p894-p895)
 Merged with ECP Reference Chapter 49 (PDF pages 502-504)
 

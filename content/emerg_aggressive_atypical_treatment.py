@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Section I, Special Patients
+Periodontology: Part 7, Section I, Special Patients
 Chapter 46 Treatment of Aggressive and Atypical Forms of Periodontitis (CCP Reference, PDF pages 733-745)
 with the matching ECP Reference treatment pages (PDF pages 288, 293-294).
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 9 Microbiology of Periodontal Diseases (CCP Reference, PDF pages 174-203; references p203-p209)
 merged with Chapter 6 Periodontal Microbiology (Dental Plaque) (ECP Reference, PDF pages 91-107)
 

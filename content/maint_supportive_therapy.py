@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 9, Periodontal Maintenance
+Periodontology: Part 9, Periodontal Maintenance
 Chapter 82 Supportive Periodontal Treatment (CCP Reference, PDF pages 1233-1245)
 merged with Chapter 48 Maintenance Phase (ECP Reference, PDF pages 497-501)
 

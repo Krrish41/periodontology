@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 4, Etiology of Periodontal Diseases
+Periodontology: Part 4, Etiology of Periodontal Diseases
 Chapter 11 Genetic Factors Associated with Periodontal Disease (CCP Reference, PDF pages 233-246; references to p248)
 with the genetic lines of ECP Reference (PDF pages 311, 330, 593). ECP has no separate chapter on genetics.
 

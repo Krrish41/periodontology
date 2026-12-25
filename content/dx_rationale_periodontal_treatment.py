@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
+Periodontology: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
 Chapter 42 Rationale for Periodontal Treatment (CCP Reference, PDF pages 670-675)
 merged with ECP Reference Chapter 34 Rationale for Periodontal Treatment (PDF pages 336-339).
 

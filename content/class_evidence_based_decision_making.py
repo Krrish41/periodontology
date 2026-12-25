@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 1, Evidence-Based Decision Making
+Periodontology: Part 1, Evidence-Based Decision Making
 Chapter 1 Introduction to Evidence-Based Decision Making (CCP Reference, PDF pages 51-60; references p60-p61)
 ECP Reference has no matching chapter.
 

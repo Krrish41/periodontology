@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 8, Oral Implantology
+Periodontology: Part 8, Oral Implantology
 Chapter 75 Diagnostic Imaging for the Implant Patient (CCP Reference, PDF pages 1145-1159)
 Tables 75-1 and 75-2 were read from the page image (PDF page 1146).
 

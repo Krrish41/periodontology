@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Rapid Revision Master Cheat Sheet
+Periodontology: Rapid Revision Master Cheat Sheet
 (Current coverage: Normal Periodontium pilot; Gingival Disease, CCP Ch 20-26)
 """
 

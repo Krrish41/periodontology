@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
+Periodontology: Part 7, Treatment of Periodontal Disease, Section I Diagnosis, Prognosis and Treatment Plan
 Chapter 39 Levels of Clinical Significance (CCP Reference, PDF pages 649-653)
 The ECP Reference has no chapter on this subject; it only prints the essay question (PDF page 308).
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 5, Treatment of Periodontal Diseases
+Periodontology: Part 5, Treatment of Periodontal Diseases
 Chapter 53 Sterilization and Disinfection (ECP Reference, PDF pages 522-530)
 Flowchart 53.1 and Tables 53.1 and 53.2 were read from the page images (PDF pages 523, 528, 529).
 

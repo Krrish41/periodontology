@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section III, Nonsurgical Therapy
+Periodontology: Part 7 section III, Nonsurgical Therapy
 Chapter 52 Chemotherapeutic Agents (CCP Reference, PDF pages 838-850; references p850-p852)
 merged with Chapter 52 Drugs Used in Periodontal Therapy (ECP Reference, PDF pages 514-521)
 

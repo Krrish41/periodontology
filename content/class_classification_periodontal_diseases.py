@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 3, Classification and Epidemiology
+Periodontology: Part 3, Classification and Epidemiology
 Chapter 7 Classification of Diseases and Conditions Affecting the Periodontium (CCP Reference, PDF pages 139-148; references p149)
 merged with Chapter 4 Classification Systems of Periodontal Diseases (ECP Reference, PDF pages 69-74)
 

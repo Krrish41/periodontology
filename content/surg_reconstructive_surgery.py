@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 7 section IV, Surgical Therapy
+Periodontology: Part 7 section IV, Surgical Therapy
 Chapter 67 Reconstructive Periodontal Surgery (CCP Reference, PDF pages 1008-1030)
 Merged with the reconstructive part of ECP Reference Chapter 42 Osseous Surgery (PDF pages 422-430)
 and definitions from the ECP Reference glossary (PDF pages 574-596)

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Periodontology Pro: Part 5, Relationship Between Periodontal Disease and Systemic Health
+Periodontology: Part 5, Relationship Between Periodontal Disease and Systemic Health
 Chapter 18 Periodontal Medicine: Impact of Periodontal Infection on Systemic Health (CCP Reference, PDF pages 352-367; references to p369)
 merged with ECP Reference Chapter 13 Periodontal Medicine (PDF pages 168-175).
 
