@@ -213,7 +213,7 @@ CHAPTERS = [
                 ]
             },
             {
-                "title": "Probe vs Explorer",
+                "title": "Probe vs",
                 "headers": ["Feature", "Probe", "Explorer"],
                 "rows": [
                     ["**Tip**", "Blunt, calibrated", "Sharp, fine"],

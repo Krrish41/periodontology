@@ -5,7 +5,7 @@ Interactive data presets, comparison pairs, spotters, and 15-mark exam rubric fo
 
 CLASSIFICATION_PRESETS = {
     "norm_ch04_gingiva_macroscopic_features": {
-        "title": "Nordland and Tarnow (1988) Papillary Height Explorer",
+        "title": "Nordland and Tarnow (1988) Papillary Height",
         "types": [
             {
                 "name": "Normal",
@@ -34,7 +34,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "norm_ch05_periodontal_ligament": {
-        "title": "Principal Fiber Group Explorer: Six PDL Groups",
+        "title": "Principal Fiber Groups: Six PDL Groups",
         "types": [
             {
                 "name": "Transseptal",
@@ -63,7 +63,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "norm_ch05_cementum": {
-        "title": "Cementum Classification Explorer (Schroeder; Schroeder and Page)",
+        "title": "Cementum Classification (Schroeder; Schroeder and Page)",
         "types": [
             {
                 "name": "AAC",
@@ -92,7 +92,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "perio_ch27_pocket_classification_clinical_features": {
-            "title": "Pocket Classification Explorer: Four Bases of Classification",
+            "title": "Pocket Classification: Four Bases of Classification",
             "types": [
                     {
                             "name": "By tissue destruction",
@@ -121,7 +121,7 @@ CLASSIFICATION_PRESETS = {
             ]
     },
     "perio_ch28_furcation_involvement": {
-            "title": "Furcation Grades Explorer (CCP)",
+            "title": "Furcation Grades (CCP)",
             "types": [
                     {
                             "name": "Grade I",
@@ -150,7 +150,7 @@ CLASSIFICATION_PRESETS = {
             ]
     },
     "perio_ch28_patterns_of_bone_destruction": {
-            "title": "Osseous Defect Explorer: Walls and Patterns",
+            "title": "Osseous Defects: Walls and Patterns",
             "types": [
                     {
                             "name": "Horizontal",
@@ -8983,8 +8983,8 @@ COMPARISON_PAIRS = [
             [
                 "**Strata**",
                 "4 (basale, spinosum, granulosum, corneum)",
-                "2 (basale, spinosum) — no granulosum/corneum",
-                "2 (basale, suprabasal) — no granulosum/corneum"
+                "2 (basale, spinosum), no granulosum/corneum",
+                "2 (basale, suprabasal), no granulosum/corneum"
             ],
             ["**Rete pegs**", "**Present**", "Absent *(form in inflammation)*", "Absent"],
             ["**Cell size / IC space**", "Smaller / narrow", "Intermediate", "**Larger / wide IC spaces**"],

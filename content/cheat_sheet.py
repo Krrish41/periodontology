@@ -7,9 +7,10 @@ Periodontology Pro: Rapid Revision Master Cheat Sheet
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Normal Periodontium & Gingival Disease Numbers, Settled Answers & Classifications",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Normal Periodontium & Gingival Disease Numbers, Settled Answers & Classifications",
+        "address": "rapid-revision-master-cheat-sheet-normal-periodontium-gingival-disease-numbers-settled-answers-classifications",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "15 min read",
         "key_points": [
             "Sulcus depth: ideal 0 mm; histologic 1.8 mm; clinical probing 2-3 mm (CCP p86-p87; ECP p35).",
@@ -22,32 +23,32 @@ CHAPTERS = [
         "clinical_pearl": "Where the two books differ, the last column gives the answer to write. Both books stay beside it with their pages, so you can defend it.",
         "sections": [
             {
-                "title": "1. Master Numbers, Percentages & Names Table",
+                "title": "1. Numbers, Percentages & Names",
                 "content": """| Parameter | Exact Value / Name | Source & Note |
 |---|---|---|
 | Marginal gingiva width | **~1 mm** | `[CCP p86]` |
-| Free gingival groove prevalence | **~50%** vs **30–40%** | `CCP [p86]` vs `ECP [p35]` |
+| Free gingival groove prevalence | **~50%** vs **30–40%** | CCP p86 vs ECP p35 |
 | Ideal gingival sulcus depth | **0 mm** (germ-free / intense plaque control) | `[CCP p86; ECP p35]` |
 | Histologic gingival sulcus depth | **1.8 mm** (range 0–6 mm); others 1.5 mm, 0.69 mm | `[CCP p87]` |
 | Clinical normal probing depth | **2–3 mm** | `[CCP p87; ECP p35]` |
 | Attached gingiva width (max / mand) | Incisors: **3.5–4.5 / 3.3–3.9 mm**; 1st PM: **1.9 / 1.8 mm** | `[CCP p87; ECP p36]` |
-| Gingival margin position | Just coronal to CEJ / **1 mm above CEJ** | `CCP [p86]` / `ECP [p38]` |
+| Gingival margin position | Just coronal to CEJ / **1 mm above CEJ** | CCP p86 / ECP p38 |
 | Oral melanin (Dummett, Black pts) | Palate **61%**, gingiva **60%**, mucosa **22%**, tongue **15%** | `[CCP p101]` |
 | Earliest melanin appearance | **3 hours** after birth | `[CCP p102]` |
 | Stippling onset / SEM depression | Appears ~**5 yrs**; **50 µm** diameter depressions | `[CCP p103]` |
 | Keratinocytes / Nonkeratinocytes | **90% / 10%** | `[ECP p38, p42]` |
 | Oral epithelium thickness | **0.2–0.3 mm** | `[CCP p92]` |
-| Basal lamina thickness / depth | **300–400 Å** thick, ~**400 Å** beneath basal layer (LM: **~1 µm**) | `CCP [p92]` / `ECP [p40]` |
-| Anchoring fibrils | **750 nm length** vs **20–40 nm diameter** | `CCP [p92]` vs `ECP [p42]` |
-| JE layers (child → adult) | 3–4 → **10–20** (coronal 10–29 cells wide) vs **15–20**; apical **1–2 cells** | `CCP [p93]` vs `ECP [p41]` |
+| Basal lamina thickness / depth | **300–400 Å** thick, ~**400 Å** beneath basal layer (LM: **~1 µm**) | CCP p92 / ECP p40 |
+| Anchoring fibrils | **750 nm length** vs **20–40 nm diameter** | CCP p92 vs ECP p42 |
+| JE layers (child → adult) | 3–4 → **10–20** (coronal 10–29 cells wide) vs **15–20**; apical **1–2 cells** | CCP p93 vs ECP p41 |
 | JE length | **0.25–1.35 mm** | `[CCP p93; ECP p41]` |
-| Epithelial turnover time | Palate/cheek/tongue **5–6 d**; gingiva **10–12 d**; JE **1–6 d** vs **~1 month** | `CCP [p96]` vs `ECP [p40]` |
+| Epithelial turnover time | Palate/cheek/tongue **5–6 d**; gingiva **10–12 d**; JE **1–6 d** vs **~1 month** | CCP p96 vs ECP p40 |
 | REE → JE transformation time | **1–2 years** (Schroeder & Listgarten) | `[CCP p96]` |
 | Dental cuticle thickness | **~0.25 µm** (nonmineralized, proteinaceous) | `[CCP p97]` |
 | Gingival CT volume | Collagen **60%**, fibroblasts **5%**, vessels/nerves/matrix **35%** | `[CCP p97]` |
 | Apical end of JE → alveolar crest | **1.07 mm** (Gargiulo, Wentz & Orban 1961) | `[CCP p104]` |
 | Clinical crown on reaching occlusion | **~2/3** of anatomic crown | `[CCP p104]` |
-| PDL width (average) | **~0.2 mm** vs **0.25 mm ± 50%** (0.15–0.38 mm) | `CCP [p108]` vs `ECP [p46]` |
+| PDL width (average) | **~0.2 mm** vs **0.25 mm ± 50%** (0.15–0.38 mm) | CCP p108 vs ECP p46 |
 | PDL width by age (Coolidge 1937) | 11–16 y: **0.21 mm**; 32–50/52 y: **0.18 mm**; 51–67 y: **0.15 mm** | `[CCP p113; ECP p46]` |
 | PDL width by function (Kronfeld) | Heavy: **0.35 / 0.28 / 0.30**; Light: **0.14 / 0.10 / 0.12**; None: **0.10 / 0.06 / 0.06** | `[CCP p127]` |
 | Collagen periodicity / types | **64 nm**; ≥19 types, 25 genes, 12 chromosomes | `[CCP p109]` |
@@ -61,7 +62,7 @@ CHAPTERS = [
 | CDJ width | **2–3 µm** (stable with age) | `[CCP p117]` |
 | Microscopic cementum resorption | **90.5%** teeth; **3.5/tooth**; **76.8%** apical, **19.2%** middle, **4.0%** gingival; **~70%** cementum only | `[CCP p117]` |
 | Ankylosis diagnostic reliability / exfoliation | **>=20%** root surface; **4–5 years** exfoliation | `[CCP p119]` |
-| CEJ → alveolar bone crest | **0.75–1.49 mm (avg 1.08 mm)** young; **2.81 mm** old vs **2 mm** | `CCP [p123]` vs `ECP [p53]` |
+| CEJ → alveolar bone crest | **0.75–1.49 mm (avg 1.08 mm)** young; **2.81 mm** old vs **2 mm** | CCP p123 vs ECP p53 |
 | Interdental "no cancellous" width | Mand 15% / Max 20.8% (`CCP`) vs **<5 mm** ("kissing roots", `ECP`) | `[CCP p122–p123; ECP p53]` |
 | Fenestration / dehiscence incidence | **~20%** of teeth | `[CCP p125]` |
 | Arch reduction (mesial drift) | **~0.5 cm** by age 40 | `[CCP p126]` |
@@ -96,10 +97,10 @@ CHAPTERS = [
             },
             {
                 "title": "3. Summary of Fiber, Cell, Cementum & Bone Classifications",
-                "content": """- **Gingival fibers:** `CCP [p97–p98]` = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). `ECP [p43–p44]` = **5 principal bundles** + **6/8 secondary fibers** (see Section 4).
-- **PDL cells:** `CCP [p111]` = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). `ECP [p46–p48]` = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense) (see Section 5).
-- **PDL principal fibers:** **6 groups** — transseptal, alveolar crest, horizontal, oblique, apical, interradicular (`[CCP p109–p110; ECP p48]`).
-- **Cementum classification:** Attributed to **Schroeder** `[CCP p115]` vs **Schroeder & Page** `[ECP p56]` — 5 types: AAC, AEFC, CMSC, CIFC, Intermediate cementum (see Section 6).
+                "content": """- **Gingival fibers:** CCP p97–p98 = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). ECP p43–p44 = **5 principal bundles** + **6/8 secondary fibers** (see Section 4).
+- **PDL cells:** CCP p111 = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). ECP p46–p48 = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense) (see Section 5).
+- **PDL principal fibers:** **6 groups**: transseptal, alveolar crest, horizontal, oblique, apical, interradicular (`[CCP p109–p110; ECP p48]`).
+- **Cementum classification:** Attributed to **Schroeder** `[CCP p115]` vs **Schroeder & Page** `[ECP p56]`: 5 types: AAC, AEFC, CMSC, CIFC, Intermediate cementum (see Section 6).
 - **Radiographic trabecular patterns of alveolar bone `[ECP p53]`:**
   - **Type I:** Regular, horizontal, ladder-like interdental/interradicular trabeculae (common in **mandible**).
   - **Type II:** Irregularly arranged, numerous trabeculae (common in **maxilla**)."""

@@ -39,7 +39,7 @@ _SCHEMATICS = {
   <line x1="274" y1="145" x2="360" y2="154" stroke="#334155" stroke-width="1"/>
   <text x="366" y="157" font-family="sans-serif" font-size="10" fill="#0f172a">Attached gingiva (stippled, keratinized)</text>
   <line x1="286" y1="185" x2="360" y2="181" stroke="#334155" stroke-width="1"/>
-  <text x="366" y="184" font-family="sans-serif" font-size="10" fill="#0f172a">Mucogingival junction (MGJ — stationary)</text>
+  <text x="366" y="184" font-family="sans-serif" font-size="10" fill="#0f172a">Mucogingival junction (MGJ: stationary)</text>
   <line x1="296" y1="208" x2="360" y2="207" stroke="#334155" stroke-width="1"/>
   <text x="366" y="210" font-family="sans-serif" font-size="10" fill="#0f172a">Alveolar mucosa (nonkeratinized, red, loose)</text>
   <line x1="197" y1="220" x2="360" y2="231" stroke="#334155" stroke-width="1"/>
@@ -176,7 +176,7 @@ _SCHEMATICS = {
   </g>
 </svg>""",
     "norm_ch05_alveolar_process": """<svg viewBox="0 0 640 165" width="100%" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #cbd5e1;border-radius:6px;background:#fff;margin:8px 0;">
-  <text x="16" y="22" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. D: Alveolar Bone Defects — Fenestration vs Dehiscence (~20% of teeth)</text>
+  <text x="16" y="22" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. D: Alveolar Bone Defects: Fenestration vs Dehiscence (~20% of teeth)</text>
   <!-- Fenestration -->
   <g transform="translate(80,35)">
     <path d="M25,0 L85,0 L78,105 C78,118 32,118 32,105 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
@@ -15365,7 +15365,6 @@ def generate_svg_schematic(ch_id, title=""):
     return _SCHEMATICS.get(ch_id, "")
 
 
-LAYMAN_ANALOGIES = {}
 
 FLASHCARDS = {
     "norm_ch04_gingiva_macroscopic_features": [
@@ -15509,7 +15508,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why does a titanium dental implant never develop a true periodontal pocket?",
-            "a": "Bone contacts the implant directly (permanent \"ankylosis\"); apical proliferation of epithelium along the root — required for pocket formation — cannot occur [CCP p119]."
+            "a": "Bone contacts the implant directly (permanent \"ankylosis\"); apical proliferation of epithelium along the root, required for pocket formation, cannot occur [CCP p119]."
         },
         {
             "q": "Color and vascularity of cementum?",
@@ -15521,7 +15520,7 @@ FLASHCARDS = {
         },
         {
             "q": "CEJ relationship causing sensitivity after recession?",
-            "a": "Gap — enamel & cementum fail to meet (5–10%). [CCP p116]"
+            "a": "Gap: enamel & cementum fail to meet (5–10%). [CCP p116]"
         },
         {
             "q": "Cementum type filling resorption lacunae?",
@@ -15593,7 +15592,7 @@ FLASHCARDS = {
         },
         {
             "q": "Does the intermediate plexus exist in adult human PDL?",
-            "a": "No — microscopic artifact / disappears after fusion. [CCP p126; ECP p49]"
+            "a": "No, microscopic artifact / disappears after fusion. [CCP p126; ECP p49]"
         },
         {
             "q": "REE → JE transformation time?",
