@@ -152,7 +152,7 @@ _SCHEMATICS = {
   <text x="16" y="22" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Fig. C: Three Configurations of the Cementoenamel Junction (CEJ)</text>
   <!-- A: Gap -->
   <g transform="translate(50,38)">
-    <rect x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
+    <rect data-keep="" x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
     <path d="M0,0 L12,0 L12,35 Q8,42 0,40 Z" fill="#cbd5e1" stroke="#334155"/>
     <rect x="0" y="52" width="10" height="38" fill="#fca5a5" stroke="#991b1b"/>
     <text x="22" y="49" font-family="sans-serif" font-size="9.5" fill="#b91c1c">Dentin gap</text>
@@ -160,7 +160,7 @@ _SCHEMATICS = {
   </g>
   <!-- B: Butt joint -->
   <g transform="translate(260,38)">
-    <rect x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
+    <rect data-keep="" x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
     <path d="M0,0 L12,0 L12,45 L0,45 Z" fill="#cbd5e1" stroke="#334155"/>
     <rect x="0" y="45" width="10" height="45" fill="#fca5a5" stroke="#991b1b"/>
     <text x="22" y="49" font-family="sans-serif" font-size="9.5" fill="#334155">Edge-to-edge</text>
@@ -168,7 +168,7 @@ _SCHEMATICS = {
   </g>
   <!-- C: Overlap -->
   <g transform="translate(470,38)">
-    <rect x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
+    <rect data-keep="" x="0" y="0" width="90" height="90" fill="#fef3c7" stroke="#92400e"/>
     <path d="M0,0 L12,0 L12,46 L0,46 Z" fill="#cbd5e1" stroke="#334155"/>
     <path d="M-2,34 L2,34 L2,90 L-2,90 Z" fill="#fca5a5" stroke="#991b1b"/>
     <text x="20" y="49" font-family="sans-serif" font-size="9.5" fill="#15803d">Overlap</text>
@@ -990,7 +990,7 @@ _SCHEMATICS = {
     "perio_ch27_pocket_healing_contents_root_surface": """<svg viewBox="0 0 640 262" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="262" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
 <text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Zones at the Bottom of a Periodontal Pocket (CCP p484 Figure 27-19; ECP Fig 23.3)</text>
-<rect x="40" y="48" width="70" height="150" fill="#fde68a" stroke="#b45309" stroke-width="1.4" rx="4"/>
+<rect data-keep="" x="40" y="48" width="70" height="150" fill="#fde68a" stroke="#b45309" stroke-width="1.4" rx="4"/>
 <text x="75" y="120" font-size="10" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
 <rect x="110" y="52" width="30" height="40" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
 <text x="150" y="75.0" font-size="9.5" fill="#1e293b" text-anchor="start">1. Cementum covered by calculus (root changes)</text>
@@ -1079,10 +1079,10 @@ _SCHEMATICS = {
 <text x="320" y="24" font-size="11" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathways of Spread of Gingival Inflammation into the Supporting Tissues (CCP p493-p495 Figure 28-4; ECP p267)</text>
 <rect x="14" y="36" width="300" height="215" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="164.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Interproximal pathway</text>
-<rect x="30" y="64" width="270" height="34" fill="#fbcfe8" stroke="#be185d"/><text x="165" y="85" font-size="9" fill="#9d174d" text-anchor="middle">gingiva (interdental papilla, inflamed)</text>
+<rect data-keep="" x="30" y="64" width="270" height="34" fill="#fbcfe8" stroke="#be185d"/><text x="165" y="85" font-size="9" fill="#9d174d" text-anchor="middle">gingiva (interdental papilla, inflamed)</text>
 <path d="M34,98 L110,98 L104,206 L40,206 Z" fill="#fde68a" stroke="#b45309"/>
 <path d="M220,98 L296,98 L290,206 L226,206 Z" fill="#fde68a" stroke="#b45309"/>
-<rect x="112" y="128" width="106" height="100" fill="#e2e8f0" stroke="#64748b"/><text x="165" y="215" font-size="9" fill="#475569" text-anchor="middle">interdental septum</text>
+<rect data-keep="" x="112" y="128" width="106" height="100" fill="#e2e8f0" stroke="#64748b"/><text x="165" y="215" font-size="9" fill="#475569" text-anchor="middle">interdental septum</text>
 <rect x="108" y="128" width="4" height="78" fill="#bfdbfe"/><rect x="218" y="128" width="4" height="78" fill="#bfdbfe"/>
 <line x1="165" y1="100" x2="165" y2="150" stroke="#b91c1c" stroke-width="1.8"/><polygon points="165,150 162.0,143.7 168.0,143.7" fill="#b91c1c"/><text x="175" y="124" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
 <line x1="150" y1="160" x2="114" y2="176" stroke="#15803d" stroke-width="1.8"/><polygon points="114,176 118.5,170.7 121.0,176.2" fill="#15803d"/><text x="128" y="160" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">2</text>
@@ -1090,10 +1090,10 @@ _SCHEMATICS = {
 <text x="165" y="246" font-size="8.5" fill="#334155" text-anchor="middle">1 gingiva to bone; 2 bone to PDL; 3 gingiva to PDL (less common)</text>
 <rect x="326" y="36" width="300" height="215" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="476.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Facial and lingual pathway</text>
-<rect x="344" y="64" width="150" height="30" fill="#fbcfe8" stroke="#be185d"/><text x="419" y="83" font-size="9" fill="#9d174d" text-anchor="middle">gingiva</text>
+<rect data-keep="" x="344" y="64" width="150" height="30" fill="#fbcfe8" stroke="#be185d"/><text x="419" y="83" font-size="9" fill="#9d174d" text-anchor="middle">gingiva</text>
 <path d="M344,94 L400,94 L394,206 L350,206 Z" fill="#fde68a" stroke="#b45309"/><text x="372" y="150" font-size="9" fill="#92400e" text-anchor="middle">tooth</text>
-<rect x="404" y="126" width="26" height="100" fill="#fef9c3" stroke="#a16207"/><text x="417" y="180" font-size="8" fill="#a16207" text-anchor="middle">PDL</text>
-<rect x="436" y="126" width="60" height="100" fill="#e2e8f0" stroke="#64748b"/><text x="466" y="180" font-size="9" fill="#475569" text-anchor="middle">bone</text>
+<rect data-keep="" x="404" y="126" width="26" height="100" fill="#fef9c3" stroke="#a16207"/><text x="417" y="180" font-size="8" fill="#a16207" text-anchor="middle">PDL</text>
+<rect data-keep="" x="436" y="126" width="60" height="100" fill="#e2e8f0" stroke="#64748b"/><text x="466" y="180" font-size="9" fill="#475569" text-anchor="middle">bone</text>
 <line x1="500" y1="94" x2="500" y2="226" stroke="#0e7490" stroke-width="3"/><text x="560" y="180" font-size="9" fill="#0e7490" text-anchor="middle">outer periosteum</text>
 <line x1="512" y1="100" x2="512" y2="140" stroke="#b91c1c" stroke-width="1.8"/><polygon points="512,140 509.0,133.7 515.0,133.7" fill="#b91c1c"/><text x="526" y="124" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">1</text>
 <line x1="498" y1="160" x2="470" y2="160" stroke="#15803d" stroke-width="1.8"/><polygon points="470,160 476.3,157.0 476.3,163.0" fill="#15803d"/><text x="484" y="152" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">2</text>
@@ -1152,19 +1152,19 @@ _SCHEMATICS = {
 <path d="M34,60 L76,60 L70,190 L40,190 Z" fill="#fde68a" stroke="#b45309"/>
 <rect x="80" y="92" width="14" height="120" fill="#e2e8f0" stroke="#64748b"/>
 <line x1="80" y1="92" x2="94" y2="92" stroke="#b91c1c" stroke-width="3"/>
-<text x="112" y="232" font-size="8.5" fill="#334155" text-anchor="middle">Whole crest lost: horizontal loss only</text>
+<text x="112" y="222" font-size="8.5" fill="#334155" text-anchor="middle">Whole crest lost: horizontal loss only</text>
 <rect x="221" y="36" width="197" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="319.5" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Thick facial plate</text>
 <path d="M241,60 L283,60 L277,190 L247,190 Z" fill="#fde68a" stroke="#b45309"/>
 <rect x="287" y="92" width="52" height="120" fill="#e2e8f0" stroke="#64748b"/>
 <path d="M287,92 L287,124 L313,92 Z" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.5"/>
-<text x="319" y="232" font-size="8.5" fill="#334155" text-anchor="middle">Vertical (angular) loss possible</text>
+<text x="319" y="222" font-size="8.5" fill="#334155" text-anchor="middle">Vertical (angular) loss possible</text>
 <rect x="428" y="36" width="197" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="526.5" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Peripheral buttressing (lipping)</text>
 <path d="M448,60 L490,60 L484,190 L454,190 Z" fill="#fde68a" stroke="#b45309"/>
 <rect x="494" y="92" width="22" height="120" fill="#e2e8f0" stroke="#64748b"/>
 <path d="M516,96 Q540,118 516,160" fill="#cbd5e1" stroke="#64748b"/>
-<text x="526" y="232" font-size="8.5" fill="#334155" text-anchor="middle">Bulging contour of the plate</text>
+<text x="526" y="222" font-size="8.5" fill="#334155" text-anchor="middle">Bulging contour of the plate</text>
 <text x="320" y="250" font-size="9" fill="#64748b" text-anchor="middle">Angular defects need cancellous bone between the cortical layers (CCP p498)</text>
 
 </svg>""",
@@ -1257,7 +1257,7 @@ _SCHEMATICS = {
 <text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Primary and Secondary Trauma from Occlusion (CCP p509 Figure 29-3)</text>
 <rect x="14" y="36" width="197" height="222" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
 <text x="112.5" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">A  Primary TFO</text>
-<rect x="28" y="126" width="169" height="122" fill="#e2e8f0" stroke="#64748b"/>
+<rect data-keep="" x="28" y="126" width="169" height="122" fill="#e2e8f0" stroke="#64748b"/>
 <polygon points="92,118 132,118 122,226 102,226" fill="#fde68a" stroke="#b45309"/>
 <rect x="88" y="66" width="48" height="52" fill="#fef3c7" stroke="#b45309" rx="6"/>
 <line x1="38" y1="80" x2="84" y2="94" stroke="#b91c1c" stroke-width="3"/>
@@ -1267,7 +1267,7 @@ _SCHEMATICS = {
 <text x="112.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Normal periodontium: no attachment loss, no pocket</text>
 <rect x="221" y="36" width="197" height="222" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
 <text x="319.5" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">B  Secondary TFO</text>
-<rect x="235" y="170" width="169" height="78" fill="#e2e8f0" stroke="#64748b"/>
+<rect data-keep="" x="235" y="170" width="169" height="78" fill="#e2e8f0" stroke="#64748b"/>
 <polygon points="299,118 339,118 329,226 309,226" fill="#fde68a" stroke="#b45309"/>
 <rect x="295" y="66" width="48" height="52" fill="#fef3c7" stroke="#b45309" rx="6"/>
 <line x1="245" y1="80" x2="291" y2="94" stroke="#b91c1c" stroke-width="3"/>
@@ -1277,7 +1277,7 @@ _SCHEMATICS = {
 <text x="319.5" y="272" font-size="8.5" fill="#334155" text-anchor="middle">Healthy gingiva, reduced support, force now traumatic</text>
 <rect x="428" y="36" width="197" height="222" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="526.5" y="52" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">C  Secondary TFO</text>
-<rect x="442" y="170" width="169" height="78" fill="#e2e8f0" stroke="#64748b"/>
+<rect data-keep="" x="442" y="170" width="169" height="78" fill="#e2e8f0" stroke="#64748b"/>
 <polygon points="506,118 546,118 536,226 516,226" fill="#fde68a" stroke="#b45309"/>
 <polygon points="496,118 506,118 516,168 500,168" fill="#fecaca" stroke="#b91c1c"/>
 <polygon points="546,118 556,118 552,168 536,168" fill="#fecaca" stroke="#b91c1c"/>
@@ -1641,14 +1641,14 @@ _SCHEMATICS = {
 <text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Chronic Periodontitis: Distribution, Bone Loss Pattern and Severity (CCP p536-p537; ECP p280)</text>
 <rect x="14" y="36" width="300" height="170" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
 <text x="164" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Localized, vertical (angular) loss</text>
-<rect x="24" y="112" width="280" height="84" fill="#e2e8f0" stroke="#64748b"/>
+<rect data-keep="" x="24" y="112" width="280" height="84" fill="#e2e8f0" stroke="#64748b"/>
 <rect x="57" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="57,88 83,88 75,150 65,150" fill="#fde68a" stroke="#b45309"/><rect x="117" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="117,88 143,88 135,150 125,150" fill="#fde68a" stroke="#b45309"/><rect x="177" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="177,88 203,88 195,150 185,150" fill="#fde68a" stroke="#b45309"/><rect x="237" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="237,88 263,88 255,150 245,150" fill="#fde68a" stroke="#b45309"/>
 <polygon points="143,112 177,112 177,138 160,150 143,138" fill="#ffffff" stroke="#b91c1c" stroke-width="1.4"/>
 <text x="160" y="132" font-size="7" fill="#b91c1c" text-anchor="middle">angular</text>
 <text x="164" y="186" font-size="8.5" fill="#334155" text-anchor="middle">One site worse than neighbour: intrabony pocket; under 30% of sites</text>
 <rect x="326" y="36" width="300" height="170" fill="#ffffff" stroke="#b45309" stroke-width="1.6" rx="6"/>
 <text x="476" y="52" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Generalized, horizontal loss</text>
-<rect x="336" y="130" width="280" height="66" fill="#e2e8f0" stroke="#64748b"/>
+<rect data-keep="" x="336" y="130" width="280" height="66" fill="#e2e8f0" stroke="#64748b"/>
 <rect x="369" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="369,88 395,88 387,150 377,150" fill="#fde68a" stroke="#b45309"/><rect x="429" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="429,88 455,88 447,150 437,150" fill="#fde68a" stroke="#b45309"/><rect x="489" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="489,88 515,88 507,150 497,150" fill="#fde68a" stroke="#b45309"/><rect x="549" y="58" width="26" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="549,88 575,88 567,150 557,150" fill="#fde68a" stroke="#b45309"/>
 <text x="476" y="175" font-size="8.5" fill="#334155" text-anchor="middle">Uniform bone loss: suprabony pockets;</text><text x="476" y="188" font-size="8.5" fill="#334155" text-anchor="middle">30% or more of sites (ECP: more than 30%)</text>
 <rect x="14" y="216" width="612" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
@@ -1901,9 +1901,9 @@ _SCHEMATICS = {
 <rect x="14" y="36" width="380" height="236" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="204" y="54" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Radiographic pattern at the first molar</text>
 <path d="M24,118 L96,118 Q196,262 296,118 L384,118 L384,262 L24,262 Z" fill="#e2e8f0" stroke="#64748b"/>
-<rect x="66" y="68" width="40" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="66,98 106,98 98,198 74,198" fill="#fde68a" stroke="#b45309"/>
-<rect x="146" y="68" width="100" height="34" fill="#fef3c7" stroke="#b45309" rx="7"/><path d="M146,102 L246,102 L236,200 L214,200 L196,128 L178,200 L156,200 Z" fill="#fde68a" stroke="#b45309"/>
-<rect x="286" y="68" width="84" height="34" fill="#fef3c7" stroke="#b45309" rx="7"/><path d="M286,102 L370,102 L360,190 L342,190 L328,126 L314,190 L296,190 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="66" y="68" width="40" height="30" data-keep="" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="66,98 106,98 98,198 74,198" fill="#fde68a" stroke="#b45309"/>
+<rect x="146" y="68" width="100" height="34" data-keep="" fill="#fef3c7" stroke="#b45309" rx="7"/><path d="M146,102 L246,102 L236,200 L214,200 L196,128 L178,200 L156,200 Z" fill="#fde68a" stroke="#b45309"/>
+<rect x="286" y="68" width="84" height="34" data-keep="" fill="#fef3c7" stroke="#b45309" rx="7"/><path d="M286,102 L370,102 L360,190 L342,190 L328,126 L314,190 L296,190 Z" fill="#fde68a" stroke="#b45309"/>
 <path d="M104,121 Q196,254 292,121" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="6 4"/>
 <text x="86" y="88" font-size="8.5" fill="#1e293b" text-anchor="middle">PM2</text>
 <text x="196" y="89" font-size="8.5" fill="#1e293b" text-anchor="middle">M1</text>
@@ -3719,6 +3719,7 @@ _SCHEMATICS = {
 <circle cx="474" cy="320" r="5" fill="#475569" stroke="#334155" stroke-width="1.2"/>
 <text x="474" y="344" font-size="8.5" fill="#64748b" text-anchor="middle">0.5-mm ball tip</text>
 <text x="577" y="118" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Nabers #2</text>
+<path d="M528.6,291.1 L534.6,291.8 L540.6,292.0 L546.6,291.5 L552.5,290.5 L558.3,288.8 L563.9,286.6 L569.2,283.8 L574.3,280.5 L579.0,276.8 L583.2,272.5 L587.1,267.9 L590.4,262.9 L593.3,257.6 L595.6,252.0 L597.3,246.3 L598.4,240.4 L599.0,234.4 L598.9,228.3 L598.2,222.4 L597.0,216.5 L595.1,210.7 L592.7,205.2 L589.7,200.0 L586.3,195.1 L591,130" fill="none" stroke="#94a3b8" stroke-width="10"/>
 <path d="M528.6,291.1 L534.6,291.8 L540.6,292.0 L546.6,291.5 L552.5,290.5 L558.3,288.8 L563.9,286.6 L569.2,283.8 L574.3,280.5 L579.0,276.8 L583.2,272.5 L587.1,267.9 L590.4,262.9 L593.3,257.6 L595.6,252.0 L597.3,246.3 L598.4,240.4 L599.0,234.4 L598.9,228.3 L598.2,222.4 L597.0,216.5 L595.1,210.7 L592.7,205.2 L589.7,200.0 L586.3,195.1 L591,130" fill="none" stroke="#475569" stroke-width="6"/>
 <path d="M563.9,286.6 L567.9,284.6 L571.8,282.2 L575.5,279.6 L579.0,276.8 L582.2,273.6 L585.2,270.3 L588.0,266.7 L590.4,262.9" fill="none" stroke="#1e293b" stroke-width="7"/>
 <path d="M598.9,228.3 L598.4,223.8 L597.7,219.4 L596.5,215.0 L595.1,210.7 L593.4,206.6 L591.3,202.6 L588.9,198.7 L586.3,195.1" fill="none" stroke="#1e293b" stroke-width="7"/>
@@ -14511,8 +14512,8 @@ _SCHEMATICS = {
 <line x1="500" y1="156" x2="590" y2="142" stroke="#b45309" stroke-width="7"/>
 <path d="M604,126 V210" fill="none" stroke="#15803d" stroke-width="4" />
 <text x="480" y="110" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sinus</text>
-<text x="545" y="130" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">Bony window = new roof</text>
-<text x="490" y="204" font-size="10.5" fill="#92400e" text-anchor="middle" font-weight="bold">Graft</text>
+<text x="538" y="130" font-size="9" fill="#b45309" text-anchor="middle" font-weight="bold">Bony window = new roof</text>
+<text x="490" y="204" font-size="10.5" fill="#92400e" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round" text-anchor="middle" font-weight="bold">Graft</text>
 <text x="560" y="290" font-size="9" fill="#15803d" text-anchor="middle">Barrier membrane</text>
 <text x="560" y="301.5" font-size="9" fill="#15803d" text-anchor="middle">over the window</text>
 <line x1="592" y1="280" x2="604" y2="214" stroke="#15803d" stroke-width="1.6"/>
