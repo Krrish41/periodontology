@@ -56,7 +56,7 @@ CHAPTERS = [
 5. Who converted a confined gingivitis into progressive periodontitis in animals, and how? (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Equilibrium of alveolar bone** `[CCP p492]`
 > "The height and density of the alveolar bone are normally maintained by an equilibrium, regulated by local and systemic influences between bone formation and bone resorption. When resorption exceeds formation, both bone height and bone density may be reduced."
 
@@ -101,7 +101,7 @@ CHAPTERS = [
 - The infiltrate is concentrated in the marginal periodontium but the reaction is diffuse, often reaching bone **before** crestal resorption or attachment loss exists; in the upper molar area inflammation can extend to the **maxillary sinus**, thickening its mucosa `[CCP p493]`.
 - **Transseptal fibers:** inflammation reduces gingival and transseptal fibers to disorganized granular fragments among inflammatory cells and edema, but there is a continuous tendency to **re-create transseptal fibers across the crest farther along the root** as bone is lost (Figure 28-5), so they exist even in extreme bone loss. They form a firm covering over bone that surgeons meet after removing superficial granulation tissue `[CCP p494]`.
 - **In bone** `[CCP p494; ECP p267]`: inflammation spreads into **marrow spaces**, replacing marrow with leukocytic and fluid exudate, new vessels and proliferating fibroblasts; **osteoclasts and mononuclear phagocytes** increase; bone surfaces are lined with **Howship lacunae** (ECP: cone-like resorption lacunae). Resorption proceeds **from within**, thinning trabeculae and enlarging marrow spaces, then destroying bone and reducing height; **fatty marrow is partly or totally replaced by fibrous marrow**.
-- **Flowchart 24.1 (page image)** `[ECP p269]`: gingival inflammation, then marrow spaces replaced by leukocytes and fluid exudates, new vessels and proliferating fibroblasts, then increase in osteoclasts and mononuclear cells, then thinning of trabeculae and enlarged marrow spaces, then destruction of bone and reduced height, then fatty marrow replaced by fibrous marrow around the resorption areas.
+- **Flowchart 24.1** `[ECP p269]`: gingival inflammation, then marrow spaces replaced by leukocytes and fluid exudates, new vessels and proliferating fibroblasts, then increase in osteoclasts and mononuclear cells, then thinning of trabeculae and enlarged marrow spaces, then destruction of bone and reduced height, then fatty marrow replaced by fibrous marrow around the resorption areas.
 - **Not necrosis:** necrosis and pus belong to the soft tissue wall, not the resorbing bone margin `[CCP p494; ECP p267]`.
 - **Correlations** `[CCP p496]`: amount of inflammatory infiltrate correlates with the **degree of bone loss** but **not with the number of osteoclasts**; the **distance from the apical border of the infiltrate to the alveolar crest** correlates with both the number of osteoclasts on the crest and the total number of osteoclasts."""
             },
@@ -244,7 +244,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 5. Steps of osteoclastic resorption. `[ECP p270]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Osteoblasts (ECP)** `[ECP p266]`
 > "Osteoblasts are the primary cells responsible for the synthesis of bone matrix, which later on undergoes calcification."
 
@@ -311,11 +311,11 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 | I. Solubilization of the mineral phase | Preosteoclasts divide, fuse into multinucleated osteoclasts, spread over bone; the resorption area lies beneath the **ruffled border** (infolded membrane; **podosomes** adhere to bone). Acid secretion by an **electrogenic hydrogen ion transport system**; intracellular pH is regulated by **carbonic anhydrase**; hydrogen ions released into the extracellular lysosomal compartment **solubilize mineral** and expose the matrix |
 | II. Dissolution of the organic matrix | Osteoclasts produce **reactive oxygen species (ROS)** (pathologic demineralization); with released hydrogen ions they create a pH suitable for **lysosomal cysteine protease** activity, producing **cathepsin B, L and K** that degrade collagen and proteoglycans. Recent work shows both **cysteine and metalloproteinases** are involved. Cysteine proteinases degrade proteoglycans, attack the helical and non-helical terminal portions of collagen and activate metalloproteinases and proenzyme; as pH rises, **metalloproteinases** attack the helical portion of the remaining collagen |
 
-**Flowchart 24.2 (page image)** `[ECP p269]`: local and systemic factors, osteoblast formation, activation of osteoclast, osteoblast-osteoclast coupling, attachment of osteoclasts onto the mineralized bone surface, creation of a sealed acidic environment by the proton pump (demineralizes bone, exposes organic matrix), degradation of the exposed organic matrix, resorption of mineralized matrix by sequestering of mineral ion within the osteoclast."""
+**Flowchart 24.2** `[ECP p269]`: local and systemic factors, osteoblast formation, activation of osteoclast, osteoblast-osteoclast coupling, attachment of osteoclasts onto the mineralized bone surface, creation of a sealed acidic environment by the proton pump (demineralizes bone, exposes organic matrix), degradation of the exposed organic matrix, resorption of mineralized matrix by sequestering of mineral ion within the osteoclast."""
             },
             {
                 "title": "6. ECP Tables: Stimulators and Inhibitors; Host and Bacterial Factors",
-                "content": """**Table 24.1: Stimulation of bone resorption** `[ECP p268, read from the page image]`
+                "content": """**Table 24.1: Stimulation of bone resorption** `[ECP p268]`
 
 | Cytokine or factor | Source | Function |
 |---|---|---|
@@ -459,7 +459,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 5. Who proposed the bone factor concept? (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Bone factor (ECP)** `[ECP p272]`
 > "This systemic influence on the response of alveolar bone has been termed as the bone factor concept in periodontal diseases."
 
@@ -621,7 +621,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 5. Classification most helpful for likelihood of repair? `[ECP p276 MCQ 1]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Horizontal bone loss** `[CCP p499]`
 > "Horizontal bone loss is the most common pattern of bone loss in periodontal disease. The bone is reduced in height, but the bone margin remains approximately perpendicular to the tooth surface."
 
@@ -664,7 +664,9 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
             },
             {
                 "title": "5. Vertical (Angular) Defects",
-                "content": """**Definition and relation to pockets** `[CCP p500; ECP p274]`: oblique, leaving a trough alongside the root; base apical to surrounding bone. Most angular defects have accompanying intrabony pockets; **intrabony pockets always have an underlying angular defect**.
+                "content": """> **Vertical (angular) defect:** "Vertical or angular defects are those that occur in an **oblique direction**, leaving a hollowed-out trough in the bone alongside the root; the base of the defect is located **apical to the surrounding bone**." `[CCP p500; ECP p274]`
+
+**Relation to pockets** `[CCP p500; ECP p274]`: most angular defects have accompanying intrabony pockets; **intrabony pockets always have an underlying angular defect**.
 
 **Classification by number of osseous walls** `[CCP p500-p502; ECP p274]`
 
@@ -675,7 +677,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 | Three-wall | Three walls present; originally called an **intrabony defect** (term later widened to all vertical defects); appears most often on the **mesial** aspects of second and third molars (CCP) and mesial surfaces of upper and lower molars (ECP) |
 | Combined osseous defect | The number of walls in the **apical** portion is greater than in the **occlusal** portion (e.g. three walls apically, two occlusally when the facial wall is half the height; Figure 28-20) |
 
-(CCP's text cites "Figure 23-20" for the combined defect; the figure is 28-20 on p502, recorded as printed.)
+(CCP's text cites "Figure 23-20" for the combined defect; the figure is 28-20 on p502.)
 
 **Features** `[CCP p500-p502]`
 
@@ -822,7 +824,7 @@ CCP gives defect proportions rather than author classifications (craters 35.2% a
 5. Role of trauma from occlusion in furcation lesions. `[ECP p275]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Furcation involvement (CCP)** `[CCP p502]`
 > "The term furcation involvement refers to the invasion of the bifurcation and trifurcation of multirooted teeth by periodontal disease."
 

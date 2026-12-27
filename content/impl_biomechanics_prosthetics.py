@@ -210,7 +210,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Anterior-Posterior Spread",
-                "content": """- "the distance from the middle of the anterior implant to the posterior edge of the most posterior implants" `[CCP p1213, Figure 80-7]`
+                "content": """> **Anterior-posterior spread:** "the distance from the center of the most arterior implant(s) to the distal surface of the most posterior implants." ("arterior" is printed for "anterior") `[CCP p1213]`
+>
+> **Anterior-posterior spread:** "the distance from the middle of the anterior implant to the posterior edge of the most posterior implants" (legend of Figure 80-7) `[CCP p1213]`
 
 | Implant-supported prosthesis | A-P spread | Implants (CCP p1213) |
 |---|---|---|

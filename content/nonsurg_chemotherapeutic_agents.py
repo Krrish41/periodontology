@@ -60,9 +60,9 @@ CHAPTERS = [
                 "title": "2. Definitions",
                 "content": """**Chemotherapeutic agent**
 
-> **CCP:** "Chemotherapeutic agent is a general term for a chemical substance that provides a clinical therapeutic benefit." `[CCP p839]`
+> "Chemotherapeutic agent is a general term for a chemical substance that provides a clinical therapeutic benefit." `[CCP p839]`
 
-> **ECP:** "They refer to the ability of an active chemical substance to provide a therapeutic clinical benefit." `[ECP p515]`
+> "They refer to the ability of an active chemical substance to provide a therapeutic clinical benefit." `[ECP p515]`
 
 - The term **does not specify how** the agent helps. Benefit may come from **antimicrobial action** or an **increase in the host's resistance** `[CCP p839]`.
 
@@ -74,9 +74,9 @@ CHAPTERS = [
 
 **Antibiotic**
 
-> **CCP:** "An antibiotic is a naturally occurring, semisynthetic, or synthetic type of antiinfective agent that destroys or inhibits the growth of selective microorganisms, generally at low concentrations." `[CCP p839]`
+> "An antibiotic is a naturally occurring, semisynthetic, or synthetic type of antiinfective agent that destroys or inhibits the growth of selective microorganisms, generally at low concentrations." `[CCP p839]`
 
-> **ECP:** "They are a form of antimicrobial agents produced by or obtained from microorganisms that have the capacity to kill other microorganisms or inhibit their growth." `[ECP p515]`
+> "They are a form of antimicrobial agents produced by or obtained from microorganisms that have the capacity to kill other microorganisms or inhibit their growth." `[ECP p515]`
 
 - **Answer:** strictly, an antibiotic comes **from a microorganism**; in practice the word also covers synthetic and semisynthetic drugs. The books: **CCP** includes **synthetic** agents; **ECP** restricts the term to agents obtained **from microorganisms**.
 
@@ -850,7 +850,7 @@ CHAPTERS = [
 
 ### Brief Answers (2-3 marks)
 
-1. Trade name of subantimicrobial-dose doxycycline: `[ECP p521 MCQ 4, printed key (c) Atridox]`. See the note in section 2: CCP gives **Periostat**.
+1. Trade name of subantimicrobial-dose doxycycline: `[ECP p521 MCQ 4, printed key (c) Atridox]`. See the note under "Doxycycline Hyclate": CCP gives **Periostat**.
 2. Actions of flurbiprofen. (Predicted)
 3. Why does 20 mg doxycycline not cause resistance? (Predicted)
 4. Products of the lipoxygenase pathway. (Predicted)"""

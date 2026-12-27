@@ -59,7 +59,7 @@ CHAPTERS = [
 6. Where is the fulcrum of a single-rooted tooth? (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Adaptive capacity (CCP)** `[CCP p507]`
 > "The periodontium attempts to accommodate to the forces exerted on the crown. This adaptive capacity varies in different persons and in the same person at different times."
 
@@ -289,7 +289,7 @@ CHAPTERS = [
 5. Occlusal forces increased: cancellous trabeculae? `[ECP p142 MCQ 7]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Buttressing bone formation (CCP)** `[CCP p511]`
 > "This attempt to compensate for lost bone is called buttressing bone formation and is an important feature of the reparative process associated with trauma from occlusion."
 
@@ -308,7 +308,7 @@ CHAPTERS = [
 **Undermining resorption (ECP)** `[ECP p138]`
 > "...a process called "undermining resorption" or "indirect bone resorption" takes place. The furcation is the most susceptible area to injury due to excessive occlusal forces."
 
-**Direct bone resorption (ECP, Table 9.2)** `[ECP p138]`: "Resorption of alveolar bone called "direct bone resorption"" (slightly excessive pressure).
+> **Direct bone resorption:** "Resorption of alveolar bone called "direct bone resorption"" (slightly excessive pressure). `[ECP p138, Table 9.2]`
 
 **Reversibility (CCP)** `[CCP p511]`
 > "Trauma from occlusion is reversible."
@@ -361,7 +361,7 @@ CHAPTERS = [
 
 - If repair cannot keep pace with the destruction caused by the occlusion, the periodontium is **remodeled** to create a structural relationship in which the forces are no longer injurious.
 - Result: a **thickened PDL, funnel shaped at the crest**; **angular bone defects with no pocket formation**; **loose teeth**; (CCP, ECP) **increased vascularization**.
-- **Histometric differentiation (CCP Figure 29-9; ECP summary)** `[CCP p511-p512; ECP p138]`: the **injury phase** shows an **increase in areas of resorption and a decrease in bone formation**; the **repair phase** shows **decreased resorption and increased bone formation**; after **adaptive remodeling**, resorption and formation **return to normal**. (The graph in CCP Figure 29-9 plots the percentage of periodontal bone surface undergoing resorption or formation against days after the start of the traumatic interference in rats; its printed day labels read "1714 28 60 120" in the extraction and the graph page image was faint, so the exact days are recorded as unsure.)
+- **Histometric differentiation (CCP Figure 29-9; ECP summary)** `[CCP p511-p512; ECP p138]`: the **injury phase** shows an **increase in areas of resorption and a decrease in bone formation**; the **repair phase** shows **decreased resorption and increased bone formation**; after **adaptive remodeling**, resorption and formation **return to normal**. (The graph in CCP Figure 29-9 plots the percentage of periodontal bone surface undergoing resorption or formation on days 1, 7, 14, 28, 60 and 120 after the start of the traumatic interference in rats: resorption is highest on day 28, formation on day 60, and by day 120 the two are close together again.)
 
 **Summary table of the three stages**
 
@@ -503,7 +503,7 @@ CHAPTERS = [
 5. TFO and peri-implant tissue? (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Zone of co-destruction (CCP)** `[CCP p513]`
 > "When inflammation extends from the gingiva into the supporting periodontal tissues (i.e., when gingivitis becomes periodontitis), plaque-induced inflammation enters the zone influenced by occlusion, which Glickman has called the zone of co-destruction."
 
@@ -711,7 +711,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
 5. Where does migration occur most frequently? (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Pathologic migration (CCP)** `[CCP p514]`
 > "Pathologic migration refers to tooth displacement that results when the balance among the factors that maintain physiologic tooth position is disturbed by periodontal disease."
 

@@ -48,7 +48,7 @@ CHAPTERS = [
 
 ### Brief Answers (2-3 marks)
 
-1. Pathways of developmental origin except: `[ECP p481 MCQ 2, printed key (d) both a and b; see section 7]`
+1. Pathways of developmental origin except: `[ECP p481 MCQ 2, printed key (d) both a and b, probably a slip; see Quick points]`
 2. Differentiate reversible from irreversible pulpitis. (Predicted)
 3. What is retrograde pulpitis? (Predicted)
 4. Classify periradicular lesions. (Predicted)"""

@@ -256,7 +256,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 ### Brief Answers (2-3 marks)
 
 1. The concept in which seeding agents induce small foci of calcification is: `[ECP p119 MCQ 1, key (c) heterogeneous nucleation]`
-2. Mineralization inhibitors include all except: `[ECP p119 MCQ 2, key (d) di-phosphates]` (see the note in section 7)
+2. Mineralization inhibitors include all except: `[ECP p119 MCQ 2, key (d) di-phosphates]` (see the note under "Anticalculus Agents")
 3. In periodontal disease calculus is considered a: `[ECP p119 MCQ 4, key (a) contributing factor]`
 4. What is the reversal phenomenon? (Predicted)"""
             },
@@ -712,7 +712,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 | **Occupational** | Holding nails in the mouth: carpenters, cobblers |
 | **Miscellaneous** | Pipe or cigarette smoking, tobacco chewing, wrong brushing, mouth breathing, thumb sucking |
 
-**Tongue thrusting:** "the persistent, forceful wedging of the tongue against the teeth" `[ECP p115]`
+> **Tongue thrusting:** "the persistent, forceful wedging of the tongue against the teeth" `[ECP p115]`
 
 - Lateral pressure **spreads and tilts** anterior teeth; contributes to **pathologic migration** and **open bite** `[CCP p220-p221]`. In swallowing the tongue is thrust forward against the anterior teeth instead of lying against the palate. It also changes functional forces and favors debris at the margin `[ECP p115]`.
 
@@ -1027,7 +1027,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "3. Stains: Definition and Classification",
-                "content": """**Definition** `[ECP p117]`
+                "content": """**Stains** `[ECP p117]`
 > "Pigmented deposits on tooth surface are called stains."
 
 - Primarily **aesthetic**; tobacco, coffee, tea, some mouth rinses and food pigments contribute `[CCP p216]`.

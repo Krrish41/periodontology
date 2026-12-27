@@ -77,9 +77,9 @@ CHAPTERS = [
             },
             {
                 "title": "3. Biologic Width: Definition and Dimensions",
-                "content": """**CCP** `[CCP p1091]`: "The dimension of space that the healthy gingival tissues occupy above the alveolar bone is now identified as the biologic width."
+                "content": """> **Biologic width:** "The dimension of space that the healthy gingival tissues occupy above the alveolar bone is now identified as the biologic width." `[CCP p1091]`
 
-**ECP** `[ECP p511]`: "The soft tissue attachment to the tooth between the base of the gingival sulcus and the crest of the alveolar bone is called the biologic width."
+> **Biologic width:** "The soft tissue attachment to the tooth between the base of the gingival sulcus and the crest of the alveolar bone is called the biologic width." `[ECP p511]`
 
 | Component | Value | Significance |
 |---|---|---|
@@ -915,11 +915,11 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
             },
             {
                 "title": "2. Definitions",
-                "content": """**Dental splinting** `[ECP p482]`: "It is defined as the joining of two or more teeth into a rigid unit by means of fixed or removable restorations/devices."
+                "content": """> **Dental splinting:** "It is defined as the joining of two or more teeth into a rigid unit by means of fixed or removable restorations/devices." `[ECP p482]`
 
-**Splint** `[ECP p482]`: "Splint by definition is an appliance used for immobilization of injured or diseased parts."
+> **Splint:** "Splint by definition is an appliance used for immobilization of injured or diseased parts." `[ECP p482]`
 
-**Periodontal splint** `[ECP p482]`: "It is an appliance used for maintaining or stabilizing mobile teeth in their functional position."
+> **Periodontal splint:** "It is an appliance used for maintaining or stabilizing mobile teeth in their functional position." `[ECP p482]`
 
 - Main objective: **promote healing and increase comfort and function** `[ECP p482]`."""
             },

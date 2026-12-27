@@ -60,7 +60,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and Purpose",
-                "content": """**Host modulatory therapy (HMT)** `[CCP p854]`; the same words appear in `[ECP p180]`
+                "content": """**Host modulatory therapy (HMT)** `[CCP p854; ECP p180]`
 > "Host modulatory therapy (HMT) is a treatment concept that aims to reduce tissue destruction and stabilize or even regenerate the periodontium by modifying or downregulating destructive aspects of the host response and upregulating protective or regenerative responses."
 
 - **Purpose:** to restore the balance between **proinflammatory and anti-inflammatory mediators** `[ECP p180]`.
@@ -298,8 +298,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. Matrix Metalloproteinases (MMPs)",
-                "content": """- **CCP:** "a family of zinc-dependant enzymes that are capable of degrading extracellular matrix molecules, including collagen" `[CCP p857]`.
-- **ECP:** "a family of zinc and calcium-dependent endopeptidases" `[ECP p181]`. They degrade **laminin, collagen, fibronectin** and other matrix constituents.
+                "content": """> **Matrix metalloproteinases (MMPs):** "a family of zinc-dependant enzymes that are capable of degrading extracellular matrix molecules, including collagen" `[CCP p857]`
+
+> **Matrix metalloproteinases (MMPs):** "a family of zinc and calcium-dependent endopeptidases" `[ECP p181]`
+
+- They degrade **laminin, collagen, fibronectin** and other matrix constituents `[ECP p181]`.
 - **Sources:** fibroblasts, keratinocytes, macrophages, polymorphonuclear leukocytes, endothelial cells `[CCP p857]`; ECP adds osteoblasts and osteoclasts `[ECP p181]`.
 - **Predominant in periodontitis: MMP-8 and MMP-9** from polymorphonuclear leukocytes, extremely effective against **type I collagen**, the most abundant collagen of gingiva and ligament. Levels rise with severity and fall after therapy `[CCP p857]`.
 - *P. gingivalis* and *A. actinomycetemcomitans* also make collagenase, but **endogenous host MMPs**, not bacterial proteinases, are primarily responsible `[ECP p181]`.
@@ -401,10 +404,10 @@ CHAPTERS = [
 | 5. Trial 4 by smoking status | SRP + SDD, smokers | 50 | 27 | 59 a | 28 |
 | 5. Trial 4 by smoking status | SRP + placebo, smokers | 42 | 20 | 39 | 18 |
 
-- **a** = one asterisk in print, **b** = two asterisks. The line giving their meaning is cut off in the page; by convention one asterisk is P < 0.05 and two are P < 0.01 (presumed, not read).
+- **a** = one asterisk in print, **b** = two asterisks. The line giving their meaning is cut off in the page; by convention one asterisk is P < 0.05 and two are P < 0.01 (presumed).
 - **CAL** = clinical attachment level; a positive change is a gain, a negative change is a loss. **PD** = probing depth. **SRP** = scaling and root planing.
 - Trial 2 gave SDD in cycles separated by a **12-week period of no drug**; the table prints only its attachment change in 4-6 mm pockets, a loss in both groups.
-- **Study names (extra, not read from the page):** the left edge of the table is cut off. The names were identified by matching group sizes, duration and results with the published trials. Trial 5 is trial 4 split by smoking status."""
+- **Study names (extra):** the left edge of the table is cut off in print. The names were found by matching group sizes, duration and results with the published trials. Trial 5 is trial 4 split by smoking status."""
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",

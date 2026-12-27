@@ -56,7 +56,7 @@ CHAPTERS = [
 5. Spheroiding and scribing. (Predicted)"""
             },
             {
-                "title": "2. Definitions (Both Books, Word for Word)",
+                "title": "2. Definitions",
                 "content": """**Osseous surgery** `[CCP p990]`
 
 > "Osseous surgery may be defined as the procedure by which changes in the alveolar bone can be accomplished to rid it of deformities induced by the periodontal disease process or other related factors, such as exostosis and tooth supraeruption."
@@ -65,11 +65,11 @@ CHAPTERS = [
 
 > "Osseous surgery may be defined as the procedure by which changes in the alveolar bone can be accomplished to rid it of deformities induced by the periodontal disease or other related factors, such as exostosis and tooth supraeruption."
 
-**Osseous surgery, short form** `[ECP p419]`
+**Osseous surgery** `[ECP p419]`
 
 > "It is a periodontal surgery involving modification of the bony support of the teeth."
 
-**Osseous surgery, AAP wording** `[ECP p419]`
+**Osseous surgery (AAP)** `[ECP p419]`
 
 > "procedures to modify bone support altered by periodontal disease either by reshaping the alveolar process to achieve physiologic form, without the removal of the alveolar supporting bone or by the removal of some alveolar bone, thus changing the position of crestal bone relative to the tooth root."
 
@@ -85,9 +85,7 @@ CHAPTERS = [
 
 > "Ostectomy (or osteoectomy) includes the removal of tooth-supporting bone."
 
-**Ostectomy** `[ECP p419]`, third edition of the AAP Glossary of Periodontal Terminology
-
-> "the excision of bone or portion of a bone in periodontics; ostectomy is done to correct or reduce deformities caused by periodontitis and includes removal of the supporting bone."
+> **Ostectomy:** "the excision of bone or portion of a bone in periodontics; ostectomy is done to correct or reduce deformities caused by periodontitis and includes removal of the supporting bone." `[ECP p419]` (third edition of the AAP Glossary of Periodontal Terminology)
 
 **Spheroiding or parabolizing** `[ECP p419]`
 

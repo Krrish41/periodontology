@@ -53,7 +53,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and Classification",
-                "content": """"The periodontal abscess is a localized purulent inflammation of the periodontal tissues." `[CCP p754]`
+                "content": """> **Periodontal abscess:** "The periodontal abscess is a localized purulent inflammation of the periodontal tissues." `[CCP p754]`
 
 | Type | Site (CCP p754) |
 |---|---|

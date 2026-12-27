@@ -56,20 +56,20 @@ CHAPTERS = [
 5. Define juvenile periodontitis (Baer, 1971). `[CCP p547; ECP p285]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Aggressive periodontitis (CCP)** `[CCP p546]`
 > "Aggressive periodontitis generally affects systemically healthy individuals less than 30 years old, although patients may be older. Aggressive periodontitis may be universally distinguished from chronic periodontitis by the age of onset, the rapid rate of disease progression, the nature and composition of the associated subgingival microflora, alterations in the host's immune response, and a familial aggregation of diseased individuals."
 
 **Aggressive periodontitis (ECP)** `[ECP p284]`
 > "Aggressive periodontitis is characterized by the rapid loss of attachment and bone loss occurring in an otherwise clinically healthy patient, with the amount of microbial deposits inconsistent with disease severity and familial aggregation of diseased individuals."
 
-**Juvenile periodontitis, Baer 1971 (CCP)** `[CCP p547]`
+**Juvenile periodontitis (Baer, 1971)** `[CCP p547]`
 > "a disease of the periodontium occurring in an otherwise healthy adolescent which is characterized by a rapid loss of alveolar bone about more than one tooth of the permanent dentition. The amount of destruction manifested is not commensurate with the amount of local irritants."
 
 **Localized aggressive periodontitis (CCP)** `[CCP p547]`
 > "localized first molar/incisor presentation with interproximal attachment loss on at least two permanent teeth, one of which is a first molar, and involving no more than two teeth other than first molars and incisors"
 
-**Localized juvenile periodontitis, Genco et al. 1986 (ECP)** `[ECP p285]`
+**Localized juvenile periodontitis (Genco et al., 1986)** `[ECP p285]`
 > "a disease occurring in otherwise healthy individuals under the age of 30 years with destructive periodontitis localized to the first permanent molars and incisors not involving more than two other teeth."
 
 **Generalized juvenile periodontitis (ECP)** `[ECP p285]`
@@ -266,7 +266,7 @@ CHAPTERS = [
 3. Systemic manifestations of GAP? `[CCP p549; ECP p289]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Generalized aggressive periodontitis (CCP and ECP)** `[CCP p549; ECP p288]`
 > "generalized interproximal attachment loss affecting at least three permanent teeth other than first molars and incisors."
 
@@ -432,14 +432,14 @@ CHAPTERS = [
 5. HLA antigens associated with aggressive periodontitis? `[CCP p550]`"""
             },
             {
-                "title": "2. Key Statements (Verbatim)",
+                "title": "2. Key Statements",
                 "content": """**Etiology (CCP Science Transfer)** `[CCP p547]`
 > "The exact etiology for these aggressive forms of periodontitis is not known, although some patients have decreased function of polymorphonuclear leukocytes (PMNs)."
 
 **Pathogenesis (ECP)** `[ECP p286]`
 > "Pathogenesis of aggressive periodontitis is due to an interplay of several factors. These include the specific microbiology of subgingival plaque, defects in cementum, hereditary factors, impaired polymorphonuclear neutrophils (PMNs) function and disorders of the immune system."
 
-**Heterogeneity, Tonetti and Mombelli (CCP)** `[CCP p551]`
+**Heterogeneity (Tonetti and Mombelli)** `[CCP p551]`
 > "It seems that specific genes may be different in various populations and/or ethnic groups and therefore true heterogeneity in disease susceptibility may be present. The role of specific genes remains to be elucidated."
 """
             },
@@ -604,7 +604,7 @@ CHAPTERS = [
 | **Refractory cases** (tetracycline-resistant *Aggregatibacter* suspected) | **Amoxicillin and metronidazole** combination (no dose printed) |
 
 - **Difference inside ECP:** MCQ 8 gives **tetracycline 250 mg 4 times daily for 14 days** as the best early treatment `[ECP p291]`; the text gives at least a week `[ECP p288]`.
-- `CCP Reference` treats this in a separate chapter, Chapter 46 (from p733), planned for a later batch."""
+- `CCP Reference` treats this in a separate chapter, Chapter 46 (from p733): see **Treating Aggressive Periodontitis I to III**."""
             },
             {
                 "title": "4. Full Mouth Disinfection and Other Options",

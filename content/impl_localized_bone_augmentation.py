@@ -94,7 +94,8 @@ CHAPTERS = [
             },
             {
                 "title": "5. Barrier Membranes",
-                "content": """- "Barrier membranes are biologically inert materials that serve to protect the blood clot and prevent soft tissue cells (epithelium and connective tissue) from migrating into the bone defect, allowing osteogenic cells to be established." `[CCP p1174]`
+                "content": """> **Barrier membranes:** "Barrier membranes are biologically inert materials that serve to protect the blood clot and prevent soft tissue cells (epithelium and connective tissue) from migrating into the bone defect, allowing osteogenic cells to be established." `[CCP p1174]`
+
 - **Ideal properties:** (1) biocompatibility, (2) space maintenance, (3) cell occlusiveness, (4) good handling, (5) resorbability `[CCP p1174]`.
 
 | Point | Nonresorbable | Resorbable |
@@ -113,9 +114,14 @@ CHAPTERS = [
                 "title": "6. How Bone Grafts Work",
                 "content": """`[CCP p1175]`
 
-- **Osteoconduction:** "is the formation of bone by osteoblasts from the margins of the defect on the bone graft material." A **scaffold**; it neither inhibits nor induces.
-- **Osteoinduction:** "involves new bone formation through stimulation of osteoprogenitors from the defect (or from the vasculature) to differentiate into osteoblasts and begin forming new bone." Mediators: **bone morphogenic proteins (BMPs)**.
-- **Osteogenesis:** "occurs when living osteoblasts are part of the bone graft, as in autogenous bone transplantation."
+> **Osteoconduction:** "is the formation of bone by osteoblasts from the margins of the defect on the bone graft material."
+
+> **Osteoinduction:** "involves new bone formation through stimulation of osteoprogenitors from the defect (or from the vasculature) to differentiate into osteoblasts and begin forming new bone."
+
+> **Osteogenesis:** "occurs when living osteoblasts are part of the bone graft, as in autogenous bone transplantation."
+
+- **Osteoconduction:** the graft is a **scaffold**; it neither inhibits nor induces.
+- **Osteoinduction:** the mediators are **bone morphogenic proteins (BMPs)**.
 
 | Source (Table 77-2) | Osteoconductive | Osteoinductive | Osteogenic |
 |---|---|---|---|
@@ -313,8 +319,9 @@ CHAPTERS = [
             },
             {
                 "title": "7. Simultaneous Implant and GBR",
-                "content": """- **Fenestration:** "exposures of the implant's axial surface that do not include the coronal aspect of the implant." `[CCP p1180]`
-- **Dehiscence:** "expose a part of the axial surface, including the coronal aspect of the implant, while maintaining sufficient bone volume around all remaining implant surfaces." `[CCP p1180]`
+                "content": """> **Fenestration:** "exposures of the implant's axial surface that do not include the coronal aspect of the implant." `[CCP p1180]`
+
+> **Dehiscence:** "expose a part of the axial surface, including the coronal aspect of the implant, while maintaining sufficient bone volume around all remaining implant surfaces." `[CCP p1180]`
 
 | Study | Result (CCP p1180) |
 |---|---|
@@ -445,9 +452,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions of Timing",
-                "content": """- **Immediate:** "immediate implant placement occurs at the time of extraction." `[CCP p1184]`
-- **Delayed:** "performed approximately 2 months after extraction to allow for soft tissue healing." `[CCP p1184]`
-- **Staged:** "allows for substantial bone healing within the extraction site, which typically requires 4 to 6 months or longer." `[CCP p1184]`
+                "content": """> **Immediate:** "immediate implant placement occurs at the time of extraction." `[CCP p1184]`
+
+> **Delayed:** "performed approximately 2 months after extraction to allow for soft tissue healing." `[CCP p1184]`
+
+> **Staged:** "allows for substantial bone healing within the extraction site, which typically requires 4 to 6 months or longer." `[CCP p1184]`
 
 The choice depends on **quantity, quality and support of bone** and on clinician and patient preference."""
             },

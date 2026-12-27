@@ -52,8 +52,10 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """- **Implant success:** "any implant-retained restoration in which (1) the original treatment plan is performed as intended without complications, (2) all implants that were placed remain stable and functioning without problems, (3) periimplant hard and soft tissues are healthy, and (4) both the patient and the treating clinician(s) are pleased with the results." `[CCP p1223]`
-- **Implant survival:** "any implant that remains in place at the time of evaluation, regardless of any untoward signs, symptoms, or history of problems." `[CCP p1223]`
+                "content": """> **Implant success:** "any implant-retained restoration in which (1) the original treatment plan is performed as intended without complications, (2) all implants that were placed remain stable and functioning without problems, (3) periimplant hard and soft tissues are healthy, and (4) both the patient and the treating clinician(s) are pleased with the results." `[CCP p1223]`
+
+> **Implant survival:** "any implant that remains in place at the time of evaluation, regardless of any untoward signs, symptoms, or history of problems." `[CCP p1223]`
+
 - **Sleepers:** implants in place and osseointegrated but not joined to a restoration. Count them as "surviving" but as "failures" `[CCP p1223]`.
 - Studies use different criteria, so their rates are hard to compare `[CCP p1223]`."""
             },
@@ -93,10 +95,9 @@ CHAPTERS = [
                 "title": "6. Neurosensory Disturbances",
                 "content": """- **Causes:** drilling injury (cut, tear, puncture) or **compression** by the implant; both form a **neuroma** `[CCP p1225]`.
 
-| Pattern | Definition |
-|---|---|
-| **Hypoesthesia** | "impaired sensory function that is sometimes associated with phantom pain" `[CCP p1225]` |
-| **Hyperesthesia** | "the presence of pain phenomena with minimal or no sensory impairment" `[CCP p1225]`; same in ECP `[ECP p494]` |
+> **Hypoesthesia:** "impaired sensory function that is sometimes associated with phantom pain" `[CCP p1225]`
+>
+> **Hyperesthesia:** "the presence of pain phenomena with minimal or no sensory impairment" `[CCP p1225; ECP p494]`
 
 - The type does not predict recovery. Real frequency is probably higher than reported: many are transient, some clinicians do not ask, some patients do not tell `[CCP p1225]`.
 - **Lateral nerve transposition:** almost **100%** dysfunction at once; more than **50%** permanent (30% to 80%) `[CCP p1225]`."""
@@ -210,10 +211,13 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """- **Peri-implant diseases:** "Pathologic alterations in the tissues that contact a dental implant" `[ECP p494]`
-- **Peri-implant mucositis:** "Inflammatory changes, which are confined to soft tissue surrounding an implant" `[ECP p494]`
-- **Peri-implantitis (CCP):** "an inflammatory process affecting the tissues around an osseointegrated implant in function, resulting in loss of supporting bone." `[CCP p1227]`
-- **Peri-implantitis (ECP):** "It is a progressive peri-implant bone loss in conjunction with soft tissue inflammatory lesion." `[ECP p494]`"""
+                "content": """> **Peri-implant diseases:** "Pathologic alterations in the tissues that contact a dental implant" `[ECP p494]`
+
+> **Peri-implant mucositis:** "Inflammatory changes, which are confined to soft tissue surrounding an implant" `[ECP p494]`
+
+> **Peri-implantitis:** "an inflammatory process affecting the tissues around an osseointegrated implant in function, resulting in loss of supporting bone." `[CCP p1227]`
+
+> **Peri-implantitis:** "It is a progressive peri-implant bone loss in conjunction with soft tissue inflammatory lesion." `[ECP p494]`"""
             },
             {
                 "title": "3. Why It Happens",
@@ -265,7 +269,8 @@ CHAPTERS = [
 **C. Surgery** `[ECP p495]`
 
 - Only after inflammation is controlled. Techniques are adapted from bone defects around teeth, to regain osseointegration.
-- **Re-osseointegration:** "the growth of new bone in direct contact to the previously contaminated implant surface without an intervening band of organized connective tissue." `[ECP p495]`
+
+> **Re-osseointegration:** "the growth of new bone in direct contact to the previously contaminated implant surface without an intervening band of organized connective tissue." `[ECP p495]`
 
 **D. Removal** `[CCP p1228]`
 

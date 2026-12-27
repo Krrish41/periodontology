@@ -51,8 +51,8 @@ CHAPTERS = [
 5. Free gingival groove: clinical prevalence and significance."""
             },
             {
-                "title": "2. Definitions & Terminology (Verbatim, Both Books)",
-                "content": "**Periodontium** `[ECP p29]`\n> \"tissues investing and supporting the teeth\" (Greek *peri* = \"around\", *odont* = \"tooth\"). Composed of alveolar bone, root cementum, periodontal ligament (supporting tissues), and gingiva (investing tissue).\n\n**Periodontology & Periodontics** `[ECP p29]`\n> \"The clinical science that deals with the periodontium in health and disease is called periodontology. The branch of dentistry concerned with prevention and treatment of periodontal disease is termed periodontics or periodontia.\"\n\n**Dentoperiodontal Unit** `[ECP p34]`\n> \"Periodontium is the functional unit of tissues supporting the tooth including gingiva, the periodontal ligament (PDL), the cementum and the alveolar process. The tooth and periodontium are together called as the dentoperiodontal unit.\"\n\n**Normal Periodontium** `[CCP p108]`\n> \"The normal periodontium provides the support necessary to maintain teeth in function. It consists of four principal components: gingiva, periodontal ligament, cementum, and alveolar bone.\"\n\n**Gingiva** `[CCP p86]`\n> \"The gingiva is the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth.\"\n\n**Gingiva** `[ECP p34]`\n> \"Gingiva is the part of the oral mucosa (masticatory mucosa) that covers the alveolar process of the jaws and surrounds the necks of the teeth.\"\n\n**Marginal (Unattached / Free) Gingiva** `[CCP p86]`\n> \"The marginal, or unattached, gingiva is the terminal edge or border of the gingiva surrounding the teeth in collarlike fashion.\"\n\n**Marginal (Free / Unattached) Gingiva** `[ECP p35]`\n> \"Marginal gingiva is also called free gingiva or unattached gingiva; it can be defined as the terminal edge or border of the gingiva surrounding the teeth in a collar-like fashion.\"\n\n**Gingival Sulcus** `[CCP p86]`\n> \"The gingival sulcus is the shallow crevice or space around the tooth bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva on the other side.\"\n\n**Gingival Sulcus** `[ECP p35]`\n> \"Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium.\"\n\n[NOTE] **Answer:** the sulcus is **coronal** to the junctional epithelium. ECP p35 prints \"extends *apical* to the junctional epithelium,\" whereas CCP p96 states the sulcus is the \"shallow space that is *coronal* to the attachment of the junctional epithelium.\" Anatomically, the base of the sulcus is formed by the coronal surface of the junctional epithelium.\n\n**Attached Gingiva** `[ECP p35]`\n> \"Attached gingiva can be defined as that part of the gingiva that is firm, resilient and tightly bound to the underlying periosteum of the alveolar bone.\"\n\n**Width of Attached Gingiva** `[CCP p87; ECP p35]`\n> \"It is the distance between the mucogingival junction and the projection on the external surface of the bottom of the gingival sulcus or the periodontal pocket.\" `[CCP p87]` (Should **not** be confused with width of **keratinized gingiva**, which also includes the marginal gingiva.)\n\n**Interdental Gingiva** `[CCP p87]`\n> \"The interdental gingiva occupies the gingival embrasure, which is the interproximal space beneath the area of tooth contact.\"\n\n**Oral Repigmentation** `[CCP p102]`\n> \"Oral repigmentation refers to the clinical reappearance of melanin pigment after a period of clinical depigmentation of the oral mucosa resulting from chemical, thermal, surgical, pharmacologic, or idiopathic factors.\"\n\n**Gingival Recession (Atrophy)** `[CCP p104]`\n> \"Exposure of the tooth by the apical migration of the gingiva is called gingival recession, or atrophy.\""
+                "title": "2. Definitions & Terminology",
+                "content": "**Periodontium** `[ECP p29]`\n> \"tissues investing and supporting the teeth\" (Greek *peri* = \"around\", *odont* = \"tooth\"). Composed of alveolar bone, root cementum, periodontal ligament (supporting tissues), and gingiva (investing tissue).\n\n**Periodontology & Periodontics** `[ECP p29]`\n> \"The clinical science that deals with the periodontium in health and disease is called periodontology. The branch of dentistry concerned with prevention and treatment of periodontal disease is termed periodontics or periodontia.\"\n\n**Dentoperiodontal Unit** `[ECP p34]`\n> \"Periodontium is the functional unit of tissues supporting the tooth including gingiva, the periodontal ligament (PDL), the cementum and the alveolar process. The tooth and periodontium are together called as the dentoperiodontal unit.\"\n\n**Normal Periodontium** `[CCP p108]`\n> \"The normal periodontium provides the support necessary to maintain teeth in function. It consists of four principal components: gingiva, periodontal ligament, cementum, and alveolar bone.\"\n\n**Gingiva** `[CCP p86]`\n> \"The gingiva is the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth.\"\n\n**Gingiva** `[ECP p34]`\n> \"Gingiva is the part of the oral mucosa (masticatory mucosa) that covers the alveolar process of the jaws and surrounds the necks of the teeth.\"\n\n**Marginal (Unattached / Free) Gingiva** `[CCP p86]`\n> \"The marginal, or unattached, gingiva is the terminal edge or border of the gingiva surrounding the teeth in collarlike fashion.\"\n\n**Marginal (Free / Unattached) Gingiva** `[ECP p35]`\n> \"Marginal gingiva is also called free gingiva or unattached gingiva; it can be defined as the terminal edge or border of the gingiva surrounding the teeth in a collar-like fashion.\"\n\n**Gingival Sulcus** `[CCP p86]`\n> \"The gingival sulcus is the shallow crevice or space around the tooth bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva on the other side.\"\n\n**Gingival Sulcus** `[ECP p35]`\n> \"Gingival sulcus is defined as the space or shallow crevice between the tooth and the free gingiva, which extends apical to the junctional epithelium.\"\n\n**Answer:** the sulcus is **coronal** to the junctional epithelium. ECP p35 prints \"extends *apical* to the junctional epithelium,\" whereas CCP p96 states the sulcus is the \"shallow space that is *coronal* to the attachment of the junctional epithelium.\" Anatomically, the base of the sulcus is formed by the coronal surface of the junctional epithelium.\n\n**Attached Gingiva** `[ECP p35]`\n> \"Attached gingiva can be defined as that part of the gingiva that is firm, resilient and tightly bound to the underlying periosteum of the alveolar bone.\"\n\n**Width of Attached Gingiva** `[CCP p87; ECP p35]`\n> \"It is the distance between the mucogingival junction and the projection on the external surface of the bottom of the gingival sulcus or the periodontal pocket.\" `[CCP p87]` (Should **not** be confused with width of **keratinized gingiva**, which also includes the marginal gingiva.)\n\n**Interdental Gingiva** `[CCP p87]`\n> \"The interdental gingiva occupies the gingival embrasure, which is the interproximal space beneath the area of tooth contact.\"\n\n**Oral Repigmentation** `[CCP p102]`\n> \"Oral repigmentation refers to the clinical reappearance of melanin pigment after a period of clinical depigmentation of the oral mucosa resulting from chemical, thermal, surgical, pharmacologic, or idiopathic factors.\"\n\n**Gingival Recession (Atrophy)** `[CCP p104]`\n> \"Exposure of the tooth by the apical migration of the gingiva is called gingival recession, or atrophy.\""
             },
             {
                 "title": "3. Three Zones of the Oral Mucosa",
@@ -216,7 +216,7 @@ CHAPTERS = [
             },
             {
                 "title": "Must-Draw Diagram: Anatomic Landmarks of the Gingiva",
-                "content": "Booklet description: Draw crown/enamel, root/dentin, CEJ, bone crest (~1–2 mm below CEJ), V-shaped sulcus, JE ending at CEJ, marginal gingiva, free gingival groove, stippled attached gingiva, MGJ, and red alveolar mucosa. View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw crown/enamel, root/dentin, CEJ, bone crest (~1–2 mm below CEJ), V-shaped sulcus, JE ending at CEJ, marginal gingiva, free gingival groove, stippled attached gingiva, MGJ, and red alveolar mucosa. View the interactive vector diagram in the **Diagrams & Spotters** tab."
             },
             {
                 "title": "Must-Draw Diagram: Four Stages of Passive Eruption",
@@ -333,7 +333,7 @@ CHAPTERS = [
 14. Gingival crevicular fluid (sulcular fluid). (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim): Dentogingival Unit & Cuticle",
+                "title": "2. Definitions: Dentogingival Unit & Cuticle",
                 "content": "**Dentogingival Unit** `[CCP p94; ECP p41]`\n> \"the junctional epithelium and the gingival fibers are considered a functional unit, referred to as the dentogingival unit.\" `[CCP p94]`\n\n**Cuticle** `[CCP p96]`\n> \"The term cuticle describes a thin, acellular structure with a homogeneous matrix, sometimes enclosed within clearly demarcated, linear borders.\""
             },
             {
@@ -379,8 +379,6 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | **Oral (parakeratinized)** | K1, K2, K10–K12 (less intense), K5 & K14, K6 & K16, **K19** | — |
 | **Sulcular epithelium** | **K4 & K13** (esophageal-type), **K19** | K1, K2, K10–K12 |
 | **Junctional epithelium** | **K19**, **K5 & K14** | **K4 & K13** *(unique among oral nonkeratinized epithelia!)*; **K6 & K16** *(despite very high turnover!)* |
-
-*(Note: CCP PDF OCR printed "KS" for "K5" on pp. 92 & 94; verified from context and cytokeratin nomenclature as **K5**.)*
 
 ### Four Strata of Oral Epithelium `[CCP p92; ECP p38–p40]`
 1. **Stratum basale (stratum germinativum):** Cylindrical/cuboidal cells on basement membrane; mitotic renewal.
@@ -428,7 +426,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
                 "content": """- **Composition by volume `[CCP p97]`:** Collagen fibers **~60%**, fibroblasts **5%**, vessels, nerves & matrix **~35%**.
 - **Two layers:** (1) **Papillary layer** (thin, loose collagen, capillary loops between epithelial rete pegs); (2) **Reticular layer** (thick collagen bundles, contiguous with alveolar periosteum).
 - **Ground substance:** Amorphous, high water content; **proteoglycans/GAGs** (hyaluronic acid, chondroitin sulfate, heparan sulfate, act as molecular filter and give **resilience** against deformation `[ECP p44]`) and **glycoproteins** (**fibronectin** binds fibroblasts to fibers; faint PAS-positive).
-- **Connective tissue fiber types:** **Type I collagen** (bulk, tensile strength); **Reticular fibers** (type III `[CCP p109; ECP p48]`; *note: CCP p97 also refers to "type IV collagen (argyrophilic reticulum fiber)" branching to BM/vessels*); **Elastic fiber system** (**oxytalan, elaunin, elastin**).
+- **Connective tissue fiber types:** **Type I collagen** (bulk, tensile strength); **Reticular fibers** (type III `[CCP p109; ECP p48]`; CCP also refers to "type IV collagen (argyrophilic reticulum fiber)" branching to basement membrane and vessels `[CCP p97]`); **Elastic fiber system** (**oxytalan, elaunin, elastin**).
 - **Connective tissue attachment:** Densely packed collagen bundles anchored in **acellular extrinsic fiber cementum (AEFC)** just apical to JE; stability limits apical migration of JE `[CCP p97]`.
 
 ### Gingival Fiber Groups (Dual-Source Complete Table) `[CCP p97–p98; ECP p43–p44]`
@@ -689,7 +687,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 10. Mast cells and epithelial cell rests of Malassez. (`*` ECP p60)"""
             },
             {
-                "title": "2. Definitions (Verbatim): Periodontal Ligament, Sharpey's Fibers, Cementicles",
+                "title": "2. Definitions: Periodontal Ligament, Sharpey's Fibers, Cementicles",
                 "content": """**Periodontal Ligament (PDL)** `[CCP p108]`
 > "The periodontal ligament is composed of a vascular and highly cellular connective tissue that surrounds the tooth root and connects it to the inner wall of the alveolar bone."
 
@@ -706,7 +704,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             {
                 "title": "3. Width, Shape & Clinical Radiographic Features",
                 "content": """- Continuous coronally with gingival lamina propria; communicates with marrow spaces via **cribriform plate / Volkmann's canals**.
-- **Radiograph:** Radiolucent lining paralleling root surface `[ECP p46]`. Narrower in permanent than deciduous teeth; **absent in scleroderma** `[ECP p46]` (note: textbook states "absent" on p46; clinically widened PDL is classic in scleroderma, flagged as unsure note in report).
+- **Radiograph:** Radiolucent lining paralleling root surface `[ECP p46]`. Narrower in permanent than deciduous teeth; **absent in scleroderma** `[ECP p46]` (as printed; clinically a widened PDL is the classic finding in scleroderma, extra).
 - **Shape:** **Hourglass**: narrowest at **midroot** (fulcrum / axis of rotation). **Single-rooted teeth:** axis between **apical third and middle third** (also proposed: apex or coronal half of clinical root). **Multirooted teeth:** axis in **interradicular bone / furcation**.
 - **Physiologic mesial migration:** PDL is **thinner on the mesial root surface** than on the distal surface `[CCP p113; ECP p52]`.
 - **Average width: about 0.2 mm.** CCP p108 = ~**0.2 mm** average. ECP p46 = ~**0.25 mm ± 50%** (average range **0.15–0.38 mm**).
@@ -829,7 +827,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "Must-Draw Diagram: Six Principal Fiber Groups of the PDL",
-                "content": "Booklet description: Draw a two-rooted molar in its alveolar socket and label the 6 color-coded/angled fiber directions including transseptal fibers spanning horizontally above the crest to adjacent teeth. View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw a two-rooted molar in its alveolar socket and label the 6 color-coded/angled fiber directions including transseptal fibers spanning horizontally above the crest to adjacent teeth. View the interactive vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -942,7 +940,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 8. Define reversal line, cementicle, and bundle bone."""
             },
             {
-                "title": "2. Definitions (Verbatim): Cementum, Hypercementosis, Reversal Line, Ankylosis",
+                "title": "2. Definitions: Cementum, Hypercementosis, Reversal Line, Ankylosis",
                 "content": """**Cementum** `[CCP p115]`
 > "Cementum is the calcified, avascular mesenchymal tissue that forms the outer covering of the anatomic root."
 
@@ -1031,7 +1029,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "8. Cementum Summary (Viva Sheet)",
-                "content": """| Component | Key Subtypes / Elements | High-Yield Fact |
+                "content": """| Component | Types or parts | Key fact |
 |---|---|---|
 | **Cementum** *(Schroeder / Schroeder & Page)* `[CCP p115; ECP p56]` | **AAC** (1–15 µm, coronal enamel); **AEFC** (30–230 µm, Sharpey's, cervical); **CMSC** (100–1000 µm, apical/furcation); **CIFC** (fills resorption lacunae); **Intermediate / Hopewell-Smith** (~10 µm, HERS, enamel-like proteins) | Highest **fluoride** of mineralized tissues `[ECP p59]`; **CAP** adhesion protein; **CGF** (IGF-I–like) |"""
             },
@@ -1055,7 +1053,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "Must-Draw Diagram: Three Configurations of the Cementoenamel Junction",
-                "content": "Booklet description: Three cervical root cross-sections showing enamel (top), dentin (core), cementum (bottom): (A) gap exposing dentin (5–10%), (B) butt joint (30%), (C) cementum overlapping enamel (60–65%). View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Three cervical root cross-sections showing enamel (top), dentin (core), cementum (bottom): (A) gap exposing dentin (5–10%), (B) butt joint (30%), (C) cementum overlapping enamel (60–65%). View the interactive vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [],
@@ -1077,7 +1075,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             "State the verbatim definition of Hypercementosis. (Answer: The term hypercementosis refers to a prominent thickening of the cementum. [CCP p117])",
             "State the verbatim definition of Reversal Line. (Answer: The newly formed cementum is demarcated from the root by a deeply staining irregular line, termed a reversal line, which delineates the border of the previous resorption. [CCP p118])",
             "State the verbatim definition of Ankylosis. (Answer: Fusion of the cementum and alveolar bone with obliteration of the periodontal ligament is termed ankylosis. [CCP p119; ECP p55])",
-            "Cementum (Schroeder / Schroeder & Page) [CCP p115; ECP p56]: key subtypes or elements, and the high-yield fact? (Answer: AAC (1–15 µm, coronal enamel); AEFC (30–230 µm, Sharpey's, cervical); CMSC (100–1000 µm, apical/furcation); CIFC (fills resorption lacunae); Intermediate / Hopewell-Smith (~10 µm, HERS, enamel-like proteins). Highest fluoride of mineralized tissues [ECP p59]; CAP adhesion protein; CGF (IGF-I–like))",
+            "What are the types of cementum (Schroeder / Schroeder & Page) [CCP p115; ECP p56], and what is special about its composition? (Answer: AAC (1–15 µm, coronal enamel); AEFC (30–230 µm, Sharpey's, cervical); CMSC (100–1000 µm, apical/furcation); CIFC (fills resorption lacunae); Intermediate / Hopewell-Smith (~10 µm, HERS, enamel-like proteins). Highest fluoride of mineralized tissues [ECP p59]; CAP adhesion protein; CGF (IGF-I–like))",
             "Inorganic content comparison? (Answer: Enamel 97%, Dentin 70%, Bone 65% (2/3), Cementum 45–50% (46%) [CCP p116, p121; ECP p53, p57])",
             "Cementum thickness? (Answer: Coronal 16–60 µm; apical/furcation 150–200 µm; age 20: 95 µm, age 60: 215 µm [CCP p117; ECP p58])",
             "CEJ configurations? (Answer: 60–65% overlap; 30% butt joint; 5–10% gap [CCP p116; ECP p59])",
@@ -1114,7 +1112,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 7. Fenestration and dehiscence. (`**` ECP p60)"""
             },
             {
-                "title": "2. Definitions (Verbatim): Alveolar Process, Bone, Remodeling & Defects",
+                "title": "2. Definitions: Alveolar Process, Bone, Remodeling & Defects",
                 "content": "**Alveolar Process / Alveolar Bone** `[CCP p119; ECP p52]`\n> \"The alveolar process is the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli).\" `[CCP p119]`\n\n**Basal Bone** `[CCP p119]`\n> \"the portion of the jaw located apically, but unrelated to the teeth.\"\n\n**Bundle Bone** `[CCP p122]`\n> \"Bundle bone is the term given to bone adjacent to the periodontal ligament that contains a great number of Sharpey's fibers.\"\n\n**Periosteum & Endosteum** `[CCP p122; ECP p54]`\n> \"The tissue covering the outer surface of bone is termed periosteum, whereas the tissue lining the internal bone cavities is called endosteum.\" `[CCP p122]`\n\n**Fenestration & Dehiscence** `[CCP p124–p125]`\n> \"Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence.\"\n\n**Coupling** `[CCP p121]`\n> \"This interdependency of osteoblasts and osteoclasts in remodeling is called coupling.\"\n\n**Physiologic Mesial Migration** `[CCP p126]`\n> \"With time and wear, the proximal contact areas of the teeth are flattened, and the teeth tend to move mesially. This is referred to as physiologic mesial migration.\"\n\n**Trauma from Occlusion** `[CCP p127]`\n> \"Forces that exceed the adaptive capacity of the periodontium produce injury called trauma from occlusion.\"\n\n**Disuse (Afunctional) Atrophy** `[CCP p127]`\n> \"When occlusal forces are reduced, the number and thickness of the trabeculae are reduced. The periodontal ligament also atrophies, appearing thinned, and the fibers are reduced in number and density, disoriented, and ultimately arranged parallel to the root surface. This phenomenon is termed disuse atrophy or afunctional atrophy.\""
             },
             {
@@ -1164,7 +1162,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "7. Alveolar Bone Summary (Viva Sheet)",
-                "content": """| Component | Key Subtypes / Elements | High-Yield Fact |
+                "content": """| Component | Types or parts | Key fact |
 |---|---|---|
 | **Alveolar bone** `[CCP p119–p122; ECP p53]` | Cortical plates; **Alveolar bone proper** (= *cribriform plate = bundle bone = lamina dura*); Cancellous bone (max > mand) | Tooth-dependent; **Type I** trabeculae (mandible, ladder-like) vs **Type II** (maxilla, irregular) `[ECP p53]` |"""
             },
@@ -1189,7 +1187,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "Must-Draw Diagram: Fenestration vs Dehiscence",
-                "content": "Booklet description: Two anterior teeth in facial bone: fenestration shows an isolated oval root exposure with intact crestal bone bridge; dehiscence shows a V-shaped loss extending through the alveolar crest. View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Two anterior teeth in facial bone: fenestration shows an isolated oval root exposure with intact crestal bone bridge; dehiscence shows a V-shaped loss extending through the alveolar crest. View the interactive vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1224,7 +1222,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             "State the verbatim definition of Coupling. (Answer: This interdependency of osteoblasts and osteoclasts in remodeling is called coupling. [CCP p121])",
             "State the verbatim definition of Physiologic Mesial Migration. (Answer: With time and wear, the proximal contact areas of the teeth are flattened, and the teeth tend to move mesially. This is referred to as physiologic mesial migration. [CCP p126])",
             "State the verbatim definition of Trauma from Occlusion. (Answer: Forces that exceed the adaptive capacity of the periodontium produce injury called trauma from occlusion. [CCP p127])",
-            "Alveolar bone [CCP p119–p122; ECP p53]: key subtypes or elements, and the high-yield fact? (Answer: Cortical plates; Alveolar bone proper (= cribriform plate = bundle bone = lamina dura); Cancellous bone (max > mand). Tooth-dependent; Type I trabeculae (mandible, ladder-like) vs Type II (maxilla, irregular) [ECP p53])",
+            "What are the parts of the alveolar bone [CCP p119–p122; ECP p53], and how do the trabeculae of the two jaws differ? (Answer: Cortical plates; Alveolar bone proper (= cribriform plate = bundle bone = lamina dura); Cancellous bone (max > mand). Tooth-dependent; Type I trabeculae (mandible, ladder-like) vs Type II (maxilla, irregular) [ECP p53])",
             "CEJ → alveolar bone crest? (Answer: 0.75–1.49 mm (avg 1.08 mm) young; 2.81 mm old vs 2 mm CCP [p123] vs ECP [p53])",
             "Interdental \"no cancellous\" width? (Answer: Mand 15% / Max 20.8% (CCP) vs <5 mm (\"kissing roots\", ECP) [CCP p122–p123; ECP p53])",
             "Fenestration / dehiscence incidence? (Answer: ~20% of teeth [CCP p125])",
@@ -1387,7 +1385,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "5. Blood Supply, Lymphatics & PDL Nerve Endings (Viva Sheet)",
-                "content": """| Component | Key Subtypes / Elements | High-Yield Fact |
+                "content": """| Component | Types or parts | Key fact |
 |---|---|---|
 | **Blood supply (3 sources each)** | **Gingiva:** supraperiosteal + PDL + interdental crest. **PDL:** apical/dental + transalveolar/interradicular + gingival/interdental. **Bone:** alveolar nutrient canals + dental arterioles + periosteal/cortical | PDL plexus closer to bone; single-rooted: **gingival > apical > middle**; **incisors → molars** increases |
 | **Lymphatics** | Mand incisors → **submental**; max palatal → **deep cervical**; rest of gingiva, PDL & bone → **submandibular (submaxillary)** | PDL passes via inferior dental / infraorbital canal |
@@ -1407,9 +1405,9 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "comparisons": [],
         "must_draw": "Three-source blood supply of the gingiva, PDL and alveolar bone, with lymph node destinations.",
         "viva_questions": [
-            "Blood supply (3 sources each): key subtypes or elements, and the high-yield fact? (Answer: Gingiva: supraperiosteal + PDL + interdental crest. PDL: apical/dental + transalveolar/interradicular + gingival/interdental. Bone: alveolar nutrient canals + dental arterioles + periosteal/cortical. PDL plexus closer to bone; single-rooted: gingival > apical > middle; incisors → molars increases)",
-            "Lymphatics: key subtypes or elements, and the high-yield fact? (Answer: Mand incisors → submental; max palatal → deep cervical; rest of gingiva, PDL & bone → submandibular (submaxillary). PDL passes via inferior dental / infraorbital canal)",
-            "PDL nerve endings: key subtypes or elements, and the high-yield fact? (Answer: Free endings (pain, small); Ruffini-like (apex, mechanoreceptor); Coiled Meissner's (midroot); Spindle-like (apex, pressure/vibration, large). Trophic center in trigeminal (semilunar) ganglion)",
+            "What are the three sources of blood for the gingiva, the periodontal ligament and the alveolar bone, and where is the supply of the ligament richest? (Answer: Gingiva: supraperiosteal + PDL + interdental crest. PDL: apical/dental + transalveolar/interradicular + gingival/interdental. Bone: alveolar nutrient canals + dental arterioles + periosteal/cortical. PDL plexus closer to bone; single-rooted: gingival > apical > middle; incisors → molars increases)",
+            "To which lymph nodes do the gingiva, the periodontal ligament and the bone drain, and through which canals does the lymph of the ligament pass? (Answer: Mand incisors → submental; max palatal → deep cervical; rest of gingiva, PDL & bone → submandibular (submaxillary). PDL passes via inferior dental / infraorbital canal)",
+            "Which four kinds of nerve endings are found in the periodontal ligament, and where is their trophic center? (Answer: Free endings (pain, small); Ruffini-like (apex, mechanoreceptor); Coiled Meissner's (midroot); Spindle-like (apex, pressure/vibration, large). Trophic center in trigeminal (semilunar) ganglion)",
             "What are the three sources of blood supply to the gingiva? (Answer: Supraperiosteal arterioles (terminal branches of the sublingual, mental, facial, buccal, greater palatine, infraorbital and posterior superior alveolar arteries), PDL vessels, and interdental septal crest arterioles [CCP p99-p101; ECP p45].)",
             "What are the three sources of blood supply to the PDL? (Answer: Apical (dental) vessels, transalveolar/interradicular vessels perforating the cribriform plate, and gingival/interdental vessels entering coronally from the crest [CCP p128; ECP p49-p50].)",
             "What are the three sources of blood supply to alveolar bone? (Answer: Inferior and superior alveolar arteries through nutrient canals in the interdental septa, dental arterioles through the PDL and cribriform plate, and periosteal/cortical vessels [CCP p128; ECP p56].)",

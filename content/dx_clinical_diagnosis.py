@@ -350,10 +350,10 @@ CHAPTERS = [
             },
             {
                 "title": "3. Wasting Disease of the Teeth",
-                "content": """**Definition** `[CCP p584]`
+                "content": """**Wasting** `[CCP p584]`
 > "Wasting is defined as any gradual loss of tooth substance characterized by the formation of smooth, polished surfaces, without regard to the possible mechanism of this loss."
 
-**Erosion** (also called **corrosion**) `[CCP p584-p585]`
+**Erosion (also called corrosion)** `[CCP p584-p585]`
 > "a sharply defined, wedge-shaped depression in the cervical area of the facial tooth surface."
 
 - Long axis of the eroded area is **perpendicular** to the vertical axis of the tooth. Smooth, hard, polished. Usually a **group** of teeth. Enamel first, then dentin and cementum.
@@ -792,7 +792,7 @@ The tissue findings then guide the search for the responsible contacts.
             },
             {
                 "title": "2. Definition and Clinical Features of Periodontal Abscess",
-                "content": """**Definition** `[CCP p594]`
+                "content": """**Periodontal abscess** `[CCP p594]`
 > "A periodontal abscess is a localized accumulation of pus within the gingival wall of a periodontal pocket"
 
 **Acute** `[CCP p594-p595]`

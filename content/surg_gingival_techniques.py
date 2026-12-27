@@ -50,16 +50,16 @@ CHAPTERS = [
 ### Brief Answers (2-3 marks)
 
 1. After curettage reepithelialization occurs in: `[ECP p392 MCQ 1, key (c) 1 week]`
-2. Soft-tissue curettage is used for: `[ECP p392 MCQ 2, key (a) shallow pockets with gingivitis; see section 8]`
+2. Soft-tissue curettage is used for: `[ECP p392 MCQ 2, key (a) shallow pockets with gingivitis; see Current Concept and Answers]`
 3. Soft-tissue curettage is indicated in: `[ECP p392 MCQ 3, key (b) edematous gingival pockets]`
 4. The word "curette" means: `[ECP p392 MCQ 4, key (b) to cleanse]`
 5. Inadvertent curettage. (Predicted)"""
             },
             {
                 "title": "2. Definitions and Types",
-                "content": """> "The word curettage is used in periodontics to mean the scraping of the gingival wall of a periodontal pocket to separate diseased soft tissue." `[CCP p949]`
+                "content": """> **Curettage:** "The word curettage is used in periodontics to mean the scraping of the gingival wall of a periodontal pocket to separate diseased soft tissue." `[CCP p949]`
 
-> "The term curettage is used in periodontics to mean the scraping of gingival wall of a periodontal pocket to separate diseased soft tissue." `[ECP p389]`
+> **Curettage:** "The term curettage is used in periodontics to mean the scraping of gingival wall of a periodontal pocket to separate diseased soft tissue." `[ECP p389]`
 
 - **Scaling:** removal of deposits from the root surface. **Planing:** smoothing the root to remove infected and necrotic tooth substance `[CCP p949]`, `[ECP p389]`. These are separate procedures with different rationales.
 - Curettage and gingivectomy are pocket reduction surgery limited to gingival tissue, **without flaps and without involving bone** `[CCP p949]`.
@@ -113,7 +113,7 @@ CHAPTERS = [
                 "title": "6. Technique",
                 "content": """**Basic technique** `[CCP p951]`, `[ECP p390]`
 
-1. **Scaling and root planing first**: curettage does not remove the cause (see section 8 for the ECP wording).
+1. **Scaling and root planing first**: curettage does not remove the cause (the ECP wording stands under "Current Concept and Answers").
 2. **Local anesthesia**: always for curettage; optional for scaling and root planing.
 3. Choose a curette whose **cutting edge faces the tissue**: Gracey **#13-14** for mesial, **#11-12** for distal surfaces, or a **4R-4L Columbia Universal** `[CCP p951]`.
 4. Engage the inner lining of the pocket wall and use a **horizontal stroke**, supporting the wall with **gentle finger pressure** outside.

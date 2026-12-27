@@ -68,7 +68,7 @@ CHAPTERS = [
 **Dental plaque** `[ECP p91]`
 > "Dental plaque is an adherent intercellular matrix consisting primarily of proliferating microorganisms, along with a scattering of epithelial cells, leukocytes and macrophages."
 
-**Plaque, second definition** `[ECP p91]`
+**Dental plaque** `[ECP p91]`
 > "Plaque can also be defined as the soft deposits that form the biofilm adhering to the tooth surface or other hard surfaces in the oral cavity, including removable and fixed restorations."
 
 **Biofilm (Costerton)** `[ECP p91]`
@@ -380,7 +380,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
 
 ### Brief Answers (2-3 marks)
 
-1. Primary colonization of plaque is dominated by: `[ECP p106 MCQ 12, key (a) facultative aerobic gram-positive rods]` (the better answer is cocci; see section 6)
+1. Primary colonization of plaque is dominated by: `[ECP p106 MCQ 12, key (a) facultative aerobic gram-positive rods]` (the better answer is cocci; see "Growth Dynamics of Supragingival Plaque")
 2. In deep older plaque: `[ECP p105 MCQ 2, key (a) streptococci and Actinomyces are replaced by rod-like organisms]`
 3. Bacteria in plaque are held together by: `[ECP p106 MCQ 15, key (d) hydrophobic forces, covalent bonds and van der Waals forces]`
 4. Which complex is associated with bleeding on probing? `[ECP p106 MCQ 16, key (a) red complex]`
@@ -390,7 +390,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
             },
             {
                 "title": "2. Phase 1: Formation of the Pellicle",
-                "content": """**Definition** `[ECP p94]`
+                "content": """**Pellicle** `[ECP p94]`
 > "Pellicle is the initial organic structure that forms on the surfaces of the teeth and artificial prosthesis."
 
 - **All** oral surfaces, hard and soft, are coated. **Within nanoseconds** of vigorous polishing a thin saliva-derived layer covers the tooth `[CCP p180]`.
@@ -1207,7 +1207,7 @@ NE not elevated compared with health; O occasionally isolated; + under 10%, ++ u
             },
             {
                 "title": "8. Periimplantitis",
-                "content": """**Definition** `[CCP p199]`
+                "content": """**Periimplantitis** `[CCP p199]`
 > "The term periimplantitis refers to an "inflammatory process" affecting the tissues around an already-osseointegrated implant and resulting in loss of supporting bone"
 
 - **Healthy periimplant pockets:** many coccoid cells, low anaerobic to aerobic ratio, few gram-negative anaerobes, few pathogens.

@@ -76,12 +76,11 @@ CHAPTERS = [
             },
             {
                 "title": "4. Size of the Treatment Effect",
-                "content": """`[CCP p650]`
+                "content": """> **Size of the treatment effect:** "The size of the treatment effect is a comparison of the success rates of the experimental treatment and the control treatment. This comparison of treatments can be a **subtraction** of the success rates, a **division** of the success rates, or some other mathematic operation." `[CCP p650]`
 
-- **Meaning:** comparison of the success rates of experimental and control treatment, by **subtraction**, **division** or another operation.
-- **Large:** **odds ratio 0.25 or smaller**, reliably identified with good **epidemiologic** methods. The authors note that no rigorous definition of "large" is possible.
-- **Small:** needs **randomized controlled trials (RCTs)** for reliable identification.
-- **All-or-none effects:** a few patients may be enough. General anesthesia was accepted without concurrent controlled trials.
+- **Large** `[CCP p650]`: **odds ratio 0.25 or smaller**, reliably identified with good **epidemiologic** methods. The authors note that no rigorous definition of "large" is possible.
+- **Small** `[CCP p650]`: needs **randomized controlled trials (RCTs)** for reliable identification.
+- **All-or-none effects** `[CCP p650]`: a few patients may be enough. General anesthesia was accepted without concurrent controlled trials.
 - **Small effects needing large trials:** mammography screening, one clot-dissolving drug over another, **local antibiotics in periodontitis**."""
             },
             {

@@ -56,7 +56,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition and Scope",
-                "content": """> "Although in a strict sense, all instrumental therapy can be considered surgical, this chapter refers only to those techniques that include the intentional severing or incising of gingival tissue" `[CCP p921]`
+                "content": """> **Periodontal surgery:** "Although in a strict sense, all instrumental therapy can be considered surgical, this chapter refers only to those techniques that include the intentional severing or incising of gingival tissue" `[CCP p921]`
 
 **Purposes** `[CCP p921]`
 
@@ -65,7 +65,8 @@ CHAPTERS = [
 3. Placing implants to replace lost teeth, and improving the environment for their placement and function.
 
 - **Scaling and root planing are not included**, because they are not used intentionally to act on the gingival tissue `[CCP p921]`.
-- **Pocket elimination** "consists of reducing the depth of periodontal pockets to that of a physiologic sulcus to enable cleansing by the patient." `[CCP p922]`"""
+
+> **Pocket elimination:** "consists of reducing the depth of periodontal pockets to that of a physiologic sulcus to enable cleansing by the patient." `[CCP p922]`"""
             },
             {
                 "title": "3. Objectives",

@@ -220,7 +220,7 @@ or, in transplantation, "the individual who receives the graft."
             },
             {
                 "title": "2. What Adjunctive Means",
-                "content": """**Adjunctive** `[CCP p318-p319]`: "in addition to conventional therapies" or "in addition to other established therapies."
+                "content": """> **Adjunctive:** "in addition to conventional therapies" or "in addition to other established therapies." `[CCP p318-p319]`
 
 - Conventional: **surgery, scaling and root planing**. Older adjuncts were only **antimicrobial**; new ones **modulate the host** `[CCP p319]`.
 - **Two approaches** `[CCP p320]`

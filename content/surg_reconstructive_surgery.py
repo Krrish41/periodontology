@@ -56,14 +56,10 @@ CHAPTERS = [
 4. Grooved acrylic stent. (Predicted)"""
             },
             {
-                "title": "2. Definitions (Word for Word)",
-                "content": """**New attachment** `[ECP p587, glossary]`, given there with CCP's author name
+                "title": "2. Definitions",
+                "content": """> **New attachment:** "It is the embedding of new periodontal ligament fibers into new cementum and the attachment of the gingival epithelium to the tooth surface previously denuded by disease." `[ECP p587, glossary]` (given there with CCP's author name)
 
-> "It is the embedding of new periodontal ligament fibers into new cementum and the attachment of the gingival epithelium to the tooth surface previously denuded by disease."
-
-**New attachment**, second wording `[ECP p587, glossary]`
-
-> "It is the union of the connective tissue or epithelium with a root surface that has been deprived of its original attachment apparatus."
+> **New attachment:** "It is the union of the connective tissue or epithelium with a root surface that has been deprived of its original attachment apparatus." `[ECP p587, glossary]`
 
 **Reattachment** `[ECP p592, glossary]`
 
@@ -594,9 +590,10 @@ CHAPTERS = [
             },
             {
                 "title": "5. Biologic Mediators and Growth Factors",
-                "content": """**What they are**
+                "content": """> **Biologic modifiers:** "Biologic modifiers are materials or proteins and factors that have the potential to alter the host tissue so as to stimulate or regulate the wound healing process." `[ECP p426]`
 
-- ECP: "**Biologic modifiers** are materials or proteins and factors that have the potential to alter the host tissue so as to stimulate or regulate the wound healing process." `[ECP p426]`
+**What they are**
+
 - Growth factors are **polypeptide** molecules released by cells in the inflamed area that regulate wound healing `[ECP p426]`.
 - Secreted mainly by **macrophages, endothelial cells, fibroblasts and platelets** `[CCP p1014]`, `[ECP p426]`.
 - **Autocrine:** act on the cell that made them. **Paracrine:** act on other cells. They may also act systemically `[CCP p1014]`.
@@ -762,19 +759,22 @@ CHAPTERS = [
 4. Why are iliac grafts no longer used? (Predicted)"""
             },
             {
-                "title": "2. Terminology (Word for Word)",
+                "title": "2. Terminology",
                 "content": """**Graft** `[ECP p426]`
 
 > "It is a viable tissue/organ that after removal from donor site is implanted/transplanted within the host tissue, which is then repaired, restored and remodeled."
 
-| Term | Definition | Source |
-|---|---|---|
-| **Autograft** | "A tissue transfer from one position to a new position in the same individual." | `[ECP p427]` |
-| **Allograft or homograft** | "A tissue transfer between individuals of the same species, but with nonidentical genes" | `[ECP p427]` |
-| **Xenograft or heterograft** | "The donor of the graft is from a species different from the host." | `[ECP p426]` |
-| **Alloplastic graft** | "A graft of inert synthetic material, which is sometimes called implant material." | `[ECP p427]` |
-| **Isograft** | "Graft obtained from identical twins." | `[ECP p427]` |
-| **Contact inhibition** | "The process by which the graft material prevents apical proliferation of the epithelium." | `[ECP p427]` |
+> **Autograft:** "A tissue transfer from one position to a new position in the same individual." `[ECP p427]`
+>
+> **Allograft or homograft:** "A tissue transfer between individuals of the same species, but with nonidentical genes" `[ECP p427]`
+>
+> **Xenograft or heterograft:** "The donor of the graft is from a species different from the host." `[ECP p426]`
+>
+> **Alloplastic graft:** "A graft of inert synthetic material, which is sometimes called implant material." `[ECP p427]`
+>
+> **Isograft:** "Graft obtained from identical twins." `[ECP p427]`
+>
+> **Contact inhibition:** "The process by which the graft material prevents apical proliferation of the epithelium." `[ECP p427]`
 
 **How grafts form bone**
 

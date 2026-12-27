@@ -694,8 +694,9 @@ This is more than adequate for recruiting cells, opsonization, neutralization an
             },
             {
                 "title": "4. Cytokines",
-                "content": """**Definition** `[ECP p166]`: the word means "cell protein"; used for
-> "molecules, which transmit information or signals from one cell to another."
+                "content": """> **Cytokines:** "molecules, which transmit information or signals from one cell to another." `[ECP p166]`
+
+The word means "cell protein" `[ECP p166]`.
 
 Interleukins, growth factors, chemokines and interferon belong to the family. They make fibroblasts, macrophages, keratinocytes and PMNLs release MMPs `[ECP p166]`.
 

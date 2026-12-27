@@ -87,7 +87,7 @@ CHAPTERS = [
 **Clinical outcome** `[CCP p877]`
 
 - Agents tried: chlorhexidine, tetracycline, stannous fluoride, povidone-iodine. **No or minimal** improvement over scaling and root planing alone.
-- Quirynen et al. (name garbled in the scan): full disinfection of oral niches with 0.2% chlorhexidine, including three irrigations within 10 minutes, gave no better result, but **shorter healing times and less pain**.
+- Quirynen et al.: full disinfection of oral niches with 0.2% chlorhexidine, including three irrigations within 10 minutes, gave no better result, but **shorter healing times and less pain**.
 - ECP agrees: chlorhexidine, stannous fluoride, tetracycline, metronidazole or hydrogen peroxide give **little, if any**, additional benefit `[ECP p520]`."""
             },
             {

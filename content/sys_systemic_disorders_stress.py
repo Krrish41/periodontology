@@ -467,7 +467,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "3. Leukemia: Definition and Types",
-                "content": """**Leukemias** `[CCP p332]`: "malignant neoplasias of WBC precursors characterized by (1) diffuse replacement of the bone marrow with proliferating leukemic cells, (2) abnormal numbers and forms of immature WBCs in the circulating blood, and (3) widespread infiltrates in the liver, spleen, lymph nodes, and other body sites."
+                "content": """> **Leukemias:** "malignant neoplasias of WBC precursors characterized by (1) diffuse replacement of the bone marrow with proliferating leukemic cells, (2) abnormal numbers and forms of immature WBCs in the circulating blood, and (3) widespread infiltrates in the liver, spleen, lymph nodes, and other body sites." `[CCP p332]`
 
 **Leukemia** `[ECP p147]`
 > "Leukemia is a malignant disease caused by proliferation of WBC forming tissue, especially those in bone marrow."
@@ -1005,7 +1005,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "3. Vitamin C: Scurvy",
-                "content": """**Scurvy** `[CCP p343; ECP p145]`: "a disease characterized by hemorrhagic diathesis and delayed wound healing" (ECP: "retardation of wound healing").
+                "content": """> **Scurvy:** "a disease characterized by hemorrhagic diathesis and delayed wound healing" (ECP: "retardation of wound healing") `[CCP p343; ECP p145]`
 
 - **At risk** `[CCP p343]`: unfortified infant formula in the first year, older people living alone, alcoholism. Humans, other primates, guinea pigs and some rare flying mammals need it in the diet.
 

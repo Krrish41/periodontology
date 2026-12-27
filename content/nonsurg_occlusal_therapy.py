@@ -49,15 +49,15 @@ CHAPTERS = [
 
 1. Occlusal adjustment is affected by all except: `[ECP p504 MCQ 2, key (d) postural position]`
 2. Bruxism causes the following except: `[ECP p504 MCQ 3, key (d) caries]`
-3. Not an indication of tooth grinding: `[ECP p504 MCQ 5, printed key (a) wear facets; see section 8]`
+3. Not an indication of tooth grinding: `[ECP p504 MCQ 5, printed key (a) wear facets, probably a slip; see Quick points]`
 4. Differentiate physiologic from traumatic occlusion. (Predicted)
 5. Define centric relation and maximum intercuspation. (Predicted)"""
             },
             {
                 "title": "2. Definition of Occlusion",
-                "content": """> "the functional relationship between the components of the masticatory system, including the teeth, supporting tissues, neuromuscular system, temporomandibular joints, and craniofacial skeleton." (McNeill) `[CCP p885]`
+                "content": """> **Occlusion:** "the functional relationship between the components of the masticatory system, including the teeth, supporting tissues, neuromuscular system, temporomandibular joints, and craniofacial skeleton." (McNeill) `[CCP p885]`
 
-> "It is defined as the functional relationship between the components of the masticatory system including the teeth, supporting tissues, neuromuscular system, temporomandibular joints (TMJs) and craniofacial skeleton." `[ECP p502]`
+> **Occlusion:** "It is defined as the functional relationship between the components of the masticatory system including the teeth, supporting tissues, neuromuscular system, temporomandibular joints (TMJs) and craniofacial skeleton." `[ECP p502]`
 
 - **Significance:** occlusion is a **dynamic** relationship, defined physiologically as well as morphologically. It cannot be evaluated or treated in isolation `[CCP p885]`.
 - Teeth, temporomandibular joints and muscles of mastication form one **functional unit**; a change in one leads to adaptive or pathologic change in the others `[CCP p886]`.
@@ -65,19 +65,29 @@ CHAPTERS = [
             },
             {
                 "title": "3. Terminology",
-                "content": """| Term | Definition (CCP Reference) | Source |
-|---|---|---|
-| **Maximum intercuspation** (centric occlusion, intercuspal position) | "The position of the mandible when there is maximal interdigitation and occlusal contacts between the maxillary and mandibular teeth" | `[CCP p886]`; ECP agrees `[ECP p502]` |
-| **Centric relation** | Position of the mandible when both condyle-disc assemblies are in their most superior position in the glenoid fossa and against the slope of the articular eminence | `[CCP p886]` |
-| **Initial contact in centric relation** | "The first occlusal contact in the centric-relation closure arc" | `[CCP p886]` |
-| **Excursive movement** | "Any movement of the mandible away from maximum intercuspation" | `[CCP p886]`, `[ECP p502]` |
-| **Laterotrusion** | Lateral movement to the right or left from maximum intercuspation | `[CCP p886]` |
-| **Working side** | Side of either arch corresponding to the side of the mandible moving **away from** the midline | `[CCP p886]` |
-| **Nonworking (balancing) side** | Side corresponding to the side of the mandible moving **toward** the midline | `[CCP p886]` |
-| **Protrusion / Retrusion** | Movement anteriorly / posteriorly | `[CCP p886]`, `[ECP p502]` |
-| **Guidance** | Pattern of opposing tooth contact during excursive movements | `[CCP p886]` |
-| **Disclusion** | Separation of the other teeth caused by the guiding teeth | `[CCP p886]` |
-| **Interference** (supracontact) | "Any contact, in the centric-relation closure arc, in maximum intercuspation, or in excursions, that prevents the remaining occlusal surfaces from achieving stable contact" | `[CCP p886]` |"""
+                "content": """> **Maximum intercuspation:** "The position of the mandible when there is maximal interdigitation and occlusal contacts between the maxillary and mandibular teeth; also called centric occlusion and intercuspal position (ICP)." `[CCP p886]`
+>
+> **Intercuspal position (ICP):** "The position of the mandible when there is maximal intercuspation between the maxillary and mandibular teeth." `[ECP p502]`
+>
+> **Centric relation:** "The position of the mandible when both condyle-disc assemblies are in their most superior position in the glenoid fossa and against the slope of the articular eminence of the temporal bone." (the book prints "positioning the glenoid fossa") `[CCP p886]`
+>
+> **Initial contact in centric relation:** "The first occlusal contact in the centric-relation closure arc." `[CCP p886]`
+>
+> **Excursive movement:** "Any movement of the mandible away from maximum intercuspation." (ECP: "away from ICP") `[CCP p886; ECP p502]`
+>
+> **Laterotrusion:** "Movement of the mandible laterally to the right or the left from maximum intercuspation." `[CCP p886]`
+>
+> **Working side:** "The side of either dental arch corresponding to the side of the mandible moving away from the midline." `[CCP p886]`
+>
+> **Nonworking side:** "The side of either dental arch corresponding to the side of the mandible moving toward the midline; also called balancing side." `[CCP p886]`
+>
+> **Protrusion:** "Movement of the mandible anteriorly from maximum intercuspation." (ECP: "from ICP") `[CCP p886; ECP p502]`
+>
+> **Retrusion:** "Movement of the mandible posteriorly." (ECP adds "from ICP") `[CCP p886; ECP p502]`
+>
+> **Guidance and disclusion:** "Pattern of opposing tooth contact during excursive movements of the mandible. The teeth making such contact cause separation of the other teeth, which is called disclusion." `[CCP p886]`
+>
+> **Interference:** "Any contact, in the centric-relation closure arc, in maximum intercuspation, or in excursions, that prevents the remaining occlusal surfaces from achieving stable contact; also called supracontact." `[CCP p886]`"""
             },
             {
                 "title": "4. Classification and Biologic Basis",
@@ -322,11 +332,9 @@ CHAPTERS = [
             },
             {
                 "title": "5. Occlusal Adjustment (Coronoplasty)",
-                "content": """**Definitions**
+                "content": """> **Occlusal adjustment:** "Occlusal adjustment, also called occlusal equilibration or coronoplasty, is the selective reshaping of occlusal surfaces with the goal of establishing a stable, nontraumatic occlusion." `[CCP p893]`
 
-> "Occlusal adjustment, also called occlusal equilibration or coronoplasty, is the selective reshaping of occlusal surfaces with the goal of establishing a stable, nontraumatic occlusion." `[CCP p893]`
-
-> "Occlusal adjustment or coronoplasty is the selective reshaping of occlusal surface with the goal of establishing a stable, non-traumatic occlusion." `[ECP p503]`
+> **Occlusal adjustment:** "Occlusal adjustment or coronoplasty is the selective reshaping of occlusal surface with the goal of establishing a stable, non-traumatic occlusion." `[ECP p503]`
 
 - **Range:** one tooth to full-mouth equilibration, where maximum intercuspation coincides with centric relation `[CCP p893]`.
 - **Goals:** the four requirements for occlusal stability, and minimal difference between initial centric-relation contact and maximum intercuspation `[CCP p893]`.

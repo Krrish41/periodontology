@@ -234,7 +234,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Functional Status",
-                "content": """**Definition:** "A 'geriatric patient' is an older adult who is frail, dependent, or both and who requires health and social support services to attain an optimal level of physical, psychologic, and social functioning." `[CCP p717-p718]`
+                "content": """> **Geriatric patient:** "A 'geriatric patient' is an older adult who is frail, dependent, or both and who requires health and social support services to attain an optimal level of physical, psychologic, and social functioning." `[CCP p717-p718]`
 
 **Table 45-2: functional categories** `[CCP p718]`
 
@@ -258,7 +258,9 @@ CHAPTERS = [
             },
             {
                 "title": "5. Nutritional Status",
-                "content": """**Definition:** nutrition is "the process by which food is used to provide energy and sustain, restore, and maintain tissue of living organisms"; **diet** is the consumption of types and varieties of food `[CCP p719]`.
+                "content": """> **Nutrition:** "the process by which food is used to provide energy and sustain, restore, and maintain tissue of living organisms" `[CCP p719]`
+
+> **Diet:** "refers to the consumption of types and varieties of food resources" `[CCP p719]`
 
 - The rate of malnutrition is low; the real risk is **unbalanced diets** `[CCP p719]`.
 - **Primary aging:** energy needs, intake, body weight and lean mass fall. Slower metabolism, less activity, altered hunger, thirst and satiety, fewer foods and loss of smell. Major **olfactory impairment** in more than half of those aged 65 to 80 and 75% of those 80 and older `[CCP p719]`.

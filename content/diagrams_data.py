@@ -15627,15 +15627,15 @@ FLASHCARDS = {
     ],
     "norm_ch04_05_blood_supply_lymphatics_nerve_supply": [
         {
-            "q": "Blood supply (3 sources each): key subtypes or elements, and the high-yield fact?",
+            "q": "What are the three sources of blood for the gingiva, the periodontal ligament and the alveolar bone, and where is the supply of the ligament richest?",
             "a": "Gingiva: supraperiosteal + PDL + interdental crest. PDL: apical/dental + transalveolar/interradicular + gingival/interdental. Bone: alveolar nutrient canals + dental arterioles + periosteal/cortical. PDL plexus closer to bone; single-rooted: gingival > apical > middle; incisors → molars increases"
         },
         {
-            "q": "Lymphatics: key subtypes or elements, and the high-yield fact?",
+            "q": "To which lymph nodes do the gingiva, the periodontal ligament and the bone drain, and through which canals does the lymph of the ligament pass?",
             "a": "Mand incisors → submental; max palatal → deep cervical; rest of gingiva, PDL & bone → submandibular (submaxillary). PDL passes via inferior dental / infraorbital canal"
         },
         {
-            "q": "PDL nerve endings: key subtypes or elements, and the high-yield fact?",
+            "q": "Which four kinds of nerve endings are found in the periodontal ligament, and where is their trophic center?",
             "a": "Free endings (pain, small); Ruffini-like (apex, mechanoreceptor); Coiled Meissner's (midroot); Spindle-like (apex, pressure/vibration, large). Trophic center in trigeminal (semilunar) ganglion"
         },
         {
@@ -17254,7 +17254,7 @@ FLASHCARDS = {
         },
         {
             "q": "Former names?",
-            "a": "Adult periodontitis; slowly progressing periodontitis [CCP p534; ECP p278]."
+            "a": "Adult periodontitis; slowly progressive periodontitis [CCP p534; ECP p278]."
         },
         {
             "q": "Why is it site-specific?",

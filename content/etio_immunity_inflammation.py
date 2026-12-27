@@ -810,7 +810,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "6. Immunoglobulins",
-                "content": """**Definition** `[ECP p131]`
+                "content": """**Immunoglobulins** `[ECP p131]`
 > "Immunoglobulins or antibodies are glycoproteins, which represent the components of adaptive immune system"
 
 - **Y-shaped:** the tail (heavy chain ends) is **Fc**, the complement binding site; the rest has light chains and **Fab**, the antigen binding site `[ECP p131]`. About **20-25%** of serum protein `[CCP p264]`.
@@ -946,7 +946,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "2. Cytokines",
-                "content": """**Definition** `[ECP p123]`
+                "content": """**Cytokines** `[ECP p123]`
 > "Cytokines are cell regulators that have a major influence on the cell proliferation, cell growth, cell activation and others."
 
 **Table 8.1** `[ECP p124]`
@@ -966,7 +966,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "3. Hypersensitivity Reactions",
-                "content": """**Definition:** a direct effect of an immune reaction to a foreign antigen that results in significant tissue damage `[ECP p130]`.
+                "content": """> **Hypersensitivity:** "This direct effect of an immune reaction against a foreign antigen results in significant tissue damage is referred to as hypersensitivity reaction." `[ECP p130]`
 
 | Type | Mechanism | Mediators or example |
 |---|---|---|

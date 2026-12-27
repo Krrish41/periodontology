@@ -55,18 +55,18 @@ CHAPTERS = [
 3. How is the width of attached gingiva measured? (Predicted)"""
             },
             {
-                "title": "2. Definitions (Word for Word)",
+                "title": "2. Definitions",
                 "content": """**Periodontal plastic surgery** `[CCP p1045]`
 
 > "Periodontal plastic surgery is defined as the surgical procedures performed to correct or eliminate anatomic, developmental, or traumatic deformities of the gingiva or alveolar mucosa."
+>
+> "surgical procedures performed to correct or eliminate anatomic, developmental or traumatic deformities of the gingiva or alveolar mucosa." `[ECP p432]`
 
-- `[ECP p432]` gives the same definition: "surgical procedures performed to correct or eliminate anatomic, developmental or traumatic deformities of the gingiva or alveolar mucosa."
-
-**Mucogingival surgery, glossary of periodontal terms** `[ECP p432]`
+**Mucogingival surgery (glossary)** `[ECP p432]`
 
 > "mucogingival surgery refers to periodontal surgical procedures designed to correct defects in the morphology, position and/or amount of gingiva surrounding the teeth."
 
-**Mucogingival surgery, according to Glickman** `[ECP p433]`
+**Mucogingival surgery (Glickman)** `[ECP p433]`
 
 > "plastic surgical procedures for the correction of gingiva, mucous membrane relationships that complicate periodontal diseases and may interfere with the success of periodontal treatment"
 

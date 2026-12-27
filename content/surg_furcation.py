@@ -55,20 +55,18 @@ CHAPTERS = [
 4. Coefficient of separation. (Predicted)"""
             },
             {
-                "title": "2. Definitions (Word for Word)",
+                "title": "2. Definitions",
                 "content": """**Furcation involvement** `[ECP p465]`
 
 > "Furcation involvement refers to commonly occurring conditions in which the bifurcations and trifurcations of multirooted teeth are invaded by the disease process."
 
-**AAP, 2001** `[ECP p465]`
+**Furcation involvement (AAP, 2001)** `[ECP p465]`
 
 > "pathologic resorption of bone within the furcation."
 
-**Glossary** `[ECP p581]`, given there with CCP's author name
+> **Furcation involvement (glossary):** "Furcation involvement refers to the invasion of the bifurcation and trifurcation of multirooted teeth by periodontal disease." `[ECP p581]` (given there with CCP's author name)
 
-> "Furcation involvement refers to the invasion of the bifurcation and trifurcation of multirooted teeth by periodontal disease."
-
-**The furcation** `[CCP p1031]`
+**Furcation** `[CCP p1031]`
 
 > "The furcation is an area of complex anatomic morphology that may be difficult or impossible to debride by routine periodontal instrumentation."
 
@@ -499,7 +497,7 @@ CHAPTERS = [
     - **Tunnel preparation**
 - **Tunnel preparation:** changes a grade II lesion to grade III or IV for access. It is **not performed anymore**, because of root caries `[ECP p470]`. The glossary defines it as:
 
-> "A surgical procedure performed on a multirooted tooth, usually a mandibular molar, resulting in a completely opened furcation to provide access for hygiene." `[ECP p595]`
+> **Tunnel preparation (glossary):** "A surgical procedure performed on a multirooted tooth, usually a mandibular molar, resulting in a completely opened furcation to provide access for hygiene." `[ECP p595]`
 
 - **Regeneration in grades III and IV:** success is limited `[ECP p470]`."""
             },
@@ -620,9 +618,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions (Both Books)",
-                "content": """**Root resection** `[ECP p470]`, 1986 glossary of periodontal terms
-
-> "It is the surgical removal of all or a portion of the root before or after endodontic treatment."
+                "content": """> **Root resection:** "It is the surgical removal of all or a portion of the root before or after endodontic treatment." `[ECP p470]` (1986 glossary of periodontal terms)
 
 **Hemisection** `[ECP p470]`
 

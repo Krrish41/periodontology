@@ -57,9 +57,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """> "A periodontal flap is a section of gingiva and/or mucosa surgically separated from the underlying tissues to provide visibility of and access to the bone and root surface." `[CCP p966]`
+                "content": """> **Periodontal flap:** "A periodontal flap is a section of gingiva and/or mucosa surgically separated from the underlying tissues to provide visibility of and access to the bone and root surface." `[CCP p966]`
 
-> "A periodontal flap is a section of gingiva and/or mucosa, surgically elevated from the underlying tissues to provide visibility and access to the bone and root surface." `[ECP p402]`
+> **Periodontal flap:** "A periodontal flap is a section of gingiva and/or mucosa, surgically elevated from the underlying tissues to provide visibility and access to the bone and root surface." `[ECP p402]`
 
 - The flap also lets gingiva be **displaced** to another location in patients with **mucogingival involvement** `[CCP p966]`.
 
@@ -414,14 +414,14 @@ CHAPTERS = [
 
 ### Brief Answers (2-3 marks)
 
-1. Which statement is false regarding the principle of suturing? `[ECP p388 MCQ 3, key (d); see section 9]`
+1. Which statement is false regarding the principle of suturing? `[ECP p388 MCQ 3, key (d); see Points to Watch]`
 2. Sling suture versus direct loop suture. (Predicted)
 3. Parts of a surgical needle. (Predicted)
 4. Wicking effect. (Predicted)"""
             },
             {
                 "title": "2. Purpose, Goals and Principles",
-                "content": """> "The purpose of suturing is to maintain the flap in the desired position until healing has progressed to the point where sutures are no longer needed." `[CCP p971]`
+                "content": """> **Purpose of suturing:** "The purpose of suturing is to maintain the flap in the desired position until healing has progressed to the point where sutures are no longer needed." `[CCP p971]`
 
 - First reexamine and cleanse the area. Place the flap **without tension** and hold it with light gauze pressure so a clot forms `[CCP p971]`.
 

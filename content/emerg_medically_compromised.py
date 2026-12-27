@@ -257,7 +257,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definition, Organisms and Forms",
-                "content": """> "Infective endocarditis (IE) is a disease in which microorganisms colonize the damaged endocardium or heart valves."
+                "content": """> **Infective endocarditis (IE):** "Infective endocarditis (IE) is a disease in which microorganisms colonize the damaged endocardium or heart valves."
 
 `[CCP p694]`
 
@@ -1046,7 +1046,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Purpuras",
-                "content": """**Definition** `[CCP p708]`: hemorrhagic diseases with extravasation of blood under skin or mucosa: spontaneous **petechiae** (small red patches) or **ecchymoses** (bruises).
+                "content": """> **Purpuras:** "hemorrhagic diseases characterized by extravasation of blood into the tissues under the skin or mucosa, producing spontaneous **petechiae** (small red patches) or **ecchymoses** (bruises)." `[CCP p708]`
 
 | Feature | Thrombocytopenic | Nonthrombocytopenic |
 |---|---|---|

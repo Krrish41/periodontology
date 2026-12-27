@@ -55,11 +55,11 @@ CHAPTERS = [
 4. High-risk groups for HIV infection? `[CCP p554]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**AIDS (CCP)** `[CCP p553]`
 > "Acquired immunodeficiency syndrome (AIDS) is characterized by profound impairment of the immune system."
 
-**AIDS, US CDC definition (ECP)** `[ECP p297]`
+**AIDS (US CDC definition)** `[ECP p297]`
 > "According to the US CDC definition, one has AIDS if he/she is infected with HIV and present with one of the following: A CD4+ T-cell count below 200 cells/uL (or a CD4+ T-cell percentage of total lymphocytes of less than 14%) or he/she has one of the defining illnesses like candidiasis, Kaposi's sarcoma, Pneumocystis carinii pneumonia, etc."
 
 **CDC staging (CCP)** `[CCP p555]`
@@ -754,7 +754,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Linear Gingival Erythema",
-                "content": """**Description (CCP)** `[CCP p567]`
+                "content": """**Linear gingival erythema** `[CCP p567]`
 > "A persistent, linear, easily bleeding, erythematous gingivitis has been described in some HIV-positive patients."
 
 **Features** `[CCP p567-p568; ECP p298]`
@@ -931,7 +931,7 @@ CHAPTERS = [
 3. Requirements before HIV testing? `[CCP p572]`"""
             },
             {
-                "title": "2. Principles (Verbatim)",
+                "title": "2. Principles",
                 "content": """**Basis of decisions (CCP)** `[CCP p570]`
 > "Treatment decisions should be based on the overall health status of the patient, the degree of periodontal involvement, and the motivation and ability of the patient to perform effective oral hygiene."
 

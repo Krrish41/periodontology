@@ -352,7 +352,7 @@ CHAPTERS = [
 ### Brief Answers (2-3 marks)
 
 1. An apically repositioned flap: `[ECP p416 MCQ 1, key (d) is the pocket elimination procedure]`
-2. Best position for apically displaced flap is: `[ECP p417 MCQ 5, key (b) at 2 mm apical to alveolar crest; see section 5]`
+2. Best position for apically displaced flap is: `[ECP p417 MCQ 5, key (b) at 2 mm apical to alveolar crest; see Points Where the Question Key Differs]`
 3. Why is there no need to mark the pocket bottom? (Predicted)"""
             },
             {

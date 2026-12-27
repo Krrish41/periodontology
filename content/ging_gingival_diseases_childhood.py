@@ -169,13 +169,13 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 - **99%** of primary infections symptom free or attributed to teething; the remaining **1%** develop significant gingival inflammation and ulceration of lips and mucosa.
 - Mostly attached gingiva, tongue, palate and lips; control **hydration** with bland, non-acidic fluids (printed "non-acetic"); hospitalization for rehydration in severe cases `[CCP p449 Fig 25-14]`.
 - ECP features: diffuse red gingiva, gray vesicles rupturing after about 24 hours into haloed ulcers, 7-10 days; soreness; herpes labialis; cervical adenitis; fever 101-105 F; malaise.
-- **ECP treatment (as printed)** `[ECP p243]`: local applications of **Talbot's iodine, zinc chloride 80%, riboflavin and thiamine**; **chlortetracycline (aureomycin)** used successfully; palliative removal of debris and **0.5% dyclonine hydrochloride** mouthwash; supportive copious fluids and systemic analgesic (aspirin printed). [NOTE] This differs from the antiviral regimen in ECP Chapter 20 (acyclovir 15 mg/kg) `[ECP p235]`; both are as printed.
+- **ECP treatment (as printed)** `[ECP p243]`: local applications of **Talbot's iodine, zinc chloride 80%, riboflavin and thiamine**; **chlortetracycline (aureomycin)** used successfully; palliative removal of debris and **0.5% dyclonine hydrochloride** mouthwash; supportive copious fluids and systemic analgesic (aspirin printed). This differs from the antiviral regimen in ECP Chapter 20 (acyclovir 15 mg/kg) `[ECP p235]`; both are as printed.
 
 **Candidiasis** `[CCP p449; ECP p244]`
 
 - Overgrowth of *Candida albicans* after antibiotics or with congenital or acquired immunodeficiency (CCP).
 - ECP: most common oral mycotic infection; in debilitated or immunosuppressed adults, infants, and adults on long antibiotics. Four types: **pseudomembranous** (white curdlike plaques), **atrophic** (dorsum of tongue, erythema, papillary atrophy), **hyperplastic** (hyperkeratotic white plaques), **epidermal and perioral** (scaling at lip corners).
-- ECP treatment (as printed): "cotrimoxazole" oral troches every 3 hours (6 per day) for 7-10 days. [NOTE] Printed as cotrimoxazole; kept as printed.
+- ECP treatment (as printed): "cotrimoxazole" oral troches every 3 hours (6 per day) for 7-10 days. Printed as cotrimoxazole; kept as printed.
 - **Chronic candidiasis:** rare granulomatous form starting in infancy or early childhood, persisting for years `[ECP p244]`.
 
 **NUG** `[CCP p449; ECP p243-p244]`
@@ -258,7 +258,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
         "category": "Gingival Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "This topic comes from ECP Reference Chapter 21 (pages 241-247); CCP Reference treats aggressive periodontitis in its Chapter 32 (a later batch).",
+            "This topic comes from ECP Reference Chapter 21 (pages 241-247); CCP Reference treats aggressive periodontitis in its Chapter 33.",
             "AAP 1989: early-onset periodontitis (prepubertal and juvenile, each localized or generalized), adult, NUP, refractory, and periodontitis with systemic disease (ECP p242).",
             "1999 World Workshop: localized aggressive periodontitis replaces localized juvenile periodontitis; generalized aggressive periodontitis replaces generalized juvenile and rapidly progressive periodontitis; prepubertal becomes childhood periodontitis (ECP p245).",
             "LAP: 11-15 years, possible female predilection; first molars and incisors; little inflammation despite deep pockets; distolabial migration of maxillary incisors; arc-shaped mirror-image bone loss (ECP p245-p246).",

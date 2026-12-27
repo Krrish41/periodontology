@@ -54,12 +54,17 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions",
-                "content": """- **Dental implant (first definition):** "It is an integral component of the oral implant complex, which also consists of supportive bone, interposed keratinized and mucosal oral soft tissues and prosthetic suprastructure." `[ECP p487]`
-- **Dental implant (second definition):** "A dental implant is a permucosal device that is biocompatible and biofunctional and is placed on or within the bone associated with the oral cavity to provide support for fixed or removable prosthesis." `[ECP p487]`
-- **Dental implant (summary box):** "A dental implant is a biologic or alloplastic biomaterial inserted into soft or hard tissues of the mouth for functional or cosmetic purposes." `[ECP p489]`
-- **Oral implantology:** "It is the science and discipline concerned with the diagnosis, design, insertion, restoration and for management of alloplastic or autogenous oral structures to restore the loss of contour, comfort, function, esthetics, speech and/or health of the partially or completely edentulous patient." `[ECP p487]`
-- **Implant surgery:** "that part of reconstructive surgery that is concerned with the placement of endosseous, subperiosteal and transosseous implants for the restoration and maintenance of mastication and speech." It may also end chronic pain from **nerve dehiscence**, preserve remaining bone and prevent **pathologic fracture** `[ECP p487]`.
-- **Osseointegration:** "Direct structural and functional connection between ordered living bone and the surface of the load carrying implant." `[ECP p487]`
+                "content": """> **Dental implant:** "It is an integral component of the oral implant complex, which also consists of supportive bone, interposed keratinized and mucosal oral soft tissues and prosthetic suprastructure." `[ECP p487]`
+
+> **Dental implant:** "A dental implant is a permucosal device that is biocompatible and biofunctional and is placed on or within the bone associated with the oral cavity to provide support for fixed or removable prosthesis." `[ECP p487]`
+
+> **Dental implant:** "A dental implant is a biologic or alloplastic biomaterial inserted into soft or hard tissues of the mouth for functional or cosmetic purposes." `[ECP p489]` (summary box)
+
+> **Oral implantology:** "It is the science and discipline concerned with the diagnosis, design, insertion, restoration and for management of alloplastic or autogenous oral structures to restore the loss of contour, comfort, function, esthetics, speech and/or health of the partially or completely edentulous patient." `[ECP p487]`
+
+> **Implant surgery:** "that part of reconstructive surgery that is concerned with the placement of endosseous, subperiosteal and transosseous implants for the restoration and maintenance of mastication and speech. Such surgery may also eliminate chronic pain related to **nerve dehiscence**, preserving remaining bone structure and prevent the possibility of a **pathologic fracture**." `[ECP p487]`
+
+> **Osseointegration:** "Direct structural and functional connection between ordered living bone and the surface of the load carrying implant." `[ECP p487]`
 
 **Aim:** implants were sought to overcome the limits of complete dentures and of removable and fixed partial dentures, restoring normal contour, comfort, esthetics and health `[ECP p486]`."""
             },
@@ -230,11 +235,11 @@ The words in brackets are explanations added as extra.
             },
             {
                 "title": "3. Bone Implant Interface",
-                "content": """| Type | Definition | Remark (ECP p488) |
-|---|---|---|
-| **Fibro-osseous integration** | "tissue to implant contact by interposition of a healthy dense collagenous tissue between the implant and the bone interface" | Not desirable: a **weak union**, from connective tissue proliferating into the interface |
-| **Osseointegration** | "a direct structural and functional connection between ordered living bone and the surface of the load carrying implant" | The aim of treatment |
-| **Bioactive integration** | "the integration, which results by a physiochemical interaction between collagen of bone and hydroxyapatite crystals of the implants" | Needs a hydroxyapatite surface |"""
+                "content": """> **Fibro-osseous integration:** "tissue to implant contact by interposition of a healthy dense collagenous tissue between the implant and the bone interface". Not desirable: a **weak union**, from connective tissue proliferating into the interface. `[ECP p488]`
+>
+> **Osseointegration:** "a direct structural and functional connection between ordered living bone and the surface of the load carrying implant". The aim of treatment. `[ECP p488]`
+>
+> **Bioactive integration:** "the integration, which results by a physiochemical interaction between collagen of bone and hydroxyapatite crystals of the implants". Needs a hydroxyapatite surface. `[ECP p488]`"""
             },
             {
                 "title": "4. Natural Tooth against Implant (Table 47.1)",

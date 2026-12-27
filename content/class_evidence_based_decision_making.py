@@ -54,14 +54,14 @@ CHAPTERS = [
 5. Any four advantages of the evidence-based approach."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Evidence-based medicine (EBM)** `[CCP p52]`
 > "the integration of the best research evidence with clinical expertise and patient values."
 
 **Evidence-based decision making (EBDM)** `[CCP p53]`
 > "Evidence-based decision making (EBDM) is the formalized process and structure for learning these skills so that the best scientific evidence is considered when making patient care decisions."
 
-**Evidence-based dentistry (EBD), American Dental Association** `[CCP p53]`
+**Evidence-based dentistry, EBD (American Dental Association)** `[CCP p53]`
 > "an approach to oral health care that requires the judicious integration of systematic assessments of clinically relevant scientific evidence, relating to the patient's oral and medical condition and history, with the dentist's clinical expertise and the patient's treatment needs and preferences."
 
 **Evidence** `[CCP p55]`
@@ -164,7 +164,7 @@ The process almost always begins with a **patient question or problem**. A "well
 | **C** | Comparison |
 | **O** | Outcome(s) |
 
-> "For a patient with ____ (P), will ____ (I) as compared to ____ (C) increase/decrease/provide better/in doing ____ (O)?"
+> **PICO question:** "For a patient with ____ (P), will ____ (I) as compared to ____ (C) increase/decrease/provide better/in doing ____ (O)?"
 
 **Three key purposes of PICO** `[CCP p54]`
 
@@ -296,7 +296,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 5. What is number needed to treat?"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Highest level of evidence** `[CCP p56]`
 > "The highest level of evidence, or the "gold standard," is the systematic review (SR) and meta-analysis using two or more randomized controlled trials (RCTs) of human subjects."
 
@@ -309,7 +309,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 **Secondary sources** `[CCP p56]`
 > "synthesized publications of the primary literature."
 
-**Practice guidelines, Institute of Medicine** `[CCP p58]`
+**Practice guidelines (Institute of Medicine)** `[CCP p58]`
 > "systematically developed statements to assist practitioner and patient decisions about appropriate health care for specific clinical circumstances."
 
 **Number needed to treat** `[CCP p59]`

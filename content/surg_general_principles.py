@@ -308,7 +308,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Functions and Disadvantages",
-                "content": """> "In general, dressings have no curative properties; they assist healing by protecting the tissue rather than providing 'healing factors.'" `[CCP p931]`
+                "content": """> **Periodontal dressings:** "In general, dressings have no curative properties; they assist healing by protecting the tissue rather than providing 'healing factors.'" `[CCP p931]`
 
 **Functions** `[CCP p931]`, `[ECP p379]`
 
@@ -753,7 +753,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Electrosurgery (Radiosurgery)",
-                "content": """**Meaning:** surgical techniques performed on **soft tissue** using controlled, high-frequency electrical (radio) currents of **1.5 to 7.5 million cycles per second** (megahertz) `[CCP p938-p939]`.
+                "content": """> **Electrosurgery (radiosurgery):** "The term electrosurgery or radiosurgery is currently used to identify surgical techniques performed on **soft tissue** using controlled, high-frequency electrical (radio) currents in the range of **1.5 to 7.5 million cycles per second**, or megahertz." `[CCP p938-p939]`
 
 **Active electrodes** `[CCP p939]`: **single wire** (incise or excise); **loop** (plane tissue); **heavy, bulky** (coagulate).
 

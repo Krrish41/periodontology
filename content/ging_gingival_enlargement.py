@@ -55,9 +55,9 @@ CHAPTERS = [
 5. Treatment of gingival abscess."""
             },
             {
-                "title": "2. Definitions & Terminology (Verbatim)",
+                "title": "2. Definitions & Terminology",
                 "content": """**Terminology** `[CCP p413]`
-> "Accepted current terminology for this condition is gingival enlargement or gingival overgrowth. These are strictly clinical descriptive terms and avoid the erroneous pathologic connotations of terms used in the past, such as "hypertrophic gingivitis" or "gingival hyperplasia." "
+> "Accepted current terminology for this condition is gingival enlargement or gingival overgrowth. These are strictly clinical descriptive terms and avoid the erroneous pathologic connotations of terms used in the past, such as 'hypertrophic gingivitis' or 'gingival hyperplasia.'"
 
 **Terminology** `[ECP p211]`
 > "The current clinical descriptive terminology used to describe increase in size of the gingiva is gingival enlargement and gingival overgrowth."
@@ -84,7 +84,7 @@ CHAPTERS = [
 
 **ECP chapter outline also groups** `[ECP p211]`: inflammatory; **noninflammatory (fibrotic) enlargement** (phenytoin-induced, idiopathic fibromatosis, combined enlargement); systemic; neoplastic; false.
 
-[NOTE] CCP keeps idiopathic enlargement outside its five numbered groups (as its own section); ECP numbers it as group 3. **Answer: list it as its own type in either scheme.**"""
+CCP keeps idiopathic enlargement outside its five numbered groups (as its own section); ECP numbers it as group 3. **Answer: list it as its own type in either scheme.**"""
             },
             {
                 "title": "4. Classification by Location, Distribution & Grading",
@@ -411,7 +411,7 @@ Source: `[ECP p214 Table 19.7]`."""
 | Cyclosporine | Tacrolimus (FK-506) |
 | Nifedipine | Diltiazem, verapamil, beta-blockers (atenolol), diuretics, ACE inhibitors (captopril, enalapril) |
 
-[NOTE] CCP lists diltiazem and verapamil among drugs that themselves induce enlargement `[CCP p419]`, while ECP lists them as substitutes for nifedipine `[ECP p218]` (and also notes they can occasionally cause fibrotic enlargement `[ECP p215]`). Both kept. CCP refers management of drug-induced enlargement to its Chapter 63 `[CCP p417]`."""
+CCP lists diltiazem and verapamil among drugs that themselves induce enlargement `[CCP p419]`, while ECP lists them as substitutes for nifedipine `[ECP p218]` (and also notes they can occasionally cause fibrotic enlargement `[ECP p215]`). Both kept. CCP refers management of drug-induced enlargement to its Chapter 63 `[CCP p417]`."""
             },
             {
                 "title": "9. Idiopathic Gingival Fibromatosis",
@@ -553,7 +553,7 @@ Source: `[ECP p214 Table 19.7]`."""
 5. Recurrence rate of pyogenic granuloma."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Conditioned enlargement** `[CCP p420]`
 > "Conditioned enlargement occurs when the systemic condition of the patient exaggerates or distorts the usual gingival response to dental plaque."
 
@@ -708,7 +708,7 @@ Source: `[ECP p221 Table 19.11]`."""
 - Granulomatous disease of unknown etiology (ECP Table 19.12: may be impaired cell-mediated immunity); starts in the **20s or 30s**, predominantly in **blacks**; can involve almost any organ, including gingiva: **red, smooth, painless enlargement**.
 - Histology: discrete **noncaseating** whorls of epithelioid cells and multinucleated giant cells with peripheral mononuclear cells.
 
-[NOTE] CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19.12 calls them "Langerhans giant cells" `[ECP p224]`. **Answer: Langhans giant cells** in a noncaseating granuloma; "Langerhans" is a spelling slip."""
+CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19.12 calls them "Langerhans giant cells" `[ECP p224]`. **Answer: Langhans giant cells** in a noncaseating granuloma; "Langerhans" is a spelling slip."""
             },
             {
                 "title": "11. Viva Pearls & Rapid Review",
@@ -813,7 +813,7 @@ Source: `[ECP p221 Table 19.11]`."""
 5. Commonest malignant tumor of the gingiva."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Epulis** `[CCP p424]`
 > "Epulis is a generic term used clinically to designate all discrete tumors and tumorlike masses of the gingiva. It serves to locate the tumor but not to describe it."
 

@@ -52,7 +52,7 @@ CHAPTERS = [
 5. Predominant cells of the early lesion."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Gingivitis (AAP)** `[ECP p198]`
 > "The American Academy of Periodontology (AAP) defines gingivitis as an inflammation confined to the tissues of the marginal gingiva."
 
@@ -70,7 +70,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Classification: Stages of Gingivitis (CCP Table 21-1)",
-                "content": """The sequence culminating in clinically apparent gingivitis is categorized into **initial, early and established** stages, with periodontitis designated as the **advanced** stage; one stage evolves into the next with **no clear-cut dividing lines** `[CCP p395]`. The framework is based on histopathologic, radiographic and ultrastructural features and biochemical measurements `[CCP p395]`. *(Extra, not named in the extracted pages: this staging is commonly attributed to Page and Schroeder.)*
+                "content": """The sequence culminating in clinically apparent gingivitis is categorized into **initial, early and established** stages, with periodontitis designated as the **advanced** stage; one stage evolves into the next with **no clear-cut dividing lines** `[CCP p395]`. The framework is based on histopathologic, radiographic and ultrastructural features and biochemical measurements `[CCP p395]`. *(Extra: this staging is commonly attributed to Page and Schroeder.)*
 
 | Stage | Time (days) | Blood vessels | Junctional and sulcular epithelia | Predominant immune cells | Collagen | Clinical findings |
 |---|---|---|---|---|---|---|
@@ -78,7 +78,7 @@ CHAPTERS = [
 | II. Early lesion | 4-7 | Vascular proliferation | Same as stage I; rete pegs; atrophic areas | Lymphocytes | Increased loss around infiltrate | Erythema; bleeding on probing |
 | III. Established lesion | 14-21 | Same as stage II, plus blood stasis | Same as stage II but more advanced | Plasma cells | Continued loss | Changes in color, size, texture, etc. |
 
-Source: `[CCP p395 Table 21-1]` (read from the page image).
+Source: `[CCP p395 Table 21-1]`.
 
 **ECP Table 17.1** `[ECP p199]`
 
@@ -89,7 +89,7 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
 | 3. Established lesion (14-21 days) | Same as early, with blood stasis | Proliferation, apical migration and lateral extension of JE; atrophic areas; plasma cells predominate; further collagen loss; raised acid and alkaline phosphatase, beta-glucuronidase and others | Changes in color, consistency, surface texture; bluish hue on the reddened gingiva |
 | 4. Advanced lesion | Same as early and established | Persistence of established features; extension into alveolar bone and PDL; all types of inflammatory cells; bone marrow converted to fibrous tissue | Periodontal pocket formation and associated changes |
 
-[NOTE] **Placement differences:** CCP lists "atrophic areas" under the early lesion; ECP lists them under the established lesion. CCP's text times the initial vascular changes "within 1 week and sometimes as early as 2 days" `[CCP p396]` against 2-4 days in its table. **Answer: the initial lesion appears at 2-4 days.**"""
+**Placement differences:** CCP lists "atrophic areas" under the early lesion; ECP lists them under the established lesion. CCP's text times the initial vascular changes "within 1 week and sometimes as early as 2 days" `[CCP p396]` against 2-4 days in its table. **Answer: the initial lesion appears at 2-4 days.**"""
             },
             {
                 "title": "4. Pathophysiology: How Plaque Starts Gingival Inflammation",
@@ -186,7 +186,7 @@ Source: `[CCP p395 Table 21-1]` (read from the page image).
 | Early gingivitis | Early lesion |
 | Chronic periodontitis | Advanced lesion |
 
-Source: `[ECP p200 Flowchart 17.1]` (read from the page image; the flowchart does not show the established lesion)."""
+Source: `[ECP p200 Flowchart 17.1]` (the flowchart does not show the established lesion)."""
             },
             {
                 "title": "10. Clinical Significance & Prognosis of the Lesion",

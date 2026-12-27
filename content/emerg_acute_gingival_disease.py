@@ -487,7 +487,8 @@ CHAPTERS = [
             },
             {
                 "title": "2. The Disease in Brief",
-                "content": """- **Definition:** "Primary infection with herpes simplex virus in the oral cavity results in a condition known as acute herpetic gingivostomatitis, which is an oral infection often accompanied by systemic signs and symptoms." `[CCP p751]`
+                "content": """> **Acute herpetic gingivostomatitis:** "Primary infection with herpes simplex virus in the oral cavity results in a condition known as acute herpetic gingivostomatitis, which is an oral infection often accompanied by systemic signs and symptoms." `[CCP p751]`
+
 - Typically in children, also in adults; **7- to 10-day course**, usually without scarring `[CCP p751]`.
 - **Recurrence is precipitated by** dental treatment, respiratory infections, sunlight, fever, trauma, chemicals and emotional stress `[CCP p751]`."""
             },

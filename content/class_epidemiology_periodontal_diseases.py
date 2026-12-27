@@ -61,7 +61,7 @@ CHAPTERS = [
 7. True about prevalence and incidence: **(c)** incidence is rate and prevalence is not."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Epidemiology** `[CCP p151]`
 > "the study of the distribution and determinants of health-related states or events in specified populations, and the application of this study to control health problems."
 
@@ -74,7 +74,7 @@ CHAPTERS = [
 **Prevalence rate** `[ECP p75]`
 > "This refers to all current cases (new and old) existing at a given point in time or over a period of time in a given population."
 
-**Incidence** `[CCP p151]` (also called risk or cumulative incidence)
+**Incidence (also called risk or cumulative incidence)** `[CCP p151]`
 > "the average percentage of unaffected persons who will develop the disease of interest during a given period of time."
 
 **Incidence rate** `[ECP p75]`
@@ -1194,7 +1194,7 @@ Smokers are **up to five times** more likely to develop severe periodontitis.
             },
             {
                 "title": "5. Aggressive Periodontitis: Case Definitions",
-                "content": """**Aggressive periodontitis** `[CCP p167]`: "periodontal destruction that becomes clinically significant during adolescence or early adulthood."
+                "content": """> **Aggressive periodontitis:** "periodontal destruction that becomes clinically significant during adolescence or early adulthood." `[CCP p167]`
 
 - **Localized:** bone loss around first molars and incisors. **Generalized:** more widespread `[CCP p167]`.
 

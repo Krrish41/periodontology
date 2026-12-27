@@ -59,14 +59,14 @@ CHAPTERS = [
 5. What is initial contact in centric relation? `[CCP p522]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Masticatory system (CCP)** `[CCP p520]`
 > "The masticatory system consists of the temporomandibular joints (TMJs), masticatory muscles, teeth in occlusion, and neurologic and vascular supplies supporting all these structures."
 
 **Nature of the disorders (CCP)** `[CCP p520]`
 > "Research suggests that masticatory system disorders include many varied conditions with multiple possible contributing factors, rather than different manifestations of a single disease or syndrome."
 
-**The temporomandibular joint (CCP)** `[CCP p520]`
+**Temporomandibular joint (TMJ)** `[CCP p520]`
 > "The TMJ is one of the most complex joints in the human body. It is capable of providing both hinging (rotation) and gliding (translation) movements and sustaining incredible forces of mastication."
 
 **Formation of the joint (CCP)** `[CCP p520]`
@@ -277,7 +277,7 @@ CHAPTERS = [
 5. Name molecular agents implicated in joint degeneration. `[CCP p525]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Biomechanics (CCP)** `[CCP p522]`
 > "Biomechanics of mandibular movement are a function of neurologic input from cortical and stomatognathic sources acting to initiate or restrict muscular contraction."
 
@@ -519,7 +519,7 @@ CHAPTERS = [
 5. What proportion of Americans reported orofacial pain in 6 months? `[CCP p525]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Scope of orofacial pain (CCP)** `[CCP p525]`
 > "Discomfort associated with masticatory system disorders falls under the larger umbrella of orofacial pain. Pain associated with TMJ dysfunction is most frequently muscular in origin."
 
@@ -711,7 +711,7 @@ CHAPTERS = [
 5. Why use a facebow transfer for diagnostic models? `[CCP p529]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Clinical examination (CCP)** `[CCP p526]`
 > "The clinical examination continues the interview process through co-discovery of the patient's masticatory system status."
 

@@ -68,7 +68,7 @@ CHAPTERS = [
 **Plaque control (ECP)** `[ECP p363]`
 > "Plaque control is the removal of microbial plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces."
 
-**1998 European Workshop on Mechanical Plaque Control** `[CCP p768]`
+**Plaque removal (European Workshop on Mechanical Plaque Control, 1998)** `[CCP p768]`
 > "Forty years of experimental research, clinical trials, and demonstration projects in different geographical and social settings have confirmed that effective removal of dental plaque is essential to dental and periodontal health throughout life."
 
 **Goals** `[ECP p363]`
@@ -336,7 +336,7 @@ CHAPTERS = [
 
 1. Which method is used in severe gingival recession? `[ECP p374 MCQ 6, key (b) modified Stillman]`
 2. Most frequently recommended technique for periodontal patients? `[ECP p374 MCQ 8, key (c) sulcular technique]`
-3. Method least likely to remove plaque at the gingival margin? `[ECP p374 MCQ 18, printed key (a) sulcular method; see the note in section 6]`
+3. Method least likely to remove plaque at the gingival margin? `[ECP p374 MCQ 18, printed key (a) sulcular method; see the note under Choosing a Method]`
 4. Method recommended after periodontal surgery? `[ECP p374 MCQ 20, key (a) Charters]`
 5. Cause of generalized gingival recession? `[ECP p375 MCQ 22, key (b) incorrect method of toothbrushing]`
 6. Where is toothbrush abrasion commonest? `[ECP p375 MCQ 29, key (d) maxillary teeth, left half of the arch]`"""
@@ -610,7 +610,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Disclosing Agents",
-                "content": """**Definition** `[CCP p781]`
+                "content": """**Disclosing agents** `[CCP p781]`
 > "Disclosing agents are solutions or wafers capable of staining bacterial deposits on the surfaces of teeth, tongue, and gingiva."
 
 **Advantages** `[CCP p781-p782; ECP p372]`: disclose plaque; educational and motivational; patients can evaluate their performance at home.
@@ -708,7 +708,7 @@ CHAPTERS = [
 
 1. Write a short note on interdental cleaning aids. `[ECP p373 Short Essay 5, two asterisks]`
 2. Write a short note on gingival massage. `[ECP p373 Short Essay 8, one asterisk]`
-3. Write a short note on food impaction. `[ECP p373 Short Essay 9, one asterisk; these chapters give only the correction, section 2]`
+3. Write a short note on food impaction. `[ECP p373 Short Essay 9, one asterisk; these chapters give only the correction, see Principles and Selection]`
 4. Dental floss: types and technique. (Predicted)
 
 ### Brief Answers (2-3 marks)
@@ -1034,7 +1034,7 @@ CHAPTERS = [
                 "title": "7. Anticalculus Agents",
                 "content": """`[ECP p373]`
 
-**Definition:** agents designed to inhibit the mineralization of so-called **petrified plaque**; also called **"crystal growth inhibitors"**.
+> **Anticalculus agents:** Agents designed to inhibit the mineralization of so-called **petrified plaque**; also called **"crystal growth inhibitors"**.
 
 **Ways to prevent or control supragingival calculus**
 

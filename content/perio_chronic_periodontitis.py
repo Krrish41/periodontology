@@ -58,17 +58,17 @@ CHAPTERS = [
 5. Why is chronic periodontitis called site-specific? `[CCP p536]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Chronic periodontitis, former names (CCP)** `[CCP p534]`
 > "Chronic periodontitis, formerly known as "adult periodontitis" or "chronic adult periodontitis," is the most prevalent form of periodontitis. It is generally considered to be a slowly progressing disease."
 
 **Chronic periodontitis, former names (ECP)** `[ECP p278]`
-> "Chronic periodontitis was previously known as adult periodontitis or slowly progressing periodontitis."
+> "Chronic periodontitis was previously known as adult periodontitis or slowly progressive periodontitis."
 
-**Definition (CCP)** `[CCP p534]`
+**Chronic periodontitis** `[CCP p534]`
 > "Chronic periodontitis has been defined as "an infectious disease resulting in inflammation within the supporting tissues of the teeth, progressive attachment loss, and bone loss.""
 
-**Definition (ECP)** `[ECP p278]`
+**Chronic periodontitis** `[ECP p278]`
 > "Chronic periodontitis occurs as a result of extension of inflammation from the gingiva into the deeper periodontal tissues. It has recently been defined as "an infectious disease resulting in inflammation within the supporting tissues of the teeth, progressive attachment loss and bone loss.""
 
 **Major characteristics (CCP)** `[CCP p534]`
@@ -191,11 +191,11 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 | **Local factors** | **Abundant plaque and calculus** `[CCP p535]` | **Relative absence** of local factors `[CCP p535]` |
 | **Radiographic and clinical findings** | Chronic inflammatory change, pockets, clinical attachment loss, bone loss | May be **similar** `[CCP p535]` |
 
-- The details of aggressive periodontitis are in CCP Ch 33 and ECP Ch 26 (later batch)."""
+- The details of aggressive periodontitis are in CCP Ch 33 and ECP Ch 26: see **Localized Aggressive Periodontitis** and the topics after it."""
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
-                "content": """- Chronic periodontitis = **most prevalent** periodontitis; formerly **adult** or **slowly progressing** periodontitis `[CCP p534; ECP p278]`.
+                "content": """- Chronic periodontitis = **most prevalent** periodontitis; formerly **adult** or **slowly progressive** periodontitis `[CCP p534; ECP p278]`.
 - Name changed from "adult" because it can occur in **children and adolescents** `[CCP p534]`.
 - Definition: **infectious disease, inflammation in supporting tissues, progressive attachment loss and bone loss** `[CCP p534; ECP p278]`.
 - Three features: **plaque, inflammation, attachment and bone loss** `[CCP p534]`.
@@ -249,7 +249,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
         "must_draw": "Localized versus generalized chronic periodontitis: a single vertical angular defect and a uniform horizontal bone loss, with the three severity bands of clinical attachment loss.",
         "viva_questions": [
             "Define chronic periodontitis. (Answer: An infectious disease resulting in inflammation within the supporting tissues of the teeth, progressive attachment loss and bone loss [CCP p534; ECP p278].)",
-            "Former names of chronic periodontitis? (Answer: Adult periodontitis or chronic adult periodontitis (CCP); adult or slowly progressing periodontitis (ECP) [CCP p534; ECP p278].)",
+            "Former names of chronic periodontitis? (Answer: Adult periodontitis or chronic adult periodontitis (CCP); adult or slowly progressive periodontitis (ECP) [CCP p534; ECP p278].)",
             "Why was the term adult dropped? (Answer: It can occur in children and adolescents in response to chronic plaque and calculus [CCP p534].)",
             "Three major characteristics? (Answer: Microbial plaque formation, periodontal inflammation, and loss of attachment and alveolar bone [CCP p534].)",
             "When may pockets stay shallow? (Answer: When gingival recession accompanies attachment loss [CCP p534].)",
@@ -271,7 +271,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             "Is serum neutrophil function abnormal? (Answer: No serum neutrophil or monocyte abnormalities are seen [ECP p279].)",
             "Why do smokers show little bleeding despite severe disease? (Answer: Smokers show minimal plaque and inflammation and negligible bleeding on probing, common with smoking [CCP p536 Figure 31-3].)",
             "Organisms named in ECP? (Answer: P. gingivalis, P. intermedia, Capnocytophaga, A. actinomycetemcomitans, E. corrodens, C. rectus [ECP p279].)",
-            "ECP MCQ: first radiographic sign of periodontitis as printed? (Answer: Key (d), loss of lamina dura, although option (b) is loss of crestal bone; recorded as printed [ECP p282-p283].)",
+            "ECP MCQ: first radiographic sign of periodontitis as printed? (Answer: Key (d), loss of lamina dura, although option (b) is loss of crestal bone; kept as printed [ECP p282-p283].)",
             "How do you justify a diagnosis of gingivitis or periodontitis? (Printed case question, ECP Ch 55.) (Answer: Gingivitis: inflammation, depth often 4 mm or less, no attachment or bone loss. Periodontitis: measurable attachment loss, for example over 2 mm, often depth over 4 mm, with bone loss [ECP p566].)"
         ]
     },
@@ -319,7 +319,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 5. Name three other models of progression in ECP. `[ECP p281]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Painless disease (CCP)** `[CCP p537]`
 > "Because chronic periodontitis is usually painless, however, patients may be totally unaware that they have the disease and may be less likely to seek treatment and accept treatment recommendations."
 
@@ -522,7 +522,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 5. Which statement is incorrect (ECP MCQ 4)? `[ECP p283]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Primary initiating agent (CCP)** `[CCP p537]`
 > "Plaque accumulation on tooth and gingival surfaces at the dentogingival junction is considered the primary initiating agent in the etiology of chronic periodontitis."
 
@@ -638,7 +638,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 2. **Pocket elimination procedures.**
 3. **Regenerative therapy** including bone grafts and barrier membranes.
 
-- CCP gives no treatment section here; its Science Transfer states the principle: periodic monitoring, plaque removal and risk factor management `[CCP p538]`. Detailed therapy follows in later batches (CCP Chapters 49 onward)."""
+- CCP gives no treatment section here; its Science Transfer states the principle: periodic monitoring, plaque removal and risk factor management `[CCP p538]`. The therapy in detail is in CCP Chapters 49 onward: see the topics under **Nonsurgical Therapy** and **Surgical Therapy**."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",

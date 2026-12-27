@@ -55,7 +55,7 @@ CHAPTERS = [
 5. Incubation zones."""
             },
             {
-                "title": "2. Definitions & Classification (Verbatim)",
+                "title": "2. Definitions & Classification",
                 "content": """**NUG** `[CCP p431]`
 > "Necrotizing ulcerative gingivitis (NUG) is a microbial disease of the gingiva in the context of an impaired host response. It is characterized by the death and sloughing of gingival tissue and presents with characteristic signs and symptoms."
 
@@ -215,7 +215,7 @@ Source: `[CCP p432; ECP p231 Table 20.1]` (ECP table checked as an image; the tw
 
 **Conditions to differentiate** `[CCP p434; ECP p232-p233]`: herpetic gingivostomatitis, chronic periodontitis, desquamative gingivitis, streptococcal gingivostomatitis, aphthous stomatitis, gonococcal gingivostomatitis, diphtheritic and syphilitic lesions, tuberculous lesion, candidiasis, agranulocytosis, dermatoses (pemphigus, erythema multiforme, lichen planus), stomatitis venenata; ECP adds Vincent's angina, NUG in leukemia, NUG in AIDS. Wrong treatment may worsen the condition: antivirals do not help NUG, and NUG debridement can exacerbate herpes.
 
-**CCP Table 24-2: NUG vs desquamative gingivitis vs chronic destructive periodontal disease** `[CCP p435]` (read from the page image)
+**CCP Table 24-2: NUG vs desquamative gingivitis vs chronic destructive periodontal disease** `[CCP p435]`
 
 | Feature | NUG | Desquamative gingivitis | Chronic periodontal disease |
 |---|---|---|---|
@@ -370,7 +370,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
 5. Treatment of herpes labialis."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Primary herpetic gingivostomatitis** `[CCP p438]`
 > "Primary herpetic gingivostomatitis is an infection of the oral cavity caused by the herpes simplex virus type 1 (HSV-1)."
 
@@ -385,7 +385,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
                 "content": """- **HSV-1**; most often in **infants and children under 6**, also adolescents and adults; **equal in males and females**; most primary infections **asymptomatic** `[CCP p438]`.
 - Virus ascends sensory and autonomic nerves and persists as **latent HSV in neuronal ganglia**; in about **one third** of the world's population secondary manifestations follow **sunlight, trauma, fever, stress**: herpes labialis, herpetic stomatitis, herpes genitalis, ocular herpes, herpetic encephalitis `[CCP p438]`.
 - **Secondary herpetic stomatitis after dental treatment** may present as pain away from the treated site **2 to 4 days later**; inspect for vesicles `[CCP p438]`.
-- **Structure (ECP)** `[ECP p233-p234]`: one of the largest viruses, printed as "approximately 160-200 µm" (p233) and "100-200 μm" (p234); DNA core in a capsid of hexagonal **capsomeres**, surrounded by an envelope; attaches to skin and nerve cells, loses its coat in the cytoplasm, enters the nucleus, where viral DNA codes the host for replication; nuclear aggregates form **inclusion bodies**. [NOTE] Both size figures are printed by ECP; kept as printed.
+- **Structure (ECP)** `[ECP p233-p234]`: one of the largest viruses, printed as "approximately 160-200 µm" (p233) and "100-200 μm" (p234); DNA core in a capsid of hexagonal **capsomeres**, surrounded by an envelope; attaches to skin and nerve cells, loses its coat in the cytoplasm, enters the nucleus, where viral DNA codes the host for replication; nuclear aggregates form **inclusion bodies**. Both size figures are printed by ECP; kept as printed.
 
 **Herpesviruses causing orofacial disease** `[ECP p235]`
 
@@ -443,7 +443,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
 - **Stevens-Johnson syndrome:** rare form of erythema multiforme with hemorrhagic oral vesicles, hemorrhagic eye lesions and bullous skin lesions.
 - **Bullous lichen planus:** very rare, painful large blisters on tongue and cheek that ulcerate; prolonged; lacy gray lichen planus patches and skin lesions help.
 - **Desquamative gingivitis:** diffuse gingival peeling; chronic.
-- **Recurrent aphthous stomatitis:** see section 8.
+- **Recurrent aphthous stomatitis:** has its own part below.
 
 **Communicability** `[CCP p440]`: **contagious**; most adults are immune from (usually subclinical) childhood infection, so acute disease is mainly in children; recurrent herpetic gingivostomatitis is reported but rarely significant unless immunity is destroyed; HSV in periodontal pockets suggests more viral replication than recognized; herpes labialis recurs."""
             },
@@ -470,7 +470,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
 - **Etiology:** unknown; genetic predisposition, hematinic deficiency, immunologic abnormality, stress, food allergy, GI disorders; predisposing: hormonal disturbance, trauma, **cessation of smoking**, menstruation.
 - **Treatment:** topical lignocaine and benzocaine (mild); topical steroids **triamcinolone, clobetasol** (severe); systemic colchicine, pentoxifylline, dapsone, short bursts of systemic steroids, thalidomide.
 
-[NOTE] **Size and healing differ between the books:** CCP small ulcers 0.5-1 cm healing 7-10 days `[CCP p440]`; ECP minor aphthae under 5 mm healing 10-14 days `[ECP p235]`. **Answer: minor aphthae are under 1 cm and heal in 7 to 14 days without a scar.**"""
+**Size and healing differ between the books:** CCP small ulcers 0.5-1 cm healing 7-10 days `[CCP p440]`; ECP minor aphthae under 5 mm healing 10-14 days `[ECP p235]`. **Answer: minor aphthae are under 1 cm and heal in 7 to 14 days without a scar.**"""
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",

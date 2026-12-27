@@ -21,7 +21,7 @@ CHAPTERS = [
             "GCF is an inflammatory exudate, not a continuous transudate; in strictly normal gingiva little or no fluid can be collected (CCP Reference, p384). Brill first called it a \"transudate\" (CCP p384).",
             "Brill and Krasse (1950s): fluorescein injected intramuscularly in dogs was recovered on filter paper strips in the sulcus within 3 minutes (CCP p384).",
             "Collection: absorbing paper strips (intrasulcular, Brill technique; extrasulcular, Loe and Holm-Pedersen), twisted threads (Weinstein), micropipettes (capillarity), crevicular washings (CCP p385; ECP Reference, p190-p192).",
-            "Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-p386); total 0.5-2.4 mL per day (Challacombe; ECP p189).",
+            "Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-p386); total 0.5-2.4 mL per day (ECP p189).",
             "Sulcular epithelium is permeable to substances up to 1000 kD; the route is intercellular (CCP p385). Intercellular spaces are 18% of JE and 12% of outer sulcular epithelium volume (ECP p189).",
             "GCF glucose is 3 to 4 times serum glucose; total protein is much less than serum; more than 40 compounds analysed (CCP p386).",
             "GCF rises with inflammation, coarse food, brushing, ovulation, pregnancy, hormonal contraceptives, smoking and after periodontal surgery; it is NOT increased by trauma from occlusion (CCP p387).",
@@ -54,7 +54,7 @@ CHAPTERS = [
 5. Predominant immunoglobulin in GCF (IgG) and in saliva (IgA)."""
             },
             {
-                "title": "2. Definitions & Terminology (Verbatim, Both Books)",
+                "title": "2. Definitions & Terminology",
                 "content": """**Gingival sulcus** `[ECP p188-p189]`
 > "The gingival sulcus is the shallow crevice or space around the tooth, bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva, on the other."
 
@@ -70,7 +70,7 @@ CHAPTERS = [
 **Pocket epithelium** `[ECP p189]`
 > "When the probing depth exceeds more than 3 mm, a new type of epithelium called the "pocket epithelium" appears. It is characterized by irregular ridges, ulceration, discontinuous basal layer and it is not attached to the tooth."
 
-[NOTE] **Source note:** ECP's own multiple-choice key gives "Gingival fluid is a: (c) can be either of the two [transudate or exudate]" `[ECP p197]`, while its text and **CCP** call it an inflammatory exudate `[CCP p384, p387]`. Both are kept: the initial fluid may be an interstitial (osmotic) fluid that becomes an exudate `[ECP p189]`."""
+**Source note:** the key to ECP's own multiple-choice question "Gingival fluid is a:" gives (c), "Can be either of the two", transudate or exudate `[ECP p197]`, while its text and **CCP** call it an inflammatory exudate `[CCP p384, p387]`. Both are kept: the initial fluid may be an interstitial (osmotic) fluid that becomes an exudate `[ECP p189]`."""
             },
             {
                 "title": "3. History: Discovery of GCF",
@@ -128,7 +128,7 @@ CHAPTERS = [
 | **Crevicular washings, method 2** | Two injection needles one within the other: inner (ejection) needle at the bottom of the pocket, outer (collecting) needle at the margin, drained by continuous suction (CCP). ECP: Skapski and Lehner, ejection and reaspiration of a known volume into an interdental crevice | `[CCP p385; ECP p192]` |
 | **Other methods** | Plastic strips, platinum loops; strips placed along the long axis or inserted into the sulcus and pressure applied | `[ECP p192]` |
 
-[NOTE] ECP states the extracrevicular strip technique "has subsequently never been used" `[ECP p190]`, while CCP presents the Loe and Holm-Pedersen extrasulcular placement as the way to minimise irritation `[CCP p385]`. **Answer: the extrasulcular strip irritates least; the intrasulcular strip is the one in common use.**
+ECP states the extracrevicular strip technique "has subsequently never been used" `[ECP p190]`, while CCP presents the Loe and Holm-Pedersen extrasulcular placement as the way to minimise irritation `[CCP p385]`. **Answer: the extrasulcular strip irritates least; the intrasulcular strip is the one in common use.**
 
 **Advantages and disadvantages** `[ECP p191-p192]`
 
@@ -158,9 +158,9 @@ CHAPTERS = [
 
 - **Cimasoni:** a strip **1.5 mm wide** inserted **1 mm** into the sulcus of slightly inflamed gingiva absorbs about **0.1 mg of GCF in 3 minutes** `[CCP p385]`.
 - **Challacombe (isotope dilution),** volunteers with mean gingival index below 1: mean GCF volume in proximal spaces of **molars 0.43-1.56 microlitres** `[CCP p385-p386; ECP p192]`; anterior teeth **0.24-0.43 microlitres per tooth** `[ECP p192]`.
-- Daily amount: **0.5-2.4 mL per day** for the whole mouth (Challacombe) `[ECP p189]`.
+- Daily amount for the whole mouth: **0.5-2.4 mL per day** `[ECP p189]`. The same book prints microlitres per day on two other pages, once as Challacombe's amount `[ECP p191-p192]`; that is a slip of the unit.
 
-[NOTE] **Answer:** the unit is **mL per day**. ECP prints it correctly in its Points to remember `[ECP p189]`; the "µL/day" on `[ECP p191, p192]` is a unit slip, since one molar site alone holds up to 1.56 µL."""
+**Answer:** the unit is **mL per day**. ECP prints it correctly in its Points to remember `[ECP p189]`; the "µL/day" on `[ECP p191, p192]` is a unit slip, since one molar site alone holds up to 1.56 µL."""
             },
             {
                 "title": "7. Composition of GCF",
@@ -262,7 +262,7 @@ Acid phosphatase; alkaline phosphatase; aminopeptidases; chondroitin sulfatase; 
 | Oral prophylaxis | Decrease 1 week after, then slow return to pretreatment values | `[ECP p196]` |
 | Gingivectomy | Striking increase at about 1 week (inflammatory cells in sulcus smears), minimum values 5 weeks after | `[ECP p196]` |
 
-[NOTE] ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a result; CCP states plainly that trauma from occlusion does not increase GCF `[CCP p387]`, and ECP's MCQ key agrees (increased in all except trauma from occlusion) `[ECP p197]`."""
+ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a result; CCP states plainly that trauma from occlusion does not increase GCF `[CCP p387]`, and ECP's MCQ key agrees (increased in all except trauma from occlusion) `[ECP p197]`."""
             },
             {
                 "title": "11. Drugs in GCF",
@@ -379,7 +379,7 @@ Acid phosphatase; alkaline phosphatase; aminopeptidases; chondroitin sulfatase; 
 5. Causes of xerostomia."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Defense mechanisms** `[ECP p187]`
 > "A number of mechanisms operate to protect the body from attack by foreign bodies and toxins, including infections by bacteria. These mechanisms can be classified as: Nonspecific mechanisms. Mechanisms specific to invading foreign proteins called antigens, which stimulate the immune system."
 
@@ -458,7 +458,7 @@ Source: `[CCP p389 Table 20-1; ECP p188 Table 16.1]`. Saliva cleanses exposed su
 | **Lactoferrin** | Effective against *Actinobacillus* species | `[CCP p389]` |
 | **Myeloperoxidase** | Released by leukocytes; bactericidal for *Actinobacillus*; inhibits attachment of *Actinomyces* to hydroxyapatite | `[CCP p389]` |
 
-[NOTE] ECP's MCQ: calcium ions are **not** bactericidal (lysozyme, IgA and lactoperoxidase are) `[ECP p197]`."""
+ECP's MCQ: calcium ions are **not** bactericidal (lysozyme, IgA and lactoperoxidase are) `[ECP p197]`."""
             },
             {
                 "title": "7. Salivary Antibodies & Enzymes",

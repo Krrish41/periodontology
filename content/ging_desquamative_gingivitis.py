@@ -54,7 +54,7 @@ CHAPTERS = [
 5. Stomatitis medicamentosa versus stomatitis venenata."""
             },
             {
-                "title": "2. Definitions & History (Verbatim)",
+                "title": "2. Definitions & History",
                 "content": """**Chronic desquamative gingivitis** `[CCP p451]`
 > "Although first recognized and reported in 1894, the term chronic desquamative gingivitis was coined in 1932 by Prinz to describe a peculiar condition characterized by intense erythema, desquamation, and ulceration of the free and attached gingiva."
 
@@ -64,7 +64,7 @@ CHAPTERS = [
 **Clinical term only** `[CCP p452]`
 > "As stated, desquamative gingivitis is only a clinical term that describes a peculiar clinical picture. This term is not a diagnosis per se, and once it is rendered, a series of laboratory procedures should be used to arrive to a final diagnosis."
 
-**ECP** `[ECP p249]`
+**Desquamative gingivitis** `[ECP p249]`
 > "Desquamative gingivitis is a generic term that may represent a variety of specific disease processes, but the clinical picture is indisputable. There may be threads or tags of loose necrotic epithelium, as the name suggests."
 
 **Nikolsky's sign** `[ECP p250]`: a positive sign, where the surface epithelium "floats away" when lateral pressure is applied to the mucosa, may indicate vesiculobullous disorders.
@@ -110,9 +110,9 @@ ECP MCQs: earlier name = **gingivosis**; term coined by **Prinz** `[ECP p253-p25
 4. **Direct immunofluorescence (DIF):** unfixed frozen sections incubated with fluorescein-labeled antihuman serum (anti-IgG, anti-IgA, anti-IgM, antifibrin, anti-C3).
 5. **Indirect immunofluorescence (IIF):** unfixed frozen oral or esophageal mucosa of an animal such as a **monkey** incubated with the patient's serum, then fluorescein-labeled antihuman serum; positive if signal appears in the epithelium, basement membrane or connective tissue.
 
-**Figure 26-2 algorithm** (read from the page image) `[CCP p453]`: clinical history, oral examination, biopsy for H&E and DIF. Conclusive H&E with positive DIF, or inconclusive H&E with positive DIF: see the disease flowcharts (lichen planus, pemphigoid, pemphigus). Conclusive H&E alone: granulomatous inflammation, squamous cell carcinoma or other. Inconclusive H&E and/or DIF: asymptomatic, plaque control; symptomatic, topical steroids.
+**Figure 26-2 algorithm** `[CCP p453]`: clinical history, oral examination, biopsy for H&E and DIF. Conclusive H&E with positive DIF, or inconclusive H&E with positive DIF: see the disease flowcharts (lichen planus, pemphigoid, pemphigus). Conclusive H&E alone: granulomatous inflammation, squamous cell carcinoma or other. Inconclusive H&E and/or DIF: asymptomatic, plaque control; symptomatic, topical steroids.
 
-[NOTE] ECP states "the following approach helps us to elucidate the disease" `[ECP p253]` but no flowchart is printed on that page (checked as an image)."""
+ECP states "the following approach helps us to elucidate the disease" `[ECP p253]` but no flowchart is printed on that page (checked as an image)."""
             },
             {
                 "title": "6. CCP Table 26-1: Histopathology and Immunofluorescence",
@@ -130,7 +130,7 @@ ECP MCQs: earlier name = **gingivosis**; term coined by **Prinz** `[ECP p253-p25
 | Chronic cutaneous lupus | Same as systemic | IgG or IgM, with or without C3, at junction | Negative | Usually negative |
 | Subacute lupus | Less infiltrate, similar features | IgG or IgM, with or without C3, at junction in 60%; granular IgG in basal cytoplasm in 30% | Same | ANA 60%-90%, Ro (SSA) 80%, RF 30%, anti-RNP 10% |
 
-Source: `[CCP p453-p454 Table 26-1]` (read from the page images)."""
+Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "7. Management",
@@ -288,7 +288,7 @@ Source: `[CCP p453-p454 Table 26-1]` (read from the page images)."""
 5. Salt-split skin test."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Lichen planus** `[CCP p455-p456]`
 > "Lichen planus is an inflammatory mucocutaneous disorder that may involve mucosal surfaces, (e.g., oral cavity, genital tract, other mucosae), and the skin (including the scalp and the nails). The current evidence suggests that lichen planus is an immunologically mediated mucocutaneous disorder in which host T lymphocytes play a central role."
 

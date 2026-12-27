@@ -244,7 +244,7 @@ Case steps (Figure 71-5):
             },
             {
                 "title": "5. Biologic Width: the Governing Dimension",
-                "content": """"The biologic width is defined as the physiologic dimension of the junctional epithelium and connective tissue attachment." `[CCP p1084]`
+                "content": """> **Biologic width:** "The biologic width is defined as the physiologic dimension of the junctional epithelium and connective tissue attachment." `[CCP p1084]`
 
 | Part | Value (CCP p1084-p1085, Figures 71-7 and 71-9) | Significance |
 |---|---|---|
@@ -265,7 +265,7 @@ Case steps (Figure 71-5):
 | Inadequate attached gingiva **and less than 3 mm** of tissue | **Flap with bone recontouring** |
 | Caries or fracture | Provide **at least 4 mm** from its apical extent to the bone crest |
 
-- The figure legend reads "less than 3 mm **or** less-than-adequate attached gingiva", so **either** finding is enough for a flap `[CCP p1085, Figure 71-11]`.
+- The legend of Figure 71-11 reads "With less than 3 mm of soft tissue between the bone and gingival margin, or less-than-adequate attached gingiva, a flap procedure and osseous recontouring are required for crown lengthening", so **either** finding is enough for a flap `[CCP p1085]`.
 - In the 4 mm: at least **1 mm of sound tooth structure** for margin placement and retention, above the gingival margin; the rest is the 3 mm of tissue `[CCP p1085, Figure 71-12]`."""
             },
             {

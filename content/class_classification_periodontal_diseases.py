@@ -265,9 +265,9 @@ CHAPTERS = [
                 "title": "2. Definition and the Reduced Periodontium",
                 "content": """**Gingivitis** has been characterized by clinical signs of inflammation **confined to the gingiva** and associated with teeth showing **no attachment loss** `[CCP p140]`.
 
-It has also been observed on periodontitis-affected teeth that **previously lost attachment** but were stabilized by therapy; inflammation recurs without further attachment loss `[CCP p140]`. Therefore
+It has also been observed on periodontitis-affected teeth that **previously lost attachment** but were stabilized by therapy; inflammation recurs without further attachment loss `[CCP p140]`.
 
-> "plaque-induced gingivitis may occur on a periodontium with no attachment loss or on a periodontium with previous attachment loss that is stable and not progressing." `[CCP p140-p141]`
+> **Plaque-induced gingivitis:** "plaque-induced gingivitis may occur on a periodontium with no attachment loss or on a periodontium with previous attachment loss that is stable and not progressing." `[CCP p140-p141]`
 
 - For this diagnosis **longitudinal records** of periodontal status, including clinical attachment levels, should be available `[CCP p141]`."""
             },
@@ -652,7 +652,7 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
 5. What is a pseudopocket classified under?"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Periodontal abscess** `[CCP p147]`
 > "A periodontal abscess is a localized purulent infection of periodontal tissues and is classified by its tissue of origin."
 

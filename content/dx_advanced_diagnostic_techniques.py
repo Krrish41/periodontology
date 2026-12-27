@@ -572,12 +572,12 @@ CHAPTERS = [
             {
                 "title": "2. Principle",
                 "content": """- Molecular tests analyze **DNA, RNA** or the structure and function of protein. They need extraction of bacterial DNA from plaque and specific fragments that recognize complementary target sequences `[CCP p632]`.
-- **Hybridization** `[CCP p632]`
-> "Hybridization refers to the pairing of complementary DNA strands to produce a double-stranded nucleic acid." """
+
+> **Hybridization:** "Hybridization refers to the pairing of complementary DNA strands to produce a double-stranded nucleic acid." `[CCP p632]` """
             },
             {
                 "title": "3. Nucleic Acid Probes",
-                "content": """**Definition** `[CCP p632]`
+                "content": """**Nucleic acid probe** `[CCP p632]`
 > "A probe is a known nucleic acid molecule (DNA or RNA) from a specific microorganism artificially synthesized and labeled for its detection when placed with a plaque sample."
 
 **Procedure** `[ECP p327]`
@@ -801,8 +801,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Conclusion of the Evidence",
-                "content": """**Quote** `[CCP p638]`
-> "After all these years of intensive research, we still lack a proven diagnostic test that has demonstrated high predictive value for disease progression, has a proven impact on disease incidence and prevalence, and is simple, safe, and cost-effective."
+                "content": """> "After all these years of intensive research, we still lack a proven diagnostic test that has demonstrated high predictive value for disease progression, has a proven impact on disease incidence and prevalence, and is simple, safe, and cost-effective." `[CCP p638]`
 
 - A proven **gold standard** of progression is itself missing `[CCP p638]`."""
             },

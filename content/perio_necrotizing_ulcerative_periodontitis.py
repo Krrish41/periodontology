@@ -288,7 +288,7 @@ CHAPTERS = [
 5. List the predisposing factors of NUG. `[CCP p543]`"""
             },
             {
-                "title": "2. Key Statements (Verbatim)",
+                "title": "2. Key Statements",
                 "content": """**Etiology (CCP)** `[CCP p542]`
 > "The etiology of NUP has not been determined, although a mixed fusiform-spirochete bacterial flora appears to play a key role. Because bacterial pathogens are not solely responsible for causing the disease, some predisposing "host" factor(s) may be necessary."
 
@@ -450,14 +450,14 @@ CHAPTERS = [
 4. Name two drugs with doses used at refractory sites. `[ECP p294 Table 27.2]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Refractory periodontitis (AAP, quoted in ECP)** `[ECP p293]`
 > "those cases, which do not respond to any treatment provided, whatever the thoroughness or frequency."
 
 **Recurrent periodontitis (ECP)** `[ECP p293]`
 > "It should be differentiated from the cases of recurrent periodontitis in which after remission of the disease, recurrence follows due to inadequate plaque control either by the patient or clinician."
 
-**1999 classification (ECP)** `[ECP p294]`
+**Refractory periodontitis (1999 classification)** `[ECP p294]`
 > "In the classification proposed by the American Academy of Periodontology (1999), the term refractory periodontitis has been removed as a single entity due to the diversity of clinical conditions and treatments under which periodontal therapy fails to arrest the progression of periodontitis."
 
 - The workshop concluded that, rather than a single disease entity, the **refractory designation could be applied to all forms** of periodontitis, for example **refractory chronic** and **refractory aggressive** periodontitis `[ECP p294]`.
@@ -492,7 +492,7 @@ CHAPTERS = [
 | **2** | *Staphylococcus intermedius* (as printed), *Porphyromonas gingivalis, Peptostreptococcus micros* |
 | **3** | *S. intermedius* and *F. nucleatum* |
 
-- ECP prints "Staphylococcus intermedius"; recorded as printed."""
+- ECP prints "Staphylococcus intermedius"; kept as printed."""
             },
             {
                 "title": "5. Clinical Features",
@@ -612,7 +612,7 @@ CHAPTERS = [
 3. Neutrophil count that defines neutropenia, as printed? `[ECP p296]`"""
             },
             {
-                "title": "2. Principle and Definitions (Verbatim)",
+                "title": "2. Principle and Definitions",
                 "content": """**Principle (ECP)** `[ECP p294]`
 > "Severe periodontitis has been observed in patients who exhibit either defective numbers of neutrophils or defective neutrophil function."
 
@@ -631,7 +631,7 @@ CHAPTERS = [
 **Neutropenia (ECP)** `[ECP p296]`
 > "Neutropenia is a condition where the circulating neutrophils are reduced, i.e. less than 1,500/mL."
 
-- ECP prints the unit as **/mL**; recorded as printed.
+- ECP prints the unit as **/mL**; kept as printed.
 - The same syndromes in children (`ECP Reference` Chapter 21) are in the topic on periodontitis in children."""
             },
             {

@@ -93,7 +93,8 @@ CHAPTERS = [
             },
             {
                 "title": "6. Registration",
-                "content": """- "Matching between the geometry of the image data with the patient anatomy is called registration." `[CCP p1203]`
+                "content": """> **Registration:** "Matching between the geometry of the image data with the patient anatomy is called registration." `[CCP p1203]`
+
 - **Five methods:** point-based, line-based or curve-based, surface-based, volume-based, projective `[CCP p1203]`.
 
 | Point | Point-based | Line- or curve-based |

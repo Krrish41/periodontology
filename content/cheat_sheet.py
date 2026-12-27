@@ -97,10 +97,10 @@ CHAPTERS = [
             },
             {
                 "title": "3. Summary of Fiber, Cell, Cementum & Bone Classifications",
-                "content": """- **Gingival fibers:** CCP p97–p98 = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). ECP p43–p44 = **5 principal bundles** + **6/8 secondary fibers** (see Section 4).
-- **PDL cells:** CCP p111 = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). ECP p46–p48 = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense) (see Section 5).
+                "content": """- **Gingival fibers:** CCP p97–p98 = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). ECP p43–p44 = **5 principal bundles** + **6/8 secondary fibers**.
+- **PDL cells:** CCP p111 = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). ECP p46–p48 = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense).
 - **PDL principal fibers:** **6 groups**: transseptal, alveolar crest, horizontal, oblique, apical, interradicular (`[CCP p109–p110; ECP p48]`).
-- **Cementum classification:** Attributed to **Schroeder** `[CCP p115]` vs **Schroeder & Page** `[ECP p56]`: 5 types: AAC, AEFC, CMSC, CIFC, Intermediate cementum (see Section 6).
+- **Cementum classification:** Attributed to **Schroeder** `[CCP p115]` vs **Schroeder & Page** `[ECP p56]`: 5 types: AAC, AEFC, CMSC, CIFC, Intermediate cementum.
 - **Radiographic trabecular patterns of alveolar bone `[ECP p53]`:**
   - **Type I:** Regular, horizontal, ladder-like interdental/interradicular trabeculae (common in **mandible**).
   - **Type II:** Irregularly arranged, numerous trabeculae (common in **maxilla**)."""
@@ -384,7 +384,7 @@ CHAPTERS = [
 | Peri-implant tissue | Not discussed | Overload plus plaque may break down tissue `[p141]` | ECP only |
 | Treatment | Evaluate and treat as part of overall therapy `[p509]` | Six options listed `[p141]` | ECP fuller |
 | MCQ 4 key | Mobility is the most common sign `[p514]` | Printed key reads (c) resorption of ridge `[p143]` | **Increased tooth mobility** |
-| CCP Figure 29-9 | Graph day labels illegible in the extraction `[p512]` | -- | Unsure |"""
+| CCP Figure 29-9 | Rats, days 1 to 120: resorption highest on day 28, formation on day 60 `[p512]` | Same three phases, no days given `[p138]` | CCP fuller |"""
             },
             {
                 "title": "14. Periodontal Disease, Ch 30 Masticatory System Disorders: Numbers & Settled Answers",
@@ -460,7 +460,7 @@ CHAPTERS = [
 | Types of NUP | Not subdivided `[p541]` | Non-AIDS and AIDS-associated `[p292]` | ECP only |
 | Flora in HIV NUP | Murray versus Cobb `[p543]` | Not discussed | **Same anaerobes and spirochetes** as other periodontitis, plus Candida more often |
 | Refractory periodontitis | Not in this chapter | Full section `[p293-p294]` | ECP only |
-| Printed unit, organism | -- | Neutrophils "/mL" `[p296]`; "Staphylococcus intermedius" `[p294]` | Recorded as printed |"""
+| Printed unit, organism | -- | Neutrophils "/mL" `[p296]`; "Staphylococcus intermedius" `[p294]` | Kept as printed |"""
             },
             {
                 "title": "17. Periodontal Disease, Ch 33 Aggressive Periodontitis: Numbers & Settled Answers",
@@ -488,7 +488,7 @@ CHAPTERS = [
 | Sex in GAP | Male teenagers more often (U.S.) `[p549]` | No sex discrimination `[p289]` | **No strong sex difference**; males slightly more in the U.S. survey |
 | Tetracycline length | -- | At least a week `[p288]`; 14 days in MCQ 8 `[p291]` | **250 mg four times daily for 14 days**; at least 1 week |
 | HLA A9, B15 | Associated `[p550]` | Not given | CCP only |
-| Treatment | Chapter 46, later batch | Full section `[p288]` | ECP only here |"""
+| Treatment | Chapter 46 | Full section `[p288]` | CCP: see **Treating Aggressive Periodontitis I to III** |"""
             },
             {
                 "title": "18. Periodontal Disease, Ch 34 HIV Infection and the Periodontium: Numbers & Settled Answers",

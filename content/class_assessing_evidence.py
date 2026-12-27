@@ -252,7 +252,7 @@ A move to evidence **higher than biologic plausibility** is needed to put period
 5. What is residual confounding?"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Endpoint** `[CCP p66]`
 > "An endpoint is a measurement related to a disease process or a condition and used to assess the exposure effect."
 
@@ -492,7 +492,7 @@ Example: smokers consumed less beta-carotene than nonsmokers (criterion 1), and 
 4. What is the file-drawer problem?"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Placebo effects** `[CCP p71]`
 > "the beneficial effects some patients experience by simply participating in a study, by patient-physician interaction, by the patient's anticipation for improvement, or by the patient's desire to please the physician."
 

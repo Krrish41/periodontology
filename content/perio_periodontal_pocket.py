@@ -57,7 +57,7 @@ CHAPTERS = [
 5. Which pockets offer the least possibility of bone regeneration? `[ECP p264 MCQ]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Periodontal pocket** `[CCP p474]`
 > "The periodontal pocket, defined as a pathologically deepened gingival sulcus, is one of the most important clinical features of periodontal disease."
 
@@ -289,7 +289,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
 5. Coronoapical length of junctional epithelium at the base of a pocket. (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Initial lesion of periodontitis** `[CCP p476]`
 > "The initial lesion in the development of periodontitis is the inflammation of the gingiva in response to a bacterial challenge."
 
@@ -340,7 +340,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
                 "title": "4. Pathogenesis (ECP Reference): Two Major Events",
                 "content": """**First event (Flowchart 23.1)** `[ECP p256, p258-p259]`: a lawn of **gram-positive bacteria** forms on the supragingival surface and extends into the sulcus; gram-positive aerobes convert to **gram-negative anaerobes**. Pockets are caused by microorganisms and their products.
 
-**Changes in the junctional epithelium** `[ECP p256; flowchart read from the page image, p259]`
+**Changes in the junctional epithelium** `[ECP p256, p259]`
 
 - Junctional epithelium **proliferates along the root** as finger-like projections.
 - **Coronal portion detaches** from the root; the **apical portion migrates**; it is then replaced by **pocket epithelium**.
@@ -360,7 +360,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
 - Neutrophils become activated, phagocytose, and release **lysosomal enzymes, collagenases and PGE2**, causing extensive tissue damage; macrophages, lymphocytes and the complement system are also activated.
 - When the epithelial barrier is **re-established**, the chemotactic gradient re-forms and destruction subsides; if not, **tissue destruction continues, alveolar bone is resorbed** and a periodontal pocket is established.
 
-**Flowchart 23.2 sequence** `[ECP p259, page image]`: aggressive growth and action of gram-negative bacteria, then emigration of neutrophils in large numbers, then disrupted epithelial barrier with open communication, then loss of chemotactic gradient, then tissue destruction from products released by neutrophils and bacteria, then resorption of alveolar bone, then pocket established."""
+**Flowchart 23.2 sequence** `[ECP p259]`: aggressive growth and action of gram-negative bacteria, then emigration of neutrophils in large numbers, then disrupted epithelial barrier with open communication, then loss of chemotactic gradient, then tissue destruction from products released by neutrophils and bacteria, then resorption of alveolar bone, then pocket established."""
             },
             {
                 "title": "5. Histopathology of the Soft Tissue Wall",
@@ -518,13 +518,13 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 ### Brief Answers (2-3 marks)
 
 1. Purulent exudation from the gingival sulcus indicates? `[ECP p265 MCQ 6]`
-2. Exotoxin acting on the cementum comes from? `[ECP p265 MCQ 7]` (CCP: bacterial endotoxins are found in cementum; see section 5)
+2. Exotoxin acting on the cementum comes from? `[ECP p265 MCQ 7]` (CCP: bacterial endotoxins are found in cementum; see "Root Surface Wall")
 3. Percentage of diseased teeth with viable bacteria in roots. (Predicted)
 4. Dominant organism of root surface caries. (Predicted)
 5. Width of the plaque-free zone depends on? (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Pocket as a healing lesion (CCP)** `[CCP p481]`
 > "Periodontal pockets are chronic inflammatory lesions and thus are constantly undergoing repair. Complete healing does not occur because of the persistence of the bacterial attack, which continues to stimulate an inflammatory response, causing degeneration of the new tissue elements formed in the continuous effort at repair."
 
@@ -732,7 +732,7 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 5. Transseptal fiber direction in intrabony pockets. (Predicted)"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Periodontal disease activity** `[CCP p484-p485]`
 > "According to this concept, periodontal pockets go through periods of exacerbation and quiescence, resulting from episodic bursts of activity followed by periods of remission."
 
@@ -745,14 +745,14 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 **Pocket depth versus attachment loss** `[CCP p485]`
 > "This is because the degree of attachment loss depends on the location of the base of the pocket on the root surface, whereas the pocket depth is the distance between the base of the pocket and the crest of the gingival margin."
 
+**Pocket depth versus attachment loss** `[ECP p260]`
+> "Pocket of same depth may be associated with different degree of attachment loss. Pocket of different depth may be associated with same amount of attachment loss."
+
 **Intrabony pocket** `[CCP p486]`
 > "In intrabony pockets, the base of the pocket is apical to the crest of the alveolar bone, and the pocket wall lies between the tooth and the bone."
 
-**ECP** `[ECP p262]`
-> "Only infrabony pockets can be treated successfully by various regenerative procedures."
-
-**ECP** `[ECP p260]`
-> "Pocket of same depth may be associated with different degree of attachment loss. Pocket of different depth may be associated with same amount of attachment loss." """
+**Infrabony pocket** `[ECP p262]`
+> "Only infrabony pockets can be treated successfully by various regenerative procedures." """
             },
             {
                 "title": "3. Periodontal Disease Activity",
@@ -779,7 +779,7 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 | Radiographic | Digital subtraction radiography; computer-assisted densitometric image analysis (CADIA) |
 | Microbiological | DNA probes; bacterial cultures; immunodiagnostic assays |
 
-Flowchart 23.3 (page image) `[ECP p261]`: A. periods of exacerbation (activity): bone and connective tissue attachment lost as the pocket deepens; bleeding spontaneously or on probing, greater attachment loss, exudation or pus. B. periods of remission (quiescence, inactivity): reduced inflammatory response, little or no loss of bone and connective tissue attachment.
+Flowchart 23.3 `[ECP p261]`: A. periods of exacerbation (activity): bone and connective tissue attachment lost as the pocket deepens; bleeding spontaneously or on probing, greater attachment loss, exudation or pus. B. periods of remission (quiescence, inactivity): reduced inflammatory response, little or no loss of bone and connective tissue attachment.
 
 CCP says methods to detect activity are under investigation and refers to Chapter 37 `[CCP p485]`."""
             },
@@ -847,7 +847,7 @@ Source: `[CCP p488 Table 27-2]` (read from the text; table layout checked). ECP 
 
 **3. Removal of the tooth side of the pocket** by tooth extraction or partial extraction such as **hemisection or root resection**.
 
-**Flowchart 23.4 (page image)** `[ECP p263]`
+**Flowchart 23.4** `[ECP p263]`
 
 | Pseudo/gingival pocket | True/periodontal pocket |
 |---|---|
@@ -856,7 +856,7 @@ Source: `[CCP p488 Table 27-2]` (read from the text; table layout checked). ECP 
 | If persistent pockets: gingivectomy and gingivoplasty | Removal of pocket wall |
 | -- | Removal of tooth side of the pocket |
 
-**Flowchart 23.5 (page image)** `[ECP p263]`
+**Flowchart 23.5** `[ECP p263]`
 
 | Pocket | Region | Pathway |
 |---|---|---|
@@ -979,7 +979,7 @@ CCP adds: in deep pockets with bone loss, initial therapy is followed by surgica
 5. Antibiotic options for an acute periodontal abscess. `[ECP p264]`"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Periodontal abscess (CCP)** `[CCP p486]`
 > "A periodontal abscess is a localized purulent inflammation in the periodontal tissues (Figure 27-25). It is also known as a lateral abscess or parietal abscess."
 
@@ -1064,7 +1064,7 @@ ECP list of ways: deep extension from a pocket; lateral extension into the pocke
 | Clindamycin | 600 mg loading dose, subsequently 300 mg four times a day for 3 days |
 | Azithromycin | 500 mg four times a day for 3 days |
 
-[NOTE] The azithromycin line is printed as "500 mg four times a day for 3 days" in ECP; the source frequency is quoted exactly and is not corrected here. Verify the dose against a current formulary before clinical use (extra, not from the source pages).
+The azithromycin line is printed as "500 mg four times a day for 3 days" in ECP; the source frequency is quoted exactly and is not corrected here. Verify the dose against a current formulary before clinical use (extra, not from the source pages).
 
 CCP gives no drug doses in this chapter; it records only the microscopic and microbiologic features `[CCP p488-p489]`."""
             },

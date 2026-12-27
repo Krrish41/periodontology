@@ -367,7 +367,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
 5. Lifesaver-shaped enlargement (ECP MCQ)."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
+                "title": "2. Definitions",
                 "content": """**Gingival recession** `[CCP p409]`
 > "By clinical definition, recession is exposure of the root surface by an apical shift in the position of the gingiva."
 
@@ -453,7 +453,7 @@ CCP Chapter 22 does not give a recession classification; both systems above are 
 - **Iatrogenic:** **primary trauma from occlusion has been reported** to cause recession; labial orthodontic movement; improper restorations.
 - **Physiologic:** aging, discarded for lack of evidence.
 
-[NOTE] **Answer:** recession has two leading causes, **plaque-induced inflammation** and **toothbrush trauma** (the single best MCQ answer). Trauma from occlusion is not a proven cause. The books: CCP says the mechanism of trauma from occlusion "has never been demonstrated" `[CCP p409]`; ECP lists primary trauma from occlusion as a reported iatrogenic cause `[ECP p208]`. ECP's own text names plaque-induced inflammation as primary `[ECP p208]`, while its MCQ key gives toothbrush trauma as the most common cause `[ECP p210]`."""
+**Answer:** recession has two leading causes, **plaque-induced inflammation** and **toothbrush trauma** (the single best MCQ answer). Trauma from occlusion is not a proven cause. The books: CCP says the mechanism of trauma from occlusion "has never been demonstrated" `[CCP p409]`; ECP lists primary trauma from occlusion as a reported iatrogenic cause `[ECP p208]`. ECP's own text names plaque-induced inflammation as primary `[ECP p208]`, while its MCQ key gives toothbrush trauma as the most common cause `[ECP p210]`."""
             },
             {
                 "title": "6. Clinical Significance of Recession",
