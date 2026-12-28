@@ -24,8 +24,8 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Calculus consists of mineralized bacterial plaque that forms on natural teeth and dental prostheses (CCP Reference, p210).",
-            "Supragingival (salivary) calculus is white to whitish yellow, claylike and easily detached; subgingival (serumal) calculus is dark brown or greenish black, hard, dense and firmly attached (CCP p210-p211; ECP Reference, p108-p109).",
+            "Calculus consists of mineralized bacterial plaque that forms on natural teeth and dental prostheses (CCP p210).",
+            "Supragingival (salivary) calculus is white to whitish yellow, claylike and easily detached; subgingival (serumal) calculus is dark brown or greenish black, hard, dense and firmly attached (CCP p210-211; ECP p108-109).",
             "Commonest supragingival sites: buccal of maxillary molars (Stensen's duct) and lingual of mandibular anteriors (Wharton's and Bartholin's ducts) (CCP p210; ECP p109).",
             "Inorganic content is 70-90%; four crystal forms: hydroxyapatite 58%, magnesium whitlockite 21%, octacalcium phosphate 12%, brushite 9% (CCP p212; ECP p110).",
             "Subgingival calculus has more magnesium whitlockite, less brushite and octacalcium phosphate, and no salivary proteins (CCP p212; ECP p110).",
@@ -55,7 +55,7 @@ CHAPTERS = [
 2. All are true of calculus except: `[ECP p119 MCQ 5, key (a) supragingival calculus is brown]`
 3. The consistency of subgingival calculus is: `[ECP p119 MCQ 8, key (b) flint like]`
 4. Color difference between the two types is due to: `[ECP p119 MCQ 9, key (c) hemolysis of erythrocytes]`
-5. Predominant inorganic component of supragingival calculus: `[ECP p119-p120 MCQ 10, key (c) calcium phosphate]` (the stem prints "in organic")"""
+5. Predominant inorganic component of supragingival calculus: `[ECP p119-120 MCQ 10, key (c) calcium phosphate]` (the stem prints "in organic")"""
             },
             {
                 "title": "2. Definitions",
@@ -87,7 +87,7 @@ CHAPTERS = [
 | **Composition** | More brushite and octacalcium phosphate, less magnesium whitlockite; salivary proteins **present** | Less brushite and octacalcium phosphate, more magnesium whitlockite; salivary proteins **absent** |
 | **Sodium** | Less | Increases with pocket depth |
 
-Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
+Sources for the table: `[CCP p210-212, p214; ECP p108-110]`.
 
 **Location and ducts** `[CCP p210; ECP p109]`
 
@@ -107,11 +107,11 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
                 "content": """**Detection**
 
 - **Vision:** supragingival is obvious. For subgingival, blow **air** into the sulcus and look for dark edges `[ECP p111]`.
-- **Touch:** explorer or probe. Clerehugh used the **WHO #621 probe** and compared it with extracted teeth: **80%** agreement `[CCP p210-p211]`.
+- **Touch:** explorer or probe. Clerehugh used the **WHO #621 probe** and compared it with extracted teeth: **80%** agreement `[CCP p210-211]`.
 - **Radiographs:** radiopaque **projections (spurs)** interproximally; **low sensitivity**, and they do not show the pocket base `[CCP p212]`.
 - **Clinical indices** `[ECP p111]`.
 
-**Prevalence** `[CCP p211-p212]`
+**Prevalence** `[CCP p211-212]`
 
 | Study | Finding |
 |---|---|
@@ -182,7 +182,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "8. Must-Draw Diagram: Calculus and Its Attachment",
-                "content": "Draw a lower incisor with supragingival and subgingival calculus in a pocket, the plaque layer over it and the gap to the junctional epithelium; beside it four small panels for the modes of attachment `[CCP p211-p214]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a lower incisor with supragingival and subgingival calculus in a pocket, the plaque layer over it and the gap to the junctional epithelium; beside it four small panels for the modes of attachment `[CCP p211-214]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -197,7 +197,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
                     ["**Minerals from**", "Saliva", "Gingival crevicular fluid"],
                     ["**Crystals**", "More brushite and octacalcium phosphate", "More magnesium whitlockite"],
                     ["**Salivary proteins**", "Present", "Absent"],
-                    ["**Source**", "CCP p210-p212; ECP p108-p110", "CCP p211-p212, p214; ECP p108-p110"]
+                    ["**Source**", "CCP p210-212; ECP p108-110", "CCP p211-212, p214; ECP p108-110"]
                 ]
             }
         ],
@@ -228,11 +228,11 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Mineralization usually starts between day 1 and day 14 of plaque formation, but may begin in 4 to 8 hours (CCP Reference, p214).",
-            "Calcifying plaque is 50% mineralized in 2 days and 60-90% in 12 days (CCP p214; ECP Reference, p110).",
+            "Mineralization usually starts between day 1 and day 14 of plaque formation, but may begin in 4 to 8 hours (CCP p214).",
+            "Calcifying plaque is 50% mineralized in 2 days and 60-90% in 12 days (CCP p214; ECP p110).",
             "Two main theories: mineral precipitation (booster mechanism) and the epitactic concept (heterogeneous nucleation); ECP adds the inhibition theory (CCP p215; ECP p111).",
             "Calcification begins along the inner surface of supragingival plaque and in the attached part of subgingival plaque (CCP p214).",
-            "Bacteria are mostly passive; calculus forms readily in germ-free animals (CCP p214-p215).",
+            "Bacteria are mostly passive; calculus forms readily in germ-free animals (CCP p214-215).",
             "Calculus peaks at 10 weeks to 6 months, then declines: the reversal phenomenon (CCP p215; ECP p110).",
             "Calculus does not irritate the gingiva directly; it is a fixed nidus that holds plaque against the tissue (CCP p216).",
             "Second generation anticalculus agents inhibit crystal growth, for example pyrophosphate and zinc salts (ECP p111)."
@@ -262,7 +262,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "2. Course of Mineralization",
-                "content": """`[CCP p214-p215; ECP p110]`
+                "content": """`[CCP p214-215; ECP p110]`
 
 | Time | Event |
 |---|---|
@@ -311,7 +311,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "5. Role of Microorganisms",
-                "content": """`[CCP p214-p215]`
+                "content": """`[CCP p214-215]`
 
 - Mineralization starts **extracellularly** around gram-positive and gram-negative organisms, and may start intracellularly.
 - **Filamentous organisms, diphtheroids, *Bacterionema* and *Veillonella*** can form intracellular **apatite** crystals.
@@ -321,7 +321,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "6. Etiologic Significance",
-                "content": """**Evidence** `[CCP p215-p216]`
+                "content": """**Evidence** `[CCP p215-216]`
 
 - Effects of calculus and plaque are hard to separate because calculus is **always covered** by nonmineralized plaque.
 - Calculus correlates with gingivitis, but **less** than plaque does. In the **young**, disease follows plaque; with **age** it follows calculus.
@@ -360,7 +360,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "9. Must-Draw Diagram: How Plaque Becomes Calculus",
-                "content": "Draw plaque on a tooth with foci of calcification joining on the inner surface, arrows for the three theories, and the vicious circle of plaque, inflammation, gingival fluid and subgingival calculus `[CCP p214-p216; ECP p111]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw plaque on a tooth with foci of calcification joining on the inner surface, arrows for the three theories, and the vicious circle of plaque, inflammation, gingival fluid and subgingival calculus `[CCP p214-216; ECP p111]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -401,16 +401,16 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Iatrogenic factors are inadequate dental procedures that contribute to deterioration of the periodontal tissues (CCP Reference, p216).",
+            "Iatrogenic factors are inadequate dental procedures that contribute to deterioration of the periodontal tissues (CCP p216).",
             "Overhangs shift the flora to gram-negative anaerobes and block plaque removal; they occur in 16.5-75% of proximal restorations (CCP p217).",
             "Subgingival margins give more plaque, gingivitis and deeper pockets; supragingival margins approach the health of unrestored surfaces (CCP p217).",
             "Subgingival margins usually have a gap of 20-40 micrometers (CCP p218).",
-            "Biologic width is commonly stated as 2.04 mm (ECP Reference, p112).",
+            "Biologic width is commonly stated as 2.04 mm (ECP p112).",
             "Crown contours should be flat, not fat: under 0.5 mm wider than the CEJ (ECP p112).",
             "Food impaction is the forceful wedging of food into the periodontium by occlusal forces; plunger cusps cause it (CCP p218; ECP p113).",
             "An unreplaced mandibular first molar leads to tilting, extrusion, open contact and food impaction (CCP p220; ECP p114)."
         ],
-        "clinical_pearl": "Before you scale a single bleeding papilla again and again, run floss through the contact. A shredded or freely passing floss points to an overhang or an open contact, and the bleeding will not stop until that is corrected (floss test: extra; effect of overhangs and open contacts: CCP p217-p219).",
+        "clinical_pearl": "Before you scale a single bleeding papilla again and again, run floss through the contact. A shredded or freely passing floss points to an overhang or an open contact, and the bleeding will not stop until that is corrected (floss test: extra; effect of overhangs and open contacts: CCP p217-219).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -451,7 +451,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "3. Characteristics of Restorations That Matter",
-                "content": """**CCP lists seven** `[CCP p216-p217]`: (1) location of the gingival margin, (2) space between margin and unprepared tooth, (3) contour, (4) occlusion, (5) materials, (6) the restorative procedure, (7) design of the removable partial denture. **ECP lists six** `[ECP p112]`: margins; contours and overhangs; occlusion; materials; partial denture design; procedures.
+                "content": """**CCP lists seven** `[CCP p216-217]`: (1) location of the gingival margin, (2) space between margin and unprepared tooth, (3) contour, (4) occlusion, (5) materials, (6) the restorative procedure, (7) design of the removable partial denture. **ECP lists six** `[ECP p112]`: margins; contours and overhangs; occlusion; materials; partial denture design; procedures.
 
 **Overhanging margins** `[CCP p217]`
 
@@ -469,7 +469,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 
 - Subgingival margins are retentive and **inaccessible to scaling** (Waerhaug, 1978) `[ECP p112]`.
 
-**Sources of subgingival roughness** `[CCP p217-p218]`
+**Sources of subgingival roughness** `[CCP p217-218]`
 
 1. **Grooves and scratches** in polished acrylic, porcelain or gold.
 2. **Separation** of margin and luting material from the finish line, exposing rough prepared tooth.
@@ -489,7 +489,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 
 **Occlusion**
 
-- Restorations that do not conform give **occlusal disharmony** and injury to supporting tissue `[CCP p221]`. ECP calls this **primary trauma from occlusion**, with examples: a high filling, a prosthesis that overloads abutments or antagonists, drifting or extrusion into spaces, orthodontic movement into unacceptable positions `[ECP p112-p113]`.
+- Restorations that do not conform give **occlusal disharmony** and injury to supporting tissue `[CCP p221]`. ECP calls this **primary trauma from occlusion**, with examples: a high filling, a prosthesis that overloads abutments or antagonists, drifting or extrusion into spaces, orthodontic movement into unacceptable positions `[ECP p112-113]`.
 - **Histology:** widened subcrestal ligament space, less collagen in oblique and horizontal fibers, more vascularity and leukocytes, more osteoclasts; these lie **apical** to and separate from plaque-induced inflammation. Whether occlusal trauma modifies attachment loss **cannot be answered** from human trials `[CCP p221]`.
 
 **Materials**
@@ -513,7 +513,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "6. Food Impaction",
-                "content": """**Mechanism** `[CCP p218-p219]`
+                "content": """**Mechanism** `[CCP p218-219]`
 
 - As teeth wear, convex proximal surfaces **flatten** and the wedging effect of the opposing cusp grows. A firm contact prevents impaction; a **light or open** contact allows it.
 - Marginal ridges and developmental grooves normally **deflect** food.
@@ -587,7 +587,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
                     ["**Force**", "Occlusal force, plunger cusp", "Lips, cheeks and tongue"],
                     ["**Defect**", "Open or light contact, uneven wear", "Enlarged gingival embrasure"],
                     ["**Common cause**", "Missing tooth, caries, poor restoration", "Periodontitis or recession"],
-                    ["**Source**", "CCP p218-p219; ECP p113", "ECP p113"]
+                    ["**Source**", "CCP p218-219; ECP p113", "ECP p113"]
                 ]
             }
         ],
@@ -609,7 +609,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             "What happens when a lower first molar is not replaced? (Answer: Second and third molars tilt mesially, the upper first molar extrudes and food impaction follows [CCP p220].)",
             "Why should partial dentures be removed at night? (Answer: Wearing them day and night induces more plaque than daytime wear [CCP p219].)",
             "How should a pontic meet the mucosa? (Answer: It should barely touch it [CCP p219].)",
-            "What follows an unreplaced first molar? (Printed case question, ECP Ch 55.) (Answer: Second and third molars tilt mesially, the opposing molar supraerupts, premolars drift distally, lower incisors tilt lingually, overbite deepens and a diastema opens [ECP p559-p560].)",
+            "What follows an unreplaced first molar? (Printed case question, ECP Ch 55.) (Answer: Second and third molars tilt mesially, the opposing molar supraerupts, premolars drift distally, lower incisors tilt lingually, overbite deepens and a diastema opens [ECP p559-560].)",
             "What follows loss of a proximal contact? (Printed case question, ECP Ch 55.) (Answer: Plaque retention and food impaction, then gingivitis and periodontitis, then mobility and tooth loss [ECP p560].)"
         ]
     },
@@ -620,9 +620,9 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Crowding makes plaque control harder; the link with periodontal disease is disputed (CCP Reference, p220).",
+            "Crowding makes plaque control harder; the link with periodontal disease is disputed (CCP p220).",
             "Prominent roots, high frenal attachment and little attached gingiva often show recession (CCP p220).",
-            "Tongue thrusting contributes to pathologic migration and anterior open bite (CCP p220-p221; ECP Reference, p115).",
+            "Tongue thrusting contributes to pathologic migration and anterior open bite (CCP p220-221; ECP p115).",
             "Orthodontic appliances harm by plaque retention, overextended bands and excessive force (CCP p221; ECP p113).",
             "A. actinomycetemcomitans was found in 85% of children with appliances against 15% of controls (CCP p221).",
             "Third molar extraction can leave a vertical defect distal to the second molar, more often over age 25 (CCP p223; ECP p114).",
@@ -659,7 +659,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 - Crowding: several authors found a positive correlation with periodontal disease, others did not. **Uneven marginal ridges** correlate poorly with disease.
 - **Prominent roots** (buccal or lingual version), **high frenum**, little attached gingiva: **recession**.
 
-**ECP** `[p114-p115]`
+**ECP** `[p114-115]`
 
 | Problem | Effect |
 |---|---|
@@ -714,7 +714,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 
 > **Tongue thrusting:** "the persistent, forceful wedging of the tongue against the teeth" `[ECP p115]`
 
-- Lateral pressure **spreads and tilts** anterior teeth; contributes to **pathologic migration** and **open bite** `[CCP p220-p221]`. In swallowing the tongue is thrust forward against the anterior teeth instead of lying against the palate. It also changes functional forces and favors debris at the margin `[ECP p115]`.
+- Lateral pressure **spreads and tilts** anterior teeth; contributes to **pathologic migration** and **open bite** `[CCP p220-221]`. In swallowing the tongue is thrust forward against the anterior teeth instead of lying against the palate. It also changes functional forces and favors debris at the margin `[ECP p115]`.
 
 **Mouth breathing**
 
@@ -732,12 +732,12 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
                 "title": "6. Self-Inflicted Injuries",
                 "content": """**Mechanical** `[CCP p223]`: wrong brushing, toothpicks, **fingernails**, burns from hot food.
 
-**Oral jewelry** `[CCP p223-p224]`
+**Oral jewelry** `[CCP p223-224]`
 
 - **97%** of 62 dentists had seen lip or tongue piercing within 12 months (Whittle and Lamden).
 - Lingual barbell for **2 or more years** (mean age 22): **50%** had lingual recession with pockets and bone loss. For **4 or more years**: chipped lower anteriors in **47%**.
 
-**Toothbrush trauma** `[CCP p224; ECP p116-p117]`
+**Toothbrush trauma** `[CCP p224; ECP p116-117]`
 
 | Acute | Chronic |
 |---|---|
@@ -749,7 +749,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 - Horizontal or rotary brushing with an abrasive dentifrice is worst; often seen with a **new brush**.
 - **Interproximal** attachment loss is usually bacterial; **buccal and lingual** loss is often from brushing `[CCP p224]`. Floss used wrongly lacerates the papilla.
 
-**Chemical irritation** `[CCP p224-p225; ECP p117]`
+**Chemical irritation** `[CCP p224-225; ECP p117]`
 
 - **Allergic** or **nonspecific**: from erythema to vesicles and ulcers. Mouthwashes, dentifrices, denture materials, toothpaste, chewing gum, chewing tobacco; **aspirin**, **cocaine**, phenol, silver nitrate, escharotic drugs.
 - Aspirin burn: vacuoles with serous exudate and inflammatory infiltrate."""
@@ -764,7 +764,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "8. Must-Draw Diagram: Local Predisposing Factors",
-                "content": "Draw a central tooth and gingiva with radiating causes: crowding, open bite with tongue thrust, orthodontic band and elastic, third molar defect, toothbrush recession, barbell and chemical burn `[CCP p220-p225]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a central tooth and gingiva with radiating causes: crowding, open bite with tongue thrust, orthodontic band and elastic, third molar defect, toothbrush recession, barbell and chemical burn `[CCP p220-225]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -808,7 +808,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             "What does a tongue barbell do after 2 years? (Answer: Lingual recession with pockets and bone loss in 50% [CCP p223].)",
             "What are the acute effects of toothbrush trauma? (Answer: Epithelial scuffing, painful ulcers, puncture lesions and diffuse erythema [CCP p224; ECP p116].)",
             "Name two drugs that burn the gingiva. (Answer: Aspirin and cocaine [CCP p225].)",
-            "How are mouth breathing, tongue thrusting and bruxism diagnosed? (Printed case question, ECP Ch 55.) (Answer: Mouth breathing: mirror, cotton and water tests. Tongue thrusting: tongue behind the mandibular teeth on swallowing, spacing, open bite. Bruxism: wear facets, mobility out of proportion to attachment loss, wide ligament space, tight muscles [ECP p548-p549].)"
+            "How are mouth breathing, tongue thrusting and bruxism diagnosed? (Printed case question, ECP Ch 55.) (Answer: Mouth breathing: mirror, cotton and water tests. Tongue thrusting: tongue behind the mandibular teeth on swallowing, spacing, open bite. Bruxism: wear facets, mobility out of proportion to attachment loss, wide ligament space, tight muscles [ECP p548-549].)"
         ]
     },
     {
@@ -818,13 +818,13 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Smokers are 2.6 to 6 times more likely to develop periodontal disease (CCP Reference, p225).",
+            "Smokers are 2.6 to 6 times more likely to develop periodontal disease (CCP p225).",
             "Odds ratio 2.77 for moderate smokers (15-30 pack-years) and 4.75 for heavy smokers (30 or more) (CCP p225).",
             "Smokers show more attachment loss, bone loss, deep pockets and calculus, with a tendency to less inflammation (CCP p225).",
-            "Host effects: fewer helper T cells, lower IgG and IgG2, impaired phagocytosis, less gingival blood flow (CCP p225-p226; ECP Reference, p116).",
+            "Host effects: fewer helper T cells, lower IgG and IgG2, impaired phagocytosis, less gingival blood flow (CCP p225-226; ECP p116).",
             "Smokers respond less to nonsurgical, surgical, grafting and regenerative therapy; former smokers respond like nonsmokers (CCP p226).",
             "Smokeless tobacco: white lesions in 50-60% and localized recession in 25-30% of users (CCP p226).",
-            "Head and neck radiation of 5000-8000 cGy causes obliterative endarteritis, hypovascular bone and xerostomia (CCP p226-p227).",
+            "Head and neck radiation of 5000-8000 cGy causes obliterative endarteritis, hypovascular bone and xerostomia (CCP p226-227).",
             "Saliva is permanently impaired at 6000 cGy or more; judge the osteoradionecrosis risk before extraction or surgery (CCP p227)."
         ],
         "clinical_pearl": "Pink, firm gingiva in a smoker is no comfort. Inflammation is often masked while deep pockets progress, so probe every site (CCP p225).",
@@ -875,7 +875,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 - Possible reasons: more pathogenic flora, or more virulent flora. Several studies found no difference in deep pockets.
 - Erie County study: *A. actinomycetemcomitans, P. gingivalis* and *T. forsythia* more likely in smokers, though the raised values were **not statistically higher**. They are **harder to suppress** by therapy.
 
-**Host response** `[CCP p225-p226]`
+**Host response** `[CCP p225-226]`
 
 | Effect | Consequence |
 |---|---|
@@ -885,7 +885,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 | **Neutrophils:** impaired chemotaxis, phagocytosis or both | Weaker killing |
 | **Nicotine:** less gingival **blood flow** | Poor revascularization of soft and hard tissue, poor healing |
 
-**Oral changes in smokers** `[ECP p115-p116]`
+**Oral changes in smokers** `[ECP p115-116]`
 
 - Brownish **tar** deposits (nicotine and its metabolite **cotinine** on roots); grayish discoloration and **leukoplakia** of gingiva.
 - **Smoker's palate** (nicotinic stomatitis): prominent mucous glands with inflamed orifices, erythema or a **cobblestone** surface.
@@ -919,7 +919,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
                 "title": "5. Radiation Therapy",
                 "content": """**Dose** `[CCP p226]`: head and neck tumors **5000-8000 cGy** (1 cGy = 1 rad), in fractions of **100-1000 cGy per week**. **Fractionation** limits adverse effects and maximizes tumor kill.
 
-**Effects** `[CCP p226-p227]`
+**Effects** `[CCP p226-227]`
 
 - **Obliterative endarteritis:** soft tissue ischemia and fibrosis; bone becomes **hypovascular and hypoxic**.
 - **Dermatitis, mucositis** (5-7 days after the start), muscle fibrosis, **trismus**.
@@ -944,7 +944,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "7. Must-Draw Diagram: Smoking and Radiation Pathways",
-                "content": "Draw two flowcharts: smoking to vascular, cellular, antibody and microbial effects ending in attachment loss and poor healing; radiation to endarteritis, hypoxic bone and xerostomia ending in osteoradionecrosis risk and caries `[CCP p225-p227]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two flowcharts: smoking to vascular, cellular, antibody and microbial effects ending in attachment loss and poor healing; radiation to endarteritis, hypoxic bone and xerostomia ending in osteoradionecrosis risk and caries `[CCP p225-227]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -956,7 +956,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
                     ["**Mucosa**", "Smoker's palate, leukoplakia", "White lesions in 50-60%"],
                     ["**Healing**", "Impaired", "97.5% of lesions resolve in 6 weeks after stopping"],
                     ["**Special name**", "Nicotinic stomatitis", "Gingivitis toxica (chewing)"],
-                    ["**Source**", "CCP p225-p226; ECP p116", "CCP p226; ECP p116"]
+                    ["**Source**", "CCP p225-226; ECP p116", "CCP p226; ECP p116"]
                 ]
             }
         ],
@@ -966,7 +966,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             "How much does smoking raise the risk of periodontal disease? (Answer: 2.6 to 6 times [CCP p225].)",
             "What is the odds ratio for a heavy smoker? (Answer: 4.75 for 30 or more pack-years [CCP p225].)",
             "Why may a smoker's gingiva look healthy? (Answer: Smokers tend to show decreased inflammation despite deeper pockets [CCP p225].)",
-            "How does smoking affect antibodies? (Answer: Fewer helper T cells give lower serum IgG, including IgG2 [CCP p225-p226].)",
+            "How does smoking affect antibodies? (Answer: Fewer helper T cells give lower serum IgG, including IgG2 [CCP p225-226].)",
             "How does nicotine affect healing? (Answer: It decreases gingival blood flow and impairs revascularization [CCP p226].)",
             "How do former smokers respond to treatment? (Answer: Like nonsmokers, but past damage is not reversed [CCP p226].)",
             "When should a patient stop smoking for implants? (Answer: One week before and for 8 weeks after surgery [CCP p226].)",
@@ -986,10 +986,10 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "9 min read",
         "key_points": [
-            "Materia alba is a soft, sticky yellow or grayish white deposit without the regular internal pattern of plaque (CCP Reference, p216).",
+            "Materia alba is a soft, sticky yellow or grayish white deposit without the regular internal pattern of plaque (CCP p216).",
             "Food debris is cleared rapidly and is not an important cause of gingivitis; plaque is not derived from it (CCP p216).",
             "Stains are pigmented deposits, mainly an aesthetic problem, and do not cause gingival inflammation (CCP p216).",
-            "Stains are extrinsic or intrinsic by location, and exogenous or endogenous by source (ECP Reference, p117-p118).",
+            "Stains are extrinsic or intrinsic by location, and exogenous or endogenous by source (ECP p117-118).",
             "Black stain: thin line along the margin, women and children with good hygiene, chromogenic bacteria (ECP p118).",
             "Green stain: children, gingival half of maxillary anteriors, stained enamel cuticle (ECP p118).",
             "Orange stain: Serratia marcescens and Flavobacterium (ECP p118).",
@@ -1040,7 +1040,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
 | **Source** | **Exogenous** | From outside the tooth; may be extrinsic or intrinsic |
 | **Source** | **Endogenous** | From within the tooth; **always intrinsic**, usually dentin color seen through enamel |
 
-`[ECP p117-p118]`"""
+`[ECP p117-118]`"""
             },
             {
                 "title": "4. Extrinsic Stains",
@@ -1069,7 +1069,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "5. Intrinsic Stains",
-                "content": """`[ECP p118-p119]`
+                "content": """`[ECP p118-119]`
 
 **Exogenous**
 
@@ -1093,7 +1093,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             },
             {
                 "title": "7. Must-Draw Diagram: Stain Chart",
-                "content": "Draw six incisors or molars showing brown, tobacco, black, green, orange and intrinsic stain in their typical positions, each with its cause `[ECP p117-p119]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw six incisors or molars showing brown, tobacco, black, green, orange and intrinsic stain in their typical positions, each with its cause `[ECP p117-119]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1105,7 +1105,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
                     ["**Removal**", "Brushing, scaling, polishing", "Not removable by scaling and polishing"],
                     ["**Source**", "Exogenous", "Exogenous or endogenous"],
                     ["**Examples**", "Black, green, tobacco, chlorhexidine", "Tetracycline, fluorosis, amalgam, nonvital tooth"],
-                    ["**Reference page**", "ECP p117-p118", "ECP p117-p119"]
+                    ["**Reference page**", "ECP p117-118", "ECP p117-119"]
                 ]
             },
             {
@@ -1127,7 +1127,7 @@ Sources for the table: `[CCP p210-p212, p214; ECP p108-p110]`.
             "How fast are liquids and sticky foods cleared? (Answer: Within 15 minutes for solutions and more than 1 hour for sticky foods [CCP p216].)",
             "Is plaque derived from food debris? (Answer: No [CCP p216].)",
             "Define stains. (Answer: Pigmented deposits on the tooth surface [ECP p117].)",
-            "Classify stains. (Answer: Extrinsic and intrinsic by location; exogenous and endogenous by source [ECP p117-p118].)",
+            "Classify stains. (Answer: Extrinsic and intrinsic by location; exogenous and endogenous by source [ECP p117-118].)",
             "Which source is always intrinsic? (Answer: Endogenous [ECP p118].)",
             "What gives brown stain its color? (Answer: Tannin [ECP p118].)",
             "Who gets black stain? (Answer: Women, children and people with excellent oral hygiene [ECP p118].)",

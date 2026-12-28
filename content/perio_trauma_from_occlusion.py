@@ -20,12 +20,12 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "The periodontium accommodates the forces exerted on the crown: this is its adaptive capacity; it varies between persons and in the same person at different times (CCP Reference, p507; ECP Reference, p135).",
+            "The periodontium accommodates the forces exerted on the crown: this is its adaptive capacity; it varies between persons and in the same person at different times (CCP p507; ECP p135).",
             "Four factors decide the effect of occlusal force: magnitude, direction, duration and frequency (CCP p507; ECP p135).",
             "Lateral (horizontal) and torque (rotational) forces are more likely to injure the periodontium; constant pressure is more injurious than intermittent force (CCP p507; ECP p135).",
             "Trauma from occlusion (TFO) is the tissue injury, not the occlusal force; an occlusion that produces the injury is a traumatic occlusion (CCP p507; ECP p136).",
             "Acute TFO: abrupt impact (biting a hard object, faulty restoration); chronic TFO: gradual change (wear, drifting, extrusion plus bruxism, clenching), more common and of greater significance (CCP p508; ECP p136).",
-            "Primary TFO: altered forces on a periodontium of normal height; secondary TFO: reduced capacity of a periodontium with bone loss (CCP p508-p509; ECP p136).",
+            "Primary TFO: altered forces on a periodontium of normal height; secondary TFO: reduced capacity of a periodontium with bone loss (CCP p508-509; ECP p136).",
             "Primary TFO does not change the connective tissue attachment level and does not start pockets, because supracrestal gingival fibers are unaffected (CCP p508; ECP p136).",
             "Most common clinical sign: increased tooth mobility; radiographic signs: wider PDL space, thicker lamina dura, vertical septal destruction (CCP p514; ECP p137)."
         ],
@@ -111,10 +111,10 @@ CHAPTERS = [
 | **Frequency** | The **more frequent** an intermittent force, the more injurious to the periodontium |
 
 - **Margin of safety:** an inherent "margin of safety" common to all tissues permits some variation in occlusion without adverse effect; when forces exceed the adaptive capacity, tissue injury results `[CCP p507]`.
-- **Photoelastic study (CCP Figure 29-1)** `[CCP p507-p508]`: ivorine molar under an **axial force** shows internal stress at the **root apices**; under a **mesial tilting force** the stress is along the **mesial surface and at the apex of the mesial root** (Glickman et al.).
+- **Photoelastic study (CCP Figure 29-1)** `[CCP p507-508]`: ivorine molar under an **axial force** shows internal stress at the **root apices**; under a **mesial tilting force** the stress is along the **mesial surface and at the apex of the mesial root** (Glickman et al.).
 - **Other effects of excessive force** `[CCP p507]`: painful spasm of the masticatory musculature, injury to the temporomandibular joints, excessive tooth wear; but the term TFO is generally used for injury in the periodontium.
 
-**Types of occlusal forces (ECP)** `[ECP p135-p136]`
+**Types of occlusal forces (ECP)** `[ECP p135-136]`
 
 | Type | Description |
 |---|---|
@@ -132,7 +132,7 @@ CHAPTERS = [
 - **Acute TFO:** abrupt occlusal impact, such as **biting on a hard object (for example an olive pit)**; restorations or prosthetic appliances that interfere with or alter the direction of occlusal forces (ECP: iatrogenic factors, faulty restorations or prosthesis). **Acute trauma gives tooth pain, sensitivity to percussion and increased mobility.** If the force is dissipated (shift in tooth position, wear or correction of the restoration) the injury heals; otherwise it may worsen to **necrosis with periodontal abscess formation** or persist as a symptom-free chronic condition. Acute trauma can produce **cementum tears** (CCP Figure 29-2, human autopsy specimen with bone deposited on the displaced torn cementum and a re-created PDL).
 - **Chronic TFO:** more common than the acute form and of greater clinical significance. Develops from **gradual changes in occlusion produced by tooth wear, drifting movement and extrusion of teeth, combined with parafunctional habits such as bruxism and clenching**, rather than as a sequela of acute trauma.
 
-**By nature of the cause** `[CCP p508-p509; ECP p136]`
+**By nature of the cause** `[CCP p508-509; ECP p136]`
 
 | Feature | Primary TFO | Secondary TFO |
 |---|---|---|
@@ -177,16 +177,16 @@ CHAPTERS = [
                 "title": "6. Viva Pearls & Rapid Review",
                 "content": """- TFO = **tissue injury**, not the force; the occlusion causing it is a **traumatic occlusion** `[CCP p507]`.
 - Four factors: **magnitude, direction, duration, frequency** `[CCP p507]`.
-- Physiological forces rarely exceed **5 N**; jiggling forces most traumatic `[ECP p135-p136]`.
+- Physiological forces rarely exceed **5 N**; jiggling forces most traumatic `[ECP p135-136]`.
 - Lateral and torque forces injure; **constant** pressure worse than intermittent `[CCP p507]`.
 - Acute: olive pit, high filling; pain, percussion tenderness, mobility, cemental tear `[CCP p508]`.
 - Chronic: wear, drifting, extrusion plus bruxism or clenching; **more common and more significant** `[CCP p508]`.
-- Primary: normal bone height, **no attachment loss, no pocket**; secondary: reduced bone height `[CCP p508-p509]`.
+- Primary: normal bone height, **no attachment loss, no pocket**; secondary: reduced bone height `[CCP p508-509]`.
 - Examples of primary: high filling, prosthesis, drifting or extrusion, orthodontic movement `[CCP p508]`.
 - Most common sign: **mobility**; radiographic: wide PDL, thick lamina dura, **vertical** septal loss `[CCP p514]`.
 - WHO 1978 definition quoted exactly in the definition bank `[ECP p136]`.
-- ECP MCQ answers as printed: coronoplasty with signs of TFO (c); infrabony pocket from TFO (a); TFO does not affect epithelial attachment and gingiva (c); TFO refers to changes in the periodontium due to occlusal forces (c); most destructive load is horizontal (c); bone loss is vertical (b) `[ECP p142-p143]`.
-- **Answer: increased tooth mobility.** ECP MCQ 4 ("common sign of occlusal trauma") key reads (c) resorption of alveolar ridge, whereas CCP p514 names increased mobility as the most common sign (option a) `[ECP p142-p143; CCP p514]`."""
+- ECP MCQ answers as printed: coronoplasty with signs of TFO (c); infrabony pocket from TFO (a); TFO does not affect epithelial attachment and gingiva (c); TFO refers to changes in the periodontium due to occlusal forces (c); most destructive load is horizontal (c); bone loss is vertical (b) `[ECP p142-143]`.
+- **Answer: increased tooth mobility.** ECP MCQ 4 ("common sign of occlusal trauma") key reads (c) resorption of alveolar ridge, whereas CCP p514 names increased mobility as the most common sign (option a) `[ECP p142-143; CCP p514]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Primary vs Secondary Trauma from Occlusion",
@@ -202,7 +202,7 @@ CHAPTERS = [
                     ["**Bone height**", "Normal", "Reduced by marginal inflammation"],
                     ["**Attachment level and pockets**", "No change; no pocket", "Periodontitis already present"],
                     ["**Examples**", "High filling, prosthesis, drifting, orthodontic movement", "Periodontitis; systemic disorders (experimental)"],
-                    ["**Source**", "CCP p508; ECP p136", "CCP p508-p509; ECP p136"]
+                    ["**Source**", "CCP p508; ECP p136", "CCP p508-509; ECP p136"]
                 ]
             },
             {
@@ -232,7 +232,7 @@ CHAPTERS = [
             "Symptoms of acute TFO? (Answer: Tooth pain, sensitivity to percussion, increased mobility; possible cemental tear or abscess [CCP p508; ECP p137].)",
             "Why is chronic TFO more important? (Answer: More common and of greater clinical significance; from wear, drifting, extrusion plus bruxism or clenching [CCP p508].)",
             "Define primary TFO. (Answer: TFO from altered occlusal forces on a periodontium of normal height; occlusion is the only local alteration [CCP p508; ECP p136].)",
-            "Define secondary TFO. (Answer: TFO from reduced ability of tissues to resist force because of bone loss from marginal inflammation [CCP p508-p509].)",
+            "Define secondary TFO. (Answer: TFO from reduced ability of tissues to resist force because of bone loss from marginal inflammation [CCP p508-509].)",
             "Why does primary TFO not cause pockets? (Answer: Supracrestal gingival fibers are unaffected, preventing apical migration of junctional epithelium [CCP p508; ECP p136].)",
             "Examples of primary TFO? (Answer: High filling, prosthesis overloading abutments and antagonists, drifting into unreplaced missing teeth, orthodontic movement to unacceptable positions [CCP p508].)",
             "Is malocclusion necessary for TFO? (Answer: No; a normal-looking occlusion can injure, and not all malocclusions injure [CCP p508; ECP p137].)",
@@ -242,7 +242,7 @@ CHAPTERS = [
             "Clinical indicators listed in ECP? (Answer: Mobility, positive fremitus, malocclusion, wear facets, migration, fractured teeth, thermal sensitivity, muscle hypertonicity [ECP p137].)",
             "Changes proposed by Box (1930) in ECP? (Answer: McCall's festoons, Stillman's clefts, recession, wedge-shaped defects, gingival crescent [ECP p137].)",
             "Where is the axis of rotation of a single-rooted tooth? (Answer: Junction of the middle and apical thirds of the clinical root; ECP places the multirooted fulcrum at the furcation [CCP p509; ECP p138].)",
-            "ECP MCQ: type of load most destructive to the periodontium? (Answer: Horizontal [ECP p142-p143].)",
+            "ECP MCQ: type of load most destructive to the periodontium? (Answer: Horizontal [ECP p142-143].)",
             "Give radiographic signs of trauma from occlusion. (Printed case question, ECP Ch 55.) (Answer: Wide periodontal ligament, thick lamina dura, vertical bone loss, bone condensation, root resorption [ECP p563].)"
         ]
     },
@@ -253,16 +253,16 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Tissue response occurs in three stages: injury, repair, adaptive remodeling of the periodontium (CCP Reference, p509; ECP Reference, p137).",
+            "Tissue response occurs in three stages: injury, repair, adaptive remodeling of the periodontium (CCP p509; ECP p137).",
             "A tooth rotates around a fulcrum, at the junction of the middle and apical thirds of the clinical root in a single-rooted tooth, creating pressure and tension zones (CCP p509).",
             "Slight pressure gives resorption and a widened PDL; slight tension gives PDL fiber elongation and bone apposition (CCP p509; ECP p138).",
-            "Greater pressure: compression, hyalinization, necrosis; vascular stasis within 30 minutes; undermining resorption if the root is forced against bone (CCP p509-p510).",
+            "Greater pressure: compression, hyalinization, necrosis; vascular stasis within 30 minutes; undermining resorption if the root is forced against bone (CCP p509-510).",
             "Furcations are the areas most susceptible to injury from excessive occlusal force (CCP p510; ECP p138).",
             "Repair: buttressing bone formation, central and peripheral, with lipping of the margin (CCP p511; ECP p137).",
             "Adaptive remodeling: thickened, funnel-shaped PDL at the crest, angular bone defects without pockets, loose teeth (CCP p511; ECP p138).",
-            "Insufficient force causes PDL thinning, fiber atrophy, osteoporosis and bone height loss; trauma from occlusion is reversible once the force is relieved (CCP p511-p512)."
+            "Insufficient force causes PDL thinning, fiber atrophy, osteoporosis and bone height loss; trauma from occlusion is reversible once the force is relieved (CCP p511-512)."
         ],
-        "clinical_pearl": "Forces remain traumatic only as long as the damage exceeds the reparative capacity of the tissues; the injurious force must be relieved for repair to occur, and plaque inflammation may impair reversibility, so inflammation is treated together with the occlusion (CCP p511-p512). In adaptation the widened ligament is an effect of the force, and the tooth stays mobile, though no longer progressively (CCP p511; ECP p138).",
+        "clinical_pearl": "Forces remain traumatic only as long as the damage exceeds the reparative capacity of the tissues; the injurious force must be relieved for repair to occur, and plaque inflammation may impair reversibility, so inflammation is treated together with the occlusion (CCP p511-512). In adaptation the widened ligament is an effect of the force, and the tooth stays mobile, though no longer progressively (CCP p511; ECP p138).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
@@ -321,14 +321,14 @@ CHAPTERS = [
             },
             {
                 "title": "3. Stage I: Injury (Pressure and Tension Zones)",
-                "content": """**Concept** `[CCP p509; ECP p137-p138]`
+                "content": """**Concept** `[CCP p509; ECP p137-138]`
 
 - The tissue injury is produced by excessive occlusal force; the body then attempts to repair it and restore the periodontium. This can occur if forces diminish or the tooth drifts away; if the force is **chronic**, the periodontium is remodeled to cushion it: the ligament is widened **at the expense of the bone**, giving **angular bone defects without periodontal pockets**, and the tooth becomes loose.
 - Under occlusal force a tooth **rotates around a fulcrum (axis of rotation)**: in single-rooted teeth at the **junction of the middle third and apical third of the clinical root** (CCP Figure 29-4); ECP adds that in **multirooted teeth the fulcrum is at the furcation area** `[ECP p138]`. This creates areas of **pressure and tension on opposite sides of the fulcrum**; if **jiggling forces** are exerted, different lesions may coexist in the same area.
 - **Horizontal forces (ECP):** the tooth rotates or tilts in the direction of the force, producing pressure and tension zones in the marginal and apical parts; in humans forces act alternately in opposite directions ("jiggling forces"): unilateral horizontal force gives pressure and tension zones in the **coronal and apical** parts; jiggling forces give pressure and tension zones on **both sides** of the jiggled tooth `[ECP p138]`.
 - **In response (ECP)** `[ECP p138]`: the PDL gradually widens on both sides, with **inflammatory changes in the ligament, active bone resorption and progressive mobility**; once compensated by the wider space the ligament no longer shows these signs, though the tooth stays hypermobile, no longer progressive.
 
-**Histologic changes after injury (CCP p509-p510; ECP Table 9.2, p138)**
+**Histologic changes after injury (CCP p509-510; ECP Table 9.2, p138)**
 
 | Degree | Pressure side | Tension side |
 |---|---|---|
@@ -336,7 +336,7 @@ CHAPTERS = [
 | **Greater (severe)** | **Compression of fibers with areas of hyalinization**; injury to fibroblasts and other connective tissue cells leading to **necrosis of areas of the ligament**; vascular changes; increased resorption of alveolar bone and **resorption of the tooth surface** | **Widening of the PDL, thrombosis, hemorrhage, tearing of the PDL**; **resorption of alveolar bone** |
 | **Pressure severe enough to force the root against bone** | **Necrosis of PDL and bone**; bone resorbed from viable PDL adjacent to necrotic areas and from marrow spaces: **undermining resorption** (ECP: indirect bone resorption) | -- |
 
-**Vascular timeline with greater pressure (CCP)** `[CCP p509-p510]`: within **30 minutes** impairment and stasis of blood flow; at **2 to 3 hours** vessels appear packed with erythrocytes, which start to fragment; between **1 and 7 days** disintegration of vessel walls and release of contents into the surrounding tissue; plus increased resorption of alveolar bone and of the tooth surface (CCP Figure 29-5, accommodation to lateral forces).
+**Vascular timeline with greater pressure (CCP)** `[CCP p509-510]`: within **30 minutes** impairment and stasis of blood flow; at **2 to 3 hours** vessels appear packed with erythrocytes, which start to fragment; between **1 and 7 days** disintegration of vessel walls and release of contents into the surrounding tissue; plus increased resorption of alveolar bone and of the tooth surface (CCP Figure 29-5, accommodation to lateral forces).
 
 - **Susceptible sites:** the **furcations** are the areas of the periodontium most susceptible to injury from excessive occlusal forces `[CCP p510; ECP p138]`.
 - **Biologic effect:** injury produces a **temporary depression** in mitotic activity, proliferation and differentiation of fibroblasts, collagen formation and bone formation, returning to normal after the forces dissipate `[CCP p510]`.
@@ -344,7 +344,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Stage II: Repair and Stage III: Adaptive Remodeling",
-                "content": """**Stage II: Repair** `[CCP p510-p511; ECP p137]`
+                "content": """**Stage II: Repair** `[CCP p510-511; ECP p137]`
 
 - Repair is constantly occurring in the normal periodontium; TFO **stimulates increased reparative activity**. Damaged tissues are removed and new connective tissue cells and fibers, bone and cementum are formed to restore the injured periodontium (CCP Figure 29-6: experimental occlusal trauma in rats, necrosis of marginal PDL with remodeling more apically).
 - Forces remain traumatic **only as long as the damage exceeds the reparative capacity** of the tissues.
@@ -355,13 +355,13 @@ CHAPTERS = [
 | **Central buttressing** | Within the jaw | **Endosteal cells** deposit new bone, restoring trabeculae and **reducing marrow spaces** |
 | **Peripheral buttressing** | **Facial and lingual surfaces** of the alveolar plate | Produces a **shelflike thickening ("lipping")** of the margin or a pronounced **bulge** in the contour of facial and lingual bone (CCP Figure 29-8, widened cervical PDL and changed marginal shape in rat and human autopsy) |
 
-- **Other repair findings (CCP):** **cartilage-like material** sometimes develops in the PDL space as an aftermath of trauma; **crystals from erythrocytes** have also been shown `[CCP p510-p511]`.
+- **Other repair findings (CCP):** **cartilage-like material** sometimes develops in the PDL space as an aftermath of trauma; **crystals from erythrocytes** have also been shown `[CCP p510-511]`.
 
 **Stage III: Adaptive remodeling of the periodontium** `[CCP p511; ECP p138]`
 
 - If repair cannot keep pace with the destruction caused by the occlusion, the periodontium is **remodeled** to create a structural relationship in which the forces are no longer injurious.
 - Result: a **thickened PDL, funnel shaped at the crest**; **angular bone defects with no pocket formation**; **loose teeth**; (CCP, ECP) **increased vascularization**.
-- **Histometric differentiation (CCP Figure 29-9; ECP summary)** `[CCP p511-p512; ECP p138]`: the **injury phase** shows an **increase in areas of resorption and a decrease in bone formation**; the **repair phase** shows **decreased resorption and increased bone formation**; after **adaptive remodeling**, resorption and formation **return to normal**. (The graph in CCP Figure 29-9 plots the percentage of periodontal bone surface undergoing resorption or formation on days 1, 7, 14, 28, 60 and 120 after the start of the traumatic interference in rats: resorption is highest on day 28, formation on day 60, and by day 120 the two are close together again.)
+- **Histometric differentiation (CCP Figure 29-9; ECP summary)** `[CCP p511-512; ECP p138]`: the **injury phase** shows an **increase in areas of resorption and a decrease in bone formation**; the **repair phase** shows **decreased resorption and increased bone formation**; after **adaptive remodeling**, resorption and formation **return to normal**. (The graph in CCP Figure 29-9 plots the percentage of periodontal bone surface undergoing resorption or formation on days 1, 7, 14, 28, 60 and 120 after the start of the traumatic interference in rats: resorption is highest on day 28, formation on day 60, and by day 120 the two are close together again.)
 
 **Summary table of the three stages**
 
@@ -377,9 +377,9 @@ CHAPTERS = [
 
 - Insufficient force (**hypofunction**) can also be injurious: **thinning of the PDL, atrophy of the fibers, osteoporosis of the alveolar bone and reduction in bone height**.
 - Causes: **open-bite relationship**, **absence of functional antagonists**, **unilateral chewing habits** that neglect one side of the mouth.
-- ECP MCQ key (as printed): a tooth that has lost its antagonist shows **narrowing of the PDL space** on radiograph (option b) `[ECP p142-p143]`.
+- ECP MCQ key (as printed): a tooth that has lost its antagonist shows **narrowing of the PDL space** on radiograph (option b) `[ECP p142-143]`.
 
-**Reversibility of traumatic lesions** `[CCP p511-p512; ECP p138]`
+**Reversibility of traumatic lesions** `[CCP p511-512; ECP p138]`
 
 - TFO is **reversible**. In experimental animals the teeth move away or intrude into the jaw; when the force is relieved, the tissues repair.
 - It does **not always correct itself**, so it is **not always temporary or of limited clinical significance**: the **injurious force must be relieved** for repair to occur; if teeth cannot escape from or adapt to excessive force in humans, damage **persists and worsens**.
@@ -396,7 +396,7 @@ CHAPTERS = [
                 "content": """- Three stages: **injury, repair, adaptive remodeling** `[CCP p509]`.
 - Fulcrum: junction of **middle and apical thirds** of the clinical root (single-rooted); ECP: **furcation** in multirooted teeth `[CCP p509; ECP p138]`.
 - Slight pressure: bone **resorption**, wide PDL; slight tension: fiber **elongation**, bone **apposition** `[CCP p509]`.
-- Greater pressure: **hyalinization**, necrosis; **30 min** stasis, **2-3 h** packed vessels, **1-7 days** wall breakdown `[CCP p509-p510]`.
+- Greater pressure: **hyalinization**, necrosis; **30 min** stasis, **2-3 h** packed vessels, **1-7 days** wall breakdown `[CCP p509-510]`.
 - **Undermining (indirect) resorption** when the root is forced against bone `[CCP p510]`.
 - **Furcations** most susceptible `[CCP p510]`.
 - Buttressing: **central** (endosteal, fewer marrow spaces) and **peripheral** (lipping, bulge) `[CCP p511]`.
@@ -404,7 +404,7 @@ CHAPTERS = [
 - Injury: resorption up, formation down; repair: opposite; remodeling: normal `[CCP p511]`.
 - Hypofunction: thin PDL, fiber atrophy, **osteoporosis** `[CCP p511]`.
 - Pulp effects: **not established** `[CCP p512]`.
-- ECP MCQ answers: early effect of primary TFO (d) hemorrhage and thrombosis of PDL vessels; increased force gives increase in number and thickness of trabeculae (a) `[ECP p142-p143]`."""
+- ECP MCQ answers: early effect of primary TFO (d) hemorrhage and thrombosis of PDL vessels; increased force gives increase in number and thickness of trabeculae (a) `[ECP p142-143]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Pressure and Tension Zones and the Three Stages",
@@ -419,7 +419,7 @@ CHAPTERS = [
                     ["**Slight force**", "PDL widened; bone resorbed; vessels numerous but small", "PDL fibers elongated; bone apposed; vessels enlarged"],
                     ["**Severe force**", "Compression, hyalinization, necrosis; surface resorption", "Widening, thrombosis, hemorrhage, tearing; bone resorption"],
                     ["**Extreme**", "Root forced on bone: necrosis, undermining resorption", "--"],
-                    ["**Source**", "CCP p509-p510; ECP p138", "CCP p509-p510; ECP p138"]
+                    ["**Source**", "CCP p509-510; ECP p138", "CCP p509-510; ECP p138"]
                 ]
             },
             {
@@ -440,7 +440,7 @@ CHAPTERS = [
             "Effect of slightly excessive pressure? (Answer: PDL widening, alveolar bone resorption, many small vessels [CCP p509].)",
             "Effect of slightly excessive tension? (Answer: Elongation of PDL fibers, apposition of bone, enlarged vessels [CCP p509].)",
             "What does greater pressure produce? (Answer: Compression and hyalinization, then fibroblast injury and necrosis of ligament areas [CCP p509].)",
-            "Vascular timeline under greater pressure? (Answer: 30 min stasis; 2-3 h packed fragmenting erythrocytes; 1-7 days vessel wall disintegration [CCP p509-p510].)",
+            "Vascular timeline under greater pressure? (Answer: 30 min stasis; 2-3 h packed fragmenting erythrocytes; 1-7 days vessel wall disintegration [CCP p509-510].)",
             "Effect of severe tension? (Answer: Widening, thrombosis, hemorrhage, tearing of PDL and bone resorption [CCP p510].)",
             "What is undermining resorption? (Answer: Bone resorbed from viable PDL next to necrotic areas and from marrow spaces when the root is forced against bone [CCP p510].)",
             "Which area is most susceptible to excessive occlusal force? (Answer: The furcation [CCP p510; ECP p138].)",
@@ -454,9 +454,9 @@ CHAPTERS = [
             "Histometric picture of injury versus repair? (Answer: Injury: more resorption, less formation; repair: less resorption, more formation [CCP p511].)",
             "Effects of insufficient occlusal force? (Answer: PDL thinning, fiber atrophy, osteoporosis, reduced bone height [CCP p511].)",
             "Causes of hypofunction? (Answer: Open bite, no functional antagonists, unilateral chewing [CCP p511].)",
-            "Is TFO reversible? (Answer: Yes, if the injurious force is relieved; inflammation may impair reversibility [CCP p511-p512; ECP p138].)",
+            "Is TFO reversible? (Answer: Yes, if the injurious force is relieved; inflammation may impair reversibility [CCP p511-512; ECP p138].)",
             "Effect of excessive force on the pulp? (Answer: Not established; some symptoms vanish after correction, animal reactions with heavy forces [CCP p512].)",
-            "ECP MCQ: early effect of primary TFO? (Answer: Hemorrhage and thrombosis of PDL vessels (d) [ECP p142-p143].)"
+            "ECP MCQ: early effect of primary TFO? (Answer: Hemorrhage and thrombosis of PDL vessels (d) [ECP p142-143].)"
         ]
     },
     {
@@ -466,9 +466,9 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Trauma from occlusion does not cause pockets or gingivitis and does not increase gingival fluid flow; the marginal gingiva is unaffected because its blood supply is not affected (CCP Reference, p513).",
-            "While inflammation is confined to the gingiva it is not affected by occlusal forces; once it extends into the supporting tissues it enters the zone of co-destruction (Glickman) (CCP p513; ECP Reference, p139).",
-            "Glickman: TFO alters the pathway of inflammation into the PDL, giving angular defects and infrabony pockets; Waerhaug refuted this (ECP p139-p140).",
+            "Trauma from occlusion does not cause pockets or gingivitis and does not increase gingival fluid flow; the marginal gingiva is unaffected because its blood supply is not affected (CCP p513).",
+            "While inflammation is confined to the gingiva it is not affected by occlusal forces; once it extends into the supporting tissues it enters the zone of co-destruction (Glickman) (CCP p513; ECP p139).",
+            "Glickman: TFO alters the pathway of inflammation into the PDL, giving angular defects and infrabony pockets; Waerhaug refuted this (ECP p139-140).",
             "Eastman group (squirrel monkeys) found no extra attachment loss; Gothenburg group (beagle dogs, severe inflammation, 1 year) found increased destruction (CCP p513).",
             "Removing TFO reverses bone loss substantially except in the presence of periodontitis; inflammation inhibits regeneration (CCP p513).",
             "TFO changes the shape of the alveolar crest: wider marginal PDL, narrowed septum, shelflike margin; pockets may become intrabony (CCP p513).",
@@ -533,7 +533,7 @@ CHAPTERS = [
 - In humans, force acts **alternately in opposing directions**: analysed in animals with **"jiggling forces"** (high crown plus an orthodontic appliance returning the tooth, or interproximal **wooden or elastic wedges** displacing a tooth to one side for **48 hours** then removed and repeated on the other side). ECP notes the unilateral-force studies drew criticism `[ECP p138]`.
 - Result: pressure and tension on both sides, **wider ligament, increased mobility**; **no gingival inflammation or pocket formation**; these represented different degrees of **functional adaptation to increased forces**.
 
-**Jiggling trauma plus plaque inflammation** `[CCP p513-p514]`
+**Jiggling trauma plus plaque inflammation** `[CCP p513-514]`
 
 - Plaque initiates **gingivitis** and pocket formation in the **marginal gingiva**, whereas TFO occurs in the **supporting tissues** (CCP Figure 29-10). The marginal gingiva is unaffected because its **blood supply is not affected**, even when PDL vessels are obliterated.
 - Repeatedly proved: TFO **does not cause pockets or gingivitis**, nor does it **increase gingival fluid flow**; experimental trauma in dogs does not influence **bacterial repopulation** of pockets after scaling and root planing. However, **mobile teeth in humans harbor significantly higher proportions of *Campylobacter rectus* and *Peptostreptococcus micros*** than nonmobile teeth.
@@ -560,7 +560,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
   - **Zone of co-destruction:** PDL, root cementum and alveolar bone, **coronally demarcated by the transseptal and dentoalveolar collagen fibers**; the seat of the TFO lesion; inflammation spreads **from the zone of irritation directly into the PDL**, giving **angular defects with infrabony pockets**.
 - CCP calls the same zone influenced by occlusion the **zone of co-destruction (Glickman)** `[CCP p513]`.
 
-**Waerhaug's concept (ECP)** `[ECP p139-p140]`
+**Waerhaug's concept (ECP)** `[ECP p139-140]`
 
 - From similar studies he concluded that **angular defects and infrabony pockets occur often at sites of teeth not affected by TFO**; he **refuted** the hypothesis that TFO plays a role in spreading a gingival lesion into the zone of co-destruction.
 - Loss of periodontium results from **inflammatory lesions associated with subgingival plaque**. **Angular defects occur when the subgingival plaque of one tooth has reached a more apical level than the microbiota of the neighboring tooth, and when the volume of the alveolar bone surrounding the roots is comparatively large.**
@@ -571,7 +571,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
 | **Role of TFO** | Co-destructive factor; alters the pathway of inflammation | No role in spread of gingival lesion |
 | **Angular defects and infrabony pockets** | Seen where TFO acts | Occur often at teeth **not** affected by TFO |
 | **Explanation** | Zones of irritation and co-destruction | Plaque level on neighboring teeth; volume of bone around the roots |
-| **Source** | `[ECP p139]` | `[ECP p139-p140]` |
+| **Source** | `[ECP p139]` | `[ECP p139-140]` |
 
 **Four possibilities when a tooth with gingival inflammation is exposed to trauma (ECP; CCP bullet list)** `[ECP p140; CCP p514]`
 
@@ -596,21 +596,21 @@ The conflicting results are probably due to the different methods used `[CCP p51
 - Primary goal: maintain the periodontium **in comfort and function**.
 - Options to consider: **occlusal adjustment or selective grinding**; management of **parafunctional habits with bite guards**; **splinting**; **orthodontic tooth movement**; **occlusal reconstruction**; **extraction of selected teeth** in extreme situations.
 - CCP (Science Transfer): evaluate and treat TFO as part of the overall periodontal therapy; eliminate the marginal inflammatory component `[CCP p509, p513]`.
-- ECP MCQ answers as printed: occlusal correction is done after periodontal therapy in **trauma from occlusion** (c); coronoplasty for occlusal prematurities, parafunctional habits and signs of TFO (printed key c) `[ECP p142-p143]`. (The stem lists "all of the above" as option d while the printed key reads c; recorded.)"""
+- ECP MCQ answers as printed: occlusal correction is done after periodontal therapy in **trauma from occlusion** (c); coronoplasty for occlusal prematurities, parafunctional habits and signs of TFO (printed key c) `[ECP p142-143]`. (The stem lists "all of the above" as option d while the printed key reads c; recorded.)"""
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
                 "content": """- TFO **does not cause** gingivitis, pockets or increased gingival fluid; marginal gingiva keeps its blood supply `[CCP p513]`.
 - **Zone of co-destruction** (Glickman) = PDL, cementum, bone, demarcated coronally by transseptal and dentoalveolar fibers `[ECP p139; CCP p513]`.
-- Glickman: **angular defects + infrabony pockets**; Waerhaug: they occur at **non-traumatized** teeth `[ECP p139-p140]`.
-- Waerhaug's conditions: plaque of one tooth more apical than its neighbor; large volume of bone around roots `[ECP p139-p140]`.
+- Glickman: **angular defects + infrabony pockets**; Waerhaug: they occur at **non-traumatized** teeth `[ECP p139-140]`.
+- Waerhaug's conditions: plaque of one tooth more apical than its neighbor; large volume of bone around roots `[ECP p139-140]`.
 - Eastman: no effect (10 weeks, squirrel monkeys); Gothenburg: increased destruction (1 year, beagle dogs) `[CCP p513]`.
 - Mobile teeth harbor more *C. rectus* and *P. micros* `[CCP p513]`.
 - Bone loss reverses after TFO removal except with periodontitis `[CCP p513]`.
 - Crest shape: wide marginal PDL, narrow septum, shelflike margin `[CCP p513]`.
 - Four mechanisms: pathway altered, root resorption niche, supragingival becomes subgingival, pumping effect `[CCP p514]`.
 - Goals: occlusal adjustment, bite guard, splint, orthodontics, reconstruction, extraction `[ECP p141]`.
-- MCQ answers: infrabony pocket from TFO (a); vertical or angular defects in infrabony and intrabony pockets (d); bone loss in TFO is vertical (b) `[ECP p142-p143]`."""
+- MCQ answers: infrabony pocket from TFO (a); vertical or angular defects in infrabony and intrabony pockets (d); bone loss in TFO is vertical (b) `[ECP p142-143]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Zones of Irritation and Co-destruction",
@@ -626,7 +626,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
                     ["**Angular defects and infrabony pockets**", "Seen at traumatized teeth", "Often at teeth not affected by TFO"],
                     ["**Explanation**", "Zone of irritation and zone of co-destruction", "Subgingival plaque level of neighbor teeth; bone volume around roots"],
                     ["**Support**", "--", "Prichard (1965), Manson (1976)"],
-                    ["**Source**", "ECP p139", "ECP p139-p140"]
+                    ["**Source**", "ECP p139", "ECP p139-140"]
                 ]
             },
             {
@@ -651,7 +651,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
             "What does the zone of co-destruction include? (Answer: PDL, root cementum and alveolar bone, demarcated coronally by transseptal and dentoalveolar fibers [ECP p139].)",
             "Glickman's view on the pathway of inflammation? (Answer: Abnormal force changes it so inflammation enters the PDL, giving angular defects with infrabony pockets [ECP p139].)",
             "Waerhaug's view? (Answer: Angular defects and infrabony pockets occur often at teeth not affected by TFO [ECP p139].)",
-            "When do angular defects occur per Waerhaug? (Answer: Plaque of one tooth is more apical than its neighbor and bone volume around the roots is large [ECP p139-p140].)",
+            "When do angular defects occur per Waerhaug? (Answer: Plaque of one tooth is more apical than its neighbor and bone volume around the roots is large [ECP p139-140].)",
             "Who supported Waerhaug? (Answer: Prichard (1965) and Manson (1976) [ECP p140].)",
             "Finding of the Eastman group? (Answer: Squirrel monkeys, wedging, up to 10 weeks: no increase in attachment loss [CCP p513].)",
             "Finding of the Gothenburg group? (Answer: Beagle dogs, splints, severe inflammation up to 1 year: increased destruction [CCP p513].)",
@@ -666,7 +666,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
             "TFO and peri-implant tissue? (Answer: Not established; load may raise bone density with good plaque control but overload may break down tissue with plaque [ECP p141].)",
             "Primary goal of TFO treatment? (Answer: Maintain the periodontium in comfort and function [ECP p141].)",
             "Treatment options for TFO? (Answer: Occlusal adjustment, bite guard, splinting, orthodontics, occlusal reconstruction, selective extraction [ECP p141].)",
-            "ECP MCQ: occlusal correction after periodontal therapy is done in? (Answer: Trauma from occlusion (c) [ECP p142-p143].)"
+            "ECP MCQ: occlusal correction after periodontal therapy is done in? (Answer: Trauma from occlusion (c) [ECP p142-143].)"
         ]
     },
     {
@@ -676,13 +676,13 @@ The conflicting results are probably due to the different methods used `[CCP p51
         "category": "Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Pathologic migration is tooth displacement when the balance of factors that maintain physiologic tooth position is disturbed by periodontal disease (CCP Reference, p514; ECP Reference, p140).",
+            "Pathologic migration is tooth displacement when the balance of factors that maintain physiologic tooth position is disturbed by periodontal disease (CCP p514; ECP p140).",
             "It is common, may be an early sign of disease, and occurs most frequently in the anterior region; teeth move in any direction with mobility and rotation (CCP p514; ECP p140).",
             "Migration in the occlusal or incisal direction is termed extrusion (CCP p514; ECP p140).",
             "Two major factors maintain tooth position: health and height of the periodontium, and the forces on the teeth, including lips, cheeks and tongue (CCP p514; ECP p140).",
             "The abnormality rests in the weakened periodontium; the force itself is not necessarily abnormal (CCP p516; ECP p141).",
             "Drifting differs from pathologic migration: it does not result from destruction of periodontal tissue (CCP p516; ECP p141).",
-            "Failure to replace first molars gives a characteristic pattern: molar tilt, premolar distal drift, increased overbite, labial flaring and diastemata (CCP p516-p517; ECP p141).",
+            "Failure to replace first molars gives a characteristic pattern: molar tilt, premolar distal drift, increased overbite, labial flaring and diastemata (CCP p516-517; ECP p141).",
             "Pathologic migration is an early sign of localized aggressive periodontitis: incisors drift labially, extrude and form diastemata (CCP p516)."
         ],
         "clinical_pearl": "It is important to detect migration in its early stages and prevent more serious involvement by eliminating the causative factors; even in the early stage some degree of bone loss occurs (CCP p514). Disturbed proximal contacts lead to food impaction, gingival inflammation, pocket formation, bone loss and mobility, and the occlusal disharmony then traumatizes the supporting tissues and aggravates destruction (CCP p517).",
@@ -746,7 +746,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
 
 **Factors related to occlusal forces (CCP)** `[CCP p514]`: (1) tooth morphologic features and **cuspal inclination**; (2) presence of a **full complement of teeth**; (3) physiologic tendency toward **mesial migration**; (4) nature and location of **contact point relationships**; (5) **proximal, incisal and occlusal attrition**; (6) **axial inclination** of the teeth. Alteration in any starts an interrelated sequence of changes in a tooth or group of teeth, resulting in migration. Pathologic migration therefore occurs under conditions that **weaken periodontal support, increase or modify the forces on teeth, or both**.
 
-**Weakened periodontal support** `[CCP p514-p516; ECP p141]`
+**Weakened periodontal support** `[CCP p514-516; ECP p141]`
 
 - Inflammatory destruction creates an **imbalance** between the forces maintaining position and the occlusal and muscular forces the tooth must bear; a tooth with weakened support cannot maintain its normal position and **moves away from the opposing force** unless restrained by proximal contact. The moving force may come from **occlusal contacts or tongue pressure**.
 - Forces acceptable to an intact periodontium become injurious when support is reduced, as in a tooth with abnormal proximal contacts: **abnormally located proximal contacts convert the normal anterior component of force to a wedging force that moves the tooth occlusally or incisally**; the intact periodontium withstands this, but the weakened one allows **extrusion**. As the position changes, abnormal occlusal forces **aggravate periodontal destruction and migration**.
@@ -763,7 +763,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
 - Direction: generally **mesial**, combined with **tilting or extrusion beyond the occlusal plane**; **premolars frequently drift distally** (CCP Figure 29-14, maxillary first molar tilted and extruded into a space).
 - Drifting is common but **not invariable** (CCP Figure 29-15: no drifting after 4 years' absence of mandibular teeth).
 
-**Failure to replace first molars (extreme case)** `[CCP p516-p517; ECP p141]`
+**Failure to replace first molars (extreme case)** `[CCP p516-517; ECP p141]`
 
 | # | Change |
 |---|---|
@@ -782,7 +782,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
 - **Pressure from the tongue** may cause drifting without periodontal disease or contribute to migration of teeth with reduced support (CCP Figure 29-18; ECP Figure 9.3, tongue thrusting).
 - **Pressure from granulation tissue of periodontal pockets** contributes in weakened support: teeth may return to original positions after the pockets are eliminated, but if destruction is greater on one side of a tooth, the **healing tissues tend to pull the tooth in the direction of the lesser destruction**.
 
-**Source note:** CCP calls the support "weakened periodontal support" and lists the six occlusal-force factors; ECP gives the two major factors and the same drifting and first-molar lists in shorter form `[CCP p514; ECP p140-p141]`."""
+**Source note:** CCP calls the support "weakened periodontal support" and lists the six occlusal-force factors; ECP gives the two major factors and the same drifting and first-molar lists in shorter form `[CCP p514; ECP p140-141]`."""
             },
             {
                 "title": "5. Viva Pearls & Rapid Review",
@@ -792,14 +792,14 @@ The conflicting results are probably due to the different methods used `[CCP p51
 - Two factors: **periodontal health and height**; **forces** (occlusion, lips, cheeks, tongue) `[CCP p514]`.
 - Abnormality is in the **weakened periodontium**, not necessarily the force `[CCP p516]`.
 - **Drifting** needs no periodontal destruction; direction usually **mesial**, premolars **distal** `[CCP p516]`.
-- First molar not replaced: molars tilt, premolars distal, incisors lingual, overbite up, maxillary incisors labial, anterior extrusion, diastemata `[CCP p516-p517]`.
+- First molar not replaced: molars tilt, premolars distal, incisors lingual, overbite up, maxillary incisors labial, anterior extrusion, diastemata `[CCP p516-517]`.
 - Early sign of **localized aggressive periodontitis** `[CCP p516]`.
 - Migration may continue without an antagonist: tongue, food bolus, granulation tissue `[CCP p516]`.
 - After pocket elimination, teeth may return, or be pulled to the side of lesser destruction `[CCP p517]`."""
             },
             {
                 "title": "6. Must-Draw Diagram: Consequences of an Unreplaced Lower First Molar",
-                "content": "Draw a lateral arch view showing the missing mandibular first molar, mesial tilt of the second and third molars, distal drift of the premolars, lingual drift of the lower incisors, labial flaring and extrusion of the upper incisors with diastemata and a deep overbite `[CCP p516-p517 Figures 29-16, 29-17]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw a lateral arch view showing the missing mandibular first molar, mesial tilt of the second and third molars, distal drift of the premolars, lingual drift of the lower incisors, labial flaring and extrusion of the upper incisors with diastemata and a deep overbite `[CCP p516-517 Figures 29-16, 29-17]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -831,7 +831,7 @@ The conflicting results are probably due to the different methods used `[CCP p51
             "Difference between drifting and pathologic migration? (Answer: Drifting does not result from destruction of periodontal tissues [CCP p516].)",
             "Direction of drifting into a gap? (Answer: Generally mesial with tilting or extrusion; premolars frequently drift distally [CCP p516].)",
             "Does drifting always follow missing teeth? (Answer: No, not always [CCP p516].)",
-            "What follows failure to replace a first molar? (Answer: Second and third molar tilt, distal premolar drift, lingual lower incisor tilt, increased overbite, labial upper incisors, extrusion, diastemata [CCP p516-p517].)",
+            "What follows failure to replace a first molar? (Answer: Second and third molar tilt, distal premolar drift, lingual lower incisor tilt, increased overbite, labial upper incisors, extrusion, diastemata [CCP p516-517].)",
             "What effect does molar tilting have on vertical dimension? (Answer: It decreases [CCP p516].)",
             "What happens to mandibular premolars when they drift distally? (Answer: They lose intercuspation with maxillary teeth and may tilt distally [CCP p516].)",
             "Sequence after disturbed proximal contacts? (Answer: Food impaction, gingival inflammation, pocket formation, bone loss, mobility [CCP p517].)",

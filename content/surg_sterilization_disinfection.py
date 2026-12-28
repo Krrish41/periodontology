@@ -65,7 +65,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Classification of Methods (Flowchart 53.1)",
-                "content": """`[ECP p522-p523]`
+                "content": """`[ECP p522-523]`
 
 1. **Physical:** sunlight; drying; **dry heat** (red heat, flaming, incineration, hot air oven); **moist heat** (below, at and above 100 C); **filtration**; **radiation**; ultrasonic and sonic vibrations.
 2. **Chemical, liquids:** alcohols, aldehydes, phenols, halogens, metallic salts, surface active agents, dyes.
@@ -77,7 +77,7 @@ CHAPTERS = [
                 "title": "4. Dry Heat",
                 "content": """**Principle:** denaturation of bacterial proteins, oxidative damage, and toxic effect of raised electrolytes `[ECP p523]`.
 
-| Method | How | For (ECP p523-p524) |
+| Method | How | For (ECP p523-524) |
 |---|---|---|
 | **Red heat** | Held in a Bunsen flame till red hot | Inoculating wires, loops, forceps tips, needles |
 | **Flaming** | Passed through the flame, not red hot | Glass slides, scalpels, mouths of culture tubes |
@@ -108,7 +108,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Autoclave",
-                "content": """`[ECP p525-p526]`
+                "content": """`[ECP p525-526]`
 
 - **Principle:** water boils when its vapor pressure equals that around it; raised pressure raises the boiling point.
 - **Parts:** gunmetal or stainless steel cylinder in an iron case, lid with screw clamps and asbestos washer, **discharge tap, pressure gauge, safety valve**.
@@ -151,7 +151,7 @@ CHAPTERS = [
                     ["**Rubber**", "No, except silicone", "Yes"],
                     ["**Glass, oils, powders**", "Yes", "Oils and powders go to the oven"],
                     ["**Test spore**", "Clostridium tetani, nontoxigenic", "Bacillus stearothermophilus"],
-                    ["**Source**", "ECP p523-p524", "ECP p524-p526"]
+                    ["**Source**", "ECP p523-524", "ECP p524-526"]
                 ]
             },
             {
@@ -238,7 +238,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Liquid Agents",
-                "content": """| Agent | Strength and action | Uses (ECP p526-p527) |
+                "content": """| Agent | Strength and action | Uses (ECP p526-527) |
 |---|---|---|
 | **Ethyl, isopropyl alcohol** | **60% to 70%** in water; rapid; **no** sporicidal or virucidal action | Disinfection |
 | **Formaldehyde** | **10%** aqueous formalin | Toxoid from toxin, bacterial vaccines, tissue for histology |
@@ -262,7 +262,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Gases",
-                "content": """| Gas | Facts (ECP p527-p528) |
+                "content": """| Gas | Facts (ECP p527-528) |
 |---|---|
 | **Formaldehyde** | Made by adding **potassium permanganate to formalin**; fumigates operation theatres and wards |
 | **Ethylene oxide** | Boiling point **10.7 C**; kills **all** microorganisms with viruses and spores; for plastic, rubber, respirators, heart-lung machines, sutures, dental equipment, clothing |
@@ -286,7 +286,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- ECP key: alcohol is the one listed agent that is **not sporicidal**; **bleach** is the usual laboratory protection against HIV; **evaporation** alters a disinfectant solution `[ECP p529-p530]`."""
+                "content": """- ECP key: alcohol is the one listed agent that is **not sporicidal**; **bleach** is the usual laboratory protection against HIV; **evaporation** alters a disinfectant solution `[ECP p529-530]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Agents and Spores",

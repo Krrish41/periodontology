@@ -23,7 +23,7 @@ CHAPTERS = [
         "reading_time": "10 min read",
         "key_points": [
             "Aggressive periodontitis responds unpredictably to conventional therapy; prognosis is poorer than in chronic periodontitis (CCP p733).",
-            "Prognosis depends on extent (generalized or localized), destruction at diagnosis, and control of progression (CCP p733-p734).",
+            "Prognosis depends on extent (generalized or localized), destruction at diagnosis, and control of progression (CCP p733-734).",
             "Localized disease may arrest spontaneously (\"burnout\"); generalized disease rarely does (CCP p734).",
             "Early detection is critical: preventing destruction is more predictable than regenerating lost tissue (CCP p734).",
             "Examine family members, especially younger siblings, because of familial aggregation (CCP p734).",
@@ -60,7 +60,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Prognosis",
-                "content": """Depends on three factors `[CCP p733-p734]`
+                "content": """Depends on three factors `[CCP p733-734]`
 
 1. Whether disease is **generalized or localized**.
 2. **Degree of destruction** at diagnosis.
@@ -111,7 +111,7 @@ CHAPTERS = [
                 "content": """- Materials: **bone grafts, barrier membranes, wound-healing agents**. Best defects are **vertical intrabony defects with multiple osseous walls** `[CCP p735]`.
 - Most evidence is from **chronic** periodontitis `[CCP p735]`.
 
-**Landmark case: Dodson et al.** `[CCP p735-p736]`
+**Landmark case: Dodson et al.** `[CCP p735-736]`
 
 | Step | Detail |
 |---|---|
@@ -146,7 +146,7 @@ CHAPTERS = [
                     ["**Number of teeth**", "Fewer", "More"],
                     ["**Prognosis**", "Better", "Poorer"],
                     ["**Surgical problem**", "Height discrepancy with healthy neighbor", "More teeth with advanced loss"],
-                    ["**Source**", "CCP p734-p735", "CCP p734-p735"]
+                    ["**Source**", "CCP p734-735", "CCP p734-735"]
                 ]
             },
             {
@@ -164,7 +164,7 @@ CHAPTERS = [
         "must_draw": "Vertical defect beside a healthy tooth, with the draped gingiva and residual pocket, and the same defect after grafting.",
         "viva_questions": [
             "How does aggressive periodontitis respond to conventional therapy? (Answer: Unpredictably [CCP p733].)",
-            "Name three factors that decide prognosis. (Answer: Localized or generalized extent, destruction at diagnosis, control of progression [CCP p733-p734].)",
+            "Name three factors that decide prognosis. (Answer: Localized or generalized extent, destruction at diagnosis, control of progression [CCP p733-734].)",
             "What is burnout? (Answer: Unexplained spontaneous arrest of disease, known in localized forms [CCP p734].)",
             "Which form has the poorer prognosis? (Answer: Generalized [CCP p734].)",
             "Why ask for old radiographs? (Answer: To assess the rate of progression [CCP p734].)",
@@ -186,7 +186,7 @@ CHAPTERS = [
         "category": "Special Patients and Emergencies",
         "reading_time": "13 min read",
         "key_points": [
-            "A. actinomycetemcomitans penetrates tissue and can reinfect the pocket, so systemic antibiotics are used (CCP p735-p736).",
+            "A. actinomycetemcomitans penetrates tissue and can reinfect the pocket, so systemic antibiotics are used (CCP p735-736).",
             "Box 46-1: tetracycline HCl 250 mg four times daily for at least 1 week with local mechanical therapy (CCP p738).",
             "Before surgery the antibiotic starts about 1 hour earlier; doxycycline 100 mg/day is the alternative (CCP p738).",
             "Genco: tetracycline 250 mg four times daily for 14 days every 8 weeks (CCP p737).",
@@ -195,7 +195,7 @@ CHAPTERS = [
             "Full-mouth disinfection: debridement in two appointments within 24 hours with chlorhexidine (CCP p739).",
             "Subantimicrobial-dose doxycycline restrains collagenase and gelatinase from neutrophils (CCP p740)."
         ],
-        "clinical_pearl": "Antibiotics are an adjunct. Every regimen in this chapter is given with scaling and root planing, surgery or both (CCP p736-p738).",
+        "clinical_pearl": "Antibiotics are an adjunct. Every regimen in this chapter is given with scaling and root planing, surgery or both (CCP p736-738).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -218,8 +218,8 @@ CHAPTERS = [
             },
             {
                 "title": "2. Rationale for Antibiotics",
-                "content": """- **A. actinomycetemcomitans** (Actinobacillus, now Aggregatibacter) stays in the tissue after therapy and **reinfects the pocket**. The discovery that it penetrates tissue in the late 1970s and early 1980s led to antibiotic use `[CCP p735-p736]`.
-- **Herrera (systematic review):** systemic antimicrobials with scaling and root planing beat scaling and root planing alone in attachment level, probing depth and risk of further loss. **Deep, progressive pockets** gain most `[CCP p736-p737]`.
+                "content": """- **A. actinomycetemcomitans** (Actinobacillus, now Aggregatibacter) stays in the tissue after therapy and **reinfects the pocket**. The discovery that it penetrates tissue in the late 1970s and early 1980s led to antibiotic use `[CCP p735-736]`.
+- **Herrera (systematic review):** systemic antimicrobials with scaling and root planing beat scaling and root planing alone in attachment level, probing depth and risk of further loss. **Deep, progressive pockets** gain most `[CCP p736-737]`.
 - **Haffajee (systematic review):** greater attachment gain with systemic antibiotics, similar for several types. Samples were too small to name the best drug `[CCP p738]`."""
             },
             {
@@ -236,7 +236,7 @@ CHAPTERS = [
 | Study | Regimen | Result |
 |---|---|---|
 | **Genco** | 250 mg four times daily, **14 days every 8 weeks**, with scaling and root planing | Bone loss stopped; one third of defects gained bone at up to 18 months `[CCP p737]` |
-| **Liljenberg and Lindhe** | 250 mg four times daily, 2 weeks, **modified Widman flaps**, recall monthly for 6 months then every 3 months | Faster, fuller healing; maintained at 5 years `[CCP p737-p738]` |
+| **Liljenberg and Lindhe** | 250 mg four times daily, 2 weeks, **modified Widman flaps**, recall monthly for 6 months then every 3 months | Faster, fuller healing; maintained at 5 years `[CCP p737-738]` |
 | **Barnett and Baker** | 1 g per day for 2 weeks, scaling, modified Widman flaps | Radiographic healing `[CCP p738]` |
 
 - ECP prints the same current approach: 250 mg four times daily for at least a week; doxycycline 100 mg/day; start 1 hour before surgery `[ECP p288]`."""
@@ -255,12 +255,12 @@ CHAPTERS = [
 | **A. actinomycetemcomitans** | **Metronidazole-amoxicillin**, metronidazole-ciprofloxacin, or tetracycline |
 | P. gingivalis | **Azithromycin** |
 
-- **Tetracycline resistance** in A. actinomycetemcomitans: use **amoxicillin with metronidazole** `[CCP p738-p739]`.
+- **Tetracycline resistance** in A. actinomycetemcomitans: use **amoxicillin with metronidazole** `[CCP p738-739]`.
 - Criteria for selection are not clear; decide on patient-related and disease-related factors `[CCP p738]`."""
             },
             {
                 "title": "5. Microbial Testing",
-                "content": """- **For:** identifies the pathogen and its sensitivity; useful when resistant strains are suspected `[CCP p738-p739]`.
+                "content": """- **For:** identifies the pathogen and its sensitivity; useful when resistant strains are suspected `[CCP p738-739]`.
 - **Against:** paired samples from 20 patients sent to two laboratories gave variable bacteria and variable advice. Best agreement (**80%**) was on **amoxicillin with metronidazole**. Empiric use may be sounder and more cost-effective `[CCP p739]`.
 - **Test when** a case does not respond or destruction continues despite good therapy `[CCP p739]`."""
             },
@@ -287,7 +287,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Host Modulation",
-                "content": """- Differences in host response explain much of the difference in severity `[CCP p739-p740]`.
+                "content": """- Differences in host response explain much of the difference in severity `[CCP p739-740]`.
 - **Subantimicrobial-dose doxycycline (SDD)** controls activation of **matrix metalloproteinases**, chiefly **collagenase and gelatinase**, from infiltrating cells (mainly neutrophils) and resident cells. With repeated debridement it improved generalized aggressive periodontitis; over half the patients smoked `[CCP p740]`.
 - **Flurbiprofen, indomethacin, naproxen** may reduce inflammatory mediators. More research is needed `[CCP p740]`."""
             },
@@ -328,7 +328,7 @@ CHAPTERS = [
         ],
         "must_draw": "Four-step antimicrobial ladder beside the four steps of full-mouth disinfection.",
         "viva_questions": [
-            "Why are systemic antibiotics used in aggressive periodontitis? (Answer: A. actinomycetemcomitans invades tissue and reinfects pockets [CCP p735-p736].)",
+            "Why are systemic antibiotics used in aggressive periodontitis? (Answer: A. actinomycetemcomitans invades tissue and reinfects pockets [CCP p735-736].)",
             "Give the Box 46-1 tetracycline dose. (Answer: 250 mg four times daily for at least 1 week [CCP p738].)",
             "When should it start if surgery is planned? (Answer: About 1 hour before surgery [CCP p738].)",
             "What is the doxycycline alternative? (Answer: 100 mg per day [CCP p738].)",
@@ -415,7 +415,7 @@ CHAPTERS = [
 5. Prophylaxis.
 6. Oral hygiene review. If hygiene is poor, review it and show the plaque **before** debridement.
 
-**Interval** `[CCP p740-p741]`
+**Interval** `[CCP p740-741]`
 
 | Situation | Interval |
 |---|---|
@@ -498,7 +498,7 @@ CHAPTERS = [
         "key_points": [
             "Any form of periodontitis can be refractory; it is not a separate disease entity (CCP p741).",
             "Exclude three things first: inadequate treatment, poor plaque control, endodontic infection (CCP p741).",
-            "Amoxicillin 250 mg with clavulanate 125 mg three times daily for 14 days cut attachment loss for 12 months (CCP p741-p742).",
+            "Amoxicillin 250 mg with clavulanate 125 mg three times daily for 14 days cut attachment loss for 12 months (CCP p741-742).",
             "Metronidazole 500 mg three times daily for 7 days suits T. forsythia without A. actinomycetemcomitans (CCP p742).",
             "Clindamycin 150 mg four times daily for 7 days cut active sites from 8% to 0.5% a year (CCP p742).",
             "Stop clindamycin if diarrhea develops: risk of pseudomembranous colitis (CCP p742).",
@@ -545,7 +545,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Refractory Periodontitis: Management",
-                "content": """`[CCP p741-p742]`
+                "content": """`[CCP p741-742]`
 
 1. **Frequent, intensive recall and home care** is the minimum.
 2. **Scaling and root planing** reduce bacterial mass, but major pathogens may persist.
@@ -561,7 +561,7 @@ CHAPTERS = [
                 "title": "5. Antibiotic Regimens",
                 "content": """| Drug | Regimen | Result or use |
 |---|---|---|
-| **Amoxicillin 250 mg + clavulanate 125 mg** | Three times daily, **14 days**, with scaling and root planing | Less attachment loss for at least 12 months; for gram-positive flora `[CCP p741-p742]` |
+| **Amoxicillin 250 mg + clavulanate 125 mg** | Three times daily, **14 days**, with scaling and root planing | Less attachment loss for at least 12 months; for gram-positive flora `[CCP p741-742]` |
 | **Same capsule** | Every **6 hours, 2 weeks**, with intrasulcular **10% povidone-iodine** lavage and chlorhexidine twice daily | Effect persisted at about 34 months `[CCP p742]` |
 | **Metronidazole 500 mg** | Three times daily, **7 days** | Culture positive for **T. forsythia** without A. actinomycetemcomitans `[CCP p742]` |
 | **Clindamycin HCl 150 mg** | Four times daily, **7 days**, with scaling and root planing | Active sites fell from **8% to 0.5%** per year `[CCP p742]` |
@@ -641,7 +641,7 @@ CHAPTERS = [
                     ["**Best flora**", "Susceptible gram-negative flora", "Gram-positive flora"],
                     ["**Weak against**", "A. actinomycetemcomitans, E. corrodens", "Not stated"],
                     ["**Warning**", "Pseudomembranous colitis", "Not stated here (extra: penicillin allergy)"],
-                    ["**Source**", "CCP p739, p742", "CCP p739, p741-p742"]
+                    ["**Source**", "CCP p739, p742", "CCP p739, p741-742"]
                 ]
             }
         ],
@@ -652,7 +652,7 @@ CHAPTERS = [
             "When may a case be called refractory? (Answer: When loss continues after well-executed treatment with good hygiene and no other cause [CCP p741].)",
             "When is an endodontic cause especially likely? (Answer: In localized recurrent disease [CCP p741].)",
             "Why may tetracycline fail? (Answer: Previous use has selected resistant flora [CCP p741].)",
-            "Give the amoxicillin-clavulanate regimen. (Answer: 250 mg with 125 mg three times daily for 14 days [CCP p741-p742].)",
+            "Give the amoxicillin-clavulanate regimen. (Answer: 250 mg with 125 mg three times daily for 14 days [CCP p741-742].)",
             "Give the metronidazole regimen. (Answer: 500 mg three times daily for 7 days [CCP p742].)",
             "Give the clindamycin regimen. (Answer: 150 mg four times daily for 7 days [CCP p742].)",
             "What did clindamycin achieve? (Answer: Active sites fell from 8% to 0.5% per year [CCP p742].)",

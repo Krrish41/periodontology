@@ -81,7 +81,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Periapical Radiographs",
-                "content": """`[CCP p1146-p1147]`
+                "content": """`[CCP p1146-1147]`
 
 **Advantages**
 
@@ -105,7 +105,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Panoramic Radiographs",
-                "content": """`[CCP p1147-p1148]`
+                "content": """`[CCP p1147-1148]`
 
 - **Shows:** both arches, long edentulous areas, tooth angulation, occlusal plane, **maxillary sinus, nasal cavity, mental foramen, mandibular canal**. Low dose, widely available.
 - **Limits:** no buccolingual width; **ghost shadows**; unpredictable horizontal and vertical magnification; distortion outside the **focal trough**; negative vertical beam angulation; positioning errors.
@@ -138,7 +138,7 @@ CHAPTERS = [
                     ["**Magnification**", "Unpredictable", "Average 25%, range 10% to 30%"],
                     ["**Buccolingual width**", "No", "No"],
                     ["**Best use**", "Subtle pathology, during surgery", "Screening"],
-                    ["**Source**", "CCP p1146-p1147", "CCP p1147-p1148"]
+                    ["**Source**", "CCP p1146-1147", "CCP p1147-1148"]
                 ]
             },
             {
@@ -148,7 +148,7 @@ CHAPTERS = [
                     ["**Shows**", "Buccolingual width of the mandible", "Height and width at the midline"],
                     ["**Magnification**", "Unpredictable", "Predictable"],
                     ["**Type**", "Intraoral", "Extraoral"],
-                    ["**Source**", "CCP p1146-p1147", "CCP p1146, p1148"]
+                    ["**Source**", "CCP p1146-1147", "CCP p1146, p1148"]
                 ]
             }
         ],
@@ -167,7 +167,7 @@ CHAPTERS = [
             "Where is a cephalometric film useful? (Answer: At the midline [CCP p1148].)",
             "Dose of a panoramic film? (Answer: 5 to 30 microsieverts [CCP p1146].)",
             "Dose of a full-mouth series? (Answer: 34 to 144 microsieverts [CCP p1146].)",
-            "How do periapical films help during surgery? (Answer: Guide pins show direction, depth and nearness to roots [CCP p1146-p1147].)"
+            "How do periapical films help during surgery? (Answer: Guide pins show direction, depth and nearness to roots [CCP p1146-1147].)"
         ]
     },
     {
@@ -209,7 +209,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Conventional X-Ray Tomography",
-                "content": """`[CCP p1148-p1150]`
+                "content": """`[CCP p1148-1150]`
 
 - **Principle:** the x-ray source and film are connected and **rotate around a fixed point (fulcrum)**, in **simple (linear)** or **complex (elliptic or hypocycloidal)** motion. Structures in the plane of rotation are sharp; others blur with distance.
 - **Image:** a **true cross section** perpendicular to the beam. Positioning is essential; ridge curvature is taken from **submentovertex or occlusal scout films** or models.
@@ -226,7 +226,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Computed Tomography",
-                "content": """`[CCP p1150-p1151]`
+                "content": """`[CCP p1150-1151]`
 
 1. A thin **fan-beam** rotates round the patient; each turn makes an axial slice **0.5 to 1.0 mm** wide.
 2. Overlapping slices are combined by computer into a **digital volume**.
@@ -248,7 +248,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Interactive Simulation Software",
-                "content": """`[CCP p1151-p1153]`
+                "content": """`[CCP p1151-1153]`
 
 - Uses CT or CBCT data on a personal computer, for example **SIM/Plant**. Measures bone **height, width, density and volume**.
 - Implants from a database are placed virtually: **length, width, angulation, position**.
@@ -257,7 +257,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
-                "content": """- Fan is CT, cone is CBCT, fulcrum is conventional tomography `[CCP p1148-p1151]`."""
+                "content": """- Fan is CT, cone is CBCT, fulcrum is conventional tomography `[CCP p1148-1151]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Fan Beam vs Cone Beam",
@@ -275,7 +275,7 @@ CHAPTERS = [
                     ["**Contrast resolution**", "Greater", "Limited for soft tissue"],
                     ["**Bone shape**", "Clear", "Clear"],
                     ["**Cost to patient**", "Comparable", "Comparable"],
-                    ["**Source**", "CCP p1146, p1150-p1151", "CCP p1146, p1151"]
+                    ["**Source**", "CCP p1146, p1150-1151", "CCP p1146, p1151"]
                 ]
             },
             {
@@ -287,7 +287,7 @@ CHAPTERS = [
                     ["**Artifact**", "Blurring, ghost shadows", "Ring artifacts from metal"],
                     ["**Dose**", "Limited", "High"],
                     ["**Best for**", "One or few sites", "Several sites"],
-                    ["**Source**", "CCP p1149-p1150", "CCP p1151"]
+                    ["**Source**", "CCP p1149-1150", "CCP p1151"]
                 ]
             }
         ],
@@ -319,7 +319,7 @@ CHAPTERS = [
             "Remove root fragments, cysts and residual disease first; treat sinusitis before posterior maxillary implants (CCP p1154).",
             "Mandible: canal, anterior loop, mental foramen, submandibular fossa, lingual inclination (CCP p1154).",
             "Good bone: continuous cortex and lacy, well-defined trabeculae (CCP p1156).",
-            "A panoramic film can hide a narrow or lingually inclined ridge (CCP p1156-p1157).",
+            "A panoramic film can hide a narrow or lingually inclined ridge (CCP p1156-1157).",
             "Tooth-shaped radiopaque markers are better than balls or tubes (CCP p1157).",
             "No metallic markers if CT may be used (CCP p1157).",
             "Sections must be perpendicular to the jaw curvature and parallel to the planned implant (CCP p1158)."
@@ -368,7 +368,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Step 3: Bone Quantity, Quality and Volume",
-                "content": """`[CCP p1155-p1156]`
+                "content": """`[CCP p1155-1156]`
 
 - Measure **coronoapical height, buccolingual width, mesiodistal spacing**. Resorption, defects and recent extractions make this harder. Too little bone: **augment**, or implants may not be possible.
 - A ridge may look adequate on a panoramic film yet be **less than 4 mm** wide in section.
@@ -377,7 +377,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Step 4: Relation to Teeth and Planned Implant",
-                "content": """`[CCP p1156-p1157]`
+                "content": """`[CCP p1156-1157]`
 
 - Tooth loss leads to **ridge atrophy** and, in the maxilla, **pneumatization of the sinus**. Traumatic extraction damages the buccal or lingual cortex.
 - **Lingual inclination** may be missed on a panoramic film.
@@ -400,7 +400,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Choosing the Images",
-                "content": """`[CCP p1157-p1158]`
+                "content": """`[CCP p1157-1158]`
 
 1. **Clinical examination:** cause and duration of tooth loss, traumatic extraction, old records; mucosa, teeth, occlusal plane, joint function, opening.
 2. **Screening films:** periapical; for long spans panoramic, cephalometric and occlusal.

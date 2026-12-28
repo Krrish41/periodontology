@@ -28,7 +28,7 @@ CHAPTERS = [
             "Unloaded healing: mandible 2 to 4 months, maxilla 4 to 6 months (CCP p1162).",
             "Bone loss: 1.0 to 1.5 mm in the first year, then 0.1 mm or less a year (CCP p1162).",
             "One-stage: part of the implant shows through the mucosa; no second surgery (CCP p1163).",
-            "Two-stage: preferred with simultaneous grafting or poor bone (CCP p1163-p1164)."
+            "Two-stage: preferred with simultaneous grafting or poor bone (CCP p1163-1164)."
         ],
         "clinical_pearl": "An implant is often weakest a little after surgery, not on the day itself. Primary contact remodels before secondary contact has formed, which gives the early \"dip\" in stability (CCP p1163).",
         "sections": [
@@ -53,7 +53,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Implant Geometry (Macrodesign)",
-                "content": """| Type | Placement | Stability (CCP p1160-p1161) |
+                "content": """| Type | Placement | Stability (CCP p1160-1161) |
 |---|---|---|
 | **Threaded, screw shaped** | **Rotated** into a site **slightly smaller** than the threads, by handpiece or wrench | Threads engage the walls; **superior initial stability**, precise vertical control; more widely used |
 | **Cylindrical, threadless** | **Pushed or tapped** into a site nearly the same size: **press-fit** | Vertical stability from the apical end seating on the floor of the site |
@@ -73,7 +73,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Patient Preparation",
-                "content": """`[CCP p1161-p1162]`
+                "content": """`[CCP p1161-1162]`
 
 1. Usually **office surgery under local anesthesia**; conscious sedation (oral or intravenous) if needed.
 2. Explain risks and benefits **before the day of surgery**; obtain **written informed consent**.
@@ -103,7 +103,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. One-Stage and Two-Stage Surgery",
-                "content": """`[CCP p1163-p1164]`
+                "content": """`[CCP p1163-1164]`
 
 - **One-stage (nonsubmerged):** implant or abutment **emerges through the mucoperiosteum** at placement. Either the implant has a transgingival collar (ITI, TG) or a **healing abutment** is fitted.
 - **Two-stage (submerged):** implant and **cover screw** are fully covered by the flap, and exposed later.
@@ -135,7 +135,7 @@ CHAPTERS = [
                     ["**Head of implant**", "2 to 3 mm above bone crest", "Flush with the crest"],
                     ["**Best for**", "Simple cases, easier tissue management", "Grafting, poor bone"],
                     ["**Healing**", "2 to 4 months mandible, 4 to 6 maxilla", "The same"],
-                    ["**Source**", "CCP p1163, p1171", "CCP p1163-p1164, p1171"]
+                    ["**Source**", "CCP p1163, p1171", "CCP p1163-1164, p1171"]
                 ]
             },
             {
@@ -146,7 +146,7 @@ CHAPTERS = [
                     ["**Insertion**", "Rotated", "Pushed or tapped"],
                     ["**Vertical stability**", "Threads in the walls", "Apical seating"],
                     ["**Initial stability**", "Usually superior", "Press-fit"],
-                    ["**Source**", "CCP p1160-p1161", "CCP p1160-p1161"]
+                    ["**Source**", "CCP p1160-1161", "CCP p1160-1161"]
                 ]
             }
         ],
@@ -165,7 +165,7 @@ CHAPTERS = [
             "Which jaw area has the lowest success? (Answer: The posterior maxilla [CCP p1162].)",
             "What is primary bone contact? (Answer: Press-fit contact with native bone at placement [CCP p1163].)",
             "Why does stability dip early? (Answer: Primary areas remodel before secondary contact is enough [CCP p1163].)",
-            "When is two-stage surgery preferred? (Answer: With simultaneous augmentation or poor bone [CCP p1163-p1164].)"
+            "When is two-stage surgery preferred? (Answer: With simultaneous augmentation or poor bone [CCP p1163-1164].)"
         ]
     },
     {
@@ -179,9 +179,9 @@ CHAPTERS = [
             "Remote incision with layered suturing suits extensive bone augmentation (CCP p1164).",
             "Drill order: round, 2 mm twist, pilot, 3 mm twist, countersink, with tap optional (CCP p1167).",
             "Drilling 800 to 1200 rpm with copious irrigation and a pumping motion (CCP p1167).",
-            "Tapping and insertion at 25 to 30 rpm; wide drills 500 to 600 rpm (CCP p1167-p1168).",
+            "Tapping and insertion at 25 to 30 rpm; wide drills 500 to 600 rpm (CCP p1167-1168).",
             "Leave about 3 mm between implants, 7 mm center to center (CCP p1167).",
-            "Soft bone: underprepare, do not tap. Dense bone: tap, small steps between drills (CCP p1167-p1168).",
+            "Soft bone: underprepare, do not tap. Dense bone: tap, small steps between drills (CCP p1167-1168).",
             "Tension-free closure needs release of the periosteum (CCP p1168)."
         ],
         "clinical_pearl": "The periosteum is the only layer of the flap that does not stretch. Cut it at the base of the flap and the tissue will cover the implant without tension (CCP p1168).",
@@ -219,7 +219,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Armamentarium and Drill Sequence",
-                "content": """For a standard **4.0 mm** implant `[CCP p1164-p1167]`
+                "content": """For a standard **4.0 mm** implant `[CCP p1164-1167]`
 
 | Step | Drill | Purpose |
 |---|---|---|
@@ -235,7 +235,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Speed, Cooling and Spacing",
-                "content": """`[CCP p1167-p1168]`
+                "content": """`[CCP p1167-1168]`
 
 | Action | Speed |
 |---|---|
@@ -307,7 +307,7 @@ CHAPTERS = [
                     ["**Tap**", "Prudent", "Not recommended"],
                     ["**Risk**", "Heat, implant binding", "Poor initial stability"],
                     ["**Healing**", "Shorter", "Longer"],
-                    ["**Source**", "CCP p1164, p1167-p1168", "CCP p1164, p1167-p1168"]
+                    ["**Source**", "CCP p1164, p1167-1168", "CCP p1164, p1167-1168"]
                 ]
             }
         ],
@@ -345,7 +345,7 @@ CHAPTERS = [
             "Apical displacement over periosteum lets keratinized tissue grow (CCP p1171).",
             "Check abutment seating by eye, or by a periapical film (CCP p1171).",
             "Suprastructure starts about 2 to 4 weeks after exposure (CCP p1171).",
-            "One-stage: implant head stands 2 to 3 mm above the bone crest (CCP p1171-p1172).",
+            "One-stage: implant head stands 2 to 3 mm above the bone crest (CCP p1171-1172).",
             "No direct chewing load on a one-stage implant for the first 4 to 8 weeks (CCP p1172)."
         ],
         "clinical_pearl": "Count the keratinized tissue before you punch. A punch throws tissue away; where it is scarce, move it to the facial side with a partial-thickness flap instead (CCP p1169).",
@@ -391,7 +391,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Partial-Thickness Repositioned Flap: Steps",
-                "content": """`[CCP p1169-p1171]`
+                "content": """`[CCP p1169-1171]`
 
 1. Crestal incision with about **2 mm** of keratinized tissue (the figure legend: **2 to 3 mm**); **vertical incisions** at mesial and distal ends. Preserve the **papilla** in esthetic sites.
 2. Raise a **partial-thickness** flap, leaving firm periosteum.
@@ -409,7 +409,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. One-Stage Nonsubmerged Placement",
-                "content": """`[CCP p1171-p1172]`
+                "content": """`[CCP p1171-1172]`
 
 1. **Flap:** always a **crestal incision** bisecting the keratinized tissue; vertical incisions at one or both ends if needed; **full-thickness** flaps.
 2. **Posterior:** **thin** the flaps before full reflection; may be sutured **apically** to widen keratinized tissue. **Anterior and esthetic areas: do not thin**, or the metal collar may show.
@@ -447,7 +447,7 @@ CHAPTERS = [
                     ["**Soft tissue**", "Kept thick", "Thinned posteriorly"],
                     ["**Closure**", "Tension free over the implant", "Adapted around the implant"],
                     ["**Denture**", "Must not press on the site", "Soft liner mandatory"],
-                    ["**Source**", "CCP p1168, p1171", "CCP p1171-p1172"]
+                    ["**Source**", "CCP p1168, p1171", "CCP p1171-1172"]
                 ]
             }
         ],

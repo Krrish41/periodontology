@@ -31,7 +31,7 @@ CHAPTERS = [
             "Rinse: equal parts 3% hydrogen peroxide and warm water every 2 hours, and/or 0.12% chlorhexidine twice daily (CCP p747).",
             "Second visit after 1 to 2 days; third visit about 5 days later (CCP p747)."
         ],
-        "clinical_pearl": "The danger point is the third visit. Pain has gone and the patient wants to stop, yet treatment of the chronic disease is only now beginning (CCP p747-p748).",
+        "clinical_pearl": "The danger point is the third visit. Pain has gone and the patient wants to stop, yet treatment of the chronic disease is only now beginning (CCP p747-748).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -65,7 +65,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. First Visit: Evaluation",
-                "content": """**Medical history** `[CCP p746-p747]`: recent illness, living conditions, diet, smoking, employment, hours of rest, HIV risk factors, stress and depression.
+                "content": """**Medical history** `[CCP p746-747]`: recent illness, living conditions, diet, smoking, employment, hours of rest, HIV risk factors, stress and depression.
 
 **History of the acute disease** `[CCP p747]`
 
@@ -200,7 +200,7 @@ CHAPTERS = [
         "key_points": [
             "Healing order: red craters, shiny re-epithelialized margins, normal contour and keratin, then normal gingiva (CCP p748).",
             "Normal contour may take several weeks or months (CCP p748).",
-            "A shelflike margin follows loss of interdental bone, irregular teeth or loss of the whole papilla (CCP p748-p749).",
+            "A shelflike margin follows loss of interdental bone, irregular teeth or loss of the whole papilla (CCP p748-749).",
             "No topical drug used alone is complete therapy (CCP p749).",
             "Patients given antibiotics alone may relapse when the drug is stopped (CCP p749).",
             "Vitamins B and C may support care when eating is painful; stop supplements after 2 months (CCP p749).",
@@ -241,7 +241,7 @@ CHAPTERS = [
             {
                 "title": "3. Contouring the Gingiva",
                 "content": """- Even severe necrosis often heals to normal contour, though it may take **several weeks or months** `[CCP p748]`.
-- **Shelflike margin** forms when interdental bone is lost, teeth are irregular, or the entire papilla is lost. It is unesthetic, retains plaque and favors recurrence `[CCP p748-p749]`.
+- **Shelflike margin** forms when interdental bone is lost, teeth are irregular, or the entire papilla is lost. It is unesthetic, retains plaque and favors recurrence `[CCP p748-749]`.
 - **Correct by** periodontal plastic procedures to restore tissue, or by **surgically reshaping** the gingiva (gingivoplasty in ECP) `[CCP p749; ECP p233]`.
 - Plaque control is especially important where teeth are irregular `[CCP p749]`."""
             },
@@ -264,7 +264,7 @@ CHAPTERS = [
 - Early: **liquid nutritional supplements** when eating hurts; then a natural diet as soon as possible.
 - If B and C intake was severely cut: a multivitamin with a therapeutic dose of B and C.
 - Stop supplements after **2 months**.
-- **Local procedures are the keystone.** Persistent NUG is more likely from local irritants and poor plaque control than from nutritional deficiency `[CCP p749-p750]`."""
+- **Local procedures are the keystone.** Persistent NUG is more likely from local irritants and poor plaque control than from nutritional deficiency `[CCP p749-750]`."""
             },
             {
                 "title": "6. Persistent or Recurrent Cases",
@@ -298,7 +298,7 @@ CHAPTERS = [
                     ["**Papilla**", "Refills", "Entirely lost"],
                     ["**Effect**", "Self-cleansing contour", "Plaque retention, poor esthetics"],
                     ["**Treatment**", "Plaque control", "Plastic procedure or reshaping"],
-                    ["**Source**", "CCP p748", "CCP p748-p749"]
+                    ["**Source**", "CCP p748", "CCP p748-749"]
                 ]
             },
             {
@@ -318,7 +318,7 @@ CHAPTERS = [
             "What does the shiny surface of stage 2 mean? (Answer: Re-epithelialization with reduced inflammation [CCP p748].)",
             "What marks the third stage? (Answer: Restored barrier function, including keratinization [CCP p748].)",
             "How long may normal contour take? (Answer: Several weeks or months [CCP p748].)",
-            "When does a shelflike margin form? (Answer: With loss of interdental bone or the whole papilla, or irregular teeth [CCP p748-p749].)",
+            "When does a shelflike margin form? (Answer: With loss of interdental bone or the whole papilla, or irregular teeth [CCP p748-749].)",
             "How is it corrected? (Answer: Periodontal plastic procedures or surgical reshaping [CCP p749].)",
             "Can a topical drug alone cure NUG? (Answer: No, it is only an adjunct [CCP p749].)",
             "What may follow antibiotics used alone? (Answer: Return of acute pain after the drug is stopped [CCP p749].)",
@@ -342,7 +342,7 @@ CHAPTERS = [
             "Acute care: flush with warm water, lift the flap with a scaler, swab with antiseptic, remove debris, flush again (CCP p750).",
             "Check whether an opposing tooth bites on the flap (CCP p750).",
             "Swollen and fluctuant: anteroposterior incision with a No. 15 blade (CCP p750).",
-            "Retain only if further eruption into a good functional position is likely (CCP p750-p751).",
+            "Retain only if further eruption into a good functional position is likely (CCP p750-751).",
             "Remove tissue distal to the tooth as well as the occlusal flap (CCP p751).",
             "Extract impacted third molars early to protect bone on the second molar (CCP p751)."
         ],
@@ -385,7 +385,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Retain or Extract",
-                "content": """Decide **after acute symptoms subside** `[CCP p750-p751]`
+                "content": """Decide **after acute symptoms subside** `[CCP p750-751]`
 
 - **Retain** if further eruption into a **good functional position** is likely.
 - **Extract** if not. Bone loss on the **distal surface of the second molar** is a hazard after extraction, and is greater if roots are fully formed or the patient is **older than the early 20s**. So extract partially or completely impacted third molars **as early as possible in their development** `[CCP p751]`."""
@@ -427,7 +427,7 @@ CHAPTERS = [
                     ["**Eruption outlook**", "Good functional position likely", "Unlikely"],
                     ["**Procedure**", "Flap excision", "Early removal"],
                     ["**Main concern**", "Cleansable distal site", "Bone loss distal to second molar"],
-                    ["**Source**", "CCP p750-p751", "CCP p750-p751"]
+                    ["**Source**", "CCP p750-751", "CCP p750-751"]
                 ]
             }
         ],
@@ -463,7 +463,7 @@ CHAPTERS = [
             "Everyone may receive palliative care: plaque removal, NSAID, nutrition, topical anesthetic before eating (CCP p751).",
             "Postpone periodontal therapy until acute symptoms subside (CCP p751).",
             "Refer if not resolved in 2 weeks (CCP p751).",
-            "Contagious, most of all while vesicles are present; herpetic whitlow can infect the clinician's finger (CCP p751-p753)."
+            "Contagious, most of all while vesicles are present; herpetic whitlow can infect the clinician's finger (CCP p751-753)."
         ],
         "clinical_pearl": "Ask one question first: on which day did it start? The 3-day window decides whether acyclovir is worth giving (CCP p751).",
         "sections": [
@@ -554,7 +554,7 @@ CHAPTERS = [
                     ["**Antibiotic**", "If lymphadenopathy or systemic signs", "Only against opportunistic infection"],
                     ["**Periodontal therapy**", "Superficial cleaning at once", "Postponed until symptoms subside"],
                     ["**Contagious**", "Not in this chapter", "Yes, mainly with vesicles"],
-                    ["**Source**", "CCP p746-p747", "CCP p751-p753"]
+                    ["**Source**", "CCP p746-747", "CCP p751-753"]
                 ]
             },
             {

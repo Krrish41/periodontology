@@ -22,12 +22,12 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "12 min read",
         "key_points": [
-            "Classification helps establish diagnosis, determine prognosis and facilitate treatment planning (CCP Reference, p139; ECP Reference, p69).",
+            "Classification helps establish diagnosis, determine prognosis and facilitate treatment planning (CCP p139; ECP p69).",
             "The current system is that of the 1999 International Workshop for the Classification of the Periodontal Diseases, organized by the AAP (CCP p140; ECP p70).",
             "Eight groups: gingival diseases; chronic periodontitis; aggressive periodontitis; periodontitis as a manifestation of systemic diseases; necrotizing periodontal diseases; abscesses; periodontitis associated with endodontic lesions; developmental or acquired deformities and conditions (CCP p141).",
-            "AAP 1989 had five forms: adult, early-onset, associated with systemic disease, necrotizing ulcerative and refractory (CCP p144; ECP p69-p70).",
+            "AAP 1989 had five forms: adult, early-onset, associated with systemic disease, necrotizing ulcerative and refractory (CCP p144; ECP p69-70).",
             "European Workshop 1993 had three: adult, early-onset and necrotizing (CCP p144; ECP p70).",
-            "Age 35 was an arbitrary separation in the 1989 system and has been discarded (CCP p144-p145).",
+            "Age 35 was an arbitrary separation in the 1989 system and has been discarded (CCP p144-145).",
             "1999 changes: gingival disease section added; adult became chronic; early onset became aggressive; refractory dropped as a separate entity (ECP p74).",
             "Extent: localized less than 30% of sites, generalized more than 30%; severity by clinical attachment loss (CCP p141; ECP p72)."
         ],
@@ -80,7 +80,7 @@ CHAPTERS = [
 | Adult periodontitis | Possible subgroups: high risk, normal risk, refractory periodontitis |
 | Early onset periodontitis | Localized juvenile; rapidly progressive; prepubertal (localized, generalized); periodontitis associated with systemic diseases |
 
-**World Workshop in Clinical Periodontics (AAP), 1989** `[CCP p144; ECP p69-p70]`
+**World Workshop in Clinical Periodontics (AAP), 1989** `[CCP p144; ECP p69-70]`
 
 | Form | Characteristics (CCP Table 7-1) |
 |---|---|
@@ -140,7 +140,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. AAP International Workshop 1999: Overall Classification",
-                "content": """`[CCP p141, Box 7-1; ECP p70-p73]`
+                "content": """`[CCP p141, Box 7-1; ECP p70-73]`
 
 | Group | Divisions |
 |---|---|
@@ -160,7 +160,7 @@ CHAPTERS = [
 **Answers to give**
 
 - **Severe CAL: 5 mm or more** (CCP); ECP prints more than 5 mm.
-- **Date: 1999.** The text of CCP gives the workshop as **1999** `[CCP p140, p144-p145]`; its Science Transfer box prints **1994** `[CCP p141]`. ECP gives 1999 `[ECP p70]`.
+- **Date: 1999.** The text of CCP gives the workshop as **1999** `[CCP p140, p144-145]`; its Science Transfer box prints **1994** `[CCP p141]`. ECP gives 1999 `[ECP p70]`.
 - **Endodontic lesions:** ECP names only "combined periodontic-endodontic lesions" `[ECP p72]`; CCP lists three."""
             },
             {
@@ -176,7 +176,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- **1999**, AAP, International Workshop, **eight** groups `[CCP p140-p141]`.
+                "content": """- **1999**, AAP, International Workshop, **eight** groups `[CCP p140-141]`.
 - 1989: **five** forms; 1993 European: **three** forms `[CCP p144]`.
 - **35 years** was arbitrary `[CCP p144]`.
 - LJP became localized aggressive; GJP and RPP became generalized aggressive `[CCP p145]`.
@@ -197,7 +197,7 @@ CHAPTERS = [
                     ["**Gingival disease section**", "Absent", "Absent", "Present"],
                     ["**Refractory**", "Separate form", "Not listed", "Not a separate entity"],
                     ["**Necrotizing disease**", "NUP as a form of periodontitis", "Necrotizing periodontitis", "Separate group: NUG and NUP"],
-                    ["**Source**", "CCP p144; ECP p69-p70", "CCP p144; ECP p70", "CCP p141, p144-p145; ECP p70-p74"]
+                    ["**Source**", "CCP p144; ECP p69-70", "CCP p144; ECP p70", "CCP p141, p144-145; ECP p70-74"]
                 ]
             }
         ],
@@ -206,7 +206,7 @@ CHAPTERS = [
             "Why classify periodontal diseases? (Answer: To help diagnosis, prognosis and treatment planning, and to organize and communicate knowledge [CCP p139; ECP p69].)",
             "Which classification is current in these books? (Answer: The 1999 International Workshop for the Classification of the Periodontal Diseases, organized by the AAP [CCP p140; ECP p70].)",
             "Name the eight groups. (Answer: Gingival diseases, chronic periodontitis, aggressive periodontitis, periodontitis as a manifestation of systemic diseases, necrotizing diseases, abscesses, periodontitis with endodontic lesions, developmental or acquired deformities [CCP p141].)",
-            "Forms in the 1989 AAP system? (Answer: Adult, early-onset, associated with systemic disease, necrotizing ulcerative, refractory [CCP p144; ECP p69-p70].)",
+            "Forms in the 1989 AAP system? (Answer: Adult, early-onset, associated with systemic disease, necrotizing ulcerative, refractory [CCP p144; ECP p69-70].)",
             "Forms in the European Workshop 1993? (Answer: Adult, early-onset, necrotizing [CCP p144; ECP p70].)",
             "Year of Genco's classification? (Answer: 1990 [ECP p70, p74].)",
             "Groups in Genco's classification? (Answer: Periodontitis in adults, in juveniles, with systemic involvement, and miscellaneous conditions [ECP p70].)",
@@ -228,16 +228,16 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "13 min read",
         "key_points": [
-            "Gingivitis associated with dental plaque is the most common form of gingival disease (CCP Reference, p140).",
-            "Plaque-induced gingivitis may occur on a periodontium with no attachment loss or with previous loss that is stable and not progressing (CCP p140-p141; ECP Reference, p70-p71).",
+            "Gingivitis associated with dental plaque is the most common form of gingival disease (CCP p140).",
+            "Plaque-induced gingivitis may occur on a periodontium with no attachment loss or with previous loss that is stable and not progressing (CCP p140-141; ECP p70-71).",
             "Four plaque-induced groups: plaque only; modified by systemic factors; by medications; by malnutrition (CCP p142; ECP p71).",
-            "Eight non-plaque-induced groups: bacterial, viral, fungal, genetic, systemic conditions, traumatic, foreign body reactions, not otherwise specified (CCP p142; ECP p71-p72).",
+            "Eight non-plaque-induced groups: bacterial, viral, fungal, genetic, systemic conditions, traumatic, foreign body reactions, not otherwise specified (CCP p142; ECP p71-72).",
             "Specific bacteria: Neisseria gonorrhoeae, Treponema pallidum, Streptococcus species (CCP p142; ECP p71).",
             "Most common viruses are the herpesviruses; most common oral fungal infection is candidiasis (CCP p143).",
-            "Linear gingival erythema is listed under fungal origin (CCP p142-p143; ECP p72).",
-            "Traumatic lesions are factitious, iatrogenic or accidental; and chemical, physical or thermal (CCP p142-p143; ECP p72)."
+            "Linear gingival erythema is listed under fungal origin (CCP p142-143; ECP p72).",
+            "Traumatic lesions are factitious, iatrogenic or accidental; and chemical, physical or thermal (CCP p142-143; ECP p72)."
         ],
-        "clinical_pearl": "Bleeding, inflamed gingiva around a treated tooth with old bone loss is gingivitis on a reduced periodontium, not periodontitis, provided longitudinal records show that attachment is stable (CCP p140-p141).",
+        "clinical_pearl": "Bleeding, inflamed gingiva around a treated tooth with old bone loss is gingivitis on a reduced periodontium, not periodontitis, provided longitudinal records show that attachment is stable (CCP p140-141).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -267,13 +267,13 @@ CHAPTERS = [
 
 It has also been observed on periodontitis-affected teeth that **previously lost attachment** but were stabilized by therapy; inflammation recurs without further attachment loss `[CCP p140]`.
 
-> **Plaque-induced gingivitis:** "plaque-induced gingivitis may occur on a periodontium with no attachment loss or on a periodontium with previous attachment loss that is stable and not progressing." `[CCP p140-p141]`
+> **Plaque-induced gingivitis:** "plaque-induced gingivitis may occur on a periodontium with no attachment loss or on a periodontium with previous attachment loss that is stable and not progressing." `[CCP p140-141]`
 
 - For this diagnosis **longitudinal records** of periodontal status, including clinical attachment levels, should be available `[CCP p141]`."""
             },
             {
                 "title": "3. Dental Plaque-Induced Gingival Diseases (Box 7-2)",
-                "content": """`[CCP p142; ECP p70-p71]`
+                "content": """`[CCP p142; ECP p70-71]`
 
 | Group | Divisions |
 |---|---|
@@ -289,7 +289,7 @@ It has also been observed on periodontitis-affected teeth that **previously lost
 - Endocrine changes (puberty, menstrual cycle, pregnancy, diabetes) exacerbate the inflammatory response to plaque through effects on **cellular and immunologic functions**. Most apparent in **pregnancy**, even with **low levels of plaque**.
 - **Leukemia** disturbs the balance of immunologically competent white cells. Gingival **enlargement and bleeding**, with swollen, spongy tissue from excessive infiltration of blood cells.
 
-**III. Medications** `[CCP p142-p143]`
+**III. Medications** `[CCP p142-143]`
 
 | Group | Drugs |
 |---|---|
@@ -298,14 +298,14 @@ It has also been observed on periodontitis-affected teeth that **previously lost
 | Calcium channel blockers | Nifedipine, verapamil, diltiazem |
 
 - Development and severity are **patient specific** and may be influenced by uncontrolled plaque.
-- **Printed note:** CCP lists sodium valproate within the sentence on calcium channel blockers `[CCP p142-p143]`; it is an anticonvulsant (Extra, not stated in the source).
+- **Printed note:** CCP lists sodium valproate within the sentence on calcium channel blockers `[CCP p142-143]`; it is an anticonvulsant (Extra, not stated in the source).
 - **Oral contraceptives:** higher incidence of inflammation and enlargement in premenopausal women; may be **reversed by stopping** the drug `[CCP p143]`.
 
 **IV. Malnutrition** `[CCP p143]`: **bright-red, swollen, bleeding gingiva** in severe ascorbic acid (vitamin C) deficiency or **scurvy**. Little scientific evidence supports a role for specific nutritional deficiencies in humans."""
             },
             {
                 "title": "4. Non-Plaque-Induced Gingival Lesions: Classification",
-                "content": """`[CCP p142; ECP p71-p72]`
+                "content": """`[CCP p142; ECP p71-72]`
 
 | Group | Divisions |
 |---|---|
@@ -353,7 +353,7 @@ These lesions are **rare**, and are observed in **lower socioeconomic groups, de
             {
                 "title": "7. Viva Pearls & Rapid Review",
                 "content": """- Plaque-induced **4** groups; non-plaque-induced **8** groups `[CCP p142]`.
-- Gingivitis **can** exist on a reduced but stable periodontium `[CCP p140-p141]`.
+- Gingivitis **can** exist on a reduced but stable periodontium `[CCP p140-141]`.
 - **Linear gingival erythema** = fungal group `[CCP p142]`.
 - **Amalgam tattoo** = foreign body reaction `[CCP p143]`.
 - **Pregnancy** shows the endocrine effect best `[CCP p142]`.
@@ -361,7 +361,7 @@ These lesions are **rare**, and are observed in **lower socioeconomic groups, de
             },
             {
                 "title": "8. Must-Draw Diagram: Gingival Disease Tree",
-                "content": "Draw 'gingival diseases' dividing into plaque-induced (four groups) and non-plaque-induced (eight groups), with one example for each `[CCP p142; ECP p70-p72]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw 'gingival diseases' dividing into plaque-induced (four groups) and non-plaque-induced (eight groups), with one example for each `[CCP p142; ECP p70-72]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -374,14 +374,14 @@ These lesions are **rare**, and are observed in **lower socioeconomic groups, de
                     ["**Groups**", "Four", "Eight"],
                     ["**Role of systemic factors**", "Modify the response to plaque", "Produce the lesion"],
                     ["**Example**", "Pregnancy gingivitis", "Primary herpetic gingivostomatitis"],
-                    ["**Source**", "CCP p140-p143; ECP p70-p71", "CCP p142-p143; ECP p71-p72"]
+                    ["**Source**", "CCP p140-143; ECP p70-71", "CCP p142-143; ECP p71-72"]
                 ]
             }
         ],
         "must_draw": "Classification tree of gingival diseases: four plaque-induced groups and eight non-plaque-induced groups with examples.",
         "viva_questions": [
             "What is the most common gingival disease? (Answer: Gingivitis associated with dental plaque [CCP p140].)",
-            "Can gingivitis occur where there was attachment loss? (Answer: Yes, if the previous loss is stable and not progressing [CCP p140-p141; ECP p70-p71].)",
+            "Can gingivitis occur where there was attachment loss? (Answer: Yes, if the previous loss is stable and not progressing [CCP p140-141; ECP p70-71].)",
             "What records are needed for that diagnosis? (Answer: Longitudinal records including clinical attachment levels [CCP p141].)",
             "Four groups of plaque-induced gingival disease? (Answer: Plaque only, modified by systemic factors, by medications, by malnutrition [CCP p142; ECP p71].)",
             "Endocrine-associated gingivitis? (Answer: Puberty, menstrual cycle, pregnancy, diabetes mellitus [CCP p142; ECP p71].)",
@@ -407,13 +407,13 @@ These lesions are **rare**, and are observed in **lower socioeconomic groups, de
         "category": "Classification and Epidemiology",
         "reading_time": "13 min read",
         "key_points": [
-            "Clinically detectable attachment loss distinguishes periodontitis from gingivitis (CCP Reference, p144).",
+            "Clinically detectable attachment loss distinguishes periodontitis from gingivitis (CCP p144).",
             "Continued bleeding on probing at sequential visits is a reliable indicator of inflammation and of potential attachment loss (CCP p144).",
-            "Chronic periodontitis is the most common form; destruction is consistent with local factors (CCP p145-p146).",
+            "Chronic periodontitis is the most common form; destruction is consistent with local factors (CCP p145-146).",
             "Aggressive periodontitis: healthy patient, rapid loss, deposits inconsistent with severity, familial aggregation (CCP p146).",
             "Localized aggressive: circumpubertal, robust antibody; generalized: usually under 30, at least three other teeth, poor antibody (CCP p146).",
-            "Systemic diseases are hematologic (acquired neutropenia, leukemias) or genetic (Down, Papillon-Lefevre, Chediak-Higashi and others) (CCP p146; ECP Reference, p72).",
-            "NUG and NUP are one group with tissue necrosis; NUP has attachment and bone loss (CCP p146-p147).",
+            "Systemic diseases are hematologic (acquired neutropenia, leukemias) or genetic (Down, Papillon-Lefevre, Chediak-Higashi and others) (CCP p146; ECP p72).",
+            "NUG and NUP are one group with tissue necrosis; NUP has attachment and bone loss (CCP p146-147).",
             "HIV patients with NUP are 20.8 times more likely to have CD4+ counts below 200 cells/mm3 (CCP p147)."
         ],
         "clinical_pearl": "Local destruction in a diabetic with abundant plaque and calculus is 'chronic periodontitis modified by diabetes mellitus'. Reserve 'periodontitis as a manifestation of systemic disease' for cases where the systemic condition is the major factor and large deposits are not evident (CCP p145).",
@@ -441,7 +441,7 @@ These lesions are **rare**, and are observed in **lower socioeconomic groups, de
             },
             {
                 "title": "2. Definition and Distinguishing Feature",
-                "content": """**Periodontitis** `[CCP p143-p144]`
+                "content": """**Periodontitis** `[CCP p143-144]`
 > "an inflammatory disease of the supporting tissues of the teeth caused by specific microorganisms or groups of specific microorganisms, resulting in progressive destruction of the periodontal ligament and alveolar bone with pocket formation, recession, or both."
 
 - **Distinguishing feature:** clinically detectable **attachment loss**, often with pocket formation and changes in density and height of alveolar bone `[CCP p144]`.
@@ -490,7 +490,7 @@ These lesions are **rare**, and are observed in **lower socioeconomic groups, de
 | **Robust** serum antibody response | **Poor** serum antibody response |
 | -- | Pronounced **episodic** destruction |
 
-`[CCP p145-p146]`
+`[CCP p145-146]`
 
 - ECP grades the localized form as **slight, moderate or severe** `[ECP p72]`."""
             },
@@ -561,7 +561,7 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
             },
             {
                 "title": "9. Must-Draw Diagram: Diagnostic Pathway",
-                "content": "Draw a decision path: inflamed gingiva; attachment loss present or absent; necrosis; systemic disease as major factor; deposits consistent with destruction; ending in gingivitis, necrotizing disease, systemic, chronic or aggressive periodontitis `[CCP p140-p147]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a decision path: inflamed gingiva; attachment loss present or absent; necrosis; systemic disease as major factor; deposits consistent with destruction; ending in gingivitis, necrotizing disease, systemic, chronic or aggressive periodontitis `[CCP p140-147]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -575,7 +575,7 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
                     ["**Microbes**", "Variable pattern", "Often A. actinomycetemcomitans"],
                     ["**Family history**", "Not listed", "Familial aggregation"],
                     ["**Systemic health**", "May be modified by diabetes or HIV", "Otherwise healthy"],
-                    ["**Source**", "CCP p145-p146", "CCP p145-p146"]
+                    ["**Source**", "CCP p145-146", "CCP p145-146"]
                 ]
             },
             {
@@ -591,11 +591,11 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
         ],
         "must_draw": "Decision path from inflamed gingiva through attachment loss, necrosis, systemic disease and local deposits to the 1999 diagnosis.",
         "viva_questions": [
-            "Define periodontitis. (Answer: An inflammatory disease of the supporting tissues of the teeth caused by specific microorganisms or groups of them, resulting in progressive destruction of the periodontal ligament and alveolar bone with pocket formation, recession, or both [CCP p143-p144].)",
+            "Define periodontitis. (Answer: An inflammatory disease of the supporting tissues of the teeth caused by specific microorganisms or groups of them, resulting in progressive destruction of the periodontal ligament and alveolar bone with pocket formation, recession, or both [CCP p143-144].)",
             "What separates periodontitis from gingivitis? (Answer: Clinically detectable attachment loss [CCP p144].)",
             "Why measure attachment level and not only pocket depth? (Answer: Recession may mask progression [CCP p144].)",
             "Most common form of periodontitis? (Answer: Chronic periodontitis [CCP p145].)",
-            "Is chronic periodontitis limited to adults? (Answer: No, it can occur in children [CCP p145-p146].)",
+            "Is chronic periodontitis limited to adults? (Answer: No, it can occur in children [CCP p145-146].)",
             "Three primary differences of aggressive periodontitis? (Answer: Rapid progression in a healthy person, no large deposits, family history [CCP p145].)",
             "Which mediators do hyperresponsive macrophages produce? (Answer: Prostaglandin E2 and interleukin-1 [CCP p146].)",
             "Antibody response in localized and generalized aggressive forms? (Answer: Robust and poor respectively [CCP p146].)",
@@ -618,10 +618,10 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
         "category": "Classification and Epidemiology",
         "reading_time": "10 min read",
         "key_points": [
-            "Periodontal abscess is a localized purulent infection of periodontal tissues, classified by tissue of origin: gingival, periodontal, pericoronal (CCP Reference, p141, p147).",
+            "Periodontal abscess is a localized purulent infection of periodontal tissues, classified by tissue of origin: gingival, periodontal, pericoronal (CCP p141, p147).",
             "Endodontic-periodontal, periodontal-endodontic and combined lesions are classified by the sequence of the disease process (CCP p147).",
             "Control the endodontic infection before definitive periodontal management (CCP p147).",
-            "Tooth-related factors: anatomic factors, restorations or appliances, root fractures, cervical root resorption and cemental tears (CCP p148; ECP Reference, p72).",
+            "Tooth-related factors: anatomic factors, restorations or appliances, root fractures, cervical root resorption and cemental tears (CCP p148; ECP p72).",
             "Cervical enamel projections: 15% to 24% of mandibular and 9% to 25% of maxillary molars (CCP p147).",
             "Palatogingival grooves: 8.5% of individuals, mainly maxillary incisors (CCP p148).",
             "A restoration impinging on the biologic width causes inflammation and attachment loss at a more apical level (CCP p148).",
@@ -698,11 +698,11 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
 | **Root fractures** | From trauma, restorative or endodontic procedures | Plaque migrates apically along a fracture that originates coronal to the attachment |
 | **Cervical root resorption, cemental tears** | Lesions of the root surface | Bacteria migrate subgingivally if the lesion communicates with the oral cavity |
 
-`[CCP p147-p148; list also ECP p72]`"""
+`[CCP p147-148; list also ECP p72]`"""
             },
             {
                 "title": "5. Mucogingival Deformities and Occlusal Trauma (Box 7-4)",
-                "content": """`[CCP p148; ECP p72-p73]`
+                "content": """`[CCP p148; ECP p72-73]`
 
 | Around teeth | On edentulous ridges |
 |---|---|
@@ -759,7 +759,7 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
             "How do open contacts cause bone loss? (Answer: Most probably through food impaction [CCP p148].)",
             "What happens when a restoration invades the biologic width? (Answer: Inflammation, attachment and bone loss, and a new attachment at a more apical level [CCP p148].)",
             "Define mucogingival surgery. (Answer: Periodontal surgical procedures designed to correct defects in the morphology, position and/or amount of gingiva [CCP p148].)",
-            "Name five mucogingival conditions around teeth. (Answer: Recession, lack of keratinized gingiva, decreased vestibular depth, aberrant frenum or muscle position, gingival excess [CCP p148; ECP p72-p73].)",
+            "Name five mucogingival conditions around teeth. (Answer: Recession, lack of keratinized gingiva, decreased vestibular depth, aberrant frenum or muscle position, gingival excess [CCP p148; ECP p72-73].)",
             "What does gingival excess include? (Answer: Pseudopocket, inconsistent gingival margin, excessive gingival display, gingival enlargement [CCP p148; ECP p73].)",
             "Types of occlusal trauma? (Answer: Primary and secondary [CCP p148; ECP p73].)",
             "Why correct ridge deformities? (Answer: To restore form and function before prosthetic replacement or implants [CCP p148].)"

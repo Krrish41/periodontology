@@ -23,13 +23,13 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Microsurgery refines surgical technique by increasing visual acuity with a microscope at magnifications exceeding 10x (CCP Reference, p1070).",
+            "Microsurgery refines surgical technique by increasing visual acuity with a microscope at magnifications exceeding 10x (CCP p1070).",
             "Loupes are of three Keplerian types in CCP: simple, compound and prism telescopic (CCP p1071).",
-            "Dental loupes range from 1.5x to 6x; below 3x is usually inadequate and above 4x is impractical (CCP p1071-p1072).",
+            "Dental loupes range from 1.5x to 6x; below 3x is usually inadequate and above 4x is impractical (CCP p1071-1072).",
             "Microscopes use Galilean optics with parallel axes, so the eyes do not converge or tire (CCP p1072).",
             "Coaxial lighting gives no shadows, even in deep pockets (CCP p1072).",
             "Incisions are made at 90 degrees and closed as butt joints (CCP p1073).",
-            "Microsutures: 6-0 to 9-0 in CCP, 7-0 to 10-0 in ECP (CCP p1073; ECP Reference, p534).",
+            "Microsutures: 6-0 to 9-0 in CCP, 7-0 to 10-0 in ECP (CCP p1073; ECP p534).",
             "Apotheker and Jako first introduced the microscope to dentistry (ECP p543)."
         ],
         "clinical_pearl": "More magnification is not always better: field of view and depth of focus fall as magnification rises, more so with loupes than with microscopes (CCP p1070).",
@@ -71,9 +71,9 @@ CHAPTERS = [
             },
             {
                 "title": "3. Magnifying Loupes",
-                "content": """Loupes are two monocular telescopes side by side, with lenses that **converge** on the field: a **Keplerian** system `[CCP p1070-p1071]`. The eyes must converge, so prolonged use can cause eyestrain, fatigue and even pathologic vision changes `[CCP p1071]`.
+                "content": """Loupes are two monocular telescopes side by side, with lenses that **converge** on the field: a **Keplerian** system `[CCP p1070-1071]`. The eyes must converge, so prolonged use can cause eyestrain, fatigue and even pathologic vision changes `[CCP p1071]`.
 
-| Type | Construction | Limits and merits (CCP p1071-p1072) |
+| Type | Construction | Limits and merits (CCP p1071-1072) |
 |---|---|---|
 | **Simple** | Pair of single **meniscus** lenses, two refracting surfaces each | Impractical beyond **1.5x**; spherical and chromatic aberration distorts shape and color |
 | **Compound** | Several lenses with **air spaces** between them | Better working distance and depth of field; can be **achromatic**; inefficient above **3x** |
@@ -87,7 +87,7 @@ CHAPTERS = [
 | Point | CCP | ECP |
 |---|---|---|
 | Range | Dental loupes 1.5x-6x `[p1071]` | Prism loupes about 1.5x-6x `[p533]` |
-| Working choice | Below 3x inadequate; above 4x impractical; prism **4x** is adequate for some procedures `[p1071-p1072]` | Dentists 2.5x-3.5x; periodontists prefer **3.5x-4.5x** `[p533]` |
+| Working choice | Below 3x inadequate; above 4x impractical; prism **4x** is adequate for some procedures `[p1071-1072]` | Dentists 2.5x-3.5x; periodontists prefer **3.5x-4.5x** `[p533]` |
 | Types | Simple, compound, prism `[p1071]` | Adds **Galilean** loupes; says simple, compound and Galilean have no practical application in dentistry `[p533]`, yet its MCQ lists simple, compound and prism as commonly used `[p543 MCQ 15]` |"""
             },
             {
@@ -164,12 +164,12 @@ CHAPTERS = [
             {
                 "title": "9. Viva Pearls & Rapid Review",
                 "content": """- True microsurgery: **over 10x** `[CCP p1070]`.
-- Loupes converge (**Keplerian**); microscopes are parallel (**Galilean**) `[CCP p1071-p1072]`.
+- Loupes converge (**Keplerian**); microscopes are parallel (**Galilean**) `[CCP p1071-1072]`.
 - First microscope in dentistry: **Apotheker and Jako** `[ECP p543 MCQ 12]`."""
             },
             {
                 "title": "10. Must-Draw Diagram: Loupes and Microscope",
-                "content": "Draw the converging sight lines of loupes beside the parallel axes of the microscope, with a scale of magnification from 1.5x to over 10x `[CCP p1070-p1072]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the converging sight lines of loupes beside the parallel axes of the microscope, with a scale of magnification from 1.5x to over 10x `[CCP p1070-1072]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -183,7 +183,7 @@ CHAPTERS = [
                     ["**Light**", "Often needs a headlamp", "Coaxial, no shadows"],
                     ["**Training**", "Simpler", "Needs training and practice"],
                     ["**Documentation**", "Not described", "Camera or video by beam splitter"],
-                    ["**Source**", "`[CCP p1070-p1072]`", "`[CCP p1072-p1073; ECP p533-p534]`"]
+                    ["**Source**", "`[CCP p1070-1072]`", "`[CCP p1072-1073; ECP p533-534]`"]
                 ]
             }
         ],
@@ -217,11 +217,11 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "15 min read",
         "key_points": [
-            "Laser: light amplification by stimulated emission of radiation (CCP Reference, p1075; ECP Reference, p539).",
+            "Laser: light amplification by stimulated emission of radiation (CCP p1075; ECP p539).",
             "Maiman built the first laser, a ruby laser, in 1960 (CCP p1075; ECP p539).",
             "Laser light is monochromatic, coherent and collimated (CCP p1075; ECP p539).",
             "Tissue reflects, scatters, absorbs or transmits laser energy (CCP p1075).",
-            "CO2, Nd:YAG and diode lasers suit soft tissue; on root or bone they carbonize and cause thermal damage (CCP p1075-p1076).",
+            "CO2, Nd:YAG and diode lasers suit soft tissue; on root or bone they carbonize and cause thermal damage (CCP p1075-1076).",
             "Er:YAG and Er,Cr:YSGG have the highest absorption in water and work on soft and hard tissue (CCP p1076).",
             "The wavelength determines a laser's characteristics (CCP p1075).",
             "Patient, operator and assistant must all wear eyewear specific to the wavelength (CCP p1077)."
@@ -265,7 +265,7 @@ CHAPTERS = [
                 "content": """- An excited atom emits a photon, which **stimulates** release of another. The result is a beam not found in nature `[CCP p1075]`, `[ECP p539]`.
 - Lasers convert electromagnetic energy into **thermal** energy `[ECP p539]`.
 
-| Property | Meaning (ECP p539-p540) |
+| Property | Meaning (ECP p539-540) |
 |---|---|
 | **Monochromatic** | One wavelength, one color; visible or invisible |
 | **Collimated** (directional) | Parallel rays, low divergence, constant shape and size |
@@ -357,7 +357,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Use in Periodontal Therapy",
-                "content": """**CO2, Nd:YAG and diode** `[CCP p1075-p1076]`
+                "content": """**CO2, Nd:YAG and diode** `[CCP p1075-1076]`
 
 - Excellent soft tissue ablation and hemostasis: **gingivectomy, frenectomy**, removal of melanin and metal tattoos.
 - On root or bone: **carbonization** and major thermal damage.
@@ -435,7 +435,7 @@ CHAPTERS = [
                     ["**Absorption in water**", "Lower", "Highest of all dental lasers"],
                     ["**On root and bone**", "Carbonization, thermal damage", "Promising; needs more research"],
                     ["**Typical use**", "Gingivectomy, frenectomy, depigmentation", "Root scaling, osseous and implant uses"],
-                    ["**Source**", "`[CCP p1075-p1076]`", "`[CCP p1076]`"]
+                    ["**Source**", "`[CCP p1075-1076]`", "`[CCP p1076]`"]
                 ]
             }
         ],
@@ -471,10 +471,10 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "7 min read",
         "key_points": [
-            "Langer and Vacanti proposed tissue engineering in the 1980s (ECP Reference, p532).",
+            "Langer and Vacanti proposed tissue engineering in the 1980s (ECP p532).",
             "Tissues are made outside the body and implanted to restore lost function (ECP p532).",
             "Four requirements: cells, scaffolds, signaling molecules and blood supply (ECP p532).",
-            "The original triad did not include blood supply (ECP p542-p543).",
+            "The original triad did not include blood supply (ECP p542-543).",
             "Three approaches: cell-based, scaffold-based and gene-based (ECP p532).",
             "Gene transfer uses viral or nonviral vectors, in vivo or ex vivo (ECP p533).",
             "Cell sheets are grown on temperature-sensitive plates, commonly of PIPAAm (ECP p533).",
@@ -513,7 +513,7 @@ CHAPTERS = [
 3. **Signaling molecules**
 4. **Blood supply**
 
-- The **original triad** was cells, scaffolds and signaling molecules; blood supply was **not** part of it `[ECP p542-p543 MCQ 6]`."""
+- The **original triad** was cells, scaffolds and signaling molecules; blood supply was **not** part of it `[ECP p542-543 MCQ 6]`."""
             },
             {
                 "title": "3. Cell-Based Therapy",
@@ -534,7 +534,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Scaffold-Based Therapy and Cell Sheets",
-                "content": """**Scaffold** `[ECP p532-p533]`: creates and maintains space for cell growth and tissue ingrowth. It supports cell colonization, migration, growth and differentiation.
+                "content": """**Scaffold** `[ECP p532-533]`: creates and maintains space for cell growth and tissue ingrowth. It supports cell colonization, migration, growth and differentiation.
 
 **Multiphasic scaffold** `[ECP p533]`
 
@@ -570,12 +570,12 @@ CHAPTERS = [
             {
                 "title": "7. Viva Pearls & Rapid Review",
                 "content": """- **Langer and Vacanti** `[ECP p532]`.
-- Triad plus blood supply = **four** requirements `[ECP p532]`, `[ECP p542-p543]`.
+- Triad plus blood supply = **four** requirements `[ECP p532]`, `[ECP p542-543]`.
 - Lower the temperature to lift the **cell sheet** `[ECP p533]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Requirements and Approaches",
-                "content": "Draw the four requirements around the regenerated tissue, with the three approaches and in vivo and ex vivo gene transfer `[ECP p532-p533, Figure 54.1]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the four requirements around the regenerated tissue, with the three approaches and in vivo and ex vivo gene transfer `[ECP p532-533, Figure 54.1]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -617,7 +617,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "7 min read",
         "key_points": [
-            "PRP is the first generation and PRF the second (ECP Reference, p537-p538).",
+            "PRP is the first generation and PRF the second (ECP p537-538).",
             "PRP was first developed by Whitman et al. (1974), as printed, for oral surgery (ECP p538).",
             "PRF was first developed by Choukroun et al. (ECP p538).",
             "Both work by degranulation of platelet alpha granules, which hold growth factors (ECP p538).",
@@ -671,7 +671,7 @@ CHAPTERS = [
 | **First** | **Platelet-rich plasma (PRP)**: "an autologous concentrate of human platelets in plasma" | Whitman et al., 1974 as printed | **Needed**, to avoid premature activation and degranulation |
 | **Second** | **Platelet-rich fibrin (PRF)** | Choukroun et al. | **Not needed** |
 
-`[ECP p537-p538]`"""
+`[ECP p537-538]`"""
             },
             {
                 "title": "4. Preparation of PRP",
@@ -707,7 +707,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Clinical Applications",
-                "content": """`[ECP p538-p539]`. Platelet concentrates enhance **osteoprogenitor cells** in native bone and grafts.
+                "content": """`[ECP p538-539]`. Platelet concentrates enhance **osteoprogenitor cells** in native bone and grafts.
 
 - Sinus lift procedures
 - Horizontal and vertical ridge augmentation
@@ -752,13 +752,13 @@ CHAPTERS = [
                     ["**Centrifugation**", "Two: soft, then hard", "One: 3,000 rpm, 10 minutes"],
                     ["**Activator**", "Bovine thrombin and calcium chloride", "None described"],
                     ["**Form**", "Gel", "Firm clot or membrane"],
-                    ["**Source**", "`[ECP p537-p538]`", "`[ECP p538-p539]`"]
+                    ["**Source**", "`[ECP p537-538]`", "`[ECP p538-539]`"]
                 ]
             }
         ],
         "must_draw": "PRP and PRF tubes with three labelled layers, percentages and spin details.",
         "viva_questions": [
-            "Classify platelet concentrates. (Answer: First generation, PRP; second generation, PRF [ECP p537-p538].)",
+            "Classify platelet concentrates. (Answer: First generation, PRP; second generation, PRF [ECP p537-538].)",
             "What is PRP? (Answer: An autologous concentrate of human platelets in plasma [ECP p537].)",
             "Who first developed PRP? (Answer: Whitman et al. for oral surgical procedures [ECP p538].)",
             "Who first developed PRF? (Answer: Choukroun et al. [ECP p538].)",
@@ -772,7 +772,7 @@ CHAPTERS = [
             "How is PRF prepared? (Answer: 10 mL of blood is spun at 3,000 rpm for 10 minutes without anticoagulant [ECP p538].)",
             "Which layer of the tube is PRF? (Answer: The middle layer [ECP p538].)",
             "How is a PRF membrane made? (Answer: By squeezing the PRF clot [ECP p538].)",
-            "Give two periodontal uses. (Answer: Intrabony and furcation defects, and soft tissue grafts [ECP p538-p539].)",
+            "Give two periodontal uses. (Answer: Intrabony and furcation defects, and soft tissue grafts [ECP p538-539].)",
             "Give two limitations of PRF. (Answer: Limited volume, and tissue banks are unfeasible [ECP p539].)"
         ]
     },
@@ -783,7 +783,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "Photodynamic therapy needs a photosensitizer, light of a specific wavelength and oxygen (ECP Reference, p535).",
+            "Photodynamic therapy needs a photosensitizer, light of a specific wavelength and oxygen (ECP p535).",
             "Singlet oxygen is the highly reactive product that kills the cell (ECP p535).",
             "Most photosensitizers are activated by red light of 630 to 700 nm, which penetrates 0.5 to 1.5 cm (ECP p535).",
             "Toluidine blue O and methylene blue are the dyes for antimicrobial therapy (ECP p536).",
@@ -842,7 +842,7 @@ CHAPTERS = [
 | **Argon laser** | 488-514 nm |
 | **Light-emitting diodes (LEDs)** | Compact, portable and cost effective |
 
-**Photosensitizers** `[ECP p535-p537]`
+**Photosensitizers** `[ECP p535-537]`
 
 | Group | Examples |
 |---|---|

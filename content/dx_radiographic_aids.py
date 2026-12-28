@@ -52,7 +52,7 @@ CHAPTERS = [
 1. Lamina dura. (Predicted)
 2. Vertical bite-wing films. (Predicted)
 
-### Printed Multiple Choice Question (ECP p331-p332)
+### Printed Multiple Choice Question (ECP p331-332)
 
 - **MCQ 8:** The level of the normal interproximal alveolar crest is related to the **position of the cementoenamel junction of the approximal teeth** (key a)."""
             },
@@ -118,13 +118,13 @@ CHAPTERS = [
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
-                "content": """- Error in crest height: **0 to 1.6 mm**, mostly angulation `[CCP p602-p603]`.
+                "content": """- Error in crest height: **0 to 1.6 mm**, mostly angulation `[CCP p602-603]`.
 - Bisecting angle shifts the **facial** margin more than the **lingual** `[CCP p602]`.
 - Specific but **not sensitive** `[ECP p323]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Periapical and Bite-Wing Geometry",
-                "content": """Draw the beam, film, crest and cementoenamel junction for both projections, and a normal septum with lamina dura `[CCP p601-p604]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw the beam, film, crest and cementoenamel junction for both projections, and a normal septum with lamina dura `[CCP p601-604]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -134,7 +134,7 @@ CHAPTERS = [
                 "rows": [
                     ["**Bone level**", "Most realistic image", "Bone margin appears closer to the crown"],
                     ["**Facial against lingual margin**", "True relation", "Facial margin distorted more"],
-                    ["**Source**", "CCP p602", "CCP p602-p603"]
+                    ["**Source**", "CCP p602", "CCP p602-603"]
                 ]
             },
             {
@@ -176,14 +176,14 @@ CHAPTERS = [
         "key_points": [
             "The film shows less bone loss than is present; early disease must be found clinically (CCP p602).",
             "It shows bone remaining, not bone lost; loss is estimated from the physiologic level (CCP p603).",
-            "Four steps: broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced height (CCP p605-p608).",
+            "Four steps: broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced height (CCP p605-608).",
             "An intact crestal lamina dura may indicate health; its absence has no diagnostic relevance (CCP p607).",
             "Cortical plate must lose 0.5 to 1.0 mm before cancellous destruction can be seen (CCP p604).",
             "Definitive diagnosis of furcation involvement is clinical, with a probe such as Nabers (CCP p608).",
             "An abscess is typically a discrete lateral radiolucency, but early acute abscess shows nothing (CCP p608).",
             "Localized aggressive periodontitis: arclike vertical loss at incisors and first molars, usually bilateral (CCP p611)."
         ],
-        "clinical_pearl": "Two films of the same molar at different angles can disagree: one shows a clear furcation lesion and the other hides it. Take more than one angle, and believe the probe (CCP p608-p609).",
+        "clinical_pearl": "Two films of the same molar at different angles can disagree: one shows a clear furcation lesion and the other hides it. Take more than one angle, and believe the probe (CCP p608-609).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -203,7 +203,7 @@ CHAPTERS = [
 1. First radiographic sign of periodontitis. (Predicted)
 2. Radiographic features of localized aggressive periodontitis. (Predicted)
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 1:** Gingivitis on the radiograph: **no observed changes** (key d).
 - **MCQ 2:** Radiographs are of great value because they reveal: printed key **thickening of lamina dura** (d). Question 6 below agrees that they do **not** show the morphology of bone deformities.
@@ -215,13 +215,13 @@ CHAPTERS = [
             {
                 "title": "2. Bone Loss: Amount and Distribution",
                 "content": """- Slight radiographic change means the disease is **past its earliest stages** `[CCP p602]`.
-- The film tends to show **less severe** loss than is present; difference **0 to 1.6 mm**, mostly from angulation `[CCP p602-p603]`.
+- The film tends to show **less severe** loss than is present; difference **0 to 1.6 mm**, mostly from angulation `[CCP p602-603]`.
 - **Amount** `[CCP p603]`: an indirect method. Bone lost = **physiologic bone level minus height of remaining bone**.
 - **Distribution** `[CCP p604]`: points to the site of destructive **local factors**, in the mouth and around the same tooth."""
             },
             {
                 "title": "3. Pattern of Bone Destruction",
-                "content": """`[CCP p604-p605]`
+                "content": """`[CCP p604-605]`
 
 - Changes affect the **lamina dura, crestal radiodensity, size and shape of medullary spaces, height and contour**.
 - **Horizontal loss:** height reduced, crest **perpendicular** to the long axis of the teeth. **Angular (vertical) loss:** angular or arcuate defects.
@@ -237,7 +237,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Sequence of Changes in Periodontitis",
-                "content": """`[CCP p605-p608]`
+                "content": """`[CCP p605-608]`
 
 | Step | Radiograph | Tissue change |
 |---|---|---|
@@ -252,7 +252,7 @@ CHAPTERS = [
                 "title": "5. Craters, Furcation and Abscess",
                 "content": """**Interdental craters** `[CCP p608]`: irregular areas of **reduced radiopacity** at the crest, not sharply demarcated. Morphology and depth are not shown accurately; may look like vertical defects.
 
-**Furcation involvement** `[CCP p608-p610]`
+**Furcation involvement** `[CCP p608-610]`
 
 - Definitive diagnosis is by **careful probing** (Nabers). Bone loss is **always greater** than it appears. Take films at **different angles**.
 - **Suggested criteria:**
@@ -273,7 +273,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
             },
             {
                 "title": "6. Clinical Probing and Localized Aggressive Periodontitis",
-                "content": """**Probing with films** `[CCP p609-p612]`: flap designs need knowledge of the osseous topography. After scaling and root planing, probe under local anesthesia. Films taken with **probes or indicators** in the pocket (for example **Hirschfeld pointers**, gutta-percha points) show the true extent of bone loss.
+                "content": """**Probing with films** `[CCP p609-612]`: flap designs need knowledge of the osseous topography. After scaling and root planing, probe under local anesthesia. Films taken with **probes or indicators** in the pocket (for example **Hirschfeld pointers**, gutta-percha points) show the true extent of bone loss.
 
 **Localized aggressive periodontitis** `[CCP p611]`
 
@@ -283,12 +283,12 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
             {
                 "title": "7. Viva Pearls & Rapid Review",
                 "content": """- **0.5 to 1.0 mm** of cortex `[CCP p604]`.
-- First sign, exam answer: **loss (fuzziness and break) of crestal lamina dura** `[ECP p331-p332; CCP p605]`.
+- First sign, exam answer: **loss (fuzziness and break) of crestal lamina dura** `[ECP p331-332; CCP p605]`.
 - Pockets are **never** seen on films `[CCP p590]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Four Radiographic Stages",
-                "content": """Draw four septa in a row: normal, broken lamina dura with wedge, fingerlike projections, reduced height `[CCP p605-p609]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw four septa in a row: normal, broken lamina dura with wedge, fingerlike projections, reduced height `[CCP p605-609]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -308,14 +308,14 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
                     ["**Bone**", "Interdental height remaining", "Craters, facial and lingual loss, troughs"],
                     ["**Furcation**", "Large radiolucency", "Early or masked involvement"],
                     ["**Soft tissue**", "Nothing", "Pocket presence and depth"],
-                    ["**Source**", "CCP p603-p608", "CCP p590, p604-p608"]
+                    ["**Source**", "CCP p603-608", "CCP p590, p604-608"]
                 ]
             }
         ],
         "must_draw": "Four stages of radiographic change in the interdental septum.",
         "viva_questions": [
-            "What is the first radiographic change in periodontitis? (Answer: Fuzziness and a break in the crestal lamina dura [CCP p605; ECP p331-p332].)",
-            "Give the four steps of radiographic change. (Answer: Broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced septal height [CCP p605-p608].)",
+            "What is the first radiographic change in periodontitis? (Answer: Fuzziness and a break in the crestal lamina dura [CCP p605; ECP p331-332].)",
+            "Give the four steps of radiographic change. (Answer: Broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced septal height [CCP p605-608].)",
             "What does an intact crestal lamina dura suggest? (Answer: Periodontal health [CCP p607].)",
             "What does absence of crestal lamina dura prove? (Answer: Nothing, it lacks diagnostic relevance [CCP p607].)",
             "Does the film overstate or understate bone loss? (Answer: It tends to show less than is present [CCP p602].)",
@@ -329,7 +329,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
             "Why may an abscess not be seen? (Answer: Early stage, soft tissue location or a facial or lingual position behind the root [CCP p608].)",
             "What is the pattern in localized aggressive periodontitis? (Answer: Vertical, arclike loss at incisors and first molars, usually bilateral [CCP p611].)",
             "What are Hirschfeld pointers used for? (Answer: Radiopaque indicators placed in pockets to show the bone level [CCP p609].)",
-            "How does gingivitis look on a radiograph? (Answer: No change [ECP p331-p332].)"
+            "How does gingivitis look on a radiograph? (Answer: No change [ECP p331-332].)"
         ]
     },
     {
@@ -341,7 +341,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
         "key_points": [
             "Trauma from occlusion alters the lamina dura, crest shape, ligament width and density of cancellous bone (CCP p611).",
             "Its radiographic changes are not pathognomonic; combine with mobility, facets, pocket depth and occlusal analysis (CCP p612).",
-            "Injury phase: loss of lamina dura, widened ligament space. Repair phase: wider space with thicker lamina dura and denser bone (CCP p612-p613).",
+            "Injury phase: loss of lamina dura, widened ligament space. Repair phase: wider space with thicker lamina dura and denser bone (CCP p612-613).",
             "Trauma alone causes bone loss without loss of attachment or pocket formation (CCP p613).",
             "A radiopaque horizontal line across a root marks where the facial or lingual plate has been lost (CCP p614).",
             "Vessel canals are normal and prominent in the anterior mandible (CCP p614).",
@@ -371,7 +371,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
                 "title": "2. Trauma from Occlusion",
                 "content": """- Traumatic lesions are clearer **faciolingually**, since contacts stabilize the tooth mesiodistally. Slight proximal variations may mean **greater** facial and lingual changes `[CCP p612]`.
 
-| Phase | Radiographic finding `[CCP p612-p613]` |
+| Phase | Radiographic finding `[CCP p612-613]` |
 |---|---|
 | **Injury** | Loss of **lamina dura** at apices, furcations and margins; **widened ligament space**. Easily confused with angulation or tooth malposition; certain only on films of the highest quality |
 | **Repair** | Widened ligament space, generalized or localized, with **increased width of lamina dura** and sometimes **condensation** of perialveolar cancellous bone |
@@ -392,7 +392,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
             },
             {
                 "title": "4. Skeletal Disturbances",
-                "content": """`[CCP p614-p615]`
+                "content": """`[CCP p614-615]`
 
 | Disease | Radiographic picture |
 |---|---|
@@ -412,11 +412,11 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
                 "title": "5. Viva Pearls & Rapid Review",
                 "content": """- Brown tumor contains **hemosiderin** and fibrous tissue `[CCP p614]`.
 - Uniform widening: think **scleroderma** and **osteosarcoma** `[CCP p615]`.
-- Injury **loses** lamina dura; repair **thickens** it `[CCP p612-p613]`."""
+- Injury **loses** lamina dura; repair **thickens** it `[CCP p612-613]`."""
             },
             {
                 "title": "6. Must-Draw Diagram: Injury, Repair and Terminal Phases",
-                "content": """Draw three teeth: lamina dura lost with a widened space; thick lamina dura with dense bone; radiolucency around the whole apex `[CCP p612-p613]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw three teeth: lamina dura lost with a widened space; thick lamina dura with dense bone; radiolucency around the whole apex `[CCP p612-613]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -427,7 +427,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
                     ["**Lamina dura**", "Lost at apex, furcation, margin", "Increased width"],
                     ["**Ligament space**", "Widened", "Widened"],
                     ["**Cancellous bone**", "Not described", "Sometimes condensed"],
-                    ["**Source**", "CCP p612-p613", "CCP p613"]
+                    ["**Source**", "CCP p612-613", "CCP p613"]
                 ]
             },
             {
@@ -445,7 +445,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
         "viva_questions": [
             "Which four structures change in trauma from occlusion? (Answer: Lamina dura, alveolar crest, ligament space width and cancellous bone density [CCP p611].)",
             "Are the signs pathognomonic? (Answer: No, they must be combined with clinical findings [CCP p612].)",
-            "What marks the injury phase? (Answer: Loss of lamina dura with widening of the ligament space [CCP p612-p613].)",
+            "What marks the injury phase? (Answer: Loss of lamina dura with widening of the ligament space [CCP p612-613].)",
             "What marks the repair phase? (Answer: Widened ligament space with thicker lamina dura and sometimes condensed bone [CCP p613].)",
             "What are cavernous lesions? (Answer: Wide periapical radiolucencies in the terminal stage of trauma [CCP p613].)",
             "How do you tell trauma alone from periodontitis? (Answer: Trauma alone causes no attachment loss or pocket [CCP p613].)",
@@ -511,7 +511,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
             },
             {
                 "title": "4. Image Enhancement",
-                "content": """`[CCP p616-p617]`
+                "content": """`[CCP p616-617]`
 
 - **Exposure adjustment:** balanced image using the whole gray scale.
 - **Sharpening (edge enhancement) filter:** separates adjacent structures.
@@ -521,7 +521,7 @@ The radiograph **alone** cannot be relied on for its diagnosis."""
             },
             {
                 "title": "5. Advantages and Cautions",
-                "content": """**Advantages** `[CCP p615-p617]`: speed of capture and display; **low x-ray exposure**; image manipulation; linear, angular and density **measurements**; patient education; easy storage, transfer, copying; links with the electronic record; telediagnosis, videoconferencing, computer-aided diagnosis.
+                "content": """**Advantages** `[CCP p615-617]`: speed of capture and display; **low x-ray exposure**; image manipulation; linear, angular and density **measurements**; patient education; easy storage, transfer, copying; links with the electronic record; telediagnosis, videoconferencing, computer-aided diagnosis.
 
 **Cautions** `[CCP p617]`
 

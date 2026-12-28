@@ -20,12 +20,12 @@ CHAPTERS = [
         "category": "Gingival Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "Accepted terms are gingival enlargement or gingival overgrowth, purely clinical descriptive terms replacing \"hypertrophic gingivitis\" and \"gingival hyperplasia\" (CCP Reference, p413; ECP Reference, p211).",
+            "Accepted terms are gingival enlargement or gingival overgrowth, purely clinical descriptive terms replacing \"hypertrophic gingivitis\" and \"gingival hyperplasia\" (CCP p413; ECP p211).",
             "Etiologic classification: I inflammatory (chronic, acute); II drug-induced; III systemic (conditioned; systemic diseases); IV neoplastic; V false (CCP p413). ECP lists idiopathic fibromatosis as a separate group (ECP p212).",
             "By location and distribution: localized, generalized, marginal, papillary, diffuse, discrete (CCP p413; ECP p212).",
             "Bokenkamp grading: Grade 0 none; I papilla; II papilla and margin; III three quarters or more of the crown (CCP p414; ECP p212). Ingle (1999) index has Grades 0-IV for drug-induced overgrowth (ECP p213).",
             "Chronic inflammatory enlargement starts as ballooning of the papilla and margin, a life preserver-shaped bulge; caused by prolonged plaque exposure (CCP p414).",
-            "Mouth breathing: red, edematous, shiny maxillary anterior gingiva sharply demarcated from unexposed gingiva; attributed to dehydration, but air-drying animal gingiva did not reproduce it (CCP p414-p415).",
+            "Mouth breathing: red, edematous, shiny maxillary anterior gingiva sharply demarcated from unexposed gingiva; attributed to dehydration, but air-drying animal gingiva did not reproduce it (CCP p414-415).",
             "Gingival abscess: localized, painful, rapidly expanding, sudden; fluctuant and pointed within 24-48 hours; from a foreign body forced into gingiva; confined to the gingiva (CCP p415; ECP p212, p214).",
             "Inflammatory enlargement is often a secondary complication of other types, giving a combined enlargement with a double etiology (CCP p414)."
         ],
@@ -123,7 +123,7 @@ CCP keeps idiopathic enlargement outside its five numbered groups (as its own se
 | III | Marked: encroaches on clinical crown; buccolingual about 3 mm or more; probing depth over 6 mm; papilla clearly retractable; contour convex |
 | IV | Severe: profound thickening; large part of the crown covered; otherwise as Grade III |
 
-**Syndromes with diffuse gingival enlargement** `[ECP p212-p213 Table 19.4]`: diffuse fibromatosis, papillomatosis or angiomatosis, mostly congenital or inherited, often present at birth but apparent with eruption.
+**Syndromes with diffuse gingival enlargement** `[ECP p212-213 Table 19.4]`: diffuse fibromatosis, papillomatosis or angiomatosis, mostly congenital or inherited, often present at birth but apparent with eruption.
 
 | Inheritance | Syndromes |
 |---|---|
@@ -135,7 +135,7 @@ CCP keeps idiopathic enlargement outside its five numbered groups (as its own se
                 "title": "5. Chronic Inflammatory Enlargement",
                 "content": """**General** `[CCP p414]`: from chronic or acute inflammation, chronic **much more common**; inflammation is usually a secondary complication of other types (**combined enlargement**), so the double etiology must be treated.
 
-**Clinical features** `[CCP p414; ECP p214-p215]`
+**Clinical features** `[CCP p414; ECP p214-215]`
 
 - Starts as slight **ballooning of the interdental papilla and marginal gingiva**; early, a **life preserver-shaped (lifesaver-like) bulge** around the teeth that can grow to cover part of the crowns.
 - Localized or generalized; progresses **slowly and painlessly** unless complicated by acute infection or trauma.
@@ -152,7 +152,7 @@ CCP keeps idiopathic enlargement outside its five numbered groups (as its own se
 - CCP: **prolonged exposure to dental plaque**; factors favoring plaque accumulation: poor oral hygiene, anatomic abnormalities, improper restorative and orthodontic appliances.
 - ECP: prolonged local irritation: poor oral hygiene, abnormal relationships of adjacent and opposing teeth, lack of tooth function, cervical cavities, overhanging margins, food impaction, clasps or saddles of removable prostheses, nasal obstruction, mouth breathing, tongue thrusting.
 
-**Mouth breathing** `[CCP p414-p415; ECP p215]`
+**Mouth breathing** `[CCP p414-415; ECP p215]`
 
 - Gingivitis and enlargement often seen; gingiva red, edematous, diffusely shiny on the exposed area.
 - **Maxillary anterior region** commonest; often clearly demarcated from adjacent unexposed normal gingiva.
@@ -208,13 +208,13 @@ Source: `[ECP p214 Table 19.7]`."""
                 "content": """- Enlargement/overgrowth = clinical terms; not "hyperplasia" `[CCP p413]`.
 - Bokenkamp Grade III = three quarters of crown `[ECP p228]`.
 - Life preserver bulge = chronic inflammatory enlargement `[CCP p414]`.
-- Mouth breathing: maxillary anterior, sharply demarcated `[CCP p414-p415]`.
+- Mouth breathing: maxillary anterior, sharply demarcated `[CCP p414-415]`.
 - Gingival abscess: 24-48 h to fluctuance; foreign body; marginal and interdental `[CCP p415; ECP p228]`.
 - Salt water rinses every 2 hours `[ECP p214]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Classification Tree of Gingival Enlargement",
-                "content": "Draw the five etiologic groups (inflammatory, drug-induced, systemic, neoplastic, false) with their subgroups, plus Bokenkamp grades I-III shown as papilla only, papilla with margin, three quarters of crown `[CCP p413-p414]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw the five etiologic groups (inflammatory, drug-induced, systemic, neoplastic, false) with their subgroups, plus Bokenkamp grades I-III shown as papilla only, papilla with margin, three quarters of crown `[CCP p413-414]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -241,7 +241,7 @@ Source: `[ECP p214 Table 19.7]`."""
             "Ingle Grade III probing depth and buccolingual width? (Answer: Over 6 mm and about 3 mm or more [ECP p213].)",
             "Earliest form of chronic inflammatory enlargement? (Answer: Slight ballooning of the papilla and margin forming a life preserver-shaped bulge [CCP p414].)",
             "Clinical clue to a fibrotic chronic enlargement? (Answer: Firm, resilient, pink tissue [CCP p414].)",
-            "Site and look of mouth-breathing gingivitis? (Answer: Maxillary anterior; red, edematous, shiny, sharply demarcated from unexposed gingiva [CCP p414-p415].)",
+            "Site and look of mouth-breathing gingivitis? (Answer: Maxillary anterior; red, edematous, shiny, sharply demarcated from unexposed gingiva [CCP p414-415].)",
             "Did air-drying animal gingiva reproduce mouth-breathing changes? (Answer: No [CCP p415].)",
             "Time for a gingival abscess to become fluctuant? (Answer: 24-48 hours [CCP p415].)",
             "Cause of a gingival abscess? (Answer: Bacteria carried deep by a forcefully embedded foreign body such as a toothbrush bristle, apple core or lobster shell fragment [CCP p415].)",
@@ -260,16 +260,16 @@ Source: `[ECP p214 Table 19.7]`."""
         "category": "Gingival Diseases",
         "reading_time": "16 min read",
         "key_points": [
-            "Three drug groups: anticonvulsants, immunosuppressants and calcium channel blockers; clinical and microscopic features are similar (CCP Reference, p415; ECP Reference, p211).",
-            "Starts as a painless, beadlike papillary enlargement; mulberry-shaped, firm, pale pink, minutely lobulated, separated from the margin by a linear groove; occurs only where teeth are present (CCP p415-p416).",
+            "Three drug groups: anticonvulsants, immunosuppressants and calcium channel blockers; clinical and microscopic features are similar (CCP p415; ECP p211).",
+            "Starts as a painless, beadlike papillary enlargement; mulberry-shaped, firm, pale pink, minutely lobulated, separated from the margin by a linear groove; occurs only where teeth are present (CCP p415-416).",
             "Phenytoin (Merritt and Putnam, 1938): about 50% of patients, reported 3% to 84.5%; more in the young; not dose related beyond a threshold (CCP p417).",
             "Cyclosporine: more vascular; 25% to 70% (CCP p418) versus 30% (ECP p218); dosages above 500 mg/day; worse with calcium channel blockers; tacrolimus causes much less overgrowth.",
             "Nifedipine: about 20% (CCP p419; ECP p218); isradipine does not cause overgrowth (CCP p419).",
-            "Pathogenesis: genetically predetermined fibroblast subpopulations, inactive collagenase, plaque inflammation (CCP p418); ECP flowcharts: increased collagen synthesis, decreased degradation (extracellular and intracellular), and Waxman's folic acid pathway (ECP p217-p218).",
-            "Treatment: oral hygiene, chlorhexidine, SRP, drug substitution (allow 6-12 months), recall; then gingivectomy (small, no bone loss, good keratinized tissue) or flap (large, osseous defects) (ECP p218-p219).",
-            "Idiopathic fibromatosis: diffuse, includes attached gingiva, pink, firm, leathery, pebbled; autosomal recessive or dominant; begins with eruption (CCP p419-p420)."
+            "Pathogenesis: genetically predetermined fibroblast subpopulations, inactive collagenase, plaque inflammation (CCP p418); ECP flowcharts: increased collagen synthesis, decreased degradation (extracellular and intracellular), and Waxman's folic acid pathway (ECP p217-218).",
+            "Treatment: oral hygiene, chlorhexidine, SRP, drug substitution (allow 6-12 months), recall; then gingivectomy (small, no bone loss, good keratinized tissue) or flap (large, osseous defects) (ECP p218-219).",
+            "Idiopathic fibromatosis: diffuse, includes attached gingiva, pink, firm, leathery, pebbled; autosomal recessive or dominant; begins with eruption (CCP p419-420)."
         ],
-        "clinical_pearl": "Oral hygiene and chlorhexidine reduce the inflammation of a drug-induced overgrowth but do not lessen or prevent the overgrowth itself; and the enlargement recurs after surgery while the drug continues, disappearing within a few months only when the drug is stopped (CCP p416-p417).",
+        "clinical_pearl": "Oral hygiene and chlorhexidine reduce the inflammation of a drug-induced overgrowth but do not lessen or prevent the overgrowth itself; and the enlargement recurs after surgery while the drug continues, disappearing within a few months only when the drug is stopped (CCP p416-417).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
@@ -308,7 +308,7 @@ Source: `[ECP p214 Table 19.7]`."""
 **Idiopathic gingival enlargement** `[CCP p419]`
 > "Idiopathic gingival enlargement is a rare condition of undetermined cause."
 
-**Drugs implicated** `[CCP p417-p419; ECP p215-p216 Table 19.9]`
+**Drugs implicated** `[CCP p417-419; ECP p215-216 Table 19.9]`
 
 | Group | CCP | ECP |
 |---|---|---|
@@ -319,7 +319,7 @@ Source: `[ECP p214 Table 19.7]`."""
             },
             {
                 "title": "3. Clinical Features (Common to All Drugs)",
-                "content": """`[CCP p415-p416; ECP p216-p217]`
+                "content": """`[CCP p415-416; ECP p216-217]`
 - Painless, **beadlike enlargement of the interdental papilla**, extending to facial and lingual margins; papillary and marginal parts unite into a **massive tissue fold** covering much of the crowns and interfering with occlusion.
 - ECP: apparent in the **first 3 months** of phenytoin and **most rapid in the first year** `[ECP p216]`.
 - Uncomplicated: **mulberry shaped, firm, pale pink, resilient, minutely lobulated surface, no tendency to bleed**.
@@ -352,7 +352,7 @@ Source: `[ECP p214 Table 19.7]`."""
                 "title": "5. Phenytoin (Anticonvulsants)",
                 "content": """- First drug-induced enlargements reported; **phenytoin (Dilantin)**, a hydantoin introduced by **Merritt and Putnam in 1938** for all forms of epilepsy **except petit mal** `[CCP p417]`. ECP: also used in trigeminal and glossopharyngeal neuralgias `[ECP p216]`.
 - **Incidence about 50%** of patients; reported **3% to 84.5%**; more in **younger** patients; not necessarily dose related after a threshold; phenytoin appears in **saliva**; no consensus on plasma or salivary levels; some reports relate dose to overgrowth `[CCP p417]`.
-- Tissue culture: phenytoin stimulates proliferation of fibroblast-like cells and epithelium; two analogs (1-allyl-5-phenylhydantoinate, 5-methyl-5-phenylhydantoinate) do the same; overgrowth fibroblasts synthesize more **sulfated glycosaminoglycans**; phenytoin may decrease collagen degradation by producing an **inactive fibroblastic collagenase** `[CCP p417-p418]`.
+- Tissue culture: phenytoin stimulates proliferation of fibroblast-like cells and epithelium; two analogs (1-allyl-5-phenylhydantoinate, 5-methyl-5-phenylhydantoinate) do the same; overgrowth fibroblasts synthesize more **sulfated glycosaminoglycans**; phenytoin may decrease collagen degradation by producing an **inactive fibroblastic collagenase** `[CCP p417-418]`.
 - Experimental enlargement only in the **cat, ferret and Macaca speciosa monkey**, independent of local inflammation `[CCP p418]`.
 - Metabolite **5-(parahydroxyphenyl)-5-phenylhydantoin** induces enlargement in cats; **Hassell and Page:** enlargement may reflect the genetically determined ability or inability of the host to deal with prolonged phenytoin `[CCP p418]`.
 - Phenytoin accelerates healing of gingival wounds in nonepileptic humans and increases tensile strength of healing abdominal wounds in rats; may precipitate **megaloblastic anemia** and **folic acid deficiency** `[CCP p418]`.
@@ -385,7 +385,7 @@ Source: `[ECP p214 Table 19.7]`."""
 - Other side effects: **nephrotoxicity, hypertension, hypertrichosis**. **Tacrolimus** is also nephrotoxic but gives much less hypertension, hypertrichosis and overgrowth.
 - ECP: clinically and microscopically similar to phenytoin enlargement.
 
-**Calcium channel blockers** `[CCP p418-p419; ECP p218]`
+**Calcium channel blockers** `[CCP p418-419; ECP p218]`
 
 - For hypertension, angina, coronary spasm and arrhythmias; inhibit calcium influx into heart and smooth muscle cells, dilating coronary arteries and arterioles and peripheral vessels.
 - **Nifedipine:** one of the most used; **about 20%** of patients; combined with cyclosporine in kidney transplants gives larger overgrowths; dose dependent in rats, unclear in humans.
@@ -398,7 +398,7 @@ Source: `[ECP p214 Table 19.7]`."""
 2. Possible **drug substitution**: allow at least **6-12 months** between discontinuation and possible resolution.
 3. Professional recalls.
 
-**Second step: surgery if it persists** `[ECP p218-p219]`
+**Second step: surgery if it persists** `[ECP p218-219]`
 
 1. Small areas, no attachment or bone loss, good keratinized tissue: **gingivectomy** is the technique of choice.
 2. Large areas with osseous defects and limited keratinized gingiva: **periodontal flap surgery**.
@@ -426,7 +426,7 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
 
 **Histopathology** `[CCP p419; ECP p219]`: bulbous increase of **relatively avascular** connective tissue with densely arranged collagen bundles and numerous fibroblasts; epithelium thickened, acanthotic, elongated rete pegs.
 
-**Etiology** `[CCP p419-p420; ECP p219]`
+**Etiology** `[CCP p419-420; ECP p219]`
 
 - Unknown; some cases **hereditary**; inheritance **autosomal recessive** in some families and **autosomal dominant** in others; may be linked to impaired physical development.
 - Usually begins with eruption of primary or secondary dentition and may regress after extraction, suggesting teeth (or their plaque) may initiate it; plaque complicates it.
@@ -447,10 +447,10 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
             },
             {
                 "title": "10. Viva Pearls & Rapid Review",
-                "content": """- Phenytoin 50% (3-84.5%), cyclosporine 25-70% (ECP 30%), nifedipine 20% `[CCP p417-p419; ECP p218]`.
+                "content": """- Phenytoin 50% (3-84.5%), cyclosporine 25-70% (ECP 30%), nifedipine 20% `[CCP p417-419; ECP p218]`.
 - Linear groove separates the overgrowth from the margin `[CCP p416]`.
 - No overgrowth in edentulous spaces `[CCP p416]`.
-- Cyclosporine overgrowth: more vascular, plasma cells `[CCP p417-p418]`.
+- Cyclosporine overgrowth: more vascular, plasma cells `[CCP p417-418]`.
 - Isradipine: no overgrowth `[CCP p419]`.
 - Allow 6-12 months after drug substitution `[ECP p218]`.
 - Idiopathic: includes attached gingiva, pebbled `[CCP p419]`."""
@@ -468,7 +468,7 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
                     ["**Incidence**", "About 50% (3-84.5%)", "25-70% (CCP); 30% (ECP)", "About 20%"],
                     ["**Special features**", "More in young; not dose related beyond threshold; folic acid deficiency", "More vascular; plasma cells; children; related to plasma level; >500 mg/day", "Worse with cyclosporine; isradipine is a safe substitute"],
                     ["**Substitute (ECP)**", "Carbamazepine, valproate, lamotrigine, gabapentin", "Tacrolimus", "Diltiazem, verapamil, atenolol, diuretics, ACE inhibitors"],
-                    ["**Source**", "CCP p417-p418", "CCP p418; ECP p218", "CCP p419; ECP p218"]
+                    ["**Source**", "CCP p417-418", "CCP p418; ECP p218", "CCP p419; ECP p218"]
                 ]
             },
             {
@@ -517,11 +517,11 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
         "category": "Gingival Diseases",
         "reading_time": "17 min read",
         "key_points": [
-            "Systemic diseases act by (1) magnifying plaque-initiated inflammation (conditioned enlargement) or (2) independently of gingival inflammation (systemic diseases, neoplasms) (CCP Reference, p420; ECP Reference, p219).",
+            "Systemic diseases act by (1) magnifying plaque-initiated inflammation (conditioned enlargement) or (2) independently of gingival inflammation (systemic diseases, neoplasms) (CCP p420; ECP p219).",
             "Conditioned enlargement: plaque is necessary for initiation but not the sole determinant; types hormonal, nutritional, allergic, plus nonspecific (CCP p420).",
             "Pregnancy: progesterone and estrogen reach 10 and 30 times menstrual-cycle levels; Prevotella intermedia rises; marginal enlargement 10% and 70%; pregnancy tumor 1.8%-5%, after the third month (CCP p420).",
             "Pregnancy enlargement = angiogranuloma; findings are not pathognomonic (CCP p421; ECP p220).",
-            "Puberty: bulbous interproximal papillae, often facial only; massive recurrence with scant plaque; Capnocytophaga implicated (CCP p421-p422).",
+            "Puberty: bulbous interproximal papillae, often facial only; massive recurrence with scant plaque; Capnocytophaga implicated (CCP p421-422).",
             "Vitamin C deficiency does not itself cause inflammation but causes hemorrhage, collagen degeneration and edema, exaggerating the response to plaque (CCP p422).",
             "Pyogenic granuloma: exaggerated conditioned response to minor trauma; recurrence about 15% (CCP p423).",
             "Leukemic enlargement: bluish red, shiny, friable, bleeds; true leukemic enlargement mainly in acute leukemia, seldom chronic (CCP p423)."
@@ -547,7 +547,7 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
 ### Brief Answers (2-3 marks)
 
 1. Organism increased in pregnancy. `[ECP p227 MCQ]`
-2. Type of enlargement in puberty. `[ECP p227-p228 MCQ]`
+2. Type of enlargement in puberty. `[ECP p227-228 MCQ]`
 3. Supine hypotensive syndrome.
 4. Angiogranuloma.
 5. Recurrence rate of pyogenic granuloma."""
@@ -592,7 +592,7 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
 - Aggravation of previous inflammation; incidence **10%** and **70%** (two reports); does not occur without plaque.
 - Usually **generalized**, more prominent **interproximally**; **bright red or magenta, soft, friable, smooth, shiny**; bleeds spontaneously or on slight provocation.
 
-**Tumorlike enlargement (pregnancy tumor)** `[CCP p420-p421; ECP p220]`
+**Tumorlike enlargement (pregnancy tumor)** `[CCP p420-421; ECP p220]`
 
 - Not a neoplasm; usually after the **third month** (ECP: after the first trimester), may occur earlier; incidence **1.8% to 5%**.
 - Discrete, **mushroomlike, flattened spherical mass** from the margin or more often the interproximal space; sessile or pedunculated; expands laterally, flattened by tongue and cheek.
@@ -618,7 +618,7 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
             },
             {
                 "title": "5. Enlargement in Puberty",
-                "content": """`[CCP p421-p422; ECP p222]`
+                "content": """`[CCP p421-422; ECP p222]`
 - Seen in **both male and female** adolescents in areas of plaque accumulation; size **greatly exceeds** that expected from comparable local factors.
 - **Marginal and interdental**, with **prominent bulbous interproximal papillae**; often **only facial** gingiva enlarged, lingual relatively unaltered (tongue action and food excursion prevent heavy irritant accumulation lingually).
 - All features of chronic inflammatory gingival disease; distinguished by **degree of enlargement** and **massive recurrence with relatively scant plaque**.
@@ -647,7 +647,7 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
 - **Allergic** origin: chewing gum, dentifrices, diet components; ceasing exposure resolves it.
 - Rarely, marked plasma cell-rich enlargements with **rapidly progressive periodontitis**.
 
-**Nonspecific conditioned enlargement (pyogenic granuloma, granuloma pyogenicum)** `[CCP p423; ECP p222-p223]`
+**Nonspecific conditioned enlargement (pyogenic granuloma, granuloma pyogenicum)** `[CCP p423; ECP p222-223]`
 
 - Exaggerated conditioned response to **minor trauma**; systemic factor not identified.
 - From a discrete spherical pedunculated mass to a **flattened keloidlike** broad-based enlargement; **bright red or purple**, friable or firm with age; mostly **surface ulceration and purulent exudation**.
@@ -679,7 +679,7 @@ Source: `[ECP p221 Table 19.11]`."""
 
 **Histopathology** `[CCP p423; ECP p223]`: chronic inflammation; connective tissue infiltrated by a dense mass of **immature, proliferating leukocytes** (type varies with leukemia); engorged capillaries; edematous, degenerated connective tissue; epithelium with leukocytic infiltration and edema; isolated surface **acute necrotizing inflammation** with a pseudomembrane of fibrin, necrotic epithelial cells, PMNs and bacteria.
 
-**Management (ECP)** `[ECP p223-p224]`
+**Management (ECP)** `[ECP p223-224]`
 
 - After acute symptoms subside: remove local deposits and control inflammation by **scaling and curettage in stages under topical anesthesia**; oral hygiene is vital; **systemic antibiotics the evening before and for 24 hours after** each treatment.
 - Refer to the physician; plan complete periodontal treatment **before chemotherapy** (patients become immunosuppressed).
@@ -696,7 +696,7 @@ Source: `[ECP p221 Table 19.11]`."""
             },
             {
                 "title": "10. Granulomatous Diseases",
-                "content": """**Wegener's granulomatosis** `[CCP p423-p424; ECP p224-p225]`
+                "content": """**Wegener's granulomatosis** `[CCP p423-424; ECP p224-225]`
 - Rare; acute granulomatous necrotizing lesions of the respiratory tract (nasal and oral defects), renal lesions, acute necrotizing vasculitis.
 - Initial manifestations may be orofacial: oral ulceration, **gingival enlargement**, abnormal mobility, exfoliation of teeth, delayed healing.
 - **Reddish purple granulomatous papillary enlargement** that bleeds easily (often called "strawberry gingivitis" elsewhere: *extra, not in these pages*).
@@ -715,7 +715,7 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
                 "content": """- Estrogen 30x, progesterone 10x by end of third trimester `[CCP p420]`.
 - Pregnancy tumor 1.8-5%, after the 3rd month `[CCP p420]`.
 - Second trimester safest for treatment `[ECP p220]`.
-- Puberty: Capnocytophaga; facial only `[CCP p421-p422]`.
+- Puberty: Capnocytophaga; facial only `[CCP p421-422]`.
 - Scurvy: no inflammation by itself `[CCP p422]`.
 - Pyogenic granuloma recurrence about 15% `[CCP p423]`.
 - Leukemic enlargement: acute leukemia `[CCP p423]`.
@@ -735,7 +735,7 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
                     ["**Appearance**", "Mushroomlike, dusky red or magenta, pinpoint markings", "Pedunculated to keloidlike, bright red or purple, ulcerated, purulent"],
                     ["**Histology**", "Angiogranuloma: new engorged capillaries, cuboid endothelium", "Granulation tissue, endothelial proliferation"],
                     ["**Distinguished by**", "History", "History"],
-                    ["**Source**", "CCP p420-p421", "CCP p423"]
+                    ["**Source**", "CCP p420-421", "CCP p423"]
                 ]
             },
             {
@@ -745,7 +745,7 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
                     ["**Etiology**", "Immunologically mediated injury", "Unknown; possibly impaired cell-mediated immunity"],
                     ["**Gingiva**", "Reddish purple papillary enlargement, bleeds easily", "Red, smooth, painless enlargement"],
                     ["**Histology**", "Giant cells, microabscesses, thin acanthotic epithelium", "Noncaseating epithelioid whorls with giant cells"],
-                    ["**Source**", "CCP p423-p424; ECP p224", "CCP p424; ECP p224-p225"]
+                    ["**Source**", "CCP p423-424; ECP p224", "CCP p424; ECP p224-225"]
                 ]
             }
         ],
@@ -783,13 +783,13 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
         "category": "Gingival Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Epulis is a generic clinical term for all discrete tumors and tumorlike masses of the gingiva; most are inflammatory, not neoplastic (CCP Reference, p424).",
+            "Epulis is a generic clinical term for all discrete tumors and tumorlike masses of the gingiva; most are inflammatory, not neoplastic (CCP p424).",
             "About 8% of 257 oral tumors were gingival; of 868 gingival and palatal growths (57% neoplastic): carcinoma 11.0%, fibroma 9.3%, giant cell tumor 8.4%, papilloma 7.3% (CCP p424).",
             "Papillomas are HPV-related (HPV-6 and HPV-11); peripheral giant cell granuloma is a response to injury, not a neoplasm (CCP p424).",
-            "Leukoplakia (WHO): a white patch or plaque that does not rub off and cannot be diagnosed as any other disease; 80% benign, 20% premalignant or malignant, 3% of these invasive carcinoma (CCP p425-p426).",
+            "Leukoplakia (WHO): a white patch or plaque that does not rub off and cannot be diagnosed as any other disease; 80% benign, 20% premalignant or malignant, 3% of these invasive carcinoma (CCP p425-426).",
             "Gingival cysts: mandibular canine-premolar area, mostly lingual; differ from the lateral periodontal cyst (CCP p426).",
             "Oral cancer is under 3% of all cancers (sixth in males, twelfth in females); gingiva 6% of oral cancers; squamous cell carcinoma commonest (CCP p426).",
-            "False enlargement: underlying osseous lesions (tori, exostoses, Paget's, fibrous dysplasia, cherubism) or dental tissues (developmental enlargement) (CCP p426-p428)."
+            "False enlargement: underlying osseous lesions (tori, exostoses, Paget's, fibrous dysplasia, cherubism) or dental tissues (developmental enlargement) (CCP p426-428)."
         ],
         "clinical_pearl": "The low incidence of gingival malignancy must not mislead: ulcerations that do not respond to therapy, and all gingival tumors and tumorlike lesions, must be biopsied (CCP p426).",
         "sections": [
@@ -823,7 +823,7 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
 **False enlargement** `[CCP p426]`
 > "False enlargements are not true enlargements of the gingival tissues but may appear as such as a result of increases in size of the underlying osseous or dental tissues."
 
-**Developmental enlargement** `[CCP p427-p428]`: bulbous marginal distortion from the bulk of gingiva superimposed on the normal enamel prominence in the gingival half of the crown during eruption, persisting until the JE has migrated from enamel to the CEJ."""
+**Developmental enlargement** `[CCP p427-428]`: bulbous marginal distortion from the bulk of gingiva superimposed on the normal enamel prominence in the gingival half of the crown during eruption, persisting until the JE has migrated from enamel to the CEJ."""
             },
             {
                 "title": "3. Incidence of Gingival Tumors",
@@ -842,18 +842,18 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
             },
             {
                 "title": "4. Benign Tumors of the Gingiva",
-                "content": """**Fibroma** `[CCP p424; ECP p225-p226]`
+                "content": """**Fibroma** `[CCP p424; ECP p225-226]`
 - From gingival connective tissue or PDL; slow-growing, spherical, firm and nodular (may be soft and vascular); usually **pedunculated**. Hard fibromas are rare; most clinical "fibromas" are inflammatory enlargements.
 - Histology: bundles of well-formed collagen with scattered fibrocytes, variable vascularity. **Giant cell fibroma:** multinucleated fibroblasts. **Peripheral ossifying fibroma:** contains bone, cementum-like material or dystrophic calcification.
 - ECP: reaction to trauma or chronic irritation; interlacing collagen, fibroblasts, small vessels under stratified squamous epithelium, areas of calcification.
 
-**Papilloma** `[CCP p424; ECP p225-p226]`
+**Papilloma** `[CCP p424; ECP p225-226]`
 
 - Benign epithelial proliferation associated with **HPV**; **HPV-6 and HPV-11** in most oral papillomas.
 - Solitary wartlike or cauliflower-like protuberances; small and discrete or broad, hard elevations.
 - Histology: fingerlike projections of often hyperkeratotic stratified squamous epithelium with a central fibrovascular core.
 
-**Peripheral giant cell granuloma** `[CCP p424-p425; ECP p225-p226]`
+**Peripheral giant cell granuloma** `[CCP p424-425; ECP p225-226]`
 
 - Arises interdentally or from the margin; most often **labial**; sessile or pedunculated; smooth to multilobulated with indentations; occasional marginal ulceration; painless; may cover several teeth; firm or spongy; **pink to deep red or purplish blue**.
 - No pathognomonic clinical features; **microscopy needed**.
@@ -861,19 +861,19 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
 - May be locally invasive and destroy bone; complete removal gives uneventful recovery.
 - Histology: numerous **multinuclear giant cells and hemosiderin** in connective tissue stroma; chronic inflammation, surface acute involvement; hyperplastic epithelium with ulceration at the base; occasional bone formation.
 
-**Central giant cell granuloma** `[CCP p425; ECP p225-p226]`: within the jaws, central cavitation; may deform the jaw so gingiva appears enlarged. ECP: history of injury; mandible more than maxilla, more common anteriorly, not uncommonly crosses the midline; no pain but slight discomfort; slight-to-moderate jaw bulging from cortical expansion; loose fibrillar stroma with proliferating fibroblasts and small capillaries, whorled collagen, prominent giant cells, extravasated blood and osteoid `[ECP p225-p226 Table 19.13]`.
+**Central giant cell granuloma** `[CCP p425; ECP p225-226]`: within the jaws, central cavitation; may deform the jaw so gingiva appears enlarged. ECP: history of injury; mandible more than maxilla, more common anteriorly, not uncommonly crosses the midline; no pain but slight discomfort; slight-to-moderate jaw bulging from cortical expansion; loose fibrillar stroma with proliferating fibroblasts and small capillaries, whorled collagen, prominent giant cells, extravasated blood and osteoid `[ECP p225-226 Table 19.13]`.
 
 **Mixed tumors, salivary gland type tumors and plasmacytomas** of the gingiva are described but uncommon `[CCP p425]`.
 
-**Leukoplakia** `[CCP p425-p426; ECP p225-p226]`
+**Leukoplakia** `[CCP p425-426; ECP p225-226]`
 
 - Cause obscure; associated with **tobacco** (smoked or smokeless); other probable factors **Candida albicans, HPV-16, HPV-18, trauma**. ECP adds chronic irritation, alcohol, syphilis, vitamin deficiency, hormones.
 - Grayish white, flattened, scaly lesion to a thick irregular keratinous plaque.
-- ECP sites: buccal mucosa, commissures, alveolar mucosa, tongue, lips, hard and soft palate, floor of mouth and gingiva; histology hyperkeratosis, acanthosis, some dyskeratosis, underlying inflammation `[ECP p225-p226]`.
+- ECP sites: buccal mucosa, commissures, alveolar mucosa, tongue, lips, hard and soft palate, floor of mouth and gingiva; histology hyperkeratosis, acanthosis, some dyskeratosis, underlying inflammation `[ECP p225-226]`.
 - **80% benign; 20% malignant or premalignant; only 3% of these invasive carcinoma.** Biopsy all leukoplakias from the most suspicious area.
 - Histology: hyperkeratosis and acanthosis; atypia mild, moderate or severe; full-thickness dysplasia = **carcinoma in situ**, becoming invasive when the basement membrane is breached; underlying inflammation common.
 
-**Gingival cyst** `[CCP p426; ECP p225-p226]`
+**Gingival cyst** `[CCP p426; ECP p225-226]`
 
 - Microscopic ones common, clinically significant ones rare; localized enlargement of marginal and attached gingiva.
 - **Mandibular canine and premolar** areas, most often **lingual** (ECP: mandibular bicuspid, cuspid, incisor area); painless; may erode the bone surface.
@@ -907,7 +907,7 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
 - Most often **tori and exostoses**; also **Paget's disease, fibrous dysplasia, cherubism, central giant cell granuloma, ameloblastoma, osteoma, osteosarcoma**.
 - Gingiva shows no abnormal features except massive increase in size (may have unrelated inflammation). CCP example: florid fibrous dysplasia in the mandibular molar area with a ground-glass radiographic pattern.
 
-**Underlying dental tissues: developmental enlargement** `[CCP p427-p428; ECP p227]`
+**Underlying dental tissues: developmental enlargement** `[CCP p427-428; ECP p227]`
 
 - During eruption, especially of the **primary dentition**, the labial gingiva shows a bulbous marginal distortion from superimposition on the enamel prominence; persists until the JE migrates from enamel to the CEJ.
 - **Physiologic**; when complicated by marginal inflammation it looks extensive; **treat the marginal inflammation, not resect the enlargement**."""
@@ -923,7 +923,7 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
             },
             {
                 "title": "8. Must-Draw Diagram: True vs False Enlargement",
-                "content": "Draw a gingival section with a tumor arising in gingival tissue (true) beside one where gingiva is stretched over a bony torus or exostosis (false), and a developmental enlargement over an erupting incisor `[CCP p426-p428]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw a gingival section with a tumor arising in gingival tissue (true) beside one where gingiva is stretched over a bony torus or exostosis (false), and a developmental enlargement over an erupting incisor `[CCP p426-428]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -934,7 +934,7 @@ CCP calls the sarcoid giant cells "foreign body-type" `[CCP p424]`; ECP Table 19
                     ["**Origin**", "Gingiva: interdental or marginal, mostly labial", "Within the jaw"],
                     ["**Effect**", "Soft tissue mass; may erode bone", "Central cavitation; jaw deformity makes gingiva look enlarged"],
                     ["**Nature**", "Response to local injury, not neoplasm", "Arises within bone"],
-                    ["**Source**", "CCP p424-p425", "CCP p425; ECP p225-p226"]
+                    ["**Source**", "CCP p424-425", "CCP p425; ECP p225-226"]
                 ]
             },
             {

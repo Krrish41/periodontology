@@ -21,9 +21,9 @@ CHAPTERS = [
         "category": "Normal Periodontium",
         "reading_time": "15 min read",
         "key_points": [
-            "Gingiva: \"the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth\" (CCP Reference, p86); the oral mucosa has three zones: masticatory, specialized and lining (CCP p86).",
-            "Marginal gingiva is about 1 mm wide; the free gingival groove is present in about 50% of cases (CCP p86) versus 30-40% of adults (ECP Reference, p35): both are retained.",
-            "Sulcus depth: ideal 0 mm, histologic 1.8 mm (range 0-6 mm), normal clinical probing depth 2-3 mm (CCP p86-p87; ECP p35).",
+            "Gingiva: \"the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth\" (CCP p86); the oral mucosa has three zones: masticatory, specialized and lining (CCP p86).",
+            "Marginal gingiva is about 1 mm wide; the free gingival groove is present in about 50% of cases (CCP p86) versus 30-40% of adults (ECP p35): both are retained.",
+            "Sulcus depth: ideal 0 mm, histologic 1.8 mm (range 0-6 mm), normal clinical probing depth 2-3 mm (CCP p86-87; ECP p35).",
             "Attached gingiva is the distance from the mucogingival junction to the projection of the sulcus bottom; it is widest at the maxillary incisors (3.5-4.5 mm) and narrowest at the mandibular first premolar (1.8 mm) (CCP p87).",
             "The mucogingival junction is stationary in adult life and absent on the palate (CCP p87; ECP p35).",
             "The col is covered by thin nonkeratinized epithelium and is the most frequent site of periodontal disease initiation (CCP p88; ECP p30, p37).",
@@ -310,12 +310,12 @@ CHAPTERS = [
         "category": "Normal Periodontium",
         "reading_time": "15 min read",
         "key_points": [
-            "Dentogingival unit: \"the junctional epithelium and the gingival fibers are considered a functional unit\" (CCP Reference, p94; ECP Reference, p41).",
-            "Keratinocytes are about 90% and nonkeratinocytes about 10% of cells (ECP p38, p42); melanocytes carry tyrosinase, Langerhans cells carry Birbeck granules, Merkel cells are tactile perceptors (CCP p91-p92).",
+            "Dentogingival unit: \"the junctional epithelium and the gingival fibers are considered a functional unit\" (CCP p94; ECP p41).",
+            "Keratinocytes are about 90% and nonkeratinocytes about 10% of cells (ECP p38, p42); melanocytes carry tyrosinase, Langerhans cells carry Birbeck granules, Merkel cells are tactile perceptors (CCP p91-92).",
             "Junctional epithelium is 0.25-1.35 mm long, nonkeratinized, has wide intercellular spaces and the fastest turnover (1-6 days per CCP p96 versus about 1 month per ECP p40).",
             "JE is the only nonkeratinized oral epithelium without K4 and K13, and lacks K6 and K16; it expresses K5, K14 and K19 (CCP p94).",
             "The internal basal lamina contains laminin and no type IV collagen (CCP p94).",
-            "Gingival fibers: CCP lists 3 groups (gingivodental, circular, transseptal) plus Page et al.; ECP lists 5 principal groups plus secondary fibers: both systems are retained (CCP p97-p98; ECP p43-p44).",
+            "Gingival fibers: CCP lists 3 groups (gingivodental, circular, transseptal) plus Page et al.; ECP lists 5 principal groups plus secondary fibers: both systems are retained (CCP p97-98; ECP p43-44).",
             "Gingival connective tissue is about 60% collagen, 5% fibroblasts and 35% vessels, nerves and matrix; connective tissue determines epithelial keratinization (Karring et al.) (CCP p97, p103)."
         ],
         "clinical_pearl": "The three epithelia (oral, sulcular, junctional) differ in keratinization, strata, rete pegs, cytokeratins and permeability; the JE is the permeable, fast-turnover, most defence-active one.",
@@ -353,25 +353,25 @@ CHAPTERS = [
             {
                 "title": "5. General Biology of Gingival Epithelium, Keratinization, Cytokeratins & Cell Types",
                 "content": """- Continuous stratified squamous epithelium divided morphologically and functionally into: **(1) oral (outer) epithelium, (2) sulcular epithelium, (3) junctional epithelium**.
-- **Active innate host defense `[CCP p88–p89]`:** Epithelial cells are *not* passive bystanders; they respond interactively to bacteria via proliferation, cytokines, adhesion molecules, growth factors, enzymes, and integration of innate and acquired immunity (`Box 4-1`).
+- **Active innate host defense `[CCP p88-89]`:** Epithelial cells are *not* passive bystanders; they respond interactively to bacteria via proliferation, cytokines, adhesion molecules, growth factors, enzymes, and integration of innate and acquired immunity (`Box 4-1`).
 - **Principal cell:** **Keratinocyte** (~**90%** of cell population `[ECP p38]`).
 - **Clear cells / nonkeratinocytes** (~**10%** `[ECP p42]`): Langerhans cells, melanocytes, Merkel cells (`+` inflammatory cells/lymphocytes listed by ECP p38, p42).
 - **Cell-cell attachments:** Desmosomes (most common; two attachment plaques + intermediate electron-dense line; outer/inner leaflets OL/IL + granulated material GM `[ECP p40]`; tonofilaments insert in brushlike fashion), adherens junctions, tight junctions (*zonae occludens*: fused membranes allowing ions/small molecules), gap junctions `[CCP p89, p91]`.
 - **Cell-basal lamina attachment:** **Hemidesmosomes**.
 
-### Stages of Keratinization & Cytodifferentiation `[CCP p89–p91; ECP p40]`
+### Stages of Keratinization & Cytodifferentiation `[CCP p89-91; ECP p40]`
 Morphologic progression: (1) progressive flattening with increased tonofilaments; (2) intercellular junctions + keratohyaline granules; (3) disappearance of nucleus. Organelles (mitochondria, rough ER, Golgi) **decrease** toward surface; tonofilaments and desmosomes **increase**.
 - **Orthokeratinized:** Complete keratinization; well-defined stratum granulosum; stratum corneum with **no nuclei** (only some outer gingival areas).
 - **Parakeratinized:** Prevalent type in gingiva `[CCP p92]`; stratum corneum retains **pyknotic nuclei**; dispersed keratohyaline granules (**no** defined stratum granulosum).
 - **Nonkeratinized:** Neither granulosum nor corneum; viable nuclei in superficial cells (sulcular, junctional, col).
 - **Accessory maturation proteins `[CCP p91]`:** **Keratolinin** & **involucrin** (precursors of resistant submembranous cell envelope); **filaggrin** (packed in keratohyalin granules → forms amorphous matrix of mature **corneocyte**).
 - **Keratinosomes (Odland bodies) `[CCP p91]`:** Modified lysosomes in uppermost stratum spinosum containing **acid phosphatase** (destroys organelle membranes between granulosum and corneum; intercellular cementation).
-- **Metabolic enzyme gradients `[CCP p91–p92]`:**
+- **Metabolic enzyme gradients `[CCP p91-92]`:**
   - *Deeper strata (basal/parabasal):* Numerous mitochondria → high **SDH, NAD, cytochrome oxidase** (active TCA cycle / aerobic glycolysis near blood supply).
   - *Superficial strata:* Increasing **pentose shunt** enzymes (e.g., **glucose-6-phosphatase / G6PD**) → RNA synthesis for keratinization proteins; strong **acid phosphatase** in outer epithelium.
   - **Glycogen** concentration is **inversely proportional** to the degree of keratinization and inflammation `[CCP p92]`.
 
-### Cytokeratin Profiles `[CCP p90–p94]` *(numbered inversely to molecular weight; e.g. K19 = 40 kD, K1 = 68 kD)*
+### Cytokeratin Profiles `[CCP p90-94]` *(numbered inversely to molecular weight; e.g. K19 = 40 kD, K1 = 68 kD)*
 
 | Epithelial Region | Expressed Cytokeratins | Absent Cytokeratins |
 |---|---|---|
@@ -380,13 +380,13 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | **Sulcular epithelium** | **K4 & K13** (esophageal-type), **K19** | K1, K2, K10–K12 |
 | **Junctional epithelium** | **K19**, **K5 & K14** | **K4 & K13** *(unique among oral nonkeratinized epithelia!)*; **K6 & K16** *(despite very high turnover!)* |
 
-### Four Strata of Oral Epithelium `[CCP p92; ECP p38–p40]`
+### Four Strata of Oral Epithelium `[CCP p92; ECP p38-40]`
 1. **Stratum basale (stratum germinativum):** Cylindrical/cuboidal cells on basement membrane; mitotic renewal.
 2. **Stratum spinosum (prickle cell layer):** Large cells with short cytoplasmic processes connected by numerous desmosomes; upper cells hold Odland bodies.
 3. **Stratum granulosum:** Electron-dense keratohyaline granules (keratin/filaggrin synthesis); transition to cornified cell.
 4. **Stratum corneum:** Flattened cells filled with keratin; anucleated (orthokeratinized) or pyknotic nuclei (parakeratinized).
 
-### Nonkeratinocytes (Clear Cells) `[CCP p91–p92; ECP p42 Table 2.3]`
+### Nonkeratinocytes (Clear Cells) `[CCP p91-92; ECP p42 Table 2.3]`
 
 | Cell Type | Origin & Location | Key Ultrastructure / Enzyme | Function | Regional Presence |
 |---|---|---|---|---|
@@ -395,7 +395,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | **Merkel cells** | Deeper / basal layer; connected by desmosomes; harbor nerve endings | Small membrane-bound cytoplasmic vesicles | **Tactile perceptors** (touch) | Oral epithelium; **normally absent in sulcular** `[CCP p92]` |
 | **Inflammatory cells** `[ECP p42]` | Circulating leukocytes; nucleated layers | Mostly **lymphocytes** (plus PMNs) | Immune surveillance | Seen even in clinically healthy gingiva (especially JE) |
 
-### Basement Membrane & Epithelium–Connective Tissue Interface `[CCP p92; ECP p40, p42–p43]`
+### Basement Membrane & Epithelium–Connective Tissue Interface `[CCP p92; ECP p40, p42-43]`
 - **Light microscopy:** ~**1 µm** wide `[ECP p40]`, **PAS-positive** (glycoproteins/carbohydrates) and **argyrophilic** `[CCP p92]`.
 - **Electron microscopy (basal lamina):** **300–400 Å thick**, ~**400 Å** beneath basal layer `[CCP p92]` (lamina lucida ~**400 Å wide** `[ECP p40]`).
   - **Lamina lucida** (adjacent to basal cells): mainly **laminin** (glycoprotein); hemidesmosomes abut it.
@@ -410,7 +410,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 - **Junctional epithelium (JE):** Collar-like band, nonkeratinized, **basal + suprabasal** layers only, tapers coronally (**10–29 cells wide** `[CCP p93]`) to apically (**1–2 cells** at CEJ). Layers: **3–4 in early life**, increasing with age to **10–20** `[CCP p93]` / **15–20** `[ECP p41]`. **Length: 0.25–1.35 mm** `[CCP p93; ECP p41]`.
   - **Three functional zones `[ECP p41]`:** **Apical** (germination), **Middle** (adhesion), **Coronal** (permeable).
   - **Attachment:** **Internal basal lamina (IBL)** to tooth (lamina densa + lamina lucida + hemidesmosomes; **no type IV collagen in IBL** `[CCP p94]`; JE cells synthesize **laminin**; organic strands from enamel enter lamina densa; attaches similarly to afibrillar coronal cementum within 1 mm of CEJ and root cementum) and **external basal lamina (EBL)** to CT.
-  - **Unique defense features `[CCP p94–p96; ECP p42]`:** Firm tooth seal; **no Odland bodies / no acid phosphatase**; **wide intercellular spaces** & fewer desmosomes → allows GCF & PMN migration (PMNs present even in germ-free rats); **very rapid turnover** (1–6 days; mitotic activity in **all** layers, daughter cells migrate coronally to sulcus); **endocytic/phagocytic capacity** equal to macrophages/PMNs (especially near sulcus base)."""
+  - **Unique defense features `[CCP p94-96; ECP p42]`:** Firm tooth seal; **no Odland bodies / no acid phosphatase**; **wide intercellular spaces** & fewer desmosomes → allows GCF & PMN migration (PMNs present even in germ-free rats); **very rapid turnover** (1–6 days; mitotic activity in **all** layers, daughter cells migrate coronally to sulcus); **endocytic/phagocytic capacity** equal to macrophages/PMNs (especially near sulcus base)."""
             },
             {
                 "title": "7. Epithelial Renewal & Gingival Crevicular Fluid (GCF)",
@@ -429,12 +429,12 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 - **Connective tissue fiber types:** **Type I collagen** (bulk, tensile strength); **Reticular fibers** (type III `[CCP p109; ECP p48]`; CCP also refers to "type IV collagen (argyrophilic reticulum fiber)" branching to basement membrane and vessels `[CCP p97]`); **Elastic fiber system** (**oxytalan, elaunin, elastin**).
 - **Connective tissue attachment:** Densely packed collagen bundles anchored in **acellular extrinsic fiber cementum (AEFC)** just apical to JE; stability limits apical migration of JE `[CCP p97]`.
 
-### Gingival Fiber Groups (Dual-Source Complete Table) `[CCP p97–p98; ECP p43–p44]`
+### Gingival Fiber Groups (Dual-Source Complete Table) `[CCP p97-98; ECP p43-44]`
 **Functions:** (1) Brace marginal gingiva firmly against tooth; (2) Withstand masticatory forces without deflection; (3) Unite free marginal gingiva to root cementum and adjacent attached gingiva.
 
 | Classification | Fiber Group | Course & Attachment | Primary Function |
 |---|---|---|---|
-| **CCP [p97–p98]** *(3 groups + Page et al.)* | **Gingivodental** | Cementum (beneath sulcus base) fanlike to crest/outer marginal gingiva, periosteum of facial/lingual bone, or crest of interdental gingiva | Brace & attach gingiva to tooth/bone |
+| **CCP [p97-98]** *(3 groups + Page et al.)* | **Gingivodental** | Cementum (beneath sulcus base) fanlike to crest/outer marginal gingiva, periosteum of facial/lingual bone, or crest of interdental gingiva | Brace & attach gingiva to tooth/bone |
 | | **Circular** | Encircle tooth in ring-like fashion in marginal & interdental gingiva | Maintain cuff adaptation |
 | | **Transseptal** | Horizontal interproximal bundles from cementum to cementum of adjacent teeth *(above interdental crest)* | Bind adjacent teeth; sometimes grouped with PDL |
 | *(Page et al.)* | **Semicircular** | Proximal surface of a tooth below CEJ → around facial/lingual → other proximal surface of *same* tooth | Encircle facial/lingual margin |
@@ -453,7 +453,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
 | | **Oxytalan** | Present in all periodontal CT | Function yet unknown (CCP: vascular regulation in PDL) |
 | | **Elastin** | Present in gingiva & PDL *(ECP p44; mature elastin is absent in the PDL, ECP p49)*; abundant in alveolar mucosa | Elasticity |
 
-### Cellular Elements & Repair `[CCP p98–p99]`
+### Cellular Elements & Repair `[CCP p98-99]`
 - **Fibroblasts:** Preponderant cell (mesenchymal origin); synthesize collagen, elastic fibers, GAGs/glycoproteins; degrade collagen via phagocytosis & collagenases; exhibit **fibroblast heterogeneity**.
 - **Mast cells:** Numerous; **Fixed macrophages / histiocytes** (blood monocyte–derived); scarce **adipose cells & eosinophils**.
 - **Lymphocytes & plasma cells:** Small foci near base of sulcus in clinically normal gingiva. In newly erupted teeth of children: predominantly **T lymphocytes** (helper, cytotoxic, suppressor, NK, early defense recognition); later, **B lymphocytes & plasma cells** increase. **PMNs** seen in high numbers in both CT and sulcus.
@@ -476,7 +476,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
                 "title": "10. Gingival Fiber Groups (Viva Sheet)",
                 "content": """| System | Fiber Group | Course / Attachment | Primary Function |
 |---|---|---|---|
-| **Gingival (CCP)** `[p97–p98]` | Gingivodental | Cementum → crest/outer margin/periosteum/papilla | Brace gingiva to tooth & bone |
+| **Gingival (CCP)** `[p97-98]` | Gingivodental | Cementum → crest/outer margin/periosteum/papilla | Brace gingiva to tooth & bone |
 | | Circular | Ring around tooth in marginal & interdental gingiva | Cuff adaptation |
 | | Transseptal | Cementum to cementum over alveolar crest | Intertooth binding; no bone attachment |
 | *(Page et al.)* | Semicircular / Transgingival | Same tooth mesial→distal / diagonal adjacent tooth | Marginal & intertooth support |
@@ -501,7 +501,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
                 "title": "12. Comparison: Gingival Fiber Classifications: CCP versus ECP",
                 "content": """| System | Fiber Group | Course / Attachment | Primary Function |
 |---|---|---|---|
-| **Gingival (CCP)** `[p97–p98]` | Gingivodental | Cementum → crest/outer margin/periosteum/papilla | Brace gingiva to tooth & bone |
+| **Gingival (CCP)** `[p97-98]` | Gingivodental | Cementum → crest/outer margin/periosteum/papilla | Brace gingiva to tooth & bone |
 | | Circular | Ring around tooth in marginal & interdental gingiva | Cuff adaptation |
 | | Transseptal | Cementum to cementum over alveolar crest | Intertooth binding; no bone attachment |
 | *(Page et al.)* | Semicircular / Transgingival | Same tooth mesial→distal / diagonal adjacent tooth | Marginal & intertooth support |
@@ -512,7 +512,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Which epithelial cytokeratin pattern uniquely identifies junctional epithelium?** JE is the **only** stratified nonkeratinized oral epithelium that does **not** express **K4 or K13**, and despite rapid turnover it lacks **K6 and K16**; it expresses **K5, K14, and K19** `[CCP p94]`.
 * **Does the internal basal lamina of JE contain type IV collagen?** **No.** Unlike the external basal lamina, the internal basal lamina contains **laminin** (produced by JE cells) and **no type IV collagen** `[CCP p94]`.
-* **Why do clinicians differentiate histologic sulcus depth from clinical probing depth?** Histologic depth averages **1.8 mm** (0–6 mm; ideal germ-free = **0 mm**), whereas normal clinical probing depth is **2–3 mm** because the metallic probe tip penetrates slightly into tissue `[CCP p86–p87]`."""
+* **Why do clinicians differentiate histologic sulcus depth from clinical probing depth?** Histologic depth averages **1.8 mm** (0–6 mm; ideal germ-free = **0 mm**), whereas normal clinical probing depth is **2–3 mm** because the metallic probe tip penetrates slightly into tissue `[CCP p86-87]`."""
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
@@ -533,7 +533,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
             },
             {
                 "title": "Must-Draw Diagram: Basement Membrane & Desmosome Ultrastructure",
-                "content": "*Ultrastructure of desmosome & basement membrane*: OL/IL, attachment plaques, tonofilaments, lamina lucida (laminin, 400 Å), lamina densa (type IV), anchoring fibrils `[CCP p90–p92; ECP p40, p43]`. View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "*Ultrastructure of desmosome & basement membrane*: OL/IL, attachment plaques, tonofilaments, lamina lucida (laminin, 400 Å), lamina densa (type IV), anchoring fibrils `[CCP p90-92; ECP p40, p43]`. View the interactive vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -577,7 +577,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
                 "headers": ["System", "Fiber Group", "Course / Attachment", "Primary Function"],
                 "rows": [
                     [
-                        "**Gingival (CCP)** `[p97–p98]`",
+                        "**Gingival (CCP)** `[p97-98]`",
                         "Gingivodental",
                         "Cementum → crest/outer margin/periosteum/papilla",
                         "Brace gingiva to tooth & bone"
@@ -614,7 +614,7 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
         "viva_questions": [
             "Which epithelial cytokeratin pattern uniquely identifies junctional epithelium? (Answer: JE is the only stratified nonkeratinized oral epithelium that does not express K4 or K13, and despite rapid turnover it lacks K6 and K16; it expresses K5, K14, and K19 [CCP p94].)",
             "Does the internal basal lamina of JE contain type IV collagen? (Answer: No. Unlike the external basal lamina, the internal basal lamina contains laminin (produced by JE cells) and no type IV collagen [CCP p94].)",
-            "Why do clinicians differentiate histologic sulcus depth from clinical probing depth? (Answer: Histologic depth averages 1.8 mm (0–6 mm; ideal germ-free = 0 mm), whereas normal clinical probing depth is 2–3 mm because the metallic probe tip penetrates slightly into tissue [CCP p86–p87].)",
+            "Why do clinicians differentiate histologic sulcus depth from clinical probing depth? (Answer: Histologic depth averages 1.8 mm (0–6 mm; ideal germ-free = 0 mm), whereas normal clinical probing depth is 2–3 mm because the metallic probe tip penetrates slightly into tissue [CCP p86-87].)",
             "Principal cell of gingival epithelium? (Answer: Keratinocyte (~90%). [ECP p38])",
             "Enzyme in Odland bodies (keratinosomes)? (Answer: Acid phosphatase. [CCP p91])",
             "Enzyme in melanocytes? (Answer: Tyrosinase (tyrosine → DOPA → melanin). [CCP p91])",
@@ -639,9 +639,9 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
             "K5 & K14: key feature and significance? (Answer: Oral & JE. Stratification-specific)",
             "K6 & K16: key feature and significance? (Answer: Oral epithelium. High-proliferation markers (absent in JE despite high turnover))",
             "K19: key feature and significance? (Answer: Oral para-, sulcular, JE (40 kD). Usually absent in orthokeratinized normal epithelium)",
-            "Gingival (CCP) [p97–p98]: Gingivodental: course or attachment, and function? (Answer: Cementum → crest/outer margin/periosteum/papilla. Brace gingiva to tooth & bone)",
-            "Gingival (CCP) [p97–p98]: Circular: course or attachment, and function? (Answer: Ring around tooth in marginal & interdental gingiva. Cuff adaptation)",
-            "Gingival (CCP) [p97–p98]: Transseptal: course or attachment, and function? (Answer: Cementum to cementum over alveolar crest. Intertooth binding; no bone attachment)",
+            "Gingival (CCP) [p97-98]: Gingivodental: course or attachment, and function? (Answer: Cementum → crest/outer margin/periosteum/papilla. Brace gingiva to tooth & bone)",
+            "Gingival (CCP) [p97-98]: Circular: course or attachment, and function? (Answer: Ring around tooth in marginal & interdental gingiva. Cuff adaptation)",
+            "Gingival (CCP) [p97-98]: Transseptal: course or attachment, and function? (Answer: Cementum to cementum over alveolar crest. Intertooth binding; no bone attachment)",
             "(Page et al.): Semicircular / Transgingival: course or attachment, and function? (Answer: Same tooth mesial→distal / diagonal adjacent tooth. Marginal & intertooth support)",
             "Gingival (ECP) [p44]: 5 Principal: Dentogingival, Alveolar gingival, Dentoperiosteal, Circular, Transseptal: course or attachment, and function? (Answer: Tooth/crest/periosteum/cuff/adjacent tooth. Support gingiva, protect PDL, maintain contact)",
             "(Secondary: \"6\" heading, 8 listed): Periosteogingival, Interpapillary, Transgingival, Intercircular, Intergingival, Semicircular, Oxytalan, Elastin: course or attachment, and function? (Answer: Attached/interdental gingiva & CT. Alignment, contour, elasticity (no mature elastin in the PDL))",
@@ -663,11 +663,11 @@ Morphologic progression: (1) progressive flattening with increased tonofilaments
         "category": "Normal Periodontium",
         "reading_time": "15 min read",
         "key_points": [
-            "PDL: \"a vascular and highly cellular connective tissue that surrounds the tooth root and connects it to the inner wall of the alveolar bone\" (CCP Reference, p108); average width about 0.2 mm (CCP) versus 0.25 mm +/- 50% (ECP Reference, p46).",
+            "PDL: \"a vascular and highly cellular connective tissue that surrounds the tooth root and connects it to the inner wall of the alveolar bone\" (CCP p108); average width about 0.2 mm (CCP) versus 0.25 mm +/- 50% (ECP p46).",
             "The PDL space is hourglass shaped, narrowest at mid-root; width falls with age (Coolidge: 0.21, 0.18 and 0.15 mm) (CCP p113; ECP p46).",
-            "Six principal fiber groups: transseptal, alveolar crest, horizontal, oblique, apical, interradicular; the oblique group is largest and bears vertical load, the alveolar crest group prevents extrusion, the transseptal group reconstructs after bone loss (CCP p109-p110; ECP p48).",
+            "Six principal fiber groups: transseptal, alveolar crest, horizontal, oblique, apical, interradicular; the oblique group is largest and bears vertical load, the alveolar crest group prevents extrusion, the transseptal group reconstructs after bone loss (CCP p109-110; ECP p48).",
             "Collagen periodicity is 64 nm; hydroxyproline is used to quantify collagen; type XII is linked to developing PDL alignment (CCP p109).",
-            "PDL cells: CCP lists 4 types, ECP lists 5 types; mast cell granules contain heparin and histamine (CCP p111; ECP p46-p48).",
+            "PDL cells: CCP lists 4 types, ECP lists 5 types; mast cell granules contain heparin and histamine (CCP p111; ECP p46-48).",
             "Viscoelastic system theory explains tooth support and the rebound of high restorations, which should be rechecked after 2-5 minutes (CCP p112, p114).",
             "Oxytalan and elaunin fibers regulate vascular flow; CCP reports elastin as absent while ECP is internally inconsistent (ECP p44 present, p49 absent) (CCP p110)."
         ],
@@ -745,7 +745,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 | **Apical** | Irregularly radiating from cementum to bone at apex *(absent on incompletely formed roots)* | Resist tipping/extrusion; **resist rotation** `[ECP p48]` |
 | **Interradicular** | Fan out from cementum to **interradicular bone** in furcation of multirooted teeth *(both texts print "to the tooth", editorial typo for bone)* | Resist tipping, torque, vertical load in furcations |
 
-- **Elastic system fibers `[CCP p110–p111; ECP p49]`:** No mature elastin in PDL *(ECP p44 says elastin is in gingiva and PDL, whereas ECP p49 and CCP p110 say PDL lacks mature elastin)*. Contains two immature forms: **oxytalan** (run vertically parallel to root, bend into cementum in cervical third; thought to **regulate vascular flow**; regenerate *de novo* in regenerated PDL) and **elaunin** (spelled "eluanin" in CCP p110). An elastic meshwork of elastin lamellae with peripheral oxytalan/elaunin has also been described `[CCP p111]`.
+- **Elastic system fibers `[CCP p110-111; ECP p49]`:** No mature elastin in PDL *(ECP p44 says elastin is in gingiva and PDL, whereas ECP p49 and CCP p110 say PDL lacks mature elastin)*. Contains two immature forms: **oxytalan** (run vertically parallel to root, bend into cementum in cervical third; thought to **regulate vascular flow**; regenerate *de novo* in regenerated PDL) and **elaunin** (spelled "eluanin" in CCP p110). An elastic meshwork of elastin lamellae with peripheral oxytalan/elaunin has also been described `[CCP p111]`.
 - **Reticular fibers:** Fine, immature, lattice-like collagen (type III).
 - **Indifferent fiber plexus:** Small collagen fibers running in all directions closely associated with principal fibers `[CCP p111; ECP p49]`."""
             },
@@ -772,7 +772,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 3. **Nutritional:** Supplies nutrients to cementum, bone, gingiva; lymphatic drainage. Almost **10% of PDL volume** in rodent molar is blood vessels (hydrodynamic damping + high perfusion).
 4. **Sensory:** Tactile, pressure, pain, proprioception (trigeminal pathways; cell bodies in **semilunar/trigeminal ganglion**).
 
-| Neural Termination Type `[CCP p114; ECP p50–p52]` | Location | Function / Fiber Size |
+| Neural Termination Type `[CCP p114; ECP p50-52]` | Location | Function / Fiber Size |
 |---|---|---|
 | **1. Free nerve endings (tree-like)** | Along root length | **Pain** (nociceptors; *small-diameter fibers*) |
 | **2. Ruffini-like corpuscles** | Primarily **apical area** | **Mechanoreceptors** (pressure) |
@@ -901,7 +901,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             "PDL width by age (Coolidge 1937)? (Answer: 11–16 y: 0.21 mm; 32–50/52 y: 0.18 mm; 51–67 y: 0.15 mm [CCP p113; ECP p46])",
             "PDL width by function (Kronfeld)? (Answer: Heavy: 0.35 / 0.28 / 0.30; Light: 0.14 / 0.10 / 0.12; None: 0.10 / 0.06 / 0.06 [CCP p127])",
             "Collagen periodicity / types? (Answer: 64 nm; ≥19 types, 25 genes, 12 chromosomes [CCP p109])",
-            "PDL fibroblasts % / Mast cell size? (Answer: 65% of PDL cells; mast cells 12–15 µm [ECP p47–p48])",
+            "PDL fibroblasts % / Mast cell size? (Answer: 65% of PDL cells; mast cells 12–15 µm [ECP p47-48])",
             "PDL ground substance water / vessels? (Answer: 70% water; ~10% blood vessel volume (rodent molar) [CCP p112, p114])",
             "PDL collagen turnover? (Answer: 2× gingiva, 4× skin (rat molar) [CCP p114])",
             "High restoration rebound recheck? (Answer: 2–5 minutes [CCP p114])"
@@ -914,7 +914,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "category": "Normal Periodontium",
         "reading_time": "15 min read",
         "key_points": [
-            "Cementum: \"the calcified, avascular mesenchymal tissue that forms the outer covering of the anatomic root\" (CCP Reference, p115); inorganic content 45-50% (CCP p116; ECP Reference, p57-p59).",
+            "Cementum: \"the calcified, avascular mesenchymal tissue that forms the outer covering of the anatomic root\" (CCP p115); inorganic content 45-50% (CCP p116; ECP p57-59).",
             "Five types: AAC (acellular afibrillar, 1-15 micrometres), AEFC (acellular extrinsic fiber), CMSC (cellular mixed stratified), CIFC (cellular intrinsic fiber, fills resorption lacunae) and intermediate cementum; attributed to Schroeder (CCP p115) and to Schroeder and Page (ECP p56).",
             "CEJ configurations: cementum overlaps enamel in 60-65%, butt joint in 30%, gap in 5-10% (the gap causes sensitivity after recession) (CCP p116; ECP p59).",
             "Thickness: coronal 16-60 micrometres, apical and furcation 150-200 micrometres; 95 micrometres at age 20 and 215 micrometres at age 60 (CCP p117; ECP p58).",
@@ -1035,7 +1035,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **Which cementum type fills resorption lacunae, and which is found on enamel?** **Cellular intrinsic fiber cementum (CIFC)** fills resorption lacunae. **Acellular afibrillar cementum (AAC)** (1–15 µm) is found on enamel near the CEJ `[CCP p115–p116; ECP p56–p57]`.
+                "content": """* **Which cementum type fills resorption lacunae, and which is found on enamel?** **Cellular intrinsic fiber cementum (CIFC)** fills resorption lacunae. **Acellular afibrillar cementum (AAC)** (1–15 µm) is found on enamel near the CEJ `[CCP p115-116; ECP p56-57]`.
 * **How do you differentiate hypercementosis from periapical cemental dysplasia radiographically?** In **hypercementosis**, the radiolucent **PDL space and radiopaque lamina dura lie outside/envelop** the lesion. Periapical cemental dysplasia, condensing osteitis, and osteopetrosis lie **outside** the PDL/lamina dura `[CCP p117]`.
 * **What are the clinical diagnostic signs of ankylosis, and when are they reliable?** Loss of physiologic mobility, **metallic percussion sound**, infraocclusion, loss of proprioception, and obliterated PDL space. Mobility and percussion are reliable only when **>=20% of the root surface** is affected `[CCP p119]`.
 * **Why does a titanium dental implant never develop a true periodontal pocket?** Bone contacts the implant directly (permanent "ankylosis"); apical proliferation of epithelium along the root, required for pocket formation, cannot occur `[CCP p119]`."""
@@ -1059,7 +1059,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "comparisons": [],
         "must_draw": "Three cervical sections of the CEJ: gap with exposed dentin (5-10%), butt joint (30%) and cementum overlapping enamel (60-65%).",
         "viva_questions": [
-            "Which cementum type fills resorption lacunae, and which is found on enamel? (Answer: Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115–p116; ECP p56–p57].)",
+            "Which cementum type fills resorption lacunae, and which is found on enamel? (Answer: Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115-116; ECP p56-57].)",
             "How do you differentiate hypercementosis from periapical cemental dysplasia radiographically? (Answer: In hypercementosis, the radiolucent PDL space and radiopaque lamina dura lie outside/envelop the lesion. Periapical cemental dysplasia, condensing osteitis, and osteopetrosis lie outside the PDL/lamina dura [CCP p117].)",
             "What are the clinical diagnostic signs of ankylosis, and when are they reliable? (Answer: Loss of physiologic mobility, metallic percussion sound, infraocclusion, loss of proprioception, and obliterated PDL space. Mobility and percussion are reliable only when >=20% of the root surface is affected [CCP p119].)",
             "Why does a titanium dental implant never develop a true periodontal pocket? (Answer: Bone contacts the implant directly (permanent \"ankylosis\"); apical proliferation of epithelium along the root, required for pocket formation, cannot occur [CCP p119].)",
@@ -1091,13 +1091,13 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "category": "Normal Periodontium",
         "reading_time": "15 min read",
         "key_points": [
-            "Alveolar process: \"the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli)\" (CCP Reference, p119; ECP Reference, p52).",
+            "Alveolar process: \"the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli)\" (CCP p119; ECP p52).",
             "The inner socket wall has four names: alveolar bone proper, cribriform plate, bundle bone and lamina dura (CCP p119, p122; ECP p53).",
             "Bone is about 65% (2/3) inorganic; coupling is the interdependency of osteoblasts and osteoclasts in remodeling; leukemia-inhibiting factor fuses monocytes into osteoclasts (CCP p121; ECP p55).",
             "CEJ to alveolar crest distance is 0.75-1.49 mm (average 1.08 mm) in young adults and 2.81 mm in older people (CCP p123) versus usually 2 mm (ECP p53): both are retained.",
-            "Fenestration has intact marginal bone; dehiscence is a defect extending through the marginal bone; together they affect about 20% of teeth (CCP p124-p125).",
+            "Fenestration has intact marginal bone; dehiscence is a defect extending through the marginal bone; together they affect about 20% of teeth (CCP p124-125).",
             "Radiographic trabecular patterns: Type I regular ladder-like (mandible), Type II irregular (maxilla) (ECP p53).",
-            "Physiologic mesial migration reduces the arch by about 0.5 cm by age 40; trauma from occlusion is injury from forces exceeding the adaptive capacity; disuse atrophy follows reduced function (CCP p126-p127)."
+            "Physiologic mesial migration reduces the arch by about 0.5 cm by age 40; trauma from occlusion is injury from forces exceeding the adaptive capacity; disuse atrophy follows reduced function (CCP p126-127)."
         ],
         "clinical_pearl": "Fenestration keeps the crestal bone and is a window; dehiscence loses the crestal bone and is a cleft; both leave the root covered only by periosteum and gingiva.",
         "sections": [
@@ -1113,7 +1113,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "2. Definitions: Alveolar Process, Bone, Remodeling & Defects",
-                "content": "**Alveolar Process / Alveolar Bone** `[CCP p119; ECP p52]`\n> \"The alveolar process is the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli).\" `[CCP p119]`\n\n**Basal Bone** `[CCP p119]`\n> \"the portion of the jaw located apically, but unrelated to the teeth.\"\n\n**Bundle Bone** `[CCP p122]`\n> \"Bundle bone is the term given to bone adjacent to the periodontal ligament that contains a great number of Sharpey's fibers.\"\n\n**Periosteum & Endosteum** `[CCP p122; ECP p54]`\n> \"The tissue covering the outer surface of bone is termed periosteum, whereas the tissue lining the internal bone cavities is called endosteum.\" `[CCP p122]`\n\n**Fenestration & Dehiscence** `[CCP p124–p125]`\n> \"Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence.\"\n\n**Coupling** `[CCP p121]`\n> \"This interdependency of osteoblasts and osteoclasts in remodeling is called coupling.\"\n\n**Physiologic Mesial Migration** `[CCP p126]`\n> \"With time and wear, the proximal contact areas of the teeth are flattened, and the teeth tend to move mesially. This is referred to as physiologic mesial migration.\"\n\n**Trauma from Occlusion** `[CCP p127]`\n> \"Forces that exceed the adaptive capacity of the periodontium produce injury called trauma from occlusion.\"\n\n**Disuse (Afunctional) Atrophy** `[CCP p127]`\n> \"When occlusal forces are reduced, the number and thickness of the trabeculae are reduced. The periodontal ligament also atrophies, appearing thinned, and the fibers are reduced in number and density, disoriented, and ultimately arranged parallel to the root surface. This phenomenon is termed disuse atrophy or afunctional atrophy.\""
+                "content": "**Alveolar Process / Alveolar Bone** `[CCP p119; ECP p52]`\n> \"The alveolar process is the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli).\" `[CCP p119]`\n\n**Basal Bone** `[CCP p119]`\n> \"the portion of the jaw located apically, but unrelated to the teeth.\"\n\n**Bundle Bone** `[CCP p122]`\n> \"Bundle bone is the term given to bone adjacent to the periodontal ligament that contains a great number of Sharpey's fibers.\"\n\n**Periosteum & Endosteum** `[CCP p122; ECP p54]`\n> \"The tissue covering the outer surface of bone is termed periosteum, whereas the tissue lining the internal bone cavities is called endosteum.\" `[CCP p122]`\n\n**Fenestration & Dehiscence** `[CCP p124-125]`\n> \"Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence.\"\n\n**Coupling** `[CCP p121]`\n> \"This interdependency of osteoblasts and osteoclasts in remodeling is called coupling.\"\n\n**Physiologic Mesial Migration** `[CCP p126]`\n> \"With time and wear, the proximal contact areas of the teeth are flattened, and the teeth tend to move mesially. This is referred to as physiologic mesial migration.\"\n\n**Trauma from Occlusion** `[CCP p127]`\n> \"Forces that exceed the adaptive capacity of the periodontium produce injury called trauma from occlusion.\"\n\n**Disuse (Afunctional) Atrophy** `[CCP p127]`\n> \"When occlusal forces are reduced, the number and thickness of the trabeculae are reduced. The periodontal ligament also atrophies, appearing thinned, and the fibers are reduced in number and density, disoriented, and ultimately arranged parallel to the root surface. This phenomenon is termed disuse atrophy or afunctional atrophy.\""
             },
             {
                 "title": "3. Parts, Composition & Bone Marrow",
@@ -1134,7 +1134,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 - **Three remodeling sites `[CCP p125]`:** (1) Adjacent to PDL; (2) Periosteum of facial/lingual plates; (3) Endosteal surface of marrow spaces.
 - **Calcium homeostasis & coupling `[CCP p121; ECP p55]`:** Bone stores **99%** of body calcium. Low blood Ca<sup>2+</sup> → **PTH** from chief cells → osteoblasts secrete **IL-1 & IL-6** (attract monocytes) + **LIF** (leukemia-inhibiting factor; fuses monocytes into osteoclasts) → resorption releases Ca<sup>2+</sup> (feedback turns off PTH) + covalently bound **osteogenic substrates** → **osteoblast differentiation & new bone deposition** (**coupling**). Also regulated by **calcitonin** (direct receptors on osteoclasts), **vitamin D3**, and local pressure (**increased cAMP on pressure side** `[ECP p55]`).
 
-**Ten Cate's 4-step bone resorption sequence `[CCP p121–p122; ECP p55]`:**
+**Ten Cate's 4-step bone resorption sequence `[CCP p121-122; ECP p55]`:**
 1. Attachment of osteoclasts to mineralized bone surface.
 2. Creation of sealed acidic environment (**proton pump** `[CCP p121]`; citric & lactic acids chelating bone `[ECP p55]`) → demineralizes bone, exposes organic matrix.
 3. Degradation of exposed organic matrix by **acid phosphatase and cathepsin** (ECP p55 also cites **collagenase & cathepsin B**).
@@ -1146,10 +1146,10 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 - **Endosteum (internal cavities):** Single layer of osteoblasts / osteoprogenitor cells + scanty CT.
 - **Interdental septum:** Mesiodistal crest parallels a line joining adjacent CEJs.
   - **CEJ-to-crest distance: 1 to 2 mm in health.** CCP p123 = **0.75–1.49 mm (avg 1.08 mm)** in young adults; avg **2.81 mm** with age (may reflect disease). ECP p53 = usually **2 mm below CEJ**.
-  - **Missing cancellous bone:** CCP p122–p123 = mand 2nd PM–1st M has cribriform+cancellous **85%**, cribriform only **15%**; max molars **66.6%** both, **20.8%** cribriform only, **12.5%** fenestration ("boneless window"). ECP p53 = if interdental space **<5 mm** ("kissing roots"), cancellous bone is frequently missing.
+  - **Missing cancellous bone:** CCP p122-123 = mand 2nd PM–1st M has cribriform+cancellous **85%**, cribriform only **15%**; max molars **66.6%** both, **20.8%** cribriform only, **12.5%** fenestration ("boneless window"). ECP p53 = if interdental space **<5 mm** ("kissing roots"), cancellous bone is frequently missing.
   - **Perforating canals of Zuckerkandl & Hirschfeld `[ECP p53]`:** Transmit interdental/interradicular arteries, veins, lymphatics, and nerves.
 - **Osseous topography:** Normal bone conforms to root prominence. **Labial version:** margin farther apical, thinned to **knife-edge**, accentuated arc. **Lingual version:** facial plate thicker, margin **blunt, rounded, horizontal**. **Acute root-bone angle** (palatal roots of maxillary molars): margin farther apical.
-- **Fenestration vs Dehiscence `[CCP p124–p125; ECP p54]`:**
+- **Fenestration vs Dehiscence `[CCP p124-125; ECP p54]`:**
   - **Incidence:** **~20% of teeth** `[CCP p125]`; **facial > lingual**, **anterior > posterior**, frequently **bilateral**.
   - Predisposing factors: prominent root contours, malposition, labial protrusion, thin bony plate. Crucial clinically because they **complicate periodontal surgery**."""
             },
@@ -1164,7 +1164,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
                 "title": "7. Alveolar Bone Summary (Viva Sheet)",
                 "content": """| Component | Types or parts | Key fact |
 |---|---|---|
-| **Alveolar bone** `[CCP p119–p122; ECP p53]` | Cortical plates; **Alveolar bone proper** (= *cribriform plate = bundle bone = lamina dura*); Cancellous bone (max > mand) | Tooth-dependent; **Type I** trabeculae (mandible, ladder-like) vs **Type II** (maxilla, irregular) `[ECP p53]` |"""
+| **Alveolar bone** `[CCP p119-122; ECP p53]` | Cortical plates; **Alveolar bone proper** (= *cribriform plate = bundle bone = lamina dura*); Cancellous bone (max > mand) | Tooth-dependent; **Type I** trabeculae (mandible, ladder-like) vs **Type II** (maxilla, irregular) `[ECP p53]` |"""
             },
             {
                 "title": "8. Comparison: Fenestration vs Dehiscence",
@@ -1183,7 +1183,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
                 "content": """* **Cytokine from osteoblasts fusing monocytes into osteoclasts?** Leukemia-inhibiting factor (LIF). `[CCP p121; ECP p55]`
-* **Bone defect with intact marginal bone vs denuded margin?** Fenestration (intact) vs Dehiscence (denuded). `[CCP p124–p125]`"""
+* **Bone defect with intact marginal bone vs denuded margin?** Fenestration (intact) vs Dehiscence (denuded). `[CCP p124-125]`"""
             },
             {
                 "title": "Must-Draw Diagram: Fenestration vs Dehiscence",
@@ -1215,16 +1215,16 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             "What are the four synonyms of the inner socket wall? (Answer: Alveolar bone proper, cribriform plate, bundle bone, and lamina dura [CCP p119, p122; ECP p53].)",
             "What are the perforating canals of Zuckerkandl and Hirschfeld? (Answer: Nutrient canals in the interdental and interradicular septa that transmit interdental/interradicular arteries, veins, lymphatics, and nerves [ECP p53].)",
             "Cytokine from osteoblasts fusing monocytes into osteoclasts? (Answer: Leukemia-inhibiting factor (LIF). [CCP p121; ECP p55])",
-            "Bone defect with intact marginal bone vs denuded margin? (Answer: Fenestration (intact) vs Dehiscence (denuded). [CCP p124–p125])",
+            "Bone defect with intact marginal bone vs denuded margin? (Answer: Fenestration (intact) vs Dehiscence (denuded). [CCP p124-125])",
             "State the verbatim definition of Alveolar Process. (Answer: The alveolar process is the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli). [CCP p119; ECP p52])",
             "State the verbatim definition of Bundle Bone. (Answer: Bundle bone is the term given to bone adjacent to the periodontal ligament that contains a great number of Sharpey's fibers. [CCP p122])",
-            "State the verbatim definition of Fenestration & Dehiscence. (Answer: Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence. [CCP p124–p125])",
+            "State the verbatim definition of Fenestration & Dehiscence. (Answer: Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence. [CCP p124-125])",
             "State the verbatim definition of Coupling. (Answer: This interdependency of osteoblasts and osteoclasts in remodeling is called coupling. [CCP p121])",
             "State the verbatim definition of Physiologic Mesial Migration. (Answer: With time and wear, the proximal contact areas of the teeth are flattened, and the teeth tend to move mesially. This is referred to as physiologic mesial migration. [CCP p126])",
             "State the verbatim definition of Trauma from Occlusion. (Answer: Forces that exceed the adaptive capacity of the periodontium produce injury called trauma from occlusion. [CCP p127])",
-            "What are the parts of the alveolar bone [CCP p119–p122; ECP p53], and how do the trabeculae of the two jaws differ? (Answer: Cortical plates; Alveolar bone proper (= cribriform plate = bundle bone = lamina dura); Cancellous bone (max > mand). Tooth-dependent; Type I trabeculae (mandible, ladder-like) vs Type II (maxilla, irregular) [ECP p53])",
+            "What are the parts of the alveolar bone [CCP p119-122; ECP p53], and how do the trabeculae of the two jaws differ? (Answer: Cortical plates; Alveolar bone proper (= cribriform plate = bundle bone = lamina dura); Cancellous bone (max > mand). Tooth-dependent; Type I trabeculae (mandible, ladder-like) vs Type II (maxilla, irregular) [ECP p53])",
             "CEJ → alveolar bone crest? (Answer: 0.75–1.49 mm (avg 1.08 mm) young; 2.81 mm old vs 2 mm CCP [p123] vs ECP [p53])",
-            "Interdental \"no cancellous\" width? (Answer: Mand 15% / Max 20.8% (CCP) vs <5 mm (\"kissing roots\", ECP) [CCP p122–p123; ECP p53])",
+            "Interdental \"no cancellous\" width? (Answer: Mand 15% / Max 20.8% (CCP) vs <5 mm (\"kissing roots\", ECP) [CCP p122-123; ECP p53])",
             "Fenestration / dehiscence incidence? (Answer: ~20% of teeth [CCP p125])",
             "Arch reduction (mesial drift)? (Answer: ~0.5 cm by age 40 [CCP p126])",
             "Body calcium in bone? (Answer: 99% [CCP p121])"
@@ -1237,9 +1237,9 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "category": "Normal Periodontium",
         "reading_time": "15 min read",
         "key_points": [
-            "HERS is the two-layered sheath formed from the outer and inner enamel epithelia after crown completion; it determines root shape and forms the epithelial diaphragm at the future CEJ (CCP Reference, p125; ECP Reference, p30-p31).",
+            "HERS is the two-layered sheath formed from the outer and inner enamel epithelia after crown completion; it determines root shape and forms the epithelial diaphragm at the future CEJ (CCP p125; ECP p30-31).",
             "Fragmented HERS becomes the epithelial cell rests of Malassez, which can give rise to periapical and lateral root cysts (CCP p111, p125).",
-            "Cementoblasts differentiate from dental follicle cells (alternative: epithelial-mesenchymal transformation of HERS cells); trapped cementoblasts become cementocytes (CCP p125-p126).",
+            "Cementoblasts differentiate from dental follicle cells (alternative: epithelial-mesenchymal transformation of HERS cells); trapped cementoblasts become cementocytes (CCP p125-126).",
             "Gingivodental fibers appear first; transseptal and alveolar crest fibers develop as the tooth erupts; the intermediate plexus is not confirmed in humans (CCP p126; ECP p49).",
             "Alveolar bone forms by intramembranous ossification (woven bone remodeled to lamellar bone); ossification of mandibular basal bone begins at the mental foramen and maxillary basal bone at the infraorbital foramen (CCP p126).",
             "Reduced enamel epithelium fuses with oral epithelium on eruption and transforms into junctional epithelium over 1-2 years (Schroeder and Listgarten) (CCP p96).",
@@ -1295,7 +1295,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "Must-Draw Diagram: Hertwig's Epithelial Root Sheath",
-                "content": "*Hertwig's epithelial root sheath (HERS) & epithelial diaphragm*, fragmentation into cell rests of Malassez and cementoblast differentiation `[ECP p30–p31 Figs 1.2–1.6]`. View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "*Hertwig's epithelial root sheath (HERS) & epithelial diaphragm*, fragmentation into cell rests of Malassez and cementoblast differentiation `[ECP p30-31 Figs 1.2–1.6]`. View the interactive vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [],
@@ -1307,12 +1307,12 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             "Does the intermediate plexus exist in adult human PDL? (Answer: No, microscopic artifact / disappears after fusion. [CCP p126; ECP p49])",
             "REE → JE transformation time? (Answer: 1–2 years (Schroeder & Listgarten) [CCP p96])",
             "Key Eponyms / Authors? (Answer: Gottlieb & Orban (continuous eruption), Waerhaug (epithelial cuff, 1952), Stern (hemidesmosomes, 1962), Listgarten (cuticles), Schroeder & Page (cementum), Nordland & Tarnow (papilla height, 1988), Hopewell-Smith (hyaline layer), Malassez (1884, rests), Hertwig (HERS), Sharpey (fibers), Howship (lacunae), Volkmann & Zuckerkandl–Hirschfeld (canals), Odland (keratinosomes), Birbeck (granules), Meissner / Krause / Ruffini (receptors), Karring (CT graft determinism), Dummett (pigmentation) Both texts)",
-            "What is Hertwig's epithelial root sheath (HERS) and what does it determine? (Answer: After crown completion the stratum intermedium and stellate reticulum disappear and the outer and inner enamel epithelia unite as a two-layered HERS, which determines root shape [CCP p125; ECP p30-p31].)",
+            "What is Hertwig's epithelial root sheath (HERS) and what does it determine? (Answer: After crown completion the stratum intermedium and stellate reticulum disappear and the outer and inner enamel epithelia unite as a two-layered HERS, which determines root shape [CCP p125; ECP p30-31].)",
             "What is the epithelial diaphragm? (Answer: HERS bends horizontally at the future CEJ to form the epithelial diaphragm, separating dental follicle from dental papilla; in multirooted teeth tonguelike horizontal extensions divide the cervical opening into separate roots [CCP p125].)",
             "What does HERS transiently secrete, and what does ECP add? (Answer: BSP, osteopontin and amelin/amelogenin; ECP p30 notes it deposits the 10 micrometre hyaline layer of Hopewell-Smith (intermediate cementum) [CCP p125; ECP p30].)",
             "What happens to HERS after root dentin forms? (Answer: It fragments, and the remaining clusters and strands become the epithelial cell rests of Malassez [CCP p125].)",
-            "How do cementoblasts arise? (Answer: Mesenchymal cells of the dental follicle contact dentin and amelogenin and differentiate into cementoblasts (alternative hypothesis: epithelial-mesenchymal transformation of HERS cells); they deposit uncalcified precementum (cementoid), which mineralizes; trapped cementoblasts are cementocytes [CCP p125-p126].)",
-            "Which PDL fibers appear first during eruption? (Answer: Gingivodental fibers appear first just apical to the CEJ; transseptal and alveolar crest fibers develop as the tooth enters the oral cavity; cemental Sharpey's fibers appear first and bone Sharpey's fibers later, fewer and more widely spaced [CCP p125-p126; ECP p49].)",
+            "How do cementoblasts arise? (Answer: Mesenchymal cells of the dental follicle contact dentin and amelogenin and differentiate into cementoblasts (alternative hypothesis: epithelial-mesenchymal transformation of HERS cells); they deposit uncalcified precementum (cementoid), which mineralizes; trapped cementoblasts are cementocytes [CCP p125-126].)",
+            "Which PDL fibers appear first during eruption? (Answer: Gingivodental fibers appear first just apical to the CEJ; transseptal and alveolar crest fibers develop as the tooth enters the oral cavity; cemental Sharpey's fibers appear first and bone Sharpey's fibers later, fewer and more widely spaced [CCP p125-126; ECP p49].)",
             "What is the intermediate plexus and is it confirmed in humans? (Answer: An older concept of two fiber halves spliced midway to accommodate eruption, reported in continuously growing rodent incisors; not confirmed in humans, it disappears after fusion and is considered a microscopic artifact [CCP p126; ECP p49].)",
             "Which cells does the mature PDL retain? (Answer: Undifferentiated stem cells, which differentiate into osteoblasts, cementoblasts and fibroblasts [CCP p126].)",
             "How does alveolar bone develop? (Answer: By intramembranous ossification: osteoblasts secrete matrix vesicles rich in alkaline phosphatase, hydroxyapatite nucleates, nodules coalesce with unoriented collagen as woven bone, which is remodeled into lamellar bone; alveolar and basal bone both derive from neural crest ectomesenchyme [CCP p126].)",
@@ -1328,12 +1328,12 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
         "category": "Normal Periodontium",
         "reading_time": "15 min read",
         "key_points": [
-            "Each of the gingiva, PDL and alveolar bone has three blood supply sources: gingiva (supraperiosteal, PDL, interdental septal crest vessels), PDL (apical, transalveolar/interradicular, gingival/interdental) and bone (nutrient canals, dental arterioles, periosteal vessels) (CCP Reference, p99-p101, p128; ECP Reference, p45, p49-p50).",
+            "Each of the gingiva, PDL and alveolar bone has three blood supply sources: gingiva (supraperiosteal, PDL, interdental septal crest vessels), PDL (apical, transalveolar/interradicular, gingival/interdental) and bone (nutrient canals, dental arterioles, periosteal vessels) (CCP p99-101, p128; ECP p45, p49-50).",
             "PDL vascular supply increases from incisors to molars; in single-rooted teeth it is gingival > apical > middle (CCP p128).",
             "Gingival lymph drains mainly to submandibular nodes; mandibular incisors drain to submental nodes and maxillary palatal gingiva to deep cervical nodes (ECP p45 Table 2.4).",
             "PDL and alveolar bone lymph passes via the inferior dental canal (mandible) or infraorbital canal (maxilla) to submaxillary nodes (CCP p128).",
             "All periodontal nerves have their trophic centers in the trigeminal (semilunar) ganglion (CCP p101, p114).",
-            "PDL nerve endings: free endings (pain), Ruffini-like (apex, mechanoreceptor), coiled Meissner's (mid-root; ECP is inconsistent), spindle-like (apex, pressure and vibration) (CCP p114; ECP p51-p52).",
+            "PDL nerve endings: free endings (pain), Ruffini-like (apex, mechanoreceptor), coiled Meissner's (mid-root; ECP is inconsistent), spindle-like (apex, pressure and vibration) (CCP p114; ECP p51-52).",
             "Maxillary palatal gingiva: greater palatine nerve except the incisor region (nasopalatine nerve); mandibular labial incisors and canine: mental nerve (ECP p45 Table 2.4)."
         ],
         "clinical_pearl": "Learn the supply as a 3 x 3 grid (three tissues, three sources each) and the nerve supply by region; every periodontal nerve traces back to the trigeminal ganglion.",
@@ -1356,7 +1356,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
 | **PDL** | **Apical / dental vessels** (branches before entering pulp) | **Transalveolar / interradicular vessels** (perforate cribriform plate from intra-alveolar/intraseptal vessels) | **Gingival / interdental vessels** (enter coronally from crest) | Longitudinal netlike plexus **closer to bone than cementum**. Increases **incisors → molars**; single-rooted: **gingival > apical > middle**; multirooted: **gingival > (apical = middle)**; **M/D > F/L**; mand molars **M > D**. AV anastomoses common apically & interradicularly. |
 | **Alveolar bone** | **Inferior & superior alveolar arteries** (via nutrient canals in interdental septa) | **Dental arterioles** (branches through PDL & cribriform plate) | **Periosteal / cortical vessels** (facial & lingual compact bone into marrow/spongy bone) | Venous drainage accompanies arterial supply throughout. |
 
-**Vascular study methods `[CCP p99–p100]`:** Immunohistochemistry (Factor VII, adhesion molecules), ALP & ATPase histoenzymology, India ink perfusion, peroxidase injection, PAS (BM), 5-nucleotidase, SEM plastic corrosion casts, noninvasive **laser Doppler flowmetry**."""
+**Vascular study methods `[CCP p99-100]`:** Immunohistochemistry (Factor VII, adhesion molecules), ALP & ATPase histoenzymology, India ink perfusion, peroxidase injection, PAS (BM), 5-nucleotidase, SEM plastic corrosion casts, noninvasive **laser Doppler flowmetry**."""
             },
             {
                 "title": "3. Lymphatic Drainage",
@@ -1393,7 +1393,7 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             },
             {
                 "title": "Viva Pearls: Neurovascular Quick Recall",
-                "content": """* **Blood supply:** three sources each for gingiva, PDL and alveolar bone (CCP p99-p101, p128; ECP p45, p49-p50).
+                "content": """* **Blood supply:** three sources each for gingiva, PDL and alveolar bone (CCP p99-101, p128; ECP p45, p49-50).
 * **Lymph:** mandibular incisors to submental; maxillary palatal to deep cervical; the rest to submandibular nodes (ECP p45 Table 2.4).
 * **Nerves:** trophic centers in the trigeminal (semilunar) ganglion (CCP p101, p114)."""
             },
@@ -1408,12 +1408,12 @@ Historical synonyms `[ECP p46]`: *desmodont*, *gomphosis*, *pericementum*, *alve
             "What are the three sources of blood for the gingiva, the periodontal ligament and the alveolar bone, and where is the supply of the ligament richest? (Answer: Gingiva: supraperiosteal + PDL + interdental crest. PDL: apical/dental + transalveolar/interradicular + gingival/interdental. Bone: alveolar nutrient canals + dental arterioles + periosteal/cortical. PDL plexus closer to bone; single-rooted: gingival > apical > middle; incisors → molars increases)",
             "To which lymph nodes do the gingiva, the periodontal ligament and the bone drain, and through which canals does the lymph of the ligament pass? (Answer: Mand incisors → submental; max palatal → deep cervical; rest of gingiva, PDL & bone → submandibular (submaxillary). PDL passes via inferior dental / infraorbital canal)",
             "Which four kinds of nerve endings are found in the periodontal ligament, and where is their trophic center? (Answer: Free endings (pain, small); Ruffini-like (apex, mechanoreceptor); Coiled Meissner's (midroot); Spindle-like (apex, pressure/vibration, large). Trophic center in trigeminal (semilunar) ganglion)",
-            "What are the three sources of blood supply to the gingiva? (Answer: Supraperiosteal arterioles (terminal branches of the sublingual, mental, facial, buccal, greater palatine, infraorbital and posterior superior alveolar arteries), PDL vessels, and interdental septal crest arterioles [CCP p99-p101; ECP p45].)",
-            "What are the three sources of blood supply to the PDL? (Answer: Apical (dental) vessels, transalveolar/interradicular vessels perforating the cribriform plate, and gingival/interdental vessels entering coronally from the crest [CCP p128; ECP p49-p50].)",
+            "What are the three sources of blood supply to the gingiva? (Answer: Supraperiosteal arterioles (terminal branches of the sublingual, mental, facial, buccal, greater palatine, infraorbital and posterior superior alveolar arteries), PDL vessels, and interdental septal crest arterioles [CCP p99-101; ECP p45].)",
+            "What are the three sources of blood supply to the PDL? (Answer: Apical (dental) vessels, transalveolar/interradicular vessels perforating the cribriform plate, and gingival/interdental vessels entering coronally from the crest [CCP p128; ECP p49-50].)",
             "What are the three sources of blood supply to alveolar bone? (Answer: Inferior and superior alveolar arteries through nutrient canals in the interdental septa, dental arterioles through the PDL and cribriform plate, and periosteal/cortical vessels [CCP p128; ECP p56].)",
-            "Describe the microvascular pattern of gingival connective tissue and sulcular epithelium. (Answer: Outer papillary connective tissue shows terminal hairpin loops (flattened reserve vessels); sulcular epithelium has a flat anastomosing plexus; the col is mixed; inflamed gingiva is irregular, dilated and convoluted [CCP p99-p101].)",
+            "Describe the microvascular pattern of gingival connective tissue and sulcular epithelium. (Answer: Outer papillary connective tissue shows terminal hairpin loops (flattened reserve vessels); sulcular epithelium has a flat anastomosing plexus; the col is mixed; inflamed gingiva is irregular, dilated and convoluted [CCP p99-101].)",
             "What are the vascular gradients of the PDL? (Answer: The longitudinal netlike plexus lies closer to bone than cementum; supply increases from incisors to molars; single-rooted teeth: gingival > apical > middle; multirooted: gingival > (apical = middle); M/D > F/L; mandibular molars M > D; AV anastomoses are common apically and interradicularly [CCP p128].)",
-            "Name methods used to study periodontal vasculature. (Answer: Immunohistochemistry (Factor VII, adhesion molecules), ALP and ATPase histoenzymology, India ink perfusion, peroxidase injection, PAS for basement membrane, 5-nucleotidase, SEM plastic corrosion casts, and noninvasive laser Doppler flowmetry [CCP p99-p100].)",
+            "Name methods used to study periodontal vasculature. (Answer: Immunohistochemistry (Factor VII, adhesion molecules), ALP and ATPase histoenzymology, India ink perfusion, peroxidase injection, PAS for basement membrane, 5-nucleotidase, SEM plastic corrosion casts, and noninvasive laser Doppler flowmetry [CCP p99-100].)",
             "Where does gingival lymph drain in general? (Answer: Connective tissue papillae to a collecting network external to the periosteum, then to the submaxillary (submandibular) lymph nodes [CCP p101; ECP p50].)",
             "Give the regional lymph node mapping of gingiva. (Answer: Mandibular incisors (labial and lingual) to submental nodes; maxillary palatal gingiva to deep cervical nodes; maxillary buccal/lingual and mandibular premolar-molar gingiva to submandibular nodes [ECP p45 Table 2.4].)",
             "How do PDL and alveolar bone drain? (Answer: Region beneath the JE, to the PDL, periapical region and alveolar bone, then through the inferior dental canal (mandible) or infraorbital canal (maxilla) to the submaxillary lymph nodes [CCP p128; ECP p56].)",

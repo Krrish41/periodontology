@@ -19,13 +19,13 @@ CHAPTERS = [
         "category": "Gingival Diseases",
         "reading_time": "18 min read",
         "key_points": [
-            "NUG is \"a microbial disease of the gingiva in the context of an impaired host response\" with death and sloughing of gingival tissue (CCP Reference, p431). Synonyms: Vincent's infection, trench mouth, acute ulceromembranous gingivitis (ECP Reference, p230).",
+            "NUG is \"a microbial disease of the gingiva in the context of an impaired host response\" with death and sloughing of gingival tissue (CCP p431). Synonyms: Vincent's infection, trench mouth, acute ulceromembranous gingivitis (ECP p230).",
             "Signs: punched-out craters at the papilla crests covered by a gray pseudomembrane demarcated by linear erythema; spontaneous bleeding; fetid odor; increased salivation (CCP p431).",
             "Symptoms: extreme tenderness; constant radiating gnawing pain worse with spicy or hot food; metallic foul taste; excessive pasty saliva (CCP p432).",
             "Horning and Cohen stages 1-7 (tip of papilla 93% to skin perforation 0%): stage 1 NUG, 2 NUG or NUP, 3-4 NUP, 5-6 necrotizing stomatitis, 7 noma (CCP p432; ECP p231).",
             "Listgarten's four zones: bacterial, neutrophil-rich, necrotic, spirochetal infiltration; spirochetes found as deep as 300 micrometres (CCP p433; ECP p232).",
             "Plaut (1894) and Vincent (1896): fusiform bacillus and spirochete; Loesche: constant flora Prevotella intermedia, Fusobacterium, Treponema, Selenomonas (CCP p436).",
-            "Not found in a well-nourished person with full immunity; predisposing: preexisting gingivitis, injury, smoking (98% of Pindborg's patients smoked), nutrition, debilitating disease, stress; NUG may be the presenting sign of HIV (CCP p436-p437).",
+            "Not found in a well-nourished person with full immunity; predisposing: preexisting gingivitis, injury, smoking (98% of Pindborg's patients smoked), nutrition, debilitating disease, stress; NUG may be the presenting sign of HIV (CCP p436-437).",
             "Transmissible but not shown to be communicable or contagious; highest incidence 20-30 and 15-20 years (CCP p437)."
         ],
         "clinical_pearl": "Necrotizing lesions of the papillae with halitosis mean NUG; when such lesions fail to respond to local and antibiotic therapy, look for a depressed immune response such as AIDS, leukemia or cyclic neutropenia (CCP p434, Science Transfer).",
@@ -86,7 +86,7 @@ ECP also groups acute gingival lesions as **ANUG, primary herpetic gingivostomat
                 "title": "3. Clinical Features",
                 "content": """**History** `[CCP p431; ECP p230]`: sudden onset, sometimes after debilitating disease or acute respiratory infection; change in living habits, protracted work without rest, poor nutrition, tobacco and psychologic stress.
 
-**Oral signs** `[CCP p431-p432; ECP p230]`
+**Oral signs** `[CCP p431-432; ECP p230]`
 
 - **Punched-out, craterlike depressions at the crest of the interdental papillae**, extending to the marginal gingiva, rarely to attached gingiva and oral mucosa.
 - Craters covered by a **gray pseudomembranous slough**, demarcated by a **pronounced linear erythema**; when denuded, the margin is red, shiny, hemorrhagic.
@@ -101,7 +101,7 @@ ECP also groups acute gingival lesions as **ANUG, primary herpetic gingivostomat
 
 **Oral symptoms** `[CCP p432; ECP p230]`: extremely sensitive to touch; **constant radiating, gnawing pain** worse with spicy or hot food and chewing; **"metallic" foul taste**; excess **"pasty" saliva**.
 
-**Extraoral and systemic** `[CCP p432; ECP p230-p231]`
+**Extraoral and systemic** `[CCP p432; ECP p230-231]`
 
 - Usually ambulatory with minimal systemic symptoms; mild and moderate stages: **local lymphadenopathy, slight fever**.
 - Severe: high fever, raised pulse, leukocytosis, loss of appetite, lassitude; more severe in **children**; insomnia, constipation, GI disorders, headache, mental depression.
@@ -178,7 +178,7 @@ Source: `[CCP p432; ECP p231 Table 20.1]` (ECP table checked as an image; the tw
 - **Pindborg:** **98%** of NUG patients were smokers; frequency rises with tobacco exposure; smoking is a high risk factor.
 - ECP reasons for smoking link: direct toxic effect of tobacco; vascular changes from nicotine; smoking and NUG both reflect stress.
 
-**Systemic** `[CCP p436-p437; ECP p232]`
+**Systemic** `[CCP p436-437; ECP p232]`
 
 - **Nutritional deficiency:** necrotizing gingivitis produced in animals on deficient diets; fusospirochetes increase as opportunists; poor diet in developing African countries mainly weakens immunity; **vitamin C and vitamin B2 (ECP: vitamin B)** deficiency accentuates lesions from injected fusospirochetes.
 - **Debilitating disease:** chronic disease (syphilis, cancer), severe GI disorders (ulcerative colitis), blood dyscrasias (leukemia, anemia), AIDS (ECP adds metallic intoxication); experimental leukopenia gives ulcerative gangrenous stomatitis; total-body irradiation in hamsters gives ulceronecrotic margins prevented by antibiotics.
@@ -208,12 +208,12 @@ Source: `[CCP p432; ECP p231 Table 20.1]` (ECP table checked as an image; the tw
             },
             {
                 "title": "9. Diagnosis & Differential Diagnosis",
-                "content": """**Diagnosis** `[CCP p433-p434; ECP p232]`
+                "content": """**Diagnosis** `[CCP p433-434; ECP p232]`
 - **Clinical:** gingival pain, ulceration, bleeding.
 - **Bacterial smear** not necessary or definitive (flora similar to gingivitis, pockets, pericoronitis, herpetic gingivostomatitis); useful to separate NUG from diphtheria, thrush, actinomycosis, streptococcal stomatitis.
 - **Biopsy** not specific; separates NUG from tuberculosis or neoplasm, not from trauma or caustic necrosis.
 
-**Conditions to differentiate** `[CCP p434; ECP p232-p233]`: herpetic gingivostomatitis, chronic periodontitis, desquamative gingivitis, streptococcal gingivostomatitis, aphthous stomatitis, gonococcal gingivostomatitis, diphtheritic and syphilitic lesions, tuberculous lesion, candidiasis, agranulocytosis, dermatoses (pemphigus, erythema multiforme, lichen planus), stomatitis venenata; ECP adds Vincent's angina, NUG in leukemia, NUG in AIDS. Wrong treatment may worsen the condition: antivirals do not help NUG, and NUG debridement can exacerbate herpes.
+**Conditions to differentiate** `[CCP p434; ECP p232-233]`: herpetic gingivostomatitis, chronic periodontitis, desquamative gingivitis, streptococcal gingivostomatitis, aphthous stomatitis, gonococcal gingivostomatitis, diphtheritic and syphilitic lesions, tuberculous lesion, candidiasis, agranulocytosis, dermatoses (pemphigus, erythema multiforme, lichen planus), stomatitis venenata; ECP adds Vincent's angina, NUG in leukemia, NUG in AIDS. Wrong treatment may worsen the condition: antivirals do not help NUG, and NUG debridement can exacerbate herpes.
 
 **CCP Table 24-2: NUG vs desquamative gingivitis vs chronic destructive periodontal disease** `[CCP p435]`
 
@@ -242,7 +242,7 @@ Source: `[CCP p432; ECP p231 Table 20.1]` (ECP table checked as an image; the tw
 | Spread | Doubtful contagiousness | Contagion | Only direct contact |
 | Antibiotics | Relieve symptoms | Minimal effect | Excellent results |
 
-**Other entities** `[CCP p434-p436]`
+**Other entities** `[CCP p434-436]`
 
 - **Streptococcal gingivostomatitis:** rare diffuse erythema of gingiva and mucosa, sometimes marginal erythema with hemorrhage; **no necrosis, no fetid odor**; streptococci, once called *S. viridans*, now group A beta-hemolytic.
 - **Agranulocytosis:** marked fall in circulating PMNs, throat lesions, gingival necrosis without severe inflammatory reaction; **blood studies** differentiate.
@@ -284,7 +284,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
             },
             {
                 "title": "12. Must-Draw Diagram: Etiology of NUG and Listgarten's Zones",
-                "content": "Draw the etiology flow (stress and smoking, corticosteroids, immunosuppression; preexisting gingivitis and bacterial invasion; together giving NUG) and the four Listgarten zones from surface to depth `[ECP p231-p232]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw the etiology flow (stress and smoking, corticosteroids, immunosuppression; preexisting gingivitis and bacterial invasion; together giving NUG) and the four Listgarten zones from surface to depth `[ECP p231-232]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -339,9 +339,9 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
         "category": "Gingival Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Primary herpetic gingivostomatitis is an oral infection by HSV-1, most often in infants and children under 6 years, equal in both sexes; most primary infections are asymptomatic (CCP Reference, p438). ECP: HSV-I and HSV-II (ECP Reference, p233).",
+            "Primary herpetic gingivostomatitis is an oral infection by HSV-1, most often in infants and children under 6 years, equal in both sexes; most primary infections are asymptomatic (CCP p438). ECP: HSV-I and HSV-II (ECP p233).",
             "Latent HSV persists in neuronal ganglia; in about one third of people secondary manifestations (herpes labialis, herpetic stomatitis) follow sunlight, trauma, fever or stress (CCP p438).",
-            "Diffuse, shiny erythema with discrete spherical gray vesicles that rupture after about 24 hours into painful ulcers with a red elevated halo; course 7-10 days; no scarring (CCP p438-p439).",
+            "Diffuse, shiny erythema with discrete spherical gray vesicles that rupture after about 24 hours into painful ulcers with a red elevated halo; course 7-10 days; no scarring (CCP p438-439).",
             "Fever 101-105 F (38.3-40.6 C), cervical adenitis, malaise (CCP p439).",
             "Histology: ballooning degeneration (Tzanck cells), multinucleated cells, intraepithelial vesicles (CCP p439); Lipschutz inclusion bodies (ECP p235).",
             "Early diagnosis matters because antivirals alter the course; culture is the gold standard; acyclovir 15 mg/kg five times a day for 5-7 days (CCP p439; ECP p235).",
@@ -385,7 +385,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
                 "content": """- **HSV-1**; most often in **infants and children under 6**, also adolescents and adults; **equal in males and females**; most primary infections **asymptomatic** `[CCP p438]`.
 - Virus ascends sensory and autonomic nerves and persists as **latent HSV in neuronal ganglia**; in about **one third** of the world's population secondary manifestations follow **sunlight, trauma, fever, stress**: herpes labialis, herpetic stomatitis, herpes genitalis, ocular herpes, herpetic encephalitis `[CCP p438]`.
 - **Secondary herpetic stomatitis after dental treatment** may present as pain away from the treated site **2 to 4 days later**; inspect for vesicles `[CCP p438]`.
-- **Structure (ECP)** `[ECP p233-p234]`: one of the largest viruses, printed as "approximately 160-200 µm" (p233) and "100-200 μm" (p234); DNA core in a capsid of hexagonal **capsomeres**, surrounded by an envelope; attaches to skin and nerve cells, loses its coat in the cytoplasm, enters the nucleus, where viral DNA codes the host for replication; nuclear aggregates form **inclusion bodies**. Both size figures are printed by ECP; kept as printed.
+- **Structure (ECP)** `[ECP p233-234]`: one of the largest viruses, printed as "approximately 160-200 µm" (p233) and "100-200 μm" (p234); DNA core in a capsid of hexagonal **capsomeres**, surrounded by an envelope; attaches to skin and nerve cells, loses its coat in the cytoplasm, enters the nucleus, where viral DNA codes the host for replication; nuclear aggregates form **inclusion bodies**. Both size figures are printed by ECP; kept as printed.
 
 **Herpesviruses causing orofacial disease** `[ECP p235]`
 
@@ -400,7 +400,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
             },
             {
                 "title": "4. Clinical Features",
-                "content": """**Oral signs** `[CCP p438-p439; ECP p234]`
+                "content": """**Oral signs** `[CCP p438-439; ECP p234]`
 - **Diffuse, erythematous, shiny** involvement of gingiva and adjacent mucosa with edema and bleeding.
 - Initial **discrete spherical gray vesicles** on gingiva, labial and buccal mucosa, soft palate (ECP: hard palate), pharynx, sublingual mucosa and tongue.
 - After **about 24 hours** vesicles rupture into **painful small ulcers with a red, elevated, halo-like margin and a depressed yellowish or grayish white center** (ECP: shallow ulcers with scalloped borders); separate or clustered and confluent.
@@ -436,7 +436,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
 - Usually from history and clinical findings; confirm by **virus culture**, immunologic tests with **monoclonal antibodies**, or **DNA hybridization**; do not delay treatment if clinical evidence is strong.
 - ECP: **cell culture isolation is the gold standard**; **PCR** from scraped swabs; **Tzanck smear** from the lesion base showing swollen, ballooned, degenerated multinucleated cells is adequate.
 
-**Differential diagnosis** `[CCP p439-p440; ECP p235]`
+**Differential diagnosis** `[CCP p439-440; ECP p235]`
 
 - **NUG:** see Table 24-1 comparison.
 - **Erythema multiforme:** more extensive vesicles that form pseudomembranes on rupture; tongue very involved; may have skin lesions; may persist for weeks.
@@ -461,7 +461,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
 - Cause unknown; immunopathologic mechanisms involved.
 - Differs from primary herpes: **no diffuse gingival erythema, no acute toxic systemic symptoms**; history of previous painful ulcer episodes suggests RAS.
 
-**ECP description** `[ECP p235-p236]`
+**ECP description** `[ECP p235-236]`
 
 - Common; buccal and labial mucosa common sites; painful; single or scattered; each lesion **7-10 days**.
 - **Minor aphthae:** most common, about **80%**; round or oval, **under 5 mm**, gray-white pseudomembrane and erythematous halo; heal in **10-14 days** without scarring.
@@ -483,7 +483,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
             },
             {
                 "title": "10. Must-Draw Diagram: Course of Primary Herpetic Gingivostomatitis",
-                "content": "Draw a time line: prodrome (fever 1-3 days), gray vesicles, rupture at about 24 hours into haloed ulcers, healing without scarring by 7-10 days, latency in the ganglion with later herpes labialis `[CCP p438-p439; ECP p234]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw a time line: prodrome (fever 1-3 days), gray vesicles, rupture at about 24 hours into haloed ulcers, healing without scarring by 7-10 days, latency in the ganglion with later herpes labialis `[CCP p438-439; ECP p234]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -495,7 +495,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
                     ["**Gingiva**", "Diffuse erythema of gingiva", "No diffuse gingival erythema"],
                     ["**Systemic**", "Fever, adenitis, malaise", "No acute toxic symptoms"],
                     ["**History**", "Acute first episode", "Previous episodes of ulcers"],
-                    ["**Source**", "CCP p438-p440", "CCP p440"]
+                    ["**Source**", "CCP p438-440", "CCP p440"]
                 ]
             },
             {
@@ -518,7 +518,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
             "When can herpetic stomatitis follow dental treatment? (Answer: 2 to 4 days later, as pain away from the treated site [CCP p438].)",
             "When do herpetic vesicles rupture? (Answer: After approximately 24 hours [CCP p438].)",
             "Appearance of the herpetic ulcer? (Answer: Red elevated halo-like margin with depressed yellowish or grayish white center [CCP p438].)",
-            "Duration of primary herpetic gingivostomatitis? (Answer: 7 to 10 days, without scarring [CCP p438-p439].)",
+            "Duration of primary herpetic gingivostomatitis? (Answer: 7 to 10 days, without scarring [CCP p438-439].)",
             "Fever range? (Answer: 101-105 F (38.3-40.6 C) [CCP p439].)",
             "What are Tzanck cells? (Answer: Epithelial cells with ballooning degeneration: acantholysis, nuclear clearing, nuclear enlargement [CCP p439].)",
             "What are Lipschutz bodies? (Answer: Round eosinophilic intranuclear inclusion bodies in infected cells [ECP p235].)",
@@ -540,7 +540,7 @@ ECP MCQs: preferred agents in Vincent's infection = **H2O2 mouthwash and metroni
         "category": "Gingival Diseases",
         "reading_time": "8 min read",
         "key_points": [
-            "Pericoronitis is \"inflammation of the gingiva in relation to the crown of an incompletely erupted tooth\", most often the mandibular third molar; acute, subacute or chronic (CCP Reference, p440; ECP Reference, p236).",
+            "Pericoronitis is \"inflammation of the gingiva in relation to the crown of an incompletely erupted tooth\", most often the mandibular third molar; acute, subacute or chronic (CCP p440; ECP p236).",
             "The space under the operculum traps food and bacteria; the flap is often chronically inflamed even without symptoms (CCP p440).",
             "Acute flare from trauma, occlusion or a trapped foreign body (popcorn husk, nut fragment) (CCP p440).",
             "Red, swollen, suppurating, exquisitely tender flap with pain radiating to ear, throat and floor of mouth; foul taste; cannot close the jaws; cheek swelling at the angle; lymphadenitis; trismus; fever, leukocytosis, malaise (CCP p441).",
@@ -646,7 +646,7 @@ ECP Table 19.7 (Chapter 19): pericoronal abscess lies near incompletely erupted 
                     ["**Site**", "Flap over an incompletely erupted tooth (mandibular third molar)", "Marginal or interdental gingiva"],
                     ["**Cause**", "Plaque and debris under the operculum, trauma, foreign body", "Foreign body forced into healthy gingiva"],
                     ["**Spread**", "Oropharynx, tongue base, nodes, Ludwig's angina", "Confined to gingiva"],
-                    ["**Source**", "CCP p440-p441; ECP p214", "CCP p415; ECP p214"]
+                    ["**Source**", "CCP p440-441; ECP p214", "CCP p415; ECP p214"]
                 ]
             }
         ],

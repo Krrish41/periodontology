@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 1, Evidence-Based Decision Making
-Chapter 2 Assessing Evidence (CCP Reference, PDF pages 62-72; references p72-p75)
+Chapter 2 Assessing Evidence (CCP Reference, PDF pages 62-72; references p72-75)
 ECP Reference has no matching chapter.
 
 Essay topics:
@@ -21,10 +21,10 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "12 min read",
         "key_points": [
-            "Twelve tools help in assessing causality in clinical sciences; a 'baloney detection kit' separates salesmanship from science (CCP Reference, p62).",
+            "Twelve tools help in assessing causality in clinical sciences; a 'baloney detection kit' separates salesmanship from science (CCP p62).",
             "It is estimated that less than 0.1% of all investigated treatments for chronic diseases are effective (CCP p62).",
             "Biologic plausibility (deductive inference) is level 5, the lowest level of evidence (CCP p63).",
-            "RCT properly executed is level 1; cohort study level 2; case-control study level 3 (CCP p63-p64).",
+            "RCT properly executed is level 1; cohort study level 2; case-control study level 3 (CCP p63-64).",
             "Temporality is the only criterion that must be satisfied for claiming causality: the cause must precede the effect (CCP p64).",
             "Hypotheses must predict observations, not be fitted to observed data (CCP p65).",
             "Improper subgroups are based on characteristics the exposure may have influenced; proper subgroups on characteristics it cannot influence, such as gender, race or age (CCP p65).",
@@ -88,7 +88,7 @@ CHAPTERS = [
                 "title": "3. Tool 1: Be Skeptical",
                 "content": """**Beta-carotene lesson** `[CCP p62]`: by **1990** a dozen studies supported the idea that dietary carotenoids reduce lung cancer risk, and sales reached **$210 million in 1997** in the United States. Two large RCTs were **stopped prematurely** because beta-carotene **increased** the risk of lung cancer, cardiovascular disease and overall mortality; in **2005** an investigator said it should be regulated as a human carcinogen.
 
-**Three forces give misleading results** `[CCP p62-p63]`
+**Three forces give misleading results** `[CCP p62-63]`
 
 1. **Finding a successful treatment for chronic diseases is challenging:** less than **0.1%** of all investigated treatments are estimated to be effective, so most "effective" treatments found in trials turn out noneffective or harmful.
 2. **Most chronic diseases are complex**, with environmental and genetic causes; incomplete understanding of etiology leads to wrong turns in diagnosis, prognosis and treatment.
@@ -122,7 +122,7 @@ A move to evidence **higher than biologic plausibility** is needed to put period
 
 | Design | Method | Association present if | Level and comment |
 |---|---|---|---|
-| **Randomized controlled trial (RCT)** | Individuals **randomly assigned** to different exposures and monitored longitudinally for the endpoint | Endpoint frequency differs between the exposure groups | **Level 1**, the highest; "gold standard" design `[CCP p63-p64]` |
+| **Randomized controlled trial (RCT)** | Individuals **randomly assigned** to different exposures and monitored longitudinally for the endpoint | Endpoint frequency differs between the exposure groups | **Level 1**, the highest; "gold standard" design `[CCP p63-64]` |
 | **Cohort study** | **Exposed compared with nonexposed** individuals, monitored longitudinally for the endpoint | Endpoint frequency differs between exposed and nonexposed | **Level 2**; optimal nonexperimental design (no randomization) `[CCP p64]` |
 | **Case-control study** | **Cases** (with the endpoint) compared with **controls** (without it) for prevalence of the exposure | Prevalence of exposure differs between cases and controls | **Level 3**; hardest design for reliable evidence: selecting cases and controls without bias and reliable information on past causes are challenging `[CCP p64]` |
 
@@ -135,7 +135,7 @@ A move to evidence **higher than biologic plausibility** is needed to put period
                 "content": """- A **2001** study claimed that retroactive prayer shortened hospital stay in bloodstream infection, but patients had **already been discharged**: an unequivocal violation of temporality `[CCP p64]`.
 - In chronic disease temporality is hard to disentangle. In Alzheimer's disease, amyloid in senile plaques may be the **result** rather than the cause, and may even be protective `[CCP p64]`.
 
-**Unclear temporality in periodontal research** `[CCP p64-p65]`
+**Unclear temporality in periodontal research** `[CCP p64-65]`
 
 1. Are observed **microbial profiles** the result or the cause of periodontitis?
 2. Do people with periodontitis have more plaque because they have **more root surface to clean**, or because of poorer oral hygiene?
@@ -163,15 +163,15 @@ A move to evidence **higher than biologic plausibility** is needed to put period
             {
                 "title": "8. Viva Pearls & Rapid Review",
                 "content": """- Biologic plausibility = **level 5** `[CCP p63]`.
-- RCT **1**, cohort **2**, case-control **3** `[CCP p63-p64]`.
-- RCT and cohort studies start from **exposure**; case-control studies start from the **endpoint** `[CCP p63-p64]`.
+- RCT **1**, cohort **2**, case-control **3** `[CCP p63-64]`.
+- RCT and cohort studies start from **exposure**; case-control studies start from the **endpoint** `[CCP p63-64]`.
 - **Temporality** is indispensable for causality `[CCP p64]`.
 - Typical periodontal trial: **six endpoints**, none named primary `[CCP p65]`.
 - **Encainide and clofibrate**: plausible but harmful `[CCP p63]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Three Study Designs",
-                "content": "Draw three rows. RCT: sample, random assignment, two exposure groups, then endpoint. Cohort: exposed and nonexposed followed to the endpoint. Case-control: cases and controls traced back to the exposure `[CCP p63-p64]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw three rows. RCT: sample, random assignment, two exposure groups, then endpoint. Cohort: exposed and nonexposed followed to the endpoint. Case-control: cases and controls traced back to the exposure `[CCP p63-64]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -184,7 +184,7 @@ A move to evidence **higher than biologic plausibility** is needed to put period
                     ["**Follow-up**", "Longitudinal", "Longitudinal", "Relies on information about past causes"],
                     ["**Level of evidence**", "1", "2", "3"],
                     ["**Main weakness**", "Must be properly randomized", "Confounding", "Biased selection and unreliable past information"],
-                    ["**Source**", "CCP p63-p64, p70", "CCP p64, p69", "CCP p64, p69"]
+                    ["**Source**", "CCP p63-64, p70", "CCP p64, p69", "CCP p64, p69"]
                 ]
             }
         ],
@@ -198,7 +198,7 @@ A move to evidence **higher than biologic plausibility** is needed to put period
             "Give two plausible drugs that harmed patients. (Answer: Encainide and clofibrate [CCP p63].)",
             "Define exposure. (Answer: A suspected etiologic factor or an intervention such as a treatment or diagnostic test [CCP p63].)",
             "Define endpoint. (Answer: The outcome of disease, quality-of-life measures or any condition of interest [CCP p63].)",
-            "What is an RCT? (Answer: Individuals are randomly assigned to different exposures and monitored longitudinally for the endpoint; level 1 [CCP p63-p64].)",
+            "What is an RCT? (Answer: Individuals are randomly assigned to different exposures and monitored longitudinally for the endpoint; level 1 [CCP p63-64].)",
             "What is a cohort study? (Answer: Exposed and nonexposed individuals are monitored longitudinally for the endpoint; level 2 [CCP p64].)",
             "What is a case-control study? (Answer: Cases with the endpoint are compared with controls for prevalence of the exposure; level 3 [CCP p64].)",
             "Which is the optimal nonexperimental design? (Answer: The cohort study [CCP p64].)",
@@ -217,16 +217,16 @@ A move to evidence **higher than biologic plausibility** is needed to put period
         "category": "Classification and Epidemiology",
         "reading_time": "12 min read",
         "key_points": [
-            "True endpoints directly measure how a patient feels, functions or survives (tooth loss, death, pain); surrogate endpoints are intangible substitutes (blood pressure, probing depth) (CCP Reference, p66).",
+            "True endpoints directly measure how a patient feels, functions or survives (tooth loss, death, pain); surrogate endpoints are intangible substitutes (blood pressure, probing depth) (CCP p66).",
             "Four characteristics of a clinically relevant pretrial hypothesis: relevant endpoint, relevant exposure comparisons, representative sample, small error rates (CCP p66).",
             "Type I error: concluding there is an effect when there is none, usually set at 1% or 5%; type II error: concluding there is no effect when there is one, set at 10% or 20% (CCP p66).",
             "Power = 1 minus type II error rate (CCP p66).",
             "Odds ratio = ad/bc from a two-by-two table; 1 means no association, above 1 harmful, below 1 protective (CCP p68).",
             "If the 95% confidence interval includes 1, the result is statistically insignificant (CCP p68).",
-            "Leading epidemiologists look for an odds ratio of at least 3 or 4 in nonrandomized studies (CCP p68-p69).",
+            "Leading epidemiologists look for an odds ratio of at least 3 or 4 in nonrandomized studies (CCP p68-69).",
             "A confounder is associated with the exposure and causally linked to the outcome, and is not in the causal pathway (CCP p69)."
         ],
-        "clinical_pearl": "Probing depth is a surrogate endpoint; tooth loss is a true endpoint. Surgery reduced mean pocket depth by 0.5 mm more than scaling, but its effect on tooth loss or quality of life is unknown (CCP p66-p67, Table 2-1).",
+        "clinical_pearl": "Probing depth is a surrogate endpoint; tooth loss is a true endpoint. Surgery reduced mean pocket depth by 0.5 mm more than scaling, but its effect on tooth loss or quality of life is unknown (CCP p66-67, Table 2-1).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -279,7 +279,7 @@ A move to evidence **higher than biologic plausibility** is needed to put period
             },
             {
                 "title": "3. Tool 6: The Clinically Relevant Pretrial Hypothesis",
-                "content": """Trials on clinically relevant questions change practice: **alendronate** (lower fracture rates) became the leading osteoporosis treatment; **simvastatin** (saved lives in prior heart disease) sales rose **80% in 9 months**; pivotal trials cut hormone replacement sales and led to an alert to **25,000** ophthalmologists and neurologists about a harmful eye surgery `[CCP p65-p66]`.
+                "content": """Trials on clinically relevant questions change practice: **alendronate** (lower fracture rates) became the leading osteoporosis treatment; **simvastatin** (saved lives in prior heart disease) sales rose **80% in 9 months**; pivotal trials cut hormone replacement sales and led to an alert to **25,000** ophthalmologists and neurologists about a harmful eye surgery `[CCP p65-66]`.
 
 **Four characteristics** `[CCP p66]`
 
@@ -362,7 +362,7 @@ FU, fluorouracil; LV, leucovorin; TNF, tumor necrosis factor."""
 - Range **0 to infinity**; **1** = no association; **above 1** = harmful effect; **below 1** = protective effect.
 - In properly randomized trials very small associations (such as 1.1) can be identified reliably. In cohort and case-control studies, because of inherent bias, **small odds ratios cannot be reliably identified**.
 
-**How large is large enough?** `[CCP p68-p69]`
+**How large is large enough?** `[CCP p68-69]`
 
 | Authority | Rule |
 |---|---|
@@ -389,7 +389,7 @@ Example: smokers consumed less beta-carotene than nonsmokers (criterion 1), and 
 3. **Was the statistical modeling appropriate?** Assuming a linear relationship when the truth is quadratic causes bias.
 
 - Smoking is so strong a confounder that several epidemiologists advise **restriction to never-smokers** `[CCP p69]`.
-- In randomized studies confounding is not an issue, because randomization **balances known and unknown confounders**. **Randomization is the only tool available to eliminate confounding reliably** `[CCP p69-p70]`."""
+- In randomized studies confounding is not an issue, because randomization **balances known and unknown confounders**. **Randomization is the only tool available to eliminate confounding reliably** `[CCP p69-70]`."""
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
@@ -398,11 +398,11 @@ Example: smokers consumed less beta-carotene than nonsmokers (criterion 1), and 
 - **ad/bc**; 1 = no association `[CCP p68]`.
 - Confidence interval that includes **1** = not significant `[CCP p68]`.
 - Smoking is the classic **confounder** `[CCP p69]`.
-- Rule of thumb for epidemiology: odds ratio of **3 or 4** `[CCP p68-p69]`."""
+- Rule of thumb for epidemiology: odds ratio of **3 or 4** `[CCP p68-69]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Confounding Triangle and Two-by-Two Table",
-                "content": "Draw the exposure and endpoint joined by the investigated association, with the confounding variable above joined to the exposure by an association and to the endpoint by a causal arrow. Beside it draw the two-by-two table with the formula ad/bc `[CCP p68-p69]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the exposure and endpoint joined by the investigated association, with the confounding variable above joined to the exposure by an association and to the endpoint by a causal arrow. Beside it draw the two-by-two table with the formula ad/bc `[CCP p68-69]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -414,7 +414,7 @@ Example: smokers consumed less beta-carotene than nonsmokers (criterion 1), and 
                     ["**Measures**", "How a patient feels, functions or survives", "A substitute for the true endpoint"],
                     ["**Examples**", "Tooth loss, death, pain", "Blood pressure, probing depth"],
                     ["**Reliability**", "First requirement for a clinically relevant study", "Effect may not translate into clinical benefit"],
-                    ["**Source**", "CCP p66", "CCP p66-p67"]
+                    ["**Source**", "CCP p66", "CCP p66-67"]
                 ]
             },
             {
@@ -443,7 +443,7 @@ Example: smokers consumed less beta-carotene than nonsmokers (criterion 1), and 
             "Interpret an odds ratio of 0.62 for penciclovir. (Answer: Protective; odds of failed healing by day 6 fall by 38% [CCP p68].)",
             "When is an odds ratio statistically insignificant? (Answer: When the 95% confidence interval includes 1 [CCP p68].)",
             "Odds ratio of chronic periodontitis for fatal infarction in the example? (Answer: 1.21, 95% interval 0.25 to 5.72, not significant [CCP p68].)",
-            "What size of odds ratio persuades epidemiologists? (Answer: At least 3 or 4 [CCP p68-p69].)",
+            "What size of odds ratio persuades epidemiologists? (Answer: At least 3 or 4 [CCP p68-69].)",
             "Two criteria of a confounder? (Answer: Related to the exposure; causally related to the outcome and not in the causal pathway [CCP p69].)",
             "Best example of a confounder? (Answer: Smoking [CCP p69].)",
             "Crude versus adjusted association? (Answer: Before and after adjustment for potential confounders [CCP p69].)",
@@ -459,7 +459,7 @@ Example: smokers consumed less beta-carotene than nonsmokers (criterion 1), and 
         "category": "Classification and Epidemiology",
         "reading_time": "9 min read",
         "key_points": [
-            "Randomization creates heterogeneity, takes treatment assignment away from the physician, and analyses patients by the treatment assigned (CCP Reference, p70).",
+            "Randomization creates heterogeneity, takes treatment assignment away from the physician, and analyses patients by the treatment assigned (CCP p70).",
             "About one third of trials in elite medical journals apparently do not ensure assignment by chance; most periodontal trials fail to convince reviewers (CCP p70).",
             "Rejecting patients after random assignment tripled the likelihood of significant results; breakable codes gave effects averaging 30% larger (CCP p70).",
             "Coin tosses are unacceptable because the process must be auditable (CCP p70).",
@@ -540,7 +540,7 @@ It was introduced for **agriculture**, and reached medicine around the end of Wo
 | **Sample size** | The rarer the endpoint, the larger the sample. For bacterial endocarditis after a dental procedure, or HIV conversion after a contaminated needle exposure, **100,000s or millions** of subjects would be needed |
 | **Political** | Powerful issues may surround the decision to start a trial |
 
-- **Unequivocal evidence requires rigorously designed and executed RCTs.** The need is greater when the benefit in observational studies is **smaller** and the exposure is **more prevalent** `[CCP p70-p71]`."""
+- **Unequivocal evidence requires rigorously designed and executed RCTs.** The need is greater when the benefit in observational studies is **smaller** and the exposure is **more prevalent** `[CCP p70-71]`."""
             },
             {
                 "title": "5. Tool 11: Placebo Effects, Real or Sham?",
@@ -559,7 +559,7 @@ Conclusion: placebo effects can be **real and measurable**; magnitude may depend
                 "title": "6. Tool 12: Conflict of Interest",
                 "content": """The **primary interest** is the patient's welfare or validity of research. The common **secondary interest** is financial; others are religious or scientific beliefs, ideologic or political beliefs, and academic interests such as promotion `[CCP p71]`.
 
-**How it biases evidence** `[CCP p71-p72]`
+**How it biases evidence** `[CCP p71-72]`
 
 1. **Suppression by lawsuits** or of submitted articles by companies.
 2. **Negative evidence disappears** (the **"file-drawer problem"**): with a type I error rate of 5%, **2 of 40** trials of a noneffective drug will be positive by chance; publishing only these misleads the profession.
@@ -622,7 +622,7 @@ Conclusion: placebo effects can be **real and measurable**; magnitude may depend
             "How strong can the placebo effect be? (Answer: Good to excellent responses in 45% to 90% of patients given ineffective treatments [CCP p71].)",
             "For which outcome is it significant? (Answer: Pain [CCP p71].)",
             "Define conflict of interest. (Answer: Conditions in which professional judgment on a primary interest is unduly influenced by a secondary interest [CCP p71].)",
-            "What is the file-drawer problem? (Answer: Negative trials remain unpublished, so chance positives mislead [CCP p71-p72].)",
+            "What is the file-drawer problem? (Answer: Negative trials remain unpublished, so chance positives mislead [CCP p71-72].)",
             "How much more often do industry-sponsored studies favor industry? (Answer: 3.6 times [CCP p72].)",
             "Name two protections against conflict of interest. (Answer: Independent data and safety monitoring boards and a registry of RCTs [CCP p72].)"
         ]

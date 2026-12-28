@@ -107,12 +107,12 @@ CHAPTERS = [
 - Small angles matter little; loads at **20 degrees or more** to the long axis can cause load magnification and resorption `[CCP p1211]`.
 - Place implants **perpendicular to the occlusal plane**; also simpler, with no angled abutments `[CCP p1210]`.
 - **Cantilevered pontics**, mesial or distal, are **contraindicated** for unilateral posterior implant restorations: they torque the nearest implant `[CCP p1210]`.
-- Early errors: **buccal** angulation in the maxilla and **distal** angulation in the mandible (curve of Spee) `[CCP p1210-p1212]`.
+- Early errors: **buccal** angulation in the maxilla and **distal** angulation in the mandible (curve of Spee) `[CCP p1210-1212]`.
 - **Worst mix:** short implants, badly placed and angled, in poor bone `[CCP p1211]`."""
             },
             {
                 "title": "8. Mechanism of Overload (Box 80-2, Brunski)",
-                "content": """`[CCP p1209-p1210]`
+                "content": """`[CCP p1209-1210]`
 
 1. **Excessive occlusal load**
 2. **Microdamage:** fractures, cracks, delaminations
@@ -139,7 +139,7 @@ CHAPTERS = [
                     ["**Direction**", "Down the long axis", "At an angle, important from 20 degrees"],
                     ["**Stress**", "Better tolerated", "Concentrated at the neck"],
                     ["**Result**", "Bone maintained", "Resorption, higher failure"],
-                    ["**Source**", "CCP p1209-p1211", "CCP p1209-p1211"]
+                    ["**Source**", "CCP p1209-1211", "CCP p1209-1211"]
                 ]
             },
             {
@@ -179,7 +179,7 @@ CHAPTERS = [
         "category": "Implants",
         "reading_time": "9 min read",
         "key_points": [
-            "Maxilla: implants help with poor ridge form, combination syndrome or palatal intolerance (CCP p1211-p1212).",
+            "Maxilla: implants help with poor ridge form, combination syndrome or palatal intolerance (CCP p1211-1212).",
             "A palateless maxillary overdenture needs at least four implants with adequate A-P spread (CCP p1212).",
             "Fixed prosthesis: A-P spread 2 cm with 6 or more implants in the maxilla; 1 cm with 4 or more in the mandible (CCP p1213).",
             "Maxillary overdenture is usually better than fixed: lip support, cost, hygiene, speech (CCP p1212).",
@@ -188,7 +188,7 @@ CHAPTERS = [
             "Individual attachments need parallel implants (CCP p1214).",
             "Mandibular fixed cantilever: up to half the A-P spread, not over 10 mm (CCP p1215)."
         ],
-        "clinical_pearl": "Implant-assisted and implant-supported are different ideas. In the first the tissue carries the load and implants hold the denture; in the second the implants carry everything (CCP p1214-p1215).",
+        "clinical_pearl": "Implant-assisted and implant-supported are different ideas. In the first the tissue carries the load and implants hold the denture; in the second the implants carry everything (CCP p1214-1215).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -223,7 +223,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Edentulous Maxilla: When Implants Help",
-                "content": """`[CCP p1211-p1212]`
+                "content": """`[CCP p1211-1212]`
 
 1. **Poor ridge form:** two or four implants steady a denture on a severely resorbed ridge.
 2. **Combination syndrome:** natural lower anterior teeth, no lower posterior support, edentulous maxilla. Overclosure on the anterior teeth destroys the **premaxilla**; implants offset this.
@@ -274,7 +274,7 @@ CHAPTERS = [
                     ["**Lip support**", "Good, from the flange", "Often lacking in the maxilla"],
                     ["**Hygiene, cost**", "Easier, lower", "Harder, higher"],
                     ["**Chewing**", "Good", "Only slightly better"],
-                    ["**Source**", "CCP p1212, p1214-p1215", "CCP p1212-p1213, p1215"]
+                    ["**Source**", "CCP p1212, p1214-1215", "CCP p1212-1213, p1215"]
                 ]
             },
             {
@@ -285,7 +285,7 @@ CHAPTERS = [
                     ["**Example**", "Hader clip", "Ball attachment"],
                     ["**Parallel implants**", "Not stressed", "Essential"],
                     ["**Simplicity**", "More parts", "Simple"],
-                    ["**Source**", "CCP p1214-p1215", "CCP p1214-p1215"]
+                    ["**Source**", "CCP p1214-1215", "CCP p1214-1215"]
                 ]
             }
         ],
@@ -294,7 +294,7 @@ CHAPTERS = [
             "Define anterior-posterior spread. (Answer: Distance from the middle of the anterior implant to the posterior edge of the most posterior implants [CCP p1213].)",
             "What spread is needed for a fixed maxillary prosthesis? (Answer: 2 cm with 6 or more implants [CCP p1213].)",
             "What spread is needed in the mandible? (Answer: 1 cm with 4 or more implants [CCP p1213].)",
-            "What is combination syndrome? (Answer: Destruction of the premaxilla by natural lower anterior teeth when lower posterior support is missing [CCP p1211-p1212].)",
+            "What is combination syndrome? (Answer: Destruction of the premaxilla by natural lower anterior teeth when lower posterior support is missing [CCP p1211-1212].)",
             "How many implants for a palateless maxillary overdenture? (Answer: A minimum of four [CCP p1212].)",
             "Name three reasons for a palateless denture. (Answer: Taste and texture, gag reflex, large palatal tori [CCP p1212].)",
             "Why is a fixed maxillary prosthesis often unsuitable? (Answer: Resorption leaves poor lip support and a misplaced gingival margin [CCP p1212].)",
@@ -315,7 +315,7 @@ CHAPTERS = [
         "key_points": [
             "Lowest success: short-span restorations in the posterior maxilla (CCP p1216).",
             "Use implants of 10 mm or longer in posterior quadrants (CCP p1216).",
-            "Single molars on standard external hex implants loosen their screws; a wide implant solves this (CCP p1216-p1217).",
+            "Single molars on standard external hex implants loosen their screws; a wide implant solves this (CCP p1216-1217).",
             "Last molar in a distal extension: two standard implants close together (CCP p1217).",
             "Nine strategies avoid overload; if they cannot be met, make a removable partial denture (CCP p1218).",
             "Splint multiunit implants; open embrasures for a proxybrush (CCP p1218).",
@@ -359,10 +359,10 @@ CHAPTERS = [
 |---|---|
 | **Maxillary molar, one implant** | Unpredictable `[CCP p1216]` |
 | **Mandibular molar, one implant** | Better prognosis `[CCP p1216]` |
-| **Mandibular first molar, 3.75 or 4.0 mm external hex** | Commonest problem: **screw loosening**, as food tips the wide crown on a small head. Fracture and bone loss were rare. Use a **wide-diameter** implant `[CCP p1216-p1217]` |
+| **Mandibular first molar, 3.75 or 4.0 mm external hex** | Commonest problem: **screw loosening**, as food tips the wide crown on a small head. Fracture and bone loss were rare. Use a **wide-diameter** implant `[CCP p1216-1217]` |
 | **Neighbors with large restorations** | Three-unit conventional bridge is still viable `[CCP p1217]` |
 | **Neighbors sound or lightly filled** | Implant: more conservative `[CCP p1217]` |
-| **Distal extension, one molar missing** | **Two** standard implants close together, restored like two splinted premolars `[CCP p1217-p1218]` |
+| **Distal extension, one molar missing** | **Two** standard implants close together, restored like two splinted premolars `[CCP p1217-1218]` |
 | **Premolar** | High success: good bone, small table, less force `[CCP p1217]` |
 
 - Keep the crown's **buccolingual** width small; the mesiodistal width cannot be controlled `[CCP p1216]`."""
@@ -447,7 +447,7 @@ CHAPTERS = [
             "Where are implant success rates lowest? (Answer: Short-span restorations in the posterior maxilla [CCP p1216].)",
             "What is the minimum implant length posteriorly? (Answer: 10 mm [CCP p1216].)",
             "What was the commonest problem with single mandibular molar implants? (Answer: Loosening of the retaining screw [CCP p1216].)",
-            "How is that problem solved? (Answer: With a wide-diameter implant [CCP p1216-p1217].)",
+            "How is that problem solved? (Answer: With a wide-diameter implant [CCP p1216-1217].)",
             "Which crown dimension can the clinician control? (Answer: The buccolingual width [CCP p1216].)",
             "How is one missing molar in a distal extension restored? (Answer: With two standard implants close together [CCP p1217].)",
             "Give four ways to avoid overload. (Answer: Axial placement, tooth positions, no cantilevers, no short implants [CCP p1218].)",

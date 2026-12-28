@@ -31,7 +31,7 @@ CHAPTERS = [
             "Tapered implants need less apical space but have no proven higher success (CCP p1114).",
             "Staple-Bone survival over 90% after 15 years; Bosker 70% after 5 years (CCP p1115)."
         ],
-        "clinical_pearl": "The shape did not save the early implants: gentle, cool drilling and an immobile implant did. Overheated bone heals as scar whatever the design (CCP p1112-p1114).",
+        "clinical_pearl": "The shape did not save the early implants: gentle, cool drilling and an immobile implant did. Overheated bone heals as scar whatever the design (CCP p1112-1114).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -54,13 +54,13 @@ CHAPTERS = [
             },
             {
                 "title": "2. History and Why Early Implants Failed",
-                "content": """`[CCP p1112-p1113]`
+                "content": """`[CCP p1112-1113]`
 
 1. A **soft tissue scar** formed between bone and implant, allowing **epithelial downgrowth (marsupialization)**.
 2. **Bacteria** contaminated the deep epithelial tracts; inflammation caused bone resorption and loosening, sometimes with mutilating loss of jawbone.
 3. New shapes and new materials (titanium alloys, precious metals, ceramics, carbons) were tried on patients. They were biocompatible, but did **not** give intimate bone apposition.
 
-**Branemark** (Swedish professor of anatomy studying blood circulation in bone and marrow) `[CCP p1112-p1113]`
+**Branemark** (Swedish professor of anatomy studying blood circulation in bone and marrow) `[CCP p1112-1113]`
 
 - Late 1950s, by a serendipitous finding: "he predictably achieved an intimate bone-to-implant apposition that offered sufficient strength to cope with load transfer. He called the phenomenon 'osseointegration.'"
 - **1965:** first patient. Screw-shaped commercially pure titanium implants in the **symphysis**, left covered for a few months, then reopened for titanium abutments and a screwed fixed prosthesis.
@@ -77,7 +77,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Endosseous Implants",
-                "content": """| Type | Design and technique | Outcome (CCP p1113-p1114) |
+                "content": """| Type | Design and technique | Outcome (CCP p1113-1114) |
 |---|---|---|
 | **Blade** (Linkow) | Tapped into a narrow trench cut with a rotary bur after a flap; posts pierce the mucoperiosteum; prosthesis cemented after a few weeks | High-speed drilling: **necrosis, fibrous scar, marsupialization**, intractable periimplantitis. Cannot be simply extracted or trephined, so **removal sacrifices jawbone** |
 | **Pins** | Three **diverging** pins, transgingival or under a flap, joined with cement where they converge; single tooth, or several triads for an edentulous jaw | Same necrosis and infection, but **easy removal** with minimal bone loss once the connection is cut |
@@ -91,7 +91,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Subperiosteal Implants",
-                "content": """`[CCP p1114-p1115]`
+                "content": """`[CCP p1114-1115]`
 
 - Custom frame made on a model from an **impression of the exposed jawbone**; **four or more posts** for an edentulous jaw. Mainly for an **overdenture**; fixed prostheses have been cemented too.
 - **Problems:** epithelial migration, **fibrous tissue** around the frame, marsupialization, infection, often **removal**. Loading causes rapid **bone resorption**, so the frame no longer fits. **Rarely used now**."""
@@ -137,7 +137,7 @@ CHAPTERS = [
                     ["**Access**", "Intraoral flap", "Impression of exposed bone, second surgery", "Submandibular skin incision"],
                     ["**Main use**", "Any missing teeth", "Overdenture", "Lower denture"],
                     ["**Present use**", "Standard", "Rare", "Rare"],
-                    ["**Source**", "CCP p1113-p1114", "CCP p1114-p1115", "CCP p1115"]
+                    ["**Source**", "CCP p1113-1114", "CCP p1114-1115", "CCP p1115"]
                 ]
             }
         ],
@@ -154,7 +154,7 @@ CHAPTERS = [
             "What does IMZ stand for? (Answer: Internal mobile shock absorber [CCP p1114].)",
             "Why are threads better than a smooth cylinder? (Answer: They disperse axial forces in many directions [CCP p1114].)",
             "Where are tapered implants useful? (Answer: Converging roots and apical concavities [CCP p1114].)",
-            "What are subperiosteal implants fitted to? (Answer: A model from an impression of the exposed jawbone [CCP p1114-p1115].)",
+            "What are subperiosteal implants fitted to? (Answer: A model from an impression of the exposed jawbone [CCP p1114-1115].)",
             "Survival of the Staple-Bone implant? (Answer: Over 90% after 15 years [CCP p1115].)",
             "Survival of the Bosker implant? (Answer: 70% after 5 years [CCP p1115].)"
         ]
@@ -251,7 +251,7 @@ Source: `[CCP p1115, p1119]`.
 | More **PGE2** and **TGF-beta1** in vitro | More **macrophage** adherence and later resorption |
 | Pits of only a few microns admit bone `[CCP p1119]` | Less **fibronectin** adsorption than on smooth titanium in vitro |
 
-- **Fibronectin:** glycoprotein that adheres quickly and determines later cell adhesion. **Grooves** guide cell migration along their direction `[CCP p1118-p1119]`.
+- **Fibronectin:** glycoprotein that adheres quickly and determines later cell adhesion. **Grooves** guide cell migration along their direction `[CCP p1118-1119]`.
 - Macroscopically rough surfaces (hydroxyapatite or plasma-sprayed titanium) are linked with **more periimplantitis** `[CCP p1124]`."""
             },
             {
@@ -274,7 +274,7 @@ Source: `[CCP p1115, p1119]`.
                     ["**Ion leakage**", "Less", "More"],
                     ["**Torque to remove**", "Lower", "Higher"],
                     ["**Best use**", "Good-quality bone, 99% at 15 years", "Poor bone, early or immediate loading"],
-                    ["**Source**", "CCP p1118-p1121", "CCP p1118-p1121"]
+                    ["**Source**", "CCP p1118-1121", "CCP p1118-1121"]
                 ]
             },
             {
@@ -316,10 +316,10 @@ Source: `[CCP p1115, p1119]`.
             "Comparable to fracture healing: woven bone, then lamellar bone, then steady state at about 1.5 years (CCP p1116).",
             "Critical temperature 47 degrees C for 1 minute (CCP p1116).",
             "Micromovement above 150 micrometers gives fibrous scar, not bone (CCP p1116).",
-            "Osteoclasts resorb 50 to 100 micrometers a day; woven bone grows up to 100 micrometers a day (CCP p1116-p1117).",
+            "Osteoclasts resorb 50 to 100 micrometers a day; woven bone grows up to 100 micrometers a day (CCP p1116-1117).",
             "Lamellar bone grows only a few microns a day (CCP p1117).",
             "Primary stability is that achieved at surgery (CCP p1119).",
-            "Periotest should be below +7, most rigid -8; resonance value should exceed 56 (CCP p1120-p1121).",
+            "Periotest should be below +7, most rigid -8; resonance value should exceed 56 (CCP p1120-1121).",
             "Rigidity can be measured clinically; strength cannot (CCP p1121)."
         ],
         "clinical_pearl": "Two enemies of osseointegration are set at surgery: heat and movement. Cool, sharp, intermittent drilling at moderate speed, and an implant that does not move (CCP p1116).",
@@ -347,14 +347,14 @@ Source: `[CCP p1115, p1119]`.
                 "title": "2. Meaning of Osseointegration",
                 "content": """- CCP describes it as "an intimate bone-to-implant apposition that offered sufficient strength to cope with load transfer" `[CCP p1112]`.
 - It is **like fracture healing**, with bone laid onto the implant instead of joining two ends `[CCP p1116]`.
-- **Light microscope:** intimate contact, with vessels and marrow between contact areas; the percentage varies with bone type, surface and time. **Ultrastructure is debated:** only a **10 nm** amorphous proteoglycan layer, or some interposed tissue that may be artifact `[CCP p1117-p1118]`.
+- **Light microscope:** intimate contact, with vessels and marrow between contact areas; the percentage varies with bone type, surface and time. **Ultrastructure is debated:** only a **10 nm** amorphous proteoglycan layer, or some interposed tissue that may be artifact `[CCP p1117-1118]`.
 - Once steady, the interface can last **decades** `[CCP p1118]`."""
             },
             {
                 "title": "3. Stages of Bone Healing",
                 "content": """1. **Injury:** inflammation, some resorption, growth factors released, **osteoprogenitor cells** attracted by chemotaxis `[CCP p1115]`.
 2. **Clearing:** osteoclasts from the blood remove damaged bone at **50 to 100 micrometers a day** `[CCP p1116]`. Clot is replaced by **osteoid** `[CCP p1117]`.
-3. **Woven bone** fills the gap quickly `[CCP p1116-p1117]`.
+3. **Woven bone** fills the gap quickly `[CCP p1116-1117]`.
 4. **Lamellar bone** gradually replaces it **under load**.
 5. **Steady state** after about **1.5 years** `[CCP p1116]`.
 
@@ -391,7 +391,7 @@ Source: `[CCP p1115, p1119]`.
 
 - Extra: the correct unit is GPa; "per square meter" is as printed.
 
-**Primary stability** (at surgery) depends on `[CCP p1119-p1120]`
+**Primary stability** (at surgery) depends on `[CCP p1119-1120]`
 
 1. **Bone quality and volume:** dense symphyseal cortex is best; thin "eggshell" cortex of the maxillary tuberosity is doubtful, hence poorer results in the **posterior maxilla**.
 2. **Drill to implant diameter:** an **undersized drill** in soft bone adds compression. The **hoop stress** may help apposition or cause necrosis.
@@ -412,7 +412,7 @@ Source: `[CCP p1115, p1119]`.
 | **Good value** | **Below +7**; most rigid **-8** | **Above 56**; primary stability **6 to 9 kHz**, higher in the mandible |
 | **Use** | Follow rigidity over years | Any change shows a change in interface quality or quantity |
 
-Source: `[CCP p1120-p1121]`.
+Source: `[CCP p1120-1121]`.
 
 - Periotest means rose in rigidity from **-2.16** at abutment connection to **-5.50** at 6 years (1 to 5 years: -2.80, -2.92, -3.30, -3.90, -4.75) `[CCP p1121, Figure 73-13]`.
 - **Strength** of the interface cannot be assessed clinically. **Countertorque** shows only surface congruency; **pull-out** of a threaded implant is misleading; a **pull-off** test of a nonretentive surface would be the real test `[CCP p1121]`.
@@ -420,7 +420,7 @@ Source: `[CCP p1120-p1121]`.
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- 47 degrees, 1 minute, 150 micrometers, 56, +7: the five numbers to know `[CCP p1116, p1120-p1121]`."""
+                "content": """- 47 degrees, 1 minute, 150 micrometers, 56, +7: the five numbers to know `[CCP p1116, p1120-1121]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Healing Time Line",
@@ -446,7 +446,7 @@ Source: `[CCP p1120-p1121]`.
                     ["**Principle**", "Deceleration of a rod", "Resonance of a transducer"],
                     ["**Acceptable**", "Below +7", "Above 56"],
                     ["**Best reading**", "-8", "Higher is stiffer"],
-                    ["**Source**", "CCP p1120", "CCP p1120-p1121"]
+                    ["**Source**", "CCP p1120", "CCP p1120-1121"]
                 ]
             }
         ],
@@ -478,7 +478,7 @@ Source: `[CCP p1120-p1121]`.
             "Epithelium attaches to titanium by hemidesmosomes and a basal lamina, as on teeth (CCP p1122).",
             "Implant biologic width is about 3 to 4 mm: 2 mm epithelium and 1 mm connective tissue (CCP p1122).",
             "Collagen fibers run parallel to the implant and are never embedded in it (CCP p1123).",
-            "No periodontal ligament: less blood supply, no resilience, less proprioception (CCP p1123-p1124).",
+            "No periodontal ligament: less blood supply, no resilience, less proprioception (CCP p1123-1124).",
             "The probe goes nearly to bone even in health (CCP p1124).",
             "Presence of gingiva is not a prerequisite for long-term stability (CCP p1124).",
             "Avoid implants in growing patients: neighbors erupt, implants do not (CCP p1124).",
@@ -507,7 +507,7 @@ Source: `[CCP p1120-p1121]`.
             },
             {
                 "title": "2. The Mucosal Seal",
-                "content": """**Mucosa** `[CCP p1121-p1122]`: **keratinized** (bound to periosteum by collagen) or **nonkeratinized** (movable, elastic fibers). Implants in resorbed jaws often pierce nonkeratinized alveolar mucosa. Studies show **no clinically significant difference in implant success**, but movable skin around extraoral implants seems linked with more failure.
+                "content": """**Mucosa** `[CCP p1121-1122]`: **keratinized** (bound to periosteum by collagen) or **nonkeratinized** (movable, elastic fibers). Implants in resorbed jaws often pierce nonkeratinized alveolar mucosa. Studies show **no clinically significant difference in implant success**, but movable skin around extraoral implants seems linked with more failure.
 
 | Layer | Fact | Significance |
 |---|---|---|
@@ -563,7 +563,7 @@ Source: `[CCP p1122]`.
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- Alike: epithelium, plaque reaction. Different: ligament, fibers, blood, probing `[CCP p1122-p1124]`."""
+                "content": """- Alike: epithelium, plaque reaction. Different: ligament, fibers, blood, probing `[CCP p1122-1124]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Tooth vs Implant",
@@ -583,7 +583,7 @@ Source: `[CCP p1122]`.
                     ["**Reference point**", "Cementoenamel junction", "Fixed point on the implant"],
                     ["**Movement to adapt**", "Intrusion, migration", "None"],
                     ["**Proprioception**", "Good", "Reduced, some osseoperception"],
-                    ["**Source**", "CCP p1122-p1124", "CCP p1122-p1124"]
+                    ["**Source**", "CCP p1122-1124", "CCP p1122-1124"]
                 ]
             },
             {

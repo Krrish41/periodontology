@@ -13,7 +13,7 @@ CHAPTERS = [
         "category": "Cheat sheet",
         "reading_time": "15 min read",
         "key_points": [
-            "Sulcus depth: ideal 0 mm; histologic 1.8 mm; clinical probing 2-3 mm (CCP p86-p87; ECP p35).",
+            "Sulcus depth: ideal 0 mm; histologic 1.8 mm; clinical probing 2-3 mm (CCP p86-87; ECP p35).",
             "Attached gingiva: widest at maxillary incisors (3.5-4.5 mm), narrowest at mandibular first premolar (1.8 mm) (CCP p87).",
             "JE: 0.25-1.35 mm long; turnover 1-6 days (CCP p96) versus about 1 month (ECP p40); lacks K4/K13 and K6/K16.",
             "PDL width: about 0.2 mm (CCP) versus 0.25 mm +/- 50% (ECP); six principal fiber groups, oblique largest.",
@@ -52,7 +52,7 @@ CHAPTERS = [
 | PDL width by age (Coolidge 1937) | 11–16 y: **0.21 mm**; 32–50/52 y: **0.18 mm**; 51–67 y: **0.15 mm** | `[CCP p113; ECP p46]` |
 | PDL width by function (Kronfeld) | Heavy: **0.35 / 0.28 / 0.30**; Light: **0.14 / 0.10 / 0.12**; None: **0.10 / 0.06 / 0.06** | `[CCP p127]` |
 | Collagen periodicity / types | **64 nm**; ≥19 types, 25 genes, 12 chromosomes | `[CCP p109]` |
-| PDL fibroblasts % / Mast cell size | **65%** of PDL cells; mast cells **12–15 µm** | `[ECP p47–p48]` |
+| PDL fibroblasts % / Mast cell size | **65%** of PDL cells; mast cells **12–15 µm** | `[ECP p47-48]` |
 | PDL ground substance water / vessels | **70% water**; **~10%** blood vessel volume (rodent molar) | `[CCP p112, p114]` |
 | PDL collagen turnover | **2× gingiva**, **4× skin** (rat molar) | `[CCP p114]` |
 | High restoration rebound recheck | **2–5 minutes** | `[CCP p114]` |
@@ -63,7 +63,7 @@ CHAPTERS = [
 | Microscopic cementum resorption | **90.5%** teeth; **3.5/tooth**; **76.8%** apical, **19.2%** middle, **4.0%** gingival; **~70%** cementum only | `[CCP p117]` |
 | Ankylosis diagnostic reliability / exfoliation | **>=20%** root surface; **4–5 years** exfoliation | `[CCP p119]` |
 | CEJ → alveolar bone crest | **0.75–1.49 mm (avg 1.08 mm)** young; **2.81 mm** old vs **2 mm** | CCP p123 vs ECP p53 |
-| Interdental "no cancellous" width | Mand 15% / Max 20.8% (`CCP`) vs **<5 mm** ("kissing roots", `ECP`) | `[CCP p122–p123; ECP p53]` |
+| Interdental "no cancellous" width | Mand 15% / Max 20.8% (`CCP`) vs **<5 mm** ("kissing roots", `ECP`) | `[CCP p122-123; ECP p53]` |
 | Fenestration / dehiscence incidence | **~20%** of teeth | `[CCP p125]` |
 | Arch reduction (mesial drift) | **~0.5 cm** by age 40 | `[CCP p126]` |
 | Body calcium in bone | **99%** | `[CCP p121]` |
@@ -81,7 +81,7 @@ CHAPTERS = [
 | **Anchoring fibrils size** | **750 nm length** `[p92]` | **20–40 nm diameter** `[p42]` | Different dimensions measured |
 | **JE layers (adult)** | **10–20 layers** (coronal 10–29 cells wide) `[p93]` | **15–20 layers** `[p41]` | Close overlap |
 | **Gingival epithelial turnover** | **10–12 days** (JE: **1–6 days**; palate/cheek/tongue: **5–6 days**) `[p96]` | **~1 month** transit time `[p40]` | Experimental animals vs human estimate |
-| **Gingival fiber classification** | **3 groups** + Page et al. (2) `[p97–p98]` | **5 principal** + "6 sets" secondary (**8 listed**) `[p43–p44]` | **Use both:** 3 groups for the main answer, then the secondary fibers |
+| **Gingival fiber classification** | **3 groups** + Page et al. (2) `[p97-98]` | **5 principal** + "6 sets" secondary (**8 listed**) `[p43-44]` | **Use both:** 3 groups for the main answer, then the secondary fibers |
 | **Elastin in PDL** | **Absent** (oxytalan & elaunin only) `[p110]` | `[p44]` says **present**; `[p49]` says **absent** | **No mature elastin**; only oxytalan and elaunin |
 | **Nonkeratinocytes list** | 3 cell types (no % stated) `[p89]` | **~10%**; adds **inflammatory cells/lymphocytes** `[p42]` | Complementary |
 | **Average PDL width** | **~0.2 mm** `[p108]` | **0.25 mm ± 50%** (0.15–0.38 mm) `[p46]` | **About 0.2 mm**, range 0.15-0.38 mm |
@@ -90,16 +90,16 @@ CHAPTERS = [
 | **Coiled nerve endings (midroot)** | **Meissner's mechanoreceptors** `[p114]` | `[p51]` unknown; `[p52]` Meissner's | **Meissner's corpuscles** |
 | **CEJ-to-alveolar crest distance** | Young adults **0.75–1.49 mm (avg 1.08 mm)**; old **2.81 mm** `[p123]` | Usually **2 mm below CEJ** `[p53]` | **1 to 2 mm in health**; more than 2 mm suggests bone loss |
 | **Alveolar bone composition** | **2/3 inorganic, 1/3 organic** `[p121]` *(65% on p116)* | **65% inorganic, 35% organic** `[p53]` | Effectively ~65/35 |
-| **Missing cancellous septum rule** | Study % (15% mand, 20.8% max) `[p122–p123]` | Interdental space **<5 mm** ("kissing roots") `[p53]` | Complementary |
+| **Missing cancellous septum rule** | Study % (15% mand, 20.8% max) `[p122-123]` | Interdental space **<5 mm** ("kissing roots") `[p53]` | Complementary |
 | **Cementum inorganic %** | **45–50%** `[p116]` | `[p57]` **46%**; `[p59]` **45–50%** | Agree within range |
 | **Cementum classification author** | **Schroeder** `[p115]` | **Schroeder & Page** `[p56]` | **Schroeder and Page**; often shortened to Schroeder |
-| **Bone resorption acids/enzymes** | Proton pump; **acid phosphatase, cathepsin** `[p121–p122]` | Adds **citric/lactic acids**, **collagenase, cathepsin B** `[p55]` | Complementary |"""
+| **Bone resorption acids/enzymes** | Proton pump; **acid phosphatase, cathepsin** `[p121-122]` | Adds **citric/lactic acids**, **collagenase, cathepsin B** `[p55]` | Complementary |"""
             },
             {
                 "title": "3. Summary of Fiber, Cell, Cementum & Bone Classifications",
-                "content": """- **Gingival fibers:** CCP p97–p98 = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). ECP p43–p44 = **5 principal bundles** + **6/8 secondary fibers**.
-- **PDL cells:** CCP p111 = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). ECP p46–p48 = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense).
-- **PDL principal fibers:** **6 groups**: transseptal, alveolar crest, horizontal, oblique, apical, interradicular (`[CCP p109–p110; ECP p48]`).
+                "content": """- **Gingival fibers:** CCP p97-98 = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). ECP p43-44 = **5 principal bundles** + **6/8 secondary fibers**.
+- **PDL cells:** CCP p111 = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). ECP p46-48 = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense).
+- **PDL principal fibers:** **6 groups**: transseptal, alveolar crest, horizontal, oblique, apical, interradicular (`[CCP p109-110; ECP p48]`).
 - **Cementum classification:** Attributed to **Schroeder** `[CCP p115]` vs **Schroeder & Page** `[ECP p56]`: 5 types: AAC, AEFC, CMSC, CIFC, Intermediate cementum.
 - **Radiographic trabecular patterns of alveolar bone `[ECP p53]`:**
   - **Type I:** Regular, horizontal, ladder-like interdental/interradicular trabeculae (common in **mandible**).
@@ -114,12 +114,12 @@ CHAPTERS = [
 | Intercellular space volume | JE **18%**, outer sulcular epithelium **12%** | `[ECP p189]` |
 | GCF on a 1.5 mm strip, 1 mm deep | **~0.1 mg in 3 min** (Cimasoni) | `[CCP p385]` |
 | GCF volume, molar proximal space | **0.43-1.56 microlitres**; anterior **0.24-0.43**/tooth | `[CCP p386; ECP p192]` |
-| GCF per day | **0.5-2.4 microlitres/day** (ECP p191-p192) vs "mL/day" (ECP p189) | **0.5-2.4 mL per day**; the microlitre print is a unit slip |
+| GCF per day | **0.5-2.4 microlitres/day** (ECP p191-192) vs "mL/day" (ECP p189) | **0.5-2.4 mL per day**; the microlitre print is a unit slip |
 | GCF glucose | **3-4x serum** | `[CCP p386]` |
 | GCF pH | **7.54-7.89** | `[ECP p190]` |
 | Compounds analysed | **>40** | `[CCP p386]` |
 | Circadian | Rises **6 AM to 10 PM** | `[CCP p387]` |
-| Tetracycline in GCF | Concentrated over serum; **~5x** | `[CCP p387]` / `[ECP p195-p196]` |
+| Tetracycline in GCF | Concentrated over serum; **~5x** | `[CCP p387]` / `[ECP p195-196]` |
 | Sulcular leukocytes | PMN **91.2-91.5%**; mononuclear **8.5-8.8%** (58% B, 24% T, 18% phagocytes) | `[CCP p388]` |
 | T:B lymphocyte ratio | Blood **3:1**, GCF **1:3** | `[CCP p388]` |
 | JE turnover | **50-100x** oral epithelium | `[ECP p187]` |
@@ -130,7 +130,7 @@ CHAPTERS = [
 |---|---|---|---|
 | Nature of GCF | Inflammatory exudate `[p384, p387]` | Text: exudate `[p189]`; MCQ key: "can be either" `[p197]` | Keep both |
 | Extrasulcular strips | Loe and Holm-Pedersen, minimises irritation `[p385]` | "Has subsequently never been used" `[p190]` | Keep both |
-| Washings appliance | Acrylic plate with peristaltic pump; double-needle method `[p385]` | Tokamoli and Oppenheim; Skapski and Lehner `[p191-p192]` | Complementary names |
+| Washings appliance | Acrylic plate with peristaltic pump; double-needle method `[p385]` | Tokamoli and Oppenheim; Skapski and Lehner `[p191-192]` | Complementary names |
 | Total protein | Much less than serum `[p386]` | Organic composition similar to serum `[p190]` | Keep both |"""
             },
             {
@@ -151,7 +151,7 @@ CHAPTERS = [
 |---|---|---|---|
 | Atrophic areas | Early lesion `[p395 Table 21-1]` | Established lesion `[p199 Table 17.1]` | Keep both |
 | Rete pegs | Early lesion `[p395, p398]` | Early lesion `[p199]` | Agree |
-| Initial vascular changes | Table 2-4 days; text "within 1 week, as early as 2 days" `[p395-p396]` | 2-4 days `[p199]` | Keep both |
+| Initial vascular changes | Table 2-4 days; text "within 1 week, as early as 2 days" `[p395-396]` | 2-4 days `[p199]` | Keep both |
 | Health-to-disease scheme | Four stages, advanced = periodontitis `[p395]` | Flowchart pairs clinical with histologic stages, omits established `[p200]` | Complementary |"""
             },
             {
@@ -187,7 +187,7 @@ CHAPTERS = [
 | Pregnancy hormones (end of 3rd trimester) | Progesterone **10x**, estrogen **30x** | `[CCP p420]` |
 | Pregnancy marginal enlargement | **10%** and **70%** | `[CCP p420]` |
 | Pregnancy tumor | **1.8-5%**, after 3rd month | `[CCP p420]` |
-| Puberty study | **127** children, **11-17** y; Capnocytophaga at **11-14** y | `[CCP p421-p422]` |
+| Puberty study | **127** children, **11-17** y; Capnocytophaga at **11-14** y | `[CCP p421-422]` |
 | Pyogenic granuloma recurrence | **~15%** | `[CCP p423]` |
 | Leukemic enlargement (ECP table) | Acute monocytic **66.7%**, acute myelocytic monocytic **18.7%** | `[ECP p221]` |
 | Wegener's remission | **>90%** with immunosuppressives | `[CCP p424]` |
@@ -234,7 +234,7 @@ CHAPTERS = [
 | Virus | HSV-1 `[p438]` | HSV-I and HSV-II `[p233]` | Keep both |
 | Constant flora | Prevotella intermedia `[p436]` | Bacteroides intermedius `[p231]` | Older name in ECP |
 | Linear erythema zone | Hyperemic CT = linear erythema `[p433]` | Prints "surface pseudomembrane" `[p232]` | **Linear erythema** between slough and normal gingiva; ECP print is a slip |
-| Aphthae size and healing | Small 0.5-1 cm, 7-10 d; large 1-3 cm `[p440]` | Minor under 5 mm, 10-14 d; major over 1 cm, up to 6 wk `[p235-p236]` | Keep both |
+| Aphthae size and healing | Small 0.5-1 cm, 7-10 d; large 1-3 cm `[p440]` | Minor under 5 mm, 10-14 d; major over 1 cm, up to 6 wk `[p235-236]` | Keep both |
 | HSV size | - | "160-200 µm" `[p233]` and "100-200 μm" `[p234]` | **About 200 nm**; the micrometre unit is a slip |
 | Vesicle sites | Soft palate `[p438]` | Hard palate `[p234]` | Keep both |"""
             },
@@ -250,9 +250,9 @@ CHAPTERS = [
 | Pathogens at 2-18 y | **60%** P. gingivalis; **75%** A. a. | `[CCP p447]` |
 | Calculus | **9%** (4-6 y), **18%** (7-9 y), **33-43%** (10-15 y) | `[CCP p447]` |
 | Recession / mucogingival problems | **1-19%** | `[CCP p448]` |
-| Primary herpes | Peak **1-3 y**; **99%** subclinical | `[CCP p448-p449]` |
+| Primary herpes | Peak **1-3 y**; **99%** subclinical | `[CCP p448-449]` |
 | Lymphocytes : plasma cells | **7 : 1** in children | `[ECP p241]` |
-| LAP / GAP age | **11-15 y / 20-30 y** | `[ECP p245-p246]` |
+| LAP / GAP age | **11-15 y / 20-30 y** | `[ECP p245-246]` |
 | LAP PMN defect | **~70%** | `[ECP p246]` |
 | LAP tetracycline | **250 mg qid**, at least **1 week** | `[ECP p246]` |
 | Papillon-Lefevre | Onset before **4 y**; primary teeth lost by **5-6 y** | `[ECP p246]` |
@@ -260,7 +260,7 @@ CHAPTERS = [
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Child gingival color | Pale pink, less pale than adult `[p444]` | More reddish `[p240]` | Keep both |
-| Sulcus depth | Shallower, 2.1 mm `[p444-p445]` | Greater (easy retraction) `[p240]` | Keep both |
+| Sulcus depth | Shallower, 2.1 mm `[p444-445]` | Greater (easy retraction) `[p240]` | Keep both |
 | Lamina dura | Prominent `[p445]` | Thinner `[p241]` | Keep both |
 | Herpes age | Peak 1-3 y `[p448]` | Under 6 y `[p242]` | Complementary |
 | Herpes treatment in children | Hydration `[p449]` | Talbot's iodine, zinc chloride, dyclonine, chlortetracycline `[p243]`; acyclovir in Ch 20 `[p235]` | As printed |"""
@@ -275,17 +275,17 @@ CHAPTERS = [
 | Cause unknown | Up to **one third** | `[CCP p451]` |
 | Biopsy media | 10% formalin; Michel's buffer **pH 7.0**; **5 micrometre** sections | `[CCP p452]` |
 | Recall | **2-4 weeks**, then **3-6 months** | `[CCP p455]` |
-| Oral LP | **0.1-4%**; F:M **2:1**; gingiva-only up to **10%** (ECP 8-10%); cancer **0.4-5.6%** | `[CCP p456-p458; ECP p251]` |
+| Oral LP | **0.1-4%**; F:M **2:1**; gingiva-only up to **10%** (ECP 8-10%); cancer **0.4-5.6%** | `[CCP p456-458; ECP p251]` |
 | LP severe | Triamcinolone **10-20 mg** intralesional; prednisone **40 mg x 5 d**, then **10-20 mg x 2 wk** | `[CCP p458]` |
 | Bullous pemphigoid | BP1 **230 kD**, BP2 **180 kD**; DIF **90-100%**, IIF **40-70%**; oral about **one third** (up to 40%) | `[CCP p459]` |
-| MMP eyes | **25%** (dental), **66%** (dermatology), **100%** (ophthalmic); skin **20%** | `[CCP p459-p460]` |
+| MMP eyes | **25%** (dental), **66%** (dermatology), **100%** (ophthalmic); skin **20%** | `[CCP p459-460]` |
 | MMP bullae | Rupture in **2-3 days**; heal up to **3 weeks**; IIF **<25%** | `[CCP p460]` |
 | Pemphigus vulgaris | Mortality **10%**; **0.1-0.5/100,000/yr**; oral first in **~60%**; soft palate **80%**, buccal **46%**, tongue **20%**, lower lip **10%** | `[CCP p462]` |
-| Chronic ulcerative stomatitis | Reported **1990**; hydroxychloroquine **200-400 mg/day** | `[CCP p464-p465]` |
+| Chronic ulcerative stomatitis | Reported **1990**; hydroxychloroquine **200-400 mg/day** | `[CCP p464-465]` |
 | Linear IgA | Mucosa **50-100%**; prednisone **10-30 mg**; tetracycline **2 g** + nicotinamide **1.5 g** | `[CCP p465]` |
-| Dermatitis herpetiformis | **20-30 y**; **25%** of celiac patients; antiendomysial/gliadin **~80%** | `[CCP p465-p466]` |
+| Dermatitis herpetiformis | **20-30 y**; **25%** of celiac patients; antiendomysial/gliadin **~80%** | `[CCP p465-466]` |
 | SLE | F:M **10:1**; oral ulcers **36%**; LP-like plaques **4%**; ANA **>95%** | `[CCP p466]` |
-| CCLE / SCLE | Oral plaques **9%** / systemic features up to **50%**; Ro **80%**, La **25-30%** | `[CCP p466-p467]` |
+| CCLE / SCLE | Oral plaques **9%** / systemic features up to **50%**; Ro **80%**, La **25-30%** | `[CCP p466-467]` |
 | Erythema multiforme | Minor **~4 weeks**; oral in **>70%** with skin lesions; whole mucosa **~20%** | `[CCP p468]` |
 | ECP steroids | Topical **3-4x/day**, nothing by mouth **1 h**; prednisolone **20-40 mg/day** | `[ECP p253]` |
 
@@ -306,7 +306,7 @@ CHAPTERS = [
 | JE projections | **2-3 cells** thick | `[CCP p476]` |
 | Plasma cells in pocket connective tissue | About **80%** | `[CCP p478; ECP p259]` |
 | JE length at pocket base | **50-100 um** (normal sulcus attachment zone over 500 um) | `[CCP p478, p484]` |
-| SEM activity areas | **50-200 um**, seven types | `[CCP p479-p480]` |
+| SEM activity areas | **50-200 um**, seven types | `[CCP p479-480]` |
 | Bleeding on probing resolved | Within **7-10 days** of initial therapy with plaque control | `[CCP p480]` |
 | Viable bacteria in diseased roots | **87%** of noncarious teeth | `[CCP p482]` |
 | Hypermineralized cementum layer | **10-20 um**, up to **50 um** | `[CCP p483]` |
@@ -319,11 +319,11 @@ CHAPTERS = [
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Pocket types | Gingival and periodontal; bone relation; surfaces `[p474-p475]` | Adds combined pocket, soft tissue wall and activity classes `[p255-p256]` | ECP broader |
+| Pocket types | Gingival and periodontal; bone relation; surfaces `[p474-475]` | Adds combined pocket, soft tissue wall and activity classes `[p255-256]` | ECP broader |
 | Pocket depth threshold | No fixed number; borderline cases judged by gingival pathology `[p475]` | Sulcus up to 3 mm normal; beyond = pocket `[p255]` | Keep both |
 | Abscess formation | Five routes, incl. trauma or endodontic perforation `[p488]` | Adds systemic antibiotics with root planing and oral hygiene (foreign body) abscess `[p264]` | Complementary |
-| Abscess classification | By location `[p488-p489]` | Location, onset and course, number `[p263]` | ECP broader |
-| Abscess drugs | None given `[p488-p489]` | Amoxicillin, clindamycin, azithromycin `[p264]` | ECP only |"""
+| Abscess classification | By location `[p488-489]` | Location, onset and course, number `[p263]` | ECP broader |
+| Abscess drugs | None given `[p488-489]` | Amoxicillin, clindamycin, azithromycin `[p264]` | ECP only |"""
             },
             {
                 "title": "12. Periodontal Disease, Ch 28 Bone Loss and Patterns: Numbers & Settled Answers",
@@ -338,7 +338,7 @@ CHAPTERS = [
 | Palatal exostoses | **40%** of skulls | `[CCP p498]` |
 | Angular defects | **60%** of persons with defects have a single defect | `[CCP p500]` |
 | Craters | **35.2%** of all defects; **62%** of mandibular; **2x** in posterior segments; equal crest heights **85%** | `[CCP p502]` |
-| Furcation: enamel projections / near CEJ | **13%** / **75%** | `[CCP p503-p504]` |
+| Furcation: enamel projections / near CEJ | **13%** / **75%** | `[CCP p503-504]` |
 | Accessory canals to furcation | Max 1st molar **36%**, max 2nd **12%**, mand 1st **32%**, mand 2nd **24%** | `[CCP p504]` |
 | Furcation grades | I incipient; II cul-de-sac; III through-and-through; IV with recession | `[CCP p503]` |
 | Defect classifications | Goldman and Cohen 1958; Glickman 1964; Prichard 1967 | `[ECP p276]` |
@@ -348,7 +348,7 @@ CHAPTERS = [
 | Cause of large defects beyond 2.5 mm | Bacteria in tissues in aggressive types `[p496]` | Localized juvenile periodontitis and Papillon-Lefevre syndrome `[p273]` | Complementary |
 | Theories of destructive periods | Four theories `[p496]` | Same three plus presence of antibodies `[p273]` | ECP adds one |
 | Flora of remission | Dense, nonmotile, gram-positive, tends to mineralize `[p496]` | Dense, unattached, nonmotile, gram-positive `[p273]` | Wording differs |
-| Furcation grades | Grades I to IV described `[p503]` | Grade II figure only; no grades in text `[p275-p276]` | CCP only |
+| Furcation grades | Grades I to IV described `[p503]` | Grade II figure only; no grades in text `[p275-276]` | CCP only |
 | Furcation probe | Blunt probe plus warm air blast `[p502]` | Nabers probe `[p275]` | Keep both |
 | Most common furcation site | Unclear; mandibular first molars in some reports, upper molars in others `[p502]` | Mandibular first molars; least maxillary premolars `[p275]` | CCP less definite |
 | Combined defect figure | Text cites Figure 23-20; figure is 28-20 `[p500, p502]` | Not applicable | Typo in CCP |
@@ -362,7 +362,7 @@ CHAPTERS = [
 | Physiological occlusal force | Rarely exceeds **5 N** | `[ECP p135]` |
 | Fulcrum, single-rooted tooth | Junction of **middle and apical thirds** of the clinical root | `[CCP p509; ECP p138]` |
 | Fulcrum, multirooted tooth | At the **furcation** area | `[ECP p138]` |
-| Vascular changes under pressure | **30 min** stasis; **2-3 h** packed erythrocytes; **1-7 days** wall disintegration | `[CCP p509-p510]` |
+| Vascular changes under pressure | **30 min** stasis; **2-3 h** packed erythrocytes; **1-7 days** wall disintegration | `[CCP p509-510]` |
 | Experimental wedging | Wedge in place **48 hours**, then moved to the opposite side | `[CCP p513]` |
 | Eastman group | Squirrel monkeys; up to **10 weeks**; no extra attachment loss | `[CCP p513]` |
 | Gothenburg group | Beagle dogs; up to **1 year**; more destruction | `[CCP p513]` |
@@ -379,7 +379,7 @@ CHAPTERS = [
 | Combined trauma | Not named | Combined occlusal trauma `[p137]` | ECP only |
 | Clinical indicators | Mobility main sign `[p514]` | Eight indicators incl. fremitus, wear facets, hypertonicity `[p137]` | ECP lists more |
 | Zone of co-destruction | Named for Glickman `[p513]` | Full zone of irritation and co-destruction `[p139]` | ECP fuller |
-| Waerhaug | Not discussed in text `[p513]` | Refutes TFO role `[p139-p140]` | ECP only |
+| Waerhaug | Not discussed in text `[p513]` | Refutes TFO role `[p139-140]` | ECP only |
 | Experimental groups | Eastman versus Gothenburg `[p513]` | Not described | CCP only |
 | Peri-implant tissue | Not discussed | Overload plus plaque may break down tissue `[p141]` | ECP only |
 | Treatment | Evaluate and treat as part of overall therapy `[p509]` | Six options listed `[p141]` | ECP fuller |
@@ -404,11 +404,11 @@ CHAPTERS = [
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Masticatory system disorders (whole chapter) | Full chapter, `[p520-p529]` | No matching chapter | CCP only |
+| Masticatory system disorders (whole chapter) | Full chapter, `[p520-529]` | No matching chapter | CCP only |
 | TMJ topics elsewhere | Also taught in Oral Surgery (TMJ disorders) and Oral Medicine and Radiology (TMJ) | -- | Adapt the TMJ diagrams to the periodontal angle |
 | Box 30-2 item numbers | Printed 1 to 19 with no item 8; two questions stand under 7 `[p527]` | -- | As printed |
 | Science Transfer, first line | **Stability in centric relation** is an important determinant of orthopedic stability `[p527]` | -- | CCP only |
-| Printed typos | "Palpitation" and "trapezeius" in the printed text `[p527-p528]` | -- | Noted |"""
+| Printed typos | "Palpitation" and "trapezeius" in the printed text `[p527-528]` | -- | Noted |"""
             },
             {
                 "title": "15. Periodontal Disease, Ch 31 Chronic Periodontitis: Numbers & Settled Answers",
@@ -422,7 +422,7 @@ CHAPTERS = [
 | ECP bone loss | Slight **under 20%**; moderate **up to 40%**; severe **over 40%** | `[ECP p280]` |
 | Age of onset | **30 to 35** years (ECP); mid-30s or later (CCP) | `[ECP p278; CCP p537]` |
 | Type 2 diabetes | **90%** of diabetic patients | `[CCP p538]` |
-| IL-1 tooth loss risk | **2.7**, **2.9** and **7.7** times | `[CCP p538-p539]` |
+| IL-1 tooth loss risk | **2.7**, **2.9** and **7.7** times | `[CCP p538-539]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
@@ -434,7 +434,7 @@ CHAPTERS = [
 | Continuous model | Slow, constant `[p537]` | Reported in longitudinal studies, not responsive to treatment `[p281]` | ECP adds |
 | IL-1 risk figures | Science Transfer 2.9 times `[p538]`; text 2.7 and 2.9 times `[p539]` | Not given | **2.7 times** for the genotype; 2.9 times for heavy smokers without it |
 | Treatment | Principle only `[p538]` | Nonsurgical and surgical lists `[p282]` | ECP only |
-| MCQ 2 key | Not applicable | Printed key (d) loss of lamina dura, option (b) is loss of crestal bone `[p282-p283]` | Recorded |
+| MCQ 2 key | Not applicable | Printed key (d) loss of lamina dura, option (b) is loss of crestal bone `[p282-283]` | Recorded |
 | Flowchart 25.1, local factors | -- | Plaque accumulation, certain bacteria, connective tissue destruction, loss of attachment; modifying factors act on each step `[p282]` | ECP only |
 | Flowchart 25.2, host status | -- | Host defenses act on all five stages, from plaque accumulation to connective tissue destruction `[p282]` | ECP only |"""
             },
@@ -459,7 +459,7 @@ CHAPTERS = [
 | NUG to NUP | May be extension; no evidence to date `[p540]` | Extension of NUG stated as fact `[p292]` | **Not proven**; NUP may be an extension of NUG |
 | Types of NUP | Not subdivided `[p541]` | Non-AIDS and AIDS-associated `[p292]` | ECP only |
 | Flora in HIV NUP | Murray versus Cobb `[p543]` | Not discussed | **Same anaerobes and spirochetes** as other periodontitis, plus Candida more often |
-| Refractory periodontitis | Not in this chapter | Full section `[p293-p294]` | ECP only |
+| Refractory periodontitis | Not in this chapter | Full section `[p293-294]` | ECP only |
 | Printed unit, organism | -- | Neutrophils "/mL" `[p296]`; "Staphylococcus intermedius" `[p294]` | Kept as printed |"""
             },
             {
@@ -500,7 +500,7 @@ CHAPTERS = [
 | Candidiasis | About **90%** of AIDS patients; **85% to 95%** C. albicans | `[CCP p556]` |
 | Candidiasis relapse | **30%** in 4 weeks; **60% to 80%** in 3 months | `[CCP p558]` |
 | Hairy leukoplakia | **83%** had AIDS within **31 months** (before effective therapy) | `[CCP p560]` |
-| Kaposi's sarcoma | **7000-fold** risk; **71%** oral; male to female **20:1** | `[CCP p562-p563]` |
+| Kaposi's sarcoma | **7000-fold** risk; **71%** oral; male to female **20:1** | `[CCP p562-563]` |
 | Vinblastine | **0.1 mg/cm2** of 0.2 mg/ml, every 2 weeks; **70% of 82** lesions | `[CCP p563]` |
 | Acyclovir | **200 to 800 mg** five times daily, at least **10 days** | `[CCP p566]` |
 | Persistent LGE | Fluconazole **7 to 10 days** | `[CCP p568]` |
@@ -514,7 +514,7 @@ CHAPTERS = [
 | Fluconazole dose | 200 mg, then 100 mg daily `[p558]` | 200 mg once and twice daily `[p300]` | **200 mg on day 1, then 100 mg daily** |
 | Recall | 2 to 3 months `[p568, p572]` | 4 weeks until stable, then 3 to 6 months `[p300]` | **Every 4 weeks until stable, then every 2 to 3 months** |
 | LGE extent | Localized or generalized `[p568]` | Generally all teeth `[p298]` | Differs |
-| Name | Linear gingival erythema `[p567]` | Linear gingivitis, also LGE `[p298-p299]` | Same lesion |
+| Name | Linear gingival erythema `[p567]` | Linear gingivitis, also LGE `[p298-299]` | Same lesion |
 | Klein et al. | Gingivitis 70%, moderate 27%, severe 27% as printed `[p570]` | -- | Adds to more than 100% |"""
             },
             {
@@ -522,7 +522,7 @@ CHAPTERS = [
                 "content": """| Parameter | Value | Source |
 |---|---|---|
 | Origin of EBM | **McMaster University, 1980s** | `[CCP p52]` |
-| Principles of EBDM | **2**; components **4**; steps **5** | `[CCP p53-p54]` |
+| Principles of EBDM | **2**; components **4**; steps **5** | `[CCP p53-54]` |
 | AAP consensus conference | **15** systematic reviews | `[CCP p54]` |
 | MEDLINE | **4800+** journals, **70** other countries, **12 million** citations since **1966**, **520,000** a year | `[CCP p56]` |
 | Cochrane | About **50** groups, **13** countries; updates every **2 to 4 years** | `[CCP p58]` |
@@ -539,11 +539,11 @@ CHAPTERS = [
 |---|---|---|
 | Tools for assessing evidence | **12** | `[CCP p62]` |
 | Effective among investigated chronic disease treatments | Less than **0.1%** | `[CCP p62]` |
-| Evidence levels | RCT **1**, cohort **2**, case-control **3**, plausibility **5** | `[CCP p63-p64]` |
+| Evidence levels | RCT **1**, cohort **2**, case-control **3**, plausibility **5** | `[CCP p63-64]` |
 | Endpoints in a typical periodontal trial | **6**, none primary | `[CCP p65]` |
 | Type I, type II error rates | **1% or 5%**; **10% or 20%** | `[CCP p66]` |
 | Odds ratio examples | Penciclovir **0.62** (0.52 to 0.73); periodontitis and fatal infarction **1.21** (0.25 to 5.72) | `[CCP p68]` |
-| Persuasive odds ratio in epidemiology | **3 or 4** and above | `[CCP p68-p69]` |
+| Persuasive odds ratio in epidemiology | **3 or 4** and above | `[CCP p68-69]` |
 | Breakable randomization code | Effects **30%** larger | `[CCP p70]` |
 | Placebo response to ineffective treatments | **45% to 90%** | `[CCP p71]` |
 | Industry-funded trials | **32% to 62%**, 1980 to 2000; **3.6 times** pro-industry | `[CCP p72]` |
@@ -561,7 +561,7 @@ CHAPTERS = [
 | Critical appraisal | **3** questions | `[CCP p78]` |
 | Periodontal disease, susceptible age | **Fourth and fifth decades** | `[CCP p79]` |
 | Root surface caries, susceptible age | **Sixth and seventh decades** | `[CCP p79]` |
-| Decision to intervene | **Third of four** steps | `[CCP p81-p82]` |
+| Decision to intervene | **Third of four** steps | `[CCP p81-82]` |
 | Challenges in implementation | **3**; factors for lasting change **4** | `[CCP p82]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
@@ -583,7 +583,7 @@ CHAPTERS = [
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Bone healing | Socket healing unaffected by age `[p136]` | Healing capacity reduced `[p64]` | **Sockets heal at a normal rate**; remodeling capacity falls with age |
-| Osteoporosis | Age is a risk factor, not causative; separate from aging `[p136]` | Listed as an age change `[p63-p64]` | **A disease, not a normal age change**; age is a risk factor |
+| Osteoporosis | Age is a risk factor, not causative; separate from aging `[p136]` | Listed as an age change `[p63-64]` | **A disease, not a normal age change**; age is a risk factor |
 | Collagen | Greater content in gingiva of older animals `[p135]` | Collagen fibers of the PDL decreased `[p64]` | **Different tissues, both true:** more in old gingiva, less in the PDL |
 | PDL width | Function: unopposed less, overloaded more `[p135]` | Fewer teeth more; weak muscles less `[p64]` | **Follows function** |
 | Epithelial cell rests | Decreased `[p135]` | Not given | CCP only |
@@ -593,8 +593,8 @@ CHAPTERS = [
                 "title": "23. Classification, Ch 7 AAP 1999: Numbers & Settled Answers",
                 "content": """| Parameter | Value | Source |
 |---|---|---|
-| Current classification | AAP International Workshop **1999**, **8** groups | `[CCP p140-p141; ECP p70]` |
-| Earlier systems | **1988, 1989, Genco 1990, Ranney 1993, European 1993** | `[ECP p69-p70]` |
+| Current classification | AAP International Workshop **1999**, **8** groups | `[CCP p140-141; ECP p70]` |
+| Earlier systems | **1988, 1989, Genco 1990, Ranney 1993, European 1993** | `[ECP p69-70]` |
 | Age line in the 1989 system | **35 years** (arbitrary) | `[CCP p144]` |
 | Extent | Localized **under 30%**, generalized **over 30%** of sites | `[CCP p141; ECP p72]` |
 | Severity (CAL) | Slight **1-2**, moderate **3-4**, severe **5 mm** and above | `[CCP p141]` |
@@ -611,23 +611,23 @@ CHAPTERS = [
 | Endodontic lesions | Three types `[p141]` | "Combined periodontic-endodontic lesions" only `[p72]` | CCP fuller |
 | Abnormal color | Under gingival excess `[p148]` | Separate item `[p73]` | **A mucogingival condition** in AAP 1999 |
 | Refractory, juvenile periodontitis | Dropped `[p145]` | Still in Table 4.2 `[p73]`; dropped `[p74]` | **Both terms dropped in 1999** |
-| 1988, Genco, Ranney systems | Not given | Given `[p69-p70]` | ECP only |"""
+| 1988, Genco, Ranney systems | Not given | Given `[p69-70]` | ECP only |"""
             },
             {
                 "title": "24. Classification, Ch 8 Epidemiology and Indices: Numbers & Settled Answers",
                 "content": """| Parameter | Value | Source |
 |---|---|---|
 | Sensitivity; specificity | A/(A+C); D/(B+D) | `[CCP p153]` |
-| Gingival index | **1963**; 0-3; mild **0.1-1.0**, moderate **1.1-2.0**, severe **2.1-3.0** | `[CCP p155-p156; ECP p78-p79]` |
-| PMA; SBI; PBI | **1944**; **1971** (0-5); **1977** (0-4) | `[ECP p78-p79]` |
+| Gingival index | **1963**; 0-3; mild **0.1-1.0**, moderate **1.1-2.0**, severe **2.1-3.0** | `[CCP p155-156; ECP p78-79]` |
+| PMA; SBI; PBI | **1944**; **1971** (0-5); **1977** (0-4) | `[ECP p78-79]` |
 | Periodontal index | **1956**; 0, 1, 2, (4), 6, 8 | `[CCP p160; ECP p80]` |
 | Periodontal disease index | **1959**; teeth 16, 21, 24, 36, 41, 44 | `[CCP p160; ECP p80]` |
 | OHI-S | **1964**; good **0-1.2**, fair **1.3-3.0**, poor **3.1-6.0** | `[ECP p82]` |
-| Plaque index; Turesky | **1964** (0-3); **1970** (0-5) | `[ECP p82-p83]` |
+| Plaque index; Turesky | **1964** (0-3); **1970** (0-5) | `[ECP p82-83]` |
 | Plaque control record goal | Under **10%** | `[ECP p84]` |
-| Gingival bleeding, NHANES III | **54%**; peak **63%** at 13-17 | `[CCP p156-p157]` |
+| Gingival bleeding, NHANES III | **54%**; peak **63%** at 13-17 | `[CCP p156-157]` |
 | Experimental gingivitis | **12** subjects, **10-21 days**, GI **0.27 to 1.05** | `[CCP p159]` |
-| Attachment loss over 3 mm; pockets over 4 mm | **53.1%**; **23.1%** | `[CCP p162-p163]` |
+| Attachment loss over 3 mm; pockets over 4 mm | **53.1%**; **23.1%** | `[CCP p162-163]` |
 | Smoking; diabetes (Pima) | Up to **5 times**; **3 times** | `[CCP p166]` |
 | No bleeding on probing | Predictive value **0.972** | `[CCP p167]` |
 | Aggressive, localized; generalized | **0.53%**; **0.13%** | `[CCP p168]` |
@@ -643,14 +643,14 @@ CHAPTERS = [
 | PTNS class C pocket | -- | Over 5 mm in table; 5 mm or deeper in text `[p86]` | **Over 5 mm** |
 | Threshold for the 53% figure | Over 3 mm `[p162]`; 3 mm or more `[p165]` | -- | Difference inside CCP |
 | Table 8-2 | Lines shifted between columns `[p158]` | -- | Check the page |
-| Plaque, calculus, mobility, CPITN indices | Not described | Described `[p81-p86]` | ECP only |
-| Diagnostic tests, risk, surveys | Described `[p152-p169]` | Not described | CCP only |"""
+| Plaque, calculus, mobility, CPITN indices | Not described | Described `[p81-86]` | ECP only |
+| Diagnostic tests, risk, surveys | Described `[p152-169]` | Not described | CCP only |"""
             },
             {
                 "title": "25. Nonsurgical Therapy, Ch 49 Phase I Therapy: Numbers & Settled Answers",
                 "content": """| Parameter | Value | Source |
 |---|---|---|
-| Steps in Phase I therapy | **7** | `[CCP p764-p765]` |
+| Steps in Phase I therapy | **7** | `[CCP p764-765]` |
 | Disinfection approach | One long visit or **2** on consecutive days | `[CCP p764, p767]` |
 | Bleeding on probing | Up to **80%** reduction | `[CCP p765]` |
 | Mean probing depth | Reduced by **2-3 mm** | `[CCP p765]` |
@@ -680,7 +680,7 @@ CHAPTERS = [
 | Chlorhexidine effect | Plaque **45-61%**, gingivitis **27-67%** | `[CCP p781]` |
 | Essential oil effect | Plaque **20-35%**, gingivitis **25-35%** | `[CCP p781]` |
 | Subgingival irrigation | Half the pocket depth, up to **7 mm** | `[CCP p780]` |
-| O'Leary and bleeding goals | **10% or fewer** | `[CCP p783-p784]` |
+| O'Leary and bleeding goals | **10% or fewer** | `[CCP p783-784]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
@@ -694,8 +694,8 @@ CHAPTERS = [
 | Calculus reduction by pyrophosphate | 30% or more `[p773]` | 10-50% `[p368]` | **About 30%**, supragingival only |
 | Plaque reduction, chlorhexidine group | 45-61% `[p781]` | 70-90% for second generation agents `[p371]` | **45-61%** |
 | Brushing time | 5-10 minutes; up to 30 `[p769, p784]` | 10-20 minutes at first, later 3-5 `[p365]` | **2 to 3 minutes twice daily** once skilled (extra); longer while learning |
-| Motivation, scoring, root caries | Described `[p780-p785]` | Not described | CCP only |
-| Addy's classification, anticalculus agents | Not described | Described `[p371-p373]` | ECP only |"""
+| Motivation, scoring, root caries | Described `[p780-785]` | Not described | CCP only |
+| Addy's classification, anticalculus agents | Not described | Described `[p371-373]` | ECP only |"""
             },
             {
                 "title": "27. Nonsurgical Therapy, Ch 51 Scaling & Root Planing: Numbers & Settled Answers",
@@ -708,7 +708,7 @@ CHAPTERS = [
 | Mini Five, Curvette | Blade **50%** shorter | `[CCP p795, p797]` |
 | Hoe | Bend **99 degrees**, bevel **45 degrees** | `[CCP p798; ECP p345]` |
 | Quetin | **0.9 mm** and **1.3 mm** | `[CCP p799]` |
-| Endoscope | **0.99 mm**, x24 to x46 | `[CCP p801-p802]` |
+| Endoscope | **0.99 mm**, x24 to x46 | `[CCP p801-802]` |
 | Working angulation | **45-90 degrees**; curettage more than 90 | `[CCP p810; ECP p356]` |
 | Calculus to pocket base | **0.2-1.0 mm** | `[CCP p816]` |
 | Ultrasonic tip angle | **15 degrees** at most | `[CCP p826]` |
@@ -724,12 +724,12 @@ CHAPTERS = [
 | Sickle below the margin | Small 204SD a few mm; Nevi 2 several mm `[p791]` | Not more than 1 mm `[p343]` | **Mainly supragingival**; only thin types slightly below the margin |
 | Insertion angle | As close to 0 as possible `[p809]` | 0-40 degrees `[p356]` | **0 degrees**, as closed as possible |
 | Types of stroke | Three `[p810]` | Four, with placement `[p356]` | **Three:** exploratory, scaling, root planing; placement is only the first step |
-| Pacemaker | Older types only `[p825]` | Contraindicated; all scalers in MCQ 13 `[p360-p362]` | **Avoid magnetostrictive**, prefer piezoelectric or hand scaling, and ask the cardiologist; modern shielded pacemakers are rarely affected (extra) |
+| Pacemaker | Older types only `[p825]` | Contraindicated; all scalers in MCQ 13 `[p360-362]` | **Avoid magnetostrictive**, prefer piezoelectric or hand scaling, and ask the cardiologist; modern shielded pacemakers are rarely affected (extra) |
 | Bacterial killing by ultrasonics | Not by vibration; possibly heat `[p824]` | Cavitation lyses the cell wall `[p359]` | **Not proven in the pocket**; the benefit is debridement |
 | Active length of tip | 10 mm or more vibrates, small part contacts `[p825]` | Entire length active `[p360]` | **The last few millimeters** touch the tooth and do the work |
 | Air-powder contraindications | Adds hemodialysis, sodium-restricted diet, infectious disease `[p803]` | Respiratory illness, hypertension, electrolyte drugs `[p347]` | **Use the full list from both books** |
-| Surgical instruments | Not in this chapter | Described `[p347-p348]` | ECP only |
-| Sharpening technique, sextant positions | Described `[p819-p833]` | Not described | CCP only |"""
+| Surgical instruments | Not in this chapter | Described `[p347-348]` | ECP only |
+| Sharpening technique, sextant positions | Described `[p819-833]` | Not described | CCP only |"""
             },
             {
                 "title": "28. Nonsurgical Therapy, Ch 52 Chemotherapeutic Agents: Numbers & Settled Answers",
@@ -757,7 +757,7 @@ CHAPTERS = [
 | Colitis | Higher with cephalosporins and ampicillin `[p844]` | Clindamycin more often than others `[p518]` | **Clindamycin has the highest risk**; cephalosporins next |
 | Azithromycin | 500 mg, 4-7 days `[p840]`; loading dose then 250 mg `[p845]` | Not described | **500 mg once daily for 4 to 7 days** |
 | Subantimicrobial product | Periostat `[p846]` | MCQ 4 key Atridox `[p521]` | Probable slip in ECP |
-| Generations, contraindications, interactions | Not described | Described `[p515-p519]` | ECP only |"""
+| Generations, contraindications, interactions | Not described | Described `[p515-519]` | ECP only |"""
             },
             {
                 "title": "29. Nonsurgical Therapy, Ch 53 Host Modulation: Numbers & Settled Answers",
@@ -777,9 +777,9 @@ CHAPTERS = [
 | Matrix metalloproteinases | Zinc-dependent `[p857]` | Zinc and calcium dependent `[p181]` | Both quoted |
 | TNF-alpha | Proinflammatory `[p858, p865]` | Anti-inflammatory in Table 15.1, proinflammatory in text `[p181]` | **Proinflammatory** |
 | Bisphosphonates in humans | Better bone density `[p855]`, minor changes `[p856]` | Minimal clinical effect `[p183]` | **Better bone density, minor clinical change** |
-| Classification of agents | By route `[p854-p855]` | Preventing destruction or promoting healing `[p182]` | Both given |
+| Classification of agents | By route `[p854-855]` | Preventing destruction or promoting healing `[p182]` | Both given |
 | SDD trials table | Table 53-1 `[p859]`: largest 9-month trial (107 against 102 patients), pockets 7+ mm: PD reduction **2.31** against **1.77 mm**, CAL gain **2.09** against **1.60 mm** | Not described | The trial is Preshaw et al, 2004 (name matched from the published paper) |
-| Protocol and algorithm | Described `[p861-p863]` | Not described | CCP only |"""
+| Protocol and algorithm | Described `[p861-863]` | Not described | CCP only |"""
             },
             {
                 "title": "30. Nonsurgical Therapy, Ch 54 Sonic and Ultrasonic Instrumentation: Numbers & Settled Answers",
@@ -796,7 +796,7 @@ CHAPTERS = [
 |---|---|---|---|
 | Ultrasonic frequency | 18,000-50,000 `[p869]`; 20,000-45,000 `[p800]` | Both ranges `[p346, p359]` | **20,000 to 45,000 cps** for the working range; devices span 18,000-50,000 |
 | Water effects | Streaming, turbulence, cavitation `[p869]` | Flushing, cavitation, streaming `[p359]` | **Cooling, flushing, cavitation, acoustic streaming** |
-| Pacemaker | Avoid magnetostrictive; sonic had no effect `[p873]`; older types only `[p825]` | All three types in MCQ 13 `[p361-p362]` | **Avoid magnetostrictive**, prefer piezoelectric or hand scaling, and ask the cardiologist; modern shielded pacemakers are rarely affected (extra) |
+| Pacemaker | Avoid magnetostrictive; sonic had no effect `[p873]`; older types only `[p825]` | All three types in MCQ 13 `[p361-362]` | **Avoid magnetostrictive**, prefer piezoelectric or hand scaling, and ask the cardiologist; modern shielded pacemakers are rarely affected (extra) |
 | Killing of pathogens | Studies disagree `[p870]` | Cavitation lyses the cell wall `[p359]` | **Not reliable**; debridement is what matters |
 | Fulcrum | Extraoral `[p873]` | Not stated for this chapter | CCP only |"""
             },
@@ -844,7 +844,7 @@ CHAPTERS = [
                 "content": """| Parameter | Value | Source |
 |---|---|---|
 | Three-wall graft before movement | **3 to 6 months** | `[CCP p898]` |
-| Recall, leveling or furcations | **2 to 3 months** | `[CCP p899-p900]` |
+| Recall, leveling or furcations | **2 to 3 months** | `[CCP p899-900]` |
 | Stabilization | At least **6 months** | `[CCP p898, p905, p908]` |
 | Hemisected root separation | **7 or 8 mm** | `[CCP p902]` |
 | Implant before use as anchor | **4 to 6 months** | `[CCP p902]` |
@@ -855,8 +855,8 @@ CHAPTERS = [
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Osseous surgery | Craters and three-wall defects may be treated before `[p897-p898]` | Osseous reduction may be postponed to the end `[p507]` | Different emphasis |
-| Effects on roots, bands, bacteria | Not described | Root resorption, gingivitis, bacterial shift `[p507-p508]` | ECP only |
+| Osseous surgery | Craters and three-wall defects may be treated before `[p897-898]` | Osseous reduction may be postponed to the end `[p507]` | Different emphasis |
+| Effects on roots, bands, bacteria | Not described | Root resorption, gingivitis, bacterial shift `[p507-508]` | ECP only |
 | Bacterial counts near bands | Not described | Anaerobes listed as increased, then "facultative microorganisms/anaerobes" as decreased `[p508]` | Ambiguous as printed |"""
             },
             {
@@ -883,14 +883,14 @@ CHAPTERS = [
 |---|---|---|
 | Critical probing depth, root planing | **2.9 mm** | `[CCP p924]` |
 | Critical probing depth, modified Widman flap | **4.2 mm** | `[CCP p924]` |
-| Maintenance interval | **3 months or less** | `[CCP p923-p924]` |
+| Maintenance interval | **3 months or less** | `[CCP p923-924]` |
 | Depths settle after treatment | About **6 months** | `[CCP p924]` |
 | Smokers stop | At least **a few weeks** | `[CCP p925]` |
 | Modified Widman internal bevel | **1-2 mm** from the margin | `[CCP p926]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Time from Phase I to surgery | 1 to 3 months, up to 9 `[p924]` | 4 weeks, MCQ 2 key `[p387-p388]` | **Reevaluate at 4 weeks; surgery from 1 to 3 months** |
+| Time from Phase I to surgery | 1 to 3 months, up to 9 `[p924]` | 4 weeks, MCQ 2 key `[p387-388]` | **Reevaluate at 4 weeks; surgery from 1 to 3 months** |
 | Intrabony pockets as an indication | Distal of last molars `[p925]` | Nonaccessible areas `[p376]` | **Yes, where scaling cannot reach**, such as distal of last molars |
 | Contraindications | Not listed as such | Six listed `[p376]` | ECP only |
 | Implant surgery | Placement and site development `[p922]` | 1-stage and 2-stage `[p377]` | **Site development, then one-stage or two-stage placement** |"""
@@ -979,7 +979,7 @@ The **ECP Reference** has no matching chapter."""
 | Synthetic absorbable | Polyglycolic **16-20 days**, polyglecaprone **90-120 days** | `[CCP p971]` |
 | Horizontal mattress | In **7-8 mm** apical, out **4-5 mm** across | `[ECP p381]` |
 | Vertical mattress | In **7 mm** apical, out **2-3 mm** from the papilla tip | `[ECP p381]` |
-| Clot, attachment, full crevice | **24 hours, 1 week, 1 month** | `[CCP p975-p976; ECP p414-p416]` |
+| Clot, attachment, full crevice | **24 hours, 1 week, 1 month** | `[CCP p975-976; ECP p414-416]` |
 | Bone necrosis, peak resorption | **1-3 days, 4-6 days**; about **1 mm** lost | `[CCP p976; ECP p416]` |
 | Peak bone repair | **3-4 weeks** | `[CCP p976]` |
 
@@ -988,7 +988,7 @@ The **ECP Reference** has no matching chapter."""
 | Internal bevel blade | #11 or #15 `[p969]` | No. 15 and No. 12 `[p404]` | **No. 15** (No. 11 also used) |
 | Crevicular blade | #12D `[p969]` | No. 12B `[p404]` | **No. 12 series** (12B or 12D) |
 | Full-thickness flap, mucogingival use | Can be displaced `[p966]` | "Impossible" in Table 41.1 `[p402]` | **It can be displaced** once reflected past the mucogingival junction |
-| Epithelial healing | Attached 1 week, complete 1 month `[p975-p976]` | Same text; MCQ 8 key 4 weeks `[p417]` | Agrees with 1 month |
+| Epithelial healing | Attached 1 week, complete 1 month `[p975-976]` | Same text; MCQ 8 key 4 weeks `[p417]` | Agrees with 1 month |
 | Suture knot | Flap without tension `[p971]` | Not too tight `[p378]`; MCQ 3 option (a) is also false `[p388]` | Key is (d) |"""
             },
             {
@@ -1121,7 +1121,7 @@ The **ECP Reference** has no matching chapter."""
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Microsutures | 6-0 to 9-0 `[p1073]` | 7-0 to 10-0 `[p534]` | State both |
-| Useful loupe power | 3x to 4x `[p1071-p1072]` | Periodontists 3.5x-4.5x `[p533]` | **3x to 4.5x** |
+| Useful loupe power | 3x to 4x `[p1071-1072]` | Periodontists 3.5x-4.5x `[p533]` | **3x to 4.5x** |
 | CO2, Nd:YAG, diode | High power `[p1075]` | Printed beside soft, low output `[p540]` | **High power** |
 | Helium-neon wavelength | 637 nm `[p1075]` | 633 nm `[p535]` | **633 nm** (632.8) |
 | Status of lasers | Not fully recommended `[p1070]` | Instrument of choice in many uses `[p539]` | **An adjunct**, not a replacement for scaling and root planing |"""
@@ -1170,14 +1170,14 @@ The **ECP Reference** has no matching chapter."""
 | Adult incisor root resorption | **2%** before, **24.5%** after treatment | `[CCP p221]` |
 | Smoking odds | **2.77** moderate, **4.75** heavy | `[CCP p225]` |
 | Smokeless tobacco | White lesions **50-60%**, recession **25-30%** | `[CCP p226]` |
-| Radiation dose; saliva lost | **5000-8000 cGy**; **6000 cGy** or more | `[CCP p226-p227]` |
+| Radiation dose; saliva lost | **5000-8000 cGy**; **6000 cGy** or more | `[CCP p226-227]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Calcium; phosphorus | 39%; 19% `[p212]` | 27-29%; 16-18% `[p110]` | **About 39% and 19%** of the mineral part |
 | Subgingival hydroxyapatite | Same as supragingival `[p212]` | Less `[p119, key]` | **Same as supragingival** |
 | Theories | Two `[p215]` | Three, with inhibition `[p111]` | **Two groups**, mineral precipitation and seeding; inhibition as the third |
-| Restoration factors | Seven `[p216-p217]` | Six `[p112]` | **Use the longer list of seven** |
+| Restoration factors | Seven `[p216-217]` | Six `[p112]` | **Use the longer list of seven** |
 | Inflammation in smokers | Tends to decrease `[p225]` | More severe gingivitis `[p116]` | **Less visible bleeding and redness, more destruction** |
 | Oral hygiene and calculus | Plaque removal impossible `[p216]` | "Enable" proper hygiene `[p111]` | **Calculus prevents** proper plaque removal |
 | Calculus inhibitors | Not listed | Diphosphonate listed `[p111]`; key excludes di-phosphates `[p119]` | Triclosan is not in the list |
@@ -1218,7 +1218,7 @@ The **ECP Reference** has no matching chapter."""
 | Clonal expansion; contraction | **100-5000 times**; over **95%** lost | `[CCP p262]` |
 | Primary; secondary response | **8-14 days**; **1-3 days** | `[CCP p262]` |
 | Immunoglobulin | **20-25%** of serum protein; **9** isotypes | `[CCP p264]` |
-| Hypersensitivity | **4** types | `[ECP p130-p131]` |
+| Hypersensitivity | **4** types | `[ECP p130-131]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
@@ -1357,7 +1357,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Diabetes prevalence | 5.9% `[p325]`; 5% to 9% `[p347]` | Not stated | Differs inside CCP |
 | AGE flowchart start | Hyperglycemia `[p327]` | "Chronic hypoglycemia" `[p150]` | **Chronic hyperglycemia** |
 | Pregnancy organism | P. intermedia `[p329]` | Bacteroides melaninogenicus (key) `[p154]` | **Prevotella intermedia** (old name Bacteroides melaninogenicus ss. intermedius) |
-| Vitamin C mechanisms | Several lack evidence `[p343-p344]` | Listed without limits `[p145]` | Emphasis differs |
+| Vitamin C mechanisms | Several lack evidence `[p343-344]` | Listed without limits `[p145]` | Emphasis differs |
 | Vitamin D radiograph | Seen in osteomalacic animals `[p342]` | Given as the general sign `[p146]` | **Ground-glass bone, lost lamina dura**; shown in animals |
 | Papillon-Lefevre neutrophils | No significant change `[p339]` | Not stated | CCP also lists it as secondary neutrophil impairment `[p337]` |
 | Chediak-Higashi | Aggressive periodontitis `[p338]` | Severe gingival inflammation `[p148]` | **Severe inflammation with early aggressive bone loss** |
@@ -1435,7 +1435,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Survey films | Text: at least 14 + 4; Figure 35-1: 16 + 4 `[p582-p583]` | IOPA, OPG `[p304]` | Differs inside CCP |
+| Survey films | Text: at least 14 + 4; Figure 35-1: 16 + 4 `[p582-583]` | IOPA, OPG `[p304]` | Differs inside CCP |
 | Probe in healthy sulcus | Two thirds (dogs); Figure 35-18: one-third to half `[p592]` | Not stated | Differs inside CCP |
 | Types of periodontitis | Chronic, aggressive, prepubertal, LAP, NUP `[p581]` | Chronic adult, aggressive, refractory/recurrent `[p304]` | **AAP 1999:** chronic, aggressive, systemic, necrotizing |
 | Best seen on radiographs alone | Early abscess shows no change `[p597]` | Key: periodontal abscess `[p308]` | ECP key doubtful |
@@ -1445,10 +1445,10 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
                 "title": "59. Diagnosis, Ch 36 Radiographic Aids: Numbers & Settled Answers",
                 "content": """| Parameter | Value | Source |
 |---|---|---|
-| Crest height error | **0 to 1.6 mm** | `[CCP p602-p603]` |
+| Crest height error | **0 to 1.6 mm** | `[CCP p602-603]` |
 | Cortical loss needed to see cancellous loss | **0.5 to 1.0 mm** | `[CCP p604]` |
 | Mineral loss needed for a visible change | **30% to 60%** | `[ECP p323]` |
-| Lamina dura lost | Hyperparathyroidism, Paget's, fibrous dysplasia, injury phase of trauma | `[CCP p612-p614]` |
+| Lamina dura lost | Hyperparathyroidism, Paget's, fibrous dysplasia, injury phase of trauma | `[CCP p612-614]` |
 | Ligament uniformly wide | Scleroderma, early osteosarcoma | `[CCP p615]` |
 | Digital detectors | CCD, CMOS; PSP | `[CCP p616]` |
 
@@ -1456,7 +1456,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 |---|---|---|---|
 | Crest to cementoenamel junction | **2 mm** by consensus `[p603]` | **0.4 to 1.9 mm** `[p324]` | **Up to 2 mm** is normal |
 | Loss before it shows | 0.5 to 1.0 mm of cortex `[p604]` | 30% to 60% of mineral `[p323]` | Different measures |
-| Crestal lamina dura lost | No diagnostic relevance `[p607]` | First radiographic sign, key `[p331-p332]` | CCP also lists it as the earliest change `[p605]` |
+| Crestal lamina dura lost | No diagnostic relevance `[p607]` | First radiographic sign, key `[p331-332]` | CCP also lists it as the earliest change `[p605]` |
 | Best judged on radiographs alone | Abscess not reliable `[p608]` | Root length `[p332]`; abscess `[p308]` | **Root length** (amount of bone and root support) |
 | Digital xerography advantage | Not covered | Less expensive, edge enhancement `[p324]` | ECP only |"""
             },
@@ -1489,16 +1489,16 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
                 "title": "61. Diagnosis, Ch 38 Risk: Terms, Evidence & Settled Answers",
                 "content": """| Term | One line | Examples | Source |
 |---|---|---|---|
-| **Risk factor** | Longitudinal proof, before onset | Smoking, diabetes, bacteria, deposits | `[CCP p642-p643]` |
-| **Risk determinant** | Cannot be modified | Genes, age, gender, status, stress | `[CCP p642-p643]` |
-| **Risk indicator** | Cross-sectional only | HIV, osteoporosis, few visits | `[CCP p642-p643]` |
-| **Risk marker** | Predicts, not a cause | Past disease, bleeding | `[CCP p642-p643]` |
+| **Risk factor** | Longitudinal proof, before onset | Smoking, diabetes, bacteria, deposits | `[CCP p642-643]` |
+| **Risk determinant** | Cannot be modified | Genes, age, gender, status, stress | `[CCP p642-643]` |
+| **Risk indicator** | Cross-sectional only | HIV, osteoporosis, few visits | `[CCP p642-643]` |
+| **Risk marker** | Predicts, not a cause | Past disease, bleeding | `[CCP p642-643]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
 | Direction of risk | Increases likelihood `[p642]` | Increased or decreased probability `[p317]` | Definitions differ |
 | Tobacco in the table | Smoking `[p643]` | Chewing in Table 31.1; smoking in text `[p318]` | Probable slip in ECP |
-| Stress | Determinant in Box 38-1 `[p643]`; putative risk factor in text `[p645]` | Determinant `[p318-p320]` | Answer determinant for the printed MCQ |
+| Stress | Determinant in Box 38-1 `[p643]`; putative risk factor in text `[p645]` | Determinant `[p318-320]` | Answer determinant for the printed MCQ |
 | Infrequent visits | Indicator `[p643]` | In text `[p319]`, missing from Table 31.1 `[p318]` | Include it |
 | Osteoporosis, HIV | Indicators `[p643]` | Indicators, but systemic risk factors in Lamster's list `[p318]` | Two schemes |"""
             },
@@ -1506,9 +1506,9 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
                 "title": "62. Diagnosis, Ch 39 Clinical Significance: Levels & Numbers",
                 "content": """| Level | Benefit | Effect | Example | Source |
 |---|---|---|---|---|
-| **1** | Tangible | Large | Implants in edentulous patients | `[CCP p650-p651]` |
+| **1** | Tangible | Large | Implants in edentulous patients | `[CCP p650-651]` |
 | **2** | Tangible | Small | Penciclovir, 70% against 59% healed | `[CCP p651]` |
-| **3** | Intangible | Large | Chlorhexidine varnish, 99.9% fall in bacteria | `[CCP p651-p652]` |
+| **3** | Intangible | Large | Chlorhexidine varnish, 99.9% fall in bacteria | `[CCP p651-652]` |
 | **4** | Intangible | Small | Small fall in pocket depth | `[CCP p652]` |
 
 - Large effect: **odds ratio 0.25 or smaller** `[CCP p650]`.
@@ -1521,7 +1521,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | **Excellent** | No loss | None listed | `[CCP p654]` |
 | **Good** | Adequate | None listed | `[CCP p654]` |
 | **Fair** | Less than adequate | I | `[CCP p654]` |
-| **Poor** | Moderate to advanced loss | I and II | `[CCP p654-p655]` |
+| **Poor** | Moderate to advanced loss | I and II | `[CCP p654-655]` |
 | **Questionable** | Advanced loss | II and III | `[CCP p655]` |
 | **Hopeless** | Advanced loss, extract | None listed | `[CCP p655]` |
 
@@ -1544,14 +1544,14 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 |---|---|---|---|
 | **Preliminary** | Emergency | Abscess, hopeless teeth | `[CCP p668; ECP p333]` |
 | **I** | Nonsurgical, etiotropic | Plaque control, scaling, root planing, caries, occlusion | `[CCP p668; ECP p333]` |
-| **II** | Surgical | Flaps, grafts, implants, endodontics | `[CCP p668; ECP p333-p334]` |
+| **II** | Surgical | Flaps, grafts, implants, endodontics | `[CCP p668; ECP p333-334]` |
 | **III** | Restorative | Final restorations, prostheses | `[CCP p668; ECP p334]` |
-| **IV** | Maintenance | Recall, starts after Phase I | `[CCP p667-p668]` |
+| **IV** | Maintenance | Recall, starts after Phase I | `[CCP p667-668]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
-| Name of Phase I | Nonsurgical `[p667-p668]` | Etiotropic `[p333]` | Same phase |
-| Number of the restorative phase | III in text, II printed in Box 41-1 `[p667-p668]` | III `[p334]` | **Phase III** |
+| Name of Phase I | Nonsurgical `[p667-668]` | Etiotropic `[p333]` | Same phase |
+| Number of the restorative phase | III in text, II printed in Box 41-1 `[p667-668]` | III `[p334]` | **Phase III** |
 | Endodontic therapy | In Phase II `[p668]` | Not listed | CCP adds it |"""
             },
             {
@@ -1559,10 +1559,10 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
                 "content": """| Term | One line | Source |
 |---|---|---|
 | **Regeneration** | Renewal by the same tissue or its precursor | `[CCP p672]` |
-| **Repair** | Healing by scar, no gain | `[CCP p672-p673]` |
+| **Repair** | Healing by scar, no gain | `[CCP p672-673]` |
 | **New attachment** | Root denuded by **disease** | `[CCP p673]` |
 | **Reattachment** | Root **not** exposed to the pocket | `[CCP p673]` |
-| **Epithelial adaptation** | Apposition only; 4 to 5 mm may be accepted | `[CCP p673-p674]` |
+| **Epithelial adaptation** | Apposition only; 4 to 5 mm may be accepted | `[CCP p673-674]` |
 
 | First cells | Outcome | Source |
 |---|---|---|
@@ -1581,10 +1581,10 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
                 "title": "66. Special Patients, Ch 43 The Female Patient: Stages, Drugs & Settled Answers",
                 "content": """| Stage | Hallmark | Action | Source |
 |---|---|---|---|
-| **Puberty** | P. intermedia, hyperplastic gingivitis | Hygiene, scaling; severe: culture, antibiotics | `[CCP p676-p677]` |
+| **Puberty** | P. intermedia, hyperplastic gingivitis | Hygiene, scaling; severe: culture, antibiotics | `[CCP p676-677]` |
 | **Menses** | Aphthae, bleeding, reflux | 3- to 4-month recall; surgery after flow | `[CCP p678]` |
 | **Pregnancy** | Gingivitis 30% to 100%; tumor 0.2% to 9.6% | Second trimester; left side; wedge 6 inches | `[CCP p679, p682]` |
-| **Oral contraceptive** | Chronic inflammation | Extra contraception with antibiotics | `[CCP p683-p685]` |
+| **Oral contraceptive** | Chronic inflammation | Extra contraception with antibiotics | `[CCP p683-685]` |
 | **Menopause** | Thin mucosa, burning, bone loss | Extrasoft brush, calcium 1500 mg/day | `[CCP p686]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
@@ -1600,10 +1600,10 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
                 "content": """| Condition | Key limit or dose | Source |
 |---|---|---|
 | **Hypertension** | Over 180/110: emergencies only; epinephrine 1:100,000 or weaker | `[CCP p692]` |
-| **Angina** | Nitroglycerin 0.3 to 0.6 mg, up to 3 tablets | `[CCP p693-p694]` |
+| **Angina** | Nitroglycerin 0.3 to 0.6 mg, up to 3 tablets | `[CCP p693-694]` |
 | **Infarction, stroke** | Wait 6 months | `[CCP p694, p697]` |
 | **Endocarditis** | Amoxicillin 2.0 g; clindamycin 600 mg; 1 hour before | `[CCP p696]` |
-| **Diabetes** | HbA1c under 10% before surgery; 15 g sugar | `[CCP p698-p699]` |
+| **Diabetes** | HbA1c under 10% before surgery; 15 g sugar | `[CCP p698-699]` |
 | **Adrenal crisis** | Hydrocortisone 100 mg | `[CCP p701]` |
 | **Hemodialysis** | Day after dialysis | `[CCP p701]` |
 | **Chemotherapy** | White cells over 2000/mm3 | `[CCP p703]` |
@@ -1647,11 +1647,11 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | **Aggressive, first line** | Tetracycline 250 mg four times daily, at least 1 week, or doxycycline 100 mg/day | `[CCP p738; ECP p288]` |
 | **Surgery planned** | Begin antibiotic about 1 hour before | `[CCP p738]` |
 | **Resistant A. actinomycetemcomitans** | Metronidazole with amoxicillin | `[CCP p738]` |
-| **Refractory, gram-positive** | Amoxicillin 250 + clavulanate 125 mg three times daily, 14 days | `[CCP p741-p742]` |
+| **Refractory, gram-positive** | Amoxicillin 250 + clavulanate 125 mg three times daily, 14 days | `[CCP p741-742]` |
 | **Refractory, T. forsythia** | Metronidazole 500 mg three times daily, 7 days | `[CCP p742]` |
 | **Refractory, susceptible flora** | Clindamycin 150 mg four times daily, 7 days | `[CCP p742]` |
 | **Full-mouth disinfection** | 24 hours, two visits; 1% gel, 0.2% rinse, 1% irrigation | `[CCP p739]` |
-| **Recall** | Up to 3 months; 3 to 4 weeks if active | `[CCP p740-p741]` |
+| **Recall** | Up to 3 months; 3 to 4 weeks if active | `[CCP p740-741]` |
 
 | Topic | **CCP Reference** | **ECP Reference** | Note |
 |---|---|---|---|
@@ -1676,18 +1676,18 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Amoxicillin in NUG | 500 mg every 6 hours, 10 days `[p747]` | 500 mg thrice daily `[p233]` | **500 mg three times daily**, only with systemic signs |
 | Metronidazole in NUG | 500 mg twice daily, 7 days `[p747]` | 200 or 400 mg twice daily, 7 days `[p233]` | **400 to 500 mg twice daily for 7 days** |
 | Interdental cleaning, first visit | Floss and interdental cleaners painful `[p747]` | Interdental aids recommended `[p233]` | **Avoid at the painful stage**; add it once pain settles |
-| Visits in NUG | Three `[p746-p747]` | Five `[p233]` | ECP splits follow-up |
+| Visits in NUG | Three `[p746-747]` | Five `[p233]` | ECP splits follow-up |
 | Acyclovir course | 7 days `[p751]` | 5 to 7 days `[p235]` | **7 days** |"""
             },
             {
                 "title": "71. Emergencies, Ch 48 Periodontal Abscess: Tests, Doses & Steps",
                 "content": """| Item | Must know | Source |
 |---|---|---|
-| **Groups** | Gingival, periodontal, pericoronal; acute or chronic | `[CCP p754-p755]` |
+| **Groups** | Gingival, periodontal, pericoronal; acute or chronic | `[CCP p754-755]` |
 | **Main cause** | Incomplete calculus removal; diabetes predisposes | `[CCP p754]` |
 | **Periodontal** | Vital pulp, wide pocket, dull localized pain | `[CCP p757]` |
 | **Pulpal** | Nonvital, narrow defect, severe diffuse pain | `[CCP p757]` |
-| **Drainage** | Pocket first, else vertical incision, No. 15 blade | `[CCP p758-p759]` |
+| **Drainage** | Pocket first, else vertical incision, No. 15 blade | `[CCP p758-759]` |
 | **Amoxicillin** | 1.0 g, then 500 mg three times a day, 3 days | `[CCP p758]` |
 | **Clindamycin** | 600 mg, then 300 mg four times a day, 3 days | `[CCP p758]` |
 | **Never** | Antibiotic alone | `[CCP p759]` |
@@ -1709,7 +1709,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | **Critical depth** | More than 5 mm: consider surgery | `[CCP p1081]` |
 | **Orthodontics** | After active disease is controlled | `[CCP p1082]` |
 | **Soft tissue graft** | Heal at least 2 months | `[CCP p1083]` |
-| **Biologic width** | 0.97 + 1.07 = 2.04 mm; sulcus 0.69 mm | `[CCP p1084-p1085]` |
+| **Biologic width** | 0.97 + 1.07 = 2.04 mm; sulcus 0.69 mm | `[CCP p1084-1085]` |
 | **3 mm rule** | Gingival margin to bone crest; margin 0.5 mm in sulcus | `[CCP p1085]` |
 | **Caries or fracture** | 4 mm to the crest, 1 mm sound tooth | `[CCP p1085]` |
 | **Ridge defects** | Small: soft tissue; large or implant: hard tissue | `[CCP p1087]` |
@@ -1723,14 +1723,14 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
                 "title": "73. Periodontal-Restorative, Ch 72 Margins, Papilla, Pontics & Splints",
                 "content": """| Item | Must know | Source |
 |---|---|---|
-| **Biologic width** | 1.07 + 0.97 mm; range 0.75 to 4.3 mm | `[CCP p1091-p1092]` |
+| **Biologic width** | 1.07 + 0.97 mm; range 0.75 to 4.3 mm | `[CCP p1091-1092]` |
 | **Violation** | Margin less than 2 mm from bone on sounding | `[CCP p1092]` |
 | **Surgery** | Ideal width plus 0.5 mm | `[CCP p1092]` |
 | **Rapid extrusion** | Weekly fiberotomy, stabilize 12 weeks | `[CCP p1093]` |
 | **Rules 1, 2, 3** | 0.5 mm; half the sulcus; gingivectomy to 1.5 mm | `[CCP p1094]` |
-| **Cords** | Rule 1 two, Rule 2 three | `[CCP p1095-p1097]` |
+| **Cords** | Rule 1 two, Rule 2 three | `[CCP p1095-1097]` |
 | **Papilla fill** | 5 mm always, 6 mm 56%, 7 mm 37% | `[CCP p1099]` |
-| **Ovate pontic** | Site 1.0 to 1.5 mm; bone 2 mm away; 2.5 mm in a fresh socket | `[CCP p1101-p1102]` |
+| **Ovate pontic** | Site 1.0 to 1.5 mm; bone 2 mm away; 2.5 mm in a fresh socket | `[CCP p1101-1102]` |
 | **Anterior force** | One-ninth of a second molar | `[CCP p1104]` |
 | **Esthetic guide** | Bone 3 mm from its edge | `[CCP p1107]` |
 | **Splints** | Temporary under 6 months; double root area; around the arch | `[ECP p483]` |
@@ -1742,7 +1742,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | Undercontoured crown | No adverse effect `[p1098]` | "Considered ideal" `[p512]` | **Safer than an overcontoured crown** |
 | Ridge-lap undersurface | Concave in text, convex in a legend `[p1101]` | Convex `[p512]` | Concave fits a saddle form |
 | Pontic contact with mucosa | Accepted if smooth and convex `[p1101]` | Avoid or keep minimal `[p513]` | **Light, smooth, convex and cleanable** |
-| Equigingival margin and plaque | Old concern, not valid `[p1090-p1091]` | Text agrees `[p511]`; MCQ 4 treats "will retain more plaque" as correct `[p513]` | ECP text and key differ |"""
+| Equigingival margin and plaque | Old concern, not valid `[p1090-1091]` | Text agrees `[p511]`; MCQ 4 treats "will retain more plaque" as correct `[p513]` | ECP text and key differ |"""
             },
             {
                 "title": "74. Implants, Ch 73 Biology: Numbers & Names",
@@ -1754,7 +1754,7 @@ The **ECP Reference** has no matching chapter. Points that do not agree inside C
 | **Heat limit** | 47 degrees C for 1 minute | `[CCP p1116]` |
 | **Movement limit** | 150 micrometers | `[CCP p1116]` |
 | **Healing** | Woven, lamellar, steady state at 1.5 years | `[CCP p1116]` |
-| **Stability** | Periotest below +7 (best -8); Ostell above 56 | `[CCP p1120-p1121]` |
+| **Stability** | Periotest below +7 (best -8); Ostell above 56 | `[CCP p1120-1121]` |
 | **Biologic width** | 3 to 4 mm: 2 epithelium, 1 connective tissue | `[CCP p1122]` |
 | **No ligament** | No resilience, eruption or full proprioception | `[CCP p1124]` |
 
@@ -1773,7 +1773,7 @@ Points that do not agree inside **CCP Reference**:
 | **Fixed full arch** | 5 to 6 implants (4 to 6 in the box) | `[CCP p1128, p1132]` |
 | **Overdenture** | 2 or more (2 to 4 in the box) | `[CCP p1129, p1132]` |
 | **Bone for a 4 by 10 mm implant** | 6 to 7 mm wide, 10 mm high, 12 mm posterior mandible | `[CCP p1134]` |
-| **Mesiodistal** | Narrow 6, standard 7, wide 8 to 9, two 14 mm | `[CCP p1134-p1135]` |
+| **Mesiodistal** | Narrow 6, standard 7, wide 8 to 9, two 14 mm | `[CCP p1134-1135]` |
 | **Interocclusal** | 7 mm | `[CCP p1134]` |
 | **Relative** | Diabetes, osteoporosis, immune, smoking, bruxism | `[CCP p1138]` |
 | **Absolute** | Psychologic conditions, substance abuse | `[CCP p1138]` |
@@ -1814,15 +1814,15 @@ Points that do not agree inside **CCP Reference**:
                 "content": """| Item | Must know | Source |
 |---|---|---|
 | **Drill order** | Round, 2 mm twist, pilot, 3 mm twist, countersink, tap | `[CCP p1167]` |
-| **Speeds** | Drill 800 to 1200; wide 500 to 600; tap and insert 25 to 30 rpm | `[CCP p1167-p1168]` |
+| **Speeds** | Drill 800 to 1200; wide 500 to 600; tap and insert 25 to 30 rpm | `[CCP p1167-1168]` |
 | **Spacing** | 3 mm between implants; 7 mm center to center | `[CCP p1167]` |
 | **Healing** | Mandible 2 to 4, maxilla 4 to 6 months | `[CCP p1162]` |
 | **Bone loss** | 1.0 to 1.5 mm in year one, then 0.1 mm or less a year | `[CCP p1162]` |
-| **Soft bone** | Underprepare, no tap | `[CCP p1167-p1168]` |
+| **Soft bone** | Underprepare, no tap | `[CCP p1167-1168]` |
 | **Flap release** | Cut the periosteum | `[CCP p1168]` |
 | **Antibiotic, if needed** | Amoxicillin 500 mg three times daily, 1 hour before to 1 week after | `[CCP p1168]` |
 | **Exposure** | Punch if enough keratinized tissue; otherwise partial-thickness flap | `[CCP p1169]` |
-| **One-stage** | Head 2 to 3 mm above bone; soft liner | `[CCP p1171-p1172]` |
+| **One-stage** | Head 2 to 3 mm above bone; soft liner | `[CCP p1171-1172]` |
 
 Points that do not agree inside **CCP Reference**:
 
@@ -1841,7 +1841,7 @@ Points that do not agree inside **CCP Reference**:
 | **Tyndallization** | 100 C, 20 minutes, 3 days | `[ECP p525]` |
 | **Pasteurization** | 63 C 30 minutes; 72 C 20 seconds; 82 C 3 seconds | `[ECP p525]` |
 | **Test spores** | Oven: Clostridium tetani; autoclave: Bacillus stearothermophilus | `[ECP p524, p526]` |
-| **Strengths** | Alcohol 60% to 70%, formalin 10%, glutaraldehyde 2%, phenol 1% | `[ECP p526-p528]` |
+| **Strengths** | Alcohol 60% to 70%, formalin 10%, glutaraldehyde 2%, phenol 1% | `[ECP p526-528]` |
 | **Ethylene oxide** | Boils at 10.7 C; kills spores | `[ECP p527]` |
 | **Critical** | Pierces tissue: sterilize | `[ECP p528]` |
 | **Semicritical** | Enters the mouth: high level disinfection | `[ECP p528]` |
@@ -1903,7 +1903,7 @@ Points that do not agree inside **CCP Reference**:
                 "title": "81. Implants, Ch 78 Sinus Lift, Vertical Gain & Growth Factors",
                 "content": """| Item | Must know | Source |
 |---|---|---|
-| **Sinus lift** | Height under 10 mm; Boyne and James 1980 | `[CCP p1188-p1189]` |
+| **Sinus lift** | Height under 10 mm; Boyne and James 1980 | `[CCP p1188-1189]` |
 | **Septa** | Up to 35.9%; second premolar to first molar; CT preferred | `[CCP p1189]` |
 | **Orifice** | Superomedial, to the middle meatus | `[CCP p1190]` |
 | **Same-day implant** | 5 mm of native bone | `[CCP p1191]` |
@@ -1927,7 +1927,7 @@ Points that do not agree inside **CCP Reference**:
                 "content": """| Item | Must know | Source |
 |---|---|---|
 | **Six steps** | Acquisition, identification, registration, navigation, accuracy, feedback | `[CCP p1202]` |
-| **Markers** | Anatomic or fiducial; three nonaligned | `[CCP p1202-p1203]` |
+| **Markers** | Anatomic or fiducial; three nonaligned | `[CCP p1202-1203]` |
 | **Registration** | Image matched to patient; five methods | `[CCP p1203]` |
 | **Accuracy** | About 1 mm in one cubic meter | `[CCP p1203]` |
 | **Trackers** | Mechanical, magnetic (impractical), optical (preferred) | `[CCP p1203]` |
@@ -1963,7 +1963,7 @@ Points that do not agree inside **CCP Reference**:
 | **Survival** | Implant still in place | `[CCP p1223]` |
 | **Success, strict** | About 61% | `[CCP p1223]` |
 | **Mucositis** | Soft tissue only | `[ECP p494]` |
-| **Peri-implantitis** | Inflammation with bone loss; trough defect | `[CCP p1227-p1228]` |
+| **Peri-implantitis** | Inflammation with bone loss; trough defect | `[CCP p1227-1228]` |
 | **Normal probing** | About 3-4 mm; bone 1 mm apical | `[ECP p494]` |
 | **Treatment** | Plastic tips, 0.12% chlorhexidine, 10-day antimicrobial | `[ECP p495]` |
 | **CIST checks** | Plaque, bleeding, pus, pockets, bone loss | `[ECP p495]` |
@@ -1988,9 +1988,9 @@ Points the sources state differently:
 | **No recall** | 5.6 times risk of tooth loss | `[CCP p1234]` |
 | **Pathogens return** | 9 to 11 weeks | `[CCP p1235]` |
 | **First year** | 3 months; 1-2 months if difficult | `[CCP p1243]` |
-| **Merin A** | 6 months to 1 year, general dentist | `[CCP p1242-p1243]` |
-| **Merin B** | 3-4 months, alternate | `[CCP p1242-p1243]` |
-| **Merin C** | 1-3 months, specialist | `[CCP p1242-p1243]` |
+| **Merin A** | 6 months to 1 year, general dentist | `[CCP p1242-1243]` |
+| **Merin B** | 3-4 months, alternate | `[CCP p1242-1243]` |
+| **Merin C** | 1-3 months, specialist | `[CCP p1242-1243]` |
 | **Mobility alone** | Occlusal trauma | `[CCP p1241]` |
 | **Re-treat decision** | 1 to 2 weeks after recall | `[CCP p1241]` |
 | **Implants** | Plastic or gold-plated tips; no acidic fluoride | `[CCP p1242]` |
@@ -2023,7 +2023,7 @@ Points the two books state differently:
             "Why is the interdental col the most frequent site of periodontal disease initiation? (Answer: It is a valley-like depression beneath broad posterior contacts covered by thin, nonkeratinized stratified squamous epithelium (often with extensions into CT), making it vulnerable to plaque retention and microbial penetration [CCP p88; ECP p30, p37].)",
             "Which epithelial cytokeratin pattern uniquely identifies junctional epithelium? (Answer: JE is the only stratified nonkeratinized oral epithelium that does not express K4 or K13, and despite rapid turnover it lacks K6 and K16; it expresses K5, K14, and K19 [CCP p94].)",
             "Which PDL principal fiber group is largest, and which resists extrusion? (Answer: Oblique fibers are the largest group (convert vertical axial loads into tension on bone). Alveolar crest fibers prevent extrusion and resist lateral movement [CCP p110; ECP p48].)",
-            "Which cementum type fills resorption lacunae, and which is found on enamel? (Answer: Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115–p116; ECP p56–p57].)",
+            "Which cementum type fills resorption lacunae, and which is found on enamel? (Answer: Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115-116; ECP p56-57].)",
             "What are the four synonyms of the inner socket wall? (Answer: Alveolar bone proper, cribriform plate, bundle bone, and lamina dura [CCP p119, p122; ECP p53].)",
             "Key Eponyms / Authors? (Answer: Gottlieb & Orban (continuous eruption), Waerhaug (epithelial cuff, 1952), Stern (hemidesmosomes, 1962), Listgarten (cuticles), Schroeder & Page (cementum), Nordland & Tarnow (papilla height, 1988), Hopewell-Smith (hyaline layer), Malassez (1884, rests), Hertwig (HERS), Sharpey (fibers), Howship (lacunae), Volkmann & Zuckerkandl–Hirschfeld (canals), Odland (keratinosomes), Birbeck (granules), Meissner / Krause / Ruffini (receptors), Karring (CT graft determinism), Dummett (pigmentation) Both texts)"
         ]

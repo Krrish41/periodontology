@@ -23,11 +23,11 @@ CHAPTERS = [
         "key_points": [
             "Prognosis predicts the probable course, duration and outcome of a disease (CCP p654; ECP p309).",
             "It is set after the diagnosis and before the treatment plan (CCP p654; ECP p309).",
-            "Six types: excellent, good, fair, poor, questionable, hopeless (CCP p654-p655).",
+            "Six types: excellent, good, fair, poor, questionable, hopeless (CCP p654-655).",
             "Only excellent, good and hopeless can be fixed with reasonable accuracy (CCP p655).",
             "A provisional prognosis is held until Phase I therapy is completed and evaluated (CCP p655; ECP p310).",
             "Overall prognosis concerns the whole dentition; individual tooth prognosis follows and is affected by it (CCP p655; ECP p313).",
-            "Furcation: grade I fair; I and II poor; II and III questionable (CCP p654-p655).",
+            "Furcation: grade I fair; I and II poor; II and III questionable (CCP p654-655).",
             "With equal bone loss, the more inflamed patient may have the better prognosis (CCP p664)."
         ],
         "clinical_pearl": "When in doubt, call it provisional. Phase I therapy shows both how the tissue heals and whether the patient cooperates (CCP p655).",
@@ -71,7 +71,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Types of Prognosis",
-                "content": """`[CCP p654-p655; ECP p309-p310]`
+                "content": """`[CCP p654-655; ECP p309-310]`
 
 | Type | Bone and tooth | Furcation | Maintenance, cooperation | Systemic or environmental factors |
 |---|---|---|---|---|
@@ -113,11 +113,11 @@ CHAPTERS = [
             {
                 "title": "6. Viva Pearls & Rapid Review",
                 "content": """- Sequence: **diagnosis, prognosis, treatment plan** `[CCP p654]`.
-- Furcations across the types: **I; I and II; II and III** `[CCP p654-p655]`."""
+- Furcations across the types: **I; I and II; II and III** `[CCP p654-655]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Scale of Prognosis",
-                "content": """Draw six steps from excellent to hopeless with bone loss and furcation grade on each `[CCP p654-p655]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw six steps from excellent to hopeless with bone loss and furcation grade on each `[CCP p654-655]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -148,7 +148,7 @@ CHAPTERS = [
         "viva_questions": [
             "Define prognosis. (Answer: Prediction of the probable course, duration and outcome of a disease [CCP p654; ECP p309].)",
             "When is prognosis established? (Answer: After the diagnosis and before the treatment plan [CCP p654; ECP p309].)",
-            "Name the six types of prognosis. (Answer: Excellent, good, fair, poor, questionable and hopeless [CCP p654-p655].)",
+            "Name the six types of prognosis. (Answer: Excellent, good, fair, poor, questionable and hopeless [CCP p654-655].)",
             "Which types can be set accurately? (Answer: Excellent, good and hopeless [CCP p655].)",
             "What is a provisional prognosis? (Answer: One held until Phase I therapy is completed and evaluated [CCP p655; ECP p310].)",
             "Which furcation grade fits a fair prognosis? (Answer: Grade I [CCP p654; ECP p309].)",
@@ -221,7 +221,7 @@ CHAPTERS = [
                 "title": "3. Overall Clinical Factors",
                 "content": """**Age:** with comparable attachment and bone, **older** is better. The younger patient lost it in a **shorter time**: aggressive disease, systemic disease or smoking; destruction exceeds natural repair `[CCP p655; ECP p310]`.
 
-**Disease severity:** record **pocket depth, attachment level, bone loss, type of defect** `[CCP p655-p656; ECP p310-p311]`.
+**Disease severity:** record **pocket depth, attachment level, bone loss, type of defect** `[CCP p655-656; ECP p310-311]`.
 
 | Variable | Rule |
 |---|---|
@@ -247,13 +247,13 @@ CHAPTERS = [
 
 - ECP describes the upgrade as fair to good and poor to fair `[ECP p311]`.
 
-**Systemic disease** `[CCP p656-p658; ECP p311]`
+**Systemic disease** `[CCP p656-658; ECP p311]`
 
 - **Diabetes:** well controlled, compliant, slight to moderate disease: **good**.
 - **Questionable** when surgery is needed but health forbids it. ECP states this for **uncontrolled diabetes**.
 - **Parkinson's disease** and similar limit hygiene; **electric toothbrushes** help.
 
-**Genetic factors** `[CCP p658-p659; ECP p311-p312]`
+**Genetic factors** `[CCP p658-659; ECP p311-312]`
 
 - **IL-1** polymorphism raises IL-1 beta and the risk of severe generalized chronic periodontitis. **IgG2** titers, neutrophil **Fc gamma RII** receptors and **leukocyte adhesion deficiency type 1** matter in aggressive disease.
 - Genes cannot be altered, but detection helps: early prevention, adjunctive antibiotics or more frequent recall, early intervention in relatives.
@@ -264,7 +264,7 @@ CHAPTERS = [
                 "title": "5. Local Factors",
                 "content": """**Plaque and calculus:** the **most important** local factor. **Subgingival restorations:** more plaque, inflammation and bone loss; size and duration of overhangs matter `[CCP p659; ECP p312]`.
 
-| Anatomic factor | Facts `[CCP p659-p661]` |
+| Anatomic factor | Facts `[CCP p659-661]` |
 |---|---|
 | **Short, tapered roots, large crowns** | Poor ratio, less support, injury by occlusal forces |
 | **Cervical enamel projections** | Flat enamel beyond the cementoenamel junction into the furcation; **28.6%** mandibular, **17%** maxillary molars; most often **buccal of maxillary second molars** |
@@ -277,16 +277,16 @@ CHAPTERS = [
 
 - Enamel on the root **interferes with attachment** and with regeneration `[CCP p659; ECP p312]`.
 - **Concavity on the furcal aspect** (Bower) `[CCP p661]`: maxillary first molar mesiobuccal **94%** (mean 0.3 mm), distobuccal **31%**, palatal **17%**; mandibular first molar mesial **100%** (0.7 mm), distal **99%**.
-- **Furcation access** `[CCP p660-p661]`: maxillary **first premolar** usually unfavorable; maxillary molars may improve by **resecting** a buccal root; mandibular first molars and buccal maxillary furcations with good access are better.
+- **Furcation access** `[CCP p660-661]`: maxillary **first premolar** usually unfavorable; maxillary molars may improve by **resecting** a buccal root; mandibular first molars and buccal maxillary furcations with good access are better.
 
-**Tooth mobility** `[CCP p661-p662; ECP p312]`
+**Tooth mobility** `[CCP p661-662; ECP p312]`
 
 - **Causes:** bone loss, inflammation of the ligament, trauma from occlusion. The last two **may be corrected**; mobility from bone loss is **not likely** to be.
 - One study: pockets on mobile teeth respond less well. Another, with ideal plaque control: healing was similar. **Splinting** may help."""
             },
             {
                 "title": "6. Prosthetic and Restorative Factors",
-                "content": """`[CCP p662; ECP p312-p313]`
+                "content": """`[CCP p662; ECP p312-313]`
 
 - Bone and attachment levels decide whether enough teeth can be saved for function, esthetics or as **abutments**. A **key tooth** may decide fixed or removable prosthesis.
 - With few teeth left, a treatable tooth may be **extracted** if it does not suit the prosthesis.
@@ -302,7 +302,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Factors of Prognosis",
-                "content": """Draw a molar with enamel projection, pearl, furcation and tapered root, beside the four groups of factors `[CCP p655, p659-p661]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a molar with enamel projection, pearl, furcation and tapered root, beside the four groups of factors `[CCP p655, p659-661]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -322,7 +322,7 @@ CHAPTERS = [
                 "rows": [
                     ["**Correctable**", "May be", "Not likely"],
                     ["**Prognosis**", "Better", "Worse"],
-                    ["**Source**", "CCP p661; ECP p312", "CCP p661-p662; ECP p312"]
+                    ["**Source**", "CCP p661; ECP p312", "CCP p661-662; ECP p312"]
                 ]
             },
             {
@@ -397,7 +397,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Prognosis in Gingival Disease",
-                "content": """`[CCP p662-p663; ECP p314]`
+                "content": """`[CCP p662-663; ECP p314]`
 
 | Disease | Prognosis depends on |
 |---|---|
@@ -437,7 +437,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Necrotizing Periodontal Disease",
-                "content": """`[CCP p663-p664; ECP p314]`
+                "content": """`[CCP p663-664; ECP p314]`
 
 - **NUG** (gingiva only): plaque plus stress, smoking, poor nutrition. Controlled: **good**. Tissue loss is not reversible; repeated episodes: **fair**.
 - **NUP** (ligament and bone too): in healthy patients, control plaque and secondary factors; in **HIV** and other immunocompromised patients, the systemic problem as well."""
@@ -449,7 +449,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Diagnosis to Prognosis",
-                "content": """Draw a chart with diagnoses down the side and the expected range of prognosis as bars `[CCP p662-p664]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a chart with diagnoses down the side and the expected range of prognosis as bars `[CCP p662-664]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -469,7 +469,7 @@ CHAPTERS = [
                 "rows": [
                     ["**Tissues**", "Gingiva", "Ligament and bone also"],
                     ["**Prognosis**", "Good; fair if repeated", "Depends on local, secondary and systemic control"],
-                    ["**Source**", "CCP p663-p664", "CCP p664; ECP p314"]
+                    ["**Source**", "CCP p663-664", "CCP p664; ECP p314"]
                 ]
             }
         ],

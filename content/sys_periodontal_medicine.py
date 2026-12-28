@@ -23,8 +23,8 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "12 min read",
         "key_points": [
-            "Periodontal medicine studies the two-way link between periodontal and systemic disease (ECP Reference, p170).",
-            "William Hunter proposed oral sepsis as a cause of systemic disease in 1900 (CCP Reference, p353).",
+            "Periodontal medicine studies the two-way link between periodontal and systemic disease (ECP p170).",
+            "William Hunter proposed oral sepsis as a cause of systemic disease in 1900 (CCP p353).",
             "Focal infection theory fell in the 1940s and 1950s because extractions did not cure the diseases (CCP p353; ECP p169).",
             "Evidence rises from case report to cross-sectional, longitudinal and randomized intervention trial (CCP p354).",
             "The pocket epithelium exposed in generalized moderate periodontitis is about the size of an adult palm (CCP p355).",
@@ -32,7 +32,7 @@ CHAPTERS = [
             "More than 21% bone loss meant a 70% higher risk of death; smoking 52% (CCP p355).",
             "Periodontal infection is a modifiable risk factor, not a proven cause (CCP p367)."
         ],
-        "clinical_pearl": "Tell the patient what the evidence allows: periodontitis may raise the risk of systemic disease and can be treated. Never say it causes a heart attack, just as cholesterol is not said to cause heart disease in everyone (CCP p366-p367).",
+        "clinical_pearl": "Tell the patient what the evidence allows: periodontitis may raise the risk of systemic disease and can be treated. Never say it causes a heart attack, just as cholesterol is not said to cause heart disease in everyone (CCP p366-367).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -79,7 +79,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Host Susceptibility",
-                "content": """`[CCP p352-p353]`
+                "content": """`[CCP p352-353]`
 
 - Periodontitis is an **infectious disease** due to a small number of mainly **gram-negative** organisms in a subgingival **biofilm**, not to nonspecific plaque accumulation.
 - Bacteria are **necessary but not sufficient**: a **susceptible host** is needed. Onset, course and response to treatment therefore vary.
@@ -109,7 +109,7 @@ CHAPTERS = [
 4. Organisms act specifically on different tissues, through **toxins**, giving low-grade "**subinfection**" over long periods.
 5. Removing the sepsis and seeing improvement would prove the link.
 
-**Why it failed** `[CCP p353-p355; ECP p169]`
+**Why it failed** `[CCP p353-355; ECP p169]`
 
 - Extraction often did **not** cure the disease; people with **healthy** mouths and people with **no teeth** also fell ill.
 - Almost **no evidence** (case reports, anecdotes) and no validated mechanism. **Millions** of teeth were lost.
@@ -178,7 +178,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Must-Draw Diagram: From Pocket to Organs",
-                "content": "Draw a tooth with an ulcerated pocket, three arrows (bacteria, toxins, inflammation) entering a blood vessel, and four targets: heart and brain, pancreas, uterus, lungs `[ECP p169-p170; CCP p353-p355]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a tooth with an ulcerated pocket, three arrows (bacteria, toxins, inflammation) entering a blood vessel, and four targets: heart and brain, pancreas, uterus, lungs `[ECP p169-170; CCP p353-355]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -190,7 +190,7 @@ CHAPTERS = [
                     ["**Evidence**", "Case reports, anecdotes", "Graded studies, plausible mechanisms"],
                     ["**Claim**", "Oral sepsis causes disease", "Periodontal infection may be a risk factor"],
                     ["**Treatment**", "Extraction", "Periodontal therapy and prevention"],
-                    ["**Source**", "CCP p353-p355; ECP p169", "CCP p354-p355, p366-p367; ECP p168"]
+                    ["**Source**", "CCP p353-355; ECP p169", "CCP p354-355, p366-367; ECP p168"]
                 ]
             }
         ],
@@ -220,11 +220,11 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "14 min read",
         "key_points": [
-            "Periodontitis raised CHD risk by 25%, and by 70% in men aged 25 to 49 (CCP Reference, p356).",
+            "Periodontitis raised CHD risk by 25%, and by 70% in men aged 25 to 49 (CCP p356).",
             "Probing depth over 3 mm on half the teeth: twofold risk; on all teeth: more than threefold (CCP p356).",
             "Meta-analysis (Janket): 19% overall, 44% under age 65 (CCP p356).",
             "Causality is unclear, and treatment has not been shown to lower heart risk (CCP p356).",
-            "Fibrinogen, white cells and von Willebrand factor raise blood viscosity (CCP p356-p357; ECP Reference, p171).",
+            "Fibrinogen, white cells and von Willebrand factor raise blood viscosity (CCP p356-357; ECP p171).",
             "S. sanguis and P. gingivalis with PAAP clump platelets (CCP p357).",
             "Foam cells are monocytes filled with oxidized LDL (CCP p358).",
             "Stroke risk is about threefold in periodontitis (CCP p360)."
@@ -250,11 +250,11 @@ CHAPTERS = [
 2. What is the hyperinflammatory monocyte phenotype? (Predicted)
 3. What are foam cells? (Predicted)
 
-*Source: CCP Reference, Ch 18 (p355-p360); ECP Reference, Ch 13 (p170-p173).*"""
+*Source: CCP Reference, Ch 18 (p355-360); ECP Reference, Ch 13 (p170-173).*"""
             },
             {
                 "title": "2. Why Infection Was Suspected",
-                "content": """`[CCP p355-p356; ECP p170]`
+                "content": """`[CCP p355-356; ECP p170]`
 
 - MI is associated with acute systemic bacterial and viral infection and may follow **influenza-like** symptoms.
 - **Classic factors** (smoking, dyslipidemia, hypertension, diabetes) do **not** explain coronary atherosclerosis in many patients.
@@ -265,7 +265,7 @@ CHAPTERS = [
                 "title": "3. Evidence for Coronary Heart Disease",
                 "content": """| Study | Finding |
 |---|---|
-| **Cross-sectional, acute MI or CHD** | Significantly worse dental health (periodontitis, periapical lesions, caries, pericoronitis), independent of age, cholesterol, hypertension, diabetes, smoking `[CCP p355-p356; ECP p170]` |
+| **Cross-sectional, acute MI or CHD** | Significantly worse dental health (periodontitis, periapical lesions, caries, pericoronitis), independent of age, cholesterol, hypertension, diabetes, smoking `[CCP p355-356; ECP p170]` |
 | **Mattila**, angiography in men with CHD | Severity of dental disease correlated with coronary **atheromatosis**; dental infection the only nonclassic independent factor `[CCP p356; ECP p170]` |
 | **Mattila**, 7-year follow-up | Dental disease related to new fatal and nonfatal coronary events and to mortality `[CCP p356]` |
 | **Malthaner** | More disease with bone and attachment loss, but **not significant** after adjustment `[CCP p356]` |
@@ -281,12 +281,12 @@ CHAPTERS = [
             },
             {
                 "title": "4. Ischemic Heart Disease: Blood Viscosity and Bacteremia",
-                "content": """**Two pathways (Fig. 18-1)** `[CCP p356-p357]`
+                "content": """**Two pathways (Fig. 18-1)** `[CCP p356-357]`
 
 - **Chronic:** atherosclerosis, narrowing of coronary arteries, myocardial ischemia.
 - **Acute:** thromboembolism, occlusion of coronary arteries, infarction.
 
-**Viscosity** `[CCP p356-p357; ECP p171]`
+**Viscosity** `[CCP p356-357; ECP p171]`
 
 - In health it depends on **plasma fibrinogen, lipoproteins (LDL/VLDL) and white cell count**.
 - **Fibrinogen**, precursor of fibrin, is probably the most important factor for a **hypercoagulable** state, and a recognized risk factor for cardiovascular events and **peripheral vascular disease**.
@@ -300,7 +300,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Thrombogenesis",
-                "content": """`[CCP p357-p358; ECP p171]`
+                "content": """`[CCP p357-358; ECP p171]`
 
 - Most acute MI is precipitated by **thromboembolism**.
 - Platelets selectively bind some strains of ***Streptococcus sanguis*** (supragingival plaque) and ***Porphyromonas gingivalis***.
@@ -332,7 +332,7 @@ CHAPTERS = [
 - Animals: gram-negative bacteria and LPS cause arterial infiltration, muscle proliferation and coagulation, as in natural atheromatosis.
 - Human atheromas from endarterectomy: **more than half** contained periodontal pathogens. Coronary walls are thicker in periodontitis.
 
-**Hyperinflammatory monocyte phenotype (MO+)** `[CCP p358-p359]`
+**Hyperinflammatory monocyte phenotype (MO+)** `[CCP p358-359]`
 
 - Monocytes secrete far more **IL-1, TNF-alpha, PGE2** in response to LPS. Under **genetic and environmental** control.
 - Seen in **aggressive** and **refractory** periodontitis and **type 1 diabetes**.
@@ -340,11 +340,11 @@ CHAPTERS = [
 
 **Acute-phase proteins** `[CCP p359]`: **CRP** and **fibrinogen** from the liver are often raised in periodontitis. CRP makes macrophages produce **tissue factor** (coagulation) and activates **complement**.
 
-- Effects are **direct** (atheroma) and **indirect** (systemic inflammation) `[CCP p359-p360]`."""
+- Effects are **direct** (atheroma) and **indirect** (systemic inflammation) `[CCP p359-360]`."""
             },
             {
                 "title": "8. Stroke",
-                "content": """`[CCP p360; ECP p172-p173]`
+                "content": """`[CCP p360; ECP p172-173]`
 
 - Stroke is often preceded by infection: patients were **5 times** more likely to have had one within **1 week** before, independent of hypertension, previous stroke, diabetes, smoking and CHD.
 - Infection before stroke: greater ischemia, more severe defect, slightly higher fibrinogen, much higher **CRP** (CCP).
@@ -367,7 +367,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Must-Draw Diagram: Periodontitis to Atheroma",
-                "content": "Draw an artery in long section with a monocyte sticking, a foam cell in the intima, smooth muscle proliferation and a thrombus, fed on the left by gram-negative bacteria, LPS, cytokines, CRP and fibrinogen `[CCP p358-p359; ECP p170]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw an artery in long section with a monocyte sticking, a foam cell in the intima, smooth muscle proliferation and a thrombus, fed on the left by gram-negative bacteria, LPS, cytokines, CRP and fibrinogen `[CCP p358-359; ECP p170]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -378,7 +378,7 @@ CHAPTERS = [
                     ["**Agent**", "Bacteria and LPS in blood", "Acute-phase proteins, CRP and fibrinogen"],
                     ["**Site**", "Endothelium, platelets, arterial wall", "Liver, then whole circulation"],
                     ["**Result**", "Atheroma formation", "Raised coagulability and inflammation"],
-                    ["**Source**", "CCP p358-p360; ECP p170", "CCP p359-p360"]
+                    ["**Source**", "CCP p358-360; ECP p170", "CCP p359-360"]
                 ]
             }
         ],
@@ -399,7 +399,7 @@ CHAPTERS = [
             "What does CRP do to macrophages? (Answer: It makes them produce tissue factor, which stimulates coagulation [CCP p359].)",
             "What proportion of atheromas contained periodontal pathogens? (Answer: More than half [CCP p358].)",
             "How much is stroke risk increased? (Answer: About threefold [CCP p360].)",
-            "How soon before stroke was infection common? (Answer: Within 1 week, five times more likely [CCP p360; ECP p172-p173].)",
+            "How soon before stroke was infection common? (Answer: Within 1 week, five times more likely [CCP p360; ECP p172-173].)",
             "Which confounder is hardest to control? (Answer: Smoking [CCP p356].)"
         ]
     },
@@ -410,8 +410,8 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "9 min read",
         "key_points": [
-            "The relationship between diabetes and periodontitis is bidirectional (ECP Reference, p171).",
-            "Severe periodontitis worsened glycemic control in type 2 diabetes over 2 to 4 years (CCP Reference, p360).",
+            "The relationship between diabetes and periodontitis is bidirectional (ECP p171).",
+            "Severe periodontitis worsened glycemic control in type 2 diabetes over 2 to 4 years (CCP p360).",
             "Cardiovascular complications: 82% with severe periodontitis, 21% without (CCP p361).",
             "Infection raises insulin resistance, which may last weeks or months after recovery (CCP p362).",
             "Scaling and root planing with doxycycline for 14 days improved control at 3 months; lost by 6 months (CCP p361).",
@@ -456,7 +456,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Mechanism: Infection and Insulin Resistance",
-                "content": """`[CCP p362; ECP p171-p172]`
+                "content": """`[CCP p362; ECP p171-172]`
 
 1. Acute bacterial and viral infection raises **insulin resistance**, with or without diabetes.
 2. Glucose cannot enter target cells; blood glucose rises; the pancreas must make more insulin.
@@ -467,7 +467,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Effect of Periodontitis on Diabetes",
-                "content": """`[CCP p360-p361]`
+                "content": """`[CCP p360-361]`
 
 - **Type 2, longitudinal:** severe periodontitis at baseline, more worsening of control over **2 to 4 years**.
 - **Complications:** severe periodontitis at baseline, more **kidney** and **macrovascular** disease over **1 to 11 years**, although glycemic control was similar.
@@ -539,9 +539,9 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "11 min read",
         "key_points": [
-            "Low birth weight is under 2500 g; such infants are 40 times more likely to die in the neonatal period (CCP Reference, p362).",
+            "Low birth weight is under 2500 g; such infants are 40 times more likely to die in the neonatal period (CCP p362).",
             "About one fourth of preterm low-birth-weight cases have none of the known risk factors (CCP p362).",
-            "Offenbacher: periodontitis gave a 7.5-fold risk of low birth weight (CCP p364; ECP Reference, p169).",
+            "Offenbacher: periodontitis gave a 7.5-fold risk of low birth weight (CCP p364; ECP p169).",
             "Generalized periodontitis: 5-fold risk before 35 weeks, 7-fold before 32 weeks (CCP p364).",
             "Fusobacterium nucleatum is the species most often isolated from amniotic fluid (CCP p362).",
             "Final path: cytokines raise PGE2 and PGF2-alpha, which start labor (CCP p363).",
@@ -568,7 +568,7 @@ CHAPTERS = [
 1. Define low birth weight. (Predicted)
 2. Role of prostaglandins in preterm labor. (Predicted)
 
-*Source: CCP Reference, Ch 18 (p362-p364); ECP Reference, Ch 13 (p169, p172-p173).*"""
+*Source: CCP Reference, Ch 18 (p362-364); ECP Reference, Ch 13 (p169, p172-173).*"""
             },
             {
                 "title": "2. The Problem",
@@ -581,7 +581,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Maternal Infection and Bacterial Vaginosis",
-                "content": """`[CCP p362-p363]`
+                "content": """`[CCP p362-363]`
 
 - Most maternal infections may be **subclinical**. **Bacteriuria** raises preterm delivery; antibiotics lower it.
 - **Group B streptococci** or *Bacteroides* in the vagina: more PROM, preterm delivery, LBW.
@@ -613,14 +613,14 @@ CHAPTERS = [
             },
             {
                 "title": "5. Animal and Human Evidence",
-                "content": """**Animals** `[CCP p363-p364; ECP p172-p173]`
+                "content": """**Animals** `[CCP p363-364; ECP p172-173]`
 
 - *P. gingivalis* in subcutaneous chambers: more **TNF-alpha, PGE2**, more fetal death, lower fetal weight, though the infection stayed local.
 - Intravenous *P. gingivalis* **LPS**: the same; **worse** if given before mating as well, so there is no immune protection.
 - Experimental periodontitis (hamster): lower fetal weight, more amniotic TNF-alpha and PGE2.
 - ECP prints the TNF-alpha and PGE2 paragraph under **stroke** (p173); it belongs to this animal model.
 
-**Humans** `[CCP p363-p364]`
+**Humans** `[CCP p363-364]`
 
 | Study | Finding |
 |---|---|
@@ -649,7 +649,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Periodontal Infection to Preterm Birth",
-                "content": "Draw the mouth and uterus joined by a blood vessel; label the direct path (bacteria, LPS) and the indirect path (IL-1, IL-6, IL-8, TNF-alpha), then prostaglandins, contraction, rupture of membranes and preterm low birth weight `[ECP p172-p173; CCP p363]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the mouth and uterus joined by a blood vessel; label the direct path (bacteria, LPS) and the indirect path (IL-1, IL-6, IL-8, TNF-alpha), then prostaglandins, contraction, rupture of membranes and preterm low birth weight `[ECP p172-173; CCP p363]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -660,7 +660,7 @@ CHAPTERS = [
                     ["**Origin**", "Vagina and endocervix", "Oral cavity, periodontal pocket"],
                     ["**Typical organisms**", "Those of bacterial vaginosis", "F. nucleatum, Capnocytophaga"],
                     ["**Support**", "Same species in vaginosis and amniotic fluid", "Strains match subgingival plaque"],
-                    ["**Source**", "CCP p362-p363", "CCP p363"]
+                    ["**Source**", "CCP p362-363", "CCP p363"]
                 ]
             }
         ],
@@ -689,8 +689,8 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "8 min read",
         "key_points": [
-            "COPD is airflow obstruction from chronic bronchitis or emphysema; smoking is the main risk factor (CCP Reference, p364).",
-            "COPD and periodontitis share neutrophil-driven tissue destruction (CCP p364; ECP Reference, p173-p174).",
+            "COPD is airflow obstruction from chronic bronchitis or emphysema; smoking is the main risk factor (CCP p364).",
+            "COPD and periodontitis share neutrophil-driven tissue destruction (CCP p364; ECP p173-174).",
             "Severe periodontitis raised COPD risk only in current smokers in one large study (CCP p365).",
             "Community-acquired pneumonia has no link with oral hygiene or periodontal disease (CCP p365; ECP p174).",
             "Hospital-acquired pneumonia follows aspiration of oropharyngeal contents; 20% to 50% die (CCP p365).",
@@ -713,7 +713,7 @@ CHAPTERS = [
 1. What are potential respiratory pathogens? (Predicted)
 2. What is selective decontamination? (Predicted)
 
-*Source: CCP Reference, Ch 18 (p364-p366); ECP Reference, Ch 13 (p173-p174).*"""
+*Source: CCP Reference, Ch 18 (p364-366); ECP Reference, Ch 13 (p173-174).*"""
             },
             {
                 "title": "2. Chronic Obstructive Pulmonary Disease",
@@ -723,7 +723,7 @@ CHAPTERS = [
 - Bronchial mucous glands enlarge; neutrophils and mononuclear cells gather in the lung `[CCP p364; ECP p173]`.
 - About **14 million** Americans; **tobacco smoking** is the primary risk factor `[CCP p364]`.
 
-**Shared mechanism** `[CCP p364; ECP p173-p174]`
+**Shared mechanism** `[CCP p364; ECP p173-174]`
 
 1. Chronic challenge: **bacteria** in periodontitis, **cigarette smoke** in COPD.
 2. **Neutrophils** release oxidative and hydrolytic enzymes.
@@ -731,7 +731,7 @@ CHAPTERS = [
 
 **Evidence**
 
-- Longitudinal: **more than 1100 men** `[CCP p364]` ("more than 100 men" in `[ECP p174]`). **23%** developed COPD in **25 years**; more baseline bone loss, more risk, independent of age and smoking `[CCP p364-p365]`.
+- Longitudinal: **more than 1100 men** `[CCP p364]` ("more than 100 men" in `[ECP p174]`). **23%** developed COPD in **25 years**; more baseline bone loss, more risk, independent of age and smoking `[CCP p364-365]`.
 - Poor hygiene: more chronic bronchitis and emphysema `[CCP p365; ECP p174]`.
 - **Against:** a large epidemiologic study found no overall association; only **current smokers** with severe periodontitis had more COPD. Smoking may be an "**effect modifier**" `[CCP p365]`.
 - **Systematic review:** evidence **insufficient** `[CCP p365]`."""
@@ -755,7 +755,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Plaque as the Reservoir",
-                "content": """`[CCP p365-p366; ECP p174]`
+                "content": """`[CCP p365-366; ECP p174]`
 
 1. **Potential respiratory pathogens (PRPs)** live mainly in the **gastrointestinal tract** and may reach the oropharynx by **esophageal reflux**.
 2. Oropharyngeal colonization **increases with hospital stay**. Colonized patients have more nosocomial pneumonia (CCP).
@@ -778,7 +778,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Must-Draw Diagram: Plaque to Lung",
-                "content": "Draw a head and chest outline: stomach reflux and dental plaque both feeding the oropharynx, then aspiration to the lung, with brushing and rinsing shown as the block `[CCP p365-p366; ECP p174]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a head and chest outline: stomach reflux and dental plaque both feeding the oropharynx, then aspiration to the lung, with brushing and rinsing shown as the block `[CCP p365-366; ECP p174]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -789,7 +789,7 @@ CHAPTERS = [
                     ["**Chronic challenge**", "Cigarette smoke", "Bacteria"],
                     ["**Main cell**", "Neutrophil", "Neutrophil"],
                     ["**Tissue damage**", "Oxidative and hydrolytic enzymes", "Oxidative and hydrolytic enzymes"],
-                    ["**Source**", "CCP p364; ECP p173-p174", "CCP p364; ECP p173-p174"]
+                    ["**Source**", "CCP p364; ECP p173-174", "CCP p364; ECP p173-174"]
                 ]
             }
         ],
@@ -797,13 +797,13 @@ CHAPTERS = [
         "viva_questions": [
             "What is COPD? (Answer: Airflow obstruction from chronic bronchitis or emphysema [CCP p364; ECP p173].)",
             "What is the main risk factor for COPD? (Answer: Tobacco smoking [CCP p364].)",
-            "What do COPD and periodontitis share? (Answer: Neutrophil influx with release of oxidative and hydrolytic enzymes [CCP p364; ECP p173-p174].)",
+            "What do COPD and periodontitis share? (Answer: Neutrophil influx with release of oxidative and hydrolytic enzymes [CCP p364; ECP p173-174].)",
             "What is an effect modifier here? (Answer: Smoking, which may be needed for periodontitis to raise COPD risk [CCP p365].)",
             "Is community-acquired pneumonia linked with periodontal disease? (Answer: No association has been found [CCP p365; ECP p174].)",
             "Name the common community organisms. (Answer: Streptococcus pneumoniae and Haemophilus influenzae [CCP p365; ECP p174].)",
             "How does hospital-acquired pneumonia arise? (Answer: By aspiration of oropharyngeal contents [CCP p365; ECP p174].)",
             "What is its mortality? (Answer: 20% to 50% [CCP p365].)",
-            "What are PRPs? (Answer: Potential respiratory pathogens that colonize the oropharynx and plaque [CCP p365-p366; ECP p174].)",
+            "What are PRPs? (Answer: Potential respiratory pathogens that colonize the oropharynx and plaque [CCP p365-366; ECP p174].)",
             "Where do PRPs mostly live? (Answer: In the gastrointestinal tract [CCP p365; ECP p174].)",
             "What is selective decontamination? (Answer: Systemic with nonabsorbable oral antibiotics to eradicate PRPs [CCP p365].)",
             "Which site must be decontaminated? (Answer: The oropharynx; the gut alone does not help [CCP p365].)",

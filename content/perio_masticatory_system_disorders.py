@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 6 Section II, Periodontal Disease
-Chapter 30 Masticatory System Disorders (CCP Reference, PDF pages 520-529; references p530-p533)
+Chapter 30 Masticatory System Disorders (CCP Reference, PDF pages 520-529; references p530-533)
 ECP Reference has no matching chapter; the overlap with TMJ topics in Oral Surgery and Oral Medicine
 and Radiology is noted in the cheat sheet.
 
@@ -23,7 +23,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "The masticatory system = temporomandibular joints (TMJs), masticatory muscles, teeth in occlusion, and the neurologic and vascular supplies supporting all of them (CCP Reference, p520).",
+            "The masticatory system = temporomandibular joints (TMJs), masticatory muscles, teeth in occlusion, and the neurologic and vascular supplies supporting all of them (CCP p520).",
             "Research suggests masticatory system disorders are many varied conditions with multiple possible contributing factors, not different manifestations of a single disease or syndrome (CCP p520).",
             "TMJ: head of the condyle in the articular fossa of the temporal bone; a compound joint with two joint cavities because the articular disc of dense connective tissue lies between them; capable of hinging (rotation) and gliding (translation) (CCP p520).",
             "Articular surfaces are fibrous connective tissue (resistant to breakdown, capable of repair); the biconcave disc compensates for the opposing convexities of the bone surfaces (CCP p520).",
@@ -32,7 +32,7 @@ CHAPTERS = [
             "Centric relation: both condyle-disc assemblies in their most superior position in the glenoid fossa against the slope of the articular eminence; hinging occurs around an axis through the medial poles of the condyles; verified by bilateral loading with bimanual manipulation (CCP p522).",
             "Orthopedic instability: elevator muscle contraction is needed to reach maximal intercuspation, unseating one or both condyles; the discal-ligament strain can lead to internal derangement (CCP p522)."
         ],
-        "clinical_pearl": "The term centric relation is limited to the rotation axis through both condyles while seated in their glenoid fossae; if elevator contraction at initial occlusal contact distracts a condyle-disc assembly from its seated position, centric relation is no longer occurring, and the direction and extent of the resulting mandibular accommodation is what is measured and recorded (CCP p522, p528). In a periodontal patient, bone loss, PDL inflammation or parafunction may compromise the muscle regulation that PDL mechanoreceptors provide (CCP p521-p522).",
+        "clinical_pearl": "The term centric relation is limited to the rotation axis through both condyles while seated in their glenoid fossae; if elevator contraction at initial occlusal contact distracts a condyle-disc assembly from its seated position, centric relation is no longer occurring, and the direction and extent of the resulting mandibular accommodation is what is measured and recorded (CCP p522, p528). In a periodontal patient, bone loss, PDL inflammation or parafunction may compromise the muscle regulation that PDL mechanoreceptors provide (CCP p521-522).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -99,7 +99,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Applied Anatomy: The Temporomandibular Joint",
-                "content": """**Structure** `[CCP p520-p521, Figures 30-1, 30-2]`
+                "content": """**Structure** `[CCP p520-521, Figures 30-1, 30-2]`
 
 | Component | What it is | Why it matters |
 |---|---|---|
@@ -130,7 +130,7 @@ CHAPTERS = [
 - The lateral pterygoid is now known to function as **two distinct muscles** with independent and almost opposite functions `[CCP p521]`.
 - Physiologic mandibular posture and movement are products of **harmonious muscular contraction among masticatory and supportive muscles**; the neurologic input producing synergy of complementary and antagonistic muscles is extremely complex `[CCP p521]`.
 
-**Nerves and receptors** `[CCP p521-p522]`
+**Nerves and receptors** `[CCP p521-522]`
 
 - **Motor and sensory innervation** of the TMJs and the rest of the masticatory system: structures of the **trigeminal nerve**.
 - **Mechanoreceptors** in skin, muscle and ligamentous structures, **especially the PDL**, discern pressure differences at sensitive degrees of discrimination.
@@ -223,7 +223,7 @@ CHAPTERS = [
             "Which nerve supplies the masticatory system? (Answer: The trigeminal nerve, motor and sensory [CCP p521].)",
             "What does the nociceptive reflex do? (Answer: Opens the mouth rapidly by contracting depressors and suppressing elevators; it may be suppressed in chronic parafunction [CCP p521].)",
             "Does the PDL contain proprioceptive organs? (Answer: Little evidence exists, although once considered likely; it has mechanoreceptors for pressure perception [CCP p521].)",
-            "How does periodontitis affect muscle regulation? (Answer: Loss of mechanoreceptors with attachment loss, inflammatory PDL disruption or parafunction may compromise regulation of muscle activity [CCP p521-p522].)",
+            "How does periodontitis affect muscle regulation? (Answer: Loss of mechanoreceptors with attachment loss, inflammatory PDL disruption or parafunction may compromise regulation of muscle activity [CCP p521-522].)",
             "Define centric relation. (Answer: Clinically determined relationship when both condyle-disc assemblies are in their most superior position in the glenoid fossa against the eminence slope [CCP p522].)",
             "About which axis does hinging occur in centric relation? (Answer: The axis through the medial poles of the condyles [CCP p522].)",
             "How is centric relation verified? (Answer: Bilateral loading of the TMJs with teeth apart by bimanual mandibular manipulation [CCP p522].)",
@@ -240,7 +240,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Pure rotation of up to approximately 25 mm (anterior teeth about 20 to 25 mm apart) occurs before condylar translation is required to continue to maximal opening; rotation occurs in the inferior joint space, translation in the superior joint space (CCP Reference, p523).",
+            "Pure rotation of up to approximately 25 mm (anterior teeth about 20 to 25 mm apart) occurs before condylar translation is required to continue to maximal opening; rotation occurs in the inferior joint space, translation in the superior joint space (CCP p523).",
             "In combined translation/rotation the axis of rotation of each condyle changes as the condyle translates down the eminence to a position inferior to its fossa (CCP p523).",
             "Acute trauma (blow, accident, a long dental appointment) can start a chronic condition; chronic trauma is any experience that repeatedly exceeds the tolerance of the structure (CCP p523).",
             "Less correlation exists between static references such as class of malocclusion and masticatory system disorders than when functional or extrafunctional occlusal forces exceed tolerance (CCP p524).",
@@ -249,7 +249,7 @@ CHAPTERS = [
             "Reciprocal click: disc reduces on opening and clicks again on closing; closed lock = disc displacement without reduction (CCP p524).",
             "Hypermobility (subluxation): condyle translates beyond the eminentia; if the discs are trapped posteriorly the mandible is locked open (CCP p525)."
         ],
-        "clinical_pearl": "The vascular portion of the retrodiscal tissues loaded between condyle and eminentia accounts for most current or past TMJ pain; adaptation of the retrodiscal tissues to nonvascular fibrous tissue, or perforation of the disc, may account for cessation of painful symptoms, and a history of joint sounds is usually reported in closed lock even when no sound is currently heard (CCP p524). A functional limitation or irregularity at a consistently occurring point in opening and closing is often within the patient's compensatory mechanisms and should be distinguished from disc derangement (CCP p524-p525).",
+        "clinical_pearl": "The vascular portion of the retrodiscal tissues loaded between condyle and eminentia accounts for most current or past TMJ pain; adaptation of the retrodiscal tissues to nonvascular fibrous tissue, or perforation of the disc, may account for cessation of painful symptoms, and a history of joint sounds is usually reported in closed lock even when no sound is currently heard (CCP p524). A functional limitation or irregularity at a consistently occurring point in opening and closing is often within the patient's compensatory mechanisms and should be distinguished from disc derangement (CCP p524-525).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -305,7 +305,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Biomechanics: Rotation, Translation and the Disc",
-                "content": """**Governing principles** `[CCP p522-p523, Figure 30-5]`
+                "content": """**Governing principles** `[CCP p522-523, Figure 30-5]`
 
 - Muscular action either **stabilizes the condyle against the articular eminence** or **directs its rotational and translational movements** relative to each temporal bone.
 - **The position and functional movement of one condyle always depend on the status or activity of the other.**
@@ -330,7 +330,7 @@ CHAPTERS = [
 - **Acute trauma** can range from an accident or blow to the face to a sustained overuse experience such as a long dental appointment; it can be an **initiating event leading toward a chronic condition**, so **accurate documentation and careful monitoring** may prove valuable if symptoms or dysfunction persist.
 - **Chronic trauma:** **postural stresses and parafunctional occlusal habits, with or without occlusal discrepancies**, may produce musculoskeletal disharmony and orthopedic instability of the TMJ. Occlusal relationships that disrupt the condyle during physiologic rotation or translation require muscular and TMJ compensation. Whether structural or muscular compromise occurs depends on the extent to which repeated loading of teeth and condyles in function and parafunction exceeds the individual's tolerance.
 
-**Occlusion as a factor** `[CCP p523-p524]`
+**Occlusion as a factor** `[CCP p523-524]`
 
 - In the **absence of prospective research** it is difficult to associate defined occlusal patterns with specific muscle or joint disorders; retrospective studies and clinical experience still offer perspectives.
 - Where TMJ dysfunction could be correlated with specific occlusal relationships, the trend was that **when inclines of posterior teeth dominated occlusal function, masticatory system harmony was disrupted**.
@@ -359,7 +359,7 @@ CHAPTERS = [
 3. Closing again leaves the disc dislocated anteriorly with a common joint sound: the **reciprocal click**.
 4. Figure 30-6: the click occurs when the condyle moves **onto** the disc from a position **behind the posterior band** and then clicks **off** the disc as it moves back, during translation forward and back in opening and closing.
 
-**Closed lock (disc displacement without reduction)** `[CCP p524-p525, Figure 30-7]`
+**Closed lock (disc displacement without reduction)** `[CCP p524-525, Figure 30-7]`
 
 - Disc stays **anterior to the head of the condyle** during rotation and the limited translation possible.
 - The **entire disc need not be locked** anterior to the condyle for function to be limited and pain to occur; in **partial anterior displacement without reduction** the **lateral aspect** is more likely than the medial aspect to be displaced anteriorly.
@@ -368,7 +368,7 @@ CHAPTERS = [
 
 **Pain source** `[CCP p524]`: the **vascular portion of the retrodiscal tissues** loaded between condyle and eminentia accounts for most current or past pain originating in the TMJ; **adaptation to completely nonvascular fibrous tissue or perforation of the disc** may account for **cessation of painful symptoms**.
 
-**Anatomic deviation (not derangement)** `[CCP p524-p525]`: abnormal anatomic features of condyle and fossa deform the articular surface and the disc must adapt its anatomy. If the limitation or irregularity occurs at a **consistently occurring point** in opening and closing, it is often within the patient's **compensatory mechanisms** and should be **distinguished from the disc derangements**."""
+**Anatomic deviation (not derangement)** `[CCP p524-525]`: abnormal anatomic features of condyle and fossa deform the articular surface and the disc must adapt its anatomy. If the limitation or irregularity occurs at a **consistently occurring point** in opening and closing, it is often within the patient's **compensatory mechanisms** and should be **distinguished from the disc derangements**."""
             },
             {
                 "title": "6. Degeneration, Adherence and Hypermobility",
@@ -412,7 +412,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Rotation, Translation and Disc Displacement",
-                "content": "Draw a row of sagittal TMJ sketches: (A) pure rotation in the inferior space with teeth 20 to 25 mm apart, (B) translation in the superior space with the condyle-disc assembly moving anterior and inferior to the eminence, (C) combined movement, then the disc anterior to the condyle at closure, reducing on opening (reciprocal click) and staying anterior (closed lock) `[CCP p523-p525 Figures 30-5 to 30-7]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a row of sagittal TMJ sketches: (A) pure rotation in the inferior space with teeth 20 to 25 mm apart, (B) translation in the superior space with the condyle-disc assembly moving anterior and inferior to the eminence, (C) combined movement, then the disc anterior to the condyle at closure, reducing on opening (reciprocal click) and staying anterior (closed lock) `[CCP p523-525 Figures 30-5 to 30-7]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -424,7 +424,7 @@ CHAPTERS = [
                     ["**On opening**", "Reduces onto the condyle with a click", "Stays anterior: no reduction"],
                     ["**Opening**", "Click at some stage of opening", "Limited; disc further misshapen in translation"],
                     ["**Sounds**", "Reciprocal click on opening and closing", "History of sounds; may be silent now"],
-                    ["**Source**", "CCP p524", "CCP p524-p525"]
+                    ["**Source**", "CCP p524", "CCP p524-525"]
                 ]
             },
             {
@@ -483,7 +483,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Discomfort of masticatory system disorders falls under orofacial pain; pain associated with TMJ dysfunction is most frequently muscular in origin (CCP Reference, p525).",
+            "Discomfort of masticatory system disorders falls under orofacial pain; pain associated with TMJ dysfunction is most frequently muscular in origin (CCP p525).",
             "A survey of 45,700 American households found 22% had experienced some type of orofacial pain in the previous 6 months (CCP p525).",
             "Box 30-1 (American Academy of Orofacial Pain): intracranial, primary headache, neurogenic, intraoral, temporomandibular, associated structures, and Axis II mental disorders (CCP p526).",
             "Dental and periodontal pain must be differentiated from heart attack, sinus pain and myofascial pain (CCP p525).",
@@ -578,7 +578,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Muscle Disorders, Referral and Related Symptoms",
-                "content": """**Referral rules** `[CCP p525-p526]`
+                "content": """**Referral rules** `[CCP p525-526]`
 
 - Muscle pain may be perceived in the muscle region or **referred to other structures such as individual teeth**.
 - Because local provocation at the origin of pain should produce symptoms at the site of perception, **jaw movement is expected to elicit pain in painful masticatory muscles**.
@@ -674,7 +674,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "History and interview: open-ended; standard forms may need questions on painful or limited jaw movement, joint noise and muscle symptoms, documented for timing, duration, frequency and relation to trauma (CCP Reference, p526).",
+            "History and interview: open-ended; standard forms may need questions on painful or limited jaw movement, joint noise and muscle symptoms, documented for timing, duration, frequency and relation to trauma (CCP p526).",
             "Clinical examination has seven parts: range of motion, auscultation and palpation of each TMJ, load testing, muscle palpation, soft tissue evaluation, periodontal and dental examination, complete occlusal analysis with accurately mounted models (CCP p527).",
             "Average maximal opening is about 50 mm; less than 40 mm suggests limitation; lateral excursions about 9 mm; protrusion about 7 mm (CCP p527).",
             "Deviation from a straight path of opening and closing suggests an intracapsular disorder or masticatory muscle incoordination (CCP p527).",
@@ -683,7 +683,7 @@ CHAPTERS = [
             "Imaging: MRI for soft tissue (articular disc), CT for hard tissue; panoramic radiography for screening only (CCP p529).",
             "Diagnostic strategy: include all potential sources, then systematically exclude the least likely first; maintenance care allows continuing evaluation (CCP p529)."
         ],
-        "clinical_pearl": "If the initial contact in centric relation is not maximum intercuspation, the condyles are directed from a fully seated position to an inferior position in the fossae, which is orthopedic instability; the direction and extent of this accommodation should be measured and recorded at the initial evaluation and checked at later appointments to detect any trend (CCP p528-p529). Patients needing substantial periodontal therapy or with advanced disease may be at increased risk for masticatory system disorders, so the diagnostic process must be thorough for all patients (CCP p529).",
+        "clinical_pearl": "If the initial contact in centric relation is not maximum intercuspation, the condyles are directed from a fully seated position to an inferior position in the fossae, which is orthopedic instability; the direction and extent of this accommodation should be measured and recorded at the initial evaluation and checked at later appointments to detect any trend (CCP p528-529). Patients needing substantial periodontal therapy or with advanced disease may be at increased risk for masticatory system disorders, so the diagnostic process must be thorough for all patients (CCP p529).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -821,7 +821,7 @@ CHAPTERS = [
 
 - A logical extension of the evaluation of teeth and periodontium; **tooth mobility** is assessed in **static and dynamic modes**: pressure with a firm object (visual and tactile; see Chapter 35), and mandibular excursions while maintaining firm contact of opposing teeth.
 - Physical evaluation of teeth and restorations reflects history of **trauma or wear**. Visual observation, **registration with marking paper or wax, and electronic assessment** of tooth contacts in all excursions may reveal disharmonies sufficient to cause orthopedic instability of either TMJ. If teeth are relatively firm, the maxillary and mandibular relationship may influence the direction of condylar movement as soon as tooth contact is made.
-- **Maintaining centric relation:** seat the condyles fully without tooth contact using **bimanual manipulation or a leaf gauge technique**; guide the mandible closed until **first tooth-to-tooth contact**. If that position is also maximum intercuspation, optimum seating is maintained; if not, the condyles are directed to an inferior position, an **orthopedic instability**. Measure and record the **direction and extent of accommodation** at the initial evaluation and check at subsequent appointments `[CCP p528-p529]`.
+- **Maintaining centric relation:** seat the condyles fully without tooth contact using **bimanual manipulation or a leaf gauge technique**; guide the mandible closed until **first tooth-to-tooth contact**. If that position is also maximum intercuspation, optimum seating is maintained; if not, the condyles are directed to an inferior position, an **orthopedic instability**. Measure and record the **direction and extent of accommodation** at the initial evaluation and check at subsequent appointments `[CCP p528-529]`.
 
 **Muscle deprogramming** `[CCP p529]`: to increase reliability of the evaluation
 
@@ -878,7 +878,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Evaluation Flowchart for the Masticatory System",
-                "content": "Draw a flowchart: history (Box 30-2) leads to the seven-part clinical examination (ROM with the 50, 40, 9 and 7 mm values, auscultation, load testing, muscle palpation, soft tissue, periodontal and dental, occlusal analysis with mounted models), then deprogramming and centric relation check, then imaging (MRI, CT, panoramic screen), then diagnostic decision `[CCP p526-p529]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart: history (Box 30-2) leads to the seven-part clinical examination (ROM with the 50, 40, 9 and 7 mm values, auscultation, load testing, muscle palpation, soft tissue, periodontal and dental, occlusal analysis with mounted models), then deprogramming and centric relation check, then imaging (MRI, CT, panoramic screen), then diagnostic decision `[CCP p526-529]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -922,7 +922,7 @@ CHAPTERS = [
             "Sources of tooth mobility? (Answer: Inadequate periodontal support, periodontal inflammation, excessive occlusal loading with adequate periodontium (adaptive mobility) [CCP p528].)",
             "How is tooth contact recorded? (Answer: Visual observation, marking paper or wax, electronic assessment in all excursions [CCP p528].)",
             "How are condyles seated without tooth contact? (Answer: Bimanual manipulation or a leaf gauge technique [CCP p528].)",
-            "What does a first contact other than maximum intercuspation signify? (Answer: The condyles move from the seated position to an inferior position: orthopedic instability; measure and record it [CCP p528-p529].)",
+            "What does a first contact other than maximum intercuspation signify? (Answer: The condyles move from the seated position to an inferior position: orthopedic instability; measure and record it [CCP p528-529].)",
             "How long are cotton rolls used for deprogramming? (Answer: 5 to 15 minutes between the anterior teeth [CCP p529].)",
             "Describe a muscle relaxation occlusal appliance. (Answer: Full arch coverage with contact for at least one cusp or incisal edge of the opposing teeth and immediate posterior disclusion in all excursions [CCP p529].)",
             "Why mount models with a facebow and transfer wafer? (Answer: To relate casts in centric relation by condylar position and reveal a centric relation discrepancy [CCP p529].)",

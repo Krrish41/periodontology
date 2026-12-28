@@ -58,7 +58,7 @@ CHAPTERS = [
                 "content": """- The most critical step is placing the implant in a **"prosthetically driven"** position that restores the natural position and emergence of a tooth. Otherwise function and esthetics are compromised `[CCP p1173]`.
 - **Bone is lost by** periodontal disease, tooth extraction and long-term removable appliances `[CCP p1173]`.
 - **Conventional protocol:** adequate bone, healing of **4 months** (mandible) and **6 months** (maxilla). Newer methods place implants in deficient bone, augment at the same time, or load earlier `[CCP p1173]`.
-- Without regeneration, extraction defects that lack bony walls healed with **fibrous tissue**, soft tissue collapsed, and a removable appliance resorbed the ridge further `[CCP p1173-p1174]`."""
+- Without regeneration, extraction defects that lack bony walls healed with **fibrous tissue**, soft tissue collapsed, and a removable appliance resorbed the ridge further `[CCP p1173-1174]`."""
             },
             {
                 "title": "3. From GTR to GBR",
@@ -106,7 +106,7 @@ CHAPTERS = [
 | **Disadvantage** | If **exposed** it does not heal: contamination, infection, bone loss. Must be removed; early removal gives less bone | **Degrades before** bone is complete; mild inflammation (does not seem to disturb osteogenesis); **pliable**, collapses into the defect |
 | **Improvement** | **Titanium reinforcement:** holds space without graft or tenting | **Cross-linking** of collagen for longer life |
 | **Best use** | Larger or non-space-making sites | Where graft, screws, plates or adjacent bone hold the shape; **small to moderate** defects |
-| **Source** | `[CCP p1174-p1175]` | `[CCP p1175]` |
+| **Source** | `[CCP p1174-1175]` | `[CCP p1175]` |
 
 - Human histology for resorbable membranes was lacking when the chapter was written `[CCP p1175]`."""
             },
@@ -189,7 +189,7 @@ CHAPTERS = [
                     ["**Barrier time**", "As long as wanted", "May end before bone is complete"],
                     ["**Stiffness**", "Good, best with titanium", "Pliable, collapses"],
                     ["**If exposed**", "Must be removed", "Not discussed here"],
-                    ["**Source**", "CCP p1174-p1175", "CCP p1175"]
+                    ["**Source**", "CCP p1174-1175", "CCP p1175"]
                 ]
             },
             {
@@ -234,7 +234,7 @@ CHAPTERS = [
             "Keep incisions remote: releasing cuts at least one tooth away from the graft (CCP p1177).",
             "Raise the flap at least 5 mm beyond the defect and release the periosteum (CCP p1177).",
             "No removable appliance over the wound for 2 weeks or more (CCP p1177).",
-            "Particulate graft revascularizes fast but needs walls or a membrane (CCP p1177-p1178).",
+            "Particulate graft revascularizes fast but needs walls or a membrane (CCP p1177-1178).",
             "Monocortical block: screw fixed, about 6 months, for horizontal defects (CCP p1178).",
             "Fenestration spares the coronal part of the implant; dehiscence includes it (CCP p1180).",
             "Simultaneous placement needs good stability in native bone (CCP p1180).",
@@ -264,7 +264,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Choosing the Method",
-                "content": """- Deficiencies are **horizontal** or **vertical**; both use particulate or monocortical block grafts, with membranes `[CCP p1176-p1177]`. Vertical methods are in the Chapter 78 topics.
+                "content": """- Deficiencies are **horizontal** or **vertical**; both use particulate or monocortical block grafts, with membranes `[CCP p1176-1177]`. Vertical methods are in the Chapter 78 topics.
 
 | Horizontal defect | Management (CCP p1177, p1180) |
 |---|---|
@@ -295,7 +295,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Particulate Bone Graft",
-                "content": """`[CCP p1177-p1178]`
+                "content": """`[CCP p1177-1178]`
 
 - **Advantages:** faster **revascularization**, larger osteoconductive surface, more exposure of growth factors, easier remodeling.
 - **Disadvantage:** no rigid structure; easily displaced in large defects.
@@ -361,7 +361,7 @@ CHAPTERS = [
             {
                 "title": "10. Viva Pearls & Rapid Review",
                 "content": """- Numbers to pair: 5 mm of flap beyond the defect, one tooth away for the releasing cut `[CCP p1177]`.
-- 84.7% and 95% belong to the maxilla and mandible in the dehiscence study `[CCP p1180-p1181]`."""
+- 84.7% and 95% belong to the maxilla and mandible in the dehiscence study `[CCP p1180-1181]`."""
             },
             {
                 "title": "11. Must-Draw Diagram: Fenestration, Dehiscence, Block",
@@ -377,7 +377,7 @@ CHAPTERS = [
                     ["**Rigidity**", "Poor, displaced easily", "Good, screw fixed"],
                     ["**Fixation**", "Membrane with tacks or screws", "Two fixation screws"],
                     ["**Indication**", "Walled defects, dehiscence, fenestration", "Horizontal deficiency"],
-                    ["**Source**", "CCP p1177-p1178", "CCP p1178"]
+                    ["**Source**", "CCP p1177-1178", "CCP p1178"]
                 ]
             },
             {
@@ -423,14 +423,14 @@ CHAPTERS = [
             "Most bone loss after extraction occurs in the first 6 to 24 months (CCP p1181, p1184).",
             "Immediate: at extraction. Delayed: about 2 months. Staged: 4 to 6 months or longer (CCP p1184).",
             "Extract without incisions or buccolingual force to save the labial plate (CCP p1184).",
-            "Immediate placement saves the most time but lacks soft tissue cover (CCP p1184-p1185).",
+            "Immediate placement saves the most time but lacks soft tissue cover (CCP p1184-1185).",
             "Acute or subacute infection contraindicates immediate placement (CCP p1185).",
             "Delayed placement gives soft tissue closure and lets infection resolve (CCP p1185).",
             "Two months of healing hardly changes the bone support (CCP p1185).",
             "Staged placement lets grafted bone become vascularized (CCP p1185).",
             "If little labial bone exists, graft at the time of extraction (CCP p1186)."
         ],
-        "clinical_pearl": "Sound the bone through anesthetized gingiva before you extract. The labial plate decides the plan: thick plate, simple extraction and wait; missing plate, graft on the same day (CCP p1185-p1186).",
+        "clinical_pearl": "Sound the bone through anesthetized gingiva before you extract. The labial plate decides the plan: thick plate, simple extraction and wait; missing plate, graft on the same day (CCP p1185-1186).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -517,14 +517,14 @@ The choice depends on **quantity, quality and support of bone** and on clinician
             },
             {
                 "title": "8. How to Decide",
-                "content": """`[CCP p1185-p1186]`
+                "content": """`[CCP p1185-1186]`
 
 1. After anesthesia, **sound** the bone around the tooth with a periodontal probe.
 2. Confirm after extraction by palpation, probing and direct view.
 3. **Good bone on all surfaces:** simple extraction, **4 to 6 months**, then implant without grafting (except when the labial bone is very thin).
 4. **Little or no labial bone:** **graft at extraction** to hold the ridge.
 
-**Case in Figure 77-2** `[CCP p1182-p1183]`: one patient, two maxillary lateral incisors without facial bone. Tooth #7: DFDBA and ePTFE, implant at 6 months (**staged**). Tooth #10: implant at 2 months with GBR of the dehiscence (**delayed**). Print slip: the legend for part H calls the staged site "delayed"."""
+**Case in Figure 77-2** `[CCP p1182-1183]`: one patient, two maxillary lateral incisors without facial bone. Tooth #7: DFDBA and ePTFE, implant at 6 months (**staged**). Tooth #10: implant at 2 months with GBR of the dehiscence (**delayed**). Print slip: the legend for part H calls the staged site "delayed"."""
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",
@@ -548,7 +548,7 @@ The choice depends on **quantity, quality and support of bone** and on clinician
                     ["**Flap advancement**", "Needed (two-stage implant)", "Not needed", "Not needed"],
                     ["**Main merit**", "Shortest treatment", "Soft tissue closure", "Vascularized bone, ideal position"],
                     ["**Main drawback**", "Later mucogingival surgery", "Limited bone support", "Long time"],
-                    ["**Source**", "CCP p1184-p1185", "CCP p1184-p1185", "CCP p1184-p1185"]
+                    ["**Source**", "CCP p1184-1185", "CCP p1184-1185", "CCP p1184-1185"]
                 ]
             }
         ],

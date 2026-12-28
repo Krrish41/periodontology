@@ -22,8 +22,8 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "Aggressive periodontitis generally affects systemically healthy individuals under 30 years; it is distinguished from chronic periodontitis by age of onset, rapid progression, subgingival flora, altered host immune response and familial aggregation (CCP Reference, p546).",
-            "Localized aggressive periodontitis (LAP) was localized juvenile periodontitis (LJP); generalized aggressive periodontitis (GAP) covers generalized juvenile and rapidly progressive periodontitis (CCP p546; ECP Reference, p284).",
+            "Aggressive periodontitis generally affects systemically healthy individuals under 30 years; it is distinguished from chronic periodontitis by age of onset, rapid progression, subgingival flora, altered host immune response and familial aggregation (CCP p546).",
+            "Localized aggressive periodontitis (LAP) was localized juvenile periodontitis (LJP); generalized aggressive periodontitis (GAP) covers generalized juvenile and rapidly progressive periodontitis (CCP p546; ECP p284).",
             "LAP: localized first molar/incisor presentation with interproximal attachment loss on at least two permanent teeth, one of which is a first molar, involving no more than two teeth other than first molars and incisors (CCP p547; ECP p286).",
             "Striking feature: lack of clinical inflammation despite deep pockets and advanced bone loss, with minimal plaque that rarely mineralizes (CCP p547; ECP p286).",
             "Bone loss is about three to four times faster than in chronic periodontitis (CCP p547; ECP p286).",
@@ -75,7 +75,7 @@ CHAPTERS = [
 **Generalized juvenile periodontitis (ECP)** `[ECP p285]`
 > "destructive periodontitis in individuals under the age of 30 years affecting more than 14 teeth, i.e. generalized to an arch or an entire dentition."
 
-**Change of names** `[CCP p546-p547; ECP p284]`
+**Change of names** `[CCP p546-547; ECP p284]`
 
 | Former name (early-onset periodontitis) | Present name |
 |---|---|
@@ -91,7 +91,7 @@ CHAPTERS = [
 | **1938** | **Wannenmacher** | Incisor-first molar involvement: **parodontitis marginalis progressiva** (ECP: periodontitis marginalis progressiva); ECP adds that he considered it inflammatory | `[CCP p546; ECP p285]` |
 | **1940** | **Thoma and Goldman** | **Paradontosis**; initial abnormality in alveolar bone rather than cementum | `[ECP p285]` |
 | **1942** | **Orban and Weinmann** | **Periodontosis**; three stages from an autopsy case | `[ECP p285]` |
-| **1966 (CCP), 1996 (ECP)** | **World Workshop** | Periodontosis as a degenerative entity **unsubstantiated**; term to be eliminated | `[CCP p546-p547; ECP p285]` |
+| **1966 (CCP), 1996 (ECP)** | **World Workshop** | Periodontosis as a degenerative entity **unsubstantiated**; term to be eliminated | `[CCP p546-547; ECP p285]` |
 | **1967, 1969** | **Chaput et al.; Butler** | Term **juvenile periodontitis** | `[CCP p547; ECP p285]` |
 | **1971** | **Baer** | Definition of juvenile periodontitis | `[CCP p547; ECP p285]` |
 | **1986** | **Genco et al.** | Definition of LJP | `[ECP p285]` |
@@ -130,7 +130,7 @@ CHAPTERS = [
 3. *A. actinomycetemcomitans* may **lose its leukotoxin-producing ability**.
 4. **Defective cementum** (hypoplastic or aplastic), found on exposed roots and also on roots still surrounded by periodontium.
 
-**Clinical findings** `[CCP p547-p548; ECP p286]`
+**Clinical findings** `[CCP p547-548; ECP p286]`
 
 - **Lack of clinical inflammation** despite deep pockets and advanced bone loss.
 - **Minimal plaque**: a thin biofilm that rarely mineralizes to calculus, but often with elevated *A. actinomycetemcomitans* and in some patients *Porphyromonas gingivalis* `[CCP p547]`.
@@ -146,7 +146,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Radiographic and Microscopic Features",
-                "content": """**Radiographic findings** `[CCP p548-p549; ECP p286]`
+                "content": """**Radiographic findings** `[CCP p548-549; ECP p286]`
 
 - **Vertical (angular) bone loss** around first molars and incisors, beginning around puberty in otherwise healthy teenagers: the **classic diagnostic sign**.
 - **Arc-shaped loss of alveolar bone extending from the distal surface of the second premolar to the mesial surface of the second molar.**
@@ -181,7 +181,7 @@ CHAPTERS = [
 - **Little inflammation, little plaque, deep pockets** `[CCP p547]`.
 - **3 to 4 times** faster than chronic `[CCP p547; ECP p286]`.
 - **Arc-shaped** and **mirror-image** loss `[CCP p548; ECP p286]`.
-- **Gottlieb 1923, 1928; Orban and Weinmann 1942; Baer 1971** `[CCP p546-p547; ECP p284-p285]`.
+- **Gottlieb 1923, 1928; Orban and Weinmann 1942; Baer 1971** `[CCP p546-547; ECP p284-285]`.
 - ECP MCQ keys: 1 c, 2 c, 3 d, 4 d, 5 d, 6 a, 7 a, 8 a, 9 c, 10 b `[ECP p291]`. MCQ 1 gives **pathologic migration** as the first clinical sign."""
             },
             {
@@ -199,7 +199,7 @@ CHAPTERS = [
                     ["**Plaque and calculus**", "Minimal; rarely calculus", "Abundant"],
                     ["**Bone defects**", "Wider, angular, arc-shaped", "Horizontal or vertical"],
                     ["**Familial aggregation**", "Characteristic", "No clear determinants"],
-                    ["**Source**", "CCP p546-p549", "CCP p535-p539"]
+                    ["**Source**", "CCP p546-549", "CCP p535-539"]
                 ]
             }
         ],
@@ -214,7 +214,7 @@ CHAPTERS = [
             "Name the three stages of periodontosis. (Answer: Fiber degeneration without inflammation; junctional epithelial proliferation with early inflammation; progressive inflammation with infrabony pockets [ECP p285].)",
             "When was periodontosis rejected? (Answer: 1966 World Workshop in CCP; ECP prints 1996 [CCP p546; ECP p285].)",
             "Most striking clinical feature? (Answer: Lack of clinical inflammation despite deep pockets and advanced bone loss [CCP p547; ECP p286].)",
-            "First clinical sign in the ECP MCQ? (Answer: Pathologic migration [ECP p290-p291].)",
+            "First clinical sign in the ECP MCQ? (Answer: Pathologic migration [ECP p290-291].)",
             "How do the maxillary incisors move? (Answer: Distolabially, with diastema formation [CCP p547; ECP p286].)",
             "Rate of bone loss? (Answer: Three to four times faster than chronic periodontitis [CCP p547; ECP p286].)",
             "Describe the classic radiographic sign. (Answer: Arc-shaped loss from the distal of the second premolar to the mesial of the second molar [CCP p548; ECP p286].)",
@@ -234,7 +234,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "GAP: generalized interproximal attachment loss affecting at least three permanent teeth other than first molars and incisors (CCP Reference, p549; ECP Reference, p288).",
+            "GAP: generalized interproximal attachment loss affecting at least three permanent teeth other than first molars and incisors (CCP p549; ECP p288).",
             "Usually under age 30, but older patients may be affected (CCP p549; ECP p289); ECP also prints puberty to 35 years (p289).",
             "Poor antibody response to the pathogens present, in contrast to LAP (CCP p549; ECP p289).",
             "Destruction is episodic, with quiescence of weeks to months or years (CCP p549).",
@@ -326,7 +326,7 @@ CHAPTERS = [
 | **Severity** | Rapid and severe loss | Episodic |
 | **Radiograph** | Vertical or arc-shaped loss at first molars and incisors | Generalized extensive bone loss |
 
-`[ECP p290 Table 26.2; CCP p547-p549]`
+`[ECP p290 Table 26.2; CCP p547-549]`
 
 - **Answer:** plaque is **minimal** and out of proportion to the destruction. The books: Table 26.2 gives abundant plaque and calculus in GAP `[ECP p290]`, whereas the ECP text `[ECP p288]` and CCP `[CCP p549]` describe minimal or small amounts of plaque inconsistent with destruction.
 - **Answer:** no strong sex difference; do not use sex to diagnose it. The books: ECP finds no sex discrimination in GAP `[ECP p289]`; the U.S. survey in CCP found male teenagers more likely to be affected `[CCP p549]`."""
@@ -341,7 +341,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Must-Draw Diagram: LAP vs GAP Distribution",
-                "content": "Draw two arch charts, one with only first molars and incisors shaded and one with most teeth shaded, and label onset, main organism and antibody response `[CCP p547-p549; ECP p290]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two arch charts, one with only first molars and incisors shaded and one with most teeth shaded, and label onset, main organism and antibody response `[CCP p547-549; ECP p290]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -385,7 +385,7 @@ CHAPTERS = [
             "Finding of Page et al.? (Answer: 25% to 60% osseous destruction in 9 weeks at some sites, none at others [CCP p549].)",
             "Prevalence in U.S. adolescents? (Answer: 0.13% [CCP p549].)",
             "Sri Lankan finding? (Answer: 8% had rapid progression, 0.1 to 1.0 mm loss yearly [CCP p549].)",
-            "Main organism in GAP according to ECP? (Answer: Porphyromonas gingivalis [ECP p289-p290].)",
+            "Main organism in GAP according to ECP? (Answer: Porphyromonas gingivalis [ECP p289-290].)",
             "How much plaque is seen in GAP? (Answer: Minimal, out of proportion to the destruction [ECP p288; CCP p549]; ECP Table 26.2 prints abundant [ECP p290].)"
         ]
     },
@@ -396,14 +396,14 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Four groups: microbiologic, immunologic, genetic, environmental (CCP Reference, p549-p551; ECP Reference, p289-p290).",
+            "Four groups: microbiologic, immunologic, genetic, environmental (CCP p549-551; ECP p289-290).",
             "A. actinomycetemcomitans is implicated as the primary pathogen of LAP; found in about 90% of characteristic lesions (CCP p549).",
             "Virulence factors: leukotoxin, endotoxin, bacteriocin, collagenase, chemotactic inhibition factors (ECP p288).",
             "Bacteria invade connective tissue and reach the bone surface (CCP p550; ECP p289).",
             "HLA A9 and B15 are consistently associated with aggressive periodontitis (CCP p550).",
-            "PMN and monocyte defects in chemotaxis or phagocytosis and killing (CCP p550-p551); about 75% of LAP patients have dysfunctional neutrophils (ECP p289).",
+            "PMN and monocyte defects in chemotaxis or phagocytosis and killing (CCP p550-551); about 75% of LAP patients have dysfunctional neutrophils (ECP p289).",
             "LAP monocytes overproduce PGE2 in response to lipopolysaccharide (CCP p551).",
-            "A major gene with autosomal dominant inheritance is suggested for LAP in U.S. populations (CCP p551; ECP p289-p290).",
+            "A major gene with autosomal dominant inheritance is suggested for LAP in U.S. populations (CCP p551; ECP p289-290).",
             "Smokers with GAP have more affected teeth and more attachment loss (CCP p551; ECP p290)."
         ],
         "clinical_pearl": "A. actinomycetemcomitans is not proof of disease: it is often detected in periodontally healthy subjects and may be part of the normal flora, and some studies could not detect it in LAP (CCP p550). It is unlikely that all patients share the same genetic defect (CCP p551).",
@@ -447,7 +447,7 @@ CHAPTERS = [
                 "title": "3. Microbiologic Factors",
                 "content": """**Organisms detected in LAP** `[CCP p549]`: *A. actinomycetemcomitans, Capnocytophaga* species, *Eikenella corrodens, Prevotella intermedia, Campylobacter rectus*. ECP names two pathogens: ***A. actinomycetemcomitans*** (short, facultatively anaerobic, nonmotile, gram-negative rod) and ***Capnocytophaga*** `[ECP p287]`.
 
-**Evidence for *A. actinomycetemcomitans* as primary pathogen (Tonetti and Mombelli)** `[CCP p549-p550]`
+**Evidence for *A. actinomycetemcomitans* as primary pathogen (Tonetti and Mombelli)** `[CCP p549-550]`
 
 1. High frequency (approximately **90%**) in lesions characteristic of LAP.
 2. Sites with progression often show **elevated levels**.
@@ -474,7 +474,7 @@ CHAPTERS = [
                 "content": """| Defect | Detail | Source |
 |---|---|---|
 | **HLA** | Findings inconsistent for many, but **HLA A9 and B15** consistently associated | `[CCP p550]` |
-| **PMN and monocyte function** | Impaired chemotactic attraction to the site, or impaired phagocytosis and killing; may be **induced by infection or genetic** | `[CCP p550-p551; ECP p288]` |
+| **PMN and monocyte function** | Impaired chemotactic attraction to the site, or impaired phagocytosis and killing; may be **induced by infection or genetic** | `[CCP p550-551; ECP p288]` |
 | **Neutrophil dysfunction in LAP** | About **75%** of patients; decreased chemotactic response to **C5a, FMLP and leukotriene B4**; **40% deficiency of glycoprotein GP110** on the neutrophil surface | `[ECP p289]` |
 | **Hyperresponsive monocytes** | Excess **PGE2** in response to lipopolysaccharide; may increase connective tissue or bone loss | `[CCP p551]` |
 | **Fc gamma RII** | Poorly functional inherited forms of the monocyte receptor for **IgG2** disproportionately present in LAP | `[CCP p551]` |
@@ -486,7 +486,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Genetic and Environmental Factors",
-                "content": """**Genetic** `[CCP p551; ECP p289-p290]`
+                "content": """**Genetic** `[CCP p551; ECP p289-290]`
 
 - **Familial pattern** of alveolar bone loss; no specific genes yet identified.
 - Segregational and linkage analyses suggest a **major gene** in LAP with **autosomal dominant** inheritance in U.S. populations; most studies were in African American families, so other modes may exist elsewhere.
@@ -509,11 +509,11 @@ CHAPTERS = [
 - **PGE2** hyperresponse to LPS `[CCP p551]`.
 - **IgG2** is the protective antibody `[CCP p551; ECP p289]`.
 - **Autosomal dominant** major gene `[CCP p551]`.
-- ECP MCQ 2 and 10 keys: **neutrophil chemotactic defect** `[ECP p290-p291]`."""
+- ECP MCQ 2 and 10 keys: **neutrophil chemotactic defect** `[ECP p290-291]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Pathogenesis of Aggressive Periodontitis",
-                "content": "Draw a flowchart: genetic predisposition giving PMN chemotactic defect and hyperresponsive monocytes; colonization by A. actinomycetemcomitans with its virulence factors; tissue invasion; rapid attachment and bone loss; smoking as a modifier `[CCP p549-p551; ECP p288-p290]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart: genetic predisposition giving PMN chemotactic defect and hyperresponsive monocytes; colonization by A. actinomycetemcomitans with its virulence factors; tissue invasion; rapid attachment and bone loss; smoking as a modifier `[CCP p549-551; ECP p288-290]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -525,13 +525,13 @@ CHAPTERS = [
                     ["**Disease activity**", "Elevated at progressing sites", "No significant association in another study"],
                     ["**Host**", "Raised serum antibody", "Often found in healthy subjects"],
                     ["**Treatment**", "Load reduction matches clinical success", "Not stated"],
-                    ["**Source**", "CCP p549-p550", "CCP p550"]
+                    ["**Source**", "CCP p549-550", "CCP p550"]
                 ]
             }
         ],
         "must_draw": "Pathogenesis flowchart linking genetic predisposition, PMN and monocyte defects, A. actinomycetemcomitans virulence and rapid bone loss.",
         "viva_questions": [
-            "Name the four groups of risk factors. (Answer: Microbiologic, immunologic, genetic, environmental [CCP p549-p551].)",
+            "Name the four groups of risk factors. (Answer: Microbiologic, immunologic, genetic, environmental [CCP p549-551].)",
             "Primary pathogen of LAP? (Answer: A. actinomycetemcomitans [CCP p549; ECP p289].)",
             "How often is it found in LAP lesions? (Answer: Approximately 90% [CCP p549].)",
             "Describe the organism. (Answer: Short, facultatively anaerobic, nonmotile, gram-negative rod [ECP p287].)",
@@ -557,7 +557,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "7 min read",
         "key_points": [
-            "Prognosis is no longer considered poor for patients with aggressive periodontitis (ECP Reference, p288).",
+            "Prognosis is no longer considered poor for patients with aggressive periodontitis (ECP p288).",
             "Past treatments: extraction (with third molar transplantation), standard periodontal therapy, antibiotic therapy (ECP p288).",
             "Current approach: systemic tetracycline hydrochloride 250 mg qid for at least a week with local mechanical therapy (ECP p288).",
             "Alternative: doxycycline 100 mg/day; chlorhexidine rinses should be prescribed (ECP p288).",

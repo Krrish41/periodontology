@@ -23,9 +23,9 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "A flap is a section of gingiva and/or mucosa surgically separated from underlying tissue to give visibility of and access to bone and root (CCP Reference, p966; ECP Reference, p402).",
-            "Three bases of classification: bone exposure, placement after surgery, management of the papilla (CCP p966; ECP p402-p403).",
-            "Full-thickness (mucoperiosteal) flap includes the periosteum; used when resective osseous surgery is planned (CCP p966; ECP p402-p403).",
+            "A flap is a section of gingiva and/or mucosa surgically separated from underlying tissue to give visibility of and access to bone and root (CCP p966; ECP p402).",
+            "Three bases of classification: bone exposure, placement after surgery, management of the papilla (CCP p966; ECP p402-403).",
+            "Full-thickness (mucoperiosteal) flap includes the periosteum; used when resective osseous surgery is planned (CCP p966; ECP p402-403).",
             "Partial-thickness (mucosal, split-thickness) flap leaves connective tissue and periosteum on the bone (CCP p966; ECP p402).",
             "Use partial thickness for thin crestal bone, dehiscence and fenestration (CCP p966; ECP p403).",
             "Palatal flaps cannot be displaced: the palate has no unattached gingiva (CCP p966; ECP p403).",
@@ -50,7 +50,7 @@ CHAPTERS = [
 
 ### Brief Answers (2-3 marks)
 
-1. In periodontal flap most important factor to be considered is: `[ECP p416-p417 MCQ 3, key (c) amount of attached gingiva]`
+1. In periodontal flap most important factor to be considered is: `[ECP p416-417 MCQ 3, key (c) amount of attached gingiva]`
 2. Lateral repositioning flap is done for: `[ECP p417 MCQ 6, key (a) gingival recession]`
 3. Mucoperiosteal versus mucosal flap. (Predicted)
 4. Why can a palatal flap not be displaced? (Predicted)"""
@@ -79,7 +79,7 @@ CHAPTERS = [
 
 - To **open the pocket area** and remove all irritants from the tooth surface.
 - To **eliminate or reduce** the pocket.
-- The deeper the pocket, the harder the access: more surface to scale, root irregularities and furcation involvement. Resecting (gingivectomy) or displacing (flap) the soft tissue wall solves this `[ECP p401-p402]`.
+- The deeper the pocket, the harder the access: more surface to scale, root irregularities and furcation involvement. Resecting (gingivectomy) or displacing (flap) the soft tissue wall solves this `[ECP p401-402]`.
 
 **Indications and objectives of flap surgery** `[ECP p402]`
 
@@ -95,7 +95,7 @@ CHAPTERS = [
 | **What is reflected** | All soft tissue **including the periosteum** | Only **epithelium and a layer of connective tissue** |
 | **Bone** | Exposed | Covered by connective tissue and periosteum |
 | **Indication** | **Resective osseous surgery** | Flap to be placed **apically**; bone not to be exposed; thin crestal bone; **dehiscence, fenestration** |
-| **Source** | `[CCP p966]`, `[ECP p402-p403]` | `[CCP p966]`, `[ECP p402-p403]` |
+| **Source** | `[CCP p966]`, `[ECP p402-403]` | `[CCP p966]`, `[ECP p402-403]` |
 
 **Is it wise to uncover bone?** `[CCP p966]`
 
@@ -135,7 +135,7 @@ CHAPTERS = [
 
 - To displace a flap, the **attached gingiva must be totally separated** from the bone so that the unattached portion can move `[CCP p966]`.
 - **Palatal flaps cannot be displaced**: there is no unattached gingiva `[CCP p966]`, `[ECP p403]`.
-- **Apically displaced flap:** keeps the outer part of the pocket wall and turns it into **attached gingiva**. It both eliminates the pocket and **widens attached gingiva** `[CCP p966-p967]`."""
+- **Apically displaced flap:** keeps the outer part of the pocket wall and turns it into **attached gingiva**. It both eliminates the pocket and **widens attached gingiva** `[CCP p966-967]`."""
             },
             {
                 "title": "7. Classification by Papilla, and Flap Design",
@@ -176,7 +176,7 @@ CHAPTERS = [
                     ["**Dissection**", "Blunt, periosteal elevator", "Sharp, scalpel"],
                     ["**Main use**", "Resective osseous surgery", "Apical placement, dehiscence, fenestration"],
                     ["**Blood supply to flap**", "Significant", "Decreased"],
-                    ["**Source**", "`[CCP p966, p970; ECP p402-p403]`", "`[CCP p966, p970; ECP p402-p403]`"]
+                    ["**Source**", "`[CCP p966, p970; ECP p402-403]`", "`[CCP p966, p970; ECP p402-403]`"]
                 ]
             },
             {
@@ -194,7 +194,7 @@ CHAPTERS = [
         "must_draw": "Full-thickness flap with periosteum lifted, beside a partial-thickness flap with periosteum left on bone.",
         "viva_questions": [
             "Define a periodontal flap. (Answer: A section of gingiva and/or mucosa surgically separated from the underlying tissues to provide visibility of and access to the bone and root surface [CCP p966; ECP p402].)",
-            "Name the three bases of flap classification. (Answer: Bone exposure, placement after surgery and management of the papilla [CCP p966; ECP p402-p403].)",
+            "Name the three bases of flap classification. (Answer: Bone exposure, placement after surgery and management of the papilla [CCP p966; ECP p402-403].)",
             "What does a full-thickness flap contain? (Answer: All the soft tissue, including the periosteum [CCP p966; ECP p402].)",
             "What does a partial-thickness flap contain? (Answer: Epithelium and a layer of connective tissue only [CCP p966; ECP p402].)",
             "When is a full-thickness flap indicated? (Answer: When resective osseous surgery is planned [CCP p966; ECP p403].)",
@@ -218,7 +218,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "Horizontal incisions: internal bevel (first), crevicular (second) and interdental (third) (CCP Reference, p968-p969; ECP Reference, p403-p404).",
+            "Horizontal incisions: internal bevel (first), crevicular (second) and interdental (third) (CCP p968-969; ECP p403-404).",
             "The internal bevel incision removes the pocket lining, conserves the outer gingiva and leaves a thin flap margin (CCP p968; ECP p404).",
             "It is also called the first incision or reverse bevel incision (CCP p969; ECP p404).",
             "First and second incisions form a V-shaped wedge of inflamed tissue ending at or near the crest (CCP p969; ECP p404).",
@@ -250,7 +250,7 @@ CHAPTERS = [
                 "title": "2. Overview of Incisions",
                 "content": """| Flap | Incisions | Source |
 |---|---|---|
-| **Conventional** | Horizontal: internal bevel, crevicular, interdental. Vertical: oblique releasing | `[CCP p968-p970]`, `[ECP p403]` |
+| **Conventional** | Horizontal: internal bevel, crevicular, interdental. Vertical: oblique releasing | `[CCP p968-970]`, `[ECP p403]` |
 | **Papilla preservation** | Crevicular, with **no incisions across the interdental papilla** | `[ECP p403]` |
 
 - **Horizontal incisions** run along the gingival margin in a mesial or distal direction `[CCP p968]`."""
@@ -297,7 +297,7 @@ CHAPTERS = [
                 "content": """1. A **periosteal elevator** enters the internal bevel incision and separates the flap from bone. This exposes the apical end of the first incision `[CCP p969]`.
 2. The **Orban knife** separates the **collar of gingiva**, facially, lingually and **interdentally**, joining the facial and lingual segments `[CCP p969]`, `[ECP p404]`.
 3. A **curette or large scaler (U15/30)** removes the freed tissue `[CCP p969]`, `[ECP p404]`.
-4. Curette the remaining connective tissue in the osseous lesion so that the **whole root and adjacent bone** can be seen `[CCP p969-p970]`."""
+4. Curette the remaining connective tissue in the osseous lesion so that the **whole root and adjacent bone** can be seen `[CCP p969-970]`."""
             },
             {
                 "title": "6. Vertical (Oblique Releasing) Incisions",
@@ -342,7 +342,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Must-Draw Diagram: The Three Incisions",
-                "content": "Draw a tooth, pocket and crest with the first, second and third incisions numbered, and correct and incorrect vertical incisions `[CCP p969-p970]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a tooth, pocket and crest with the first, second and third incisions numbered, and correct and incorrect vertical incisions `[CCP p969-970]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -355,13 +355,13 @@ CHAPTERS = [
                     ["**Ends at**", "At or near the crest", "Crest of the bone", "Frees the collar between teeth"],
                     ["**Blade (CCP)**", "#11 or #15", "#12D", "Orban knife"],
                     ["**Blade (ECP)**", "No. 15 and No. 12", "No. 12B", "Orban knife"],
-                    ["**Source**", "`[CCP p968-p969; ECP p404]`", "`[CCP p969; ECP p404]`", "`[CCP p969; ECP p404]`"]
+                    ["**Source**", "`[CCP p968-969; ECP p404]`", "`[CCP p969; ECP p404]`", "`[CCP p969; ECP p404]`"]
                 ]
             }
         ],
         "must_draw": "Three numbered horizontal incisions on a tooth section, with correct and incorrect vertical incisions.",
         "viva_questions": [
-            "Name the three horizontal incisions in order. (Answer: Internal bevel, crevicular and interdental [CCP p968-p969; ECP p403].)",
+            "Name the three horizontal incisions in order. (Answer: Internal bevel, crevicular and interdental [CCP p968-969; ECP p403].)",
             "Give two other names for the internal bevel incision. (Answer: First incision and reverse bevel incision [CCP p969; ECP p404].)",
             "Why is it called reverse bevel? (Answer: Its bevel is opposite to the gingivectomy incision [CCP p969].)",
             "List the three objectives of the internal bevel incision. (Answer: Removes the pocket lining, conserves the outer gingiva and gives a sharp, thin margin [CCP p968; ECP p404].)",
@@ -387,8 +387,8 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Sutures hold the flap in position until healing no longer needs them (CCP Reference, p971).",
-            "Use the smallest needle and suture, take an adequate bite, stay in keratinized tissue, use the fewest sutures (ECP Reference, p378).",
+            "Sutures hold the flap in position until healing no longer needs them (CCP p971).",
+            "Use the smallest needle and suture, take an adequate bite, stay in keratinized tissue, use the fewest sutures (ECP p378).",
             "Monofilament avoids the wicking effect of braided sutures (CCP p971).",
             "Plain gut lasts 30 days, chromic gut 45 to 60 days (CCP p971).",
             "The needle enters at right angles, at least 2 to 3 mm from the incision; the knot never lies over the incision (CCP p971).",
@@ -511,7 +511,7 @@ CHAPTERS = [
 |---|---|---|---|
 | **Direct loop** | Outer surface of first flap, **undersurface** of the opposite flap, back, tie | Better papillary closure; **bone grafts**; close apposition of scalloped incisions | `[CCP p972]`, `[ECP p380]` |
 | **Figure-eight** | Outer surface of first flap, **outer surface** of the opposite flap, back, tie. **Thread lies between the flaps** | Flaps **not in close apposition**: apical position or nonscalloped incisions. Simpler | `[CCP p972]`, `[ECP p380]` |
-| **Sling** | Engage the flap, encircle the tooth, engage the next interdental area of the same flap, return, tie | Flap on **one surface** of a tooth, two interdental spaces | `[CCP p972-p973]` |
+| **Sling** | Engage the flap, encircle the tooth, engage the next interdental area of the same flap, return, tie | Flap on **one surface** of a tooth, two interdental spaces | `[CCP p972-973]` |
 | **Horizontal mattress** | In **7-8 mm** apical at the mesiobuccal line angle, out **4-5 mm** through the epithelialized surface at the distobuccal line angle; repeat lingually; tie buccally | **Diastemata, wide** interdental spaces; holds the papilla snugly on bone | `[CCP p973]`, `[ECP p381]` |
 | **Vertical mattress** | In about **7 mm** apical to the papilla tip, out **2-3 mm** from the tip; repeat lingually; tie buccally | Listed as an interrupted type | `[ECP p381]` |
 
@@ -544,7 +544,7 @@ CHAPTERS = [
 
 - **Use:** both facial and lingual flaps over **many teeth**. Especially apt in the **maxilla**: palatal gingiva is attached and fibrous, facial tissue thinner and mobile `[CCP p973]`.
 - **Advantage:** flaps are tied to the **teeth, not to each other**. They buckle less and the forces are better distributed `[CCP p971, p973]`.
-- **Continuous mattress** (horizontal or vertical): the same path, with a mattress bite at each papilla `[ECP p384-p385]`; CCP uses it for diastemata and wide spaces `[CCP p973-p974]`."""
+- **Continuous mattress** (horizontal or vertical): the same path, with a mattress bite at each papilla `[ECP p384-385]`; CCP uses it for diastemata and wide spaces `[CCP p973-974]`."""
             },
             {
                 "title": "9. Points to Watch",
@@ -553,7 +553,7 @@ CHAPTERS = [
 | **Gut** | Monofilament `[CCP p971]` | Listed as natural absorbable; filament type not stated `[ECP p378]` |
 | **Absorbable list** | Adds polyglecaprone `[CCP p971]` | Adds collagen and polyglactin `[ECP p378]` |
 | **Vicryl** | Placed under polyglycolic `[CCP p971]` | Polyglactin listed separately `[ECP p378]` |
-| **Sling suture** | Single interrupted sling described `[CCP p972-p973]` | Only continuous papillary sling listed `[ECP p379]` |
+| **Sling suture** | Single interrupted sling described `[CCP p972-973]` | Only continuous papillary sling listed `[ECP p379]` |
 
 - **MCQ 3** `[ECP p388]` asks for the false statement and keys **(d)**, needle grasped two-thirds from the swaged area to the tip. Option (a), "knot tied tightly", also disagrees with the text, which says the knot should not be too tight `[ECP p378]`."""
             },
@@ -566,7 +566,7 @@ CHAPTERS = [
             },
             {
                 "title": "11. Must-Draw Diagram: Loop, Figure-Eight, Sling and Periosteal Sutures",
-                "content": "Draw the direct loop and figure-eight in section, and the sling and mattress from the facial side `[CCP p972-p975]`, `[ECP p380-p385]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the direct loop and figure-eight in section, and the sling and mattress from the facial side `[CCP p972-975]`, `[ECP p380-385]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -624,7 +624,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "6 min read",
         "key_points": [
-            "Up to 24 hours: a blood clot joins the flap to tooth or bone (CCP Reference, p975; ECP Reference, p414-p416).",
+            "Up to 24 hours: a blood clot joins the flap to tooth or bone (CCP p975; ECP p414-416).",
             "1 to 3 days: the space thins and epithelial cells migrate over the flap border (CCP p975; ECP p415).",
             "1 week: epithelial attachment by hemidesmosomes and a basal lamina; clot replaced by granulation tissue (CCP p975; ECP p416).",
             "2 weeks: collagen fibers appear parallel to the tooth; union still weak (CCP p975; ECP p416).",
@@ -633,7 +633,7 @@ CHAPTERS = [
             "Bone repair peaks at 3 to 4 weeks (CCP p976).",
             "Interdental cancellous bone is fully restored; thin radicular bone loses marginal height (CCP p976)."
         ],
-        "clinical_pearl": "At 2 weeks the gingiva may look almost normal, but its union with the tooth is still weak because the collagen is immature (CCP p975-p976; ECP p416).",
+        "clinical_pearl": "At 2 weeks the gingiva may look almost normal, but its union with the tooth is still weak because the collagen is immature (CCP p975-976; ECP p416).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -655,7 +655,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Timeline of Healing",
-                "content": """`[CCP p975-p976]`, `[ECP p414-p416]`
+                "content": """`[CCP p975-976]`, `[ECP p414-416]`
 
 | Time | Events |
 |---|---|
@@ -694,13 +694,13 @@ CHAPTERS = [
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
-                "content": """- **Day, week, month:** clot, attachment, crevice `[CCP p975-p976]`.
+                "content": """- **Day, week, month:** clot, attachment, crevice `[CCP p975-976]`.
 - Resorption peaks at **4 to 6 days**; repair peaks at **3 to 4 weeks** `[CCP p976]`.
 - Success depends most on **postoperative plaque control** `[ECP p417 MCQ 4]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Healing Timeline",
-                "content": "Draw two parallel timelines, soft tissue above and bone below, from day 0 to 1 month `[CCP p975-p976]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two parallel timelines, soft tissue above and bone below, from day 0 to 1 month `[CCP p975-976]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -718,12 +718,12 @@ CHAPTERS = [
         "must_draw": "Two parallel timelines, soft tissue and bone, from day 0 to 1 month.",
         "viva_questions": [
             "What joins the flap to the tooth in the first 24 hours? (Answer: A blood clot [CCP p975; ECP p414].)",
-            "What is in the clot? (Answer: Fibrin, polymorphonuclear leukocytes, erythrocytes and cell debris [CCP p975; ECP p414-p415].)",
+            "What is in the clot? (Answer: Fibrin, polymorphonuclear leukocytes, erythrocytes and cell debris [CCP p975; ECP p414-415].)",
             "When do epithelial cells reach the tooth? (Answer: 1 to 3 days [CCP p975].)",
             "What is the epithelial attachment at 1 week made of? (Answer: Hemidesmosomes and a basal lamina [CCP p975; ECP p416].)",
             "From where does the granulation tissue come? (Answer: Gingival connective tissue, bone marrow and periodontal ligament [CCP p975; ECP p416].)",
             "How do collagen fibers lie at 2 weeks? (Answer: Parallel to the tooth surface [CCP p975; ECP p416].)",
-            "Why is union weak at 2 weeks? (Answer: The collagen fibers are immature [CCP p975-p976; ECP p416].)",
+            "Why is union weak at 2 weeks? (Answer: The collagen fibers are immature [CCP p975-976; ECP p416].)",
             "When is the crevice fully epithelialized? (Answer: 1 month [CCP p976; ECP p416].)",
             "When does superficial bone necrosis occur? (Answer: 1 to 3 days [CCP p976; ECP p416].)",
             "When does osteoclastic resorption peak? (Answer: 4 to 6 days [CCP p976; ECP p416].)",

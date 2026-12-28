@@ -18,14 +18,14 @@ CHAPTERS = [
         "category": "Gingival Diseases",
         "reading_time": "16 min read",
         "key_points": [
-            "GCF is an inflammatory exudate, not a continuous transudate; in strictly normal gingiva little or no fluid can be collected (CCP Reference, p384). Brill first called it a \"transudate\" (CCP p384).",
+            "GCF is an inflammatory exudate, not a continuous transudate; in strictly normal gingiva little or no fluid can be collected (CCP p384). Brill first called it a \"transudate\" (CCP p384).",
             "Brill and Krasse (1950s): fluorescein injected intramuscularly in dogs was recovered on filter paper strips in the sulcus within 3 minutes (CCP p384).",
-            "Collection: absorbing paper strips (intrasulcular, Brill technique; extrasulcular, Loe and Holm-Pedersen), twisted threads (Weinstein), micropipettes (capillarity), crevicular washings (CCP p385; ECP Reference, p190-p192).",
-            "Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-p386); total 0.5-2.4 mL per day (ECP p189).",
+            "Collection: absorbing paper strips (intrasulcular, Brill technique; extrasulcular, Loe and Holm-Pedersen), twisted threads (Weinstein), micropipettes (capillarity), crevicular washings (CCP p385; ECP p190-192).",
+            "Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-386); total 0.5-2.4 mL per day (ECP p189).",
             "Sulcular epithelium is permeable to substances up to 1000 kD; the route is intercellular (CCP p385). Intercellular spaces are 18% of JE and 12% of outer sulcular epithelium volume (ECP p189).",
             "GCF glucose is 3 to 4 times serum glucose; total protein is much less than serum; more than 40 compounds analysed (CCP p386).",
             "GCF rises with inflammation, coarse food, brushing, ovulation, pregnancy, hormonal contraceptives, smoking and after periodontal surgery; it is NOT increased by trauma from occlusion (CCP p387).",
-            "Tetracyclines concentrate in GCF over serum (Bader and Goldhaber); about five times serum level (ECP p195-p196)."
+            "Tetracyclines concentrate in GCF over serum (Bader and Goldhaber); about five times serum level (ECP p195-196)."
         ],
         "clinical_pearl": "GCF is the vehicle that carries systemic tetracycline into the pocket at higher concentration than serum, and the medium that host-response diagnostic tests sample: that is why its collection method (intrasulcular strips irritate, extrasulcular do not) matters in every study.",
         "sections": [
@@ -55,7 +55,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Definitions & Terminology",
-                "content": """**Gingival sulcus** `[ECP p188-p189]`
+                "content": """**Gingival sulcus** `[ECP p188-189]`
 > "The gingival sulcus is the shallow crevice or space around the tooth, bounded by the surface of the tooth on one side and the epithelium lining the free margin of the gingiva, on the other."
 
 **Nature of GCF** `[CCP p384]`
@@ -109,7 +109,7 @@ CHAPTERS = [
 - Tracers that penetrate: **fluorescein** (Brill and Krasse), **India ink**, **saccharated iron oxide**; also **albumin, endotoxin, thymidine, histamine, phenytoin and horseradish peroxidase** `[CCP p385]`.
 - These indicate permeability to substances with a molecular weight of **up to 1000 kD** `[CCP p385]`.
 - **Squier and Johnson:** the mechanism is intercellular movement of molecules and ions along intercellular spaces; such substances do not traverse cell membranes `[CCP p385]`.
-- Intercellular spaces form **18%** of JE volume and **12%** of outer sulcular epithelium volume; barriers are the **intercellular junctions** and especially the **basement membrane** `[ECP p189-p190]`.
+- Intercellular spaces form **18%** of JE volume and **12%** of outer sulcular epithelium volume; barriers are the **intercellular junctions** and especially the **basement membrane** `[ECP p189-190]`.
 - Inflammation enlarges the intercellular spaces and partially destroys the basal membrane, letting foreign substances pass inward `[ECP p190]`.
 - **Hyaluronidase** and **collagenase** alter permeability and can penetrate even intact JE and sulcular epithelium; **ascorbic acid deficiency** may also alter permeability, letting histamine, leucine, thymidine, phenytoin, peroxidase, albumin, dextran, carbon particles and endotoxins pass from sulcus into connective tissue `[ECP p190]`.
 - Conclusion: the sulcular epithelia are a **relative barrier**; plaque components of relatively high molecular weight could pass into the gingival connective tissue `[ECP p190]`."""
@@ -130,7 +130,7 @@ CHAPTERS = [
 
 ECP states the extracrevicular strip technique "has subsequently never been used" `[ECP p190]`, while CCP presents the Loe and Holm-Pedersen extrasulcular placement as the way to minimise irritation `[CCP p385]`. **Answer: the extrasulcular strip irritates least; the intrasulcular strip is the one in common use.**
 
-**Advantages and disadvantages** `[ECP p191-p192]`
+**Advantages and disadvantages** `[ECP p191-192]`
 
 | Method | Advantages | Disadvantages |
 |---|---|---|
@@ -143,7 +143,7 @@ ECP states the extracrevicular strip technique "has subsequently never been used
                 "content": """**Ways to evaluate the wetted strip** `[CCP p385; ECP p190]`
 1. **Ninhydrin staining:** wetted area made visible and measured planimetrically on an enlarged photograph, or with a magnifying glass or microscope (CCP). Egelberg and Attstrom: **0.2% alcoholic ninhydrin** (blue or purple), measured with transparent scale, calipers or calibrated magnifier (ECP).
 2. **Weighing the strip** before and immediately after collection, in a sealed microcentrifugation plastic tube `[ECP p190]`.
-3. **Electronic: Periotron** (Harco Electronics, Winnipeg) measuring fluid on a "blotter" (Periopaper); strip wetness affects current flow and gives a digital readout. In vitro, ninhydrin and electronic methods showed **no significant difference** `[CCP p385]`. ECP: **HAR-8000** has upper and lower jaws that close on the strip; **HAR-6000** is the latest and more sensitive to small volumes `[ECP p190-p191]`.
+3. **Electronic: Periotron** (Harco Electronics, Winnipeg) measuring fluid on a "blotter" (Periopaper); strip wetness affects current flow and gives a digital readout. In vitro, ninhydrin and electronic methods showed **no significant difference** `[CCP p385]`. ECP: **HAR-8000** has upper and lower jaws that close on the strip; **HAR-6000** is the latest and more sensitive to small volumes `[ECP p190-191]`.
 
 **Translation of Periotron readings** `[ECP p191, Table 16.2]` (units as printed)
 
@@ -157,8 +157,8 @@ ECP states the extracrevicular strip technique "has subsequently never been used
 **Quantities**
 
 - **Cimasoni:** a strip **1.5 mm wide** inserted **1 mm** into the sulcus of slightly inflamed gingiva absorbs about **0.1 mg of GCF in 3 minutes** `[CCP p385]`.
-- **Challacombe (isotope dilution),** volunteers with mean gingival index below 1: mean GCF volume in proximal spaces of **molars 0.43-1.56 microlitres** `[CCP p385-p386; ECP p192]`; anterior teeth **0.24-0.43 microlitres per tooth** `[ECP p192]`.
-- Daily amount for the whole mouth: **0.5-2.4 mL per day** `[ECP p189]`. The same book prints microlitres per day on two other pages, once as Challacombe's amount `[ECP p191-p192]`; that is a slip of the unit.
+- **Challacombe (isotope dilution),** volunteers with mean gingival index below 1: mean GCF volume in proximal spaces of **molars 0.43-1.56 microlitres** `[CCP p385-386; ECP p192]`; anterior teeth **0.24-0.43 microlitres per tooth** `[ECP p192]`.
+- Daily amount for the whole mouth: **0.5-2.4 mL per day** `[ECP p189]`. The same book prints microlitres per day on two other pages, once as Challacombe's amount `[ECP p191-192]`; that is a slip of the unit.
 
 **Answer:** the unit is **mL per day**. ECP prints it correctly in its Points to remember `[ECP p189]`; the "µL/day" on `[ECP p191, p192]` is a unit slip, since one molar site alone holds up to 1.56 µL."""
             },
@@ -197,7 +197,7 @@ Acid phosphatase; alkaline phosphatase; aminopeptidases; chondroitin sulfatase; 
             },
             {
                 "title": "8. ECP Table 16.4: Source, Action and Correlation with Disease Activity",
-                "content": """Reproduced as printed `[ECP p193-p195]` (page 193 checked as an image; the action column is printed exactly as in the book).
+                "content": """Reproduced as printed `[ECP p193-195]` (page 193 checked as an image; the action column is printed exactly as in the book).
 
 | Component | Source | Action | Correlation with disease activity |
 |---|---|---|---|
@@ -268,7 +268,7 @@ ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a 
                 "title": "11. Drugs in GCF",
                 "content": """- Drugs excreted through GCF may be used advantageously in periodontal therapy `[CCP p387]`.
 - **Bader and Goldhaber** (dogs; ECP dates it **1966**): tetracyclines are excreted through GCF; intravenous tetracycline rapidly emerges in the sulcus `[CCP p387; ECP p195]`.
-- Tetracyclines are concentrated in GCF compared with serum `[CCP p387]`; ECP: concentration about **five times higher** than serum `[ECP p195-p196]`.
+- Tetracyclines are concentrated in GCF compared with serum `[CCP p387]`; ECP: concentration about **five times higher** than serum `[ECP p195-196]`.
 - **Metronidazole** has been detected in human GCF `[CCP p387]`. ECP adds **minocycline, erythromycin, clindamycin** and metronidazole `[ECP p196]`."""
             },
             {
@@ -278,7 +278,7 @@ ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a 
 - Permeability up to **1000 kD** `[CCP p385]`.
 - **0.1 mg** in **3 minutes** (Cimasoni) `[CCP p385]`.
 - GCF glucose **3-4 times** serum `[CCP p386]`.
-- **IgG** predominates in GCF; **IgA** in saliva `[CCP p389; ECP p196-p197]`.
+- **IgG** predominates in GCF; **IgA** in saliva `[CCP p389; ECP p196-197]`.
 - Flow peaks toward **10 PM** `[CCP p387]`.
 - Trauma from occlusion does **not** increase GCF `[CCP p387]`."""
             },
@@ -305,7 +305,7 @@ ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a 
                     ["**Predominant immunoglobulin**", "IgG (with complement and PMNs)", "Secretory IgA"],
                     ["**Contribution**", "Most of the IgG, complement and PMNs", "All the secretory IgA, lesser IgG and IgM, from major and minor glands; synthesized locally"],
                     ["**Main cells**", "PMNs (91.2-91.5%)", "All forms of leukocytes, mainly PMNs (orogranulocytes)"],
-                    ["**Source**", "CCP p388-p389", "CCP p389-p390"]
+                    ["**Source**", "CCP p388-389", "CCP p389-390"]
                 ]
             }
         ],
@@ -321,7 +321,7 @@ ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a 
             "Periotron reading for severe inflammation? (Answer: 81-200, gingival index 3 [ECP p191 Table 16.2].)",
             "Ninhydrin concentration used to stain strips? (Answer: 0.2% alcoholic ninhydrin, Egelberg and Attstrom [ECP p190].)",
             "How much GCF does a 1.5 mm strip absorb in 3 minutes? (Answer: About 0.1 mg, in slightly inflamed gingiva, Cimasoni [CCP p385].)",
-            "Mean GCF volume in molar proximal spaces? (Answer: 0.43-1.56 microlitres, Challacombe isotope dilution [CCP p385-p386].)",
+            "Mean GCF volume in molar proximal spaces? (Answer: 0.43-1.56 microlitres, Challacombe isotope dilution [CCP p385-386].)",
             "Up to what molecular weight can substances pass the sulcular epithelium? (Answer: 1000 kD [CCP p385].)",
             "Route of penetration through intact epithelium? (Answer: Intercellular spaces, without crossing cell membranes; Squier and Johnson [CCP p385].)",
             "What fraction of JE volume is intercellular space? (Answer: 18%; outer sulcular epithelium 12% [ECP p189].)",
@@ -331,7 +331,7 @@ ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a 
             "Which GCF constituent falls as inflammation rises? (Answer: Urea [ECP p193 Table 16.4].)",
             "Does trauma from occlusion increase GCF? (Answer: No [CCP p387].)",
             "Circadian pattern of GCF? (Answer: Increases from 6 AM to 10 PM, decreases afterward [CCP p387].)",
-            "Which antibiotic concentrates in GCF? (Answer: Tetracycline, about five times serum; Bader and Goldhaber [CCP p387; ECP p195-p196].)",
+            "Which antibiotic concentrates in GCF? (Answer: Tetracycline, about five times serum; Bader and Goldhaber [CCP p387; ECP p195-196].)",
             "Predominant immunoglobulin in GCF? (Answer: IgG [CCP p389; ECP p197].)",
             "pH of GCF? (Answer: About 7.54-7.89 [ECP p190].)",
             "Which interferon in GCF may be protective? (Answer: Interferon-alpha, inhibiting IL-1 beta bone resorption [CCP p387].)"
@@ -344,9 +344,9 @@ ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a 
         "category": "Gingival Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Defense mechanisms are nonspecific, or specific to antigens that stimulate the immune system (ECP Reference, p187).",
+            "Defense mechanisms are nonspecific, or specific to antigens that stimulate the immune system (ECP p187).",
             "JE turnover is estimated at 50 to 100 times faster than oral epithelium; Langerhans cells and Odland bodies add to gingival defense (ECP p187).",
-            "Leukocytes in healthy sulci: 91.2-91.5% PMNs and 8.5-8.8% mononuclear cells (58% B, 24% T lymphocytes, 18% mononuclear phagocytes); the T:B ratio reverses from about 3:1 in blood to about 1:3 in GCF (CCP Reference, p388).",
+            "Leukocytes in healthy sulci: 91.2-91.5% PMNs and 8.5-8.8% mononuclear cells (58% B, 24% T lymphocytes, 18% mononuclear phagocytes); the T:B ratio reverses from about 3:1 in blood to about 1:3 in GCF (CCP p388).",
             "The gingival sulcus is the main port of entry of leukocytes into the oral cavity (CCP p388).",
             "Saliva: lysozyme, lactoperoxidase-thiocyanate system, lactoferrin, myeloperoxidase, agglutinins and antibodies; secretory IgA predominates in saliva, IgG in GCF (CCP p389).",
             "Most important salivary buffer: bicarbonate-carbonic acid system; saliva carries coagulation factors VIII, IX, X, PTA and Hageman factor (CCP p390).",
@@ -397,7 +397,7 @@ ECP lists "occlusal overload" among stimuli investigated `[ECP p196]` without a 
             },
             {
                 "title": "3. Classification of Defense Mechanisms (ECP)",
-                "content": """**A. Nonspecific protective mechanisms** `[ECP p187-p188]`
+                "content": """**A. Nonspecific protective mechanisms** `[ECP p187-188]`
 1. **Bacterial balance:** the mouth and its zones, including the "crevicular domain", are an ecosystem with a balance between microbial species, their flora and tissues.
 2. **Surface integrity:** persistent renewal of epithelium from its base balanced by desquamation keeps thickness constant; keratinization and parakeratinization enhance the barrier; JE, although semipermeable, has a very high turnover, **50-100 times faster than oral epithelium**. Langerhans cells (hematopoietic origin; present antigens to T cells locally or in lymph nodes) and Odland bodies contribute.
 3. **Surface fluids and enzymes:** gastric acid, lysozyme, saliva; GCF flows through JE into the crevice carrying phagocytic leukocytes and enzymes.
@@ -417,7 +417,7 @@ Two components: **humoral immunity** and **cell-mediated immunity**, both arisin
             },
             {
                 "title": "4. Leukocytes in the Dentogingival Area",
-                "content": """- Found in clinically healthy sulci of humans and animals; predominantly **PMNs**, appearing in small numbers extravascularly in connective tissue next to the sulcus bottom, then crossing the epithelium and expelled into the sulcus `[CCP p387-p388]`.
+                "content": """- Found in clinically healthy sulci of humans and animals; predominantly **PMNs**, appearing in small numbers extravascularly in connective tissue next to the sulcus bottom, then crossing the epithelium and expelled into the sulcus `[CCP p387-388]`.
 - Present even when adjacent tissue is free of inflammatory infiltrate `[CCP p388]`.
 
 | Parameter | Value | Source |
@@ -470,7 +470,7 @@ ECP's MCQ: calcium ions are **not** bactericidal (lysozyme, IgA and lactoperoxid
 - Salivary enzymes come from glands, bacteria, leukocytes, oral tissues and ingested substances; **major enzyme: parotid amylase** `[CCP p389]`.
 - Increased in periodontal disease: **hyaluronidase and lipase, beta-glucuronidase and chondroitin sulfatase, amino acid decarboxylases, catalase, peroxidase and collagenase** `[CCP p389]`.
 - Proteolytic enzymes from host and bacteria contribute to initiation and progression; saliva counters them with **antiproteases** inhibiting cysteine proteases (cathepsins), **antileukoproteases** inhibiting elastase, and **TIMP** inhibiting collagen-degrading enzymes `[CCP p389]`.
-- **Mucinous glycoproteins** bind plaque bacteria and favour accumulation on teeth, form part of the **acquired pellicle**, and may maintain plaque integrity; others (with **blood group reactivity**) inhibit sorption of bacteria; mucin aggregates and removes bacteria; similarity to epithelial cell-surface glycoproteins allows **competitive inhibition** of antigen sorption `[CCP p389-p390]`."""
+- **Mucinous glycoproteins** bind plaque bacteria and favour accumulation on teeth, form part of the **acquired pellicle**, and may maintain plaque integrity; others (with **blood group reactivity**) inhibit sorption of bacteria; mucin aggregates and removes bacteria; similarity to epithelial cell-surface glycoproteins allows **competitive inhibition** of antigen sorption `[CCP p389-390]`."""
             },
             {
                 "title": "8. Salivary Buffers, Coagulation Factors & Leukocytes",
@@ -504,7 +504,7 @@ ECP's MCQ: calcium ions are **not** bactericidal (lysozyme, IgA and lactoperoxid
             },
             {
                 "title": "11. Must-Draw Diagram: Layers of Gingival Defense",
-                "content": "Draw a flow of the defense layers: saliva (flow, IgA, lysozyme, lactoperoxidase, lactoferrin, buffers), epithelial barrier (keratinization, JE turnover, Langerhans cells), GCF (IgG, complement, flushing) and PMNs emerging into the sulcus `[CCP p384-p390; ECP p187-p188]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw a flow of the defense layers: saliva (flow, IgA, lysozyme, lactoperoxidase, lactoferrin, buffers), epithelial barrier (keratinization, JE turnover, Langerhans cells), GCF (IgG, complement, flushing) and PMNs emerging into the sulcus `[CCP p384-390; ECP p187-188]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -515,7 +515,7 @@ ECP's MCQ: calcium ions are **not** bactericidal (lysozyme, IgA and lactoperoxid
                     ["**Examples**", "Bacterial balance, surface integrity, surface fluids and enzymes, phagocytosis, complement, inflammation", "Humoral immunity and cell-mediated immunity"],
                     ["**Specific to an antigen**", "No", "Yes"],
                     ["**Memory**", "No", "Yes"],
-                    ["**Source**", "ECP p187-p188", "ECP p188"]
+                    ["**Source**", "ECP p187-188", "ECP p188"]
                 ]
             }
         ],

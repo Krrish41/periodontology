@@ -24,8 +24,8 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "Host response to plaque has two parts: innate (nonspecific) and acquired (specific) immunity (ECP Reference, p121).",
-            "Innate immunity is the first line of defense, ancient and quick, without lasting memory (ECP p121; CCP Reference, p249).",
+            "Host response to plaque has two parts: innate (nonspecific) and acquired (specific) immunity (ECP p121).",
+            "Innate immunity is the first line of defense, ancient and quick, without lasting memory (ECP p121; CCP p249).",
             "Acquired immunity uses T and B cells, takes longer and possesses memory (ECP p122).",
             "Saliva defends by washing, blocking attachment, peroxidase, lysozyme and lactoferrin (ECP p122).",
             "Lactoferrin binds iron and is bacteriostatic; lysozyme splits the wall of gram-positive bacteria (ECP p122).",
@@ -78,7 +78,7 @@ CHAPTERS = [
 | **Range** | Many pathogens | One specific pathogen |
 | **Main parts** | Epithelium, fluids, complement, cytokines, vasoactive peptides, adhesion molecules, neutrophils, macrophages | T cells, B cells, immunoglobulins |
 
-Sources: `[CCP p249; ECP p121-p122]`
+Sources: `[CCP p249; ECP p121-122]`
 
 - Innate responses **may adapt** on exposure to the same pathogen, but only for a time `[CCP p249]`."""
             },
@@ -104,7 +104,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "5. Stages of Inflammation",
-                "content": """`[CCP p249, p251-p252]`
+                "content": """`[CCP p249, p251-252]`
 
 | Stage | Time | Main cells |
 |---|---|---|
@@ -119,13 +119,13 @@ Sources: `[CCP p249; ECP p121-p122]`
             {
                 "title": "6. Viva Pearls & Rapid Review",
                 "content": """- **Lactoferrin starves, lysozyme lyses** `[ECP p122]`.
-- **First line** innate, **second line** acquired `[ECP p121-p122]`.
+- **First line** innate, **second line** acquired `[ECP p121-122]`.
 - **Immediate, acute, chronic** `[CCP p249]`.
 - IgG is the main immunoglobulin of sulcular fluid `[ECP p134]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Lines of Defense in the Gingival Crevice",
-                "content": "Draw the tooth and crevice with saliva, crevicular fluid flow, epithelial barrier, neutrophil wall and, deeper, macrophage, lymphocyte and plasma cell; label first and second lines `[ECP p121-p122]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the tooth and crevice with saliva, crevicular fluid flow, epithelial barrier, neutrophil wall and, deeper, macrophage, lymphocyte and plasma cell; label first and second lines `[ECP p121-122]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -138,7 +138,7 @@ Sources: `[CCP p249; ECP p121-p122]`
                     ["**Speed**", "Quick", "Slower"],
                     ["**Memory**", "None", "Present"],
                     ["**Cells**", "Neutrophils, monocytes, macrophages", "T and B lymphocytes"],
-                    ["**Source**", "CCP p249; ECP p121-p122", "CCP p249; ECP p122"]
+                    ["**Source**", "CCP p249; ECP p121-122", "CCP p249; ECP p122"]
                 ]
             },
             {
@@ -178,14 +178,14 @@ Sources: `[CCP p249; ECP p121-p122]`
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Neutrophils are about two thirds of blood leukocytes: 4000-8000 cells (CCP Reference, p250, p253).",
+            "Neutrophils are about two thirds of blood leukocytes: 4000-8000 cells (CCP p250, p253).",
             "Neutrophils mature in the marrow in 14 days; monocytes leave after 2 days, immature (CCP p253).",
-            "Mast cells start immediate inflammation; granules hold histamine and heparin; receptors for C3a, C5a and IgE (CCP p252-p253).",
+            "Mast cells start immediate inflammation; granules hold histamine and heparin; receptors for C3a, C5a and IgE (CCP p252-253).",
             "Langerhans cells are dendritic cells of squamous epithelium that carry antigen to lymph nodes (CCP p253).",
             "CD4 T cells scan MHC class II; CD8 T cells scan MHC class I (CCP p253).",
-            "B cells bind antigen with high affinity and become plasma cells or memory cells (CCP p253-p254).",
+            "B cells bind antigen with high affinity and become plasma cells or memory cells (CCP p253-254).",
             "NK cells kill tumor and virus-infected cells; KIR inhibits and KAR activates (CCP p254).",
-            "Neutrophil disorders with periodontal disease include Papillon-Lefevre, Down and Chediak-Higashi syndromes and cyclic neutropenia (ECP Reference, p126)."
+            "Neutrophil disorders with periodontal disease include Papillon-Lefevre, Down and Chediak-Higashi syndromes and cyclic neutropenia (ECP p126)."
         ],
         "clinical_pearl": "Severe periodontal destruction in a young patient with little plaque should make you ask for a neutrophil count. Neutrophil disorders and periodontitis travel together (ECP p126; the request for a count is extra).",
         "sections": [
@@ -205,7 +205,7 @@ Sources: `[CCP p249; ECP p121-p122]`
 
 ### Brief Answers (2-3 marks)
 
-1. The predominant cell type in gingival crevicular fluid is: `[ECP p133-p134 MCQ 1, key (d) polymorphonuclear leukocyte]`
+1. The predominant cell type in gingival crevicular fluid is: `[ECP p133-134 MCQ 1, key (d) polymorphonuclear leukocyte]`
 2. Orogranulocytes are: `[ECP p134 MCQ 3, key (c) PMNs reaching the oral cavity through sulcular epithelium]`
 3. Which cell migrates into the sulcus in large numbers in response to plaque? `[ECP p134 MCQ 4, key (b) neutrophils]`"""
             },
@@ -242,7 +242,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "3. Mast Cells, Dermal Dendrocytes and Dendritic Cells",
-                "content": """**Mast cells** `[CCP p252-p253]`
+                "content": """**Mast cells** `[CCP p252-253]`
 
 - Receptors: **C3a, C5a**, Fc of **IgE and IgG**, **toll-like** receptors.
 - Stored in granules (lysosomes): **histamine**, eosinophil and neutrophil chemotactic factors, **heparin**.
@@ -281,13 +281,13 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "5. Lymphocytes",
-                "content": """**T cells** `[CCP p253; ECP p127-p128]`
+                "content": """**T cells** `[CCP p253; ECP p127-128]`
 
 - From the **thymus**; cell-mediated immunity. Low-affinity **T-cell receptor**.
 - **CD4 (helper):** scans MHC class II (HLA-DR, DP, DQ) on dendritic cells, macrophages, B cells; helps by growth signals.
 - **CD8 (cytotoxic):** scans MHC class I, found on **all** cells; controls intracellular antigen (viruses, certain bacteria, hyphal fungi). ECP calls it suppressor-cytotoxic.
 
-**B cells** `[CCP p253-p254]`
+**B cells** `[CCP p253-254]`
 
 - **High-affinity** receptor binds and ingests antigen without presentation; for extracellular antigen.
 - Before exposure: **IgM** receptor. After: **plasma cells** (IgM), or with T-cell help **memory cells**.
@@ -356,7 +356,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             "What does a histiocyte release that harms tissue? (Answer: Matrix metalloproteinases [CCP p253].)",
             "Which MHC class does CD4 recognize? (Answer: Class II [CCP p253].)",
             "Which cells carry MHC class I? (Answer: All cells [CCP p253].)",
-            "What does a B cell become? (Answer: A plasma cell or a memory B cell [CCP p253-p254].)",
+            "What does a B cell become? (Answer: A plasma cell or a memory B cell [CCP p253-254].)",
             "What do KIR and KAR do? (Answer: KIR inhibits and KAR activates killing by NK cells [CCP p254].)",
             "What are orogranulocytes? (Answer: Neutrophils that reach the oral cavity through the sulcular epithelium [ECP p134].)",
             "Give three functions of macrophages. (Answer: Killing bacteria, removing damaged tissue and presenting antigen [ECP p127].)",
@@ -372,10 +372,10 @@ Sources: `[CCP p249; ECP p121-p122]`
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Complement is a network of about 30 membrane receptors and soluble serum glycoproteins, about 5% of serum protein (CCP Reference, p254).",
+            "Complement is a network of about 30 membrane receptors and soluble serum glycoproteins, about 5% of serum protein (CCP p254).",
             "C3 is the most important and most abundant component, about one third of the total (CCP p254).",
-            "Both pathways form a C3 convertase: alternative C3bBb, classical C4bC2b (CCP p254-p255).",
-            "Classical sequence: C1, C4, C2, C3, C5 to C9; alternative: C3, C5 to C9 (ECP Reference, p123).",
+            "Both pathways form a C3 convertase: alternative C3bBb, classical C4bC2b (CCP p254-255).",
+            "Classical sequence: C1, C4, C2, C3, C5 to C9; alternative: C3, C5 to C9 (ECP p123).",
             "C3a and C5a are anaphylatoxins; C5a is also the main chemotaxin (CCP p254, p256).",
             "iC3b is the opsonin in CCP; ECP names C3b (CCP p254; ECP p123).",
             "C5b with C6, C7, C8, C9 forms the membrane attack complex (CCP p256).",
@@ -436,7 +436,7 @@ Sources: `[CCP p249; ECP p121-p122]`
 | **C3 convertase** | **C4bC2b** | **C3bBb** |
 | **By-product** | Kinin-like C2a | -- |
 
-`[CCP p254-p255; ECP p123]`
+`[CCP p254-255; ECP p123]`
 
 **After C3 convertase, without regulators** `[CCP p256]`
 
@@ -459,7 +459,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "5. Regulation",
-                "content": """`[CCP p255-p256]`
+                "content": """`[CCP p255-256]`
 
 - Six regulators are coded on **chromosome 1**: factor H, MCP, CR1, CR2, DAF, C4BP. Four (factor H, MCP, CR1, C4BP) are **cofactors of factor I**.
 - **Factor H + factor I:** clip C3b to **iC3b**, which can no longer form convertase.
@@ -476,7 +476,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "7. Must-Draw Diagram: Complement Cascade",
-                "content": "Draw the classical and alternative arms meeting at C3 convertase, then C3b, C5 convertase and the membrane attack complex, with side arrows for C3a, C5a and opsonization `[CCP p254-p256; ECP p123]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the classical and alternative arms meeting at C3 convertase, then C3b, C5 convertase and the membrane attack complex, with side arrows for C3a, C5a and opsonization `[CCP p254-256; ECP p123]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -488,7 +488,7 @@ Sources: `[CCP p249; ECP p121-p122]`
                     ["**Starts at**", "C1", "C3"],
                     ["**C3 convertase**", "C4bC2b", "C3bBb"],
                     ["**End**", "Membrane attack complex", "Membrane attack complex"],
-                    ["**Source**", "CCP p254-p256; ECP p123", "CCP p254-p256; ECP p123"]
+                    ["**Source**", "CCP p254-256; ECP p123", "CCP p254-256; ECP p123"]
                 ]
             }
         ],
@@ -518,8 +518,8 @@ Sources: `[CCP p249; ECP p121-p122]`
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Transendothelial migration runs from rolling to the CD31 zipper; defects are associated with aggressive periodontitis (CCP Reference, p256-p257).",
-            "Selectins mediate rolling; integrins mediate firm adhesion and diapedesis (ECP Reference, p124; CCP p256-p257).",
+            "Transendothelial migration runs from rolling to the CD31 zipper; defects are associated with aggressive periodontitis (CCP p256-257).",
+            "Selectins mediate rolling; integrins mediate firm adhesion and diapedesis (ECP p124; CCP p256-257).",
             "IL-8 makes the leukocyte shed L-selectin and upregulate LFA-1, which binds ICAM-2 (CCP p257).",
             "Chemotaxis is directed movement along a chemical gradient (ECP p124; CCP p258).",
             "Opsonization coats a pathogen with recognizable ligands so that phagocytes can bind and ingest it (CCP p258).",
@@ -565,7 +565,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "3. Transendothelial Migration",
-                "content": """`[CCP p256-p258]`
+                "content": """`[CCP p256-258]`
 
 | Step | Event | Molecules |
 |---|---|---|
@@ -617,12 +617,12 @@ Sources: `[CCP p249; ECP p121-p122]`
 | **Any particle or cell** | **iC3b** | CR3, CR4 | Neutrophil, macrophage |
 | **Any particle or cell** | **IgG1, IgG2, IgG3** | Fc-gamma RI, RII | Macrophage; neutrophil |
 
-- ECP: two main opsonins, **IgG and C3b**, alone or together. Pseudopodia surround the organism `[ECP p125-p126]`.
+- ECP: two main opsonins, **IgG and C3b**, alone or together. Pseudopodia surround the organism `[ECP p125-126]`.
 - *A. actinomycetemcomitans* is controlled by neutrophils only when opsonized by **IgG** `[CCP p265]`."""
             },
             {
                 "title": "6. Killing Mechanisms",
-                "content": """**Oxidative (oxygen-dependent)** `[CCP p258-p259; ECP p126]`
+                "content": """**Oxidative (oxygen-dependent)** `[CCP p258-259; ECP p126]`
 
 1. **Respiratory burst:** more oxygen is consumed.
 2. **NADPH oxidase:** oxygen to **superoxide**.
@@ -651,7 +651,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "8. Must-Draw Diagram: Neutrophil From Vessel to Kill",
-                "content": "Draw a vessel with rolling, arrest and zipper steps, then the polarized neutrophil following a gradient, engulfing a bacterium, and the phagolysosome with oxidative and nonoxidative killing `[CCP p257-p259; ECP p124-p126]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a vessel with rolling, arrest and zipper steps, then the polarized neutrophil following a gradient, engulfing a bacterium, and the phagolysosome with oxidative and nonoxidative killing `[CCP p257-259; ECP p124-126]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -662,7 +662,7 @@ Sources: `[CCP p249; ECP p121-p122]`
                     ["**Needs**", "Oxygen and suitable redox potential", "Phagosome-lysosome fusion"],
                     ["**Agents**", "Superoxide, hydrogen peroxide, hypochlorous acid", "Defensins, lysozyme, lactoferrin, elastase"],
                     ["**In the pocket**", "May be suboptimal", "Of particular importance"],
-                    ["**Source**", "CCP p258-p259; ECP p126", "CCP p259; ECP p126"]
+                    ["**Source**", "CCP p258-259; ECP p126", "CCP p259; ECP p126"]
                 ]
             },
             {
@@ -703,14 +703,14 @@ Sources: `[CCP p249; ECP p121-p122]`
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "The MHC lies on the short arm of chromosome 6 and codes class I, II and III molecules (CCP Reference, p260).",
+            "The MHC lies on the short arm of chromosome 6 and codes class I, II and III molecules (CCP p260).",
             "Professional antigen-presenting cells: peripheral dendritic cells, monocyte derivatives and B cells (CCP p260).",
             "Without co-stimulation (B7 with CD28) a T cell becomes unresponsive or dies (CCP p261).",
             "Four phases: clonal selection, expansion, contraction and memory (CCP p262).",
             "Primary response takes 8-14 days; secondary 1-3 days (CCP p262).",
             "High IL-12 favors Th1 (intracellular); low IL-12 favors Th2 (extracellular); Th3 is antiinflammatory (CCP p264).",
-            "Nine immunoglobulin isotypes; IgM is primary, IgG and IgE inflammatory, IgA antiinflammatory and mucosal (CCP p264-p265).",
-            "Immunoglobulin is Y-shaped, with Fc and Fab parts, made by plasma cells (ECP Reference, p131)."
+            "Nine immunoglobulin isotypes; IgM is primary, IgG and IgE inflammatory, IgA antiinflammatory and mucosal (CCP p264-265).",
+            "Immunoglobulin is Y-shaped, with Fc and Fab parts, made by plasma cells (ECP p131)."
         ],
         "clinical_pearl": "Cyclosporin works by blocking T-cell activation at calcineurin (CCP p264). The same drug is known to enlarge the gingiva, so ask transplant patients about it (gingival effect: extra to this chapter).",
         "sections": [
@@ -745,7 +745,7 @@ Sources: `[CCP p249; ECP p121-p122]`
 | **III** | Complement factors **B, C2, C4** |
 
 - Macrophages need more than **20 hours** to process and present. Peptide joins class II in the multilaminar compartment (MIIC).
-- MHC molecules are highly **pleomorphic**: people bind different peptides, which protects the species and causes **transplant rejection** `[CCP p260-p261]`.
+- MHC molecules are highly **pleomorphic**: people bind different peptides, which protects the species and causes **transplant rejection** `[CCP p260-261]`.
 
 **Co-stimulation** `[CCP p261]`: the second signal, which confirms an undesirable antigen.
 
@@ -762,7 +762,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "3. Phases of the Specific Response",
-                "content": """`[CCP p261-p262]`
+                "content": """`[CCP p261-262]`
 
 1. **Clonal selection:** cells with the right receptor.
 2. **Clonal expansion:** **100 to 5000 times** more cells.
@@ -779,7 +779,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "4. T-Cell Responses",
-                "content": """**Activation** `[CCP p262-p264]`
+                "content": """**Activation** `[CCP p262-264]`
 
 1. **Adhesion:** LFA-1 with ICAM-1.
 2. **Scanning:** CD4 or CD8 helps the T-cell receptor (3000-50,000 per cell, low affinity). Contact must last **2-20 hours**.
@@ -801,7 +801,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "5. B-Cell Responses",
-                "content": """`[CCP p264-p265]`
+                "content": """`[CCP p264-265]`
 
 - **T-independent:** IgM only, low affinity, no memory. **T-dependent:** memory pathway with **isotype switching**.
 - **Activators:** T-cell Gp39 with CD40; Gp34 with OX40. Gp39 gene mutation: **X-linked hyperimmunoglobulinemia M** syndrome.
@@ -849,7 +849,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "8. Must-Draw Diagram: T-Cell Help and Antibody Classes",
-                "content": "Draw the presenting cell with MHC II and B7 facing the CD4 cell with its receptor and CD28; then Th0 dividing into Th1, Th2 and Th3, and the B cell switching to IgG, IgE or IgA; beside it the Y-shaped antibody `[CCP p263-p266; ECP p131]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the presenting cell with MHC II and B7 facing the CD4 cell with its receptor and CD28; then Th0 dividing into Th1, Th2 and Th3, and the B cell switching to IgG, IgE or IgA; beside it the Y-shaped antibody `[CCP p263-266; ECP p131]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -861,7 +861,7 @@ Sources: `[CCP p249; ECP p121-p122]`
                     ["**Cytokines**", "IL-2, interferon-gamma", "IL-4, IL-10"],
                     ["**Target**", "Intracellular antigens, altered cells", "Extracellular antigens"],
                     ["**In the gingiva (ECP)**", "Regulates cell-mediated activity", "Controls local antibody"],
-                    ["**Source**", "CCP p264-p265; ECP p129", "CCP p264-p265; ECP p129"]
+                    ["**Source**", "CCP p264-265; ECP p129", "CCP p264-265; ECP p129"]
                 ]
             },
             {
@@ -913,11 +913,11 @@ Sources: `[CCP p249; ECP p121-p122]`
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Cytokines are cell regulators of proliferation, growth and activation; chemokines attract cells (ECP Reference, p123).",
+            "Cytokines are cell regulators of proliferation, growth and activation; chemokines attract cells (ECP p123).",
             "IL-1 is the key mediator: osteoclast activation, more PGE2, IL-6 and TNF-alpha (ECP p124, p127).",
             "IL-8 is a potent neutrophil chemotaxin; IL-10 and TGF-beta are antiinflammatory (ECP p124).",
             "IL-1B is the most potent bone-resorbing interleukin (ECP p134).",
-            "Four types of hypersensitivity: anaphylactic, cytotoxic, immune complex (Arthus), cell-mediated (ECP p130-p131).",
+            "Four types of hypersensitivity: anaphylactic, cytotoxic, immune complex (Arthus), cell-mediated (ECP p130-131).",
             "IgG is the predominant antibody to plaque; it opsonizes and activates complement (ECP p128).",
             "Host response affects bacterial colonization, invasion, tissue destruction, and healing with fibrosis (ECP p133).",
             "Localized juvenile periodontitis: neutrophil chemotactic defect and antibodies to A. actinomycetemcomitans (ECP p133)."
@@ -975,7 +975,7 @@ Sources: `[CCP p249; ECP p121-p122]`
 | **III. Immune complex (Arthus)** | High, persistent antigen; **IgG or IgM** complexes in and around small vessels; complement | Inflammation, hemorrhage, necrosis |
 | **IV. Cell-mediated, delayed** | **T lymphocytes**; no circulating antibody | T cells sensitized to plaque antigens |
 
-`[ECP p130-p131, p134]`
+`[ECP p130-131, p134]`
 
 - As printed, evidence suggests an "important role" for **cytotoxic** reactions in gingivitis and periodontitis `[ECP p131]`."""
             },
@@ -1029,7 +1029,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- **I: IgE. II: cells. III: complexes. IV: T cells** `[ECP p130-p131]`.
+                "content": """- **I: IgE. II: cells. III: complexes. IV: T cells** `[ECP p130-131]`.
 - **IL-1B** resorbs bone best `[ECP p134]`.
 - **IL-10 and TGF-beta** calm; the others inflame `[ECP p124]`.
 - **LJP:** antibody to Aa. **GJP:** antibody to *P. gingivalis* `[ECP p133]`."""
@@ -1048,7 +1048,7 @@ Sources: `[CCP p249; ECP p121-p122]`
                     ["**Weapon**", "Antibody", "Direct contact"],
                     ["**Good against**", "Bacteria and toxins", "Persistent antigen, virus-infected and tumor cells"],
                     ["**Local control**", "Type 2 helper cells", "Type 1 helper cells"],
-                    ["**Source**", "ECP p128-p130", "ECP p128-p130"]
+                    ["**Source**", "ECP p128-130", "ECP p128-130"]
                 ]
             },
             {
@@ -1070,7 +1070,7 @@ Sources: `[CCP p249; ECP p121-p122]`
             "Which cytokine is a potent neutrophil chemotaxin? (Answer: IL-8 [ECP p124].)",
             "Name two antiinflammatory cytokines. (Answer: IL-10 and TGF-beta [ECP p124].)",
             "Which cells make PGE2 in the periodontium? (Answer: Macrophages and fibroblasts [ECP p134].)",
-            "Name the four types of hypersensitivity. (Answer: Anaphylactic, cytotoxic, immune complex and cell-mediated [ECP p130-p131].)",
+            "Name the four types of hypersensitivity. (Answer: Anaphylactic, cytotoxic, immune complex and cell-mediated [ECP p130-131].)",
             "Which antibody acts in type I? (Answer: IgE [ECP p130].)",
             "Give an example of type II. (Answer: Pemphigus or pemphigoid [ECP p131].)",
             "What is the Arthus reaction? (Answer: Type III, tissue damage from antigen-antibody complexes around small vessels with complement activation [ECP p131].)",

@@ -27,13 +27,13 @@ CHAPTERS = [
         "reading_time": "10 min read",
         "key_points": [
             "Three margin positions: supragingival, equigingival, subgingival (CCP p1090; ECP p510).",
-            "Supragingival has the least impact; subgingival carries the greatest biologic risk (CCP p1090-p1091; ECP p511).",
+            "Supragingival has the least impact; subgingival carries the greatest biologic risk (CCP p1090-1091; ECP p511).",
             "Biologic width: connective tissue attachment 1.07 mm plus junctional epithelium 0.97 mm (CCP p1091; ECP p511).",
             "Gargiulo, Wentz and Orban measured it on cadavers in 1961 (CCP p1091).",
             "Violation: margin 2 mm or less from bone with inflamed gingiva and no other cause (CCP p1091).",
             "Vacek et al., 1994: average 2 mm, but range 0.75 to 4.3 mm between patients (CCP p1092).",
             "Sounding to bone minus sulcus depth gives the patient's own biologic width (CCP p1092).",
-            "Correct by surgery (faster, plus 0.5 mm safety zone) or orthodontic extrusion (CCP p1092-p1093)."
+            "Correct by surgery (faster, plus 0.5 mm safety zone) or orthodontic extrusion (CCP p1092-1093)."
         ],
         "clinical_pearl": "The 2 mm figure is only an average. Sound to bone on more than one healthy tooth of the same patient before deciding how much bone to remove (CCP p1092).",
         "sections": [
@@ -64,7 +64,7 @@ CHAPTERS = [
 | Margin | Effect on the periodontium | Notes |
 |---|---|---|
 | **Supragingival** | **Least impact** | Once kept to unesthetic areas because of color contrast; translucent materials, adhesive dentistry and resin cements now allow it in esthetic areas. Choose it whenever possible `[CCP p1090]` |
-| **Equigingival** | Well tolerated | Older fears (more plaque, margin display after minor recession) are **not valid today**: margins can be blended, finished and polished `[CCP p1090-p1091; ECP p511]` |
+| **Equigingival** | Well tolerated | Older fears (more plaque, margin display after minor recession) are **not valid today**: margins can be blended, finished and polished `[CCP p1090-1091; ECP p511]` |
 | **Subgingival** | **Greatest biologic risk** | Less accessible for finishing; if too deep it violates the attachment `[CCP p1091; ECP p511]` |
 
 **When a subgingival margin is needed** `[CCP p1091]`
@@ -94,7 +94,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. What a Violation Does",
-                "content": """Two responses are seen `[CCP p1091-p1092]`:
+                "content": """Two responses are seen `[CCP p1091-1092]`:
 
 1. **Bone loss of unpredictable nature with gingival recession**, as the body recreates space. More likely where bone is **very thin**; trauma from restorative procedures plays a major role.
 2. **Bone level appears unchanged but gingival inflammation develops and persists**. This is the **more common** finding with deep margins.
@@ -121,7 +121,7 @@ CHAPTERS = [
 | **Amount** | Patient's ideal biologic width **plus 0.5 mm** safety zone | To the planned level |
 | **Risk** | Recession; interproximal bone removal gives **papillary recession** and an unesthetic triangle | Coronal creep of tissue |
 
-Source: `[CCP p1092-p1093]`; the same two methods are in `[ECP p511]`.
+Source: `[CCP p1092-1093]`; the same two methods are in `[ECP p511]`.
 
 **Two ways to extrude** `[CCP p1093]`
 
@@ -176,9 +176,9 @@ Source: `[CCP p1092-p1093]`; the same two methods are in `[ECP p511]`.
             "What range did Vacek report? (Answer: 0.75 to 4.3 mm [CCP p1092].)",
             "What is sounding to bone? (Answer: Probing through anesthetized attachment to bone [CCP p1092].)",
             "How much extra bone is removed as a safety zone? (Answer: 0.5 mm [CCP p1092].)",
-            "When is orthodontic extrusion indicated? (Answer: Interproximal violation, or facial violation with a correct gingival level [CCP p1092-p1093].)",
+            "When is orthodontic extrusion indicated? (Answer: Interproximal violation, or facial violation with a correct gingival level [CCP p1092-1093].)",
             "How long is a rapidly extruded tooth stabilized? (Answer: At least 12 weeks [CCP p1093].)",
-            "How do overhanging restorations harm the periodontium? (Printed case question, ECP Ch 55.) (Answer: They violate biologic width, hold plaque and favor gram-negative anaerobes in the sulcus [ECP p563-p564].)"
+            "How do overhanging restorations harm the periodontium? (Printed case question, ECP Ch 55.) (Answer: They violate biologic width, hold plaque and favor gram-negative anaerobes in the sulcus [ECP p563-564].)"
         ]
     },
     {
@@ -194,7 +194,7 @@ Source: `[CCP p1092-p1093]`; the same two methods are in `[ECP p511]`.
             "Rule 2: sulcus more than 1.5 mm, margin half the sulcus depth below the crest (CCP p1094).",
             "Rule 3: sulcus more than 2 mm, consider gingivectomy to 1.5 mm, then Rule 1 (CCP p1094).",
             "Prepare to the free gingival margin first, then pack cord and extend to the top of the cord (CCP p1095).",
-            "Rule 1 uses two cords; Rule 2 uses three (CCP p1095-p1097).",
+            "Rule 1 uses two cords; Rule 2 uses three (CCP p1095-1097).",
             "Electrosurgery tip: parallel to the tooth, resting on the cord (CCP p1095, p1098)."
         ],
         "clinical_pearl": "The first cord does three jobs: it protects the tissue from the bur, marks the final margin level, and shields the attachment from the electrosurgery tip (CCP p1095, p1098).",
@@ -239,7 +239,7 @@ Source: `[CCP p1092-p1093]`; the same two methods are in `[ECP p511]`.
             },
             {
                 "title": "4. Procedure: Rule 1 Margin",
-                "content": """`[CCP p1095-p1096]`
+                "content": """`[CCP p1095-1096]`
 
 1. Complete the preparation **to the free gingival margin** facially and interproximally. This is the reference line. Supragingival and equigingival margins need no tissue manipulation.
 2. Choose cord size: **thin fragile tissue and shallow sulcus need smaller-diameter cord**.
@@ -252,7 +252,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
             },
             {
                 "title": "5. Procedure: Rule 2 Margin (Deep Sulcus)",
-                "content": """`[CCP p1096-p1098]`
+                "content": """`[CCP p1096-1098]`
 
 1. Prepare to the free gingival margin.
 2. Place **two larger-diameter deflection cords**. One alone does not deflect enough to protect the gingiva from the bur.
@@ -263,7 +263,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
             },
             {
                 "title": "6. Electrosurgery",
-                "content": """`[CCP p1095-p1098]`
+                "content": """`[CCP p1095-1098]`
 
 - An **alternative to additional cords** for overhanging tissue that would trap or tear the impression material.
 - **Fine-wire electrode tip**, **parallel to the tooth** and against the margin, moved through the overhanging tissue.
@@ -290,7 +290,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
                     ["**Deflection cords**", "One, small diameter if thin tissue", "Two, larger diameter"],
                     ["**Total cords**", "Two", "Three"],
                     ["**Electrosurgery**", "Optional", "Often required at 1.5 to 2.0 mm"],
-                    ["**Source**", "CCP p1094-p1096", "CCP p1094-p1098"]
+                    ["**Source**", "CCP p1094-1096", "CCP p1094-1098"]
                 ]
             },
             {
@@ -335,7 +335,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
             "The usual cause of overcontour is inadequate tooth preparation (CCP p1098).",
             "Retained cord, impression material or cement can inflame the gingiva (CCP p1098).",
             "Reactions are mainly to nickel-containing nonprecious alloys; precious alloys rarely (CCP p1098).",
-            "Subgingival surface smoothness matters more than the material (CCP p1098-p1099; ECP p512)."
+            "Subgingival surface smoothness matters more than the material (CCP p1098-1099; ECP p512)."
         ],
         "clinical_pearl": "If gingiva stays red around a well-placed crown, explore the sulcus for retained cord or cement before blaming the alloy (CCP p1098).",
         "sections": [
@@ -360,7 +360,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
             },
             {
                 "title": "2. Provisional Restorations",
-                "content": """`[CCP p1097-p1098]`
+                "content": """`[CCP p1097-1098]`
 
 - **Three critical areas:** **marginal fit, crown contour, surface finish**. They keep the gingiva healthy and in position until the final restoration.
 - Poor margins, over- or undercontour, and rough or porous surfaces cause **inflammation, overgrowth or recession**. The result is unpredictable and may compromise the final restoration."""
@@ -375,7 +375,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
             },
             {
                 "title": "4. Crown Contour",
-                "content": """**Ideal contour provides** `[CCP p1098; ECP p511-p512]`
+                "content": """**Ideal contour provides** `[CCP p1098; ECP p511-512]`
 
 1. **Access for hygiene**.
 2. **Fullness to create the desired gingival form**.
@@ -403,7 +403,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
 | **Composite resin** | Very smooth when finished, but becomes **rough** in the mouth | `[ECP p512]` |
 | **Glass ionomer** | More acceptable: **releases fluoride** that may interfere with bacterial adherence | `[ECP p512]` |
 
-- Tissues respond **more to roughness than to composition**: rougher subgingival surface, more plaque and inflammation. A **smooth surface is essential** on every subgingival material `[CCP p1098-p1099; ECP p512]`."""
+- Tissues respond **more to roughness than to composition**: rougher subgingival surface, more plaque and inflammation. A **smooth surface is essential** on every subgingival material `[CCP p1098-1099; ECP p512]`."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
@@ -523,7 +523,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
 
 Source: `[CCP p1099]`.
 
-**Which cause? Compare with neighboring papillae** `[CCP p1099-p1100]`
+**Which cause? Compare with neighboring papillae** `[CCP p1099-1100]`
 
 1. Papillae level and other embrasures closed: the problem is **embrasure form**.
 2. Papilla apical to its neighbors: check the interproximal **bone**.
@@ -573,7 +573,7 @@ Source: `[CCP p1099]`.
                     ["**Interproximal bone**", "Apical", "Level"],
                     ["**Problem**", "Periodontal", "Contact too coronal, tapered or diverging teeth"],
                     ["**Correction**", "Bone cannot be restored by shape alone (extra)", "Move the contact to the papilla"],
-                    ["**Source**", "CCP p1099-p1100", "CCP p1099-p1100"]
+                    ["**Source**", "CCP p1099-1100", "CCP p1099-1100"]
                 ]
             },
             {
@@ -616,9 +616,9 @@ Source: `[CCP p1099]`.
             "Sanitary and ovate pontics have convex undersurfaces and are easiest to clean (CCP p1101).",
             "Sanitary pontic: 3 mm from the ridge; best hygiene, rarely used (CCP p1101; ECP p512).",
             "Ovate is the ideal pontic, set in a receptor site 1.0 to 1.5 mm deep facially in esthetic areas (CCP p1101).",
-            "Keep at least 2 mm of tissue between pontic and bone (CCP p1101-p1102).",
+            "Keep at least 2 mm of tissue between pontic and bone (CCP p1101-1102).",
             "Fresh extraction: ovate pontic 2.5 mm into the socket, reduced to 1.0 to 1.5 mm at 4 weeks (CCP p1102).",
-            "Full ridge-lap is outdated and never recommended (CCP p1102-p1103)."
+            "Full ridge-lap is outdated and never recommended (CCP p1102-1103)."
         ],
         "clinical_pearl": "An ovate pontic placed 2.5 mm into the socket on the day of extraction keeps the papilla from falling the usual 1.5 to 2.0 mm, provided the bone on the abutment tooth is normal (CCP p1102).",
         "sections": [
@@ -651,14 +651,14 @@ Source: `[CCP p1099]`.
 | **Modified ridge-lap** | Facial part follows the ridge (concave); **lingual saddle removed** | Adequate, through the open lingual side | Acceptable when the ridge is **inadequate for an ovate** pontic |
 | **Ovate** | Convex or flat, in a **receptor site** | Easy | **Ideal** pontic |
 
-Source: `[CCP p1101-p1103; ECP p512-p513]`.
+Source: `[CCP p1101-1103; ECP p512-513]`.
 
 - Cleaning: draw **floss mesiodistally** along the undersurface; its shape decides the ease.
 - **Ridge-lap surface: concave**, which is why it cannot be cleaned. The CCP text calls it **concave** (p1101, p1103), while the legend of Figure 72-37 and ECP call the entire surface **convex** (CCP p1101; ECP p512). Concave is consistent with a saddle over a convex ridge."""
             },
             {
                 "title": "3. Making the Receptor Site for an Ovate Pontic",
-                "content": """`[CCP p1101-p1102]`
+                "content": """`[CCP p1101-1102]`
 
 1. **Sound the tissue** over bone through anesthetized tissue. Reducing it to **less than 2 mm** may give significant rebound; if less is needed, **remove some bone**.
 2. Form the site with a **diamond bur or electrosurgery**, flat or concave.
@@ -669,7 +669,7 @@ Source: `[CCP p1101-p1103; ECP p512-p513]`.
             },
             {
                 "title": "4. Ridge Conditions for an Ovate Pontic",
-                "content": """`[CCP p1101-p1102]`
+                "content": """`[CCP p1101-1102]`
 
 1. **Ridge height** matches the ideal height of the interproximal papillae.
 2. **Gingival margin height** at the ideal level, or the pontic looks too long.
@@ -679,7 +679,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
             },
             {
                 "title": "5. Papilla Preservation at Extraction",
-                "content": """`[CCP p1102-p1103]`
+                "content": """`[CCP p1102-1103]`
 
 1. Without support, the papilla recedes **1.5 to 2.0 mm** when the tooth and its embrasure form are lost.
 2. On the **day of extraction**, insert the pontic **2.5 mm into the socket**. Leave the embrasure slightly open for tissue rebound.
@@ -706,7 +706,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
                     ["**Site**", "Receptor site in the ridge", "Rests on the facial ridge"],
                     ["**Esthetics**", "Appears to emerge from tissue", "Acceptable"],
                     ["**Needs**", "Adequate ridge or augmentation", "Used if the ridge is inadequate"],
-                    ["**Source**", "CCP p1101-p1102", "CCP p1101, p1103"]
+                    ["**Source**", "CCP p1101-1102", "CCP p1101, p1103"]
                 ]
             },
             {
@@ -717,7 +717,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
                     ["**Cleaning**", "Easiest", "Uncleanable"],
                     ["**Esthetics**", "Poor", "Better, but outdated design"],
                     ["**Recommendation**", "Rarely used", "Never"],
-                    ["**Source**", "CCP p1101", "CCP p1101-p1103"]
+                    ["**Source**", "CCP p1101", "CCP p1101-1103"]
                 ]
             }
         ],
@@ -750,7 +750,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
             "Anterior teeth receive about one-ninth of the force of a second molar (CCP p1104).",
             "Centric relation: \"the most superior condylar position\", reproducible (CCP p1104).",
             "Implants and nonmetallic restorations are more sensitive to occlusal trauma (CCP p1104).",
-            "Root-resected teeth: one-piece cast post and core, flat contours, fluted embrasures (CCP p1104-p1105).",
+            "Root-resected teeth: one-piece cast post and core, flat contours, fluted embrasures (CCP p1104-1105).",
             "Avoid heavy convexities and overhangs where a root was removed (CCP p1105).",
             "Esthetic surgery: resin veneer guide on a stone cast, tried in and approved by the patient (CCP p1106).",
             "Bone is removed until it is 3 mm from the guide (CCP p1107)."
@@ -797,7 +797,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
             },
             {
                 "title": "3. Root-Resected Teeth",
-                "content": """`[CCP p1104-p1105]`
+                "content": """`[CCP p1104-1105]`
 
 - Less common since implants, but still a viable treatment.
 - **Problem:** much tooth structure is lost. **Conservative preparation** keeps structure, with supragingival or minimal subgingival margins and so **more metal display**.
@@ -818,7 +818,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
 - **Computer imaging** suits changes on **one or two teeth**; it cannot show the dynamics of lip movement.
 - When **many or all anterior teeth** move by several millimeters with a flap and bone change, make a **guide on a stone cast** (easiest and least time-consuming).
 
-**Making and using the guide** `[CCP p1106-p1107]`
+**Making and using the guide** `[CCP p1106-1107]`
 
 1. Plan the **incisal edge position**, then the gingival level; this sets tooth display **at rest and at full smile**.
 2. Draw the desired gingival margins on the cast, using the incisal edges as reference.
@@ -844,7 +844,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
                     ["**Best for**", "One or two teeth", "Many anterior teeth, flap and bone surgery"],
                     ["**Lip movement**", "Not shown", "Seen at try-in (extra)"],
                     ["**Use in surgery**", "None", "Incision, bone level and suturing template"],
-                    ["**Source**", "CCP p1106", "CCP p1106-p1107"]
+                    ["**Source**", "CCP p1106", "CCP p1106-1107"]
                 ]
             },
             {
@@ -930,7 +930,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
 | Environment for **plaque accumulation** | Mobility in mastication is **prevented** by neighboring healthy teeth |
 | No functional movement in the socket: may lead to **ankylosis** | **Nonmobile teeth heal faster** than mobile teeth |
 
-**Objectives** `[ECP p482-p483]`
+**Objectives** `[ECP p482-483]`
 
 1. **Rest**.
 2. **Redirection of forces**: more axial, over all the splinted teeth.
@@ -962,7 +962,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
                 "title": "5. Requirements and Principles",
                 "content": """**Ideal requirements** `[ECP p483]`: simple design, economical, stable and efficient, esthetically acceptable, easily maintainable, no damage to adjacent teeth. **An ideal splint is also** easily available, rigid and durable, compatible with adjacent tissues.
 
-**Principles** `[ECP p483-p484]`
+**Principles** `[ECP p483-484]`
 
 1. **Enough healthy teeth:** they should have **double the root surface area** of the mobile teeth. Posterior segments need fewer teeth because they are multirooted.
 2. **Splint around the arch:** the arch has two posterior sextants and one anterior. In the posterior sextant the **tongue pushes teeth buccally and the cheek lingually**. A splint in one sextant can tilt and collapse, so **include a few teeth of the adjacent sextant**.

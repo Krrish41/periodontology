@@ -25,8 +25,8 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "12 min read",
         "key_points": [
-            "Epidemiology studies the distribution and determinants of health-related states in specified populations and applies this to control health problems (CCP Reference, p151).",
-            "Three aims: describe distribution and size, identify etiological factors, provide data for services (ECP Reference, p76).",
+            "Epidemiology studies the distribution and determinants of health-related states in specified populations and applies this to control health problems (CCP p151).",
+            "Three aims: describe distribution and size, identify etiological factors, provide data for services (ECP p76).",
             "Prevalence: persons with the disease divided by persons in the population, at a point or period (CCP p151).",
             "Incidence: new cases divided by persons at risk, always with a stated time period (CCP p151).",
             "Prevalence comes from cross-sectional and incidence from longitudinal studies (ECP p75).",
@@ -50,7 +50,7 @@ CHAPTERS = [
 2. Cohort study versus case-control study. (Predicted)
 3. Design of a randomized clinical trial. (Predicted)
 
-### Brief Answers (ECP MCQs with printed keys) `[ECP p86-p87]`
+### Brief Answers (ECP MCQs with printed keys) `[ECP p86-87]`
 
 1. Epidemiology is primarily concerned with: **(b)** occurrence and distribution of disease in the population.
 2. Prevalence refers to: **(c)** proportion of population affected by disease.
@@ -102,10 +102,10 @@ CHAPTERS = [
 | **Period prevalence** | All existing cases / estimated population at risk x 100 `[ECP p76]` | -- |
 | **Incidence** | New cases / persons **at risk** and disease-free at the start `[CCP p151]` | Occurrence of new disease |
 
-- ECP prints "at a given point of time" in the period prevalence formula too; its own definition says "over a period of time" `[ECP p75-p76]`.
+- ECP prints "at a given point of time" in the period prevalence formula too; its own definition says "over a period of time" `[ECP p75-76]`.
 - **Prevalence rises** with new cases, more sensitive diagnostic tests, treatments that enhance survival, and age in a nonfatal chronic disease. It **falls** with death or cure `[CCP p151]`.
 - Incidence without a **time period** has little meaning `[CCP p151]`.
-- **Incident periodontal disease** usually means new lesions in people who may have other lesions, plus progression of existing lesions; measured as **change in attachment level**, rarely separating the two `[CCP p151-p152]`."""
+- **Incident periodontal disease** usually means new lesions in people who may have other lesions, plus progression of existing lesions; measured as **change in attachment level**, rarely separating the two `[CCP p151-152]`."""
             },
             {
                 "title": "5. Types of Epidemiologic Research",
@@ -149,7 +149,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Study Designs and the RCT",
-                "content": "Draw the tree of observational and experimental studies beside the seven-step RCT flowchart `[ECP p75-p76]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the tree of observational and experimental studies beside the seven-step RCT flowchart `[ECP p75-76]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -161,7 +161,7 @@ CHAPTERS = [
                     ["**Denominator**", "Whole population", "Persons at risk and disease-free"],
                     ["**Study**", "Cross-sectional", "Longitudinal (cohort)"],
                     ["**ECP MCQ key**", "Proportion", "Rate"],
-                    ["**Source**", "CCP p151; ECP p75-p76, p87", "CCP p151; ECP p75, p87"]
+                    ["**Source**", "CCP p151; ECP p75-76, p87", "CCP p151; ECP p75, p87"]
                 ]
             },
             {
@@ -201,10 +201,10 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "9 min read",
         "key_points": [
-            "Sensitivity is the proportion of subjects with the disease who test positive: A / (A + C) (CCP Reference, p153).",
+            "Sensitivity is the proportion of subjects with the disease who test positive: A / (A + C) (CCP p153).",
             "Specificity is the proportion without the disease who test negative: D / (B + D) (CCP p153).",
-            "A sensitive test is most informative when negative; a specific test when positive (CCP p153-p154).",
-            "Positive predictive value A / (A + B); negative predictive value D / (C + D) (CCP p153-p154).",
+            "A sensitive test is most informative when negative; a specific test when positive (CCP p153-154).",
+            "Positive predictive value A / (A + B); negative predictive value D / (C + D) (CCP p153-154).",
             "Predictive values depend on prevalence; sensitivity and specificity are characteristics of the test (CCP p154).",
             "Risk is the likelihood that a person will get a disease in a specified time period (CCP p154).",
             "Prognosis is the prediction of the course or outcome of existing disease (CCP p154).",
@@ -235,7 +235,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Normal versus Abnormal",
-                "content": """- Some diagnoses are obvious (a teenager with extensive bone loss at first molars and lower incisors). Often there is a **gray area**: is **3 mm of attachment loss on one tooth** periodontitis? `[CCP p152-p153]`
+                "content": """- Some diagnoses are obvious (a teenager with extensive bone loss at first molars and lower incisors). Often there is a **gray area**: is **3 mm of attachment loss on one tooth** periodontitis? `[CCP p152-153]`
 - **Cost of error:** unnecessary treatment, or disease left untreated. In studies misclassification gives wrong prevalence and invalid associations `[CCP p153]`.
 
 | Approach to the threshold | Example |
@@ -261,7 +261,7 @@ CHAPTERS = [
 | **Positive predictive value** | A / (A + B) | Probability that a person with a positive test has the disease |
 | **Negative predictive value** | D / (C + D) | Probability that a person with a negative test does not have it |
 
-`[CCP p153-p154]`
+`[CCP p153-154]`
 
 - **Microbiologic tests** help in planning treatment for new patients, recall intervals, monitoring therapy, choosing antibiotics in non-responders, and screening before extensive restorative or implant therapy. **Immunologic and biochemical** tests of host response are being developed `[CCP p153]`."""
             },
@@ -273,7 +273,7 @@ CHAPTERS = [
 | Choose when | **Missing** the disease is severe (HIV; active periodontal disease) | A **false label** harms emotionally, physically or financially |
 | Most informative if | **Negative** (rules out) | **Positive** (rules in) |
 
-`[CCP p153-p154]`
+`[CCP p153-154]`
 
 - Sensitivity comes at the **expense of specificity**. Raising the blood pressure threshold from 90 to 100 mm Hg gives fewer false positives (more specific) and more false negatives (less sensitive) `[CCP p154]`.
 - Place the threshold by the **penalty** for the wrong decision `[CCP p154]`.
@@ -317,7 +317,7 @@ CHAPTERS = [
                     ["**Predicts**", "Who will get the disease", "Course or outcome of existing disease"],
                     ["**Applies**", "Before onset", "After onset"],
                     ["**Examples**", "Smoking, diabetes", "Furcation, bone loss, mobility, smoking"],
-                    ["**Source**", "CCP p154", "CCP p154-p155"]
+                    ["**Source**", "CCP p154", "CCP p154-155"]
                 ]
             }
         ],
@@ -345,9 +345,9 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "13 min read",
         "key_points": [
-            "An index gives numerical values on a graduated scale with definite upper and lower limits (ECP Reference, p77).",
-            "The ideal index is simple, quick, accurate, reproducible and quantitative (CCP Reference, p155).",
-            "Gingival index (Loe and Silness, 1963): four areas per tooth, scored 0 to 3 (CCP p155; ECP p78-p79).",
+            "An index gives numerical values on a graduated scale with definite upper and lower limits (ECP p77).",
+            "The ideal index is simple, quick, accurate, reproducible and quantitative (CCP p155).",
+            "Gingival index (Loe and Silness, 1963): four areas per tooth, scored 0 to 3 (CCP p155; ECP p78-79).",
             "GI grades: 0.1 to 1.0 mild, 1.1 to 2.0 moderate, 2.1 to 3.0 severe (CCP p156; ECP p79).",
             "Bleeding on probing separates GI score 2 from score 1 (CCP p155; ECP p79).",
             "Modified gingival index drops probing and scores 0 to 4 (CCP p156).",
@@ -415,7 +415,7 @@ CHAPTERS = [
 | **Calculus** | OHI-S component; Ramfjord component; probe method (Volpe); calculus surface index (Ennever); marginal line calculus index (Muhlemann and Villa) |
 | **Treatment needs** | Gingival periodontal index; CPITN (Ainamo); PTNS (Bellini) |
 
-`[ECP p77-p78]`
+`[ECP p77-78]`
 
 - Gingival indices measure one or more of: **color, contour, bleeding, extent of involvement, crevicular fluid flow** `[CCP p155]`."""
             },
@@ -427,7 +427,7 @@ CHAPTERS = [
 - Units: **papillary (P), marginal (M), attached (A)**; inflammation present 1, absent 0.
 - P, M and A totals are added to give the score per person.
 - Severity was added later: P on **0 to 5**, M and A on **0 to 3**.
-- ECP heads the section "Papillary Marginal Attachment"; its list and components say **attached** `[ECP p77-p78]`.
+- ECP heads the section "Papillary Marginal Attachment"; its list and components say **attached** `[ECP p77-78]`.
 
 **Gingival component of the periodontal disease index (Ramfjord)** `[ECP p78]`
 
@@ -437,7 +437,7 @@ CHAPTERS = [
                 "title": "5. Gingival Index (Loe and Silness, 1963)",
                 "content": """**Purpose:** severity and quantity of gingival inflammation in individuals or large populations; **only gingival tissues** are assessed `[CCP p155]`.
 
-**Areas** `[CCP p155]`: facial, mesial, distal, lingual. ECP: distal facial papilla, facial margin, mesial facial papilla, entire lingual gingival margin `[ECP p78-p79]`.
+**Areas** `[CCP p155]`: facial, mesial, distal, lingual. ECP: distal facial papilla, facial margin, mesial facial papilla, entire lingual gingival margin `[ECP p78-79]`.
 
 **Instrument:** probe run along the soft tissue wall of the crevice `[CCP p155]`; a blunt instrument `[ECP p79]`.
 
@@ -508,7 +508,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Gingival Index Areas and Scores",
-                "content": "Draw a tooth with its facial margin, two papillae and lingual margin labeled, beside the 0 to 3 scale `[CCP p155; ECP p78-p79]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a tooth with its facial margin, two papillae and lingual margin labeled, beside the 0 to 3 scale `[CCP p155; ECP p78-79]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -520,7 +520,7 @@ CHAPTERS = [
                     ["**Range**", "0 to 3", "0 to 4"],
                     ["**Mild inflammation**", "One score", "Two scores: part or whole of the unit"],
                     ["**Bleeding**", "Score 2 on probing; score 3 spontaneous", "Spontaneous only, score 4"],
-                    ["**Source**", "CCP p155; ECP p78-p79", "CCP p156"]
+                    ["**Source**", "CCP p155; ECP p78-79", "CCP p156"]
                 ]
             }
         ],
@@ -552,16 +552,16 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "14 min read",
         "key_points": [
-            "Russell's periodontal index (1956) scores 0, 1, 2, 6 and 8; score 4 only when radiographs are available (CCP Reference, p160; ECP Reference, p80).",
+            "Russell's periodontal index (1956) scores 0, 1, 2, 6 and 8; score 4 only when radiographs are available (CCP p160; ECP p80).",
             "The PI uses no calibrated probe and underestimates disease (CCP p160; ECP p80).",
             "Ramfjord's index (1959) uses teeth 16, 21, 24, 36, 41 and 44 (ECP p80; names in CCP p160).",
-            "Ramfjord used the cementoenamel junction as the fixed landmark for attachment loss, the indirect method (CCP p160-p161).",
+            "Ramfjord used the cementoenamel junction as the fixed landmark for attachment loss, the indirect method (CCP p160-161).",
             "PDI 4: up to 3 mm apical to the CEJ; 5: 3 to 6 mm; 6: more than 6 mm (CCP p161; ECP p81).",
             "ESI = (extent, severity): percentage of sites with loss over 1 mm, and mean loss in those sites (CCP p161).",
             "CPITN records the worst finding per sextant with the WHO probe (ECP p86).",
             "Radiographic bone loss runs from the CEJ to the alveolar crest; rarely used in population surveys (CCP p162)."
         ],
-        "clinical_pearl": "Attachment loss is a subtraction: (gingival margin to sulcus base) minus (gingival margin to CEJ). If the margin lies on cementum the second value is recorded as negative, so recession is added (CCP p160-p161).",
+        "clinical_pearl": "Attachment loss is a subtraction: (gingival margin to sulcus base) minus (gingival margin to CEJ). If the margin lies on cementum the second value is recorded as negative, so recession is added (CCP p160-161).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -644,7 +644,7 @@ CHAPTERS = [
 
 `[CCP p161; ECP p81]` Person score = sum / teeth examined (0 to 6).
 
-**Indirect method of measuring attachment loss** `[CCP p160-p161]`
+**Indirect method of measuring attachment loss** `[CCP p160-161]`
 
 1. **Margin on enamel:** measure margin to CEJ, then margin to sulcus base. Loss = second minus first.
 2. **Margin on cementum:** CEJ to margin is recorded as a **minus** value; also measure CEJ to the base.
@@ -673,7 +673,7 @@ CHAPTERS = [
 
 - **Sources of error:** (1) projection geometry; (2) film contrast and density; (3) obstruction by other structures. Computer programs detect changes as small as **0.5 mm**; digital subtraction radiography and densitometric analysis help.
 
-**NIDCR periodontal assessment (NHANES III)** `[CCP p161-p162]`: periodontal destruction, gingival assessment, calculus.
+**NIDCR periodontal assessment (NHANES III)** `[CCP p161-162]`: periodontal destruction, gingival assessment, calculus.
 
 | Component | Method | Score |
 |---|---|---|
@@ -728,7 +728,7 @@ Gingival status = sum of scores / number of segments.
             },
             {
                 "title": "8. Must-Draw Diagram: Indirect Measurement of Attachment Loss",
-                "content": "Draw two teeth, one with the margin on enamel and one with recession, marking the CEJ, gingival margin, sulcus base and the subtraction `[CCP p160-p161]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two teeth, one with the margin on enamel and one with recession, marking the CEJ, gingival margin, sulcus base and the subtraction `[CCP p160-161]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -741,7 +741,7 @@ Gingival status = sum of scores / number of segments.
                     ["**Probe**", "No", "Yes", "Yes (NIDR)"],
                     ["**Scores**", "0, 1, 2, (4), 6, 8", "0 to 6", "Percentage and mm"],
                     ["**Gingivitis included**", "Yes", "Yes", "No"],
-                    ["**Source**", "CCP p160; ECP p80", "CCP p160-p161; ECP p80-p81", "CCP p161; ECP p81"]
+                    ["**Source**", "CCP p160; ECP p80", "CCP p160-161; ECP p80-81", "CCP p161; ECP p81"]
                 ]
             }
         ],
@@ -774,7 +774,7 @@ Gingival status = sum of scores / number of segments.
         "category": "Classification and Epidemiology",
         "reading_time": "12 min read",
         "key_points": [
-            "OHI-S (Greene and Vermillion, 1964) = debris index + calculus index, each 0 to 3 (ECP Reference, p82).",
+            "OHI-S (Greene and Vermillion, 1964) = debris index + calculus index, each 0 to 3 (ECP p82).",
             "OHI-S levels: 0.0 to 1.2 good, 1.3 to 3.0 fair, 3.1 to 6.0 poor (ECP p82).",
             "DI-S or CI-S levels: 0.0 to 0.6 good, 0.7 to 1.8 fair, 1.9 to 3.0 poor (ECP p82).",
             "OHI-S surfaces: facial of 3, 8, 14, 24; lingual of 19 and 30 (ECP p82).",
@@ -832,7 +832,7 @@ Gingival status = sum of scores / number of segments.
             },
             {
                 "title": "3. Plaque Index (Silness and Loe, 1964)",
-                "content": """`[ECP p82-p83]` Unique: ignores coronal extent and assesses only the **thickness of plaque at the gingival area**.
+                "content": """`[ECP p82-83]` Unique: ignores coronal extent and assesses only the **thickness of plaque at the gingival area**.
 
 - **Surfaces:** distofacial, facial, mesiofacial, lingual; whole dentition or selected teeth.
 - Mouth mirror, light, explorer and **air-drying**.
@@ -883,7 +883,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
                 "content": """| Index | Method | Score |
 |---|---|---|
 | **OHI-S component** | As above `[ECP p82, p84]` | 0 to 3 |
-| **Ramfjord component of the PDI** | Teeth 3, 9, 12, 19, 25, 28; four surfaces; explorer. High reproducibility, quick `[ECP p84-p85]` | Range 0 to 3: supragingival calculus (printed "plaque") not more than 1 mm; moderate supra- and subgingival; abundant |
+| **Ramfjord component of the PDI** | Teeth 3, 9, 12, 19, 25, 28; four surfaces; explorer. High reproducibility, quick `[ECP p84-85]` | Range 0 to 3: supragingival calculus (printed "plaque") not more than 1 mm; moderate supra- and subgingival; abundant |
 | **Probe method, Volpe** | Lingual of six mandibular teeth, graduated probe. Longitudinal studies; reproducible but needs excessive training `[ECP p85]` | Millimeters |
 | **Calculus surface index, Ennever** | Four mandibular incisors; tests agents rapidly `[ECP p85]` | Not over 0.5 mm; not over 1 mm; over 1 mm |
 | **Marginal line calculus index, Muhlemann and Villa** | Supragingival calculus along the margin, lingual of four mandibular incisors `[ECP p85]` | -- |
@@ -891,7 +891,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
             },
             {
                 "title": "6. Tooth Mobility Indices",
-                "content": """`[ECP p83-p84]`
+                "content": """`[ECP p83-84]`
 
 | Index | Grades |
 |---|---|
@@ -917,7 +917,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
                     ["**Disclosing**", "Not used", "Not used", "Used"],
                     ["**Teeth**", "All or selected", "Six surfaces", "All teeth"],
                     ["**Range**", "0 to 3", "0 to 6", "0 to 5"],
-                    ["**Source**", "ECP p82-p83", "ECP p82", "ECP p82"]
+                    ["**Source**", "ECP p82-83", "ECP p82", "ECP p82"]
                 ]
             }
         ],
@@ -950,16 +950,16 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
         "category": "Classification and Epidemiology",
         "reading_time": "12 min read",
         "key_points": [
-            "NHANES III (1988-1994): 54% of persons aged 13 and older had gingival bleeding at one or more sites (CCP Reference, p156).",
+            "NHANES III (1988-1994): 54% of persons aged 13 and older had gingival bleeding at one or more sites (CCP p156).",
             "Bleeding was most prevalent at 13 to 17 years, 63% (CCP p157).",
             "Experimental gingivitis: 12 subjects developed gingivitis in 10 to 21 days; resolved within 1 week of hygiene (CCP p159).",
             "Mean GI rose from 0.27 to 1.05 without brushing (CCP p159).",
             "Attachment loss over 3 mm: 53.1% of adults aged 30 and older; 35.7% at 30-39 to 89.2% at 80-90 (CCP p162).",
             "Pockets over 4 mm: 23.1%; no rise with age (CCP p163).",
             "Chronic periodontitis progresses slowly, in a minority of adults and sites (CCP p164).",
-            "Survey methods differ, so no trend in prevalence can be claimed (CCP p157, p163-p164)."
+            "Survey methods differ, so no trend in prevalence can be claimed (CCP p157, p163-164)."
         ],
-        "clinical_pearl": "How much periodontitis there is depends on the case definition: 99% of adults have attachment loss over 1 mm, but only 7% have loss over 7 mm (CCP p162-p163).",
+        "clinical_pearl": "How much periodontitis there is depends on the case definition: 99% of adults have attachment loss over 1 mm, but only 7% have loss over 7 mm (CCP p162-163).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -1018,7 +1018,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
 - Resolved in all within **1 week** of resuming hygiene.
 - **Conclusion:** bacterial plaque is **essential** in producing gingival inflammation.
 
-- Better oral hygiene and more frequent brushing go with lower PI scores, after control for age, race, socioeconomic status, alcohol, smoking and dental visits (NHANES I) `[CCP p159-p160]`.
+- Better oral hygiene and more frequent brushing go with lower PI scores, after control for age, race, socioeconomic status, alcohol, smoking and dental visits (NHANES I) `[CCP p159-160]`.
 - Hygiene alone converts bleeding sites to nonbleeding `[CCP p159]`.
 - **Smoking:** role in gingivitis unclear; bleeding is **reduced**, perhaps by the **vasoconstrictive** effect of nicotine. Consider this when assessing bleeding `[CCP p160]`."""
             },
@@ -1035,11 +1035,11 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
 | **NHANES III** | 1988-1994 | 13 and older | Bleeding, Ramfjord technique | 54% | 21.0% had one or more sites (4 mm or more) | 38.1%, 3 mm or more |
 
 - **Printing fault in CCP:** some lines are shifted between columns. Average PI per person (1.13 and 0.83), "8% had 1 or more teeth with pocket 6 mm or more" and "0.6% with pocket 7 mm or more" are printed under HES/HANES I/HRSA in places that do not fit; the most likely reading is HES 1.13, HANES I 0.83, HRSA 8%, NIDR 0.6%. The HRSA 50% probably means gingivitis **without** pockets of 4 mm or more. Check p158.
-- **Trend:** populations, sampling and methods differ, so a decline in gingivitis or periodontitis **cannot be shown** `[CCP p157, p163-p164]`. The number of U.S. adults over 25 with some periodontal disease was expected to rise through at least **2010** `[CCP p164]`."""
+- **Trend:** populations, sampling and methods differ, so a decline in gingivitis or periodontitis **cannot be shown** `[CCP p157, p163-164]`. The number of U.S. adults over 25 with some periodontal disease was expected to rise through at least **2010** `[CCP p164]`."""
             },
             {
                 "title": "6. Chronic Periodontitis: How Much",
-                "content": """NHANES III, adults **30 years and older** `[CCP p162-p163]`
+                "content": """NHANES III, adults **30 years and older** `[CCP p162-163]`
 
 | Finding | Value |
 |---|---|
@@ -1051,7 +1051,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
 | Recession over 1 mm | **38%** at 30-39; **90%** at 80-90 `[CCP p165]` |
 
 - **Teeth most affected:** maxillary molars and mandibular incisors; **least:** maxillary central incisors `[CCP p163]`.
-- **Profile** `[CCP p164-p165]`: clinically significant after age **30**; males more than females.
+- **Profile** `[CCP p164-165]`: clinically significant after age **30**; males more than females.
 - Attachment loss rises with age as a **cumulative effect**; pocket depth does not, probably because **recession** increases `[CCP p165]`."""
             },
             {
@@ -1071,7 +1071,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
             },
             {
                 "title": "8. Must-Draw Diagram: Prevalence Bars",
-                "content": "Draw bars for gingival bleeding (54%), attachment loss over 3 mm (53.1%) with its rise from 35.7% to 89.2%, and pockets over 4 mm (23.1%) `[CCP p156, p162-p163]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw bars for gingival bleeding (54%), attachment loss over 3 mm (53.1%) with its rise from 35.7% to 89.2%, and pockets over 4 mm (23.1%) `[CCP p156, p162-163]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1096,12 +1096,12 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
             "How soon did it resolve? (Answer: Within 1 week of resuming hygiene [CCP p159].)",
             "Why may bleeding be reduced in smokers? (Answer: Vasoconstrictive effect of nicotine [CCP p160].)",
             "Prevalence of attachment loss over 3 mm? (Answer: 53.1% of U.S. adults aged 30 and older [CCP p162].)",
-            "Why does prevalence vary between studies? (Answer: It depends on the case definition or threshold [CCP p162-p163].)",
+            "Why does prevalence vary between studies? (Answer: It depends on the case definition or threshold [CCP p162-163].)",
             "Teeth most affected by attachment loss? (Answer: Maxillary molars and mandibular incisors [CCP p163].)",
             "Teeth least affected? (Answer: Maxillary central incisors [CCP p163].)",
             "Why do pockets not increase with age? (Answer: Recession increases with age [CCP p165].)",
             "Annual attachment loss in the Chinese study? (Answer: 0.15 to 0.19 mm [CCP p164].)",
-            "Is periodontitis declining in the United States? (Answer: It cannot be concluded, because survey methods differ [CCP p163-p164].)",
+            "Is periodontitis declining in the United States? (Answer: It cannot be concluded, because survey methods differ [CCP p163-164].)",
             "How does chronic periodontitis progress? (Answer: Fairly slowly and in a minority of adults and sites [CCP p164].)"
         ]
     },
@@ -1112,7 +1112,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
         "category": "Classification and Epidemiology",
         "reading_time": "12 min read",
         "key_points": [
-            "Three microorganisms were accepted as etiologic agents in 1996: A. actinomycetemcomitans, P. gingivalis, T. forsythia (CCP Reference, p165).",
+            "Three microorganisms were accepted as etiologic agents in 1996: A. actinomycetemcomitans, P. gingivalis, T. forsythia (CCP p165).",
             "Pathogens are necessary but not sufficient; expression depends on the host response (CCP p166).",
             "Smoking may be the most important environmental factor: up to five times the risk of severe periodontitis (CCP p166).",
             "Diabetes: threefold risk among the Pimas; metabolic control matters (CCP p166).",
@@ -1147,7 +1147,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined."""
             {
                 "title": "2. Bacteria and the Host Response Paradigm",
                 "content": """- Periodontitis is an infectious disease associated with mainly **gram-negative** bacteria. The **1996 World Workshop** accepted three etiologic agents: ***A. actinomycetemcomitans, Porphyromonas gingivalis, Tannerella forsythia*** `[CCP p165]`.
-- *P. gingivalis* and *T. forsythia* are often found in **chronic**, *A. actinomycetemcomitans* in **aggressive** periodontitis `[CCP p165-p166]`.
+- *P. gingivalis* and *T. forsythia* are often found in **chronic**, *A. actinomycetemcomitans* in **aggressive** periodontitis `[CCP p165-166]`.
 - Pathogens are **necessary but not sufficient**; they explain only a small portion of cases `[CCP p166]`.
 - **New paradigm:** bacteria cause the disease, but extent and severity depend on **how the host responds**. Monocytes secrete **prostaglandin E, interleukin-1 and tumor necrosis factor**; the protective response destroys connective tissue and bone `[CCP p166]`."""
             },
@@ -1176,7 +1176,7 @@ Smokers are **up to five times** more likely to develop severe periodontitis.
             },
             {
                 "title": "4. Other Characteristics: Strength of Evidence",
-                "content": """`[CCP p166-p167]`
+                "content": """`[CCP p166-167]`
 
 | Characteristic | Evidence and conclusion |
 |---|---|
@@ -1229,7 +1229,7 @@ Smokers are **up to five times** more likely to develop severe periodontitis.
             },
             {
                 "title": "7. Aggressive Periodontitis: Why",
-                "content": """**1. *A. actinomycetemcomitans*** `[CCP p168-p169]`: the primary pathogen of localized disease; elimination brings improvement.
+                "content": """**1. *A. actinomycetemcomitans*** `[CCP p168-169]`: the primary pathogen of localized disease; elimination brings improvement.
 
 - Produces a **leukotoxin that kills neutrophils**. Highly toxic strains make **10 to 20 times** more.
 - Studied in **21 families**: children with highly leukotoxic strains were more likely to develop localized disease.
@@ -1253,7 +1253,7 @@ Smokers are **up to five times** more likely to develop severe periodontitis.
                     ["**Bacteria**", "P. gingivalis, T. forsythia", "A. actinomycetemcomitans"],
                     ["**Main host factor**", "Smoking, diabetes", "Neutrophil chemotaxis defect, familial"],
                     ["**Gender**", "Males more", "Unclear; differs by race"],
-                    ["**Source**", "CCP p162-p166", "CCP p167-p169"]
+                    ["**Source**", "CCP p162-166", "CCP p167-169"]
                 ]
             }
         ],

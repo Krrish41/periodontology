@@ -47,7 +47,7 @@ _SCHEMATICS = {
 </svg>
 <svg viewBox="0 0 640 176" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="176" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Gottlieb and Orban: Four Stages of Passive Eruption (CCP Reference p104)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Gottlieb and Orban: Four Stages of Passive Eruption (CCP p104)</text>
 <rect x="20.0" y="40" width="138.0" height="100" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Stage 1</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Base of gingival sulcus</text>
@@ -82,7 +82,7 @@ _SCHEMATICS = {
 </div>""",
     "norm_ch04_gingival_epithelium_je_gcf_connective_tissue": """<svg viewBox="0 0 640 256" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="256" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Epithelium-Connective Tissue Interface (CCP p90-p92; ECP p40, p43)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Epithelium-Connective Tissue Interface (CCP p90-92; ECP p40, p43)</text>
 <rect x="24" y="38" width="250" height="34" fill="#dbeafe" stroke="#0369a1" stroke-width="1.5" rx="4"/>
 <text x="34" y="59" font-size="10.5" font-weight="bold" fill="#0f172a">Desmosomes and hemidesmosomes</text>
 <text x="290" y="59" font-size="9.5" fill="#334155">Attachment plaques, tonofilaments, OL/IL</text>
@@ -195,7 +195,7 @@ _SCHEMATICS = {
 </svg>""",
     "norm_ch05_development_of_attachment_apparatus": """<svg viewBox="0 0 640 244" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="244" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Hertwig's Epithelial Root Sheath (HERS): Sequence (CCP p125; ECP p30-p31)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Hertwig's Epithelial Root Sheath (HERS): Sequence (CCP p125; ECP p30-31)</text>
 <rect x="20.0" y="40" width="138.0" height="168" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">1. Crown complete</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Stratum intermedium and</text>
@@ -239,7 +239,7 @@ _SCHEMATICS = {
 </svg>""",
     "norm_ch04_05_blood_supply_lymphatics_nerve_supply": """<svg viewBox="0 0 640 189" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="189" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Three Sources of Blood Supply (CCP p99-p101, p128; ECP p45, p49-p50)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Three Sources of Blood Supply (CCP p99-101, p128; ECP p45, p49-50)</text>
 <rect x="20.0" y="40" width="192.0" height="114" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Gingiva</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">1. Supraperiosteal arterioles</text>
@@ -303,7 +303,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch20_defense_mechanisms_leukocytes_saliva": """<svg viewBox="0 0 640 229" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="229" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Layers of Gingival Defense (CCP p384-p390; ECP p187-p188)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Layers of Gingival Defense (CCP p384-390; ECP p187-188)</text>
 <rect x="20.0" y="40" width="138.0" height="153" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">1. Saliva</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Flow: cleansing</text>
@@ -387,7 +387,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch22_clinical_features_gingivitis": """<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="250" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Gingivitis by Distribution: Marginal, Papillary, Diffuse (CCP p402-p403; ECP p202)</text>
+<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Gingivitis by Distribution: Marginal, Papillary, Diffuse (CCP p402-403; ECP p202)</text>
 <g transform="translate(40,40)">
 <path d="M0,55 Q40,90 70,45 Q100,90 140,55 L140,150 L0,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1"/>
 <rect x="0" y="125" width="140" height="25" fill="#fda4af"/>
@@ -454,7 +454,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch23_classification_inflammatory_enlargement": """<svg viewBox="0 0 640 355" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="355" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Classification of Gingival Enlargement (CCP p413-p414; ECP p212)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Classification of Gingival Enlargement (CCP p413-414; ECP p212)</text>
 <rect x="20.0" y="40" width="107.2" height="140" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">I. Inflammatory</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">A. Chronic</text>
@@ -514,7 +514,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch23_drug_induced_idiopathic_enlargement": """<svg viewBox="0 0 640 202" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="202" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathogenesis of Drug-Induced Gingival Enlargement (CCP p416-p418; ECP p217-p218)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathogenesis of Drug-Induced Gingival Enlargement (CCP p416-418; ECP p217-218)</text>
 <rect x="20.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Drug or metabolite</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Phenytoin (5-p-HPPH),</text>
@@ -577,7 +577,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch23_neoplastic_false_enlargement": """<svg viewBox="0 0 640 278" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="278" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">True Gingival Tumor vs False Enlargement (CCP p424-p428)</text>
+<text x="320" y="22" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">True Gingival Tumor vs False Enlargement (CCP p424-428)</text>
 <g transform="translate(40,50)">
 <rect x="0" y="110" width="240" height="50" fill="#e7e5e4" stroke="#57534e"/>
 <text x="120" y="142" font-size="10" fill="#57534e" text-anchor="middle">Alveolar bone (normal contour)</text>
@@ -599,7 +599,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch24_necrotizing_ulcerative_gingivitis": """<svg viewBox="0 0 640 288" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="288" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">NUG: Etiology Flow and Listgarten's Zones (CCP p436-p437; ECP p231-p232)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">NUG: Etiology Flow and Listgarten's Zones (CCP p436-437; ECP p231-232)</text>
 <rect x="20.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Stress, smoking</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Raised cortisol</text>
@@ -661,7 +661,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch24_herpetic_gingivostomatitis_aphthous": """<svg viewBox="0 0 640 175" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="175" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Course of Primary Herpetic Gingivostomatitis (CCP p438-p440; ECP p234-p235)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Course of Primary Herpetic Gingivostomatitis (CCP p438-440; ECP p234-235)</text>
 <rect x="20.0" y="40" width="138.0" height="99" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Prodrome</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">1-3 days (ECP)</text>
@@ -696,7 +696,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch24_pericoronitis": """<svg viewBox="0 0 640 188" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="188" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pericoronitis: Mechanism and Treatment (CCP p440-p441; ECP p236-p237)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pericoronitis: Mechanism and Treatment (CCP p440-441; ECP p236-237)</text>
 <rect x="20.0" y="40" width="138.0" height="112" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Operculum</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Flap over partly</text>
@@ -733,7 +733,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch25_gingival_diseases_childhood": """<svg viewBox="0 0 640 229" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="229" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Periodontium of the Child vs Adult (CCP p444-p445; ECP p240-p241)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Periodontium of the Child vs Adult (CCP p444-445; ECP p240-241)</text>
 <rect x="20.0" y="40" width="292.0" height="153" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Child (deciduous dentition)</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Gingiva: pale pink (CCP) / more reddish (ECP)</text>
@@ -785,7 +785,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch26_desquamative_gingivitis_diagnosis": """<svg viewBox="0 0 640 202" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="202" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Diagnostic Approach to Desquamative Gingivitis (CCP p452-p453 Fig 26-2)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Diagnostic Approach to Desquamative Gingivitis (CCP p452-453 Fig 26-2)</text>
 <rect x="20.0" y="40" width="138.0" height="126" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">History</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Onset, course,</text>
@@ -821,7 +821,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch26_lichen_planus_pemphigoid_pemphigus": """<svg viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="215" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Level of Split and DIF Pattern (CCP p453, p457-p463)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Level of Split and DIF Pattern (CCP p453, p457-463)</text>
 <rect x="20.0" y="40" width="189.3" height="140" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Lichen planus</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Hyperkeratosis</text>
@@ -853,7 +853,7 @@ _SCHEMATICS = {
 </svg>""",
     "ging_ch26_other_vesiculobullous_conditions": """<svg viewBox="0 0 640 274" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="274" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Immunofluorescence Patterns in Desquamative Gingivitis (CCP p453-p454 Table 26-1)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Immunofluorescence Patterns in Desquamative Gingivitis (CCP p453-454 Table 26-1)</text>
 <rect x="20.0" y="40" width="189.3" height="99" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Intercellular</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Pemphigus:</text>
@@ -888,7 +888,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch27_pocket_classification_clinical_features": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Types of Pockets by Tissue Destruction and Bone Relationship (CCP p474-p475; ECP Figs 23.1A-F)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Types of Pockets by Tissue Destruction and Bone Relationship (CCP p474-475; ECP Figs 23.1A-F)</text>
 <rect x="14" y="36" width="140" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6"/>
 <text x="84.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Normal sulcus</text>
 <rect x="32" y="64" width="30" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="6"/>
@@ -947,7 +947,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch27_pocket_pathogenesis_histopathology": """<svg viewBox="0 0 640 236" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="236" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Formation of the Periodontal Pocket (CCP p476-p478; ECP p258-p259)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Formation of the Periodontal Pocket (CCP p476-478; ECP p258-259)</text>
 <rect x="20.0" y="42" width="182.7" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="111.3" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Gram-positive lawn on</text>
 <text x="111.3" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">supragingival plaque extends</text>
@@ -1010,7 +1010,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch27_pocket_activity_bone_treatment": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Suprabony versus Intrabony Pocket in an Interdental Section (CCP p486-p488 Table 27-2)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Suprabony versus Intrabony Pocket in an Interdental Section (CCP p486-488 Table 27-2)</text>
 <rect x="20" y="38" width="290" height="190" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="165" y="56" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Suprabony pocket</text>
 <path d="M40,68 L100,68 L92,170 L48,170 Z" fill="#fde68a" stroke="#b45309"/>
@@ -1072,11 +1072,11 @@ _SCHEMATICS = {
 <text x="439.7" y="159.5" font-size="9.5" fill="#1e293b">Systemic antibiotics with root</text>
 <text x="439.7" y="173.0" font-size="9.5" fill="#1e293b">planing in advanced cases; foreign</text>
 <text x="439.7" y="186.5" font-size="9.5" fill="#1e293b">body (oral hygiene abscess)</text>
-<text x="320" y="236" font-size="9" fill="#64748b" text-anchor="middle">Location: lateral root (sinus through bone) or soft tissue wall of a deep pocket (CCP p488-p489)</text>
+<text x="320" y="236" font-size="9" fill="#64748b" text-anchor="middle">Location: lateral root (sinus through bone) or soft tissue wall of a deep pocket (CCP p488-489)</text>
 </svg>""",
     "perio_ch28_bone_destruction_inflammation": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="11" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathways of Spread of Gingival Inflammation into the Supporting Tissues (CCP p493-p495 Figure 28-4; ECP p267)</text>
+<text x="320" y="24" font-size="11" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pathways of Spread of Gingival Inflammation into the Supporting Tissues (CCP p493-495 Figure 28-4; ECP p267)</text>
 <rect x="14" y="36" width="300" height="215" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="164.0" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Interproximal pathway</text>
 <rect data-keep="" x="30" y="64" width="270" height="34" fill="#fbcfe8" stroke="#be185d"/><text x="165" y="85" font-size="9" fill="#9d174d" text-anchor="middle">gingiva (interdental papilla, inflamed)</text>
@@ -1104,7 +1104,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch28_bone_resorption_mechanisms": """<svg viewBox="0 0 640 236" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="236" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Sequence of Osteoclastic Bone Resorption (ECP p269-p272 Flowchart 24.2; CCP p496-p497)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Sequence of Osteoclastic Bone Resorption (ECP p269-272 Flowchart 24.2; CCP p496-497)</text>
 <rect x="20.0" y="42" width="182.7" height="68" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="111.3" y="60.0" font-size="9.5" fill="#1e293b" text-anchor="middle">Local (PGs, leukotrienes,</text>
 <text x="111.3" y="73.5" font-size="9.5" fill="#1e293b" text-anchor="middle">cytokines) and systemic (PTH,</text>
@@ -1170,7 +1170,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch28_patterns_of_bone_destruction": """<svg viewBox="0 0 640 362" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="362" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Patterns of Bone Destruction (CCP p499-p502 Figures 28-13 to 28-22; ECP Figs 24.7 to 24.10)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Patterns of Bone Destruction (CCP p499-502 Figures 28-13 to 28-22; ECP Figs 24.7 to 24.10)</text>
 <rect x="14" y="36" width="197" height="142" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="112.5" y="52" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Horizontal loss</text>
 <path d="M28,66 L64,66 L60,154 L32,154 Z" fill="#fde68a" stroke="#b45309"/>
@@ -1291,7 +1291,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch29_tissue_response_stages": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pressure and Tension Zones and the Three Stages (CCP p509-p512; ECP p138)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Pressure and Tension Zones and the Three Stages (CCP p509-512; ECP p138)</text>
 <rect x="14" y="36" width="300" height="240" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <rect x="30" y="140" width="268" height="114" fill="#e2e8f0" stroke="#64748b"/>
 <polygon points="140,128 190,128 176,246 154,246" fill="#fde68a" stroke="#b45309"/>
@@ -1328,7 +1328,7 @@ _SCHEMATICS = {
 <text x="476" y="230" font-size="10.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">III  Adaptive remodeling</text>
 <text x="476" y="246" font-size="8.5" fill="#1e293b" text-anchor="middle">Thick funnel-shaped PDL, angular defects, no pocket, loose tooth</text>
 <text x="476" y="260" font-size="8.5" fill="#64748b" text-anchor="middle">Resorption and formation return to normal</text>
-<text x="320" y="290" font-size="9" fill="#64748b" text-anchor="middle">Forces stay traumatic only while damage exceeds repair; the force must be relieved for repair (CCP p511-p512)</text>
+<text x="320" y="290" font-size="9" fill="#64748b" text-anchor="middle">Forces stay traumatic only while damage exceeds repair; the force must be relieved for repair (CCP p511-512)</text>
 </svg>""",
     "perio_ch29_tfo_and_periodontitis": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
@@ -1380,7 +1380,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch29_pathologic_tooth_migration": """<svg viewBox="0 0 640 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="280" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Unreplaced Mandibular First Molar: Pattern of Migration (CCP p516-p517)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Unreplaced Mandibular First Molar: Pattern of Migration (CCP p516-517)</text>
 <text x="40" y="52" font-size="9" fill="#64748b">Lateral view; anterior at left, posterior at right</text>
 <rect x="40" y="70" width="22" height="46" fill="#fef3c7" stroke="#b45309" rx="4" transform="rotate(-24 51 93)"/>
 <rect x="68" y="76" width="22" height="42" fill="#fef3c7" stroke="#b45309" rx="4" transform="rotate(-18 79 97)"/>
@@ -1428,7 +1428,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch30_masticatory_system_tmj_centric_relation": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Sagittal Section of the TMJ and Muscles (CCP p520-p521 Figures 30-1, 30-2)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Sagittal Section of the TMJ and Muscles (CCP p520-521 Figures 30-1, 30-2)</text>
 <rect x="14" y="36" width="400" height="248" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <path d="M60,60 L150,60 Q190,60 215,84 Q240,106 300,106 L380,106 L380,72 L300,72 L300,60 L400,60 L400,50 L60,50 Z" fill="#e2e8f0" stroke="#64748b"/>
 <path d="M150,60 Q190,60 215,84 Q240,106 300,106" fill="none" stroke="#475569" stroke-width="2"/>
@@ -1473,11 +1473,11 @@ _SCHEMATICS = {
 <text x="436" y="230" font-size="8" fill="#1e293b">Trigeminal (motor, sensory)</text>
 <text x="436" y="256" font-size="8" fill="#64748b">Centric relation: condyles most</text>
 <text x="436" y="268" font-size="8" fill="#64748b">superior against the eminence</text>
-<text x="320" y="296" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale (CCP p520-p522)</text>
+<text x="320" y="296" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale (CCP p520-522)</text>
 </svg>""",
     "perio_ch30_biomechanics_dysfunction_deterioration": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Rotation, Translation and Disc Displacement (CCP p523-p525 Figures 30-5 to 30-7)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Rotation, Translation and Disc Displacement (CCP p523-525 Figures 30-5 to 30-7)</text>
 <rect x="14" y="36" width="200" height="124" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="114" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">A  Rotation (inferior space)</text>
 <path d="M30,70 Q80,70 110,86 L190,86" fill="none" stroke="#64748b" stroke-width="2"/>
@@ -1581,7 +1581,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch30_comprehensive_evaluation_diagnosis": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Evaluation of the Masticatory System (CCP p526-p529)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Evaluation of the Masticatory System (CCP p526-529)</text>
 <rect x="14" y="40" width="140" height="96" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="84" y="55" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1  History (Box 30-2)</text>
 <text x="84" y="69" font-size="7.5" fill="#1e293b" text-anchor="middle">open-ended interview</text>
@@ -1638,7 +1638,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch31_chronic_periodontitis_features_severity": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Chronic Periodontitis: Distribution, Bone Loss Pattern and Severity (CCP p536-p537; ECP p280)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Chronic Periodontitis: Distribution, Bone Loss Pattern and Severity (CCP p536-537; ECP p280)</text>
 <rect x="14" y="36" width="300" height="170" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
 <text x="164" y="52" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">Localized, vertical (angular) loss</text>
 <rect data-keep="" x="24" y="112" width="280" height="84" fill="#e2e8f0" stroke="#64748b"/>
@@ -1691,7 +1691,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch31_risk_factors_treatment_considerations": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Risk Factors and the Host-Bacteria Balance (CCP p537-p539)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Risk Factors and the Host-Bacteria Balance (CCP p537-539)</text>
 <polygon points="320,170 296,206 344,206" fill="#94a3b8" stroke="#475569"/>
 <line x1="150" y1="150" x2="490" y2="118" stroke="#334155" stroke-width="4"/>
 <rect x="60" y="100" width="190" height="62" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
@@ -1731,7 +1731,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch32_nup_features_treatment": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Necrotizing Ulcerative Periodontitis: Crater and Four Zones (CCP p540-p541; ECP p292)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Necrotizing Ulcerative Periodontitis: Crater and Four Zones (CCP p540-541; ECP p292)</text>
 <rect x="14" y="36" width="300" height="236" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="164" y="54" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Clinical lesion</text>
 <path d="M24,160 L95,160 L118,162 L150,222 L178,222 L210,162 L234,160 L304,160 L304,262 L24,262 Z" fill="#e2e8f0" stroke="#64748b"/>
@@ -1764,7 +1764,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch32_nup_etiology": """<svg viewBox="0 0 640 306" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="306" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Etiologic Web of Necrotizing Ulcerative Periodontitis (CCP p542-p544)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Etiologic Web of Necrotizing Ulcerative Periodontitis (CCP p542-544)</text>
 <rect x="14" y="40" width="145" height="74" fill="#fef3c7" stroke="#b45309" stroke-width="1.6" rx="6"/>
 <text x="86.5" y="56" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Immunocompromise</text>
 <text x="86.5" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">HIV: T-cell defects</text>
@@ -1819,7 +1819,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch32_refractory_periodontitis": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Recurrent versus Refractory Periodontitis (ECP p293-p294)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Recurrent versus Refractory Periodontitis (ECP p293-294)</text>
 <rect x="14" y="36" width="300" height="170" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
 <text x="164.0" y="52" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Recurrent</text>
 <rect x="326" y="36" width="300" height="170" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
@@ -1847,7 +1847,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch32_systemic_disease_periodontitis": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontitis as a Manifestation of Systemic Disease (ECP p294-p296)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontitis as a Manifestation of Systemic Disease (ECP p294-296)</text>
 <rect x="14" y="40" width="196" height="70" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
 <text x="112.0" y="56" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Papillon-Lefevre</text>
 <text x="112.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">palms and soles hyperkeratosis,</text>
@@ -1897,7 +1897,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch33_localized_aggressive_periodontitis": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Localized Aggressive Periodontitis: Arc-Shaped Bone Loss (CCP p547-p548; ECP p286)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Localized Aggressive Periodontitis: Arc-Shaped Bone Loss (CCP p547-548; ECP p286)</text>
 <rect x="14" y="36" width="380" height="236" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="204" y="54" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Radiographic pattern at the first molar</text>
 <path d="M24,118 L96,118 Q196,262 296,118 L384,118 L384,262 L24,262 Z" fill="#e2e8f0" stroke="#64748b"/>
@@ -1928,7 +1928,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch33_generalized_aggressive_periodontitis": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Localized versus Generalized Aggressive Periodontitis (CCP p547-p549; ECP p290)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Localized versus Generalized Aggressive Periodontitis (CCP p547-549; ECP p290)</text>
 <rect x="14" y="36" width="300" height="180" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <rect x="326" y="36" width="300" height="180" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="164" y="131" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Localized (LAP)</text>
@@ -2077,7 +2077,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch33_risk_factors_aggressive": """<svg viewBox="0 0 640 312" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="312" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathogenesis of Aggressive Periodontitis (CCP p549-p551; ECP p288-p290)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathogenesis of Aggressive Periodontitis (CCP p549-551; ECP p288-290)</text>
 <rect x="14" y="40" width="296" height="64" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6" rx="6"/>
 <text x="162.0" y="56" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="bold">Genetic predisposition</text>
 <text x="162.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">major gene, autosomal dominant (U.S. families)</text>
@@ -2185,7 +2185,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch34_candidiasis_hairy_leukoplakia": """<svg viewBox="0 0 640 296" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="296" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hairy Leukoplakia and the Four Types of Oral Candidiasis (CCP p556-p560)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hairy Leukoplakia and the Four Types of Oral Candidiasis (CCP p556-560)</text>
 <rect x="14" y="36" width="230" height="236" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="129" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Oral hairy leukoplakia</text>
 <path d="M74,70 L184,70 C196,120 190,196 129,216 C68,196 62,120 74,70 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.6"/>
@@ -2222,7 +2222,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch34_kaposi_bacillary_pigmentation": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Kaposi's Sarcoma versus Bacillary Angiomatosis (CCP p563-p564)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Kaposi's Sarcoma versus Bacillary Angiomatosis (CCP p563-564)</text>
 <rect x="14" y="36" width="300" height="146" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <rect x="326" y="36" width="300" height="146" fill="#eff6ff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="164" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Kaposi's sarcoma</text>
@@ -2252,7 +2252,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch34_ulcers_drug_effects": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Approach to an Atypical Oral Ulcer in HIV (CCP p565-p567)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Approach to an Atypical Oral Ulcer in HIV (CCP p565-567)</text>
 <rect x="170" y="38" width="300" height="38" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="320.0" y="54" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Atypical or nonhealing ulcer</text>
 <text x="320.0" y="68" font-size="8.5" fill="#1e293b" text-anchor="middle">may need biopsy, microbial culture or both</text>
@@ -2308,7 +2308,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch34_gingival_periodontal_diseases_hiv": """<svg viewBox="0 0 640 312" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="312" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Spectrum of HIV-Associated Gingival and Periodontal Disease (CCP p567-p570; ECP p298)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Spectrum of HIV-Associated Gingival and Periodontal Disease (CCP p567-570; ECP p298)</text>
 <rect x="14" y="36" width="146" height="150" fill="#ffffff" stroke="#475569" stroke-width="1.4" rx="6"/>
 <rect x="42" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="42,92 80,92 72,166 50,166" fill="#fde68a" stroke="#b45309"/><rect x="94" y="62" width="38" height="30" fill="#fef3c7" stroke="#b45309" rx="5"/><polygon points="94,92 132,92 124,166 102,166" fill="#fde68a" stroke="#b45309"/>
 <path d="M18,108 L40,108 Q61,130 78,116 Q87,76 96,116 Q113,130 134,108 L156,108 L156,182 L18,182 Z" fill="#fda4af" stroke="#dc2626" stroke-width="1" fill-opacity="0.85"/><path d="M18,108 L40,108 Q61,130 78,116 Q87,76 96,116 Q113,130 134,108 L156,108" fill="none" stroke="#dc2626" stroke-width="6"/>
@@ -2357,7 +2357,7 @@ _SCHEMATICS = {
 </svg>""",
     "perio_ch34_treatment_protocol_hiv": """<svg viewBox="0 0 640 316" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="316" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Treatment Protocol in HIV (CCP p571-p572)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Treatment Protocol in HIV (CCP p571-572)</text>
 <rect x="14" y="38" width="300" height="74" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="164.0" y="54" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Health status</text>
 <text x="164.0" y="68" font-size="8.5" fill="#1e293b" text-anchor="middle">CD4+ level and viral load, with trends</text>
@@ -2399,7 +2399,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch01_evidence_based_decision_making": """<svg viewBox="0 0 640 306" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="306" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Evidence-Based Decision Making: Four Inputs, Five Steps (CCP p53-p54)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Evidence-Based Decision Making: Four Inputs, Five Steps (CCP p53-54)</text>
 <rect x="14" y="40" width="190" height="52" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="109.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Scientific evidence</text>
 <text x="109.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">current best evidence</text>
@@ -2476,7 +2476,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch02_twelve_tools_study_designs": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Controlled Study Designs and Direction of Enquiry (CCP p63-p64)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Controlled Study Designs and Direction of Enquiry (CCP p63-64)</text>
 <rect x="14" y="40" width="120" height="78" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="74.0" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">RCT</text>
 <text x="74.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">Level 1</text>
@@ -2542,7 +2542,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch02_endpoints_odds_ratio_confounding": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Confounding Triangle and Two-by-Two Table (CCP p68-p69)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Confounding Triangle and Two-by-Two Table (CCP p68-69)</text>
 <rect x="110" y="42" width="160" height="48" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="190.0" y="58" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Confounding variable</text>
 <text x="190.0" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">example: smoking</text>
@@ -2741,7 +2741,7 @@ _SCHEMATICS = {
 </svg>""",
     "norm_ch06_aging_disease_treatment": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Aging Is a Background Factor, Not a True Risk Factor (CCP p136-p137; ECP p64)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Aging Is a Background Factor, Not a True Risk Factor (CCP p136-137; ECP p64)</text>
 <rect x="14" y="40" width="290" height="34" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
 <text x="159.0" y="56" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Aging</text>
 <rect x="336" y="40" width="290" height="34" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
@@ -2775,7 +2775,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch07_classification_systems_aap_1999": """<svg viewBox="0 0 640 326" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="326" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">AAP International Workshop 1999: Eight Groups (CCP p141; ECP p70-p74)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">AAP International Workshop 1999: Eight Groups (CCP p141; ECP p70-74)</text>
 <rect x="210" y="36" width="220" height="30" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="320.0" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">AAP Classification 1999</text>
 <rect x="14" y="90" width="147" height="96" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
@@ -2831,7 +2831,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch07_gingival_diseases_classification": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Classification of Gingival Diseases (CCP p142; ECP p70-p72)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Classification of Gingival Diseases (CCP p142; ECP p70-72)</text>
 <rect x="220" y="36" width="200" height="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="320.0" y="52" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Gingival diseases</text>
 <line x1="270" y1="64" x2="150" y2="82" stroke="#475569" stroke-width="1.6"/>
@@ -2882,7 +2882,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch07_periodontitis_necrotizing_classification": """<svg viewBox="0 0 640 346" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="346" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Diagnostic Pathway in the 1999 System (CCP p140-p147)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Diagnostic Pathway in the 1999 System (CCP p140-147)</text>
 <rect x="14" y="40" width="190" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" rx="6"/>
 <text x="109.0" y="56" font-size="10" fill="#475569" text-anchor="middle" font-weight="bold">Inflamed gingiva</text>
 <text x="109.0" y="70" font-size="8.5" fill="#1e293b" text-anchor="middle">measure attachment level</text>
@@ -2981,7 +2981,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch08_epidemiology_study_designs": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Epidemiologic Study Designs and the Randomized Trial (ECP p75-p76; CCP p152)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Epidemiologic Study Designs and the Randomized Trial (ECP p75-76; CCP p152)</text>
 <rect x="90" y="40" width="220" height="28" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="200.0" y="56" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Epidemiologic studies</text>
 <line x1="150" y1="68" x2="110" y2="88" stroke="#475569" stroke-width="1.6"/>
@@ -3037,7 +3037,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch08_diagnostic_tests_risk_prognosis": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Diagnostic Test Results against True Disease Status (CCP p153-p154)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Diagnostic Test Results against True Disease Status (CCP p153-154)</text>
 <rect x="150" y="40" width="150" height="28" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="225.0" y="56" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Disease</text>
 <rect x="310" y="40" width="150" height="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" rx="6"/>
@@ -3082,7 +3082,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch08_indices_gingival": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingival Index: Areas Scored and Scale (CCP p155-p156; ECP p78-p79)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingival Index: Areas Scored and Scale (CCP p155-156; ECP p78-79)</text>
 <rect x="40" y="120" width="240" height="130" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="8"/>
 <rect x="115" y="60" width="90" height="120" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="16"/>
 <path d="M96,176 L118,96 L128,170 Z" fill="#f9a8d4" stroke="#be185d"/>
@@ -3115,7 +3115,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch08_indices_destruction_needs": """<svg viewBox="0 0 640 326" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="326" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Indirect Measurement of Attachment Loss, Ramfjord (CCP p160-p161)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Indirect Measurement of Attachment Loss, Ramfjord (CCP p160-161)</text>
 <text x="170" y="48" font-size="10" fill="#0c4a6e" text-anchor="middle" font-weight="bold">No recession</text>
 <rect x="100" y="120" width="140" height="130" fill="#fbcfe8" stroke="#be185d" stroke-width="1.2" rx="0"/>
 <rect x="146" y="70" width="48" height="80" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="8"/>
@@ -3194,7 +3194,7 @@ _SCHEMATICS = {
 </svg>""",
     "class_ch08_epidemiology_gingivitis_chronic": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Prevalence in the United States, NHANES III 1988-1994 (CCP p156-p163)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Prevalence in the United States, NHANES III 1988-1994 (CCP p156-163)</text>
 <line x1="30" y1="230" x2="620" y2="230" stroke="#334155" stroke-width="1.3" stroke-dasharray=""/>
 <rect x="50" y="138.2" width="44" height="91.8" fill="#fca5a5" stroke="#475569" stroke-width="1.2" rx="0"/>
 <text x="72.0" y="133.2" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">54%</text>
@@ -3253,7 +3253,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch49_phase_i_objectives_sequence": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sequence of Procedures in Phase I Therapy (CCP p764-p765)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sequence of Procedures in Phase I Therapy (CCP p764-765)</text>
 <rect x="20" y="44" width="134" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="87" y="59" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Limited plaque</text>
 <text x="87" y="72" font-size="8.5" fill="#1e293b" text-anchor="middle">control instruction:</text>
@@ -3380,7 +3380,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch50_toothbrushing_methods": """<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="310" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bristle Direction in Three Methods (ECP p365-p367; CCP p773)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bristle Direction in Three Methods (ECP p365-367; CCP p773)</text>
 <rect x="14" y="40" width="192" height="206" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
 <text x="110" y="57" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Bass</text>
 <path d="M63,150 L97,150 L87,238 L73,238 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
@@ -3731,7 +3731,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch51_scalers_curettes": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blade Designs Seen in Section (CCP p791-p794, p798; ECP p343-p345)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blade Designs Seen in Section (CCP p791-794, p798; ECP p343-345)</text>
 <rect x="14" y="40" width="144" height="250" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
 <text x="86" y="58" font-size="10.5" fill="#0e7490" text-anchor="middle" font-weight="bold">Sickle</text>
 <rect x="170" y="40" width="144" height="250" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
@@ -3791,7 +3791,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch51_powered_polishing_surgical_instruments": """<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="310" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tip Motion of Powered Scalers (CCP p800-p801; ECP p346)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tip Motion of Powered Scalers (CCP p800-801; ECP p346)</text>
 <rect x="14" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
 <text x="110" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">Magnetostrictive</text>
 <path d="M101,70 L119,70 L116,120 Q116,150 106,172 Q102,146 103,120 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
@@ -3843,7 +3843,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch51_principles_instrumentation": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blade Angulation Against the Root (CCP p809-p810; ECP p356)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blade Angulation Against the Root (CCP p809-810; ECP p356)</text>
 <rect x="14" y="40" width="144" height="190" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
 <text x="86" y="58" font-size="10.5" fill="#15803d" text-anchor="middle" font-weight="bold">About 0 degrees</text>
 <rect x="28" y="72" width="34" height="104" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
@@ -3884,7 +3884,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch51_scaling_root_planing_technique": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subgingival Scaling in Three Steps (CCP p817-p818)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subgingival Scaling in Three Steps (CCP p817-818)</text>
 <rect x="14" y="40" width="192" height="224" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
 <text x="110" y="58" font-size="11" fill="#0e7490" text-anchor="middle" font-weight="bold">A. Insert</text>
 <path d="M28,72 L90,72 Q100,96 88,116 L28,116 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
@@ -3928,7 +3928,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch51_ultrasonic_scaling": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Adapting an Ultrasonic Tip (CCP p825-p826; ECP p360)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Adapting an Ultrasonic Tip (CCP p825-826; ECP p360)</text>
 <rect x="14" y="40" width="192" height="214" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
 <text x="110" y="58" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Correct: parallel</text>
 <rect x="36" y="72" width="50" height="140" fill="#fde68a" stroke="#b45309" stroke-width="1.3" rx="0"/>
@@ -3965,7 +3965,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch51_instrument_sharpening": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sharpening a Curette: Angles and Test of Sharpness (CCP p827-p828)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sharpening a Curette: Angles and Test of Sharpness (CCP p827-828)</text>
 <rect x="14" y="40" width="390" height="240" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
 <path d="M274.8,57.3 L223.1,250.5 L246.3,256.7 L298.0,63.5 Z" fill="#fed7aa" stroke="#b45309" stroke-width="1.6"/>
 <path d="M110,150 L250,150 L235.5,204.1 Q200,232 180,232 Q160,232 124.5,204.1 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.6"/>
@@ -4050,7 +4050,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch52_systemic_antibiotics": """<svg viewBox="0 0 640 290" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="290" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sites of Action of Periodontal Antibiotics (CCP p843-p845)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sites of Action of Periodontal Antibiotics (CCP p843-845)</text>
 <rect x="200" y="70" width="240" height="140" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="60"/>
 <rect x="210" y="80" width="220" height="120" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="52"/>
 <path d="M270,120 q12,-16 24,0 t24,0 t24,0 t24,0" fill="none" stroke="#6d28d9" stroke-width="2.4"/>
@@ -4089,7 +4089,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch52_local_drug_delivery": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Local Delivery Devices in the Periodontal Pocket (CCP p847-p849)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Local Delivery Devices in the Periodontal Pocket (CCP p847-849)</text>
 <rect x="30" y="150" width="160" height="96" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
 <path d="M70,100 L110,100 L102,236 Q90,246 78,236 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
 <path d="M64,100 L64,62 Q90,48 116,62 L116,100 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
@@ -4335,7 +4335,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch54_power_scalers_mechanism": """<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="320" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stroke Patterns and Water Effects of Power Scalers (CCP p868-p870)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stroke Patterns and Water Effects of Power Scalers (CCP p868-870)</text>
 <rect x="14" y="40" width="196" height="130" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="112.0" y="55" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Sonic</text>
 <circle cx="112" cy="92" r="9" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
@@ -4423,7 +4423,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch55_irrigation_principles": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Supragingival and Subgingival Irrigation Tips (CCP p878-p879)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Supragingival and Subgingival Irrigation Tips (CCP p878-879)</text>
 <rect x="40" y="190" width="200" height="90" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
 <path d="M90,116 L150,116 L140,280 L100,280 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
 <path d="M84,116 Q74,84 88,58 Q120,44 152,58 Q166,84 156,116 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
@@ -4465,7 +4465,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch55_home_irrigation_outcomes": """<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="300" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Reduction in Bleeding Sites and Chlorhexidine Dilutions (CCP p881-p882)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Reduction in Bleeding Sites and Chlorhexidine Dilutions (CCP p881-882)</text>
 <line x1="46" y1="230" x2="370" y2="230" stroke="#475569" stroke-width="1.6"/>
 <rect x="60" y="71.9" width="38" height="158.1" fill="#fdba74" stroke="#475569" stroke-width="1.2" rx="0"/>
 <text x="79" y="65.9" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">46.5%</text>
@@ -4503,7 +4503,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch56_occlusal_evaluation": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stable Contacts in Maximum Intercuspation (after CCP p889-p890)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stable Contacts in Maximum Intercuspation (after CCP p889-890)</text>
 <path d="M110,40 L250,40 L256,96 Q250,140 226,150 Q204,140 190,118 Q170,136 150,176 Q122,168 106,96 Z" fill="#fff7ed" stroke="#b45309" stroke-width="1.4"/>
 <path d="M150,290 L290,290 L298,226 Q292,176 262,152 Q240,152 226,152 Q206,172 192,196 Q176,196 152,178 Q136,190 144,232 Z" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4"/>
 <circle cx="228" cy="151" r="5" fill="#b91c1c" stroke="#475569" stroke-width="1.2"/>
@@ -4540,7 +4540,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch56_occlusal_therapy": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sequence of Occlusal Therapy (CCP p890, p893-p894; ECP p503-p504)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sequence of Occlusal Therapy (CCP p890, p893-894; ECP p503-504)</text>
 <rect x="30" y="46" width="180" height="58" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
 <text x="120.0" y="61" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">1. Initial therapy</text>
 <text x="120.0" y="73" font-size="8.5" fill="#1e293b" text-anchor="middle">Home care, scaling,</text>
@@ -4624,7 +4624,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch57_ortho_osseous_defects": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Uprighting a Tipped Molar Levels a Hemiseptal Defect (CCP p898-p899)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Uprighting a Tipped Molar Levels a Hemiseptal Defect (CCP p898-899)</text>
 <path d="M30,140 L118,140 L168,206 L190,150 L300,150 L300,270 L30,270 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
 <g transform="translate(74,122) rotate(0)"><path d="M-30,0 L30,0 L24,92 L10,92 L4,34 L-4,34 L-10,92 L-24,92 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><path d="M-34,0 Q-40,-34 -26,-44 Q-10,-36 0,-44 Q10,-36 26,-44 Q40,-34 34,0 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/></g>
 <g transform="translate(196,132) rotate(-24)"><path d="M-30,0 L30,0 L24,92 L10,92 L4,34 L-4,34 L-10,92 L-24,92 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><path d="M-34,0 Q-40,-34 -26,-44 Q-10,-36 0,-44 Q10,-36 26,-44 Q40,-34 34,0 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/></g>
@@ -4645,7 +4645,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch57_forced_eruption_gingival": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Forced Eruption of a Fractured Root (CCP p904-p905)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Forced Eruption of a Fractured Root (CCP p904-905)</text>
 <rect x="40" y="150" width="170" height="150" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.2" rx="0"/>
 <path d="M105,150 L145,150 L137,274 Q125,286 113,274 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
 <path d="M40,150 L40,126 Q70,108 98,122 L104,150 Z" fill="#fecdd3" stroke="#be123c" stroke-width="1.4"/>
@@ -4680,7 +4680,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch58_pulp_periodontium_pathways": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathways Between Pulp and Periodontium (CCP p912; ECP p476-p477)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathways Between Pulp and Periodontium (CCP p912; ECP p476-477)</text>
 <path d="M170,170 L240,170 L240,310 L170,310 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
 <path d="M400,170 L470,170 L470,310 L400,310 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
 <path d="M296,216 L344,216 L344,310 L296,310 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
@@ -4722,7 +4722,7 @@ _SCHEMATICS = {
 </svg>""",
     "nonsurg_ch58_endo_perio_lesions": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Five Endo-Perio Lesions of Simon (CCP p912; ECP p478-p479)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Five Endo-Perio Lesions of Simon (CCP p912; ECP p478-479)</text>
 <path d="M18,120 L50,120 L50,260 L18,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
 <path d="M90,120 L122,120 L122,260 L90,260 Z" fill="#e7e5e4" stroke="#a8a29e" stroke-width="1.4"/>
 <rect x="50" y="212" width="40" height="48" fill="#e7e5e4" stroke="#e7e5e4" stroke-width="1.2" rx="0"/>
@@ -4849,7 +4849,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch59_selection_of_method": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing the Technique (CCP p924-p926)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing the Technique (CCP p924-926)</text>
 <rect x="30" y="42" width="180" height="46" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
 <text x="120.0" y="57" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Phase I therapy</text>
 <text x="120.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Scaling and root planing</text>
@@ -4909,7 +4909,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch60_general_principles": """<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="360" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Control of Bleeding During Periodontal Surgery (CCP p929-p930; ECP p386)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Control of Bleeding During Periodontal Surgery (CCP p929-930; ECP p386)</text>
 <rect x="200" y="42" width="240" height="46" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="57" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Bleeding during surgery</text>
 <text x="320.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Aspirate, press with moist gauze</text>
@@ -4989,7 +4989,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch60_complications_hypersensitivity": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Sensitivity: Hydrodynamic Mechanism and Its Control (CCP p935-p936)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Sensitivity: Hydrodynamic Mechanism and Its Control (CCP p935-936)</text>
 <text x="165" y="52" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="bold">Open tubules: pain</text>
 <text x="475" y="52" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Occluded tubules: relief</text>
 <path d="M30,70 L300,70 L300,220 L30,220 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
@@ -5085,7 +5085,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch61_mandible_maxilla": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Danger Zones of the Jaws in Periodontal Surgery (after CCP p942-p945)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Danger Zones of the Jaws in Periodontal Surgery (after CCP p942-945)</text>
 <text x="180" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Mandible, facial view</text>
 <text x="490" y="48" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Palate, occlusal view</text>
 <path d="M40,80 Q54,66 74,84 L92,160 L330,160 Q346,180 336,226 Q322,246 280,244 L120,244 Q60,236 48,180 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
@@ -5164,7 +5164,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch62_gingival_curettage": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingival Curettage, Subgingival Curettage and ENAP (after CCP p950-p951)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gingival Curettage, Subgingival Curettage and ENAP (after CCP p950-951)</text>
 <text x="110" y="50" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="bold">Gingival curettage</text>
 <path d="M34,64 L76,64 Q90,90 82,112 L34,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M34,112 L82,112 L74,268 L34,268 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
@@ -5268,7 +5268,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch63_drug_enlargement_treatment": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Drug-Associated Enlargement: Stepwise Treatment (after CCP p960-p961)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Drug-Associated Enlargement: Stepwise Treatment (after CCP p960-961)</text>
 <rect x="200" y="40" width="240" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="55" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Nonsurgical care</text>
 <text x="320.0" y="67.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Drug substitution with the physician</text>
@@ -5320,7 +5320,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch63_other_enlargements_recurrence": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Other Enlargements: Treatment and Recurrence (after CCP p958, p963-p965)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Other Enlargements: Treatment and Recurrence (after CCP p958, p963-965)</text>
 <rect x="14" y="42" width="118" height="100" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="73.0" y="57" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Inflammatory</text>
 <text x="73.0" y="69.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Soft: scale and</text>
@@ -5372,7 +5372,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch64_flap_classification": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Full-Thickness and Partial-Thickness Flaps (after CCP p966-p967; ECP p402)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Full-Thickness and Partial-Thickness Flaps (after CCP p966-967; ECP p402)</text>
 <text x="150" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Full thickness (mucoperiosteal)</text>
 <path d="M60,66 L108,66 Q120,90 114,112 L60,112 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M60,112 L114,112 L104,290 L60,290 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
@@ -5404,7 +5404,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch64_flap_incisions": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Flap Incisions (after CCP p968-p970; ECP p404)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Flap Incisions (after CCP p968-970; ECP p404)</text>
 <text x="160" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Three horizontal incisions</text>
 <path d="M60,66 L112,66 Q126,92 118,114 L60,114 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M60,114 L118,114 L106,316 L60,316 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
@@ -5442,7 +5442,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch64_suturing": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Sutures (after CCP p971-p975; ECP p380-p385)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Sutures (after CCP p971-975; ECP p380-385)</text>
 <text x="95" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Direct loop</text>
 <path d="M72,190 Q95,136 118,190 L124,214 L66,214 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
 <path d="M78,96 Q86,92 88,104 Q70,160 62,214 L42,214 Q50,150 78,96 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
@@ -5499,7 +5499,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch64_flap_healing": """<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="340" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing After Flap Surgery (after CCP p975-p976; ECP p414-p416)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing After Flap Surgery (after CCP p975-976; ECP p414-416)</text>
 <text x="320" y="46" font-size="10.5" fill="#be185d" text-anchor="middle" font-weight="bold">Soft tissue</text>
 <rect x="14" y="56" width="118" height="78" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="73.0" y="71" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">0-24 hours</text>
@@ -5702,7 +5702,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch65_distal_molar_surgery": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Distal Molar Surgery, Occlusal View (after CCP p985-p989; ECP p414)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Distal Molar Surgery, Occlusal View (after CCP p985-989; ECP p414)</text>
 <text x="160" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Maxilla: tuberosity</text>
 <path d="M24,92 L200,92 Q300,96 300,155 Q300,214 200,218 L24,218 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
 <rect x="36" y="116" width="74" height="78" rx="20" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
@@ -5773,7 +5773,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch66_case_selection_examination": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing Resective Osseous Surgery (after CCP p990-p995)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing Resective Osseous Surgery (after CCP p990-995)</text>
 <rect x="170" y="38" width="300" height="40" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="53" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Phase I therapy, then reexamination</text>
 <text x="320.0" y="65.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Record depth, bleeding, suppuration, plaque control</text>
@@ -5823,7 +5823,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch66_resection_technique": """<svg viewBox="0 0 640 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="470" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Steps of Osseous Resection (after CCP p997; ECP p420-p421)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Steps of Osseous Resection (after CCP p997; ECP p420-421)</text>
 <path d="M70.28,42 Q109.0,54 147.72,42 Q156,68.0 144.552,94 L73.448,94 Q62,68.0 70.28,42 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M73.448,94 L144.552,94 Q151,150.4 130.12,188 Q117.8,150.4 109.0,148 Q100.2,150.4 87.88,188 Q67,150.4 73.448,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M176.28,42 Q215.0,54 253.72,42 Q262,68.0 250.552,94 L179.448,94 Q168,68.0 176.28,42 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
@@ -5861,7 +5861,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch67_new_attachment_evaluation": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Outcomes of Reconstructive Therapy (after CCP p1008-p1009)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Outcomes of Reconstructive Therapy (after CCP p1008-1009)</text>
 <path d="M18,44 L58,44 Q70,66 64,88 L18,88 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M18,88 L64,88 L52,234 L18,234 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M68,84 Q84,76 98,102 L116,234 L54,234 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.4"/>
@@ -5913,7 +5913,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch67_nongraft_gtr": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Principle of Guided Tissue Regeneration (after CCP p1012-p1013; ECP p423-p424)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Principle of Guided Tissue Regeneration (after CCP p1012-1013; ECP p423-424)</text>
 <path d="M70,50 L160,50 Q176,82 166,112 L66,112 Q56,82 70,50 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M66,112 L166,112 L146,330 L86,330 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M156,250 L214,176 L262,172 L262,340 L150,340 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
@@ -5999,7 +5999,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch67_bone_grafts_autografts": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone Grafts: Sources and Mechanisms (after CCP p1016; ECP p426-p427)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone Grafts: Sources and Mechanisms (after CCP p1016; ECP p426-427)</text>
 <rect x="250" y="36" width="140" height="23" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="51" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Graft materials</text>
 <line x1="320" y1="60" x2="92.0" y2="81.4" stroke="#475569" stroke-width="1.6"/>
@@ -6081,7 +6081,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch67_allografts_alloplasts_combined": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Clinical Decision Tree of Froum et al. (after CCP p1022-p1023)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Clinical Decision Tree of Froum et al. (after CCP p1022-1023)</text>
 <path d="M54,50 L90,50 L94,84 L50,84 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M50,84 L94,84 L84,196 L60,196 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M80,176 L86,176 L106,98 L174,98 L174,206 L76,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
@@ -6130,7 +6130,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch68_furcation_anatomy_etiology": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Complex and Furcation Terms (after ECP p465-p466; CCP p1034)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Complex and Furcation Terms (after ECP p465-466; CCP p1034)</text>
 <path d="M222.6,140 L377.4,140 Q396.4,253.4 382.6,360 Q328.8,294.4 304.0,196 Q300.0,191 296.0,196 Q271.2,294.4 217.4,360 Q203.6,253.4 222.6,140 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M217.56,52 Q258.6,42 300.0,56 Q341.4,42 382.44,52 Q395,94.0 377.4,140 L222.6,140 Q205,94.0 217.56,52 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M292,140 L308,140 L302,186 L298,186 Z" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
@@ -6167,7 +6167,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch68_furcation_classification_diagnosis": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Glickman&#x27;s Classification of Furcation Involvement (after CCP p1032-p1033; ECP p467)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Glickman&#x27;s Classification of Furcation Involvement (after CCP p1032-1033; ECP p467)</text>
 <path d="M43.0,96 L129.0,96 Q140.0,160.6 133.0,236 Q102.0,189.6 90.0,120 Q86.0,115 82.0,120 Q70.0,189.6 39.0,236 Q32.0,160.6 43.0,96 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M40.2,48 Q63.0,38 86.0,52 Q109.0,38 131.8,48 Q141,70.0 129.0,96 L43.0,96 Q31,70.0 40.2,48 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M18,116 L38,116 L46,127 Q86,121 126,127 L134,116 L154,116 L154,246 L18,246 Z" fill="#d6d3d1" fill-opacity="0.75" stroke="#78716c" stroke-width="1.6"/>
@@ -6212,7 +6212,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch68_furcation_treatment": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treatment of Furcation Involvement (after CCP p1035-p1041; ECP p469-p470)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treatment of Furcation Involvement (after CCP p1035-1041; ECP p469-470)</text>
 <rect x="180" y="36" width="280" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="51" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Probe, sound, radiograph</text>
 <text x="320.0" y="63.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Grade, vertical loss, root trunk, neighbors</text>
@@ -6276,7 +6276,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch68_root_resection_hemisection": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Resection, Hemisection and Bicuspidization (after CCP p1036-p1040; ECP p470)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Root Resection, Hemisection and Bicuspidization (after CCP p1036-1040; ECP p470)</text>
 <rect x="12" y="262" width="202" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="113.0" y="277" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Root resection</text>
 <text x="113.0" y="289.5" font-size="8.2" fill="#1e293b" text-anchor="middle">Distobuccal root of the upper first molar</text>
@@ -6318,7 +6318,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch69_mucogingival_principles": """<svg viewBox="0 0 640 412" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="412" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing a Mucogingival Technique (after CCP p1055, p1065-p1066; ECP p442)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Choosing a Mucogingival Technique (after CCP p1055, p1065-1066; ECP p442)</text>
 <rect x="170" y="36" width="300" height="40" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="51" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Clean, inflammation-free site; what is the aim?</text>
 <text x="320.0" y="63.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Blood supply governs every later choice</text>
@@ -6387,7 +6387,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch69_attached_gingiva_augmentation": """<svg viewBox="0 0 640 424" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="424" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Free Gingival Autograft and Its Healing (after CCP p1048-p1051; ECP p434-p440)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Free Gingival Autograft and Its Healing (after CCP p1048-1051; ECP p434-440)</text>
 <path d="M37.0,94 L71.0,94 Q69.0,151.2 54,188 Q39.0,151.2 37.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M31.0,54 Q54,46 77.0,54 Q79.0,77.6 71.0,96 Q54,103 37.0,96 Q29.0,77.6 31.0,54 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M97.0,94 L131.0,94 Q129.0,151.2 114,188 Q99.0,151.2 97.0,94 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
@@ -6474,7 +6474,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch69_recession_pedicle_flaps": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Miller&#x27;s Classification of Marginal Tissue Recession (after CCP p1054-p1055; ECP p442)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Miller&#x27;s Classification of Marginal Tissue Recession (after CCP p1054-1055; ECP p442)</text>
 <path d="M17.0,118 L51.0,118 Q49.0,193.2 34,242 Q19.0,193.2 17.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M11.0,66 Q34,58 57.0,66 Q59.0,96.8 51.0,120 Q34,127 17.0,120 Q9.0,96.8 11.0,66 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M71.0,118 L105.0,118 Q103.0,193.2 88,242 Q73.0,193.2 71.0,118 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
@@ -6556,7 +6556,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch69_connective_tissue_gtr_coverage": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subepithelial Connective Tissue Graft, Sagittal Views (after CCP p1059-p1060; ECP p450-p452)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subepithelial Connective Tissue Graft, Sagittal Views (after CCP p1059-1060; ECP p450-452)</text>
 <path d="M50,130 L92,130 Q96,200 74,290 Q64,292 56,260 Q46,190 50,130 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <path d="M50,130 Q40,90 72,56 Q86,56 94,96 Q98,120 92,130 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
 <path d="M96,206 Q102,202 106,210 L102,300 L78,300 Q94,250 96,206 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1.4"/>
@@ -6608,7 +6608,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch69_frenum_vestibule_esthetic": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Frenal Attachments and Frenectomy (after ECP p456-p458; CCP p1065)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Frenal Attachments and Frenectomy (after ECP p456-458; CCP p1065)</text>
 <path d="M16,46 L156,46 L156,150 L16,150 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
 <path d="M16,98 L156,98 L156,150 L16,150 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1"/>
 <path d="M31,136 Q56,116 81,136 Q86,170 80,194 Q56,200 32,194 Q26,170 31,136 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
@@ -6688,7 +6688,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch70_microsurgery": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Loupes and Surgical Microscope (after CCP p1070-p1073; ECP p533-p534)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Loupes and Surgical Microscope (after CCP p1070-1073; ECP p533-534)</text>
 <text x="160" y="48" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Loupes: Keplerian</text>
 <text x="480" y="48" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Microscope: Galilean</text>
 <path d="M100,72 Q120,58 140,72 Q120,86 100,72 Z" fill="#ffffff" stroke="#475569" stroke-width="1.4"/>
@@ -6755,7 +6755,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch70_lasers": """<svg viewBox="0 0 640 436" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="436" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dental Laser Wavelengths and Tissue Interaction (after CCP p1075-p1076; ECP p540)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dental Laser Wavelengths and Tissue Interaction (after CCP p1075-1076; ECP p540)</text>
 <path d="M40.0,122 L159.3,122 L159.3,146 L40.0,146 Z" fill="#ddd6fe" stroke="#475569" stroke-width="1"/>
 <text x="99.65" y="138" font-size="9" fill="#1e293b" text-anchor="middle" font-weight="bold">Ultraviolet</text>
 <path d="M159.3,122 L227.3,122 L227.3,146 L159.3,146 Z" fill="#bbf7d0" stroke="#475569" stroke-width="1"/>
@@ -6835,7 +6835,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch70_tissue_engineering": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Tissue Engineering (after ECP p532-p533)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Tissue Engineering (after ECP p532-533)</text>
 <circle cx="170" cy="170" r="46" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
 <text x="170" y="167" font-size="9.5" fill="#047857" text-anchor="middle" font-weight="bold">Regenerated</text>
 <text x="170" y="180" font-size="9.5" fill="#047857" text-anchor="middle" font-weight="bold">periodontium</text>
@@ -6895,7 +6895,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch70_platelet_concentrates": """<svg viewBox="0 0 640 412" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="412" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Platelet-Rich Plasma and Platelet-Rich Fibrin (after ECP p537-p539)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Platelet-Rich Plasma and Platelet-Rich Fibrin (after ECP p537-539)</text>
 <path d="M40,66 L96,66 L96,142 L40,142 Z" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.2"/>
 <path d="M40,142 L96,142 L96,156 L40,156 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
 <path d="M40,156 L96,156 L96,236 Q96,260 68,260 Q40,260 40,236 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
@@ -6935,7 +6935,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ch70_photodynamic_nanotechnology": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Photodynamic Therapy and Nanotechnology (after ECP p535-p537, p542)</text>
+<text x="320.0" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Photodynamic Therapy and Nanotechnology (after ECP p535-537, p542)</text>
 <line x1="60" y1="200" x2="190" y2="200" stroke="#0369a1" stroke-width="3.4"/>
 <line x1="60" y1="195" x2="190" y2="195" stroke="#0369a1" stroke-width="1"/>
 <line x1="60" y1="190" x2="190" y2="190" stroke="#0369a1" stroke-width="1"/>
@@ -7024,7 +7024,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch09_plaque_structure_biofilm": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subgingival Plaque Zones and the Biofilm (after CCP p177-p180; ECP p92-p93)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subgingival Plaque Zones and the Biofilm (after CCP p177-180; ECP p92-93)</text>
 <path d="M40,50 L110,50 L110,150 L104,350 L40,350 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <text x="72" y="90" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Enamel</text>
 <text x="70" y="250" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Root</text>
@@ -7134,7 +7134,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch09_plaque_formation": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stages of Plaque Formation and Growth Curve (after CCP p180-p186)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Stages of Plaque Formation and Growth Curve (after CCP p180-186)</text>
 <rect x="20" y="270" width="320" height="26" fill="#fef3c7" stroke="#b45309" stroke-width="1.2" rx="0"/>
 <text x="180" y="287" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Enamel</text>
 <rect x="20" y="260" width="320" height="10" fill="#99f6e4" stroke="#0f766e" stroke-width="1.2" rx="0"/>
@@ -7201,7 +7201,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch09_biofilm_behavior_translocation": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Biofilm Resistance and Intraoral Translocation (after CCP p190-p192; ECP p101)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Biofilm Resistance and Intraoral Translocation (after CCP p190-192; ECP p101)</text>
 <text x="160" y="48" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Why a biofilm resists drugs</text>
 <rect x="20" y="58" width="280" height="38" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="160.0" y="73" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">1. Slow growth</text>
@@ -7249,7 +7249,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch09_microbial_specificity": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">What Makes Plaque Pathogenic (after CCP p192-p193; ECP p97-p98)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">What Makes Plaque Pathogenic (after CCP p192-193; ECP p97-98)</text>
 <g fill-opacity="0.55">
 <circle cx="100" cy="130" r="58" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
 <circle cx="172" cy="130" r="58" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2"/>
@@ -7327,7 +7327,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch09_microbiota_health_disease": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The Microbial Shift From Health to Disease (after CCP p195-p198)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The Microbial Shift From Health to Disease (after CCP p195-198)</text>
 <line x1="44" y1="210" x2="374" y2="210" stroke="#475569" stroke-width="1.6"/>
 <rect x="60" y="67.5" width="34" height="142.5" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
 <rect x="98" y="185.3" width="34" height="24.7" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
@@ -7390,7 +7390,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch09_key_periodontal_pathogens": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Shapes and Weapons of the Key Pathogens (after CCP p200-p203; ECP p102-p104)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Shapes and Weapons of the Key Pathogens (after CCP p200-203; ECP p102-104)</text>
 <rect x="14" y="40" width="146" height="150" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
 <line x1="34" y1="72" x2="49.0" y2="77.5" stroke="#b91c1c" stroke-width="8" stroke-linecap="round"/>
 <line x1="40" y1="100" x2="54.5" y2="93.2" stroke="#b91c1c" stroke-width="8" stroke-linecap="round"/>
@@ -7455,7 +7455,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch10_dental_calculus": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Calculus on a Tooth and Its Four Modes of Attachment (after CCP p210-p214; ECP p108-p110)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Calculus on a Tooth and Its Four Modes of Attachment (after CCP p210-214; ECP p108-110)</text>
 <path d="M80,60 Q110,44 140,60 L142,150 L126,330 L94,330 L78,150 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <text x="110" y="100" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Enamel</text>
 <text x="110" y="230" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Root</text>
@@ -7511,7 +7511,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch10_calculus_formation": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Plaque Becomes Calculus (after CCP p214-p216; ECP p110-p111)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Plaque Becomes Calculus (after CCP p214-216; ECP p110-111)</text>
 <text x="150" y="50" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Time line</text>
 <line x1="24" y1="96" x2="290" y2="96" stroke="#475569" stroke-width="1.6"/>
 <polygon points="290.0,96.0 283.6,93.1 283.6,98.9" fill="#475569"/>
@@ -7579,7 +7579,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch10_iatrogenic_food_impaction": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Missing First Molar, Plunger Cusp and Overhang (after CCP p217-p220; ECP p113-p114)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Missing First Molar, Plunger Cusp and Overhang (after CCP p217-220; ECP p113-114)</text>
 <text x="180" y="50" font-size="10.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Lower first molar not replaced</text>
 <path d="M60,70 L118,70 L122,150 Q90,164 58,150 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <text x="90" y="96" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">5</text>
@@ -7624,7 +7624,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch10_malocclusion_ortho_habits": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Local Predisposing Factors Around One Tooth (after CCP p220-p225; ECP p113-p117)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Local Predisposing Factors Around One Tooth (after CCP p220-225; ECP p113-117)</text>
 <line x1="188" y1="68" x2="262" y2="132" stroke="#64748b" stroke-width="1.2"/>
 <polygon points="262.0,132.0 259.0,125.7 255.3,130.0" fill="#64748b"/>
 <line x1="188" y1="130" x2="262" y2="160" stroke="#64748b" stroke-width="1.2"/>
@@ -7683,7 +7683,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch10_tobacco_radiation": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Smoking and Radiation Harm the Periodontium (after CCP p225-p227; ECP p115-p117)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Smoking and Radiation Harm the Periodontium (after CCP p225-227; ECP p115-117)</text>
 <rect x="110" y="42" width="130" height="26" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="175.0" y="57" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Smoking</text>
 <line x1="175" y1="69" x2="92" y2="88" stroke="#475569" stroke-width="1.6"/>
@@ -7762,7 +7762,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch10_materia_alba_stains": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dental Stains by Site and Cause (after ECP p117-p119)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dental Stains by Site and Cause (after ECP p117-119)</text>
 <rect x="14" y="40" width="196" height="148" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
 <path d="M86,54 L138,54 Q144,90 132,124 Q112,132 92,124 Q80,90 86,54 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
 <path d="M89,90 L135,90 L131,122 Q112,130 93,122 Z" fill="#a16207" stroke="#475569" stroke-width="0.8"/>
@@ -7803,7 +7803,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch11_genetic_study_designs": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Genetic Study Designs (after CCP p235-p236)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Genetic Study Designs (after CCP p235-236)</text>
 <rect x="16" y="42" width="298" height="160" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
 <text x="165" y="60" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Segregation: families</text>
 <rect x="101" y="79" width="18" height="18" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="0"/>
@@ -7959,7 +7959,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch11_chronic_twin_clinical": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Twin Evidence, Genotype and Smoking (after CCP p243-p246)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Twin Evidence, Genotype and Smoking (after CCP p243-246)</text>
 <text x="160" y="54" font-size="10.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Concordance for periodontitis</text>
 <line x1="50" y1="210" x2="280" y2="210" stroke="#334155" stroke-width="1.4"/>
 <rect x="84" y="72" width="60" height="138" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" rx="0"/>
@@ -7999,7 +7999,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch12_innate_host_defense": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Lines of Defense in the Gingival Crevice (after CCP p249-p252; ECP p121-p122)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Lines of Defense in the Gingival Crevice (after CCP p249-252; ECP p121-122)</text>
 <path d="M30,50 L120,50 L122,140 L110,340 L30,340 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <text x="72" y="110" font-size="10" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
 <path d="M190,130 Q166,122 158,150 L128,320 L128,340 L392,340 L392,130 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
@@ -8067,7 +8067,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch12_inflammatory_cells": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Family Tree of Immune Cells (after CCP p250-p254)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Family Tree of Immune Cells (after CCP p250-254)</text>
 <rect x="250" y="42" width="140" height="28" fill="#f1f5f9" stroke="#475569" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="57" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Marrow stem cell</text>
 <line x1="290" y1="71" x2="180" y2="92" stroke="#475569" stroke-width="1.6"/>
@@ -8162,7 +8162,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch12_complement_system": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Complement Cascade (after CCP p254-p256; ECP p123)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Complement Cascade (after CCP p254-256; ECP p123)</text>
 <rect x="20" y="42" width="220" height="46" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="130.0" y="57" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Classical pathway</text>
 <text x="130.0" y="69" font-size="8.5" fill="#1e293b" text-anchor="middle">Antigen-antibody: C1, C4, C2</text>
@@ -8225,7 +8225,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch12_leukocyte_functions": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Neutrophil: From Vessel to Kill (after CCP p256-p259; ECP p124-p126)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Neutrophil: From Vessel to Kill (after CCP p256-259; ECP p124-126)</text>
 <rect x="16" y="60" width="608" height="64" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.2" rx="0"/>
 <rect x="18" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
 <rect x="94" y="124" width="72" height="14" fill="#fecdd3" stroke="#be185d" stroke-width="1.2" rx="6"/>
@@ -8304,7 +8304,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch12_specific_immunity": """<svg viewBox="0 0 640 414" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="414" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">T-Cell Help, Antibody Classes and Antibody Structure (after CCP p260-p266; ECP p131)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">T-Cell Help, Antibody Classes and Antibody Structure (after CCP p260-266; ECP p131)</text>
 <circle cx="70" cy="110" r="48" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
 <text x="56" y="108" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">Antigen-</text>
 <text x="56" y="120" font-size="8.5" fill="#1e293b" text-anchor="middle" font-weight="bold">presenting</text>
@@ -8372,7 +8372,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch12_cytokines_hypersensitivity": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Humoral Response to Plaque and Hypersensitivity (after ECP p128-p131)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Humoral Response to Plaque and Hypersensitivity (after ECP p128-131)</text>
 <path d="M20,60 L70,60 L72,130 L62,250 L20,250 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <path d="M110,110 Q94,104 90,126 L72,244 L72,250 L250,250 L250,110 Z" fill="#fce7f3" stroke="#be185d" stroke-width="1.4"/>
 <path d="M78,100 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
@@ -8435,7 +8435,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch13_virulence_adherence_invasion": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Colonization and Invasion of the Pocket (after CCP p269-p271; ECP p163)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Colonization and Invasion of the Pocket (after CCP p269-271; ECP p163)</text>
 <path d="M20,44 L150,44 L146,330 L20,330 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <text x="70" y="190" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
 <path d="M148,60 Q178,70 172,120 Q176,190 160,240 L147,262 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.4"/>
@@ -8487,7 +8487,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch13_evasion_tissue_damage": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Direct and Indirect Bacterial Damage (after CCP p272-p274; ECP p162-p163)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Direct and Indirect Bacterial Damage (after CCP p272-274; ECP p162-163)</text>
 <rect x="250" y="46" width="140" height="52" fill="#fecaca" stroke="#b91c1c" stroke-width="1.2" rx="26"/>
 <rect x="258" y="54" width="124" height="36" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2" rx="18"/>
 <text x="320" y="69" font-size="9" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Gram-negative</text>
@@ -8547,7 +8547,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch13_innate_neutrophil_control": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Host-Bacterial Interaction in the Periodontium (after CCP p274-p276)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Host-Bacterial Interaction in the Periodontium (after CCP p274-276)</text>
 <path d="M16,44 L96,44 L92,340 L16,340 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
 <text x="52" y="200" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
 <path d="M95,56 Q122,70 116,130 L104,176 L94,176 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.4"/>
@@ -8631,7 +8631,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch13_tissue_destruction_mediators": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Mediators of Bone and Collagen Loss (after CCP p275, p278-p279)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Mediators of Bone and Collagen Loss (after CCP p275, p278-279)</text>
 <path d="M30,96 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
 <path d="M34,114 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
 <path d="M30,132 l12,-4" fill="none" stroke="#b91c1c" stroke-width="5"/>
@@ -8759,7 +8759,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch13_health_gingivitis_chronic": """<svg viewBox="0 0 640 408" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="408" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Health to Chronic Periodontitis (after CCP p280-p282)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Health to Chronic Periodontitis (after CCP p280-282)</text>
 <rect x="14" y="40" width="196" height="216" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="6"/>
 <text x="112" y="56" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Health</text>
 <path d="M22,66 L72,66 L68,248 L22,248 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4"/>
@@ -8853,7 +8853,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch13_aggressive_necrotizing_abscess": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathogenesis of Localized Aggressive Periodontitis (after CCP p283-p285)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Pathogenesis of Localized Aggressive Periodontitis (after CCP p283-285)</text>
 <rect x="20" y="44" width="180" height="92" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="110.0" y="59" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">A. actinomycetemcomitans</text>
 <text x="110.0" y="71" font-size="8.5" fill="#1e293b" text-anchor="middle">In up to 97% of patients</text>
@@ -8922,7 +8922,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch14_smoking_prevalence": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Smoking Dose and Risk of Periodontitis (after CCP p292-p293)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Smoking Dose and Risk of Periodontitis (after CCP p292-293)</text>
 <line x1="60" y1="60" x2="60" y2="236" stroke="#334155" stroke-width="1.4"/>
 <line x1="60" y1="236" x2="610" y2="236" stroke="#334155" stroke-width="1.4"/>
 <text x="70" y="54" font-size="9.5" fill="#1e293b" text-anchor="start">Times the risk of a never smoker</text>
@@ -8974,7 +8974,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch14_smoking_pathogenesis": """<svg viewBox="0 0 640 424" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="424" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Tobacco Smoke to Bone Loss (after CCP p293-p295, ECP p177-p178)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Tobacco Smoke to Bone Loss (after CCP p293-295, ECP p177-178)</text>
 <rect x="220" y="38" width="200" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="53.2" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">Tobacco smoke and nicotine</text>
 <text x="320.0" y="65.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Acts on plaque, host cells and vessels</text>
@@ -9032,7 +9032,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch14_smoking_response_to_therapy": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing in Smokers and Nonsmokers (after CCP p295-p296)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing in Smokers and Nonsmokers (after CCP p295-296)</text>
 <rect x="16" y="64" width="146" height="212" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" rx="6"/>
 <text x="89" y="80" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Root planing, 7 mm pockets</text>
 <text x="89" y="93" font-size="9" fill="#1e293b" text-anchor="middle">Reduction</text>
@@ -9154,7 +9154,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch15_pamp_effects_on_cells": """<svg viewBox="0 0 640 398" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="398" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Microbial Patterns Acting on Periodontal Cells (after CCP p302-p305)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Microbial Patterns Acting on Periodontal Cells (after CCP p302-305)</text>
 <rect x="12" y="40" width="70" height="330" fill="#fef3c7" stroke="#92400e" stroke-width="1.2" rx="4"/>
 <text x="47" y="360" font-size="9.5" fill="#92400e" text-anchor="middle" font-weight="bold">Tooth</text>
 <ellipse cx="90" cy="56" rx="9" ry="6" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
@@ -9237,7 +9237,7 @@ _SCHEMATICS = {
 </svg>""",
     "etio_ch15_bone_destruction_rankl": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">RANKL, RANK and OPG in Bone Loss (after CCP p307-p309)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">RANKL, RANK and OPG in Bone Loss (after CCP p307-309)</text>
 <text x="210" y="52" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">LPS</text>
 <line x1="200" y1="58" x2="150" y2="78" stroke="#b91c1c" stroke-width="2.4"/>
 <polygon points="150.0,78.0 157.0,78.3 154.9,73.0" fill="#b91c1c"/>
@@ -9481,7 +9481,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch17_female_sex_hormones": """<svg viewBox="0 0 640 368" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="368" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sex Hormones and the Gingiva (after CCP p328-p330, ECP p152)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Sex Hormones and the Gingiva (after CCP p328-330, ECP p152)</text>
 <line x1="60" y1="60" x2="60" y2="220" stroke="#334155" stroke-width="1.4"/>
 <line x1="60" y1="220" x2="470" y2="220" stroke="#334155" stroke-width="1.4"/>
 <text x="70" y="54" font-size="9.5" fill="#1e293b" text-anchor="start" font-weight="bold">Severity of gingivitis</text>
@@ -9530,7 +9530,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch17_hematologic_disorders": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Leukemia Affects the Gingiva (after CCP p332-p334, ECP p147-p148)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">How Leukemia Affects the Gingiva (after CCP p332-334, ECP p147-148)</text>
 <rect x="16" y="60" width="150" height="210" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="10"/>
 <text x="91" y="78" font-size="10.5" fill="#b45309" text-anchor="middle" font-weight="bold">Bone marrow</text>
 <circle cx="38" cy="100" r="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.2"/>
@@ -9651,7 +9651,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch17_leukocyte_antibody_disorders": """<svg viewBox="0 0 640 386" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="386" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where the Neutrophil Fails (after CCP p337-p340, ECP p146-p148)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where the Neutrophil Fails (after CCP p337-340, ECP p146-148)</text>
 <rect x="16" y="60" width="120" height="130" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="8"/>
 <text x="76" y="78" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">Marrow</text>
 <circle cx="56" cy="116" r="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.2"/>
@@ -9717,7 +9717,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch17_stress_psychosomatic": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Stress to Periodontal Breakdown (after CCP p340-p341)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Stress to Periodontal Breakdown (after CCP p340-341)</text>
 <rect x="220" y="38" width="200" height="40" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="56.2" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Chronic, uncontrollable stress</text>
 <text x="320.0" y="68.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Money, bereavement, job loss</text>
@@ -9779,7 +9779,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch17_nutrition": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Deficiency and Its Oral Sign (after CCP p342-p345, ECP p145-p146)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Deficiency and Its Oral Sign (after CCP p342-345, ECP p145-146)</text>
 <path d="M230,90 Q320,60 410,90 Q440,170 410,270 Q320,320 230,270 Q200,170 230,90 Z" fill="#fecdd3" stroke="#be123c" stroke-width="2"/>
 <path d="M252,112 Q320,90 388,112 L380,136 Q320,118 260,136 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
 <path d="M260,248 Q320,272 380,248 L388,224 Q320,248 252,224 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
@@ -9824,7 +9824,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch17_other_systemic_conditions": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone, Gingival Line and Other Signs (after CCP p330, p345-p346)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Bone, Gingival Line and Other Signs (after CCP p330, p345-346)</text>
 <rect x="16" y="60" width="180" height="200" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" rx="4"/>
 <line x1="24" y1="116" x2="68" y2="124" stroke="#f8fafc" stroke-width="2"/>
 <line x1="144" y1="124" x2="188" y2="116" stroke="#f8fafc" stroke-width="2"/>
@@ -9890,7 +9890,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch18_periodontal_medicine_concept": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Pocket to Distant Organs (after ECP p169-p170, CCP p353-p355)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Pocket to Distant Organs (after ECP p169-170, CCP p353-355)</text>
 <path d="M75.0,143.0 L46.0,143.0 L46.0,210.0 L84.0,210.0 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
 <path d="M74.0,141.0 L72.0,110.0 Q62.0,104.0 58.0,124.0 L46.0,132.0 L46.0,142.0 Z" fill="#f87171" stroke="#be123c" stroke-width="1.4"/>
 <path d="M109.0,143.0 L138.0,143.0 L138.0,210.0 L100.0,210.0 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
@@ -9958,7 +9958,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch18_cardiovascular_stroke": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontitis and the Arterial Wall (after CCP p356-p360, ECP p170-p171)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontitis and the Arterial Wall (after CCP p356-360, ECP p170-171)</text>
 <rect x="16" y="172" width="608" height="24" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2" rx="0"/>
 <rect x="16" y="196" width="608" height="12" fill="#fecdd3" stroke="#be123c" stroke-width="1.2" rx="0"/>
 <rect x="16" y="208" width="608" height="56" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="0"/>
@@ -10008,7 +10008,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch18_glycemic_control": """<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="330" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Infection, Treatment and Blood Glucose (after CCP p361-p362, ECP p171-p172)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Infection, Treatment and Blood Glucose (after CCP p361-362, ECP p171-172)</text>
 <rect x="16" y="40" width="298" height="208" fill="#fff7f7" stroke="#b91c1c" stroke-width="1.2" rx="8"/>
 <rect x="326" y="40" width="298" height="208" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="8"/>
 <text x="165" y="58" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">Untreated</text>
@@ -10049,7 +10049,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch18_pregnancy_outcome": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Infection to Preterm Birth (after ECP p172-p173, CCP p363)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Infection to Preterm Birth (after ECP p172-173, CCP p363)</text>
 <rect x="230" y="38" width="180" height="40" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="56.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Periodontitis in pregnancy</text>
 <text x="320.0" y="68.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Remote gram-negative infection</text>
@@ -10101,7 +10101,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch18_respiratory_disease": """<svg viewBox="0 0 640 374" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="374" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Plaque, Oropharynx and Lung (after CCP p364-p366, ECP p173-p174)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Plaque, Oropharynx and Lung (after CCP p364-366, ECP p173-174)</text>
 <path d="M250,60 Q320,24 366,70 Q384,104 366,130 L380,146 L360,150 L356,170 L330,174 L332,204 L420,226 L436,340 L196,340 L210,226 L282,204 L282,170 Q236,130 250,60 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.6"/>
 <path d="M300,132 L360,140 L356,150 L300,148 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
 <rect x="326" y="128" width="7" height="11" fill="#ffffff" stroke="#64748b" stroke-width="1.2" rx="1"/>
@@ -10216,7 +10216,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch19_causes_of_malodor": """<svg viewBox="0 0 640 398" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="398" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where the Smell Comes From (after CCP p370-p375, ECP p157-p158)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Where the Smell Comes From (after CCP p370-375, ECP p157-158)</text>
 <path d="M250,58 Q320,24 366,70 Q384,104 366,130 L380,146 L360,150 L356,170 L330,174 L332,200 L424,222 L436,366 L196,366 L206,222 L282,200 L282,170 Q236,130 250,58 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.6"/>
 <path d="M302,134 L362,142 L358,152 L302,150 Z" fill="#f472b6" stroke="#be123c" stroke-width="1.4"/>
 <ellipse cx="350" cy="112" rx="12" ry="7" fill="#bae6fd" stroke="#0369a1" stroke-width="1.2"/>
@@ -10279,7 +10279,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch19_diagnosis_of_malodor": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Smelling and Measuring (after CCP p374-p375, ECP p158-p159)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Smelling and Measuring (after CCP p374-375, ECP p158-159)</text>
 <path d="M40,66 Q120,28 168,80 Q188,116 170,146 L188,168 L164,174 L168,184 L150,190 L160,204 L148,214 Q138,232 106,226 L104,262 L30,262 Q20,140 40,66 Z" fill="#fff7ed" stroke="#9a3412" stroke-width="1.6"/>
 <circle cx="142" cy="118" r="4" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"/>
 <path d="M124,184 Q148,176 164,186 Q148,198 124,196 Z" fill="#f472b6" stroke="#be123c" stroke-width="1.4"/>
@@ -10345,7 +10345,7 @@ _SCHEMATICS = {
 </svg>""",
     "sys_ch19_treatment_of_malodor": """<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="350" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Ways to Treat Oral Malodor (after CCP p377-p380, ECP p159-p160)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Ways to Treat Oral Malodor (after CCP p377-380, ECP p159-160)</text>
 <path d="M250,196 Q250,96 320,92 Q390,96 390,196 Q386,246 320,250 Q254,246 250,196 Z" fill="#f472b6" stroke="#9d174d" stroke-width="1.8"/>
 <path d="M264,150 Q268,102 320,100 Q372,102 376,150 Q320,170 264,150 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.4"/>
 <text x="320" y="126" font-size="10" fill="#78350f" text-anchor="middle" font-weight="bold">Coating</text>
@@ -10401,7 +10401,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch35_principles_history_first_visit": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From History to Treatment Plan (after ECP p303-p305, CCP p580-p583)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From History to Treatment Plan (after ECP p303-305, CCP p580-583)</text>
 <rect x="20" y="44" width="190" height="48" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="115.0" y="60.5" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">1. History</text>
 <text x="115.0" y="72.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Complaint, illness, dental,</text>
@@ -10463,7 +10463,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch35_examination_of_teeth": """<svg viewBox="0 0 640 446" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="446" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Forms of Wasting and the Test of Mobility (after CCP p584-p586)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Forms of Wasting and the Test of Mobility (after CCP p584-586)</text>
 <path d="M64,112 L73,182 Q84,196 95,182 L104,112 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
 <path d="M64,112 Q54,80 66,62 Q84,74 102,62 Q114,80 104,112 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
 <path d="M58,98 L74,105 L63,112 Z" fill="#f8fafc" stroke="#b91c1c" stroke-width="1.8"/>
@@ -10528,7 +10528,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch35_pocket_probing_attachment": """<svg viewBox="0 0 640 442" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="442" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Same Pocket Depth, Three Attachment Losses (after CCP p592-p594, ECP p308)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Same Pocket Depth, Three Attachment Losses (after CCP p592-594, ECP p308)</text>
 <path d="M118,164 L160,164 L160,278 L106,278 Z" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>
 <path d="M116,152 L124,107 Q132,97 140,112 L160,154 L160,164 L117,164 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
 <path d="M74,128 L86,254 Q96,270 106,254 L118,128 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
@@ -10586,7 +10586,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch35_abscess_laboratory_psr": """<svg viewBox="0 0 640 394" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="394" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Screening and Recording Codes (after CCP p598-p599)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Periodontal Screening and Recording Codes (after CCP p598-599)</text>
 <path d="M34,78 Q26,118 36,136 L50,256 L28,256 L26,78 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
 <path d="M66,256 L66,158 L80,138 Q96,128 108,148 L112,256 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
 <rect x="54" y="62" width="5" height="88" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" rx="1"/>
@@ -10651,7 +10651,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch36_normal_septa_technique": """<svg viewBox="0 0 640 382" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="382" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Normal Septum and Film Geometry (after CCP p601-p604)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Normal Septum and Film Geometry (after CCP p601-604)</text>
 <text x="110" y="48" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Normal septum</text>
 <path d="M38,108 L186,108 L186,236 L38,236 Z" fill="#fde68a" stroke="#fde68a" stroke-width="1.4"/>
 <path d="M36.0,96.0 L47.0,200.0 Q56.0,214.0 65.0,200.0 L76.0,96.0 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.4"/>
@@ -10704,7 +10704,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch36_changes_in_periodontitis": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Interdental Septum in Periodontitis (after CCP p605-p609)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Interdental Septum in Periodontitis (after CCP p605-609)</text>
 <rect x="20" y="52" width="144" height="190" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
 <path d="M46,112 L138,112 L138,236 L46,236 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
 <line x1="46" y1="112" x2="138" y2="112" stroke="#ffffff" stroke-width="3"/>
@@ -10751,7 +10751,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch36_tfo_skeletal_disturbances": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Trauma from Occlusion and Its Look-Alikes (after CCP p611-p615)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Trauma from Occlusion and Its Look-Alikes (after CCP p611-615)</text>
 <rect x="16" y="46" width="168" height="196" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
 <path d="M20,110 L180,110 L180,238 L20,238 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
 <path d="M74,110 L81,196 Q100,220 119,196 L126,110 Z" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>
@@ -10791,7 +10791,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch36_panoramic_digital_radiography": """<svg viewBox="0 0 640 358" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="358" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two Digital Intraoral Systems (after CCP p616-p617)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two Digital Intraoral Systems (after CCP p616-617)</text>
 <rect x="20" y="60" width="74" height="52" fill="#334155" stroke="#0f172a" stroke-width="1.2" rx="6"/>
 <text x="57" y="91" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">Sensor</text>
 <text x="57" y="128" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">CCD or CMOS</text>
@@ -10836,7 +10836,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch37_clinical_advances_probes": """<svg viewBox="0 0 640 368" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="368" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Florida Probe and Five Generations (after CCP p621-p623, ECP p322)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Florida Probe and Five Generations (after CCP p621-623, ECP p322)</text>
 <path d="M30,70 Q18,104 34,130 L48,236 L78,236 L78,60 Q50,50 30,70 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
 <line x1="28" y1="128" x2="78" y2="128" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 3"/>
 <text x="54" y="120" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">CEJ</text>
@@ -10894,7 +10894,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch37_radiographic_advances": """<svg viewBox="0 0 640 356" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="356" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subtraction Radiography and Other Advances (after CCP p625-p627, ECP p325)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Subtraction Radiography and Other Advances (after CCP p625-627, ECP p325)</text>
 <rect x="16" y="56" width="150" height="160" fill="#1e293b" stroke="#0f172a" stroke-width="1.2" rx="4"/>
 <path d="M44,138 L102,112 L122,112 L122,212 L44,212 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.4"/>
 <path d="M25,100 L32,192 Q40,204 48,192 L55,100 Q58,80 52,66 L28,66 Q22,80 25,100 Z" fill="#e2e8f0" stroke="#f8fafc" stroke-width="1.4"/>
@@ -10938,7 +10938,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch37_microbiologic_analysis": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Finding the Bacteria (after CCP p629-p632, ECP p327-p329)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Finding the Bacteria (after CCP p629-632, ECP p327-329)</text>
 <text x="320" y="48" font-size="11.5" fill="#b45309" text-anchor="middle" font-weight="bold">BANA test</text>
 <rect x="16" y="60" width="140" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.2" rx="5"/>
 <text x="86.0" y="84.2" font-size="9.5" fill="#475569" text-anchor="middle" font-weight="bold">BANA</text>
@@ -11006,7 +11006,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch37_molecular_techniques": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Polymerase Chain Reaction (after CCP p633-p635, ECP p329)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Polymerase Chain Reaction (after CCP p633-635, ECP p329)</text>
 <text x="94" y="54" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Target DNA</text>
 <line x1="24" y1="96" x2="159" y2="96" stroke="#0369a1" stroke-width="3"/>
 <line x1="29" y1="96" x2="29" y2="103" stroke="#0369a1" stroke-width="1.6"/>
@@ -11250,7 +11250,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch37_host_response_markers": """<svg viewBox="0 0 640 366" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="366" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Crevicular Fluid as a Mirror of the Host (after CCP p635-p638, ECP p330)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Crevicular Fluid as a Mirror of the Host (after CCP p635-638, ECP p330)</text>
 <path d="M30,64 Q18,96 34,120 L50,250 L84,250 L84,56 Q50,46 30,64 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
 <path d="M92,250 L90,170 L98,116 Q118,98 134,122 L142,250 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.4"/>
 <path d="M100,58 L110,58 L94,166 L86,164 Z" fill="#ffffff" stroke="#0b3a5b" stroke-width="1.6"/>
@@ -11300,7 +11300,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch38_terminology_risk_factors": """<svg viewBox="0 0 640 408" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="408" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Categories of Risk (after CCP p642-p643, ECP p317-p318)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Categories of Risk (after CCP p642-643, ECP p317-318)</text>
 <rect x="16" y="48" width="230" height="106" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="131.0" y="82.0" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Risk factors</text>
 <text x="131.0" y="94.0" font-size="8.5" fill="#1e293b" text-anchor="middle">Longitudinal proof, before onset</text>
@@ -11345,7 +11345,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch38_determinants_clinical_assessment": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Risk Assessment in Periodontal Therapy (after CCP p646-p647)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Risk Assessment in Periodontal Therapy (after CCP p646-647)</text>
 <rect x="16" y="46" width="250" height="46" fill="#e0f2fe" stroke="#0b3a5b" stroke-width="1.2" rx="5"/>
 <text x="141.0" y="67.2" font-size="9.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">History and examination</text>
 <text x="141.0" y="79.2" font-size="8.5" fill="#1e293b" text-anchor="middle">Medical, dental, periodontal</text>
@@ -11410,7 +11410,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch39_levels_of_significance": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Levels of Clinical Significance (after CCP p649-p652)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Levels of Clinical Significance (after CCP p649-652)</text>
 <text x="246" y="56" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Large effect</text>
 <text x="246" y="72" font-size="9.5" fill="#1e293b" text-anchor="middle">Odds ratio 0.25 or smaller</text>
 <text x="498" y="56" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Small effect</text>
@@ -11453,7 +11453,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch40_types_overall_individual": """<svg viewBox="0 0 640 422" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="422" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Six Types of Prognosis (after CCP p654-p655, ECP p309-p310)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Six Types of Prognosis (after CCP p654-655, ECP p309-310)</text>
 <rect x="16" y="46" width="98" height="70" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
 <text x="65.0" y="67.8" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="bold">Excellent</text>
 <text x="65.0" y="79.8" font-size="8.5" fill="#1e293b" text-anchor="middle">No bone loss</text>
@@ -11507,7 +11507,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch40_factors_in_prognosis": """<svg viewBox="0 0 640 406" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="406" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Factors That Decide Prognosis (after CCP p655-p662, ECP p310-p313)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Factors That Decide Prognosis (after CCP p655-662, ECP p310-313)</text>
 <rect x="16" y="46" width="186" height="84" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="109.0" y="74.8" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Overall clinical</text>
 <text x="109.0" y="86.8" font-size="8.5" fill="#1e293b" text-anchor="middle">Age, disease severity</text>
@@ -11549,7 +11549,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch40_diagnosis_and_prognosis": """<svg viewBox="0 0 640 386" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="386" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Diagnosis to Expected Prognosis (after CCP p662-p664, ECP p314-p315)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Diagnosis to Expected Prognosis (after CCP p662-664, ECP p314-315)</text>
 <text x="290" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Excellent</text>
 <text x="366" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Good</text>
 <text x="442" y="58" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Fair</text>
@@ -11587,7 +11587,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch41_plan_extract_or_preserve": """<svg viewBox="0 0 640 408" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="408" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Keep, Keep for Now, or Extract (after CCP p666-p668)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Keep, Keep for Now, or Extract (after CCP p666-668)</text>
 <text x="112" y="56" font-size="12.5" fill="#15803d" text-anchor="middle" font-weight="bold">Retain</text>
 <rect x="52" y="118" width="120" height="100" fill="#fde68a" stroke="#b45309" stroke-width="1.2" rx="2"/>
 <g transform="rotate(0 112 174)"><path d="M94,114 Q84,90 94,78 Q103,71 112,80 Q121,71 130,78 Q140,90 130,114 L125,192 Q121,200 118,190 L115,132 L109,132 L106,190 Q103,200 99,192 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/></g>
@@ -11670,7 +11670,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch42_objectives_and_healing_factors": """<svg viewBox="0 0 640 378" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="378" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Treatment to Result (after CCP p670-p672, ECP p336-p337)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Treatment to Result (after CCP p670-672, ECP p336-337)</text>
 <rect x="16" y="70" width="120" height="62" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="76.0" y="93.5" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Local</text>
 <text x="76.0" y="105.5" font-size="8.5" fill="#1e293b" text-anchor="middle">Plaque and what</text>
@@ -11726,7 +11726,7 @@ _SCHEMATICS = {
 </svg>""",
     "dx_ch42_regeneration_repair_attachment": """<svg viewBox="0 0 640 382" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="382" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Who Reaches the Root First? (after CCP p673-p674, ECP p338)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Who Reaches the Root First? (after CCP p673-674, ECP p338)</text>
 <path d="M176,48 L232,48 L232,96 Q230,110 222,118 L222,352 L176,352 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.4"/>
 <path d="M176,48 L232,48 L232,96 Q230,110 222,118 L176,118 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>
 <path d="M214,118 L222,118 L222,352 L214,352 Z" fill="#d6b98c" stroke="#92400e" stroke-width="1"/>
@@ -11788,7 +11788,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch43_puberty_menses": """<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="372" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hormones and Gingiva across a 28-Day Cycle (after CCP p677-p678)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hormones and Gingiva across a 28-Day Cycle (after CCP p677-678)</text>
 <text x="320" y="362" font-size="9" fill="#64748b" text-anchor="middle">Schematic curves, not to scale. Progesterone peaks at 10.0 ng/ml, estrogen at 0.2 ng/ml in the luteal phase</text>
 <rect x="60" y="66" width="260" height="150" fill="#e0f2fe" opacity="0.5"/><rect x="320" y="66" width="260" height="150" fill="#fce7f3" opacity="0.6"/>
 <text x="190" y="58" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Follicular phase</text>
@@ -11821,7 +11821,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch43_pregnancy_manifestations": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Pathways to Pregnancy Gingivitis (after CCP p680-p681)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Pathways to Pregnancy Gingivitis (after CCP p680-681)</text>
 <text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Plaque is still needed: hormones magnify the response to it</text>
 <rect x="16" y="48" width="196" height="104" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="114.0" y="79.4" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">1 Subgingival plaque</text>
@@ -11939,7 +11939,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch44_cardiovascular": """<svg viewBox="0 0 640 404" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="404" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blood Pressure Limits and the Angina Ladder (after CCP p691-p694)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blood Pressure Limits and the Angina Ladder (after CCP p691-694)</text>
 <text x="320" y="394" font-size="9" fill="#64748b" text-anchor="middle">Six months&#x27; wait after myocardial infarction and after stroke</text>
 <text x="150" y="52" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Blood pressure, mm Hg</text>
 <rect x="16" y="62" width="268" height="54" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
@@ -11983,7 +11983,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch44_endocarditis_prophylaxis": """<svg viewBox="0 0 640 396" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="396" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Antibiotic Cover for Endocarditis Risk (after CCP p695-p696)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Antibiotic Cover for Endocarditis Risk (after CCP p695-696)</text>
 <text x="320" y="386" font-size="9" fill="#64748b" text-anchor="middle">No cephalosporin after an immediate-type penicillin reaction</text>
 <rect x="16" y="42" width="300" height="74" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="166.0" y="64.2" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Cover needed</text>
@@ -12033,7 +12033,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch44_diabetes_management": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hypoglycemia in the Dental Chair (after CCP p698-p699)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hypoglycemia in the Dental Chair (after CCP p698-699)</text>
 <text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Prevent it: normal meal, normal insulin, glucometer before the procedure</text>
 <rect x="150" y="42" width="340" height="62" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="63.9" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">Shaky, sweating, confused, tachycardia</text>
@@ -12069,7 +12069,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch44_endocrine_renal_liver_lung": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dialysis Timing and Adrenal Crisis (after CCP p701-p702)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Dialysis Timing and Adrenal Crisis (after CCP p701-702)</text>
 <text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Dialysis is generally done three or four times a week</text>
 <text x="160" y="52" font-size="11" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hemodialysis week</text>
 <rect x="16" y="62" width="46" height="46" fill="#fef2f2" stroke="#b91c1c" rx="4"/>
@@ -12128,7 +12128,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch44_cancer_leukemia": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Timing Periodontal Care around Cancer Therapy (after CCP p703-p704)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Timing Periodontal Care around Cancer Therapy (after CCP p703-704)</text>
 <text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">White cell curve is schematic</text>
 <text x="320" y="50" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Head and neck radiation: 5000 to 7000 cGy over 6 to 7 weeks</text>
 <rect x="16" y="62" width="190" height="84" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2" rx="5"/>
@@ -12167,7 +12167,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch44_hemorrhagic_disorders": """<svg viewBox="0 0 640 392" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="392" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">INR Steps and Platelet Scale (after CCP p706-p708)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">INR Steps and Platelet Scale (after CCP p706-708)</text>
 <text x="320" y="382" font-size="9" fill="#64748b" text-anchor="middle">Warfarin is changed only with the physician</text>
 <text x="180" y="52" font-size="10.5" fill="#0b3a5b" text-anchor="middle" font-weight="bold">INR allowed for each procedure</text>
 <rect x="16" y="80" width="110" height="196" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
@@ -12214,7 +12214,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch44_infectious_diseases": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hepatitis Viruses: Route and Carrier Test (after CCP p709-p711)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Hepatitis Viruses: Route and Carrier Test (after CCP p709-711)</text>
 <text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Universal precautions for every patient, tested or not</text>
 <rect x="16" y="42" width="196" height="60" fill="#fff7ed" stroke="#b45309" stroke-width="1.2" rx="5"/>
 <text x="114.0" y="62.9" font-size="9.5" fill="#b45309" text-anchor="middle" font-weight="bold">Fecal-oral</text>
@@ -12315,7 +12315,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch45_xerostomia_assessment": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tongue Blade Test and Salivary Flow (after CCP p724-p727)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tongue Blade Test and Salivary Flow (after CCP p724-727)</text>
 <text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Blade held in the sublingual area for about 5 seconds</text>
 <rect x="76" y="60" width="28" height="140" rx="14" fill="#fde9c8" stroke="#92400e" stroke-width="1.5"/><clipPath id="tb90"><rect x="76" y="186" width="28" height="14"/></clipPath><rect x="76" y="60" width="28" height="140" rx="14" fill="#38bdf8" clip-path="url(#tb90)"/>
 <text x="90" y="218" font-size="9" fill="#b91c1c" text-anchor="middle" font-weight="bold">Only tip wet: abnormal</text>
@@ -12350,7 +12350,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch45_treatment_prevention": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Planning Periodontal Care for the Older Adult (after CCP p728-p730)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Planning Periodontal Care for the Older Adult (after CCP p728-730)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Age alone contraindicates neither surgery nor implants</text>
 <rect x="150" y="46" width="340" height="70" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="320.0" y="71.9" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">Assess the person</text>
@@ -12417,7 +12417,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch46_aggressive_antimicrobials": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Antimicrobial Ladder and Full-Mouth Disinfection (after CCP p738-p739)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Antimicrobial Ladder and Full-Mouth Disinfection (after CCP p738-739)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Every step is added to mechanical therapy</text>
 <rect x="16" y="316" width="260" height="54" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5"/>
 <text x="146.0" y="339.6" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1 Scaling and root planing</text>
@@ -12454,7 +12454,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch46_restorative_maintenance": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Strategic Teeth and Recall (after CCP p740-p741)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Strategic Teeth and Recall (after CCP p740-741)</text>
 <text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Lower arch. Green: most resistant to loss. Red: teeth often lost early</text>
 <path d="M70,250 C70,70 270,70 270,250" fill="none" stroke="#fcd34d" stroke-width="40" stroke-linecap="round"/><circle cx="71" cy="234" r="14" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="71" y="237" font-size="9" text-anchor="middle" fill="#1e293b">7</text><circle cx="269" cy="234" r="14" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="269" y="237" font-size="9" text-anchor="middle" fill="#1e293b">7</text><circle cx="79" cy="189" r="14" fill="#fca5a5" stroke="#475569" stroke-width="1.3"/><text x="79" y="192" font-size="9" text-anchor="middle" fill="#1e293b">6</text><circle cx="261" cy="189" r="14" fill="#fca5a5" stroke="#475569" stroke-width="1.3"/><text x="261" y="192" font-size="9" text-anchor="middle" fill="#1e293b">6</text><circle cx="95" cy="157" r="10" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="95" y="160" font-size="9" text-anchor="middle" fill="#1e293b">5</text><circle cx="245" cy="157" r="10" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="245" y="160" font-size="9" text-anchor="middle" fill="#1e293b">5</text><circle cx="112" cy="138" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="112" y="141" font-size="9" text-anchor="middle" fill="#1e293b">4</text><circle cx="228" cy="138" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="228" y="141" font-size="9" text-anchor="middle" fill="#1e293b">4</text><circle cx="130" cy="125" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="130" y="128" font-size="9" text-anchor="middle" fill="#1e293b">3</text><circle cx="210" cy="125" r="10" fill="#86efac" stroke="#475569" stroke-width="1.3"/><text x="210" y="128" font-size="9" text-anchor="middle" fill="#1e293b">3</text><circle cx="149" cy="118" r="8" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="149" y="121" font-size="9" text-anchor="middle" fill="#1e293b">2</text><circle cx="191" cy="118" r="8" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="191" y="121" font-size="9" text-anchor="middle" fill="#1e293b">2</text><circle cx="163" cy="115" r="7" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="163" y="118" font-size="9" text-anchor="middle" fill="#1e293b">1</text><circle cx="177" cy="115" r="7" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><text x="177" y="118" font-size="9" text-anchor="middle" fill="#1e293b">1</text>
 <text x="170" y="212" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">Cuspids and first</text>
@@ -12481,7 +12481,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch46_refractory_nup_treatment": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">When Periodontitis Does Not Respond (after CCP p741-p742)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">When Periodontitis Does Not Respond (after CCP p741-742)</text>
 <text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Loss must continue after good treatment before a case is called refractory</text>
 <rect x="16" y="46" width="400" height="42" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" rx="5"/>
 <text x="216.0" y="63.6" font-size="9.5" fill="#b91c1c" text-anchor="middle" font-weight="bold">No response to conventional therapy</text>
@@ -12534,7 +12534,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch47_nug_treatment_visits": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treating NUG Visit by Visit (after CCP p747-p748)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Treating NUG Visit by Visit (after CCP p747-748)</text>
 <text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Treatment is not complete when the pain stops</text>
 <line x1="30" y1="70" x2="610" y2="70" stroke="#475569" stroke-width="2.5"/>
 <circle cx="95" cy="70" r="8" fill="#b91c1c"/>
@@ -12591,7 +12591,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch47_nug_healing_recurrence": """<svg viewBox="0 0 640 384" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="384" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing of the NUG Papilla (after CCP p748-p749)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Healing of the NUG Papilla (after CCP p748-749)</text>
 <text x="320" y="374" font-size="9" fill="#64748b" text-anchor="middle">Normal contour may take several weeks or months</text>
 <path d="M66,64 Q82,92 79,122 L74,196 H20 V64 Q42,56 66,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M106,64 Q90,92 93,122 L98,196 H152 V64 Q130,56 106,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M20,196 V132 Q46,158 68,134 Q86,176 104,134 Q126,158 152,132 V196 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.6"/><path d="M222,64 Q238,92 235,122 L230,196 H176 V64 Q198,56 222,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M262,64 Q246,92 249,122 L254,196 H308 V64 Q286,56 262,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M176,196 V132 Q202,158 224,134 Q242,152 260,134 Q282,158 308,132 V196 Z" fill="#fb7185" stroke="#be123c" stroke-width="1.6"/><path d="M378,64 Q394,92 391,122 L386,196 H332 V64 Q354,56 378,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M418,64 Q402,92 405,122 L410,196 H464 V64 Q442,56 418,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M332,196 V130 Q358,158 384,142 Q394,120 398,120 Q402,120 412,142 Q438,158 464,130 V196 Z" fill="#fda4af" stroke="#be123c" stroke-width="1.6"/><path d="M534,64 Q550,92 547,122 L542,196 H488 V64 Q510,56 534,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M574,64 Q558,92 561,122 L566,196 H620 V64 Q598,56 574,64 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/><path d="M488,196 V130 Q514,158 540,120 Q550,98 554,98 Q558,98 568,120 Q594,158 620,130 V196 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.6"/>
 <ellipse cx="226" cy="158" rx="9" ry="3" fill="#fff" opacity="0.8"/><ellipse cx="258" cy="158" rx="9" ry="3" fill="#fff" opacity="0.8"/>
@@ -12703,7 +12703,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch48_abscess_classification": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Sites of Abscess (after CCP p754-p755)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Three Sites of Abscess (after CCP p754-755)</text>
 <text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">Green patches: pus. Schematic</text>
 <path d="M16,150 H76 L84,262 H136 L144,150 H206 V280 H16 Z" fill="#fcd34d" stroke="#b45309"/><path d="M76,126 L86,248 Q92,256 98,248 L110,186 L122,248 Q128,256 134,248 L144,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M76,126 Q66,92 80,74 Q94,84 110,80 Q126,84 140,74 Q154,92 144,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M96,108 Q110,100 124,108 L122,134 L129,240 L125,240 L113,150 H107 L95,240 L91,240 L98,134 Z" fill="#ef4444" opacity="0.8"/><path d="M16,152 V130 Q58,128 72,114 L76,150 Z M144,150 L148,114 Q162,128 206,130 V152 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="160" cy="124" rx="15" ry="13" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.6"/><ellipse cx="160" cy="125" rx="7" ry="6" fill="#bef264"/>
 <path d="M222,150 H282 L290,262 H342 L350,232 L372,214 L378,150 H418 V280 H222 Z" fill="#fcd34d" stroke="#b45309"/><path d="M282,126 L292,248 Q298,256 304,248 L316,186 L328,248 Q334,256 340,248 L350,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M282,126 Q272,92 286,74 Q300,84 316,80 Q332,84 346,74 Q360,92 350,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M302,108 Q316,100 330,108 L328,134 L335,240 L331,240 L319,150 H313 L301,240 L297,240 L304,134 Z" fill="#ef4444" opacity="0.8"/><path d="M222,152 V130 Q264,128 278,114 L282,150 Z M354,112 Q392,116 398,150 Q400,196 372,214 Q358,206 352,176 Q350,140 354,112 Z M394,130 H418 V152 H398 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="373" cy="176" rx="12" ry="24" fill="#bef264" stroke="#4d7c0f"/><path d="M348,140 L343,176 L340,176 L345,138 Z" fill="#57534e" stroke="#292524" stroke-width="2"/>
@@ -12749,7 +12749,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch48_acute_abscess_treatment": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Draining an Acute Periodontal Abscess (after CCP p758-p759)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Draining an Acute Periodontal Abscess (after CCP p758-759)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Antibiotic alone, without drainage and scaling, is contraindicated</text>
 <path d="M20,150 H116 L124,262 H176 L184,244 L212,150 H280 V280 H20 Z" fill="#fcd34d" stroke="#b45309"/><path d="M116,126 L126,248 Q132,256 138,248 L150,186 L162,248 Q168,256 174,248 L184,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M116,126 Q106,92 120,74 Q134,84 150,80 Q166,84 180,74 Q194,92 184,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M136,108 Q150,100 164,108 L162,134 L169,240 L165,240 L153,150 H147 L135,240 L131,240 L138,134 Z" fill="#ef4444" opacity="0.8"/><path d="M20,152 V130 Q98,128 112,114 L116,150 Z M190,112 Q242,112 244,152 Q242,196 208,214 Q188,200 186,150 Z M242,130 H280 V152 H244 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="215" cy="158" rx="16" ry="26" fill="#bef264" stroke="#4d7c0f"/><path d="M340,150 H436 L444,262 H496 L504,244 L532,150 H600 V280 H340 Z" fill="#fcd34d" stroke="#b45309"/><path d="M436,126 L446,248 Q452,256 458,248 L470,186 L482,248 Q488,256 494,248 L504,126 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.4"/><path d="M436,126 Q426,92 440,74 Q454,84 470,80 Q486,84 500,74 Q514,92 504,126 Z" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/><path d="M456,108 Q470,100 484,108 L482,134 L489,240 L485,240 L473,150 H467 L455,240 L451,240 L458,134 Z" fill="#ef4444" opacity="0.8"/><path d="M340,152 V130 Q418,128 432,114 L436,150 Z M510,112 Q562,112 564,152 Q562,196 528,214 Q508,200 506,150 Z M562,130 H600 V152 H564 Z" fill="#fda4af" stroke="#be123c"/><ellipse cx="535" cy="158" rx="16" ry="26" fill="#bef264" stroke="#4d7c0f"/>
 <path d="M196,64 L193,110 L201,152" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/><path d="M206,134 Q200,122 208,102" fill="none" stroke="#4d7c0f" stroke-width="4"/>
@@ -12774,7 +12774,7 @@ _SCHEMATICS = {
 </svg>""",
     "emerg_ch48_other_abscess_treatment": """<svg viewBox="0 0 640 376" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="376" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Acute Relief to Definitive Care (after CCP p759-p760)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">From Acute Relief to Definitive Care (after CCP p759-760)</text>
 <text x="320" y="366" font-size="9" fill="#64748b" text-anchor="middle">Review at 24 hours, then treat the cause</text>
 <text x="188" y="58" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">Acute phase</text>
 <text x="508" y="58" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Definitive care</text>
@@ -12812,7 +12812,7 @@ _SCHEMATICS = {
 </svg>""",
     "resto_ch71_sequence_active_disease": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Preparing the Periodontium for Restorations (after CCP p1080-p1083)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Preparing the Periodontium for Restorations (after CCP p1080-1083)</text>
 <text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Inflammation first, tissue form second, restoration last</text>
 <text x="160" y="52" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="bold">1 Control of active disease</text>
 <text x="480" y="52" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">2 Preprosthetic surgery</text>
@@ -12865,7 +12865,7 @@ _SCHEMATICS = {
 </svg>""",
     "resto_ch71_preprosthetic_surgery": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Biologic Width and the 3 mm Rule (after CCP p1084-p1085)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Biologic Width and the 3 mm Rule (after CCP p1084-1085)</text>
 <text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Schematic, not to scale</text>
 <path d="M40,60 H130 V330 H40 Z" fill="#fde68a" stroke="#92400e"/><path d="M40,60 H130 V178 H40 Z" fill="#f8fafc" stroke="#475569"/><path d="M130,262 H190 V330 H130 Z" fill="#fcd34d" stroke="#b45309"/><path d="M130,262 V170 L138,124 Q190,140 190,200 V262 Z" fill="#fda4af" stroke="#be123c"/><rect x="130" y="216" width="9" height="46" fill="#7c3aed"/><rect x="130" y="170" width="9" height="46" fill="#0ea5e9"/><path d="M380,60 H470 V330 H380 Z" fill="#fde68a" stroke="#92400e"/><path d="M380,60 H470 V150 H380 Z" fill="#cbd5e1" stroke="#475569"/><path d="M470,262 H530 V330 H470 Z" fill="#fcd34d" stroke="#b45309"/><path d="M470,262 V170 L478,124 Q530,140 530,200 V262 Z" fill="#fda4af" stroke="#be123c"/><rect x="470" y="216" width="9" height="46" fill="#7c3aed"/><rect x="470" y="170" width="9" height="46" fill="#0ea5e9"/>
 <text x="130" y="50" font-size="12" fill="#0369a1" text-anchor="middle" font-weight="bold">Dimensions</text>
@@ -12899,7 +12899,7 @@ _SCHEMATICS = {
 </svg>""",
     "resto_ch72_biologic_width_margins": """<svg viewBox="0 0 640 412" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="412" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two Responses to a Margin Placed Too Deep (after CCP p1091-p1092)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two Responses to a Margin Placed Too Deep (after CCP p1091-1092)</text>
 <text x="320" y="402" font-size="9" fill="#64748b" text-anchor="middle">Biologic width: connective tissue 1.07 mm + junctional epithelium 0.97 mm</text>
 <path d="M110,200 H278 V330 H110 Z" fill="#fcd34d" stroke="#b45309"/><path d="M362,262 H530 V330 H362 Z" fill="#fcd34d" stroke="#b45309"/>
 <path d="M278,176 H362 L338,330 H302 Z" fill="#fde68a" stroke="#92400e"/><path d="M278,176 L268,60 Q320,44 372,60 L362,176 Z" fill="#e2e8f0" stroke="#475569"/>
@@ -12924,7 +12924,7 @@ _SCHEMATICS = {
 </svg>""",
     "resto_ch72_margin_placement_retraction": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two-Cord Technique for a Rule 1 Margin (after CCP p1095-p1096)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Two-Cord Technique for a Rule 1 Margin (after CCP p1095-1096)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Rule 2 (sulcus over 1.5 mm): two larger deflection cords, then a third impression cord</text>
 <path d="M30,70 H100 V310 H30 Z" fill="#fde68a" stroke="#92400e"/><path d="M100,70 V150 H82 V70 Z" fill="#f8fafc" stroke="none"/><path d="M82,70 V150 H100" fill="none" stroke="#b91c1c" stroke-width="2.4"/><path d="M100,310 V226 L102,150 Q150,158 164,196 V310 Z" fill="#fda4af" stroke="#be123c"/><path d="M100,270 H164 V310 H100 Z" fill="#fcd34d" stroke="#b45309"/><path d="M240,70 H310 V310 H240 Z" fill="#fde68a" stroke="#92400e"/><path d="M310,70 V174 H292 V70 Z" fill="#f8fafc" stroke="none"/><path d="M292,70 V174 H310" fill="none" stroke="#b91c1c" stroke-width="2.4"/><path d="M310,310 V226 L326,150 Q360,158 374,196 V310 Z" fill="#fda4af" stroke="#be123c"/><path d="M310,270 H374 V310 H310 Z" fill="#fcd34d" stroke="#b45309"/><circle cx="318" cy="184" r="8" fill="#0369a1" stroke="#ffffff"/><path d="M450,70 H520 V310 H450 Z" fill="#fde68a" stroke="#92400e"/><path d="M520,70 V174 H502 V70 Z" fill="#f8fafc" stroke="none"/><path d="M502,70 V174 H520" fill="none" stroke="#b91c1c" stroke-width="2.4"/><path d="M520,310 V226 L540,150 Q570,158 584,196 V310 Z" fill="#fda4af" stroke="#be123c"/><path d="M520,270 H584 V310 H520 Z" fill="#fcd34d" stroke="#b45309"/><circle cx="528" cy="198" r="8" fill="#0369a1" stroke="#ffffff"/><circle cx="528" cy="181" r="8" fill="#15803d" stroke="#ffffff"/>
 <text x="97" y="46" font-size="10" fill="#0b3a5b" text-anchor="middle" font-weight="bold">1 Prepare to the</text>
@@ -13008,7 +13008,7 @@ _SCHEMATICS = {
 </svg>""",
     "resto_ch72_pontic_design": """<svg viewBox="0 0 640 388" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="388" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Pontic Designs in Section (after CCP p1101-p1102)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Four Pontic Designs in Section (after CCP p1101-1102)</text>
 <text x="320" y="378" font-size="9" fill="#64748b" text-anchor="middle">Facial on the left, lingual on the right of each ridge</text>
 <path d="M38,320 V214 Q38,176 84,172 Q130,176 130,214 V320 Z" fill="#fda4af" stroke="#be123c"/><path d="M52,320 V250 Q54,226 84,224 Q114,226 116,250 V320 Z" fill="#fcd34d" stroke="#b45309"/><path d="M56,84 Q84,74 112,84 L108,118 Q84,140 60,118 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
 <text x="84" y="56" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Sanitary</text>
@@ -13110,7 +13110,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch73_geometry_macrodesign": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Shapes: Box 73-1 (after CCP p1113-p1115)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Shapes: Box 73-1 (after CCP p1113-1115)</text>
 <text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Screw-shaped threaded implants are the most common today</text>
 <path d="M16,120 H624 V230 H16 Z" fill="#fcd34d" stroke="#b45309"/><path d="M16,106 H624 V120 H16 Z" fill="#fda4af" stroke="#be123c"/>
 <path d="M54,76 H70 V140 H100 V196 H88 V176 H74 V196 H50 V176 H36 V196 H24 V140 H54 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.3"/>
@@ -13132,7 +13132,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch73_surface_microdesign": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The Titanium Surface and Wettability (after CCP p1118-p1119)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">The Titanium Surface and Wettability (after CCP p1118-1119)</text>
 <text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Not to scale</text>
 <rect x="20" y="250" width="330" height="70" fill="#94a3b8" stroke="#475569"/>
 <text x="185" y="289.0" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">Commercially pure titanium</text>
@@ -13158,7 +13158,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch73_osseointegration_stability": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Osseointegration: Stages of Bone Healing (after CCP p1115-p1117)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Osseointegration: Stages of Bone Healing (after CCP p1115-1117)</text>
 <text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Load only gently while the bone is still woven</text>
 <rect x="22" y="76" width="132" height="170" fill="#fcd34d" stroke="#b45309"/><rect x="56" y="76" width="64" height="160" fill="#ef4444" stroke="none"/>
 <path d="M75.0,72 L70.0,77.5 L75.0,83 L70.0,88.5 L75.0,94 L70.0,99.5 L75.0,105 L70.0,110.5 L75.0,116 L70.0,121.5 L75.0,127 L70.0,132.5 L75.0,138 L70.0,143.5 L75.0,149 L70.0,154.5 L75.0,160 L70.0,165.5 L75.0,171 L70.0,176.5 L75.0,182 L70.0,187.5 L75.0,193 L70.0,198.5 L75.0,204 L70.0,209.5 L75.4,224 L100.6,224 L106.0,209.5 L101.0,204 L106.0,198.5 L101.0,193 L106.0,187.5 L101.0,182 L106.0,176.5 L101.0,171 L106.0,165.5 L101.0,160 L106.0,154.5 L101.0,149 L106.0,143.5 L101.0,138 L106.0,132.5 L101.0,127 L106.0,121.5 L101.0,116 L106.0,110.5 L101.0,105 L106.0,99.5 L101.0,94 L106.0,88.5 L101.0,83 L106.0,77.5 L101.0,72 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
@@ -13205,7 +13205,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch73_soft_tissue_interface": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tooth and Implant in the Same Bone (after CCP p1122-p1124)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Tooth and Implant in the Same Bone (after CCP p1122-1124)</text>
 <text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Same epithelium, different fibers, no ligament at the implant</text>
 <path d="M30,220 H610 V350 H30 Z" fill="#fcd34d" stroke="#b45309"/>
 <path d="M116,220 L128,344 H212 L224,220 Z" fill="#fca5a5" stroke="#be123c"/><path d="M126,72 Q170,56 214,72 L218,150 L204,344 H136 L122,150 Z" fill="#fde68a" stroke="#92400e"/><path d="M126,72 Q170,56 214,72 L218,150 H122 Z" fill="#f8fafc" stroke="#475569"/>
@@ -13236,7 +13236,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch74_case_types": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Fixed Hybrid Prosthesis and Implant Overdenture (after CCP p1128-p1129)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Fixed Hybrid Prosthesis and Implant Overdenture (after CCP p1128-1129)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Frontal section of an edentulous mandible, anterior region</text>
 <path d="M35,196 Q165,176 295,196 V300 Q165,318 35,300 Z" fill="#fcd34d" stroke="#b45309"/><path d="M35,180 Q165,160 295,180 V198 Q165,178 35,198 Z" fill="#fda4af" stroke="#be123c"/><path d="M90.5,182 L88.0,187.5 L90.5,193 L88.0,198.5 L90.5,204 L88.0,209.5 L90.5,215 L88.0,220.5 L90.5,226 L88.0,231.5 L90.5,237 L88.0,242.5 L90.5,248 L88.0,253.5 L90.7,262 L103.3,262 L106.0,253.5 L103.5,248 L106.0,242.5 L103.5,237 L106.0,231.5 L103.5,226 L106.0,220.5 L103.5,215 L106.0,209.5 L103.5,204 L106.0,198.5 L103.5,193 L106.0,187.5 L103.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M124.5,182 L122.0,187.5 L124.5,193 L122.0,198.5 L124.5,204 L122.0,209.5 L124.5,215 L122.0,220.5 L124.5,226 L122.0,231.5 L124.5,237 L122.0,242.5 L124.5,248 L122.0,253.5 L124.7,262 L137.3,262 L140.0,253.5 L137.5,248 L140.0,242.5 L137.5,237 L140.0,231.5 L137.5,226 L140.0,220.5 L137.5,215 L140.0,209.5 L137.5,204 L140.0,198.5 L137.5,193 L140.0,187.5 L137.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M158.5,182 L156.0,187.5 L158.5,193 L156.0,198.5 L158.5,204 L156.0,209.5 L158.5,215 L156.0,220.5 L158.5,226 L156.0,231.5 L158.5,237 L156.0,242.5 L158.5,248 L156.0,253.5 L158.7,262 L171.3,262 L174.0,253.5 L171.5,248 L174.0,242.5 L171.5,237 L174.0,231.5 L171.5,226 L174.0,220.5 L171.5,215 L174.0,209.5 L171.5,204 L174.0,198.5 L171.5,193 L174.0,187.5 L171.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M192.5,182 L190.0,187.5 L192.5,193 L190.0,198.5 L192.5,204 L190.0,209.5 L192.5,215 L190.0,220.5 L192.5,226 L190.0,231.5 L192.5,237 L190.0,242.5 L192.5,248 L190.0,253.5 L192.7,262 L205.3,262 L208.0,253.5 L205.5,248 L208.0,242.5 L205.5,237 L208.0,231.5 L205.5,226 L208.0,220.5 L205.5,215 L208.0,209.5 L205.5,204 L208.0,198.5 L205.5,193 L208.0,187.5 L205.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M226.5,182 L224.0,187.5 L226.5,193 L224.0,198.5 L226.5,204 L224.0,209.5 L226.5,215 L224.0,220.5 L226.5,226 L224.0,231.5 L226.5,237 L224.0,242.5 L226.5,248 L224.0,253.5 L226.7,262 L239.3,262 L242.0,253.5 L239.5,248 L242.0,242.5 L239.5,237 L242.0,231.5 L239.5,226 L242.0,220.5 L239.5,215 L242.0,209.5 L239.5,204 L242.0,198.5 L239.5,193 L242.0,187.5 L239.5,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><rect x="92" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="126" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="160" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="194" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="228" y="140" width="10" height="44" fill="#cbd5e1" stroke="#334155"/><rect x="45" y="124" width="240" height="16" rx="5" fill="#94a3b8" stroke="#334155"/><rect x="46.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="66.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="86.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="106.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="126.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="146.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="166.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="186.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="206.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="226.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="246.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="266.0" y="94" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/>
 <path d="M345,196 Q475,176 605,196 V300 Q475,318 345,300 Z" fill="#fcd34d" stroke="#b45309"/><path d="M345,180 Q475,160 605,180 V198 Q475,178 345,198 Z" fill="#fda4af" stroke="#be123c"/><path d="M423.8,182 L421.0,187.5 L423.8,193 L421.0,198.5 L423.8,204 L421.0,209.5 L423.8,215 L421.0,220.5 L423.8,226 L421.0,231.5 L423.8,237 L421.0,242.5 L423.8,248 L421.0,253.5 L424.0,262 L438.0,262 L441.0,253.5 L438.2,248 L441.0,242.5 L438.2,237 L441.0,231.5 L438.2,226 L441.0,220.5 L438.2,215 L441.0,209.5 L438.2,204 L441.0,198.5 L438.2,193 L441.0,187.5 L438.2,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M511.8,182 L509.0,187.5 L511.8,193 L509.0,198.5 L511.8,204 L509.0,209.5 L511.8,215 L509.0,220.5 L511.8,226 L509.0,231.5 L511.8,237 L509.0,242.5 L511.8,248 L509.0,253.5 L512.0,262 L526.0,262 L529.0,253.5 L526.2,248 L529.0,242.5 L526.2,237 L529.0,231.5 L526.2,226 L529.0,220.5 L526.2,215 L529.0,209.5 L526.2,204 L529.0,198.5 L526.2,193 L529.0,187.5 L526.2,182 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M371,94 H579 V120 Q590,170 584,206 L566,200 Q560,170 540,160 H410 Q390,170 384,200 L366,206 Q360,170 371,120 Z" fill="#fecdd3" stroke="#be123c"/><rect x="426" y="160" width="10" height="26" fill="#cbd5e1" stroke="#334155"/><rect x="514" y="160" width="10" height="26" fill="#cbd5e1" stroke="#334155"/><rect x="428" y="156" width="94" height="8" rx="3" fill="#475569"/><path d="M462,150 V166 M488,150 V166" stroke="#b45309" stroke-width="5"/><rect x="376.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="396.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="416.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="436.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="456.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="476.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="496.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="516.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="536.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/><rect x="556.0" y="72" width="18" height="30" rx="5" fill="#f8fafc" stroke="#475569"/>
@@ -13258,7 +13258,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch74_pretreatment_evaluation": """<svg viewBox="0 0 640 418" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="418" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Minimum Space for Standard Implants (after CCP p1134-p1135)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Minimum Space for Standard Implants (after CCP p1134-1135)</text>
 <text x="320" y="408" font-size="9" fill="#64748b" text-anchor="middle">Generic averages: check the manufacturer&#x27;s values</text>
 <path d="M16,176 H440 V296 H16 Z" fill="#fcd34d" stroke="#b45309"/><path d="M16,160 H440 V176 H16 Z" fill="#fda4af" stroke="#be123c"/>
 <path d="M18.0,100 Q40,88 62.0,100 L58.0,160 L48,270 H32 L22.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M128.0,100 Q150,88 172.0,100 L168.0,160 L158,270 H142 L132.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M236.0,100 Q258,88 280.0,100 L276.0,160 L266,270 H250 L240.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M394.0,100 Q416,88 438.0,100 L434.0,160 L424,270 H408 L398.0,160 Z" fill="#fefce8" stroke="#475569" stroke-width="1.3"/><path d="M85.6,168 L82.0,173.5 L85.6,179 L82.0,184.5 L85.6,190 L82.0,195.5 L85.6,201 L82.0,206.5 L85.6,212 L82.0,217.5 L85.6,223 L82.0,228.5 L85.6,234 L82.0,239.5 L85.6,245 L82.0,250.5 L85.9,256 L104.1,256 L108.0,250.5 L104.4,245 L108.0,239.5 L104.4,234 L108.0,228.5 L104.4,223 L108.0,217.5 L104.4,212 L108.0,206.5 L104.4,201 L108.0,195.5 L104.4,190 L108.0,184.5 L104.4,179 L108.0,173.5 L104.4,168 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M302.6,168 L299.0,173.5 L302.6,179 L299.0,184.5 L302.6,190 L299.0,195.5 L302.6,201 L299.0,206.5 L302.6,212 L299.0,217.5 L302.6,223 L299.0,228.5 L302.6,234 L299.0,239.5 L302.6,245 L299.0,250.5 L302.9,256 L321.1,256 L325.0,250.5 L321.4,245 L325.0,239.5 L321.4,234 L325.0,228.5 L321.4,223 L325.0,217.5 L321.4,212 L325.0,206.5 L321.4,201 L325.0,195.5 L321.4,190 L325.0,184.5 L321.4,179 L325.0,173.5 L321.4,168 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/><path d="M352.6,168 L349.0,173.5 L352.6,179 L349.0,184.5 L352.6,190 L349.0,195.5 L352.6,201 L349.0,206.5 L352.6,212 L349.0,217.5 L352.6,223 L349.0,228.5 L352.6,234 L349.0,239.5 L352.6,245 L349.0,250.5 L352.9,256 L371.1,256 L375.0,250.5 L371.4,245 L375.0,239.5 L371.4,234 L375.0,228.5 L371.4,223 L375.0,217.5 L371.4,212 L375.0,206.5 L371.4,201 L375.0,195.5 L371.4,190 L375.0,184.5 L371.4,179 L375.0,173.5 L371.4,168 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
@@ -13330,7 +13330,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch74_posttreatment_maintenance": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Recall: What to Check (after CCP p1140-p1142)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Recall: What to Check (after CCP p1140-1142)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">A stable implant may still have lost much bone</text>
 <path d="M40,190 H300 V300 H40 Z" fill="#fcd34d" stroke="#b45309"/><path d="M40,190 V140 Q120,136 142,114 L148,190 Z M300,190 V140 Q220,136 198,114 L192,190 Z" fill="#fda4af" stroke="#be123c"/><path d="M134,64 Q170,50 206,64 L194,160 H146 Z" fill="#f8fafc" stroke="#475569"/><rect x="150" y="156" width="40" height="34" fill="#cbd5e1" stroke="#334155"/><path d="M151.3,190 L144.0,195.5 L151.3,201 L144.0,206.5 L151.3,212 L144.0,217.5 L151.3,223 L144.0,228.5 L151.3,234 L144.0,239.5 L151.3,245 L144.0,250.5 L151.3,256 L144.0,261.5 L151.3,267 L144.0,272.5 L151.8,284 L188.2,284 L196.0,272.5 L188.7,267 L196.0,261.5 L188.7,256 L196.0,250.5 L188.7,245 L196.0,239.5 L188.7,234 L196.0,228.5 L188.7,223 L196.0,217.5 L188.7,212 L196.0,206.5 L188.7,201 L196.0,195.5 L188.7,190 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.2"/>
 <path d="M212,54 L195,160" stroke="#0f172a" stroke-width="2.6"/>
@@ -13364,7 +13364,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch75_standard_projections": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Standard Films for the Implant Patient (after CCP p1146-p1148)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Standard Films for the Implant Patient (after CCP p1146-1148)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Predictable magnification: cephalometric only. The other three cannot be measured reliably</text>
 <rect x="20" y="50" width="290" height="150" rx="6" fill="#0f172a"/><rect x="330" y="50" width="290" height="150" rx="6" fill="#0f172a"/><rect x="20" y="214" width="290" height="150" rx="6" fill="#0f172a"/><rect x="330" y="214" width="290" height="150" rx="6" fill="#0f172a"/>
 <path d="M100,112 H230 V166 H100 Z" fill="#64748b"/><path d="M110.0,92 Q122,82 134.0,92 L131.0,112 L125,154 H119 L113.0,112 Z" fill="#e2e8f0" stroke="#94a3b8"/><path d="M196.0,92 Q208,82 220.0,92 L217.0,112 L211,154 H205 L199.0,112 Z" fill="#e2e8f0" stroke="#94a3b8"/><rect x="100" y="78" width="130" height="88" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
@@ -13384,7 +13384,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch75_cross_sectional_imaging": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">CT and CBCT: Beam and Dose (after CCP p1146, p1150-p1151)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">CT and CBCT: Beam and Dose (after CCP p1146, p1150-1151)</text>
 <text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Dose bars drawn on a common scale; range printed beside each</text>
 <circle cx="165" cy="150" r="46" fill="#fde8d7" stroke="#b45309"/><path d="M165,66 L108,214 H222 Z" fill="#38bdf8" fill-opacity="0.28" stroke="#0369a1"/><rect x="155" y="56" width="20" height="12" fill="#334155"/><path d="M104,214 H226 V222 H104 Z" fill="#334155"/>
 <text x="165" y="48" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">CT: thin fan, many turns</text>
@@ -13413,7 +13413,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch75_evaluation_guides_selection": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">What a Panoramic Film Hides (after CCP p1154-p1158)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">What a Panoramic Film Hides (after CCP p1154-1158)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Same site: adequate height on the left, lingual inclination on the right</text>
 <rect x="20" y="70" width="300" height="190" rx="6" fill="#0f172a"/><path d="M34,128 H306 V236 Q170,252 34,236 Z" fill="#64748b" stroke="#e2e8f0" stroke-width="2"/><path d="M51.0,96 Q66,86 81.0,96 L78.0,116 L69,174 H63 L54.0,116 Z" fill="#e2e8f0" stroke="#94a3b8"/><path d="M261.0,96 Q276,86 291.0,96 L288.0,116 L279,174 H273 L264.0,116 Z" fill="#e2e8f0" stroke="#94a3b8"/><path d="M40,206 Q170,224 300,196" stroke="#0f172a" stroke-width="10" fill="none"/><path d="M40,200 Q170,218 300,190 M40,212 Q170,230 300,202" stroke="#e2e8f0" fill="none"/><path d="M170,132 V204" stroke="#fbbf24" stroke-width="2.4"/>
 <text x="170" y="60" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Panoramic view</text>
@@ -13479,7 +13479,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch76_first_stage_surgery": """<svg viewBox="0 0 640 430" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="430" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Osteotomy Sequence for a 4.0 mm Implant (after CCP p1164-p1168)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Osteotomy Sequence for a 4.0 mm Implant (after CCP p1164-1168)</text>
 <text x="320" y="420" font-size="9" fill="#64748b" text-anchor="middle">Copious irrigation and a pumping motion with every drill</text>
 <path d="M20,106 H154 V192 H20 Z" fill="#fcd34d" stroke="#b45309"/><path d="M20,106 H154 V116 H20 Z" fill="#f59e0b"/>
 <path d="M81.0,106 V112 L87,116 L93.0,112 V106 Z" fill="#fff" stroke="#92400e"/><path d="M87,74 V102" stroke="#334155" stroke-width="4"/><circle cx="87" cy="108" r="6" fill="#94a3b8" stroke="#334155"/>
@@ -13526,7 +13526,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch76_second_stage_one_stage": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Exposing a Submerged Implant (after CCP p1169-p1171)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Exposing a Submerged Implant (after CCP p1169-1171)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Section through the ridge for B; view from above for A</text>
 <text x="160" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">A. Punch: enough keratinized tissue</text>
 <text x="470" y="54" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">B. Partial-thickness flap: too little</text>
@@ -13594,7 +13594,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ecp53_chemical_disinfectants": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Chemical Agents and Bacterial Spores (after ECP p526-p528)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Chemical Agents and Bacterial Spores (after ECP p526-528)</text>
 <text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Grouped by the sporicidal action stated in the text</text>
 <rect x="20" y="50" width="150" height="86" rx="6" fill="#15803d"/>
 <text x="95" y="97" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Kills spores</text>
@@ -13640,7 +13640,7 @@ _SCHEMATICS = {
 </svg>""",
     "surg_ecp53_instruments_waste": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Instrument Classes and Waste Colors (after ECP p528-p529)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Instrument Classes and Waste Colors (after ECP p528-529)</text>
 <text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Colors follow Table 53.2 of the book; current rules differ (extra)</text>
 <rect x="16" y="46" width="196" height="136" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.4"/>
 <text x="114" y="68" font-size="13" fill="#b91c1c" text-anchor="middle" font-weight="bold">Critical</text>
@@ -14101,7 +14101,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch77_ridge_augmentation": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Horizontal Defects and Their Repair (after CCP p1177-p1180)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Horizontal Defects and Their Repair (after CCP p1177-1180)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Facial views of the implant (A, B) and a section through the ridge (C)</text>
 <text x="110" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">A. Fenestration</text>
 <text x="320" y="54" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">B. Dehiscence</text>
@@ -14150,7 +14150,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch77_extraction_management": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">When to Place the Implant after Extraction (after CCP p1184-p1186)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">When to Place the Implant after Extraction (after CCP p1184-1186)</text>
 <text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Atraumatic extraction: no incision, no buccolingual force, section curved roots</text>
 <line x1="40" y1="66" x2="610" y2="66" stroke="#0b3a5b" stroke-width="3"/>
 <line x1="600" y1="66" x2="622" y2="66" stroke="#0b3a5b" stroke-width="3"/>
@@ -14229,7 +14229,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch78_sinus_anatomy_planning": """<svg viewBox="0 0 640 410" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="410" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Maxillary Sinus in Frontal Section (after CCP p1189-p1190)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Maxillary Sinus in Frontal Section (after CCP p1189-1190)</text>
 <text x="320" y="400" font-size="9" fill="#64748b" text-anchor="middle">Diagram of one side; the medial wall faces the nose</text>
 <path d="M200,60 H450 V330 H200 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.4" />
 <path d="M285,66 H440 Q444,118 370,122 Q300,120 285,66 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2" />
@@ -14533,7 +14533,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch78_vertical_augmentation": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gaining Height: Vertical GBR and Distraction (after CCP p1197-p1199)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Gaining Height: Vertical GBR and Distraction (after CCP p1197-1199)</text>
 <text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">Both images: sections or side views of a low mandibular ridge</text>
 <text x="160" y="54" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">A. Vertical guided bone regeneration</text>
 <text x="480" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">B. Distraction osteogenesis</text>
@@ -14727,7 +14727,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch79_cais_steps": """<svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="380" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Six Steps of Computer-Assisted Implant Surgery (after CCP p1202-p1203)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Six Steps of Computer-Assisted Implant Surgery (after CCP p1202-1203)</text>
 <text x="320" y="370" font-size="9" fill="#64748b" text-anchor="middle">If registration is not validated, add more points or recheck the scan</text>
 <rect x="20" y="48" width="180" height="58" fill="#ffffff" stroke="#0369a1" stroke-width="1.2" rx="5" />
 <text x="110" y="69" font-size="9.5" fill="#0369a1" text-anchor="middle" font-weight="bold">1. Data acquisition</text>
@@ -14780,7 +14780,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch79_navigation_tracking": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Optical Navigation Set-Up (after CCP p1203-p1205)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Optical Navigation Set-Up (after CCP p1203-1205)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Keep the line of sight between cameras and markers clear</text>
 <rect x="200" y="56" width="240" height="14" fill="#334155" stroke="#334155" stroke-width="1.2" rx="0" />
 <rect x="220" y="50" width="34" height="26" fill="#94a3b8" stroke="#334155" stroke-width="1.2" rx="0" />
@@ -14836,7 +14836,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch80_biomechanics_overload": """<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="420" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Load on an Implant and Arrangement of Implants (after CCP p1209-p1211)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Load on an Implant and Arrangement of Implants (after CCP p1209-1211)</text>
 <text x="320" y="410" font-size="9" fill="#64748b" text-anchor="middle">Nonaxial load matters most from about 20 degrees</text>
 <text x="105" y="54" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">Axial load</text>
 <rect x="35" y="170" width="140" height="110" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
@@ -14896,7 +14896,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch80_edentulous_planning": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">A-P Spread and the Two-Implant Overdenture (after CCP p1213-p1215)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">A-P Spread and the Two-Implant Overdenture (after CCP p1213-1215)</text>
 <text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Cantilever: text p1215 allows half the spread, 10 mm at most; the legend on p1213 prints twice the spread</text>
 <text x="160" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">A. Fixed: A-P spread (from above)</text>
 <text x="475" y="52" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">B. Overdenture (side view)</text>
@@ -14958,7 +14958,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch80_posterior_overload_prevention": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Posterior Implant Crowns: Safe and Unsafe Designs (after CCP p1216-p1219)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Posterior Implant Crowns: Safe and Unsafe Designs (after CCP p1216-1219)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">If the safe rules cannot be met: removable partial denture</text>
 <text x="130" y="52" font-size="11" fill="#15803d" text-anchor="middle" font-weight="bold">A. Safe crown</text>
 <text x="420" y="52" font-size="11" fill="#b91c1c" text-anchor="middle" font-weight="bold">B. Tooth joined to an implant</text>
@@ -15007,7 +15007,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch81_success_surgical_complications": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Lingual Plate Perforation and the Airway (after CCP p1224-p1225)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Lingual Plate Perforation and the Airway (after CCP p1224-1225)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Bleeding may be delayed. Airway first, then surgery to stop the bleeding</text>
 <text x="150" y="52" font-size="11" fill="#0369a1" text-anchor="middle" font-weight="bold">Cross section, anterior mandible</text>
 <path d="M50,110 Q60,86 92,90 Q120,94 120,120 L128,250 Q120,290 86,290 Q50,286 46,240 Z" fill="#fcd34d" stroke="#b45309" stroke-width="4" />
@@ -15045,7 +15045,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch81_periimplant_diseases": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Health, Mucositis and Peri-implantitis (after CCP p1227-p1228, ECP p494-p495)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Health, Mucositis and Peri-implantitis (after CCP p1227-1228, ECP p494-495)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Mobility is a late sign: the apical part stays fixed</text>
 <text x="110" y="54" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">Healthy</text>
 <rect x="25" y="160" width="170" height="120" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
@@ -15094,7 +15094,7 @@ _SCHEMATICS = {
 </svg>""",
     "impl_ch81_failure_technical_esthetic": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Failure: When and Why (after CCP p1228-p1229, ECP p495)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Implant Failure: When and Why (after CCP p1228-1229, ECP p495)</text>
 <text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Early: osseointegration never gained. Late: osseointegration lost</text>
 <line x1="40" y1="110" x2="440" y2="110" stroke="#0b3a5b" stroke-width="4"/>
 <circle cx="50" cy="110" r="8" fill="#0369a1" stroke="#334155" stroke-width="1.2" />
@@ -15200,7 +15200,7 @@ _SCHEMATICS = {
 </svg>""",
     "maint_ch82_recurrence_merin_classification": """<svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="390" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Merin Classes and Who Maintains Them (after CCP p1242-p1243, Figure 82-10)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Merin Classes and Who Maintains Them (after CCP p1242-1243, Figure 82-10)</text>
 <text x="320" y="380" font-size="9" fill="#64748b" text-anchor="middle">Classify by the worse arch; patients can move between classes</text>
 <circle cx="250" cy="160" r="100" fill="#dcfce7" stroke="#15803d" stroke-width="2.4" />
 <circle cx="390" cy="160" r="100" fill="none" stroke="#b91c1c" stroke-width="2.4" />
@@ -15233,7 +15233,7 @@ _SCHEMATICS = {
 </svg>""",
     "maint_ch82_implant_special_recall": """<svg viewBox="0 0 640 370" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="370" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Cleaning an Implant at Recall (after CCP p1242-p1243)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Cleaning an Implant at Recall (after CCP p1242-1243)</text>
 <text x="320" y="360" font-size="9" fill="#64748b" text-anchor="middle">Refix the prosthesis, then recheck the occlusion</text>
 <rect x="230" y="200" width="180" height="110" fill="#fcd34d" stroke="#b45309" stroke-width="1.2" rx="0" />
 <rect x="230" y="200" width="180" height="9" fill="#f59e0b" stroke="#b45309" stroke-width="0.6" rx="0" />
@@ -15267,7 +15267,7 @@ _SCHEMATICS = {
 </svg>""",
     "maint_ch83_prevention_attachment_loss": """<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="400" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Attachment Loss without Treatment (after CCP p1247-p1248)</text>
+<text x="320" y="24" font-size="12" fill="#0b3a5b" text-anchor="middle" font-weight="bold">Attachment Loss without Treatment (after CCP p1247-1248)</text>
 <text x="320" y="390" font-size="9" fill="#64748b" text-anchor="middle">Sri Lankan tea laborers, 480 men, no dental care</text>
 <line x1="80" y1="60" x2="80" y2="290" stroke="#1e293b" stroke-width="1.6"/>
 <line x1="80" y1="290" x2="380" y2="290" stroke="#1e293b" stroke-width="1.6"/>
@@ -15426,7 +15426,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why do clinicians differentiate histologic sulcus depth from clinical probing depth?",
-            "a": "Histologic depth averages 1.8 mm (0–6 mm; ideal germ-free = 0 mm), whereas normal clinical probing depth is 2–3 mm because the metallic probe tip penetrates slightly into tissue [CCP p86–p87]."
+            "a": "Histologic depth averages 1.8 mm (0–6 mm; ideal germ-free = 0 mm), whereas normal clinical probing depth is 2–3 mm because the metallic probe tip penetrates slightly into tissue [CCP p86-87]."
         },
         {
             "q": "Principal cell of gingival epithelium?",
@@ -15502,7 +15502,7 @@ FLASHCARDS = {
     "norm_ch05_cementum": [
         {
             "q": "Which cementum type fills resorption lacunae, and which is found on enamel?",
-            "a": "Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115–p116; ECP p56–p57]."
+            "a": "Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115-116; ECP p56-57]."
         },
         {
             "q": "How do you differentiate hypercementosis from periapical cemental dysplasia radiographically?",
@@ -15556,7 +15556,7 @@ FLASHCARDS = {
         },
         {
             "q": "Bone defect with intact marginal bone vs denuded margin?",
-            "a": "Fenestration (intact) vs Dehiscence (denuded). [CCP p124–p125]"
+            "a": "Fenestration (intact) vs Dehiscence (denuded). [CCP p124-125]"
         },
         {
             "q": "State the verbatim definition of Alveolar Process.",
@@ -15568,7 +15568,7 @@ FLASHCARDS = {
         },
         {
             "q": "State the verbatim definition of Fenestration & Dehiscence.",
-            "a": "Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence. [CCP p124–p125]"
+            "a": "Isolated areas in which the root is denuded of bone and the root surface is covered only by periosteum and overlying gingiva are termed fenestrations. In these areas the marginal bone is intact. When the denuded areas extend through the marginal bone, the defect is called a dehiscence. [CCP p124-125]"
         },
         {
             "q": "State the verbatim definition of Coupling.",
@@ -15610,7 +15610,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is Hertwig's epithelial root sheath (HERS) and what does it determine?",
-            "a": "After crown completion the stratum intermedium and stellate reticulum disappear and the outer and inner enamel epithelia unite as a two-layered HERS, which determines root shape [CCP p125; ECP p30-p31]."
+            "a": "After crown completion the stratum intermedium and stellate reticulum disappear and the outer and inner enamel epithelia unite as a two-layered HERS, which determines root shape [CCP p125; ECP p30-31]."
         },
         {
             "q": "What is the epithelial diaphragm?",
@@ -15640,11 +15640,11 @@ FLASHCARDS = {
         },
         {
             "q": "What are the three sources of blood supply to the gingiva?",
-            "a": "Supraperiosteal arterioles (terminal branches of the sublingual, mental, facial, buccal, greater palatine, infraorbital and posterior superior alveolar arteries), PDL vessels, and interdental septal crest arterioles [CCP p99-p101; ECP p45]."
+            "a": "Supraperiosteal arterioles (terminal branches of the sublingual, mental, facial, buccal, greater palatine, infraorbital and posterior superior alveolar arteries), PDL vessels, and interdental septal crest arterioles [CCP p99-101; ECP p45]."
         },
         {
             "q": "What are the three sources of blood supply to the PDL?",
-            "a": "Apical (dental) vessels, transalveolar/interradicular vessels perforating the cribriform plate, and gingival/interdental vessels entering coronally from the crest [CCP p128; ECP p49-p50]."
+            "a": "Apical (dental) vessels, transalveolar/interradicular vessels perforating the cribriform plate, and gingival/interdental vessels entering coronally from the crest [CCP p128; ECP p49-50]."
         },
         {
             "q": "What are the three sources of blood supply to alveolar bone?",
@@ -15652,7 +15652,7 @@ FLASHCARDS = {
         },
         {
             "q": "Describe the microvascular pattern of gingival connective tissue and sulcular epithelium.",
-            "a": "Outer papillary connective tissue shows terminal hairpin loops (flattened reserve vessels); sulcular epithelium has a flat anastomosing plexus; the col is mixed; inflamed gingiva is irregular, dilated and convoluted [CCP p99-p101]."
+            "a": "Outer papillary connective tissue shows terminal hairpin loops (flattened reserve vessels); sulcular epithelium has a flat anastomosing plexus; the col is mixed; inflamed gingiva is irregular, dilated and convoluted [CCP p99-101]."
         },
         {
             "q": "What are the vascular gradients of the PDL?",
@@ -15660,7 +15660,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name methods used to study periodontal vasculature.",
-            "a": "Immunohistochemistry (Factor VII, adhesion molecules), ALP and ATPase histoenzymology, India ink perfusion, peroxidase injection, PAS for basement membrane, 5-nucleotidase, SEM plastic corrosion casts, and noninvasive laser Doppler flowmetry [CCP p99-p100]."
+            "a": "Immunohistochemistry (Factor VII, adhesion molecules), ALP and ATPase histoenzymology, India ink perfusion, peroxidase injection, PAS for basement membrane, 5-nucleotidase, SEM plastic corrosion casts, and noninvasive laser Doppler flowmetry [CCP p99-100]."
         },
         {
             "q": "Where does gingival lymph drain in general?",
@@ -15682,7 +15682,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which cementum type fills resorption lacunae, and which is found on enamel?",
-            "a": "Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115–p116; ECP p56–p57]."
+            "a": "Cellular intrinsic fiber cementum (CIFC) fills resorption lacunae. Acellular afibrillar cementum (AAC) (1–15 µm) is found on enamel near the CEJ [CCP p115-116; ECP p56-57]."
         },
         {
             "q": "What are the four synonyms of the inner socket wall?",
@@ -15788,7 +15788,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which stage is subclinical gingivitis?",
-            "a": "Stage I, the initial lesion [CCP p396; ECP p199-p200]."
+            "a": "Stage I, the initial lesion [CCP p396; ECP p199-200]."
         },
         {
             "q": "Duration of the initial, early and established lesions?",
@@ -15854,7 +15854,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which drug can give false-positive BOP?",
-            "a": "Aspirin [CCP p405-p406]."
+            "a": "Aspirin [CCP p405-406]."
         },
         {
             "q": "Systemic bleeding disorders listed in CCP?",
@@ -15942,7 +15942,7 @@ FLASHCARDS = {
         },
         {
             "q": "Site and look of mouth-breathing gingivitis?",
-            "a": "Maxillary anterior; red, edematous, shiny, sharply demarcated from unexposed gingiva [CCP p414-p415]."
+            "a": "Maxillary anterior; red, edematous, shiny, sharply demarcated from unexposed gingiva [CCP p414-415]."
         }
     ],
     "ging_ch23_drug_induced_idiopathic_enlargement": [
@@ -16144,7 +16144,7 @@ FLASHCARDS = {
         },
         {
             "q": "Duration of primary herpetic gingivostomatitis?",
-            "a": "7 to 10 days, without scarring [CCP p438-p439]."
+            "a": "7 to 10 days, without scarring [CCP p438-439]."
         },
         {
             "q": "Fever range?",
@@ -16212,7 +16212,7 @@ FLASHCARDS = {
         },
         {
             "q": "Mean sulcus depth in the primary dentition?",
-            "a": "2.1 mm (+/- 0.2) [CCP p444-p445]."
+            "a": "2.1 mm (+/- 0.2) [CCP p444-445]."
         },
         {
             "q": "Pattern of attached gingiva width in children?",
@@ -16548,7 +16548,7 @@ FLASHCARDS = {
     "perio_ch27_pocket_activity_bone_treatment": [
         {
             "q": "Disease activity concept?",
-            "a": "Episodic bursts of exacerbation followed by remission [CCP p484-p485]."
+            "a": "Episodic bursts of exacerbation followed by remission [CCP p484-485]."
         },
         {
             "q": "Bacteria of exacerbation?",
@@ -16902,7 +16902,7 @@ FLASHCARDS = {
         },
         {
             "q": "Secondary TFO?",
-            "a": "Reduced tissue capacity from bone loss; normal forces become traumatic [CCP p508-p509]."
+            "a": "Reduced tissue capacity from bone loss; normal forces become traumatic [CCP p508-509]."
         },
         {
             "q": "Most common sign?",
@@ -16936,7 +16936,7 @@ FLASHCARDS = {
         },
         {
             "q": "Vascular timeline under pressure?",
-            "a": "30 min stasis, 2-3 h packed vessels, 1-7 days wall breakdown [CCP p509-p510]."
+            "a": "30 min stasis, 2-3 h packed vessels, 1-7 days wall breakdown [CCP p509-510]."
         },
         {
             "q": "What is undermining resorption?",
@@ -16964,7 +16964,7 @@ FLASHCARDS = {
         },
         {
             "q": "Is TFO reversible?",
-            "a": "Yes, if the injurious force is relieved; inflammation may impair it [CCP p511-p512]."
+            "a": "Yes, if the injurious force is relieved; inflammation may impair it [CCP p511-512]."
         }
     ],
     "perio_ch29_tfo_and_periodontitis": [
@@ -16990,7 +16990,7 @@ FLASHCARDS = {
         },
         {
             "q": "Waerhaug's view?",
-            "a": "Angular defects occur often where there is no TFO [ECP p139-p140]."
+            "a": "Angular defects occur often where there is no TFO [ECP p139-140]."
         },
         {
             "q": "Eastman group result?",
@@ -17048,7 +17048,7 @@ FLASHCARDS = {
         },
         {
             "q": "Lost first molar: effects?",
-            "a": "Molars tilt, premolars distal, lower incisors lingual, more overbite, upper incisors labial, extrusion, diastemata [CCP p516-p517]."
+            "a": "Molars tilt, premolars distal, lower incisors lingual, more overbite, upper incisors labial, extrusion, diastemata [CCP p516-517]."
         },
         {
             "q": "Early sign of which disease?",
@@ -17282,7 +17282,7 @@ FLASHCARDS = {
         },
         {
             "q": "Hidden inflammation?",
-            "a": "Good home care or fibrotic tissue may mask it; bleeding on probing may be the only sign [CCP p534-p535]."
+            "a": "Good home care or fibrotic tissue may mask it; bleeding on probing may be the only sign [CCP p534-535]."
         },
         {
             "q": "Chronic versus aggressive?",
@@ -17392,7 +17392,7 @@ FLASHCARDS = {
         },
         {
             "q": "Four zones?",
-            "a": "Bacterial, neutrophil-rich, necrotic, spirochetal infiltration [CCP p540-p541]."
+            "a": "Bacterial, neutrophil-rich, necrotic, spirochetal infiltration [CCP p540-541]."
         },
         {
             "q": "Types in ECP?",
@@ -17998,11 +17998,11 @@ FLASHCARDS = {
         },
         {
             "q": "Best evidence for a therapy question?",
-            "a": "Systematic review of RCTs [CCP p56-p57]."
+            "a": "Systematic review of RCTs [CCP p56-57]."
         },
         {
             "q": "Best evidence for a prognosis question?",
-            "a": "Systematic review of inception cohort studies [CCP p56-p57]."
+            "a": "Systematic review of inception cohort studies [CCP p56-57]."
         },
         {
             "q": "What is an inception cohort?",
@@ -18052,7 +18052,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is an RCT?",
-            "a": "Individuals are randomly assigned to different exposures and monitored longitudinally for the endpoint; level 1 [CCP p63-p64]."
+            "a": "Individuals are randomly assigned to different exposures and monitored longitudinally for the endpoint; level 1 [CCP p63-64]."
         },
         {
             "q": "What is a cohort study?",
@@ -18278,7 +18278,7 @@ FLASHCARDS = {
         },
         {
             "q": "What happens to rete pegs?",
-            "a": "They flatten [CCP p133-p134]."
+            "a": "They flatten [CCP p133-134]."
         },
         {
             "q": "Describe the gingival connective tissue in old age.",
@@ -18294,7 +18294,7 @@ FLASHCARDS = {
         },
         {
             "q": "Is recession a normal part of aging?",
-            "a": "No, it reflects cumulative inflammation or trauma [CCP p134-p135]."
+            "a": "No, it reflects cumulative inflammation or trauma [CCP p134-135]."
         },
         {
             "q": "How do PDL fibroblasts and elastic fibers change?",
@@ -18356,7 +18356,7 @@ FLASHCARDS = {
         },
         {
             "q": "What does 'long in the tooth' really reflect?",
-            "a": "Cumulative exposure to periodontitis, toothbrush trauma and iatrogenic damage [CCP p136-p137]."
+            "a": "Cumulative exposure to periodontitis, toothbrush trauma and iatrogenic damage [CCP p136-137]."
         },
         {
             "q": "What did the Japanese study of those aged 70 or more find?",
@@ -18382,7 +18382,7 @@ FLASHCARDS = {
         },
         {
             "q": "Forms in the 1989 AAP system?",
-            "a": "Adult, early-onset, associated with systemic disease, necrotizing ulcerative, refractory [CCP p144; ECP p69-p70]."
+            "a": "Adult, early-onset, associated with systemic disease, necrotizing ulcerative, refractory [CCP p144; ECP p69-70]."
         },
         {
             "q": "Forms in the European Workshop 1993?",
@@ -18424,7 +18424,7 @@ FLASHCARDS = {
         },
         {
             "q": "Can gingivitis occur where there was attachment loss?",
-            "a": "Yes, if the previous loss is stable and not progressing [CCP p140-p141; ECP p70-p71]."
+            "a": "Yes, if the previous loss is stable and not progressing [CCP p140-141; ECP p70-71]."
         },
         {
             "q": "What records are needed for that diagnosis?",
@@ -18470,7 +18470,7 @@ FLASHCARDS = {
     "class_ch07_periodontitis_necrotizing_classification": [
         {
             "q": "Define periodontitis.",
-            "a": "An inflammatory disease of the supporting tissues of the teeth caused by specific microorganisms or groups of them, resulting in progressive destruction of the periodontal ligament and alveolar bone with pocket formation, recession, or both [CCP p143-p144]."
+            "a": "An inflammatory disease of the supporting tissues of the teeth caused by specific microorganisms or groups of them, resulting in progressive destruction of the periodontal ligament and alveolar bone with pocket formation, recession, or both [CCP p143-144]."
         },
         {
             "q": "What separates periodontitis from gingivitis?",
@@ -18486,7 +18486,7 @@ FLASHCARDS = {
         },
         {
             "q": "Is chronic periodontitis limited to adults?",
-            "a": "No, it can occur in children [CCP p145-p146]."
+            "a": "No, it can occur in children [CCP p145-146]."
         },
         {
             "q": "Three primary differences of aggressive periodontitis?",
@@ -18852,7 +18852,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why does prevalence vary between studies?",
-            "a": "It depends on the case definition or threshold [CCP p162-p163]."
+            "a": "It depends on the case definition or threshold [CCP p162-163]."
         },
         {
             "q": "Teeth most affected by attachment loss?",
@@ -19202,7 +19202,7 @@ FLASHCARDS = {
         },
         {
             "q": "Aid for furcations?",
-            "a": "Single-tufted brush or toothpick on a handle [CCP p777-p778]."
+            "a": "Single-tufted brush or toothpick on a handle [CCP p777-778]."
         },
         {
             "q": "How is a triangular tip placed?",
@@ -19328,7 +19328,7 @@ FLASHCARDS = {
         },
         {
             "q": "Purpose of an explorer?",
-            "a": "Locate calculus and caries, check root smoothness [CCP p789-p790]."
+            "a": "Locate calculus and caries, check root smoothness [CCP p789-790]."
         },
         {
             "q": "Williams marks missing?",
@@ -19586,7 +19586,7 @@ FLASHCARDS = {
         },
         {
             "q": "Preprocedural rinse?",
-            "a": "0.12% chlorhexidine, 1 minute [CCP p825-p826]."
+            "a": "0.12% chlorhexidine, 1 minute [CCP p825-826]."
         },
         {
             "q": "Rinse lasts?",
@@ -19728,7 +19728,7 @@ FLASHCARDS = {
     "nonsurg_ch52_systemic_antibiotics": [
         {
             "q": "Why are tetracyclines useful in periodontal disease?",
-            "a": "They concentrate in the crevice at 2 to 10 times the serum level, inhibit A. actinomycetemcomitans and are anticollagenase [CCP p842-p843]."
+            "a": "They concentrate in the crevice at 2 to 10 times the serum level, inhibit A. actinomycetemcomitans and are anticollagenase [CCP p842-843]."
         },
         {
             "q": "Are tetracyclines static or cidal?",
@@ -20170,7 +20170,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which scaler interferes with pacemakers?",
-            "a": "Magnetostrictive in CCP [CCP p873]; piezoelectric, magnetostrictive and sonic in the ECP key [ECP p361-p362]."
+            "a": "Magnetostrictive in CCP [CCP p873]; piezoelectric, magnetostrictive and sonic in the ECP key [ECP p361-362]."
         },
         {
             "q": "Which scaler for a patient with infectious disease?",
@@ -20246,7 +20246,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why may bleeding fall without a fall in plaque index?",
-            "a": "Indices measure plaque mass, not quality, and irrigation also affects pathogens and host mediators [CCP p880-p881]."
+            "a": "Indices measure plaque mass, not quality, and irrigation also affects pathogens and host mediators [CCP p880-881]."
         },
         {
             "q": "Effect on gingivitis in the 1960s study?",
@@ -20406,7 +20406,7 @@ FLASHCARDS = {
         },
         {
             "q": "What happens to posterior teeth in excursions on an appliance?",
-            "a": "Immediate and sustained disclusion [CCP p891-p892]."
+            "a": "Immediate and sustained disclusion [CCP p891-892]."
         },
         {
             "q": "Why trial adjustment on casts?",
@@ -20416,7 +20416,7 @@ FLASHCARDS = {
     "nonsurg_ch57_ortho_benefits_effects": [
         {
             "q": "Give six benefits of orthodontics in a periodontal patient.",
-            "a": "Cleaning access, better osseous defects, level gingival margins, forced eruption, closed embrasures and implant space [CCP p896-p897]."
+            "a": "Cleaning access, better osseous defects, level gingival margins, forced eruption, closed embrasures and implant space [CCP p896-897]."
         },
         {
             "q": "Only contraindication to adjunctive orthodontics?",
@@ -20594,7 +20594,7 @@ FLASHCARDS = {
         },
         {
             "q": "Three groups of pathways between pulp and periodontium?",
-            "a": "Developmental, pathologic and iatrogenic [ECP p476-p477]."
+            "a": "Developmental, pathologic and iatrogenic [ECP p476-477]."
         },
         {
             "q": "Name developmental pathways.",
@@ -20602,7 +20602,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name iatrogenic pathways.",
-            "a": "Tubules exposed by root planing, lateral perforation and root fracture [ECP p476-p477]."
+            "a": "Tubules exposed by root planing, lateral perforation and root fracture [ECP p476-477]."
         },
         {
             "q": "What is retrograde periodontitis?",
@@ -20768,7 +20768,7 @@ FLASHCARDS = {
         },
         {
             "q": "How long after Phase I is reevaluation done?",
-            "a": "No less than 1 to 3 months, sometimes 9 months; the ECP key gives 4 weeks [CCP p924; ECP p387-p388]."
+            "a": "No less than 1 to 3 months, sometimes 9 months; the ECP key gives 4 weeks [CCP p924; ECP p387-388]."
         },
         {
             "q": "Name the critical zones in pocket surgery.",
@@ -20826,7 +20826,7 @@ FLASHCARDS = {
         },
         {
             "q": "Are antibiotics routine for healthy surgical patients?",
-            "a": "Their value has not been clearly demonstrated [CCP p927-p928; ECP p377]."
+            "a": "Their value has not been clearly demonstrated [CCP p927-928; ECP p377]."
         },
         {
             "q": "Presurgical chlorhexidine?",
@@ -20846,7 +20846,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which sedation can be titrated?",
-            "a": "Intravenous benzodiazepine; nitrous oxide is also adjustable [CCP p928-p929]."
+            "a": "Intravenous benzodiazepine; nitrous oxide is also adjustable [CCP p928-929]."
         },
         {
             "q": "Adult oral dose of diazepam?",
@@ -21244,7 +21244,7 @@ FLASHCARDS = {
         },
         {
             "q": "Three indications in CCP?",
-            "a": "Fibrous suprabony pockets, gingival enlargements and suprabony abscesses [CCP p952-p953]."
+            "a": "Fibrous suprabony pockets, gingival enlargements and suprabony abscesses [CCP p952-953]."
         },
         {
             "q": "Three contraindications in CCP?",
@@ -21464,7 +21464,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name the three bases of flap classification.",
-            "a": "Bone exposure, placement after surgery and management of the papilla [CCP p966; ECP p402-p403]."
+            "a": "Bone exposure, placement after surgery and management of the papilla [CCP p966; ECP p402-403]."
         },
         {
             "q": "What does a full-thickness flap contain?",
@@ -21518,7 +21518,7 @@ FLASHCARDS = {
     "surg_ch64_flap_incisions": [
         {
             "q": "Name the three horizontal incisions in order.",
-            "a": "Internal bevel, crevicular and interdental [CCP p968-p969; ECP p403]."
+            "a": "Internal bevel, crevicular and interdental [CCP p968-969; ECP p403]."
         },
         {
             "q": "Give two other names for the internal bevel incision.",
@@ -21638,7 +21638,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is in the clot?",
-            "a": "Fibrin, polymorphonuclear leukocytes, erythrocytes and cell debris [CCP p975; ECP p414-p415]."
+            "a": "Fibrin, polymorphonuclear leukocytes, erythrocytes and cell debris [CCP p975; ECP p414-415]."
         },
         {
             "q": "When do epithelial cells reach the tooth?",
@@ -21658,7 +21658,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why is union weak at 2 weeks?",
-            "a": "The collagen fibers are immature [CCP p975-p976; ECP p416]."
+            "a": "The collagen fibers are immature [CCP p975-976; ECP p416]."
         },
         {
             "q": "When is the crevice fully epithelialized?",
@@ -21762,7 +21762,7 @@ FLASHCARDS = {
         },
         {
             "q": "How is the pocket bottom marked?",
-            "a": "By a bleeding point on the outer gingiva [CCP p980; ECP p405-p408]."
+            "a": "By a bleeding point on the outer gingiva [CCP p980; ECP p405-408]."
         },
         {
             "q": "How does tissue thickness affect the incision?",
@@ -21956,7 +21956,7 @@ FLASHCARDS = {
         },
         {
             "q": "How are mandibular incisions directed?",
-            "a": "Toward the greatest attached gingiva, distolingually or distofacially [CCP p988-p989; ECP p414]."
+            "a": "Toward the greatest attached gingiva, distolingually or distofacially [CCP p988-989; ECP p414]."
         },
         {
             "q": "What limits distal surgery in the mandible?",
@@ -22146,7 +22146,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which steps are ostectomy?",
-            "a": "Flattening interproximal bone and gradualizing marginal bone [CCP p997-p1000; ECP p421]."
+            "a": "Flattening interproximal bone and gradualizing marginal bone [CCP p997-1000; ECP p421]."
         },
         {
             "q": "What does vertical grooving do?",
@@ -22280,7 +22280,7 @@ FLASHCARDS = {
         },
         {
             "q": "What standardizes the probe direction?",
-            "a": "A grooved acrylic stent [CCP p1009-p1010]."
+            "a": "A grooved acrylic stent [CCP p1009-1010]."
         },
         {
             "q": "Give two shortcomings of reentry.",
@@ -22354,7 +22354,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name the three generations of membranes.",
-            "a": "Nonresorbable, resorbable, and resorbable bioactive with growth factors [ECP p423-p424]."
+            "a": "Nonresorbable, resorbable, and resorbable bioactive with growth factors [ECP p423-424]."
         },
         {
             "q": "Why is ePTFE inert?",
@@ -22428,7 +22428,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is the blunderbuss effect?",
-            "a": "Widened dentinal tubules in which cementum forms pins [ECP p425-p426]."
+            "a": "Widened dentinal tubules in which cementum forms pins [ECP p425-426]."
         },
         {
             "q": "What is collagen splicing?",
@@ -22744,7 +22744,7 @@ FLASHCARDS = {
     "surg_ch68_furcation_classification_diagnosis": [
         {
             "q": "Name Glickman's four grades.",
-            "a": "Incipient, cul-de-sac, through-and-through covered by gingiva, and through-and-through visible [CCP p1032-p1033; ECP p467]."
+            "a": "Incipient, cul-de-sac, through-and-through covered by gingiva, and through-and-through visible [CCP p1032-1033; ECP p467]."
         },
         {
             "q": "What kind of pocket is in grade I?",
@@ -22800,7 +22800,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why may a radiograph miss a grade II maxillary furcation?",
-            "a": "The roots overlap [CCP p1032-p1033]."
+            "a": "The roots overlap [CCP p1032-1033]."
         },
         {
             "q": "Which furcated tooth has the worst prognosis?",
@@ -23362,7 +23362,7 @@ FLASHCARDS = {
         },
         {
             "q": "What are the steps of Clark's vestibuloplasty?",
-            "a": "Horizontal incision, supraperiosteal dissection and suturing the mucosa at the vestibular depth [ECP p459-p460]."
+            "a": "Horizontal incision, supraperiosteal dissection and suturing the mucosa at the vestibular depth [ECP p459-460]."
         },
         {
             "q": "Name recent methods of depigmentation.",
@@ -23618,7 +23618,7 @@ FLASHCARDS = {
     "surg_ch70_platelet_concentrates": [
         {
             "q": "Classify platelet concentrates.",
-            "a": "First generation, PRP; second generation, PRF [ECP p537-p538]."
+            "a": "First generation, PRP; second generation, PRF [ECP p537-538]."
         },
         {
             "q": "What is PRP?",
@@ -23674,7 +23674,7 @@ FLASHCARDS = {
         },
         {
             "q": "Give two periodontal uses.",
-            "a": "Intrabony and furcation defects, and soft tissue grafts [ECP p538-p539]."
+            "a": "Intrabony and furcation defects, and soft tissue grafts [ECP p538-539]."
         },
         {
             "q": "Give two limitations of PRF.",
@@ -23810,7 +23810,7 @@ FLASHCARDS = {
         },
         {
             "q": "What do water channels do in a biofilm?",
-            "a": "They carry nutrients and other agents and act as a primitive circulatory system [CCP p179-p180; ECP p92]."
+            "a": "They carry nutrients and other agents and act as a primitive circulatory system [CCP p179-180; ECP p92]."
         }
     ],
     "etio_ch09_plaque_formation": [
@@ -23824,7 +23824,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why is the term acquired pellicle misleading?",
-            "a": "It implies that bacteria need hours of pellicle before colonizing, but they are present within seconds [CCP p180-p181]."
+            "a": "It implies that bacteria need hours of pellicle before colonizing, but they are present within seconds [CCP p180-181]."
         },
         {
             "q": "How thick is the pellicle?",
@@ -23906,7 +23906,7 @@ FLASHCARDS = {
         },
         {
             "q": "Define quorum sensing.",
-            "a": "Communication by signaling compounds that activate genes when a threshold cell density is reached [CCP p190-p191]."
+            "a": "Communication by signaling compounds that activate genes when a threshold cell density is reached [CCP p190-191]."
         },
         {
             "q": "What is conjugation?",
@@ -23922,7 +23922,7 @@ FLASHCARDS = {
         },
         {
             "q": "List the steps of one-stage full-mouth disinfection.",
-            "a": "Full-mouth planing within 24 hours, 1% chlorhexidine gel in pockets, antiseptic tongue brushing and antiseptic rinsing [CCP p191-p192; ECP p101]."
+            "a": "Full-mouth planing within 24 hours, 1% chlorhexidine gel in pockets, antiseptic tongue brushing and antiseptic rinsing [CCP p191-192; ECP p101]."
         },
         {
             "q": "What happens to Streptococcus mutans after periodontal therapy?",
@@ -23944,7 +23944,7 @@ FLASHCARDS = {
         },
         {
             "q": "State the specific plaque hypothesis.",
-            "a": "Only certain plaque is pathogenic, depending on the presence of or increase in specific microorganisms [CCP p193-p194]."
+            "a": "Only certain plaque is pathogenic, depending on the presence of or increase in specific microorganisms [CCP p193-194]."
         },
         {
             "q": "Who proposed the specific plaque hypothesis?",
@@ -24354,7 +24354,7 @@ FLASHCARDS = {
         },
         {
             "q": "How does smoking affect antibodies?",
-            "a": "Fewer helper T cells give lower serum IgG, including IgG2 [CCP p225-p226]."
+            "a": "Fewer helper T cells give lower serum IgG, including IgG2 [CCP p225-226]."
         },
         {
             "q": "How does nicotine affect healing?",
@@ -24416,7 +24416,7 @@ FLASHCARDS = {
         },
         {
             "q": "Classify stains.",
-            "a": "Extrinsic and intrinsic by location; exogenous and endogenous by source [ECP p117-p118]."
+            "a": "Extrinsic and intrinsic by location; exogenous and endogenous by source [ECP p117-118]."
         },
         {
             "q": "Which source is always intrinsic?",
@@ -24776,7 +24776,7 @@ FLASHCARDS = {
         },
         {
             "q": "What does a B cell become?",
-            "a": "A plasma cell or a memory B cell [CCP p253-p254]."
+            "a": "A plasma cell or a memory B cell [CCP p253-254]."
         },
         {
             "q": "What do KIR and KAR do?",
@@ -25000,7 +25000,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name the four types of hypersensitivity.",
-            "a": "Anaphylactic, cytotoxic, immune complex and cell-mediated [ECP p130-p131]."
+            "a": "Anaphylactic, cytotoxic, immune complex and cell-mediated [ECP p130-131]."
         },
         {
             "q": "Which antibody acts in type I?",
@@ -25190,7 +25190,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which antibody isotype is essential to phagocytose A. actinomycetemcomitans?",
-            "a": "Specific IgG [CCP p277-p278]."
+            "a": "Specific IgG [CCP p277-278]."
         },
         {
             "q": "What does scaling and root planing do to antibody?",
@@ -25546,7 +25546,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why is bleeding on probing reduced in smokers?",
-            "a": "The vascular response to plaque is altered, with fewer vessels and less flow [CCP p294-p295]."
+            "a": "The vascular response to plaque is altered, with fewer vessels and less flow [CCP p294-295]."
         },
         {
             "q": "What happens to subgingival temperature?",
@@ -25612,7 +25612,7 @@ FLASHCARDS = {
         },
         {
             "q": "Does smoking cause implant failure?",
-            "a": "The data conflict, but patients should be advised to stop before implants [CCP p295-p296; ECP p179]."
+            "a": "The data conflict, but patients should be advised to stop before implants [CCP p295-296; ECP p179]."
         },
         {
             "q": "Does frequent maintenance cancel the effect?",
@@ -25678,7 +25678,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name the first adapter of the main pathway.",
-            "a": "MyD88 [CCP p300-p302]."
+            "a": "MyD88 [CCP p300-302]."
         },
         {
             "q": "Which transcription factors are activated?",
@@ -25778,7 +25778,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is osteoprotegerin?",
-            "a": "A soluble decoy receptor that stops RANKL from binding RANK [CCP p308-p309]."
+            "a": "A soluble decoy receptor that stops RANKL from binding RANK [CCP p308-309]."
         },
         {
             "q": "Which other factor is required for osteoclast formation?",
@@ -25888,7 +25888,7 @@ FLASHCARDS = {
         },
         {
             "q": "What are the targets of host modulation?",
-            "a": "MMPs, cytokines, prostanoids and osteoclasts [CCP p317-p318]."
+            "a": "MMPs, cytokines, prostanoids and osteoclasts [CCP p317-318]."
         },
         {
             "q": "What tips the balance to disease?",
@@ -25898,7 +25898,7 @@ FLASHCARDS = {
     "etio_ch16_hmt_risk_systemic": [
         {
             "q": "What does adjunctive therapy mean?",
-            "a": "Given in addition to conventional therapy, not in place of it [CCP p318-p319]."
+            "a": "Given in addition to conventional therapy, not in place of it [CCP p318-319]."
         },
         {
             "q": "Name the two approaches to host modulation.",
@@ -26012,7 +26012,7 @@ FLASHCARDS = {
         },
         {
             "q": "What happens to the capillary basement membrane?",
-            "a": "It thickens and slows transport of oxygen and white cells [ECP p149-p150]."
+            "a": "It thickens and slows transport of oxygen and white cells [ECP p149-150]."
         },
         {
             "q": "How can periodontitis worsen diabetes?",
@@ -26552,7 +26552,7 @@ FLASHCARDS = {
         },
         {
             "q": "How soon before stroke was infection common?",
-            "a": "Within 1 week, five times more likely [CCP p360; ECP p172-p173]."
+            "a": "Within 1 week, five times more likely [CCP p360; ECP p172-173]."
         },
         {
             "q": "Which confounder is hardest to control?",
@@ -26682,7 +26682,7 @@ FLASHCARDS = {
         },
         {
             "q": "What do COPD and periodontitis share?",
-            "a": "Neutrophil influx with release of oxidative and hydrolytic enzymes [CCP p364; ECP p173-p174]."
+            "a": "Neutrophil influx with release of oxidative and hydrolytic enzymes [CCP p364; ECP p173-174]."
         },
         {
             "q": "What is an effect modifier here?",
@@ -26706,7 +26706,7 @@ FLASHCARDS = {
         },
         {
             "q": "What are PRPs?",
-            "a": "Potential respiratory pathogens that colonize the oropharynx and plaque [CCP p365-p366; ECP p174]."
+            "a": "Potential respiratory pathogens that colonize the oropharynx and plaque [CCP p365-366; ECP p174]."
         },
         {
             "q": "Where do PRPs mostly live?",
@@ -26838,7 +26838,7 @@ FLASHCARDS = {
         },
         {
             "q": "What does a sweet odor suggest?",
-            "a": "Liver insufficiency [CCP p375; ECP p157, p160-p161]."
+            "a": "Liver insufficiency [CCP p375; ECP p157, p160-161]."
         },
         {
             "q": "Which antimicrobial can cause malodor?",
@@ -26856,7 +26856,7 @@ FLASHCARDS = {
     "sys_ch19_diagnosis_of_malodor": [
         {
             "q": "What is the gold standard for halitosis?",
-            "a": "Organoleptic rating by a trained judge [CCP p374; ECP p160-p161]."
+            "a": "Organoleptic rating by a trained judge [CCP p374; ECP p160-161]."
         },
         {
             "q": "What is the CCP scale?",
@@ -27020,7 +27020,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which two drug groups need special inquiry in the medical history?",
-            "a": "Anticoagulants and corticosteroids, with dosage and duration [CCP p581-p582]."
+            "a": "Anticoagulants and corticosteroids, with dosage and duration [CCP p581-582]."
         },
         {
             "q": "Why must the medical history be explained to the patient?",
@@ -27164,7 +27164,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name factors that affect probe penetration.",
-            "a": "Probe size, force, direction, tissue resistance, crown convexity and inflammation [CCP p591-p592; ECP p303]."
+            "a": "Probe size, force, direction, tissue resistance, crown convexity and inflammation [CCP p591-592; ECP p303]."
         },
         {
             "q": "How far does the probe enter connective tissue in a pocket?",
@@ -27266,7 +27266,7 @@ FLASHCARDS = {
         },
         {
             "q": "What does a lateral radiolucency suggest?",
-            "a": "A periodontal abscess [CCP p597-p598]."
+            "a": "A periodontal abscess [CCP p597-598]."
         },
         {
             "q": "Do early acute abscesses show on radiographs?",
@@ -27298,7 +27298,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is PSR code 2?",
-            "a": "Band visible, with bleeding, calculus and/or defective margins [CCP p598-p599]."
+            "a": "Band visible, with bleeding, calculus and/or defective margins [CCP p598-599]."
         },
         {
             "q": "What is PSR code 3?",
@@ -27378,11 +27378,11 @@ FLASHCARDS = {
     "dx_ch36_changes_in_periodontitis": [
         {
             "q": "What is the first radiographic change in periodontitis?",
-            "a": "Fuzziness and a break in the crestal lamina dura [CCP p605; ECP p331-p332]."
+            "a": "Fuzziness and a break in the crestal lamina dura [CCP p605; ECP p331-332]."
         },
         {
             "q": "Give the four steps of radiographic change.",
-            "a": "Broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced septal height [CCP p605-p608]."
+            "a": "Broken lamina dura, wedge-shaped radiolucency, fingerlike projections, reduced septal height [CCP p605-608]."
         },
         {
             "q": "What does an intact crestal lamina dura suggest?",
@@ -27438,7 +27438,7 @@ FLASHCARDS = {
         },
         {
             "q": "How does gingivitis look on a radiograph?",
-            "a": "No change [ECP p331-p332]."
+            "a": "No change [ECP p331-332]."
         }
     ],
     "dx_ch36_tfo_skeletal_disturbances": [
@@ -27452,7 +27452,7 @@ FLASHCARDS = {
         },
         {
             "q": "What marks the injury phase?",
-            "a": "Loss of lamina dura with widening of the ligament space [CCP p612-p613]."
+            "a": "Loss of lamina dura with widening of the ligament space [CCP p612-613]."
         },
         {
             "q": "What marks the repair phase?",
@@ -27608,7 +27608,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which automated probe detects the cementoenamel junction?",
-            "a": "Foster-Miller [CCP p624; ECP p331-p332]."
+            "a": "Foster-Miller [CCP p624; ECP p331-332]."
         },
         {
             "q": "What force is needed to diagnose osseous defects?",
@@ -27620,7 +27620,7 @@ FLASHCARDS = {
         },
         {
             "q": "What does the Periotest measure?",
-            "a": "Mobility of teeth or implants [ECP p330-p331]."
+            "a": "Mobility of teeth or implants [ECP p330-331]."
         },
         {
             "q": "What precision does NIDCR require?",
@@ -27670,7 +27670,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is CADIA used for?",
-            "a": "Periodontal disease progression [ECP p331-p332]."
+            "a": "Periodontal disease progression [ECP p331-332]."
         },
         {
             "q": "What is iodine-125 absorptiometry?",
@@ -27690,7 +27690,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which method gives a three-dimensional view?",
-            "a": "Computed tomography [ECP p325, p331-p332]."
+            "a": "Computed tomography [ECP p325, p331-332]."
         }
     ],
     "dx_ch37_microbiologic_analysis": [
@@ -27764,7 +27764,7 @@ FLASHCARDS = {
         },
         {
             "q": "How does flow cytometry separate cells?",
-            "a": "By laminar flow through a narrow tube past a laser beam [CCP p631; ECP p328-p329]."
+            "a": "By laminar flow through a narrow tube past a laser beam [CCP p631; ECP p328-329]."
         }
     ],
     "dx_ch37_molecular_techniques": [
@@ -28024,11 +28024,11 @@ FLASHCARDS = {
         },
         {
             "q": "What does a family history of early tooth loss suggest?",
-            "a": "Genetic predisposition to aggressive periodontitis [CCP p645-p646]."
+            "a": "Genetic predisposition to aggressive periodontitis [CCP p645-646]."
         },
         {
             "q": "What is done after a negative response to therapy?",
-            "a": "Reassess risk factors and determinants [CCP p646-p647]."
+            "a": "Reassess risk factors and determinants [CCP p646-647]."
         }
     ],
     "dx_ch39_levels_of_significance": [
@@ -28058,11 +28058,11 @@ FLASHCARDS = {
         },
         {
             "q": "What is level 2?",
-            "a": "Tangible benefit with a small effect [CCP p650-p651]."
+            "a": "Tangible benefit with a small effect [CCP p650-651]."
         },
         {
             "q": "What is level 3?",
-            "a": "Intangible benefit with a large effect [CCP p650-p651]."
+            "a": "Intangible benefit with a large effect [CCP p650-651]."
         },
         {
             "q": "What is level 4?",
@@ -28074,7 +28074,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which study design proves small benefits?",
-            "a": "Large randomized controlled trials [CCP p650-p651]."
+            "a": "Large randomized controlled trials [CCP p650-651]."
         },
         {
             "q": "Must the mechanism be known for level 1?",
@@ -28090,7 +28090,7 @@ FLASHCARDS = {
         },
         {
             "q": "Did chlorhexidine varnish prevent large cavities?",
-            "a": "No, despite a 99.9% fall in mutans streptococci [CCP p651-p652]."
+            "a": "No, despite a 99.9% fall in mutans streptococci [CCP p651-652]."
         }
     ],
     "dx_ch40_types_overall_individual": [
@@ -28104,7 +28104,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name the six types of prognosis.",
-            "a": "Excellent, good, fair, poor, questionable and hopeless [CCP p654-p655]."
+            "a": "Excellent, good, fair, poor, questionable and hopeless [CCP p654-655]."
         },
         {
             "q": "Which types can be set accurately?",
@@ -28336,7 +28336,7 @@ FLASHCARDS = {
     "dx_ch41_phases_and_sequence": [
         {
             "q": "Name the phases of periodontal therapy.",
-            "a": "Preliminary, nonsurgical, surgical, restorative and maintenance [CCP p668; ECP p333-p334]."
+            "a": "Preliminary, nonsurgical, surgical, restorative and maintenance [CCP p668; ECP p333-334]."
         },
         {
             "q": "What is the etiotropic phase?",
@@ -28344,7 +28344,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which phase follows Phase I?",
-            "a": "Phase IV, maintenance [CCP p667-p668; ECP p334]."
+            "a": "Phase IV, maintenance [CCP p667-668; ECP p334]."
         },
         {
             "q": "Which phase includes implant placement?",
@@ -28468,7 +28468,7 @@ FLASHCARDS = {
         },
         {
             "q": "Define reattachment.",
-            "a": "Reunion on a root not previously exposed to the pocket [CCP p673; ECP p338-p339]."
+            "a": "Reunion on a root not previously exposed to the pocket [CCP p673; ECP p338-339]."
         },
         {
             "q": "What is epithelial adaptation?",
@@ -28496,7 +28496,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which cells give new attachment?",
-            "a": "Periodontal ligament cells [CCP p674; ECP p338-p339]."
+            "a": "Periodontal ligament cells [CCP p674; ECP p338-339]."
         },
         {
             "q": "Who called the ligament the key to reconstruction?",
@@ -29002,7 +29002,7 @@ FLASHCARDS = {
         },
         {
             "q": "Which surfaces does radiation caries attack?",
-            "a": "Smooth surfaces, cervical areas, incisal edges and cusp tips [CCP p703-p704]."
+            "a": "Smooth surfaces, cervical areas, incisal edges and cusp tips [CCP p703-704]."
         },
         {
             "q": "How long before radiation are teeth extracted?",
@@ -29214,7 +29214,7 @@ FLASHCARDS = {
     "emerg_ch45_older_adult_status": [
         {
             "q": "Define a geriatric patient.",
-            "a": "A frail or dependent older adult who requires health and social support services for optimal functioning [CCP p717-p718]."
+            "a": "A frail or dependent older adult who requires health and social support services for optimal functioning [CCP p717-718]."
         },
         {
             "q": "Name the three functional categories.",
@@ -29254,7 +29254,7 @@ FLASHCARDS = {
         },
         {
             "q": "Is severe periodontal disease part of normal aging?",
-            "a": "No [CCP p721-p722]."
+            "a": "No [CCP p721-722]."
         },
         {
             "q": "Why does periodontal prevalence rise with age?",
@@ -29288,7 +29288,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is the secretory reserve hypothesis?",
-            "a": "Older adults are more affected by drying drugs because their salivary reserve is lower [CCP p723-p724]."
+            "a": "Older adults are more affected by drying drugs because their salivary reserve is lower [CCP p723-724]."
         },
         {
             "q": "What causes candidiasis?",
@@ -29398,7 +29398,7 @@ FLASHCARDS = {
         },
         {
             "q": "What does CAGE stand for?",
-            "a": "Cut down, annoyed, guilty, eye opener [CCP p730-p731]."
+            "a": "Cut down, annoyed, guilty, eye opener [CCP p730-731]."
         },
         {
             "q": "How long is nicotine replacement used?",
@@ -29416,7 +29416,7 @@ FLASHCARDS = {
         },
         {
             "q": "Name three factors that decide prognosis.",
-            "a": "Localized or generalized extent, destruction at diagnosis, control of progression [CCP p733-p734]."
+            "a": "Localized or generalized extent, destruction at diagnosis, control of progression [CCP p733-734]."
         },
         {
             "q": "What is burnout?",
@@ -29470,7 +29470,7 @@ FLASHCARDS = {
     "emerg_ch46_aggressive_antimicrobials": [
         {
             "q": "Why are systemic antibiotics used in aggressive periodontitis?",
-            "a": "A. actinomycetemcomitans invades tissue and reinfects pockets [CCP p735-p736]."
+            "a": "A. actinomycetemcomitans invades tissue and reinfects pockets [CCP p735-736]."
         },
         {
             "q": "Give the Box 46-1 tetracycline dose.",
@@ -29610,7 +29610,7 @@ FLASHCARDS = {
         },
         {
             "q": "Give the amoxicillin-clavulanate regimen.",
-            "a": "250 mg with 125 mg three times daily for 14 days [CCP p741-p742]."
+            "a": "250 mg with 125 mg three times daily for 14 days [CCP p741-742]."
         },
         {
             "q": "Give the metronidazole regimen.",
@@ -29730,7 +29730,7 @@ FLASHCARDS = {
         },
         {
             "q": "When does a shelflike margin form?",
-            "a": "With loss of interdental bone or the whole papilla, or irregular teeth [CCP p748-p749]."
+            "a": "With loss of interdental bone or the whole papilla, or irregular teeth [CCP p748-749]."
         },
         {
             "q": "How is it corrected?",
@@ -29978,7 +29978,7 @@ FLASHCARDS = {
         },
         {
             "q": "What may flap elevation reveal under a fistula?",
-            "a": "Root fracture or failed endodontic therapy [CCP p756-p757]."
+            "a": "Root fracture or failed endodontic therapy [CCP p756-757]."
         },
         {
             "q": "Which abscess is tender on lateral percussion?",
@@ -30012,7 +30012,7 @@ FLASHCARDS = {
         },
         {
             "q": "What if a large lesion cannot be drained?",
-            "a": "Delay debridement and give short-term high-dose antibiotics [CCP p758-p759]."
+            "a": "Delay debridement and give short-term high-dose antibiotics [CCP p758-759]."
         },
         {
             "q": "What incision is used externally?",
@@ -30190,7 +30190,7 @@ FLASHCARDS = {
         },
         {
             "q": "What follows infringement of the biologic width?",
-            "a": "Gingival inflammation, pocket formation and bone loss [CCP p1084-p1085]."
+            "a": "Gingival inflammation, pocket formation and bone loss [CCP p1084-1085]."
         },
         {
             "q": "Minimum distance from gingival margin to bone crest?",
@@ -30280,7 +30280,7 @@ FLASHCARDS = {
         },
         {
             "q": "When is orthodontic extrusion indicated?",
-            "a": "Interproximal violation, or facial violation with a correct gingival level [CCP p1092-p1093]."
+            "a": "Interproximal violation, or facial violation with a correct gingival level [CCP p1092-1093]."
         },
         {
             "q": "How long is a rapidly extruded tooth stabilized?",
@@ -30666,7 +30666,7 @@ FLASHCARDS = {
         },
         {
             "q": "What are subperiosteal implants fitted to?",
-            "a": "A model from an impression of the exposed jawbone [CCP p1114-p1115]."
+            "a": "A model from an impression of the exposed jawbone [CCP p1114-1115]."
         },
         {
             "q": "Survival of the Staple-Bone implant?",
@@ -31134,7 +31134,7 @@ FLASHCARDS = {
         },
         {
             "q": "How do periapical films help during surgery?",
-            "a": "Guide pins show direction, depth and nearness to roots [CCP p1146-p1147]."
+            "a": "Guide pins show direction, depth and nearness to roots [CCP p1146-1147]."
         }
     ],
     "impl_ch75_cross_sectional_imaging": [
@@ -31304,7 +31304,7 @@ FLASHCARDS = {
         },
         {
             "q": "When is two-stage surgery preferred?",
-            "a": "With simultaneous augmentation or poor bone [CCP p1163-p1164]."
+            "a": "With simultaneous augmentation or poor bone [CCP p1163-1164]."
         }
     ],
     "impl_ch76_first_stage_surgery": [
@@ -32000,7 +32000,7 @@ FLASHCARDS = {
         },
         {
             "q": "What did the 1996 Consensus Conference conclude?",
-            "a": "Sinus grafting with implants is highly predictable and bone substitutes are effective [CCP p1188-p1189]."
+            "a": "Sinus grafting with implants is highly predictable and bone substitutes are effective [CCP p1188-1189]."
         },
         {
             "q": "Name four local contraindications.",
@@ -32054,7 +32054,7 @@ FLASHCARDS = {
     "impl_ch78_sinus_techniques": [
         {
             "q": "Name the four entries to the sinus.",
-            "a": "Superior lateral, middle lateral, inferior lateral and crestal [CCP p1190-p1191]."
+            "a": "Superior lateral, middle lateral, inferior lateral and crestal [CCP p1190-1191]."
         },
         {
             "q": "Where is the Caldwell-Luc opening?",
@@ -32376,7 +32376,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is combination syndrome?",
-            "a": "Destruction of the premaxilla by natural lower anterior teeth when lower posterior support is missing [CCP p1211-p1212]."
+            "a": "Destruction of the premaxilla by natural lower anterior teeth when lower posterior support is missing [CCP p1211-1212]."
         },
         {
             "q": "How many implants for a palateless maxillary overdenture?",
@@ -32430,7 +32430,7 @@ FLASHCARDS = {
         },
         {
             "q": "How is that problem solved?",
-            "a": "With a wide-diameter implant [CCP p1216-p1217]."
+            "a": "With a wide-diameter implant [CCP p1216-1217]."
         },
         {
             "q": "Which crown dimension can the clinician control?",
@@ -32656,7 +32656,7 @@ FLASHCARDS = {
         },
         {
             "q": "What causes phonetic problems?",
-            "a": "Narrow palatal contours or spaces around the superstructure [CCP p1229-p1230]."
+            "a": "Narrow palatal contours or spaces around the superstructure [CCP p1229-1230]."
         },
         {
             "q": "Which prosthesis suits a severely atrophied maxilla?",

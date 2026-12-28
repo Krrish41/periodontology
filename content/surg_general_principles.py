@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section IV, Surgical Therapy
-Chapter 60 General Principles of Periodontal Surgery (CCP Reference, PDF pages 927-940; references p940-p941)
+Chapter 60 General Principles of Periodontal Surgery (CCP Reference, PDF pages 927-940; references p940-941)
 Merged with ECP Reference Chapter 38 (PDF pages 377-388)
-Suturing from ECP Reference Chapter 38 (p378-p385) is in the Chapter 64 module.
+Suturing from ECP Reference Chapter 38 (p378-385) is in the Chapter 64 module.
 
 Essay topics:
 
@@ -23,8 +23,8 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "17 min read",
         "key_points": [
-            "Phase I therapy and reevaluation come first; persistence of findings confirms the indication (CCP Reference, p927; ECP Reference, p377).",
-            "Routine antibiotics for healthy patients are not clearly justified (CCP p927-p928; ECP p377).",
+            "Phase I therapy and reevaluation come first; persistence of findings confirms the indication (CCP p927; ECP p377).",
+            "Routine antibiotics for healthy patients are not clearly justified (CCP p927-928; ECP p377).",
             "Ibuprofen 1 hour before surgery and one rinse with 0.12% chlorhexidine gluconate are used as premedication (CCP p928).",
             "Smoking should stop for a minimum of 3 to 4 weeks after the procedure (CCP p928).",
             "Syncope is the most common emergency; lay the patient supine with legs elevated (CCP p928; ECP p386).",
@@ -87,7 +87,7 @@ CHAPTERS = [
 
 | Drug | Use | Source |
 |---|---|---|
-| **Antibiotics, healthy patient** | Routine value not clearly demonstrated. Some studies: less pain and swelling when given before surgery and for **4 to 7 days** after | `[CCP p927-p928]`, `[ECP p377]` |
+| **Antibiotics, healthy patient** | Routine value not clearly demonstrated. Some studies: less pain and swelling when given before surgery and for **4 to 7 days** after | `[CCP p927-928]`, `[ECP p377]` |
 | **Antibiotics, bone grafts** | Advocated to improve new attachment; no research evidence supports it. Weigh the risks | `[CCP p928]` |
 | **Antibiotics, medically compromised** | Prophylactic use advocated | `[ECP p377]` |
 | **NSAID** | Such as **ibuprofen**, **1 hour** before | `[CCP p928]` |
@@ -130,7 +130,7 @@ CHAPTERS = [
 | **Oral benzodiazepine** | Mild to moderate anxiety | May be more profound than inhalation | Incomplete recovery; level **cannot be controlled**; prolonged sensory and motor impairment |
 | **Intravenous benzodiazepine** | Moderate to severe anxiety | Almost immediate onset; can be **titrated** | Recovery depends on half-life and dose; **formal training** needed |
 
-`[CCP p928-p929]`
+`[CCP p928-929]`
 
 **Oral benzodiazepines (Table 60-1)** `[CCP p929]`
 
@@ -163,7 +163,7 @@ CHAPTERS = [
 | Situation | Control | Source |
 |---|---|---|
 | **Usual intraoperative bleeding** | Continuous **aspiration**; pressure with moist gauze | `[CCP p929]` |
-| **Medium or large vessel** | Press through the tissue to find the point that stops flow, then pass and tie a **suture** around it | `[CCP p929-p930]` |
+| **Medium or large vessel** | Press through the tissue to find the point that stops flow, then pass and tie a **suture** around it | `[CCP p929-930]` |
 | **Capillary bleeding** | **Cold pressure**: moist gauze in sterile ice water for several minutes; anesthetic with vasoconstrictor (short lived) | `[CCP p930]` |
 | **Slow, constant oozing** | **Hemostatic agents** | `[CCP p930]` |
 | **Excessive hemorrhage** | Pressure pack; cotton pellet in **ferric subsulfate powder**; thrombin; oxidized cellulose; Gelfoam | `[ECP p386]` |
@@ -218,7 +218,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Must-Draw Diagram: Control of Bleeding",
-                "content": "Draw the flowchart that matches the bleeding source to its control `[CCP p929-p930]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the flowchart that matches the bleeding source to its control `[CCP p929-930]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -248,12 +248,12 @@ CHAPTERS = [
         "must_draw": "Flowchart of hemostasis: type of bleeding (vessel, capillary, oozing) and its control.",
         "viva_questions": [
             "Give three benefits of Phase I therapy before surgery. (Answer: It eliminates some lesions, firms the tissues and reduces the patient's fear [CCP p927; ECP p377].)",
-            "Are antibiotics routine for healthy surgical patients? (Answer: Their value has not been clearly demonstrated [CCP p927-p928; ECP p377].)",
+            "Are antibiotics routine for healthy surgical patients? (Answer: Their value has not been clearly demonstrated [CCP p927-928; ECP p377].)",
             "Presurgical chlorhexidine? (Answer: One rinse with 0.12% chlorhexidine gluconate [CCP p928].)",
             "How long should smoking stop? (Answer: A minimum of 3 to 4 weeks after the procedure [CCP p928].)",
             "Most common emergency in periodontal surgery? (Answer: Syncope [CCP p928].)",
             "Position for syncope? (Answer: Supine with the legs elevated [CCP p928; ECP p386].)",
-            "Which sedation can be titrated? (Answer: Intravenous benzodiazepine; nitrous oxide is also adjustable [CCP p928-p929].)",
+            "Which sedation can be titrated? (Answer: Intravenous benzodiazepine; nitrous oxide is also adjustable [CCP p928-929].)",
             "Adult oral dose of diazepam? (Answer: 2 to 10 mg [CCP p929].)",
             "Three rules of tissue management? (Answer: Operate gently, observe the patient and use sharp instruments [CCP p929; ECP p378].)",
             "When does surgical bleeding usually fall? (Answer: After flap reflection and removal of granulation tissue [CCP p929; ECP p386].)",
@@ -273,13 +273,13 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Dressings have no curative properties; they protect tissue and so assist healing (CCP Reference, p931; ECP Reference, p386).",
+            "Dressings have no curative properties; they protect tissue and so assist healing (CCP p931; ECP p386).",
             "Zinc oxide-eugenol pack: Wondr-Pak, developed by Ward in 1923 (CCP p931).",
             "Coe-Pak works by the reaction of a metallic oxide with fatty acids and is free of eugenol and asbestos (CCP p931; ECP p379).",
             "Coe-Pak loses tackiness in 2 to 3 minutes and stays workable for 15 to 20 minutes (CCP p931).",
             "The pack is held by mechanical interlocking in the interdental spaces (CCP p931; ECP p379).",
             "Usually kept on for 1 week (CCP p933; ECP p383).",
-            "It must not touch uninvolved mucosa or interfere with the occlusion (CCP p931-p932).",
+            "It must not touch uninvolved mucosa or interfere with the occlusion (CCP p931-932).",
             "Patients avoid hot foods for the first 3 hours and do not brush over the pack (CCP p933; ECP p383)."
         ],
         "clinical_pearl": "Red bead-like tissue when you lift the pack means calculus is still there. Curetting the beads alone is useless; take off the calculus or they come back (CCP p934).",
@@ -370,7 +370,7 @@ CHAPTERS = [
 3. Place it in a cup of **water at room temperature**. Tackiness is lost in **2 to 3 minutes**; workable for **15 to 20 minutes** `[CCP p931]`, `[ECP p380]`.
 4. To shorten working time, add a little zinc oxide to the **accelerator (pink paste)** before spatulating `[CCP p931]`.
 
-**Placing** `[CCP p931-p933]`, `[ECP p380, p383]`
+**Placing** `[CCP p931-933]`, `[ECP p380, p383]`
 
 1. Roll into **two strips**, about the length of the treated area. Use lubricated fingers.
 2. Bend one end into a **hook** and fit it around the **distal surface of the last tooth**.
@@ -410,7 +410,7 @@ CHAPTERS = [
 | **Blood in saliva** | Usual for **4 to 5 hours**. Beyond that, hold U-shaped gauze on both sides of the pack for **20 minutes** without looking; call if it continues. **Do not rinse** to stop bleeding | `[CCP p933]`, `[ECP p386]` |
 | **After removal** | Gums bleed more than before at first; keep cleaning | `[CCP p933]` |
 
-- Rinse with **0.12% chlorhexidine** immediately after surgery and **twice daily** until normal plaque control resumes `[CCP p933-p934]`."""
+- Rinse with **0.12% chlorhexidine** immediately after surgery and **twice daily** until normal plaque control resumes `[CCP p933-934]`."""
             },
             {
                 "title": "7. Pack Removal and Return Visit",
@@ -489,7 +489,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Four first-week complications: persistent bleeding, sensitivity to percussion, swelling and weakness (CCP Reference, p934; ECP Reference, p386).",
+            "Four first-week complications: persistent bleeding, sensitivity to percussion, swelling and weakness (CCP p934; ECP p386).",
             "Persistent or painful swelling: amoxicillin 500 mg every 8 hours for 1 week (CCP p934; ECP p386).",
             "The washed-out feeling is a reaction to transient bacteremia (CCP p934; ECP p386).",
             "Of 304 procedures, 51.3% gave minimal or no pain and 4.6% severe pain (CCP p935).",
@@ -556,7 +556,7 @@ CHAPTERS = [
 | Mucogingival procedures, compared with plastic gingival surgery | **6 times** more discomfort |
 | Osseous surgery, compared with plastic gingival surgery | **3.5 times** more discomfort |
 
-**Common sources of pain** `[CCP p935]`, `[ECP p386-p387]`
+**Common sources of pain** `[CCP p935]`, `[ECP p386-387]`
 
 1. **Overextended pack** beyond the mucogingival junction or onto the frena: localized edema at 1 to 2 days; resolves about **24 hours** after trimming.
 2. Extensive, prolonged **exposure and dryness of bone**.
@@ -629,7 +629,7 @@ CHAPTERS = [
 - **Potassium oxalate and ferric oxalate** are the preferred agents: insoluble **calcium oxalate crystals** occlude the tubules.
 - **Glass ionomer or bonding agents:** when the tooth needs recontouring or other treatment fails.
 - Results are **not predictable** and often short lived; treatment can be repeated.
-- **Lasers:** low-level laser melting seals tubules without pulp damage. **Nd:YAG** with fluoride varnish kept **90%** of tubules blocked after electric brushing in vitro. More research is needed `[CCP p936-p937]`."""
+- **Lasers:** low-level laser melting seals tubules without pulp damage. **Nd:YAG** with fluoride varnish kept **90%** of tubules blocked after electric brushing in vitro. More research is needed `[CCP p936-937]`."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
@@ -640,7 +640,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Hydrodynamic Mechanism and Tubule Occlusion",
-                "content": "Draw exposed dentinal tubules with fluid movement towards the pulp, and the same tubules blocked by crystals `[CCP p935-p936]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw exposed dentinal tubules with fluid movement towards the pulp, and the same tubules blocked by crystals `[CCP p935-936]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -695,7 +695,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "7 min read",
         "key_points": [
-            "Seven classes of surgical instruments are listed (CCP Reference, p938).",
+            "Seven classes of surgical instruments are listed (CCP p938).",
             "Kirkland knife: kidney shaped, whole periphery cuts, for gingivectomy (CCP p938).",
             "Orban and Merrifield knives: spear shaped, both sides cut, for interdental areas (CCP p938).",
             "Common blades: #12D, #15 and #15C (CCP p938).",
@@ -753,7 +753,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Electrosurgery (Radiosurgery)",
-                "content": """> **Electrosurgery (radiosurgery):** "The term electrosurgery or radiosurgery is currently used to identify surgical techniques performed on **soft tissue** using controlled, high-frequency electrical (radio) currents in the range of **1.5 to 7.5 million cycles per second**, or megahertz." `[CCP p938-p939]`
+                "content": """> **Electrosurgery (radiosurgery):** "The term electrosurgery or radiosurgery is currently used to identify surgical techniques performed on **soft tissue** using controlled, high-frequency electrical (radio) currents in the range of **1.5 to 7.5 million cycles per second**, or megahertz." `[CCP p938-939]`
 
 **Active electrodes** `[CCP p939]`: **single wire** (incise or excise); **loop** (plane tissue); **heavy, bulky** (coagulate).
 
@@ -776,9 +776,9 @@ CHAPTERS = [
 | **Surgical curettes** | **Prichard**, Kirkland | Wider, heavier blades: granulation tissue, fibrous interdental tissue, tenacious deposits | `[CCP p939]` |
 | **Surgical sickle** | **Ball scaler #B2-B3** | Heavy sickle for the same uses | `[CCP p939]` |
 | **Periosteal elevators** | **Woodson, Prichard** | Reflect and move the flap after incision | `[CCP p939]` |
-| **Back-action chisel** | **Rhodes** | **Pull** motion | `[CCP p939-p940]` |
+| **Back-action chisel** | **Rhodes** | **Pull** motion | `[CCP p939-940]` |
 | **Straight chisel** | **Wiedelstadt, Ochsenbein #1-2** | **Push** motion | `[CCP p939]` |
-| **Ochsenbein chisel** | Paired; edges in opposite directions | Semicircular indentation on both sides of the shank engages the tooth and interdental area | `[CCP p939-p940]` |
+| **Ochsenbein chisel** | Paired; edges in opposite directions | Semicircular indentation on both sides of the shank engages the tooth and interdental area | `[CCP p939-940]` |
 | **Tissue forceps** | **DeBakey** | Hold the flap in suturing; position and displace it | `[CCP p940]` |
 | **Scissors and nippers** | **Goldman-Fox #16** (curved, beveled, serrated) | Remove tissue tabs, trim flap margins, enlarge abscess incisions, remove muscle attachments | `[CCP p940]` |
 | **Needleholders** | Conventional; **Castroviejo** | Castroviejo: delicate work, quick release and grasp | `[CCP p940]` |"""

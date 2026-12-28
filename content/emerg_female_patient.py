@@ -68,7 +68,7 @@ CHAPTERS = [
 
 **Clinical picture**
 
-- Exaggerated response to local factors; **hyperplastic reaction** where food debris, materia alba, plaque and calculus collect. Tissues are **erythematous, lobulated, retractable** and bleed easily. Histology: **inflammatory hyperplasia** `[CCP p676-p677]`.
+- Exaggerated response to local factors; **hyperplastic reaction** where food debris, materia alba, plaque and calculus collect. Tissues are **erythematous, lobulated, retractable** and bleed easily. Histology: **inflammatory hyperplasia** `[CCP p676-677]`.
 - ECP: pronounced inflammation, **bluish-red** discoloration, edema and enlarged gingiva `[ECP p152]`.
 - In the reproductive years women have a **more vigorous immune response**: higher immunoglobulins, stronger primary and secondary responses, more resistance to immunologic tolerance, greater ability to reject tumors and homografts. Allergy and asthma are commoner in young males, but after puberty women become more susceptible `[CCP p677]`."""
             },
@@ -119,7 +119,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Premenstrual Syndrome (PMS)",
-                "content": """`[CCP p678-p679]`
+                "content": """`[CCP p678-679]`
 
 - Occurs at the peak of progesterone, about **7 to 10 days before menstruation**. Estrogen and progesterone levels do not differ, but **enkephalins, endorphins, GABA and serotonin** seem lower.
 - **70%** of menstruating women have PMS symptoms; only **5%** meet the strict diagnostic criteria.
@@ -130,7 +130,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Management around the Menstrual Cycle",
-                "content": """`[CCP p678-p679]`
+                "content": """`[CCP p678-679]`
 
 1. **Closer monitoring**; maintenance titrated to need, at **3- to 4-month** intervals if problematic.
 2. **Antimicrobial rinse before** the cyclic inflammation; emphasize oral hygiene.
@@ -147,7 +147,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Hormones across a 28-Day Cycle",
-                "content": """Draw a 28-day axis with an estrogen peak just before ovulation, a second lower rise with progesterone in the luteal phase, and mark gingival effects below `[CCP p677-p678]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a 28-day axis with an estrogen peak just before ovulation, a second lower rise with progesterone in the luteal phase, and mark gingival effects below `[CCP p677-678]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -159,7 +159,7 @@ CHAPTERS = [
                     ["**Peak level**", "0.2 ng/ml", "10.0 ng/ml"],
                     ["**PMN chemotaxis**", "Reduced", "Enhanced"],
                     ["**Main tissue effect**", "Proliferation of stroma, vessels, glands", "Vascular permeability, altered collagen, folate breakdown"],
-                    ["**Source**", "CCP p677-p678", "CCP p677-p678"]
+                    ["**Source**", "CCP p677-678", "CCP p677-678"]
                 ]
             },
             {
@@ -169,7 +169,7 @@ CHAPTERS = [
                     ["**Order**", "First", "Second"],
                     ["**Dominant hormone**", "Estradiol, FSH elevated", "Progesterone with estradiol"],
                     ["**Oral effect**", "Indices rise at ovulation", "Aphthae, herpes labialis, candida, reflux"],
-                    ["**Source**", "CCP p677-p678", "CCP p677-p678"]
+                    ["**Source**", "CCP p677-678", "CCP p677-678"]
                 ]
             }
         ],
@@ -204,11 +204,11 @@ CHAPTERS = [
             "The first case of pregnancy gingivitis was recorded by Pinard in 1877 (CCP p679).",
             "Estradiol or progesterone replaces menadione (vitamin K) for P. intermedia, not for P. gingivalis or Eikenella corrodens (CCP p680).",
             "Progesterone reaches 100 ng/ml, ten times the luteal peak; plasma estradiol may be 30 times higher (CCP p681).",
-            "Neutrophil chemotaxis, cell-mediated immunity and the CD4/CD8 ratio fall (CCP p680-p681).",
+            "Neutrophil chemotaxis, cell-mediated immunity and the CD4/CD8 ratio fall (CCP p680-681).",
             "Untreated periodontal disease may be a risk factor for preterm (under 37 weeks), low-birth-weight (under 2500 g) infants (CCP p680).",
             "Gestational peak differs: worst at the 8th month, easing in the 9th (ECP p152); changes increased until 1 month postpartum in one study (CCP p681)."
         ],
-        "clinical_pearl": "Pregnancy does not cause gingivitis; it magnifies the response to plaque that is already there. A clean mouth before conception is the best treatment (CCP p679-p680; ECP p152).",
+        "clinical_pearl": "Pregnancy does not cause gingivitis; it magnifies the response to plaque that is already there. A clean mouth before conception is the best treatment (CCP p679-680; ECP p152).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -250,7 +250,7 @@ CHAPTERS = [
 - Status **before** pregnancy influences progression `[CCP p679]`.
 - ECP: bright red to **bluish red**, edematous, **pits on pressure**, sometimes a **raspberry-like** look; more crevicular fluid, pocket depth and mobility `[ECP p152]`.
 - **Course:** begins in the **2nd or 3rd month**, more severe by the **8th**, decreases in the **9th** `[ECP p152]`. CCP cites probing depth, bleeding sites and redness increasing **until 1 month postpartum** (Muramatsu and Takaesu) `[CCP p681]`. **Answer: worst at month 8, falling after birth.**
-- The link between plaque and inflammation is **greater after parturition** than during pregnancy `[CCP p679-p680]`."""
+- The link between plaque and inflammation is **greater after parturition** than during pregnancy `[CCP p679-680]`."""
             },
             {
                 "title": "4. Pyogenic Granuloma (Pregnancy Tumor, Pregnancy Epulis)",
@@ -270,7 +270,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Mechanism 1: Subgingival Plaque",
-                "content": """`[CCP p680-p681]`
+                "content": """`[CCP p680-681]`
 
 - In the **second trimester** gingivitis and bleeding increase **without more plaque** (Kornman and Loesche).
 - Anaerobic/aerobic ratio rises; **Bacteroides melaninogenicus** and **P. intermedia (2.2% to 10.1%)** rise.
@@ -283,8 +283,8 @@ CHAPTERS = [
                 "content": """Suppression lets the fetus survive as an **allograft** `[CCP p680]`.
 
 - **Monocytes** increase markedly; **pregnancy-specific beta-1 glycoproteins** reduce lymphocyte responsiveness `[CCP p680]`.
-- **CD4/CD8 ratio** falls; absolute CD3+, CD4+ and CD19+ cells are fewer than postpartum `[CCP p680-p681]`.
-- **Neutrophil chemotaxis**, phagocytosis, cell-mediated immunity, antibody and T-cell responses fall; cytotoxicity against macrophages and B cells may add to this `[CCP p680-p681]`.
+- **CD4/CD8 ratio** falls; absolute CD3+, CD4+ and CD19+ cells are fewer than postpartum `[CCP p680-681]`.
+- **Neutrophil chemotaxis**, phagocytosis, cell-mediated immunity, antibody and T-cell responses fall; cytotoxicity against macrophages and B cells may add to this `[CCP p680-681]`.
 - **Progesterone down-regulates IL-6**, so the gingiva resists bacteria less well (Lapp et al.) `[CCP p681]`.
 - **PGE** acts as an immunosuppressant and mediator `[CCP p681]`.
 - **PAI-2** (inhibitor of tissue proteolysis) is reduced, disturbing the fibrinolytic system (Kinnby et al.) `[CCP p681]`."""
@@ -319,7 +319,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Other Oral Manifestations",
-                "content": """`[CCP p681-p682]`
+                "content": """`[CCP p681-682]`
 
 - **Perimylolysis** with severe morning sickness or reflux; severe reflux may scar the sphincter and predispose to GERD later.
 - **Xerostomia** is frequent: **44%** in one study.
@@ -329,7 +329,7 @@ CHAPTERS = [
             {
                 "title": "10. Viva Pearls & Rapid Review",
                 "content": """- 10 times progesterone, 30 times estradiol `[CCP p681]`.
-- Second trimester: flora shift. Second or third **month**: tumor `[CCP p679-p680]`."""
+- Second trimester: flora shift. Second or third **month**: tumor `[CCP p679-680]`."""
             },
             {
                 "title": "11. Must-Draw Diagram: Three Pathways to Pregnancy Gingivitis",
@@ -392,7 +392,7 @@ CHAPTERS = [
             "Major oral or periodontal surgery is postponed until after delivery (CCP p682).",
             "Supine hypotensive syndrome: turn the patient on her left side; prevent it with a 6-inch wedge under the right side (CCP p682).",
             "Lidocaine, prilocaine and etidocaine are category B; mepivacaine, bupivacaine and procaine are category C (CCP p684).",
-            "Avoid tetracycline, ciprofloxacin, benzodiazepines and barbiturates in pregnancy (CCP p684-p685).",
+            "Avoid tetracycline, ciprofloxacin, benzodiazepines and barbiturates in pregnancy (CCP p684-685).",
             "Give drugs just after breastfeeding, then avoid nursing for 4 hours or more if possible (CCP p683)."
         ],
         "clinical_pearl": "The chair itself can cause the emergency. Before blaming the anesthetic for a faint in late pregnancy, roll the patient to her left (CCP p682).",
@@ -424,7 +424,7 @@ CHAPTERS = [
 - **History:** complications, previous miscarriages, recent cramping, spotting or pernicious vomiting. Increased blood volume: rule out mitral valve prolapse and heart murmurs.
 - **Contact the obstetrician** about medical status, dental needs and the plan.
 - **Primary objectives:** a healthy oral environment and optimal hygiene, through **nutritional counseling** and **rigorous plaque control** in the office and at home.
-- ECP: prevent gingival disease before it occurs; treat existing disease before it becomes worse `[ECP p152-p153]`.
+- ECP: prevent gingival disease before it occurs; treat existing disease before it becomes worse `[ECP p152-153]`.
 - CCP Ch 44: meticulous plaque control, scaling, root planing and polishing should be the **only nonemergency** periodontal procedures `[CCP p704]`."""
             },
             {
@@ -467,7 +467,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. FDA Categories (1979)",
-                "content": """`[CCP p682-p683]`
+                "content": """`[CCP p682-683]`
 
 | Category | Meaning |
 |---|---|
@@ -565,7 +565,7 @@ CHAPTERS = [
                     ["**Analgesic**", "Acetaminophen", "Aspirin and ibuprofen in third trimester"],
                     ["**Antibiotic**", "Penicillins, cephalosporins, erythromycin (not estolate)", "Tetracycline, ciprofloxacin, metronidazole"],
                     ["**Sedative**", "None freely safe", "Benzodiazepines, barbiturates"],
-                    ["**Source**", "CCP p684-p685", "CCP p684-p685"]
+                    ["**Source**", "CCP p684-685", "CCP p684-685"]
                 ]
             }
         ],
@@ -598,13 +598,13 @@ CHAPTERS = [
             "Oral contraceptives (OCs) give a gingival response similar to pregnancy, but it may become chronic (CCP p683).",
             "A 16-fold increase in Bacteroides species was found in OC users (CCP p683).",
             "Localized osteitis after mandibular third molar extraction is reported 2 to 3 times more often in OC users, but the evidence is inconclusive (CCP p683).",
-            "Extraction may be advised on nonestrogenic days 23 to 28 of the OC cycle (CCP p684-p685).",
+            "Extraction may be advised on nonestrogenic days 23 to 28 of the OC cycle (CCP p684-685).",
             "Warn about possible reduced OC efficacy during antibiotic therapy and advise extra contraception (CCP p685).",
             "Menopause: thin mucosa, burning mouth, recession, xerostomia, altered taste, bone loss and ridge resorption (CCP p686).",
             "Osteoporosis is low bone mass and fragility with a consequent increase in fracture risk (CCP p686).",
             "Calcium: 1000 mg/day before menopause or on estrogen; 1500 mg/day without estrogen (CCP p686)."
         ],
-        "clinical_pearl": "Ask about the pill by name. Many patients do not think of it as a medication, and it matters for both bleeding gums and antibiotics (CCP p684-p685).",
+        "clinical_pearl": "Ask about the pill by name. Many patients do not think of it as a medication, and it matters for both bleeding gums and antibiotics (CCP p684-685).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -637,7 +637,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Oral Contraceptives: Management",
-                "content": """`[CCP p684-p685]`
+                "content": """`[CCP p684-685]`
 
 1. Include OCs under **Medications** and ask about them directly.
 2. Inform about oral side effects and the need for home care and maintenance.
@@ -712,7 +712,7 @@ CHAPTERS = [
                     ["**Exudate**", "Less", "More"],
                     ["**Flora**", "P. intermedia rises", "Bacteroides 16-fold"],
                     ["**Main step**", "Plaque control, wait for delivery to operate", "Hygiene, then surgery if initial therapy fails"],
-                    ["**Source**", "CCP p680-p683", "CCP p683-p684"]
+                    ["**Source**", "CCP p680-683", "CCP p683-684"]
                 ]
             },
             {

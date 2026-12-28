@@ -538,8 +538,8 @@ The gum around a tooth is a shirt collar. The edge stands free, the next part is
 
 ### Remember
 
-- Gingiva: "the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth" (CCP Reference, p86); the oral mucosa has three zones: masticatory, specialized and lining (CCP p86).
-- Marginal gingiva is about 1 mm wide; the free gingival groove is present in about 50% of cases (CCP p86) versus 30-40% of adults (ECP Reference, p35): both are retained.
+- Gingiva: "the part of the oral mucosa that covers the alveolar processes of the jaws and surrounds the necks of the teeth" (CCP p86); the oral mucosa has three zones: masticatory, specialized and lining (CCP p86).
+- Marginal gingiva is about 1 mm wide; the free gingival groove is present in about 50% of cases (CCP p86) versus 30-40% of adults (ECP p35): both are retained.
 - Sulcus depth: ideal 0 mm, histologic 1.8 mm (range 0-6 mm), normal clinical probing depth 2-3 mm (CCP p86-87; ECP p35).
 - Attached gingiva is the distance from the mucogingival junction to the projection of the sulcus bottom; it is widest at the maxillary incisors (3.5-4.5 mm) and narrowest at the mandibular first premolar (1.8 mm) (CCP p87).
 - The mucogingival junction is stationary in adult life and absent on the palate (CCP p87; ECP p35).
@@ -1098,7 +1098,7 @@ The tooth hangs in its socket like a hammock tied on all sides. Most ropes run a
 
 ### Remember
 
-- PDL: "a vascular and highly cellular connective tissue that surrounds the tooth root and connects it to the inner wall of the alveolar bone" (CCP Reference, p108); average width about 0.2 mm (CCP) versus 0.25 mm +/- 50% (ECP Reference, p46).
+- PDL: "a vascular and highly cellular connective tissue that surrounds the tooth root and connects it to the inner wall of the alveolar bone" (CCP p108); average width about 0.2 mm (CCP) versus 0.25 mm +/- 50% (ECP p46).
 - The PDL space is hourglass shaped, narrowest at mid-root; width falls with age (Coolidge: 0.21, 0.18 and 0.15 mm) (CCP p113; ECP p46).
 - Six principal fiber groups: transseptal, alveolar crest, horizontal, oblique, apical, interradicular; the oblique group is largest and bears vertical load, the alveolar crest group prevents extrusion, the transseptal group reconstructs after bone loss (CCP p109-110; ECP p48).
 - Collagen periodicity is 64 nm; hydroxyproline is used to quantify collagen; type XII is linked to developing PDL alignment (CCP p109).
@@ -1298,7 +1298,7 @@ Cementum is the plaster on the root in which the ends of the ropes are fixed. Un
 
 ### Remember
 
-- Cementum: "the calcified, avascular mesenchymal tissue that forms the outer covering of the anatomic root" (CCP Reference, p115); inorganic content 45-50% (CCP p116; ECP Reference, p57-59).
+- Cementum: "the calcified, avascular mesenchymal tissue that forms the outer covering of the anatomic root" (CCP p115); inorganic content 45-50% (CCP p116; ECP p57-59).
 - Five types: AAC (acellular afibrillar, 1-15 micrometres), AEFC (acellular extrinsic fiber), CMSC (cellular mixed stratified), CIFC (cellular intrinsic fiber, fills resorption lacunae) and intermediate cementum; attributed to Schroeder (CCP p115) and to Schroeder and Page (ECP p56).
 - CEJ configurations: cementum overlaps enamel in 60-65%, butt joint in 30%, gap in 5-10% (the gap causes sensitivity after recession) (CCP p116; ECP p59).
 - Thickness: coronal 16-60 micrometres, apical and furcation 150-200 micrometres; 95 micrometres at age 20 and 215 micrometres at age 60 (CCP p117; ECP p58).
@@ -1436,7 +1436,7 @@ Tooth-dependent structure (forms with eruption, gradually disappears after tooth
 - **Endosteum (internal cavities):** Single layer of osteoblasts / osteoprogenitor cells + scanty CT.
 - **Interdental septum:** Mesiodistal crest parallels a line joining adjacent CEJs.
   - **CEJ-to-crest distance: 1 to 2 mm in health.** CCP p123 = **0.75–1.49 mm (avg 1.08 mm)** in young adults; avg **2.81 mm** with age (may reflect disease). ECP p53 = usually **2 mm below CEJ**.
-  - **Missing cancellous bone:** CCP p122–p123 = mand 2nd PM–1st M has cribriform+cancellous **85%**, cribriform only **15%**; max molars **66.6%** both, **20.8%** cribriform only, **12.5%** fenestration ("boneless window"). ECP p53 = if interdental space **<5 mm** ("kissing roots"), cancellous bone is frequently missing.
+  - **Missing cancellous bone:** CCP p122-123 = mand 2nd PM–1st M has cribriform+cancellous **85%**, cribriform only **15%**; max molars **66.6%** both, **20.8%** cribriform only, **12.5%** fenestration ("boneless window"). ECP p53 = if interdental space **<5 mm** ("kissing roots"), cancellous bone is frequently missing.
   - **Perforating canals of Zuckerkandl & Hirschfeld (ECP p53):** Transmit interdental/interradicular arteries, veins, lymphatics, and nerves.
 - **Osseous topography:** Normal bone conforms to root prominence. **Labial version:** margin farther apical, thinned to **knife-edge**, accentuated arc. **Lingual version:** facial plate thicker, margin **blunt, rounded, horizontal**. **Acute root-bone angle** (palatal roots of maxillary molars): margin farther apical.
 - **Fenestration vs Dehiscence (CCP p124-125; ECP p54):**
@@ -1474,7 +1474,7 @@ The bone around a tooth is a wall that is always being rebuilt, taken down on on
 
 ### Remember
 
-- Alveolar process: "the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli)" (CCP Reference, p119; ECP Reference, p52).
+- Alveolar process: "the portion of the maxilla and mandible that forms and supports the tooth sockets (alveoli)" (CCP p119; ECP p52).
 - The inner socket wall has four names: alveolar bone proper, cribriform plate, bundle bone and lamina dura (CCP p119, p122; ECP p53).
 - Bone is about 65% (2/3) inorganic; coupling is the interdependency of osteoblasts and osteoclasts in remodeling; leukemia-inhibiting factor fuses monocytes into osteoclasts (CCP p121; ECP p55).
 - CEJ to alveolar crest distance is 0.75-1.49 mm (average 1.08 mm) in young adults and 2.81 mm in older people (CCP p123) versus usually 2 mm (ECP p53): both are retained.
@@ -1569,7 +1569,7 @@ First the mould for the root is made, then the mould breaks up, and the cells ou
 
 ### Remember
 
-- HERS is the two-layered sheath formed from the outer and inner enamel epithelia after crown completion; it determines root shape and forms the epithelial diaphragm at the future CEJ (CCP Reference, p125; ECP Reference, p30-31).
+- HERS is the two-layered sheath formed from the outer and inner enamel epithelia after crown completion; it determines root shape and forms the epithelial diaphragm at the future CEJ (CCP p125; ECP p30-31).
 - Fragmented HERS becomes the epithelial cell rests of Malassez, which can give rise to periapical and lateral root cysts (CCP p111, p125).
 - Cementoblasts differentiate from dental follicle cells (alternative: epithelial-mesenchymal transformation of HERS cells); trapped cementoblasts become cementocytes (CCP p125-126).
 - Gingivodental fibers appear first; transseptal and alveolar crest fibers develop as the tooth erupts; the intermediate plexus is not confirmed in humans (CCP p126; ECP p49).
@@ -1673,7 +1673,7 @@ Three streams water the same field: from the tooth, from the bone and from the g
 
 ### Remember
 
-- Each of the gingiva, PDL and alveolar bone has three blood supply sources: gingiva (supraperiosteal, PDL, interdental septal crest vessels), PDL (apical, transalveolar/interradicular, gingival/interdental) and bone (nutrient canals, dental arterioles, periosteal vessels) (CCP Reference, p99-101, p128; ECP Reference, p45, p49-50).
+- Each of the gingiva, PDL and alveolar bone has three blood supply sources: gingiva (supraperiosteal, PDL, interdental septal crest vessels), PDL (apical, transalveolar/interradicular, gingival/interdental) and bone (nutrient canals, dental arterioles, periosteal vessels) (CCP p99-101, p128; ECP p45, p49-50).
 - PDL vascular supply increases from incisors to molars; in single-rooted teeth it is gingival > apical > middle (CCP p128).
 - Gingival lymph drains mainly to submandibular nodes; mandibular incisors drain to submental nodes and maxillary palatal gingiva to deep cervical nodes (ECP p45 Table 2.4).
 - PDL and alveolar bone lymph passes via the inferior dental canal (mandible) or infraorbital canal (maxilla) to submaxillary nodes (CCP p128).
@@ -1871,8 +1871,8 @@ Old shoes show wear, but a hole in the sole is not age, it is something you walk
 
 ### Remember
 
-- Common to all periodontal tissues: narrowing of vessel lumen, decreased vascularity, decreased metabolic rate and healing capacity, decreased elasticity with increasing fibrosis (ECP Reference, p64).
-- Gingival epithelium: thinning, decreased keratinization, flattening of rete pegs, altered cell density; other studies found no age-related differences (CCP Reference, p133-134).
+- Common to all periodontal tissues: narrowing of vessel lumen, decreased vascularity, decreased metabolic rate and healing capacity, decreased elasticity with increasing fibrosis (ECP p64).
+- Gingival epithelium: thinning, decreased keratinization, flattening of rete pegs, altered cell density; other studies found no age-related differences (CCP p133-134).
 - Gingival connective tissue becomes coarser and denser (CCP p135; ECP p64).
 - Gingival recession is not an inevitable physiologic process of aging; it reflects cumulative inflammation or trauma (CCP p134-135).
 - Width of attached gingiva increases with age (CCP p134; ECP p64).
@@ -2038,7 +2038,7 @@ An older house leaks more easily, but it can still be repaired. Healing is slowe
 
 ### Remember
 
-- Plaque accumulation has been suggested to increase with age; recession exposes more hard tissue, but other studies show no difference (CCP Reference, p136; ECP Reference, p64).
+- Plaque accumulation has been suggested to increase with age; recession exposes more hard tissue, but other studies show no difference (CCP p136; ECP p64).
 - Speculated shift: increased role of Porphyromonas gingivalis, decreased role of Actinobacillus actinomycetemcomitans (CCP p136; ECP p64).
 - Immunosenescence: differences for T and B cells, cytokines and natural killer cells, but not for polymorphonuclear cells and macrophage activity (CCP p136).
 - Experimental gingivitis: older subjects (65 to 80 years) show a greater inflammatory response (CCP p136).
@@ -2276,7 +2276,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 | **Rules** | Formal set of rules for interpreting clinical research | None; individual experience or consulting authorities |
 | **Authority and custom** | Lower value | Relied upon |
 | **Patient preferences** | Required to be considered | Not a stated component |
-| **Source** | CCP p53, p55 | CCP p52-p53 |
+| **Source** | CCP p53, p55 | CCP p52-53 |
 
 ### In simple words
 
@@ -2284,7 +2284,7 @@ You would not buy a phone only because a cousin likes it. You ask a clear questi
 
 ### Remember
 
-- Use of evidence from the medical literature to guide practice was pioneered at McMaster University, Ontario, Canada, in the 1980s (CCP Reference, p52).
+- Use of evidence from the medical literature to guide practice was pioneered at McMaster University, Ontario, Canada, in the 1980s (CCP p52).
 - EBM is the integration of the best research evidence with clinical expertise and patient values (CCP p52).
 - Evidence-based decision making (EBDM) is the formalized process and structure for learning these skills so that the best scientific evidence is considered in patient care decisions (CCP p53).
 - Four inputs: scientific evidence, experience and judgment, patient preferences or values, and clinical patient circumstances (CCP p53, Figure 1-1).
@@ -2498,7 +2498,7 @@ Evidence is a ladder. One person's story is on the bottom step, a good trial is 
 
 ### Remember
 
-- The gold standard is the systematic review and meta-analysis using two or more randomized controlled trials of human subjects (CCP Reference, p56).
+- The gold standard is the systematic review and meta-analysis using two or more randomized controlled trials of human subjects (CCP p56).
 - Order below it: individual RCTs, cohort studies, case-control studies, then studies not involving human subjects; expert consensus is used when scientific evidence is absent (CCP p56).
 - The hierarchy rests on the concept of causation and the need to control bias (CCP p56).
 - The best study design depends on the type of question: therapy, diagnosis, etiology or prognosis (CCP p56-57, Table 1-1).
@@ -2691,7 +2691,7 @@ The essence of science is **prediction**: hypotheses predict observations and ar
 | **Follow-up** | Longitudinal | Longitudinal | Relies on information about past causes |
 | **Level of evidence** | 1 | 2 | 3 |
 | **Main weakness** | Must be properly randomized | Confounding | Biased selection and unreliable past information |
-| **Source** | CCP p63-p64, p70 | CCP p64, p69 | CCP p64, p69 |
+| **Source** | CCP p63-64, p70 | CCP p64, p69 | CCP p64, p69 |
 
 ### In simple words
 
@@ -2699,7 +2699,7 @@ A cock crows and then the sun rises, but it does not make it rise. Before believ
 
 ### Remember
 
-- Twelve tools help in assessing causality in clinical sciences; a 'baloney detection kit' separates salesmanship from science (CCP Reference, p62).
+- Twelve tools help in assessing causality in clinical sciences; a 'baloney detection kit' separates salesmanship from science (CCP p62).
 - It is estimated that less than 0.1% of all investigated treatments for chronic diseases are effective (CCP p62).
 - Biologic plausibility (deductive inference) is level 5, the lowest level of evidence (CCP p63).
 - RCT properly executed is level 1; cohort study level 2; case-control study level 3 (CCP p63-64).
@@ -2924,7 +2924,7 @@ Example: smokers consumed less beta-carotene than nonsmokers (criterion 1), and 
 | **Measures** | How a patient feels, functions or survives | A substitute for the true endpoint |
 | **Examples** | Tooth loss, death, pain | Blood pressure, probing depth |
 | **Reliability** | First requirement for a clinically relevant study | Effect may not translate into clinical benefit |
-| **Source** | CCP p66 | CCP p66-p67 |
+| **Source** | CCP p66 | CCP p66-67 |
 
 ### Type I vs Type II Error
 
@@ -2942,7 +2942,7 @@ A thermometer reading is not how the patient feels. Pocket depth is the thermome
 
 ### Remember
 
-- True endpoints directly measure how a patient feels, functions or survives (tooth loss, death, pain); surrogate endpoints are intangible substitutes (blood pressure, probing depth) (CCP Reference, p66).
+- True endpoints directly measure how a patient feels, functions or survives (tooth loss, death, pain); surrogate endpoints are intangible substitutes (blood pressure, probing depth) (CCP p66).
 - Type I error: concluding there is an effect when there is none, usually set at 1% or 5%; type II error: concluding there is no effect when there is one, set at 10% or 20% (CCP p66).
 - Power = 1 minus type II error rate (CCP p66).
 - Odds ratio = ad/bc from a two-by-two table; 1 means no association, above 1 harmful, below 1 protective (CCP p68).
@@ -3122,7 +3122,7 @@ If you let people choose their team, the strong ones end up on one side. Tossing
 
 ### Remember
 
-- Randomization creates heterogeneity, takes treatment assignment away from the physician, and analyses patients by the treatment assigned (CCP Reference, p70).
+- Randomization creates heterogeneity, takes treatment assignment away from the physician, and analyses patients by the treatment assigned (CCP p70).
 - About one third of trials in elite medical journals apparently do not ensure assignment by chance; most periodontal trials fail to convince reviewers (CCP p70).
 - Rejecting patients after random assignment tripled the likelihood of significant results; breakable codes gave effects averaging 30% larger (CCP p70).
 - Coin tosses are unacceptable because the process must be auditable (CCP p70).
@@ -3283,7 +3283,7 @@ Two cooks with the same vegetables make different dishes. Clinicians vary in the
 
 ### Remember
 
-- Significant variation in clinical decisions among dentists comes from discrepancies in diagnosis, in the need for and types of treatment, and in outcomes (CCP Reference, p76).
+- Significant variation in clinical decisions among dentists comes from discrepancies in diagnosis, in the need for and types of treatment, and in outcomes (CCP p76).
 - Decisions must be made in the face of clinical uncertainty; establishing a prognosis in periodontics is an inherently imprecise skill (CCP p76).
 - Traditional (linear) model: condition, then treatment, then outcome; it raises the question of overtreatment (CCP p77, Figure 3-1).
 - Pedagogical learning: children as 'empty vessels'; androgical learning: adults learn by internal motivation and the urgency to solve problems (CCP p77).
@@ -3472,7 +3472,7 @@ Evidence is **not the ultimate authority** for an individual patient.
 | **Diagnosis** | Skipped | Attempted first |
 | **No-treatment option** | Not considered | Considered with its outcome |
 | **Risk** | Overtreatment | Lower; long-term outcomes weighed |
-| **Source** | CCP p77 | CCP p81-p82 |
+| **Source** | CCP p77 | CCP p81-82 |
 
 ### In simple words
 
@@ -3480,7 +3480,7 @@ Changing a habit in a clinic is like changing the side of the road you drive on.
 
 ### Remember
 
-- Traditional outcomes are elimination of pathology and restoration of an 'ideal' occlusion; patient-relevant outcomes are pain relief, mastication, quality of life and morbidity (CCP Reference, p78).
+- Traditional outcomes are elimination of pathology and restoration of an 'ideal' occlusion; patient-relevant outcomes are pain relief, mastication, quality of life and morbidity (CCP p78).
 - Level of intervention is linked to prognosis, and prognosis to disease susceptibility (CCP p79).
 - Underestimating susceptibility risks undertreatment; overestimating it, which is more frequent among students, leads to overtreatment (CCP p79).
 - Risk factors for periodontal disease: smoking, previous attachment loss, medical conditions (diabetes, AIDS), certain pathogenic bacteria, genetic risks; susceptible age fourth and fifth decades (CCP p79, Table 3-1).
@@ -3690,7 +3690,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Gingival disease section** | Absent | Absent | Present |
 | **Refractory** | Separate form | Not listed | Not a separate entity |
 | **Necrotizing disease** | NUP as a form of periodontitis | Necrotizing periodontitis | Separate group: NUG and NUP |
-| **Source** | CCP p144; ECP p69-p70 | CCP p144; ECP p70 | CCP p141, p144-p145; ECP p70-p74 |
+| **Source** | CCP p144; ECP p69-70 | CCP p144; ECP p70 | CCP p141, p144-145; ECP p70-74 |
 
 ### In simple words
 
@@ -3698,7 +3698,7 @@ Books in a library can be sorted by colour or by subject. As we learned more abo
 
 ### Remember
 
-- Classification helps establish diagnosis, determine prognosis and facilitate treatment planning (CCP Reference, p139; ECP Reference, p69).
+- Classification helps establish diagnosis, determine prognosis and facilitate treatment planning (CCP p139; ECP p69).
 - The current system is that of the 1999 International Workshop for the Classification of the Periodontal Diseases, organized by the AAP (CCP p140; ECP p70).
 - AAP 1989 had five forms: adult, early-onset, associated with systemic disease, necrotizing ulcerative and refractory (CCP p144; ECP p69-70).
 - European Workshop 1993 had three: adult, early-onset and necrotizing (CCP p144; ECP p70).
@@ -3866,7 +3866,7 @@ These lesions are **rare**, and are observed in **lower socioeconomic groups, de
 | **Groups** | Four | Eight |
 | **Role of systemic factors** | Modify the response to plaque | Produce the lesion |
 | **Example** | Pregnancy gingivitis | Primary herpetic gingivostomatitis |
-| **Source** | CCP p140-p143; ECP p70-p71 | CCP p142-p143; ECP p71-p72 |
+| **Source** | CCP p140-143; ECP p70-71 | CCP p142-143; ECP p71-72 |
 
 ### In simple words
 
@@ -3874,8 +3874,8 @@ First ask if the fire was fed by plaque. If it was, look for what made it burn h
 
 ### Remember
 
-- Gingivitis associated with dental plaque is the most common form of gingival disease (CCP Reference, p140).
-- Plaque-induced gingivitis may occur on a periodontium with no attachment loss or with previous loss that is stable and not progressing (CCP p140-141; ECP Reference, p70-71).
+- Gingivitis associated with dental plaque is the most common form of gingival disease (CCP p140).
+- Plaque-induced gingivitis may occur on a periodontium with no attachment loss or with previous loss that is stable and not progressing (CCP p140-141; ECP p70-71).
 - Four plaque-induced groups: plaque only; modified by systemic factors; by medications; by malnutrition (CCP p142; ECP p71).
 - Eight non-plaque-induced groups: bacterial, viral, fungal, genetic, systemic conditions, traumatic, foreign body reactions, not otherwise specified (CCP p142; ECP p71-72).
 - Specific bacteria: Neisseria gonorrhoeae, Treponema pallidum, Streptococcus species (CCP p142; ECP p71).
@@ -4069,7 +4069,7 @@ Note: this ECP table still lists refractory and juvenile periodontitis, although
 | **Microbes** | Variable pattern | Often A. actinomycetemcomitans |
 | **Family history** | Not listed | Familial aggregation |
 | **Systemic health** | May be modified by diabetes or HIV | Otherwise healthy |
-| **Source** | CCP p145-p146 | CCP p145-p146 |
+| **Source** | CCP p145-146 | CCP p145-146 |
 
 ### NUG vs NUP
 
@@ -4086,12 +4086,12 @@ Chronic periodontitis is rust and aggressive periodontitis is a leak of acid. On
 
 ### Remember
 
-- Clinically detectable attachment loss distinguishes periodontitis from gingivitis (CCP Reference, p144).
+- Clinically detectable attachment loss distinguishes periodontitis from gingivitis (CCP p144).
 - Continued bleeding on probing at sequential visits is a reliable indicator of inflammation and of potential attachment loss (CCP p144).
 - Chronic periodontitis is the most common form; destruction is consistent with local factors (CCP p145-146).
 - Aggressive periodontitis: healthy patient, rapid loss, deposits inconsistent with severity, familial aggregation (CCP p146).
 - Localized aggressive: circumpubertal, robust antibody; generalized: usually under 30, at least three other teeth, poor antibody (CCP p146).
-- Systemic diseases are hematologic (acquired neutropenia, leukemias) or genetic (Down, Papillon-Lefevre, Chediak-Higashi and others) (CCP p146; ECP Reference, p72).
+- Systemic diseases are hematologic (acquired neutropenia, leukemias) or genetic (Down, Papillon-Lefevre, Chediak-Higashi and others) (CCP p146; ECP p72).
 - NUG and NUP are one group with tissue necrosis; NUP has attachment and bone loss (CCP p146-147).
 - HIV patients with NUP are 20.8 times more likely to have CD4+ counts below 200 cells/mm3 (CCP p147).
 
@@ -4244,10 +4244,10 @@ This is the drawer for the rest: pockets that filled with pus, trouble shared wi
 
 ### Remember
 
-- Periodontal abscess is a localized purulent infection of periodontal tissues, classified by tissue of origin: gingival, periodontal, pericoronal (CCP Reference, p141, p147).
+- Periodontal abscess is a localized purulent infection of periodontal tissues, classified by tissue of origin: gingival, periodontal, pericoronal (CCP p141, p147).
 - Endodontic-periodontal, periodontal-endodontic and combined lesions are classified by the sequence of the disease process (CCP p147).
 - Control the endodontic infection before definitive periodontal management (CCP p147).
-- Tooth-related factors: anatomic factors, restorations or appliances, root fractures, cervical root resorption and cemental tears (CCP p148; ECP Reference, p72).
+- Tooth-related factors: anatomic factors, restorations or appliances, root fractures, cervical root resorption and cemental tears (CCP p148; ECP p72).
 - Palatogingival grooves: 8.5% of individuals, mainly maxillary incisors (CCP p148).
 - A restoration impinging on the biologic width causes inflammation and attachment loss at a more apical level (CCP p148).
 - Occlusal trauma is primary or secondary (CCP p148; ECP p73).
@@ -4414,7 +4414,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Denominator** | Whole population | Persons at risk and disease-free |
 | **Study** | Cross-sectional | Longitudinal (cohort) |
 | **ECP MCQ key** | Proportion | Rate |
-| **Source** | CCP p151; ECP p75-p76, p87 | CCP p151; ECP p75, p87 |
+| **Source** | CCP p151; ECP p75-76, p87 | CCP p151; ECP p75, p87 |
 
 ### Cohort vs Case-Control
 
@@ -4432,8 +4432,8 @@ Prevalence is how many cars are in the car park now, and incidence is how many d
 
 ### Remember
 
-- Epidemiology studies the distribution and determinants of health-related states in specified populations and applies this to control health problems (CCP Reference, p151).
-- Three aims: describe distribution and size, identify etiological factors, provide data for services (ECP Reference, p76).
+- Epidemiology studies the distribution and determinants of health-related states in specified populations and applies this to control health problems (CCP p151).
+- Three aims: describe distribution and size, identify etiological factors, provide data for services (ECP p76).
 - Prevalence: persons with the disease divided by persons in the population, at a point or period (CCP p151).
 - Incidence: new cases divided by persons at risk, always with a stated time period (CCP p151).
 - Prevalence comes from cross-sectional and incidence from longitudinal studies (ECP p75).
@@ -4572,7 +4572,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Predicts** | Who will get the disease | Course or outcome of existing disease |
 | **Applies** | Before onset | After onset |
 | **Examples** | Smoking, diabetes | Furcation, bone loss, mobility, smoking |
-| **Source** | CCP p154 | CCP p154-p155 |
+| **Source** | CCP p154 | CCP p154-155 |
 
 ### In simple words
 
@@ -4580,7 +4580,7 @@ A smoke alarm that goes off at every slice of toast misses no fire but cries wol
 
 ### Remember
 
-- Sensitivity is the proportion of subjects with the disease who test positive: A / (A + C) (CCP Reference, p153).
+- Sensitivity is the proportion of subjects with the disease who test positive: A / (A + C) (CCP p153).
 - Specificity is the proportion without the disease who test negative: D / (B + D) (CCP p153).
 - A sensitive test is most informative when negative; a specific test when positive (CCP p153-154).
 - Positive predictive value A / (A + B); negative predictive value D / (C + D) (CCP p153-154).
@@ -4778,7 +4778,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Range** | 0 to 3 | 0 to 4 |
 | **Mild inflammation** | One score | Two scores: part or whole of the unit |
 | **Bleeding** | Score 2 on probing; score 3 spontaneous | Spontaneous only, score 4 |
-| **Source** | CCP p155; ECP p78-p79 | CCP p156 |
+| **Source** | CCP p155; ECP p78-79 | CCP p156 |
 
 ### In simple words
 
@@ -4786,8 +4786,8 @@ An index is a school mark for gums. It turns "looks bad" into a number, so that 
 
 ### Remember
 
-- An index gives numerical values on a graduated scale with definite upper and lower limits (ECP Reference, p77).
-- The ideal index is simple, quick, accurate, reproducible and quantitative (CCP Reference, p155).
+- An index gives numerical values on a graduated scale with definite upper and lower limits (ECP p77).
+- The ideal index is simple, quick, accurate, reproducible and quantitative (CCP p155).
 - Gingival index (Loe and Silness, 1963): four areas per tooth, scored 0 to 3 (CCP p155; ECP p78-79).
 - GI grades: 0.1 to 1.0 mild, 1.1 to 2.0 moderate, 2.1 to 3.0 severe (CCP p156; ECP p79).
 - Bleeding on probing separates GI score 2 from score 1 (CCP p155; ECP p79).
@@ -5000,7 +5000,7 @@ Gingival status = sum of scores / number of segments.
 | **Probe** | No | Yes | Yes (NIDR) |
 | **Scores** | 0, 1, 2, (4), 6, 8 | 0 to 6 | Percentage and mm |
 | **Gingivitis included** | Yes | Yes | No |
-| **Source** | CCP p160; ECP p80 | CCP p160-p161; ECP p80-p81 | CCP p161; ECP p81 |
+| **Source** | CCP p160; ECP p80 | CCP p160-161; ECP p80-81 | CCP p161; ECP p81 |
 
 ### In simple words
 
@@ -5008,7 +5008,7 @@ Some of these indices look at the scar and others at the wound. Attachment loss 
 
 ### Remember
 
-- Russell's periodontal index (1956) scores 0, 1, 2, 6 and 8; score 4 only when radiographs are available (CCP Reference, p160; ECP Reference, p80).
+- Russell's periodontal index (1956) scores 0, 1, 2, 6 and 8; score 4 only when radiographs are available (CCP p160; ECP p80).
 - The PI uses no calibrated probe and underestimates disease (CCP p160; ECP p80).
 - Ramfjord's index (1959) uses teeth 16, 21, 24, 36, 41 and 44 (ECP p80; names in CCP p160).
 - Ramfjord used the cementoenamel junction as the fixed landmark for attachment loss, the indirect method (CCP p160-161).
@@ -5177,7 +5177,7 @@ Tooth score = four scores / 4; person = sum of tooth scores / teeth examined.
 | **Disclosing** | Not used | Not used | Used |
 | **Teeth** | All or selected | Six surfaces | All teeth |
 | **Range** | 0 to 3 | 0 to 6 | 0 to 5 |
-| **Source** | ECP p82-p83 | ECP p82 | ECP p82 |
+| **Source** | ECP p82-83 | ECP p82 | ECP p82 |
 
 ### In simple words
 
@@ -5185,7 +5185,7 @@ These count dirt, stone and wobble, as you would mark a room for dust, stains an
 
 ### Remember
 
-- OHI-S (Greene and Vermillion, 1964) = debris index + calculus index, each 0 to 3 (ECP Reference, p82).
+- OHI-S (Greene and Vermillion, 1964) = debris index + calculus index, each 0 to 3 (ECP p82).
 - OHI-S levels: 0.0 to 1.2 good, 1.3 to 3.0 fair, 3.1 to 6.0 poor (ECP p82).
 - DI-S or CI-S levels: 0.0 to 0.6 good, 0.7 to 1.8 fair, 1.9 to 3.0 poor (ECP p82).
 - OHI-S surfaces: facial of 3, 8, 14, 24; lingual of 19 and 30 (ECP p82).
@@ -5351,7 +5351,7 @@ Stop sweeping a room and in a few weeks everyone's floor is dirty; sweep it and 
 
 ### Remember
 
-- NHANES III (1988-1994): 54% of persons aged 13 and older had gingival bleeding at one or more sites (CCP Reference, p156).
+- NHANES III (1988-1994): 54% of persons aged 13 and older had gingival bleeding at one or more sites (CCP p156).
 - Bleeding was most prevalent at 13 to 17 years, 63% (CCP p157).
 - Experimental gingivitis: 12 subjects developed gingivitis in 10 to 21 days; resolved within 1 week of hygiene (CCP p159).
 - Mean GI rose from 0.27 to 1.05 without brushing (CCP p159).
@@ -5517,7 +5517,7 @@ Smokers are **up to five times** more likely to develop severe periodontitis.
 | **Bacteria** | P. gingivalis, T. forsythia | A. actinomycetemcomitans |
 | **Main host factor** | Smoking, diabetes | Neutrophil chemotaxis defect, familial |
 | **Gender** | Males more | Unclear; differs by race |
-| **Source** | CCP p162-p166 | CCP p167-p169 |
+| **Source** | CCP p162-166 | CCP p167-169 |
 
 ### In simple words
 
@@ -5525,7 +5525,7 @@ Two people drink from the same dirty well and only one falls ill. Smoking, diabe
 
 ### Remember
 
-- Three microorganisms were accepted as etiologic agents in 1996: A. actinomycetemcomitans, P. gingivalis, T. forsythia (CCP Reference, p165).
+- Three microorganisms were accepted as etiologic agents in 1996: A. actinomycetemcomitans, P. gingivalis, T. forsythia (CCP p165).
 - Pathogens are necessary but not sufficient; expression depends on the host response (CCP p166).
 - Smoking may be the most important environmental factor: up to five times the risk of severe periodontitis (CCP p166).
 - Diabetes: threefold risk among the Pimas; metabolic control matters (CCP p166).
@@ -5836,7 +5836,7 @@ Adhesion forces are balanced against removal forces: (1) swallowing, mastication
 | **Reaches junctional epithelium** | No | Yes |
 | **Penetrates** | Cementum | Epithelium and connective tissue |
 | **Result** | Calculus, root caries | Tissue destruction |
-| **Source** | CCP p177-p178; ECP p93 | CCP p177-p178; ECP p93 |
+| **Source** | CCP p177-178; ECP p93 | CCP p177-178; ECP p93 |
 
 ### In simple words
 
@@ -5844,8 +5844,8 @@ Plaque is not food left behind but a city built on the tooth, with houses, stree
 
 ### Remember
 
-- Dental plaque is a structured, resilient, yellow-grayish substance that adheres tenaciously to intraoral hard surfaces (CCP Reference, p177).
-- The matrix makes it impossible to remove plaque by rinsing or sprays; materia alba is displaced by a water spray (CCP p177; ECP Reference, p92).
+- Dental plaque is a structured, resilient, yellow-grayish substance that adheres tenaciously to intraoral hard surfaces (CCP p177).
+- The matrix makes it impossible to remove plaque by rinsing or sprays; materia alba is displaced by a water spray (CCP p177; ECP p92).
 - One gram of plaque (wet weight) holds about 10^11 bacteria; more than 500 species are found in plaque and one person may carry 150 or more (CCP p177).
 - Plaque is supragingival (coronal, marginal) or subgingival (attached, unattached), with peri-implant plaque listed separately (CCP p177; ECP p92).
 - Marginal plaque starts gingivitis, tooth-associated plaque makes calculus and root caries, and tissue-associated plaque destroys tissue in periodontitis (CCP p178).
@@ -6067,7 +6067,7 @@ Based on more than **13,000** plaque samples, **40** subgingival organisms and D
 | **Bind to** | Pellicle receptors | Bacteria already in plaque |
 | **Complex** | Independent, yellow, purple | Green, orange, red |
 | **Energy** | Sugars | Amino acids and peptides |
-| **Source** | CCP p181-p183, p190 | CCP p183, p190 |
+| **Source** | CCP p181-183, p190 | CCP p183, p190 |
 
 ### Reversible vs Irreversible Bacterial Adhesion
 
@@ -6085,10 +6085,10 @@ First a carpet is laid, then the first settlers stick to it, then others hold on
 
 ### Remember
 
-- Plaque forms in three phases: pellicle, initial adhesion and attachment, then colonization and maturation (CCP Reference, p180).
+- Plaque forms in three phases: pellicle, initial adhesion and attachment, then colonization and maturation (CCP p180).
 - The pellicle is a saliva-derived layer that forms within nanoseconds of polishing by selective adsorption (CCP p180-181).
 - Adhesion has four stages: transport, initial reversible adhesion, attachment and colonization (CCP p181).
-- Early colonizers are gram-positive facultative streptococci and Actinomyces; they lower the redox potential for later anaerobes (CCP p183, p190; ECP Reference, p95).
+- Early colonizers are gram-positive facultative streptococci and Actinomyces; they lower the redox potential for later anaerobes (CCP p183, p190; ECP p95).
 - Coaggregation is cell-to-cell recognition of genetically distinct partners; Fusobacterium nucleatum bridges early and late colonizers (CCP p181, p183, p202).
 - The red complex is P. gingivalis, T. forsythia and T. denticola and is associated with bleeding on probing (CCP p183).
 - Clinically, plaque covers under 3% at 24 hours and about 30% of the crown by day 4, then levels off (CCP p185).
@@ -6277,7 +6277,7 @@ High cell density helps exchange within species, across species and even across 
 | **Antibiotic resistance** | 1000 to 1500 times higher | Baseline |
 | **Growth** | Slower | Faster |
 | **Communication and gene exchange** | Easy, signals stay concentrated | Signals dissolve in the surroundings |
-| **Source** | CCP p180, p190-p191 | CCP p180, p190-p191 |
+| **Source** | CCP p180, p190-191 | CCP p180, p190-191 |
 
 ### One-Stage Full-Mouth Disinfection vs Quadrant Root Planing
 
@@ -6287,7 +6287,7 @@ High cell density helps exchange within species, across species and even across 
 | **Niches treated** | Pockets, tongue, mucosa, saliva, tonsils | Pockets of one quadrant |
 | **Chlorhexidine** | 1% gel in all pockets, antiseptic brushing and rinsing | Not described |
 | **Result** | Better attachment, depth and flora | Risk of recolonization from untreated sites |
-| **Source** | CCP p191-p192; ECP p101 | CCP p192 |
+| **Source** | CCP p191-192; ECP p101 | CCP p192 |
 
 ### In simple words
 
@@ -6295,12 +6295,12 @@ A city wall keeps the medicine out, and the people inside warn each other. So pu
 
 ### Remember
 
-- Early colonizers use oxygen and lower the redox potential, which favors anaerobes (CCP Reference, p189-190).
+- Early colonizers use oxygen and lower the redox potential, which favors anaerobes (CCP p189-190).
 - Mature plaque bacteria are anaerobic and asaccharolytic and live on amino acids and small peptides (CCP p190).
 - Organisms in a biofilm are 1000 to 1500 times more resistant to antibiotics than in the planktonic state (CCP p190).
 - Quorum sensing is bacterial communication by signaling compounds that switch on genes at a threshold cell density (CCP p190-191).
 - Conjugation, transformation, plasmid transfer and transposon transfer all occur more easily in a biofilm (CCP p191).
-- Pathogens are transmissible within families, but transmission is not the same as contagion (CCP p191; ECP Reference, p101).
+- Pathogens are transmissible within families, but transmission is not the same as contagion (CCP p191; ECP p101).
 - Translocation from untreated sites can jeopardize therapy; one-stage full-mouth disinfection treats all niches within 24 hours (CCP p191-192; ECP p101).
 - Streptococcus mutans increases for up to 8 months after mechanical debridement (CCP p192).
 
@@ -6366,7 +6366,7 @@ No past question papers were available for this topic. Questions printed in **EC
 1. The common etiology of periodontitis is: `[ECP p105 MCQ 1, key (c) local irritating factors]`
 2. Supragingival plaque causes: `[ECP p105 MCQ 3, key (a) gingivitis]`
 3. Specific plaque hypothesis was put forward by: `[ECP p106 MCQ 9, key (c) Loesche]`
-4. Breakdown of periodontal fibers is due to which bacterial enzyme? `[ECP p105-p106 MCQ 7, key (a) collagenase]`
+4. Breakdown of periodontal fibers is due to which bacterial enzyme? `[ECP p105-106 MCQ 7, key (a) collagenase]`
 
 ### Three Requirements for Active Periodontitis
 
@@ -6526,7 +6526,7 @@ All three end in **periodontal tissue damage**. About **30** of nearly 400 speci
 | **Decided by** | Total bulk | Specific microorganisms |
 | **Treatment** | Reduce plaque to a minimum | Eliminate or reduce specific pathogens |
 | **Status** | Discarded, but basis of daily treatment | Accepted in its place |
-| **Source** | CCP p193; ECP p97 | CCP p193-p194; ECP p97 |
+| **Source** | CCP p193; ECP p97 | CCP p193-194; ECP p97 |
 
 ### Koch's Postulates vs Socransky's Criteria
 
@@ -6545,7 +6545,7 @@ Is a riot caused by the size of the crowd, by a few known men, or by the bad con
 
 ### Remember
 
-- Active periodontitis needs a susceptible host, pathogenic species, and absence or a small proportion of beneficial bacteria (CCP Reference, p192).
+- Active periodontitis needs a susceptible host, pathogenic species, and absence or a small proportion of beneficial bacteria (CCP p192).
 - The nonspecific hypothesis is discarded, yet much treatment, namely plaque removal, still rests on it (CCP p193; ECP p97).
 - Environmental plaque hypothesis (Haffajee, 1991): the entire subgingival microbiota plays a key role (ECP p97).
 - The amount of a pathogen, not its mere presence, decides disease (CCP p193, p195).
@@ -6758,7 +6758,7 @@ NE not elevated compared with health; O occasionally isolated; + under 10%, ++ u
 | **P. gingivalis (Table 9-2)** | Over 50% of patients | Occasionally isolated |
 | **Host** | Broad susceptibility factors | Neutrophil defects common |
 | **Therapy point** | Debridement and hygiene | Debridement with systemic antibiotics |
-| **Source** | CCP p197, p200 | CCP p197-p198, p200 |
+| **Source** | CCP p197, p200 | CCP p197-198, p200 |
 
 ### Flora of Healthy vs Diseased Implants
 
@@ -6768,7 +6768,7 @@ NE not elevated compared with health; O occasionally isolated; + under 10%, ++ u
 | **Oxygen** | Low anaerobic to aerobic ratio | Mostly anaerobic gram-negative |
 | **Pathogens** | Low detection | Conventional periodontal pathogens |
 | **Unusual species** | Staphylococci also reported on implants | Pseudomonas, enterobacteria, Candida, staphylococci |
-| **Source** | CCP p199-p200 | CCP p199-p200 |
+| **Source** | CCP p199-200 | CCP p199-200 |
 
 ### In simple words
 
@@ -6776,10 +6776,10 @@ In health the street is full of quiet people standing still. In disease more com
 
 ### Remember
 
-- Gram-positive facultative rods and cocci fall from about 75% in health to 44% in gingivitis and 10-13% in periodontitis (CCP Reference, p195-196).
+- Gram-positive facultative rods and cocci fall from about 75% in health to 44% in gingivitis and 10-13% in periodontitis (CCP p195-196).
 - Gram-negative rods rise from 13% to 40% to 74% (CCP p196).
 - Experimental gingivitis: 21 days without hygiene; plaque is clinically visible after 36 hours (CCP p196).
-- Pregnancy gingivitis: Prevotella intermedia uses steroid hormones as growth factors (CCP p196; ECP Reference, p99).
+- Pregnancy gingivitis: Prevotella intermedia uses steroid hormones as growth factors (CCP p196; ECP p99).
 - Chronic periodontitis: 90% anaerobic and 75% gram-negative species (CCP p197).
 - Localized aggressive periodontitis: A. actinomycetemcomitans in almost all sites, up to 90% of cultivable flora (CCP p198).
 - Necrotizing disease: P. intermedia and especially spirochetes, which penetrate tissue (CCP p198).
@@ -6962,7 +6962,7 @@ CCP uses the older name *Actinobacillus*; both names mean the same organism.
 | **Main weapon** | Gingipains, capsule, fimbriae | Leukotoxin |
 | **Typing** | Capsule types | Serotypes a to e |
 | **Disease** | Chronic periodontitis | Localized aggressive periodontitis |
-| **Source** | CCP p197, p201; ECP p102 | CCP p198, p200-p201; ECP p103 |
+| **Source** | CCP p197, p201; ECP p102 | CCP p198, p200-201; ECP p103 |
 
 ### In simple words
 
@@ -6970,8 +6970,8 @@ You learn these like the players of a rival team: one picture and one trick each
 
 ### Remember
 
-- A. actinomycetemcomitans: small gram-negative nonmotile rod, 0.4-1 micrometer, star-shaped internal colony structure; leukotoxin is its key weapon (CCP Reference, p200-201).
-- T. forsythia: spindle-shaped, pleomorphic obligate anaerobe that needs N-acetylmuramic acid and 14 days to grow (CCP p201; ECP Reference, p103).
+- A. actinomycetemcomitans: small gram-negative nonmotile rod, 0.4-1 micrometer, star-shaped internal colony structure; leukotoxin is its key weapon (CCP p200-201).
+- T. forsythia: spindle-shaped, pleomorphic obligate anaerobe that needs N-acetylmuramic acid and 14 days to grow (CCP p201; ECP p103).
 - P. gingivalis: black-pigmented on blood agar from hemin, strongly proteolytic, with fimbriae, capsule and gingipains (CCP p201; ECP p102).
 - P. intermedia and P. nigrescens: brown-black colonies, less virulent and less proteolytic than P. gingivalis (CCP p202).
 - C. rectus is one of the rare motile organisms, by a polar flagellum, and makes a leukotoxin (CCP p202).
@@ -7041,7 +7041,7 @@ No past question papers were available for this topic. Questions printed in **EC
 2. All are true of calculus except: `[ECP p119 MCQ 5, key (a) supragingival calculus is brown]`
 3. The consistency of subgingival calculus is: `[ECP p119 MCQ 8, key (b) flint like]`
 4. Color difference between the two types is due to: `[ECP p119 MCQ 9, key (c) hemolysis of erythrocytes]`
-5. Predominant inorganic component of supragingival calculus: `[ECP p119-p120 MCQ 10, key (c) calcium phosphate]` (the stem prints "in organic")
+5. Predominant inorganic component of supragingival calculus: `[ECP p119-120 MCQ 10, key (c) calcium phosphate]` (the stem prints "in organic")
 
 ### Definitions
 
@@ -7169,7 +7169,7 @@ Sources for the table: (CCP p210-212, p214; ECP p108-110).
 | **Minerals from** | Saliva | Gingival crevicular fluid |
 | **Crystals** | More brushite and octacalcium phosphate | More magnesium whitlockite |
 | **Salivary proteins** | Present | Absent |
-| **Source** | CCP p210-p212; ECP p108-p110 | CCP p211-p212, p214; ECP p108-p110 |
+| **Source** | CCP p210-212; ECP p108-110 | CCP p211-212, p214; ECP p108-110 |
 
 ### In simple words
 
@@ -7177,8 +7177,8 @@ Calculus is plaque turned to stone. Above the gum it is made with minerals from 
 
 ### Remember
 
-- Calculus consists of mineralized bacterial plaque that forms on natural teeth and dental prostheses (CCP Reference, p210).
-- Supragingival (salivary) calculus is white to whitish yellow, claylike and easily detached; subgingival (serumal) calculus is dark brown or greenish black, hard, dense and firmly attached (CCP p210-211; ECP Reference, p108-109).
+- Calculus consists of mineralized bacterial plaque that forms on natural teeth and dental prostheses (CCP p210).
+- Supragingival (salivary) calculus is white to whitish yellow, claylike and easily detached; subgingival (serumal) calculus is dark brown or greenish black, hard, dense and firmly attached (CCP p210-211; ECP p108-109).
 - Commonest supragingival sites: buccal of maxillary molars (Stensen's duct) and lingual of mandibular anteriors (Wharton's and Bartholin's ducts) (CCP p210; ECP p109).
 - Inorganic content is 70-90%; four crystal forms: hydroxyapatite 58%, magnesium whitlockite 21%, octacalcium phosphate 12%, brushite 9% (CCP p212; ECP p110).
 - Subgingival calculus has more magnesium whitlockite, less brushite and octacalcium phosphate, and no salivary proteins (CCP p212; ECP p110).
@@ -7352,8 +7352,8 @@ A stone in a stream does little harm itself, but weed grows on it. Calculus is t
 
 ### Remember
 
-- Mineralization usually starts between day 1 and day 14 of plaque formation, but may begin in 4 to 8 hours (CCP Reference, p214).
-- Calcifying plaque is 50% mineralized in 2 days and 60-90% in 12 days (CCP p214; ECP Reference, p110).
+- Mineralization usually starts between day 1 and day 14 of plaque formation, but may begin in 4 to 8 hours (CCP p214).
+- Calcifying plaque is 50% mineralized in 2 days and 60-90% in 12 days (CCP p214; ECP p110).
 - Two main theories: mineral precipitation (booster mechanism) and the epitactic concept (heterogeneous nucleation); ECP adds the inhibition theory (CCP p215; ECP p111).
 - Calcification begins along the inner surface of supragingival plaque and in the attached part of subgingival plaque (CCP p214).
 - Bacteria are mostly passive; calculus forms readily in germ-free animals (CCP p214-215).
@@ -7398,7 +7398,7 @@ A stone in a stream does little harm itself, but weed grows on it. Calculus is t
 
 *Etiology of Periodontal Diseases*
 
-> **Key point:** Before you scale a single bleeding papilla again and again, run floss through the contact. A shredded or freely passing floss points to an overhang or an open contact, and the bleeding will not stop until that is corrected (floss test: extra; effect of overhangs and open contacts: CCP p217-p219).
+> **Key point:** Before you scale a single bleeding papilla again and again, run floss through the contact. A shredded or freely passing floss points to an overhang or an open contact, and the bleeding will not stop until that is corrected (floss test: extra; effect of overhangs and open contacts: CCP p217-219).
 
 ### Likely questions
 
@@ -7560,7 +7560,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Force** | Occlusal force, plunger cusp | Lips, cheeks and tongue |
 | **Defect** | Open or light contact, uneven wear | Enlarged gingival embrasure |
 | **Common cause** | Missing tooth, caries, poor restoration | Periodontitis or recession |
-| **Source** | CCP p218-p219; ECP p113 | ECP p113 |
+| **Source** | CCP p218-219; ECP p113 | ECP p113 |
 
 ### In simple words
 
@@ -7568,11 +7568,11 @@ If the edge of a tile sticks up, dirt collects there however often you sweep. So
 
 ### Remember
 
-- Iatrogenic factors are inadequate dental procedures that contribute to deterioration of the periodontal tissues (CCP Reference, p216).
+- Iatrogenic factors are inadequate dental procedures that contribute to deterioration of the periodontal tissues (CCP p216).
 - Overhangs shift the flora to gram-negative anaerobes and block plaque removal; they occur in 16.5-75% of proximal restorations (CCP p217).
 - Subgingival margins give more plaque, gingivitis and deeper pockets; supragingival margins approach the health of unrestored surfaces (CCP p217).
 - Subgingival margins usually have a gap of 20-40 micrometers (CCP p218).
-- Biologic width is commonly stated as 2.04 mm (ECP Reference, p112).
+- Biologic width is commonly stated as 2.04 mm (ECP p112).
 - Crown contours should be flat, not fat: under 0.5 mm wider than the CEJ (ECP p112).
 - Food impaction is the forceful wedging of food into the periodontium by occlusal forces; plunger cusps cause it (CCP p218; ECP p113).
 - An unreplaced mandibular first molar leads to tilting, extrusion, open contact and food impaction (CCP p220; ECP p114).
@@ -7768,9 +7768,9 @@ Crooked teeth are corners a broom cannot reach. Some harm people do themselves: 
 
 ### Remember
 
-- Crowding makes plaque control harder; the link with periodontal disease is disputed (CCP Reference, p220).
+- Crowding makes plaque control harder; the link with periodontal disease is disputed (CCP p220).
 - Prominent roots, high frenal attachment and little attached gingiva often show recession (CCP p220).
-- Tongue thrusting contributes to pathologic migration and anterior open bite (CCP p220-221; ECP Reference, p115).
+- Tongue thrusting contributes to pathologic migration and anterior open bite (CCP p220-221; ECP p115).
 - Orthodontic appliances harm by plaque retention, overextended bands and excessive force (CCP p221; ECP p113).
 - A. actinomycetemcomitans was found in 85% of children with appliances against 15% of controls (CCP p221).
 - Third molar extraction can leave a vertical defect distal to the second molar, more often over age 25 (CCP p223; ECP p114).
@@ -7930,7 +7930,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Mucosa** | Smoker's palate, leukoplakia | White lesions in 50-60% |
 | **Healing** | Impaired | 97.5% of lesions resolve in 6 weeks after stopping |
 | **Special name** | Nicotinic stomatitis | Gingivitis toxica (chewing) |
-| **Source** | CCP p225-p226; ECP p116 | CCP p226; ECP p116 |
+| **Source** | CCP p225-226; ECP p116 | CCP p226; ECP p116 |
 
 ### In simple words
 
@@ -7938,10 +7938,10 @@ Smoke narrows the pipes, so the alarm lamp of bleeding stays off while the house
 
 ### Remember
 
-- Smokers are 2.6 to 6 times more likely to develop periodontal disease (CCP Reference, p225).
+- Smokers are 2.6 to 6 times more likely to develop periodontal disease (CCP p225).
 - Odds ratio 2.77 for moderate smokers (15-30 pack-years) and 4.75 for heavy smokers (30 or more) (CCP p225).
 - Smokers show more attachment loss, bone loss, deep pockets and calculus, with a tendency to less inflammation (CCP p225).
-- Host effects: fewer helper T cells, lower IgG and IgG2, impaired phagocytosis, less gingival blood flow (CCP p225-226; ECP Reference, p116).
+- Host effects: fewer helper T cells, lower IgG and IgG2, impaired phagocytosis, less gingival blood flow (CCP p225-226; ECP p116).
 - Smokers respond less to nonsurgical, surgical, grafting and regenerative therapy; former smokers respond like nonsmokers (CCP p226).
 - Smokeless tobacco: white lesions in 50-60% and localized recession in 25-30% of users (CCP p226).
 - Head and neck radiation of 5000-8000 cGy causes obliterative endarteritis, hypovascular bone and xerostomia (CCP p226-227).
@@ -8082,7 +8082,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Removal** | Brushing, scaling, polishing | Not removable by scaling and polishing |
 | **Source** | Exogenous | Exogenous or endogenous |
 | **Examples** | Black, green, tobacco, chlorhexidine | Tetracycline, fluorosis, amalgam, nonvital tooth |
-| **Reference page** | ECP p117-p118 | ECP p117-p119 |
+| **Reference page** | ECP p117-118 | ECP p117-119 |
 
 ### Black Stain vs Green Stain
 
@@ -8100,10 +8100,10 @@ Loose dirt, food and stains are not plaque. If the colour comes off with the sca
 
 ### Remember
 
-- Materia alba is a soft, sticky yellow or grayish white deposit without the regular internal pattern of plaque (CCP Reference, p216).
+- Materia alba is a soft, sticky yellow or grayish white deposit without the regular internal pattern of plaque (CCP p216).
 - Food debris is cleared rapidly and is not an important cause of gingivitis; plaque is not derived from it (CCP p216).
 - Stains are pigmented deposits, mainly an aesthetic problem, and do not cause gingival inflammation (CCP p216).
-- Stains are extrinsic or intrinsic by location, and exogenous or endogenous by source (ECP Reference, p117-118).
+- Stains are extrinsic or intrinsic by location, and exogenous or endogenous by source (ECP p117-118).
 - Black stain: thin line along the margin, women and children with good hygiene, chromogenic bacteria (ECP p118).
 - Green stain: children, gingival half of maxillary anteriors, stained enamel cuticle (ECP p118).
 - Endogenous stains are always intrinsic (ECP p118).
@@ -8249,7 +8249,7 @@ No past question papers were available for this topic. Neither book prints revie
 | **Compares** | Marker and disease passing together | Allele frequencies |
 | **Statistic or idea** | LOD score | Linkage disequilibrium |
 | **Range or limit** | Within 20-30 centimorgans | Chance, race and environment can mislead |
-| **Source** | CCP p235 | CCP p235-p236 |
+| **Source** | CCP p235 | CCP p235-236 |
 
 ### Monogenic vs Multifactorial Disease
 
@@ -8267,7 +8267,7 @@ Genes are the seeds and the mouth is the soil. Twins share the seeds, so compari
 
 ### Remember
 
-- Periodontitis is multifactorial: genes and environment both act (CCP Reference, p234, p246).
+- Periodontitis is multifactorial: genes and environment both act (CCP p234, p246).
 - In monogenic disease genes are causative; in multifactorial disease they are susceptibility genes, or more correctly susceptibility alleles (CCP p234).
 - Segregation analysis finds the best-fitting model of inheritance but cannot separate genes from unmeasured environmental causes (CCP p235).
 - Monozygotic twins are genetically identical; dizygotic twins share on average 50% of genes by descent (CCP p235).
@@ -8419,7 +8419,7 @@ No past question papers were available for this topic. Neither book prints revie
 | **Molecule** | CD18, beta-2 integrin chain | CD15, ligand for E and P selectins |
 | **Basic fault** | Integrin of the LFA molecule | Inborn error in fucose metabolism |
 | **Result** | Leukocytes cannot adhere to endothelium | Leukocytes cannot adhere to endothelium |
-| **Source** | CCP p237-p239 | CCP p237 |
+| **Source** | CCP p237-239 | CCP p237 |
 
 ### Papillon-Lefevre Syndrome vs Hypophosphatasia
 
@@ -8429,7 +8429,7 @@ No past question papers were available for this topic. Neither book prints revie
 | **Inheritance** | Autosomal recessive | Autosomal dominant and recessive forms |
 | **Outside the mouth** | Palmoplantar hyperkeratosis | Skeletal anomalies |
 | **Teeth** | Aggressive periodontitis, both dentitions | Cementum hypoplasia, early loss of primary teeth |
-| **Source** | CCP p237-p238 | CCP p237 |
+| **Source** | CCP p237-238 | CCP p237 |
 
 ### In simple words
 
@@ -8437,7 +8437,7 @@ In some families the guard is born with weak legs: the white cells are there but
 
 ### Remember
 
-- Several inherited disorders carry aggressive periodontitis; they affect phagocytes, epithelia, connective tissue or teeth (CCP Reference, p237).
+- Several inherited disorders carry aggressive periodontitis; they affect phagocytes, epithelia, connective tissue or teeth (CCP p237).
 - Papillon-Lefevre syndrome is autosomal recessive, from cathepsin C mutations on chromosome 11, with palmoplantar hyperkeratosis (CCP p237).
 - Leukocyte adhesion deficiency type I is a defect of CD18; type II of CD15 (CCP p237).
 - Hypophosphatasia: alkaline phosphatase gene mutation, cementum hypoplasia and premature loss of primary teeth (CCP p237).
@@ -8594,7 +8594,7 @@ A positive gene test is a weather forecast, not rain. It says you should carry a
 
 ### Remember
 
-- HLA genes lie on chromosome 6; more than 150 antigens are defined serologically (CCP Reference, p240).
+- HLA genes lie on chromosome 6; more than 150 antigens are defined serologically (CCP p240).
 - HLA-A9 and B15 are consistently associated with aggressive periodontitis: risk about 1.5 to 3.5 times (CCP p240).
 - HLA-A2 appears less prevalent in aggressive periodontitis and may be protective (CCP p240).
 - HLA-DR4 is associated with type 1 diabetes and diabetes-related complications including periodontitis (CCP p240).
@@ -8725,7 +8725,7 @@ No past question papers were available for this topic. Neither book prints revie
 | **Likely model** | A major gene; mode disputed | Heritability about 50% |
 | **Markers** | HLA-A9, B15; 1q25 | Composite IL-1 genotype |
 | **Resistance marker** | HLA-A2 perhaps | HLA-B5 in one study |
-| **Source** | CCP p237-p243 | CCP p243-p246 |
+| **Source** | CCP p237-243 | CCP p243-246 |
 
 ### In simple words
 
@@ -8733,7 +8733,7 @@ You were dealt certain cards and cannot change them. You can still play them wel
 
 ### Remember
 
-- Twin studies in Minnesota: 38-82% of variance for gingivitis, probing depth and attachment loss was genetic (CCP Reference, p243).
+- Twin studies in Minnesota: 38-82% of variance for gingivitis, probing depth and attachment loss was genetic (CCP p243).
 - Reared-apart identical twins were as similar as reared-together twins (CCP p243).
 - Concordance for periodontitis was 23% in MZ and 8% in DZ twins (CCP p243).
 - Heritability of extent and severity is about 50% and is not explained by smoking, dental care or hygiene habits (CCP p243).
@@ -8870,7 +8870,7 @@ Sources: (CCP p249; ECP p121-122)
 | **Speed** | Quick | Slower |
 | **Memory** | None | Present |
 | **Cells** | Neutrophils, monocytes, macrophages | T and B lymphocytes |
-| **Source** | CCP p249; ECP p121-p122 | CCP p249; ECP p122 |
+| **Source** | CCP p249; ECP p121-122 | CCP p249; ECP p122 |
 
 ### Lactoferrin vs Lysozyme
 
@@ -8887,8 +8887,8 @@ The body has a wall, a moat and guards who stop everyone, and also detectives wh
 
 ### Remember
 
-- Host response to plaque has two parts: innate (nonspecific) and acquired (specific) immunity (ECP Reference, p121).
-- Innate immunity is the first line of defense, ancient and quick, without lasting memory (ECP p121; CCP Reference, p249).
+- Host response to plaque has two parts: innate (nonspecific) and acquired (specific) immunity (ECP p121).
+- Innate immunity is the first line of defense, ancient and quick, without lasting memory (ECP p121; CCP p249).
 - Acquired immunity uses T and B cells, takes longer and possesses memory (ECP p122).
 - Saliva defends by washing, blocking attachment, peroxidase, lysozyme and lactoferrin (ECP p122).
 - Lactoferrin binds iron and is bacteriostatic; lysozyme splits the wall of gram-positive bacteria (ECP p122).
@@ -8950,7 +8950,7 @@ No past question papers were available for this topic. Questions printed in **EC
 
 **Brief answers, 2 marks**
 
-1. The predominant cell type in gingival crevicular fluid is: `[ECP p133-p134 MCQ 1, key (d) polymorphonuclear leukocyte]`
+1. The predominant cell type in gingival crevicular fluid is: `[ECP p133-134 MCQ 1, key (d) polymorphonuclear leukocyte]`
 2. Orogranulocytes are: `[ECP p134 MCQ 3, key (c) PMNs reaching the oral cavity through sulcular epithelium]`
 3. Which cell migrates into the sulcus in large numbers in response to plaque? `[ECP p134 MCQ 4, key (b) neutrophils]`
 
@@ -9081,14 +9081,14 @@ The mast cell rings the bell, the neutrophil runs in first, the macrophage clear
 
 ### Remember
 
-- Neutrophils are about two thirds of blood leukocytes: 4000-8000 cells (CCP Reference, p250, p253).
+- Neutrophils are about two thirds of blood leukocytes: 4000-8000 cells (CCP p250, p253).
 - Neutrophils mature in the marrow in 14 days; monocytes leave after 2 days, immature (CCP p253).
 - Mast cells start immediate inflammation; granules hold histamine and heparin; receptors for C3a, C5a and IgE (CCP p252-253).
 - Langerhans cells are dendritic cells of squamous epithelium that carry antigen to lymph nodes (CCP p253).
 - CD4 T cells scan MHC class II; CD8 T cells scan MHC class I (CCP p253).
 - B cells bind antigen with high affinity and become plasma cells or memory cells (CCP p253-254).
 - NK cells kill tumor and virus-infected cells; KIR inhibits and KAR activates (CCP p254).
-- Neutrophil disorders with periodontal disease include Papillon-Lefevre, Down and Chediak-Higashi syndromes and cyclic neutropenia (ECP Reference, p126).
+- Neutrophil disorders with periodontal disease include Papillon-Lefevre, Down and Chediak-Higashi syndromes and cyclic neutropenia (ECP p126).
 
 ### Draw this
 
@@ -9220,7 +9220,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Starts at** | C1 | C3 |
 | **C3 convertase** | C4bC2b | C3bBb |
 | **End** | Membrane attack complex | Membrane attack complex |
-| **Source** | CCP p254-p256; ECP p123 | CCP p254-p256; ECP p123 |
+| **Source** | CCP p254-256; ECP p123 | CCP p254-256; ECP p123 |
 
 ### In simple words
 
@@ -9228,10 +9228,10 @@ Complement is a row of dominoes. Whoever tips the first, all of them fall, and a
 
 ### Remember
 
-- Complement is a network of about 30 membrane receptors and soluble serum glycoproteins, about 5% of serum protein (CCP Reference, p254).
+- Complement is a network of about 30 membrane receptors and soluble serum glycoproteins, about 5% of serum protein (CCP p254).
 - C3 is the most important and most abundant component, about one third of the total (CCP p254).
 - Both pathways form a C3 convertase: alternative C3bBb, classical C4bC2b (CCP p254-255).
-- Classical sequence: C1, C4, C2, C3, C5 to C9; alternative: C3, C5 to C9 (ECP Reference, p123).
+- Classical sequence: C1, C4, C2, C3, C5 to C9; alternative: C3, C5 to C9 (ECP p123).
 - C3a and C5a are anaphylatoxins; C5a is also the main chemotaxin (CCP p254, p256).
 - iC3b is the opsonin in CCP; ECP names C3b (CCP p254; ECP p123).
 - C5b with C6, C7, C8, C9 forms the membrane attack complex (CCP p256).
@@ -9397,7 +9397,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Needs** | Oxygen and suitable redox potential | Phagosome-lysosome fusion |
 | **Agents** | Superoxide, hydrogen peroxide, hypochlorous acid | Defensins, lysozyme, lactoferrin, elastase |
 | **In the pocket** | May be suboptimal | Of particular importance |
-| **Source** | CCP p258-p259; ECP p126 | CCP p259; ECP p126 |
+| **Source** | CCP p258-259; ECP p126 | CCP p259; ECP p126 |
 
 ### Selectin Phase vs Integrin Phase
 
@@ -9414,8 +9414,8 @@ The neutrophil is a policeman who leaves the car, squeezes through the crowd, fo
 
 ### Remember
 
-- Transendothelial migration runs from rolling to the CD31 zipper; defects are associated with aggressive periodontitis (CCP Reference, p256-257).
-- Selectins mediate rolling; integrins mediate firm adhesion and diapedesis (ECP Reference, p124; CCP p256-257).
+- Transendothelial migration runs from rolling to the CD31 zipper; defects are associated with aggressive periodontitis (CCP p256-257).
+- Selectins mediate rolling; integrins mediate firm adhesion and diapedesis (ECP p124; CCP p256-257).
 - IL-8 makes the leukocyte shed L-selectin and upregulate LFA-1, which binds ICAM-2 (CCP p257).
 - Chemotaxis is directed movement along a chemical gradient (ECP p124; CCP p258).
 - Opsonization coats a pathogen with recognizable ligands so that phagocytes can bind and ingest it (CCP p258).
@@ -9598,7 +9598,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Cytokines** | IL-2, interferon-gamma | IL-4, IL-10 |
 | **Target** | Intracellular antigens, altered cells | Extracellular antigens |
 | **In the gingiva (ECP)** | Regulates cell-mediated activity | Controls local antibody |
-| **Source** | CCP p264-p265; ECP p129 | CCP p264-p265; ECP p129 |
+| **Source** | CCP p264-265; ECP p129 | CCP p264-265; ECP p129 |
 
 ### Primary vs Secondary Immune Response
 
@@ -9625,13 +9625,13 @@ One cell brings the photograph of the thief, another reads it, and it needs a se
 
 ### Remember
 
-- The MHC lies on the short arm of chromosome 6 and codes class I, II and III molecules (CCP Reference, p260).
+- The MHC lies on the short arm of chromosome 6 and codes class I, II and III molecules (CCP p260).
 - Without co-stimulation (B7 with CD28) a T cell becomes unresponsive or dies (CCP p261).
 - Four phases: clonal selection, expansion, contraction and memory (CCP p262).
 - Primary response takes 8-14 days; secondary 1-3 days (CCP p262).
 - High IL-12 favors Th1 (intracellular); low IL-12 favors Th2 (extracellular); Th3 is antiinflammatory (CCP p264).
 - Nine immunoglobulin isotypes; IgM is primary, IgG and IgE inflammatory, IgA antiinflammatory and mucosal (CCP p264-265).
-- Immunoglobulin is Y-shaped, with Fc and Fab parts, made by plasma cells (ECP Reference, p131).
+- Immunoglobulin is Y-shaped, with Fc and Fab parts, made by plasma cells (ECP p131).
 
 ### Draw this
 
@@ -9785,7 +9785,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Weapon** | Antibody | Direct contact |
 | **Good against** | Bacteria and toxins | Persistent antigen, virus-infected and tumor cells |
 | **Local control** | Type 2 helper cells | Type 1 helper cells |
-| **Source** | ECP p128-p130 | ECP p128-p130 |
+| **Source** | ECP p128-130 | ECP p128-130 |
 
 ### Localized vs Generalized Juvenile Periodontitis: Immune Findings
 
@@ -9802,7 +9802,7 @@ The fire brigade saves the house, but its water ruins the carpet. The signals th
 
 ### Remember
 
-- Cytokines are cell regulators of proliferation, growth and activation; chemokines attract cells (ECP Reference, p123).
+- Cytokines are cell regulators of proliferation, growth and activation; chemokines attract cells (ECP p123).
 - IL-1 is the key mediator: osteoclast activation, more PGE2, IL-6 and TNF-alpha (ECP p124, p127).
 - IL-8 is a potent neutrophil chemotaxin; IL-10 and TGF-beta are antiinflammatory (ECP p124).
 - IL-1B is the most potent bone-resorbing interleukin (ECP p134).
@@ -10007,7 +10007,7 @@ To rob a house you must get in, hold on and get past the guard. Bacteria with th
 
 ### Remember
 
-- Virulence factors are the properties of a microorganism that enable it to cause disease (CCP Reference, p269; ECP Reference, p162).
+- Virulence factors are the properties of a microorganism that enable it to cause disease (CCP p269; ECP p162).
 - Two groups: factors to colonize and invade, and factors to damage tissue directly or indirectly (CCP p269).
 - Bacteria must attach or crevicular fluid washes them away; adherence is a virulence factor (CCP p269; ECP p163).
 - Three surfaces for attachment: tooth or root, tissues and preexisting plaque mass (CCP p269; ECP p163).
@@ -10222,11 +10222,11 @@ Some throw sand in the guard's eyes, some cut through the ropes, and some leave 
 
 ### Remember
 
-- Proteases of P. gingivalis, P. intermedia, P. melaninogenica and Capnocytophaga degrade IgA and IgG (CCP Reference, p273).
+- Proteases of P. gingivalis, P. intermedia, P. melaninogenica and Capnocytophaga degrade IgA and IgG (CCP p273).
 - A. actinomycetemcomitans makes two toxins: leukotoxin and cytolethal distending toxin (CCP p272).
 - T. forsythia and F. nucleatum induce apoptosis of lymphocytes (CCP p272).
 - Many pathogens stimulate IL-8, but P. gingivalis inhibits its production by epithelial cells (CCP p272).
-- Endotoxin lies in the outer membrane of all gram-negative bacteria (ECP Reference, p163).
+- Endotoxin lies in the outer membrane of all gram-negative bacteria (ECP p163).
 - Endotoxin causes leukopenia, activates factor XII and alternative complement, and resorbs bone (ECP p163).
 - Peptidoglycan is a cell wall component that activates complement and aids bone resorption (ECP p163).
 - Bacterial enzymes appear able to degrade essentially all host tissue and matrix molecules (CCP p272).
@@ -10406,7 +10406,7 @@ The neutrophils stand like a chain of police along the edge of the plaque. While
 
 ### Remember
 
-- Paradigm: innate factors signal endothelium, neutrophils guard the crevice, chronic cells protect the entire host (CCP Reference, p274).
+- Paradigm: innate factors signal endothelium, neutrophils guard the crevice, chronic cells protect the entire host (CCP p274).
 - C3a and C5a degranulate mast cells, which causes the vascular changes of edema and erythema (CCP p274).
 - Crevicular complement is about 3% of serum in health; C3 and C4 can rise to 25% and 85% (CCP p275).
 - About 1% to 2% of all neutrophils cross the junctional epithelium daily (CCP p276).
@@ -10601,10 +10601,10 @@ There are scissors in the tissue for repairs, and normally there is a cover on t
 
 ### Remember
 
-- Gingivitis becomes periodontitis when soft tissue attachment to the tooth, then bone, is lost (CCP Reference, p278).
+- Gingivitis becomes periodontitis when soft tissue attachment to the tooth, then bone, is lost (CCP p278).
 - Three groups of host mediators destroy tissue: proteinases, cytokines and prostaglandins (CCP p278).
 - MMP-8 comes from infiltrating neutrophils; MMP-1 comes from resident cells (CCP p278).
-- MMPs are secreted latent; TIMPs and alpha-macroglobulins inactivate them (CCP p279; ECP Reference, p166).
+- MMPs are secreted latent; TIMPs and alpha-macroglobulins inactivate them (CCP p279; ECP p166).
 - IL-1, IL-6 and TNF have the central role in tissue destruction (CCP p279).
 - IL-1 is a potent stimulant of osteoclasts; TNF-alpha is much less potent (CCP p279).
 - Blocking IL-1 and TNF in primates cut inflammatory cells by 80% and bone loss by 60% (CCP p279).
@@ -10745,7 +10745,7 @@ A cut in the skin closes with a scar, not with new skin. Gums usually do the sam
 
 ### Remember
 
-- Healing consists of regeneration and repair (CCP Reference, p280).
+- Healing consists of regeneration and repair (CCP p280).
 - Regeneration gives new, identical tissue with the same function; repair gives another tissue (CCP p280).
 - Periodontal healing is mainly postinflammatory, without the platelet-rich clot of trauma (CCP p280).
 - Repair phases overlap: inflammation shutdown, angiogenesis, fibrogenesis (CCP p280).
@@ -10913,7 +10913,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Collagen loss in tissue** | Present histologically | Net loss with attachment |
 | **Crevicular collagenase** | Lower | As much as sixfold greater |
 | **Outcome of plaque removal** | Reversible | Majority managed by conventional treatment |
-| **Source** | CCP p281-p282 | CCP p281-p283 |
+| **Source** | CCP p281-282 | CCP p281-283 |
 
 ### In simple words
 
@@ -10921,7 +10921,7 @@ One can live next to a dirty river and stay well, and another cannot. Plaque is 
 
 ### Remember
 
-- Health: mostly gram-positive facultative species such as Actinomyces and Streptococcus (CCP Reference, p280).
+- Health: mostly gram-positive facultative species such as Actinomyces and Streptococcus (CCP p280).
 - Even healthy gingiva usually holds chronic inflammatory cells, generally lymphocytes (CCP p281).
 - Experimental gingivitis proves that plaque invariably causes gingivitis and that it is reversible (CCP p281).
 - Page and Schroeder: initial, early and established lesions; T cells first, then B and plasma cells (CCP p281).
@@ -11094,7 +11094,7 @@ Two acute forms, **NUG** and **NUP**, typically with some **host compromise** (C
 | **Bacteria** | Variable pattern of several species | Predominantly A. actinomycetemcomitans |
 | **Collagenase** | MMP-8; TIMP-1 not raised | MMP-1; TIMP-1 raised |
 | **Host feature** | Variable response; systemic and environmental modifiers | Neutrophil chemotaxis defect in about 75%; IgG2 |
-| **Source** | CCP p281-p282 | CCP p283-p285 |
+| **Source** | CCP p281-282 | CCP p283-285 |
 
 ### NUG vs NUP: Microbial and Host View
 
@@ -11111,7 +11111,7 @@ In the aggressive form the germ goes into the tissue, so sweeping the surface do
 
 ### Remember
 
-- Aggressive periodontitis: rapid attachment and bone loss, otherwise healthy patient, familial pattern (CCP Reference, p283).
+- Aggressive periodontitis: rapid attachment and bone loss, otherwise healthy patient, familial pattern (CCP p283).
 - A. actinomycetemcomitans was isolated in up to 97% of localized cases, 21% of adult periodontitis and 17% of healthy subjects (CCP p283).
 - About 75% of localized aggressive patients have dysfunctional neutrophils with fewer G-protein coupled receptors (CCP p284).
 - The defect goes with a 40% deficiency of the 110-kD glycoprotein GP110 (CCP p284).
@@ -11318,7 +11318,7 @@ The more you smoke and the longer, the more you lose, like a tap left running. I
 
 ### Remember
 
-- Smoking is a major risk factor for periodontitis: it raises prevalence, extent and severity (CCP Reference, p291; ECP Reference, p176).
+- Smoking is a major risk factor for periodontitis: it raises prevalence, extent and severity (CCP p291; ECP p176).
 - Smokers show LESS gingival inflammation and bleeding for the same plaque, but MORE destruction (CCP p291-292; ECP p177).
 - NHANES III: current smokers were four times as likely to have periodontitis; former smokers 1.68 times (CCP p292).
 - Dose response: odds 2.79 at nine or fewer cigarettes a day, almost six times at 31 or more (CCP p292).
@@ -11485,7 +11485,7 @@ No past question papers were available for this topic. Questions marked (ECP p17
 | **IgG2 to pathogens** | Reduced | Higher |
 | **GCF flow and bleeding in inflammation** | Smaller rise | Full rise |
 | **Subgingival temperature** | Lower | Higher |
-| **Source** | CCP p293-p294 | CCP p293-p294 |
+| **Source** | CCP p293-294 | CCP p293-294 |
 
 ### In simple words
 
@@ -11493,7 +11493,7 @@ Smoke makes the guards slow, the germs bolder and the blood vessels lazy. The gu
 
 ### Remember
 
-- Smoking does not change the rate of plaque accumulation; any change is qualitative (CCP Reference, p293; ECP Reference, p177).
+- Smoking does not change the rate of plaque accumulation; any change is qualitative (CCP p293; ECP p177).
 - Smokers were 2.3 times more likely to harbor T. forsythia (CCP p293).
 - Orange and red complex species colonize shallow sites (under 4 mm) more in smokers (CCP p293).
 - Neutrophil chemotaxis, phagocytosis and oxidative burst are altered; IgG2 is reduced (CCP p294; ECP p177).
@@ -11651,7 +11651,7 @@ GTR = guided tissue regeneration. DFDBA = decalcified (ECP: demineralized) freez
 | **GTR membrane exposure** | 10 of 10 | 15 of 28 |
 | **DFDBA pocket reduction** | 41.9% | 48.3% |
 | **Flap: deep pockets closed** | 16% | 47% |
-| **Source** | CCP p295-p296 | CCP p295-p296 |
+| **Source** | CCP p295-296 | CCP p295-296 |
 
 ### In simple words
 
@@ -11659,7 +11659,7 @@ If you plant in a field with poor water, half the seedlings die. Everything we d
 
 ### Remember
 
-- Current smokers respond less well to nonsurgical and surgical therapy than nonsmokers or former smokers (CCP Reference, p295; ECP Reference, p179).
+- Current smokers respond less well to nonsurgical and surgical therapy than nonsmokers or former smokers (CCP p295; ECP p179).
 - Pockets averaging 7 mm: 2.5 mm reduction in nonsmokers, 1.9 mm in smokers after scaling and root planing (CCP p295).
 - Excellent plaque control narrows the difference in 4 to 6 mm pockets (CCP p295).
 - GTR: attachment gain 2.1 mm in smokers against 5.2 mm in nonsmokers (CCP p295).
@@ -11833,7 +11833,7 @@ No past question papers were available for this topic, the CCP chapter prints no
 | **Ligands** | Peptidoglycan, lipoproteins, atypical LPS, zymosan | LPS, heat-shock proteins |
 | **Oral examples** | P. gingivalis LPS and fimbriae, treponemes | A. actinomycetemcomitans and F. nucleatum LPS |
 | **Special adapter** | TIRAP (Mal) | TIRAP (Mal) and MD-2 |
-| **Source** | CCP p300-p302 | CCP p300-p302 |
+| **Source** | CCP p300-302 | CCP p300-302 |
 
 ### In simple words
 
@@ -11841,7 +11841,7 @@ These receptors are doormen who know the uniforms of germs. They do not know the
 
 ### Remember
 
-- Innate immunity acts within minutes; acquired immunity needs at least 7 to 10 days (CCP Reference, p299).
+- Innate immunity acts within minutes; acquired immunity needs at least 7 to 10 days (CCP p299).
 - Pattern recognition receptors (PRRs) recognize pathogen-associated molecular patterns (PAMPs), conserved structures absent from the host (CCP p299-300).
 - Ten mammalian toll-like receptors have been identified in humans (CCP p300).
 - TLR-2: lipoproteins, peptidoglycan, atypical LPS; TLR-4: LPS and heat-shock proteins; TLR-5: flagellin; TLR-9: CpG DNA (CCP p300).
@@ -12032,7 +12032,7 @@ Ring the same bell in different rooms and different people come: one brings wate
 
 ### Remember
 
-- Resident cells meet PAMPs first; the epithelial cell is the first type stimulated (CCP Reference, p302).
+- Resident cells meet PAMPs first; the epithelial cell is the first type stimulated (CCP p302).
 - Epithelial IL-8 calls neutrophils; ICAM-1 guides leukocytes to the pocket (CCP p302).
 - P. gingivalis LPS downregulates ICAM-1 and IL-8, which helps it evade defense (CCP p302).
 - Dendritic cells link innate and acquired immunity through MHC class II and co-stimulation (CCP p302).
@@ -12237,7 +12237,7 @@ No past question papers were available for this topic, the CCP chapter prints no
 | **Made by** | Stromal cells, osteoblasts, T cells | Osteoblasts, marrow stromal cells, others |
 | **Effect on bone** | Osteoclasts form and survive | Osteoclast formation blocked |
 | **Effect of LPS on osteoblasts** | Raised | Lowered |
-| **Source** | CCP p304-p308 | CCP p304, p308-p309 |
+| **Source** | CCP p304-308 | CCP p304, p308-309 |
 
 ### TNF Receptor 1 vs TNF Receptor 2
 
@@ -12253,7 +12253,7 @@ RANKL is the key, RANK the lock and OPG a piece of wax in the keyhole. If there 
 
 ### Remember
 
-- LPS raises osteoblastic RANKL, IL-1, PGE2 and TNF-alpha, all of which drive osteoclasts (CCP Reference, p305).
+- LPS raises osteoblastic RANKL, IL-1, PGE2 and TNF-alpha, all of which drive osteoclasts (CCP p305).
 - RANKL binds RANK on osteoclast precursors; osteoprotegerin is the soluble decoy receptor (CCP p308-309).
 - Active osteoclast formation also requires M-CSF (CCP p308).
 - IL-1 with TNF: IL-1 activity doubles, TNF or lymphotoxin activity rises 100-fold (CCP p307).
@@ -12415,7 +12415,7 @@ or, in transplantation, "the individual who receives the graft."
 | **Prostanoid** | PGE2 | Not listed |
 | **In excess** | Connective tissue and bone loss | Response kept in check |
 | **Aim of therapy** | Reduce | Raise or mimic |
-| **Source** | CCP p317-p318 | CCP p318 |
+| **Source** | CCP p317-318 | CCP p318 |
 
 ### In simple words
 
@@ -12423,7 +12423,7 @@ It is a seesaw with destruction on one side and protection on the other. You can
 
 ### Remember
 
-- Modulation is the alteration of function in response to a stimulus or an altered environment (CCP Reference, p315).
+- Modulation is the alteration of function in response to a stimulus or an altered environment (CCP p315).
 - Host modulation was introduced to dentistry by Williams (1990) and Golub and colleagues (1992) (CCP p315).
 - Bacteria are essential for periodontitis but insufficient alone; a susceptible host is also needed (CCP p318).
 - Periodontal disease behaves more as an opportunistic than a classic infection (CCP p316).
@@ -12572,7 +12572,7 @@ Besides sweeping up the sparks you can make the wood less dry. Stop smoking, con
 
 ### Remember
 
-- Host modulatory therapy is adjunctive: in addition to conventional or other established therapies (CCP Reference, p318-319).
+- Host modulatory therapy is adjunctive: in addition to conventional or other established therapies (CCP p318-319).
 - Two main approaches: tetracycline-related MMP inhibition, and agents limiting prostanoids and cytokines (CCP p320).
 - Risk factors affect onset, rate of progression, severity and response to therapy (CCP p319).
 - HMT suits risks that are hard to manage (smoking, diabetes) or cannot be changed (genes) (CCP p320).
@@ -12641,7 +12641,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 1. What are AGEs?
 2. Differentiate type 1 and type 2 diabetes.
 
-### Printed Multiple Choice Question (ECP p154-p155)
+### Printed Multiple Choice Question (ECP p154-155)
 
 1. The sixth complication of diabetes: **periodontitis** (key d).
 
@@ -12787,7 +12787,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 | **Neutrophils** | Normal defense | Impaired |
 | **Collagen** | Not described as altered | More collagenase, AGE cross-links |
 | **Periodontal treatment** | The state in which to treat | Contraindicated until controlled |
-| **Source** | CCP p325; ECP p150 | CCP p326-p327, p347; ECP p150 |
+| **Source** | CCP p325; ECP p150 | CCP p326-327, p347; ECP p150 |
 
 ### In simple words
 
@@ -12795,7 +12795,7 @@ Too much sugar makes everything sticky, vessels and fibres included, so healing 
 
 ### Remember
 
-- Systemic disorders do not initiate periodontitis; they predispose, accelerate or increase its progression (CCP Reference, p325; ECP Reference, p144).
+- Systemic disorders do not initiate periodontitis; they predispose, accelerate or increase its progression (CCP p325; ECP p144).
 - Type 1 is autoimmune beta-cell destruction (5% to 10%); type 2 is insulin resistance (90% to 95%) (CCP p325).
 - Periodontal disease is considered the sixth complication of diabetes (CCP p325; ECP p154-155).
 - Diabetic patients are twice as likely to show attachment loss; Pima Indians have a threefold risk of destructive periodontitis (CCP p327).
@@ -12864,7 +12864,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 1. What is a pregnancy tumor?
 2. Role of progesterone in pregnancy gingivitis.
 
-### Printed Multiple Choice Questions (ECP p154-p155)
+### Printed Multiple Choice Questions (ECP p154-155)
 
 1. Seen in pregnancy gingivitis: ***Bacteroides melaninogenicus*** (key b). CCP names *P. intermedia*.
 2. Probable etiology of gingivosis: **deficiency of estrogen and testosterone** (key b).
@@ -12956,7 +12956,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient).
 | **Main complaint** | Swelling | Bleeding | Burning, altered taste |
 | **Frequency** | Increased, not universal | 50% to 100% | Uncommon |
 | **Local plaque needed** | Yes | Yes | Hormonal change is the basis |
-| **Source** | CCP p328 | CCP p328-p329 | CCP p330 |
+| **Source** | CCP p328 | CCP p328-329 | CCP p330 |
 
 ### In simple words
 
@@ -12964,8 +12964,8 @@ Hormones do not light the fire, they open the window. The same small amount of p
 
 ### Remember
 
-- Hormonal gingival changes are nonspecific inflammation with a predominant vascular component and marked bleeding (CCP Reference, p328).
-- Pregnancy does not cause gingivitis; plaque does, and pregnancy accentuates the response (CCP p328; ECP Reference, p152).
+- Hormonal gingival changes are nonspecific inflammation with a predominant vascular component and marked bleeding (CCP p328).
+- Pregnancy does not cause gingivitis; plaque does, and pregnancy accentuates the response (CCP p328; ECP p152).
 - Severity rises from the second or third month, peaks by the eighth and falls in the ninth (CCP p328; ECP p152).
 - P. intermedia is the only organism that rises significantly in pregnancy (CCP p329).
 - Progesterone dilates and twists the gingival microvasculature (CCP p329; ECP p152).
@@ -13033,7 +13033,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 2. What is leukemia cutis?
 3. What is Plummer-Vinson syndrome?
 
-### Printed Multiple Choice Questions (ECP p154-p155)
+### Printed Multiple Choice Questions (ECP p154-155)
 
 1. Leukemia with dermal and oral manifestations: **monocytic** (key a).
 2. In leukemic patients gingival bleeding during oral prophylaxis occurs because of: **platelet disorder** (key c).
@@ -13157,7 +13157,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 | **Gingival enlargement** | Present, most in monocytic | Not found |
 | **Oral bleeding at presentation** | 17.7% | 4.4% |
 | **Periodontal care** | Control bleeding and infection | Scaling allowed, avoid surgery |
-| **Source** | CCP p332-p334; ECP p147 | CCP p332-p335; ECP p147 |
+| **Source** | CCP p332-334; ECP p147 | CCP p332-335; ECP p147 |
 
 ### Oral Signs of Pernicious and Sickle Cell Anemia
 
@@ -13175,13 +13175,13 @@ If the gum bleeds by itself and there is not enough dirt to explain it, the trou
 
 ### Remember
 
-- Uncontrollable gingival bleeding, petechiae and ecchymosis suggest a blood disorder (CCP Reference, p331).
+- Uncontrollable gingival bleeding, petechiae and ecchymosis suggest a blood disorder (CCP p331).
 - Leukemia: marrow replacement, immature white cells in blood, infiltrates in liver, spleen and nodes (CCP p332).
 - Four oral signs of leukemia: infiltration, bleeding, ulceration and infection; mostly acute and subacute forms (CCP p332).
 - Gingival enlargement is commonest in acute monocytic leukemia (66.7%) (CCP p332).
 - Leukemic enlargement does not occur in edentulous patients or in chronic leukemia (CCP p332).
 - Oral bleeding is a presenting sign in 17.7% of acute and 4.4% of chronic leukemia (CCP p334).
-- No periodontal surgery in thrombocytopenia unless platelets are at least 80,000 cells/mm3 (ECP Reference, p148).
+- No periodontal surgery in thrombocytopenia unless platelets are at least 80,000 cells/mm3 (ECP p148).
 - Pernicious anemia changes the tongue in 75%; sickle cell anemia gives stepladder trabeculae (CCP p336).
 
 ### Draw this
@@ -13246,7 +13246,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 2. Lazy leukocyte syndrome.
 3. Defect in leukocyte adhesion deficiency.
 
-### Printed Multiple Choice Question (ECP p154-p155)
+### Printed Multiple Choice Question (ECP p154-155)
 
 1. Ailment most commonly causing periodontal disorder: **AIDS** (key d).
 
@@ -13366,7 +13366,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 | **Defect in blood leukocytes** | None significant reported | CD18 lacking |
 | **Healing after extraction** | Uneventful | Not described |
 | **Survival** | Not described | Many children die |
-| **Source** | CCP p338-p339 | CCP p338 |
+| **Source** | CCP p338-339 | CCP p338 |
 
 ### In simple words
 
@@ -13374,9 +13374,9 @@ If the army has few soldiers, or soldiers who cannot find the way, even a weak e
 
 ### Remember
 
-- Neutrophils are the first line of defense; too few or faulty ones bring severe periodontitis (CCP Reference, p337).
+- Neutrophils are the first line of defense; too few or faulty ones bring severe periodontitis (CCP p337).
 - Neutropenia: absolute count under 1500 cells per microliter; under 500 is life threatening (CCP p337).
-- Cyclic neutropenia: cycles of 19 to 21 days (ECP Reference, p146).
+- Cyclic neutropenia: cycles of 19 to 21 days (ECP p146).
 - Agranulocytosis: necrotic ulcers without notable inflammation; drug idiosyncrasy is the usual cause (CCP p337).
 - Chediak-Higashi: giant lysosomes, partial albinism, mild bleeding, infections (CCP p338).
 - LAD: lack of CD18; disease starts with eruption of the primary teeth (CCP p338).
@@ -13506,7 +13506,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 | **Other names** | Practical, active | Avoidance, defensive |
 | **Behavior** | Tries to control the situation | Averts blame, plays the condition down |
 | **Periodontal disease** | Less | More |
-| **Source** | CCP p340-p341 | CCP p340-p341 |
+| **Source** | CCP p340-341 | CCP p340-341 |
 
 ### In simple words
 
@@ -13514,7 +13514,7 @@ Stress works like a boss who sends the guards home and tells you to skip your br
 
 ### Remember
 
-- Stress is a risk indicator; the clearest link is with necrotizing ulcerative gingivitis, 'trench mouth' (CCP Reference, p340).
+- Stress is a risk indicator; the clearest link is with necrotizing ulcerative gingivitis, 'trench mouth' (CCP p340).
 - The type of stress and the ability to cope matter more than stress itself (CCP p340).
 - High financial stress with poor coping: twice as much periodontal disease (Genco) (CCP p340).
 - Problem-focused coping protects better than emotion-focused coping (CCP p340).
@@ -13683,7 +13683,7 @@ ECP lists the six without these limits.
 | **Gingiva** | Brilliant red to purple, spongy, bleeds spontaneously | Microscopically quite different from deficiency |
 | **Without plaque** | Minimal change, if any | Does not occur |
 | **General signs** | Petechiae at hair follicles, joint and muscle hemorrhage | Not described |
-| **Source** | CCP p343-p344; ECP p145 | CCP p344 |
+| **Source** | CCP p343-344; ECP p145 | CCP p344 |
 
 ### Bone Loss in Vitamin D vs Protein Deficiency
 
@@ -13700,7 +13700,7 @@ Food does not cause the pocket, but a hungry builder repairs badly. Without vita
 
 ### Remember
 
-- No nutritional deficiency by itself causes gingivitis or periodontitis (CCP Reference, p342; ECP Reference, p145).
+- No nutritional deficiency by itself causes gingivitis or periodontitis (CCP p342; ECP p145).
 - Deficiency can accentuate the effect of plaque and can change the oral tissues (CCP p342).
 - Scurvy: hemorrhagic diathesis, delayed healing, defective collagen, swollen bleeding gingiva, loose teeth (CCP p343; ECP p145).
 - Vitamin C deficiency increases the severity, not the incidence, of gingivitis (CCP p344).
@@ -13764,7 +13764,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 2. What is the burtonian line?
 3. Oral findings of hypophosphatasia.
 
-### Printed Multiple Choice Question (ECP p154-p155)
+### Printed Multiple Choice Question (ECP p154-155)
 
 1. Bluish black discoloration of gingiva in inflammatory condition: **bismuth intoxication** (key b).
 
@@ -13857,7 +13857,7 @@ No past question papers were available for this topic. Questions marked (ECP p15
 | **Origin** | Four congenital defects | Large septal defect with rising lung resistance |
 | **Cyanosis** | Severe, often at birth | Gradual, milder |
 | **Periodontium** | Severe marginal gingivitis | Severe generalized periodontitis reported |
-| **Source** | CCP p345; ECP p153 | CCP p345-p346 |
+| **Source** | CCP p345; ECP p153 | CCP p345-346 |
 
 ### In simple words
 
@@ -13865,10 +13865,10 @@ The gum is a window through which you see other rooms: hormones, bones, heart, m
 
 ### Remember
 
-- Hyperparathyroidism: ground-glass bone, absent lamina dura, widened ligament space, brown tumors (CCP Reference, p330).
+- Hyperparathyroidism: ground-glass bone, absent lamina dura, widened ligament space, brown tumors (CCP p330).
 - Loss of lamina dura is not diagnostic: also Paget's disease, fibrous dysplasia, osteomalacia (CCP p330).
 - Systemic cortisone seems not to change human gingival disease; stress cortisol may (CCP p330).
-- Hypothyroidism causes no notable periodontal change (ECP Reference, p151).
+- Hypothyroidism causes no notable periodontal change (ECP p151).
 - Hypophosphatasia: low alkaline phosphatase, less cementum, early loss of primary incisors without inflammation (CCP p345).
 - Tetralogy of Fallot: purplish red gingiva and lips that return to normal after surgery (CCP p345; ECP p153).
 - Bismuth: bluish black line; lead: steel gray burtonian line; mercury: line from mercuric sulfide (CCP p346; ECP p153-154).
@@ -14056,7 +14056,7 @@ No past question papers were available for this topic. Questions marked (ECP p17
 | **Evidence** | Case reports, anecdotes | Graded studies, plausible mechanisms |
 | **Claim** | Oral sepsis causes disease | Periodontal infection may be a risk factor |
 | **Treatment** | Extraction | Periodontal therapy and prevention |
-| **Source** | CCP p353-p355; ECP p169 | CCP p354-p355, p366-p367; ECP p168 |
+| **Source** | CCP p353-355; ECP p169 | CCP p354-355, p366-367; ECP p168 |
 
 ### In simple words
 
@@ -14064,8 +14064,8 @@ The old idea was that a bad tooth poisons the whole body. The new one is more ca
 
 ### Remember
 
-- Periodontal medicine studies the two-way link between periodontal and systemic disease (ECP Reference, p170).
-- William Hunter proposed oral sepsis as a cause of systemic disease in 1900 (CCP Reference, p353).
+- Periodontal medicine studies the two-way link between periodontal and systemic disease (ECP p170).
+- William Hunter proposed oral sepsis as a cause of systemic disease in 1900 (CCP p353).
 - Focal infection theory fell in the 1940s and 1950s because extractions did not cure the diseases (CCP p353; ECP p169).
 - Evidence rises from case report to cross-sectional, longitudinal and randomized intervention trial (CCP p354).
 - The pocket epithelium exposed in generalized moderate periodontitis is about the size of an adult palm (CCP p355).
@@ -14245,7 +14245,7 @@ No past question papers were available for this topic. Questions marked (ECP p17
 | **Agent** | Bacteria and LPS in blood | Acute-phase proteins, CRP and fibrinogen |
 | **Site** | Endothelium, platelets, arterial wall | Liver, then whole circulation |
 | **Result** | Atheroma formation | Raised coagulability and inflammation |
-| **Source** | CCP p358-p360; ECP p170 | CCP p359-p360 |
+| **Source** | CCP p358-360; ECP p170 | CCP p359-360 |
 
 ### In simple words
 
@@ -14253,11 +14253,11 @@ Each time you chew with bad gums, a few germs slip into the blood. Whether they 
 
 ### Remember
 
-- Periodontitis raised CHD risk by 25%, and by 70% in men aged 25 to 49 (CCP Reference, p356).
+- Periodontitis raised CHD risk by 25%, and by 70% in men aged 25 to 49 (CCP p356).
 - Probing depth over 3 mm on half the teeth: twofold risk; on all teeth: more than threefold (CCP p356).
 - Meta-analysis (Janket): 19% overall, 44% under age 65 (CCP p356).
 - Causality is unclear, and treatment has not been shown to lower heart risk (CCP p356).
-- Fibrinogen, white cells and von Willebrand factor raise blood viscosity (CCP p356-357; ECP Reference, p171).
+- Fibrinogen, white cells and von Willebrand factor raise blood viscosity (CCP p356-357; ECP p171).
 - S. sanguis and P. gingivalis with PAAP clump platelets (CCP p357).
 - Foam cells are monocytes filled with oxidized LDL (CCP p358).
 - Stroke risk is about threefold in periodontitis (CCP p360).
@@ -14389,8 +14389,8 @@ A fire in the kitchen keeps the whole house hot. Put out the fire in the gums an
 
 ### Remember
 
-- The relationship between diabetes and periodontitis is bidirectional (ECP Reference, p171).
-- Severe periodontitis worsened glycemic control in type 2 diabetes over 2 to 4 years (CCP Reference, p360).
+- The relationship between diabetes and periodontitis is bidirectional (ECP p171).
+- Severe periodontitis worsened glycemic control in type 2 diabetes over 2 to 4 years (CCP p360).
 - Cardiovascular complications: 82% with severe periodontitis, 21% without (CCP p361).
 - Infection raises insulin resistance, which may last weeks or months after recovery (CCP p362).
 - Scaling and root planing with doxycycline for 14 days improved control at 3 months; lost by 6 months (CCP p361).
@@ -14531,7 +14531,7 @@ No past question papers were available for this topic. Questions marked (ECP p17
 | **Origin** | Vagina and endocervix | Oral cavity, periodontal pocket |
 | **Typical organisms** | Those of bacterial vaginosis | F. nucleatum, Capnocytophaga |
 | **Support** | Same species in vaginosis and amniotic fluid | Strains match subgingival plaque |
-| **Source** | CCP p362-p363 | CCP p363 |
+| **Source** | CCP p362-363 | CCP p363 |
 
 ### In simple words
 
@@ -14539,9 +14539,9 @@ The womb listens to alarm signals, and it does not ask where they come from. So 
 
 ### Remember
 
-- Low birth weight is under 2500 g; such infants are 40 times more likely to die in the neonatal period (CCP Reference, p362).
+- Low birth weight is under 2500 g; such infants are 40 times more likely to die in the neonatal period (CCP p362).
 - About one fourth of preterm low-birth-weight cases have none of the known risk factors (CCP p362).
-- Offenbacher: periodontitis gave a 7.5-fold risk of low birth weight (CCP p364; ECP Reference, p169).
+- Offenbacher: periodontitis gave a 7.5-fold risk of low birth weight (CCP p364; ECP p169).
 - Generalized periodontitis: 5-fold risk before 35 weeks, 7-fold before 32 weeks (CCP p364).
 - Fusobacterium nucleatum is the species most often isolated from amniotic fluid (CCP p362).
 - Final path: cytokines raise PGE2 and PGF2-alpha, which start labor (CCP p363).
@@ -14662,7 +14662,7 @@ No past question papers were available for this topic. Questions marked (ECP p17
 | **Chronic challenge** | Cigarette smoke | Bacteria |
 | **Main cell** | Neutrophil | Neutrophil |
 | **Tissue damage** | Oxidative and hydrolytic enzymes | Oxidative and hydrolytic enzymes |
-| **Source** | CCP p364; ECP p173-p174 | CCP p364; ECP p173-p174 |
+| **Source** | CCP p364; ECP p173-174 | CCP p364; ECP p173-174 |
 
 ### In simple words
 
@@ -14670,8 +14670,8 @@ What sits on the teeth can be breathed in. In a patient who cannot cough, plaque
 
 ### Remember
 
-- COPD is airflow obstruction from chronic bronchitis or emphysema; smoking is the main risk factor (CCP Reference, p364).
-- COPD and periodontitis share neutrophil-driven tissue destruction (CCP p364; ECP Reference, p173-174).
+- COPD is airflow obstruction from chronic bronchitis or emphysema; smoking is the main risk factor (CCP p364).
+- COPD and periodontitis share neutrophil-driven tissue destruction (CCP p364; ECP p173-174).
 - Severe periodontitis raised COPD risk only in current smokers in one large study (CCP p365).
 - Community-acquired pneumonia has no link with oral hygiene or periodontal disease (CCP p365; ECP p174).
 - Hospital-acquired pneumonia follows aspiration of oropharyngeal contents; 20% to 50% die (CCP p365).
@@ -14732,7 +14732,7 @@ No past question papers were available for this topic. Questions marked (ECP p16
 1. What is halitophobia?
 2. Name the volatile sulfur compounds.
 
-### Printed Multiple Choice Question (ECP p160-p161)
+### Printed Multiple Choice Question (ECP p160-161)
 
 1. Halitosis is primarily because of: **hydrogen sulfide** (key a).
 
@@ -14817,7 +14817,7 @@ Bacteria eat protein and give off sulphur, like an egg going bad. Bad breath is 
 
 ### Remember
 
-- Halitosis is unpleasant breath from any source; oral malodor comes from the mouth only (CCP Reference, p370; ECP Reference, p156).
+- Halitosis is unpleasant breath from any source; oral malodor comes from the mouth only (CCP p370; ECP p156).
 - Classes by patient criteria: genuine halitosis, pseudohalitosis, halitophobia (ECP p157).
 - The mouth is the source in 85% (CCP p370) or at least 90% (ECP p157).
 - Incidence is up to 50% in industrialized countries (CCP p370); chronic in at least 25% (ECP p156).
@@ -14878,7 +14878,7 @@ No past question papers were available for this topic. Questions marked (ECP p16
 1. Role of tongue coating in malodor.
 2. Effect of volatile sulfur compounds on the periodontium.
 
-### Printed Multiple Choice Questions (ECP p160-p161)
+### Printed Multiple Choice Questions (ECP p160-161)
 
 1. Most common extraoral cause of halitosis is: **chronic sinusitis** (key b).
 2. A sweet odor could be associated with: **liver insufficiency** (key a).
@@ -14980,7 +14980,7 @@ No past question papers were available for this topic. Questions marked (ECP p16
 | **Main sources** | Tongue coating, pockets | Sinus, tonsils, lungs, metabolism |
 | **Main gases** | Volatile sulfur compounds | Ketones, ammonium, trimethylamine |
 | **Who treats** | Dentist or periodontist | Concerned specialist |
-| **Source** | CCP p370-p372; ECP p157 | CCP p371-p373; ECP p157, p159 |
+| **Source** | CCP p370-372; ECP p157 | CCP p371-373; ECP p157, p159 |
 
 ### In simple words
 
@@ -14988,12 +14988,12 @@ If the kitchen smells, look in the bin before you blame the drains. The back of 
 
 ### Remember
 
-- Sulfur compounds in breath rise with number, depth and bleeding of pockets (CCP Reference, p371).
+- Sulfur compounds in breath rise with number, depth and bleeding of pockets (CCP p371).
 - They also worsen periodontitis: more permeability, collagenase and IL-1 (CCP p372).
 - The dorsum of the tongue is a primary source; its area is 25 cm2 (CCP p372).
 - Tongue coating is six times more prevalent in periodontitis (CCP p372).
 - The stomach is rarely the cause: under 1% (CCP p373).
-- Rotten apples: diabetes; fish: kidney failure or trimethylaminuria; sweet: liver (CCP p375; ECP Reference, p157).
+- Rotten apples: diabetes; fish: kidney failure or trimethylaminuria; sweet: liver (CCP p375; ECP p157).
 - Ozena is caused by Klebsiella ozenae (CCP p372).
 - Most common extraoral cause in the ECP key: chronic sinusitis (ECP p160-161).
 
@@ -15053,7 +15053,7 @@ No past question papers were available for this topic. Questions marked (ECP p16
 1. What is a Halimeter?
 2. What is the wrist-lick test?
 
-### Printed Multiple Choice Questions (ECP p160-p161)
+### Printed Multiple Choice Questions (ECP p160-161)
 
 1. Halitosis is measured with: **osmoscope** (key b).
 2. BANA test measures activity of: **trypsin like enzyme** (key d).
@@ -15187,7 +15187,7 @@ Expired air of a person without halitosis holds up to **150** molecules. Percept
 | **Objective** | No, judge dependent | Yes, in ppb | Yes, most detailed |
 | **Availability** | Any clinic | Portable | Centers; OralChroma is portable |
 | **Main weakness** | Needs a tested judge, repeated visits | Misses diamines; alcohol interferes | Elaborate |
-| **Source** | CCP p374-p375 | CCP p375; ECP p158 | CCP p375; ECP p158 |
+| **Source** | CCP p374-375 | CCP p375; ECP p158 | CCP p375; ECP p158 |
 
 ### In simple words
 
@@ -15195,7 +15195,7 @@ You cannot smell your own house. So another person's nose is still the first tes
 
 ### Remember
 
-- Organoleptic rating by a trained judge is the gold standard (CCP Reference, p374; ECP Reference, p160-161).
+- Organoleptic rating by a trained judge is the gold standard (CCP p374; ECP p160-161).
 - Scale: 0 to 5 in CCP (p374); 1 to 5 in ECP (p158).
 - Preparation: no fragrance, smoking, alcohol or garlic for 12 hours, for patient and judge (CCP p375).
 - Halimeter: total sulfides only; 100 ppb or lower means no malodor (CCP p375).
@@ -15348,7 +15348,7 @@ All agents lower total organisms only **temporarily** (CCP p378-379).
 | **Effect on sulfur gas** | 43% lower (0.2%) | About 80% lower for 3 hours |
 | **Special merit** | High substantivity | Nontoxic, noncumulative, no discoloration |
 | **Together** | Synergistic in Halita | Synergistic in Halita |
-| **Source** | CCP p378-p379 | CCP p379; ECP p160 |
+| **Source** | CCP p378-379 | CCP p379; ECP p160 |
 
 ### In simple words
 
@@ -15356,12 +15356,12 @@ Empty the bin, then wash it, and only then use the spray. A mint is the spray.
 
 ### Remember
 
-- Four strategies: mechanical, chemical, conversion to nonvolatile form, masking (CCP Reference, p377).
+- Four strategies: mechanical, chemical, conversion to nonvolatile form, masking (CCP p377).
 - Clean the tongue as far back as possible, gently, with a scraper (CCP p378).
 - Brushing teeth and tongue: 73% less sulfur gas; teeth alone 30%; up to 1 hour (CCP p378).
 - One-stage full-mouth disinfection cut organoleptic levels up to 90% (CCP p378).
 - Chlorhexidine 0.2%: 43% less sulfur gas, over 50% better odor rating (CCP p378).
-- Halita: 0.05% chlorhexidine, 0.05% CPC, 0.14% zinc lactate, no alcohol (CCP p379; ECP Reference, p160).
+- Halita: 0.05% chlorhexidine, 0.05% CPC, 0.14% zinc lactate, no alcohol (CCP p379; ECP p160).
 - Zinc binds sulfur and is nontoxic, noncumulative and does not stain (CCP p379).
 - Masking works only for a short time (CCP p380).
 
@@ -15664,7 +15664,7 @@ ECP lists "occlusal overload" among stimuli investigated (ECP p196) without a re
 | **Predominant immunoglobulin** | IgG (with complement and PMNs) | Secretory IgA |
 | **Contribution** | Most of the IgG, complement and PMNs | All the secretory IgA, lesser IgG and IgM, from major and minor glands; synthesized locally |
 | **Main cells** | PMNs (91.2-91.5%) | All forms of leukocytes, mainly PMNs (orogranulocytes) |
-| **Source** | CCP p388-p389 | CCP p389-p390 |
+| **Source** | CCP p388-389 | CCP p389-390 |
 
 ### In simple words
 
@@ -15672,9 +15672,9 @@ The fluid from the gum is like the little water that seeps into a cellar. More o
 
 ### Remember
 
-- GCF is an inflammatory exudate, not a continuous transudate; in strictly normal gingiva little or no fluid can be collected (CCP Reference, p384). Brill first called it a "transudate" (CCP p384).
+- GCF is an inflammatory exudate, not a continuous transudate; in strictly normal gingiva little or no fluid can be collected (CCP p384). Brill first called it a "transudate" (CCP p384).
 - Brill and Krasse (1950s): fluorescein injected intramuscularly in dogs was recovered on filter paper strips in the sulcus within 3 minutes (CCP p384).
-- Collection: absorbing paper strips (intrasulcular, Brill technique; extrasulcular, Loe and Holm-Pedersen), twisted threads (Weinstein), micropipettes (capillarity), crevicular washings (CCP p385; ECP Reference, p190-192).
+- Collection: absorbing paper strips (intrasulcular, Brill technique; extrasulcular, Loe and Holm-Pedersen), twisted threads (Weinstein), micropipettes (capillarity), crevicular washings (CCP p385; ECP p190-192).
 - Amount: a 1.5 mm strip inserted 1 mm into a slightly inflamed sulcus absorbs about 0.1 mg in 3 minutes (Cimasoni); molar proximal volume 0.43-1.56 microlitres (Challacombe) (CCP p385-386); total 0.5-2.4 mL per day (ECP p189).
 - Sulcular epithelium is permeable to substances up to 1000 kD; the route is intercellular (CCP p385). Intercellular spaces are 18% of JE and 12% of outer sulcular epithelium volume (ECP p189).
 - GCF glucose is 3 to 4 times serum glucose; total protein is much less than serum; more than 40 compounds analysed (CCP p386).
@@ -15875,7 +15875,7 @@ ECP's MCQ: calcium ions are **not** bactericidal (lysozyme, IgA and lactoperoxid
 | **Examples** | Bacterial balance, surface integrity, surface fluids and enzymes, phagocytosis, complement, inflammation | Humoral immunity and cell-mediated immunity |
 | **Specific to an antigen** | No | Yes |
 | **Memory** | No | Yes |
-| **Source** | ECP p187-p188 | ECP p188 |
+| **Source** | ECP p187-188 | ECP p188 |
 
 ### In simple words
 
@@ -15883,9 +15883,9 @@ The gum has a skin, a rinse and guards on patrol, and saliva washes the whole st
 
 ### Remember
 
-- Defense mechanisms are nonspecific, or specific to antigens that stimulate the immune system (ECP Reference, p187).
+- Defense mechanisms are nonspecific, or specific to antigens that stimulate the immune system (ECP p187).
 - JE turnover is estimated at 50 to 100 times faster than oral epithelium; Langerhans cells and Odland bodies add to gingival defense (ECP p187).
-- Leukocytes in healthy sulci: 91.2-91.5% PMNs and 8.5-8.8% mononuclear cells (58% B, 24% T lymphocytes, 18% mononuclear phagocytes); the T:B ratio reverses from about 3:1 in blood to about 1:3 in GCF (CCP Reference, p388).
+- Leukocytes in healthy sulci: 91.2-91.5% PMNs and 8.5-8.8% mononuclear cells (58% B, 24% T lymphocytes, 18% mononuclear phagocytes); the T:B ratio reverses from about 3:1 in blood to about 1:3 in GCF (CCP p388).
 - The gingival sulcus is the main port of entry of leukocytes into the oral cavity (CCP p388).
 - Saliva: lysozyme, lactoperoxidase-thiocyanate system, lactoferrin, myeloperoxidase, agglutinins and antibodies; secretory IgA predominates in saliva, IgG in GCF (CCP p389).
 - Most important salivary buffer: bicarbonate-carbonic acid system; saliva carries coagulation factors VIII, IX, X, PTA and Hageman factor (CCP p390).
@@ -16119,7 +16119,7 @@ Source: (ECP p200 Flowchart 17.1) (the flowchart does not show the established l
 | **Predominant cell** | PMNs | Lymphocytes (75%, mostly T) | Plasma cells (B cells IgG1, IgG3) |
 | **Collagen** | Perivascular loss | 70% destroyed around infiltrate | Continued loss |
 | **Clinical** | Subclinical; GCF flow | Erythema; bleeding on probing | Color, size, texture changes; bluish hue |
-| **Source** | CCP p395-p396 | CCP p395, p398 | CCP p395, p399 |
+| **Source** | CCP p395-396 | CCP p395, p398 | CCP p395, p399 |
 
 ### Acute vs Chronic Component of Gingival Inflammation
 
@@ -16135,8 +16135,8 @@ The fire has four stages: a spark you cannot see, smoke, a steady fire, and then
 
 ### Remember
 
-- AAP: gingivitis is "an inflammation confined to the tissues of the marginal gingiva"; pristine gingiva is free of significant inflammatory cells (ECP Reference, p198).
-- Stage I initial lesion, 2-4 days: vascular dilation, vasculitis, PMNs, perivascular collagen loss, GCF flow; clinically not apparent (subclinical gingivitis) (CCP Reference, p395-396; ECP p199).
+- AAP: gingivitis is "an inflammation confined to the tissues of the marginal gingiva"; pristine gingiva is free of significant inflammatory cells (ECP p198).
+- Stage I initial lesion, 2-4 days: vascular dilation, vasculitis, PMNs, perivascular collagen loss, GCF flow; clinically not apparent (subclinical gingivitis) (CCP p395-396; ECP p199).
 - Stage II early lesion, 4-7 days: vascular proliferation, lymphocytes (75%, mostly T cells), erythema, bleeding on probing; 70% of collagen destroyed around the infiltrate; circular and dentogingival fibers mainly affected (CCP p395, p398).
 - GCF flow and transmigrating leukocytes peak between 6 and 12 days after onset of clinical gingivitis (CCP p398).
 - Stage III established lesion, 14-21 days: blood stasis, plasma cells predominate (B cells mainly IgG1 and IgG3), bluish hue from anoxemia; the classic established lesion may take more than 6 months (CCP p395, p399-400).
@@ -16426,7 +16426,7 @@ Source: (ECP p204-205 Table 18.1) (page 204 checked as an image).
 | **Consistency** | Soggy, pits on pressure; soft and friable | Firm, leathery |
 | **Surface** | Smooth and shiny | Firm and nodular |
 | **Microscopy** | Fluid and inflammatory cell infiltrate; degeneration | Fibrosis and epithelial proliferation |
-| **Source** | CCP p407-p408 | CCP p407-p408 |
+| **Source** | CCP p407-408 | CCP p407-408 |
 
 ### Metallic Pigmentation vs Amalgam Tattoo
 
@@ -16435,7 +16435,7 @@ Source: (ECP p204-205 Table 18.1) (page 204 checked as an image).
 | **Cause** | Systemically absorbed bismuth, arsenic, mercury, lead, silver | Accidental embedding of amalgam or metal fragments |
 | **Pattern** | Line following the margin, or blotches, in inflamed areas | Localized bluish black area |
 | **Mechanism** | Perivascular precipitation of metallic sulfides | Implanted particles |
-| **Source** | CCP p406 | CCP p406-p407 |
+| **Source** | CCP p406 | CCP p406-407 |
 
 ### In simple words
 
@@ -16443,8 +16443,8 @@ A healthy gum is an orange peel, pink, firm and dotted. A sick one is a ripe tom
 
 ### Remember
 
-- More than 82% of U.S. adolescents have overt gingivitis; more than half of U.S. adults bleed; 53.2 million (50.3%) U.S. adults aged 30 or more show gingival bleeding (CCP Reference, p402, p404).
-- Chronic gingivitis: slow onset, long duration, painless unless complicated, the type most often encountered; a fluctuating disease (CCP p402; ECP Reference, p202).
+- More than 82% of U.S. adolescents have overt gingivitis; more than half of U.S. adults bleed; 53.2 million (50.3%) U.S. adults aged 30 or more show gingival bleeding (CCP p402, p404).
+- Chronic gingivitis: slow onset, long duration, painless unless complicated, the type most often encountered; a fluctuating disease (CCP p402; ECP p202).
 - Distribution: localized or generalized; marginal, papillary or diffuse; papillae are involved more often and earliest (CCP p402-403).
 - Two earliest signs preceding established gingivitis: increased GCF production and bleeding on gentle probing; BOP precedes color change and is more objective (CCP p404).
 - Absence of BOP is an excellent negative predictor of future attachment loss; smoking suppresses BOP in a dose-dependent way (NHANES III), and BOP rises after quitting (CCP p404).
@@ -16909,7 +16909,7 @@ The gum can be too big because it is swollen, like a sponge full of water, or be
 
 ### Remember
 
-- Accepted terms are gingival enlargement or gingival overgrowth, purely clinical descriptive terms replacing "hypertrophic gingivitis" and "gingival hyperplasia" (CCP Reference, p413; ECP Reference, p211).
+- Accepted terms are gingival enlargement or gingival overgrowth, purely clinical descriptive terms replacing "hypertrophic gingivitis" and "gingival hyperplasia" (CCP p413; ECP p211).
 - Etiologic classification: I inflammatory (chronic, acute); II drug-induced; III systemic (conditioned; systemic diseases); IV neoplastic; V false (CCP p413). ECP lists idiopathic fibromatosis as a separate group (ECP p212).
 - By location and distribution: localized, generalized, marginal, papillary, diffuse, discrete (CCP p413; ECP p212).
 - Bokenkamp grading: Grade 0 none; I papilla; II papilla and margin; III three quarters or more of the crown (CCP p414; ECP p212). Ingle (1999) index has Grades 0-IV for drug-induced overgrowth (ECP p213).
@@ -17143,7 +17143,7 @@ CCP lists diltiazem and verapamil among drugs that themselves induce enlargement
 | **Incidence** | About 50% (3-84.5%) | 25-70% (CCP); 30% (ECP) | About 20% |
 | **Special features** | More in young; not dose related beyond threshold; folic acid deficiency | More vascular; plasma cells; children; related to plasma level; >500 mg/day | Worse with cyclosporine; isradipine is a safe substitute |
 | **Substitute (ECP)** | Carbamazepine, valproate, lamotrigine, gabapentin | Tacrolimus | Diltiazem, verapamil, atenolol, diuretics, ACE inhibitors |
-| **Source** | CCP p417-p418 | CCP p418; ECP p218 | CCP p419; ECP p218 |
+| **Source** | CCP p417-418 | CCP p418; ECP p218 | CCP p419; ECP p218 |
 
 ### Drug-Induced vs Idiopathic Gingival Enlargement
 
@@ -17160,7 +17160,7 @@ Three kinds of drug make the builders of the gum forget to stop: one for fits, o
 
 ### Remember
 
-- Three drug groups: anticonvulsants, immunosuppressants and calcium channel blockers; clinical and microscopic features are similar (CCP Reference, p415; ECP Reference, p211).
+- Three drug groups: anticonvulsants, immunosuppressants and calcium channel blockers; clinical and microscopic features are similar (CCP p415; ECP p211).
 - Starts as a painless, beadlike papillary enlargement; mulberry-shaped, firm, pale pink, minutely lobulated, separated from the margin by a linear groove; occurs only where teeth are present (CCP p415-416).
 - Phenytoin (Merritt and Putnam, 1938): about 50% of patients, reported 3% to 84.5%; more in the young; not dose related beyond a threshold (CCP p417).
 - Cyclosporine: more vascular; 25% to 70% (CCP p418) versus 30% (ECP p218); dosages above 500 mg/day; worse with calcium channel blockers; tacrolimus causes much less overgrowth.
@@ -17409,7 +17409,7 @@ CCP calls the sarcoid giant cells "foreign body-type" (CCP p424); ECP Table 19.1
 | **Appearance** | Mushroomlike, dusky red or magenta, pinpoint markings | Pedunculated to keloidlike, bright red or purple, ulcerated, purulent |
 | **Histology** | Angiogranuloma: new engorged capillaries, cuboid endothelium | Granulation tissue, endothelial proliferation |
 | **Distinguished by** | History | History |
-| **Source** | CCP p420-p421 | CCP p423 |
+| **Source** | CCP p420-421 | CCP p423 |
 
 ### Wegener's Granulomatosis vs Sarcoidosis
 
@@ -17418,7 +17418,7 @@ CCP calls the sarcoid giant cells "foreign body-type" (CCP p424); ECP Table 19.1
 | **Etiology** | Immunologically mediated injury | Unknown; possibly impaired cell-mediated immunity |
 | **Gingiva** | Reddish purple papillary enlargement, bleeds easily | Red, smooth, painless enlargement |
 | **Histology** | Giant cells, microabscesses, thin acanthotic epithelium | Noncaseating epithelioid whorls with giant cells |
-| **Source** | CCP p423-p424; ECP p224 | CCP p424; ECP p224-p225 |
+| **Source** | CCP p423-424; ECP p224 | CCP p424; ECP p224-225 |
 
 ### In simple words
 
@@ -17426,7 +17426,7 @@ Here the plaque is the match, and pregnancy, puberty or missing vitamin C is the
 
 ### Remember
 
-- Systemic diseases act by (1) magnifying plaque-initiated inflammation (conditioned enlargement) or (2) independently of gingival inflammation (systemic diseases, neoplasms) (CCP Reference, p420; ECP Reference, p219).
+- Systemic diseases act by (1) magnifying plaque-initiated inflammation (conditioned enlargement) or (2) independently of gingival inflammation (systemic diseases, neoplasms) (CCP p420; ECP p219).
 - Conditioned enlargement: plaque is necessary for initiation but not the sole determinant; types hormonal, nutritional, allergic, plus nonspecific (CCP p420).
 - Pregnancy: progesterone and estrogen reach 10 and 30 times menstrual-cycle levels; Prevotella intermedia rises; marginal enlargement 10% and 70%; pregnancy tumor 1.8%-5%, after the third month (CCP p420).
 - Pregnancy enlargement = angiogranuloma; findings are not pathognomonic (CCP p421; ECP p220).
@@ -17611,7 +17611,7 @@ No past question papers are available; wordings are predicted from **CCP Referen
 | **Origin** | Gingiva: interdental or marginal, mostly labial | Within the jaw |
 | **Effect** | Soft tissue mass; may erode bone | Central cavitation; jaw deformity makes gingiva look enlarged |
 | **Nature** | Response to local injury, not neoplasm | Arises within bone |
-| **Source** | CCP p424-p425 | CCP p425; ECP p225-p226 |
+| **Source** | CCP p424-425 | CCP p425; ECP p225-226 |
 
 ### Gingival Cyst vs Lateral Periodontal Cyst
 
@@ -17627,7 +17627,7 @@ Most lumps on the gum are harmless, but the odd one is not, and you cannot tell 
 
 ### Remember
 
-- Epulis is a generic clinical term for all discrete tumors and tumorlike masses of the gingiva; most are inflammatory, not neoplastic (CCP Reference, p424).
+- Epulis is a generic clinical term for all discrete tumors and tumorlike masses of the gingiva; most are inflammatory, not neoplastic (CCP p424).
 - About 8% of 257 oral tumors were gingival; of 868 gingival and palatal growths (57% neoplastic): carcinoma 11.0%, fibroma 9.3%, giant cell tumor 8.4%, papilloma 7.3% (CCP p424).
 - Papillomas are HPV-related (HPV-6 and HPV-11); peripheral giant cell granuloma is a response to injury, not a neoplasm (CCP p424).
 - Leukoplakia (WHO): a white patch or plaque that does not rub off and cannot be diagnosed as any other disease; 80% benign, 20% premalignant or malignant, 3% of these invasive carcinoma (CCP p425-426).
@@ -17939,7 +17939,7 @@ The tips between the teeth look as if someone had punched them out, and there is
 
 ### Remember
 
-- NUG is "a microbial disease of the gingiva in the context of an impaired host response" with death and sloughing of gingival tissue (CCP Reference, p431). Synonyms: Vincent's infection, trench mouth, acute ulceromembranous gingivitis (ECP Reference, p230).
+- NUG is "a microbial disease of the gingiva in the context of an impaired host response" with death and sloughing of gingival tissue (CCP p431). Synonyms: Vincent's infection, trench mouth, acute ulceromembranous gingivitis (ECP p230).
 - Signs: punched-out craters at the papilla crests covered by a gray pseudomembrane demarcated by linear erythema; spontaneous bleeding; fetid odor; increased salivation (CCP p431).
 - Symptoms: extreme tenderness; constant radiating gnawing pain worse with spicy or hot food; metallic foul taste; excessive pasty saliva (CCP p432).
 - Horning and Cohen stages 1-7 (tip of papilla 93% to skin perforation 0%): stage 1 NUG, 2 NUG or NUP, 3-4 NUP, 5-6 necrotizing stomatitis, 7 noma (CCP p432; ECP p231).
@@ -18128,7 +18128,7 @@ From **ECP Reference** review questions (ECP p237) plus predicted ones.
 | **Gingiva** | Diffuse erythema of gingiva | No diffuse gingival erythema |
 | **Systemic** | Fever, adenitis, malaise | No acute toxic symptoms |
 | **History** | Acute first episode | Previous episodes of ulcers |
-| **Source** | CCP p438-p440 | CCP p440 |
+| **Source** | CCP p438-440 | CCP p440 |
 
 ### Minor vs Major vs Herpetiform Aphthae (ECP)
 
@@ -18145,7 +18145,7 @@ Herpes brings fever and many small blisters that break, once, mostly in a child.
 
 ### Remember
 
-- Primary herpetic gingivostomatitis is an oral infection by HSV-1, most often in infants and children under 6 years, equal in both sexes; most primary infections are asymptomatic (CCP Reference, p438). ECP: HSV-I and HSV-II (ECP Reference, p233).
+- Primary herpetic gingivostomatitis is an oral infection by HSV-1, most often in infants and children under 6 years, equal in both sexes; most primary infections are asymptomatic (CCP p438). ECP: HSV-I and HSV-II (ECP p233).
 - Latent HSV persists in neuronal ganglia; in about one third of people secondary manifestations (herpes labialis, herpetic stomatitis) follow sunlight, trauma, fever or stress (CCP p438).
 - Diffuse, shiny erythema with discrete spherical gray vesicles that rupture after about 24 hours into painful ulcers with a red elevated halo; course 7-10 days; no scarring (CCP p438-439).
 - Fever 101-105 F (38.3-40.6 C), cervical adenitis, malaise (CCP p439).
@@ -18282,7 +18282,7 @@ ECP Table 19.7 (Chapter 19): pericoronal abscess lies near incompletely erupted 
 | **Site** | Flap over an incompletely erupted tooth (mandibular third molar) | Marginal or interdental gingiva |
 | **Cause** | Plaque and debris under the operculum, trauma, foreign body | Foreign body forced into healthy gingiva |
 | **Spread** | Oropharynx, tongue base, nodes, Ludwig's angina | Confined to gingiva |
-| **Source** | CCP p440-p441; ECP p214 | CCP p415; ECP p214 |
+| **Source** | CCP p440-441; ECP p214 | CCP p415; ECP p214 |
 
 ### In simple words
 
@@ -18290,7 +18290,7 @@ A lid of gum over a half-erupted tooth is a pocket that no brush gets into. Firs
 
 ### Remember
 
-- Pericoronitis is "inflammation of the gingiva in relation to the crown of an incompletely erupted tooth", most often the mandibular third molar; acute, subacute or chronic (CCP Reference, p440; ECP Reference, p236).
+- Pericoronitis is "inflammation of the gingiva in relation to the crown of an incompletely erupted tooth", most often the mandibular third molar; acute, subacute or chronic (CCP p440; ECP p236).
 - The space under the operculum traps food and bacteria; the flap is often chronically inflamed even without symptoms (CCP p440).
 - Acute flare from trauma, occlusion or a trapped foreign body (popcorn husk, nut fragment) (CCP p440).
 - Red, swollen, suppurating, exquisitely tender flap with pain radiating to ear, throat and floor of mouth; foul taste; cannot close the jaws; cheek swelling at the angle; lymphadenitis; trismus; fever, leukocytosis, malaise (CCP p441).
@@ -18516,8 +18516,8 @@ A child's gum is redder and softer, and it changes while teeth come through, as 
 
 ### Remember
 
-- Adult periodontal disease is postulated to be at least partly precipitated by gingival inflammation in childhood and early adolescence (CCP Reference, p444).
-- Deciduous gingiva: pale pink but less pale than adult (thin keratin) (CCP p444) versus more reddish (thin epithelium, less cornification, more vascularity) (ECP Reference, p240); stippling appears at about 3 years, 35% at 5-15 years (both); Bimstein 56.4% at 1-10 years (CCP p444).
+- Adult periodontal disease is postulated to be at least partly precipitated by gingival inflammation in childhood and early adolescence (CCP p444).
+- Deciduous gingiva: pale pink but less pale than adult (thin keratin) (CCP p444) versus more reddish (thin epithelium, less cornification, more vascularity) (ECP p240); stippling appears at about 3 years, 35% at 5-15 years (both); Bimstein 56.4% at 1-10 years (CCP p444).
 - Mean sulcus depth in the primary dentition 2.1 mm (+/- 0.2), shallower than permanent (CCP p444-445); ECP: greater sulcular depth from easy retraction (ECP p240).
 - Radiographs: prominent lamina dura (CCP p445) versus thinner lamina dura (ECP p241); wider PDL; larger marrow spaces; flat crests within 1-2 mm of the CEJ.
 - Chronic marginal gingivitis is the commonest childhood gingival disease; the lesion is T-cell dominated with few B and plasma cells, resembling the adult early lesion, so it rarely progresses (CCP p446).
@@ -18688,7 +18688,7 @@ From **ECP Reference** review questions (ECP p247) (`*` = times repeated) plus p
 | **Teeth** | First molars and incisors (not more than 14 teeth in type 2) | Generalized; may be one arch |
 | **Inflammation and plaque** | Little inflammation; little plaque | Bone loss out of proportion to hygiene |
 | **Replaces (1999)** | Localized juvenile periodontitis | Generalized juvenile and rapidly progressive periodontitis |
-| **Source** | ECP p245-p246 | ECP p245-p246 |
+| **Source** | ECP p245-246 | ECP p245-246 |
 
 ### In simple words
 
@@ -18912,7 +18912,7 @@ Source: (CCP p453-454 Table 26-1).
 | **Tissue** | Patient's unfixed frozen biopsy | Animal (monkey) oral or esophageal mucosa |
 | **Reagent** | Fluorescein-labeled antihuman IgG, IgA, IgM, fibrin, C3 | Patient's serum, then fluorescein-labeled antihuman serum |
 | **Detects** | Bound immunoreactants in tissue | Circulating antibodies |
-| **Source** | CCP p452 | CCP p452-p454 |
+| **Source** | CCP p452 | CCP p452-454 |
 
 ### Stomatitis Medicamentosa vs Stomatitis Venenata
 
@@ -18928,7 +18928,7 @@ Source: (CCP p453-454 Table 26-1).
 
 ### Remember
 
-- First reported in 1894; the term chronic desquamative gingivitis was coined by Prinz in 1932 for intense erythema, desquamation and ulceration of free and attached gingiva (CCP Reference, p451; ECP Reference, p249).
+- First reported in 1894; the term chronic desquamative gingivitis was coined by Prinz in 1932 for intense erythema, desquamation and ulceration of free and attached gingiva (CCP p451; ECP p249).
 - McCarthy et al. (1960): not a specific disease but a gingival response to a variety of conditions (CCP p451).
 - About 50% are localized to the gingiva; about 75% have a dermatologic genesis, and cicatricial pemphigoid plus lichen planus are over 95% of those; cause not found in up to one third (CCP p451).
 - Diagnosis: history, examination (distribution, Nikolsky's sign), perilesional incisional biopsy avoiding ulcers, bisected: 10% buffered formalin for H&E and Michel's buffer (pH 7.0) for immunofluorescence (CCP p452).
@@ -19149,7 +19149,7 @@ No past question papers are available; wordings are predicted from **CCP Referen
 | **IIF** | Positive in at least 90%; titers track activity | Rare (under 25%) |
 | **Mortality / eyes** | 10% mortality | Eyes: symblepharon, blindness |
 | **Management** | Immediate dermatologist referral | Dentist with ophthalmologist |
-| **Source** | CCP p453, p461-p464 | CCP p453, p459-p461 |
+| **Source** | CCP p453, p461-464 | CCP p453, p459-461 |
 
 ### Reticular vs Erosive Oral Lichen Planus
 
@@ -19158,7 +19158,7 @@ No past question papers are available; wordings are predicted from **CCP Referen
 | **Symptoms** | Asymptomatic | Painful |
 | **Look** | Bilateral interlacing white lines | Atrophic, red, ulcerated areas bordered by white striae |
 | **Treatment** | None; follow up 6-12 months | High-potency topical steroids, tacrolimus |
-| **Source** | CCP p456, p458 | CCP p457-p458 |
+| **Source** | CCP p456, p458 | CCP p457-458 |
 
 ### In simple words
 
@@ -19166,8 +19166,8 @@ The skin is held down by glue. In pemphigoid the whole sheet comes off its base,
 
 ### Remember
 
-- Oral lichen planus: 0.1% to 4% of the population; middle-aged and older women, 2:1; cutaneous LP in about one third of dental patients with oral LP (CCP Reference, p456).
-- Up to 10% of oral LP is confined to the gingiva (CCP p457); ECP: 8-10% (ECP Reference, p251); four gingival patterns: keratotic, erosive or ulcerative, vesicular or bullous, atrophic (CCP p457).
+- Oral lichen planus: 0.1% to 4% of the population; middle-aged and older women, 2:1; cutaneous LP in about one third of dental patients with oral LP (CCP p456).
+- Up to 10% of oral LP is confined to the gingiva (CCP p457); ECP: 8-10% (ECP p251); four gingival patterns: keratotic, erosive or ulcerative, vesicular or bullous, atrophic (CCP p457).
 - LP histology: hyperkeratosis or parakeratosis, hydropic basal degeneration, bandlike T-cell infiltrate, sawtooth rete ridges, Civatte (colloid) bodies; DIF: shaggy fibrillar fibrin at BMZ; IIF negative (CCP p457-458).
 - Malignant change in oral LP estimated at 0.4% to 5.6%, though disputed (CCP p458).
 - Bullous pemphigoid antigens BP1 (230 kD) and BP2 (180 kD); DIF positive 90-100%, IIF 40-70% (CCP p459).
@@ -19347,7 +19347,7 @@ Source: (ECP p251-252 Table 22.1). ECP general histology: thin atrophic epitheli
 | **IgA pattern** | Linear at BMZ | Granular, dermal papillae |
 | **Association** | ACE inhibitors (drug-induced) | Celiac disease |
 | **Treatment** | Sulfones, dapsone, prednisone 10-30 mg | Gluten-free diet, dapsone |
-| **Source** | CCP p465 | CCP p465-p466 |
+| **Source** | CCP p465 | CCP p465-466 |
 
 ### Discoid (Chronic Cutaneous) vs Subacute Cutaneous Lupus
 
@@ -19356,7 +19356,7 @@ Source: (ECP p251-252 Table 22.1). ECP general histology: thin atrophic epitheli
 | **Scarring, atrophy** | Yes | No |
 | **Systemic features** | Usually none | Arthralgia, fever, malaise in up to 50% |
 | **Serology** | IIF usually negative (Table 26-1) | Ro 80%, ANA 60-90%, RF 30%, anti-RNP 10% |
-| **Source** | CCP p466-p467 | CCP p467 |
+| **Source** | CCP p466-467 | CCP p467 |
 
 ### In simple words
 
@@ -19364,7 +19364,7 @@ They look alike on the gum, so you send two pieces: one for the ordinary microsc
 
 ### Remember
 
-- Chronic ulcerative stomatitis (first reported 1990): women in the fourth decade; DIF shows stratified epithelium-specific ANA (speckled nuclear IgG in basal cells); hydroxychloroquine 200-400 mg/day (CCP Reference, p464-465).
+- Chronic ulcerative stomatitis (first reported 1990): women in the fourth decade; DIF shows stratified epithelium-specific ANA (speckled nuclear IgG in basal cells); hydroxychloroquine 200-400 mg/day (CCP p464-465).
 - Linear IgA disease: women; ACE inhibitors may trigger it; oral involvement 50-100%; linear IgA at BMZ; sulfones and dapsone, prednisone 10-30 mg/day, or tetracycline 2 g with nicotinamide 1.5 g/day (CCP p465).
 - Dermatitis herpetiformis: young adults 20-30, slight male predilection; skin sign of celiac disease (about 25% of celiac patients); IgA at dermal papillae; gluten-free diet and dapsone (CCP p465-466).
 - SLE: women 10:1; malar butterfly rash; oral ulcers 36%; lichen planus-like plaques 4%; ANA over 95% (CCP p466).
@@ -19588,7 +19588,7 @@ A pocket is a sulcus that has become too deep, like a trouser pocket whose botto
 
 ### Remember
 
-- Periodontal pocket = a pathologically deepened gingival sulcus; one of the most important clinical features of periodontal disease (CCP Reference, p474). ECP: "Pocket can be defined as deepening of the gingival sulcus" (ECP Reference, p255).
+- Periodontal pocket = a pathologically deepened gingival sulcus; one of the most important clinical features of periodontal disease (CCP p474). ECP: "Pocket can be defined as deepening of the gingival sulcus" (ECP p255).
 - Sulcus deepens by coronal movement of the gingival margin, apical displacement of the gingival attachment, or both (CCP p474).
 - Two main types: gingival pocket (pseudopocket, no destruction of supporting tissues) and periodontal pocket (true or absolute, with destruction); ECP adds a combined pocket (CCP p474; ECP p255).
 - Relation to bone: suprabony (base coronal to bone, horizontal loss) versus intrabony (base apical to bone, vertical or angular loss) (CCP p475).
@@ -19808,7 +19808,7 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 | **Length / form** | Shortened to 50-100 um | Epithelial buds and cords projecting into connective tissue, may extend farther apically |
 | **Degeneration** | Usually less severe; cells may be well formed | Most severe; vacuolar degeneration, vesicles, necrosis, ulceration |
 | **Needs healthy cells** | Yes, to migrate along the root | Not applicable |
-| **Source** | CCP p477-p478 | CCP p478 |
+| **Source** | CCP p477-478 | CCP p478 |
 
 ### Chronic vs Aggressive Periodontitis: Pocket Epithelium
 
@@ -19824,7 +19824,7 @@ The wall of a pocket is an open sore the size of your palm if you add up all the
 
 ### Remember
 
-- Pocket formation starts as an inflammatory change in the connective tissue wall of the sulcus; collagen just apical to the junctional epithelium is destroyed (CCP Reference, p476).
+- Pocket formation starts as an inflammatory change in the connective tissue wall of the sulcus; collagen just apical to the junctional epithelium is destroyed (CCP p476).
 - Two mechanisms of collagen loss: extracellular collagenases and other matrix metalloproteinases (from fibroblasts, PMNs, macrophages), and fibroblast phagocytosis of collagen fibers at the ligament-cementum interface (CCP p476).
 - Apical cells of the junctional epithelium proliferate along the root as fingerlike projections two or three cells thick; the coronal portion detaches (CCP p476).
 - When PMNs reach about 60% or more of the junctional epithelium by volume, it loses cohesiveness and detaches from the tooth (CCP p476).
@@ -20034,7 +20034,7 @@ In the pocket, breaking and mending go on at the same time. If mending wins on t
 
 ### Remember
 
-- A pocket is a chronic inflammatory lesion constantly undergoing repair; complete healing does not occur because bacterial attack persists (CCP Reference, p481).
+- A pocket is a chronic inflammatory lesion constantly undergoing repair; complete healing does not occur because bacterial attack persists (CCP p481).
 - Edematous wall: bluish red, soft, spongy, friable, smooth and shiny; fibrotic wall: firm and pink; they are opposite extremes of one process (CCP p481).
 - Pocket contents: microorganisms and products, gingival fluid, food remnants, salivary mucin, desquamated epithelial cells, leukocytes; plaque-covered calculus projects from the tooth (CCP p482; ECP p260).
 - Pus is only a secondary sign: it is not an indication of pocket depth or severity of destruction (CCP p482).
@@ -20284,7 +20284,7 @@ The disease is not a slow, even slide. It sleeps and wakes, at one tooth and not
 
 ### Remember
 
-- Disease activity concept: pockets pass through episodic bursts of exacerbation followed by remission; quiescence has reduced inflammation and little or no bone or attachment loss (CCP Reference, p484-485).
+- Disease activity concept: pockets pass through episodic bursts of exacerbation followed by remission; quiescence has reduced inflammation and little or no bone or attachment loss (CCP p484-485).
 - Active periods: bleeding spontaneously or on probing, more gingival exudate, thin ulcerated pocket epithelium, plasma cells and/or PMNs, motile organisms and spirochetes (CCP p485).
 - Site specificity: destruction occurs on a few teeth, or some aspects of some teeth, at a time (CCP p485).
 - Pulp involvement occurs through the apical foramen or lateral canals after spread through the PDL; atrophic and inflammatory pulp changes (CCP p485).
@@ -20482,7 +20482,7 @@ CCP gives no drug doses in this chapter; it records only the microscopic and mic
 | **Site** | Lateral root; pocket wall | Lateral root surface, mandibular canine-premolar area |
 | **Symptoms** | Pus at the centre; acute inflammatory reaction around it | Usually asymptomatic; may be a tender swelling |
 | **Radiograph** | Radiolucent area | Radiolucent area bordered by a radiopaque line; not distinguishable from abscess |
-| **Source** | CCP p486-p489 | CCP p489 |
+| **Source** | CCP p486-489 | CCP p489 |
 
 ### Acute vs Chronic Periodontal Abscess
 
@@ -20498,7 +20498,7 @@ An abscess is a pocket with the door shut and the party still going on inside. O
 
 ### Remember
 
-- Periodontal abscess = localized purulent inflammation in the periodontal tissues; also called lateral or parietal abscess (CCP Reference, p486; ECP Reference, p263).
+- Periodontal abscess = localized purulent inflammation in the periodontal tissues; also called lateral or parietal abscess (CCP p486; ECP p263).
 - Gingival abscess: localized in the gingiva, caused by injury to the outer surface, not involving supporting structures; may occur with or without a pocket (CCP p486).
 - Five ways of formation (CCP): extension from a pocket, lateral extension into the pocket wall with poor drainage, tortuous pocket cul-de-sac, incomplete calculus removal sealing the orifice, trauma or endodontic perforation (CCP p488).
 - Location classification: abscess in supporting tissues along the lateral root (sinus through bone) and abscess in the soft tissue wall of a deep pocket (CCP p488-489).
@@ -20685,7 +20685,7 @@ Plaque reaches only so far, like the heat of a small fire. It melts the bone clo
 
 ### Remember
 
-- Bone destruction is responsible for tooth loss; alveolar bone height and density are held by an equilibrium between formation and resorption (CCP Reference, p492; ECP Reference, p266).
+- Bone destruction is responsible for tooth loss; alveolar bone height and density are held by an equilibrium between formation and resorption (CCP p492; ECP p266).
 - The level of bone reflects past pathologic experience; pocket-wall soft tissue reflects the present: bone loss does not necessarily match pocket depth, ulceration or pus (CCP p492).
 - Most common cause of bone destruction: extension of inflammation from the marginal gingiva; the inflammatory invasion of the bone surface marks the transition from gingivitis to periodontitis (CCP p492; ECP p267).
 - Interproximal pathway: gingiva to bone (through vessel channels in the septal crest) to PDL, or less commonly gingiva directly to PDL; facial and lingual: along the outer periosteum into bone (CCP p493; ECP p267).
@@ -20893,7 +20893,7 @@ No past papers are available. Predicted questions, plus the ECP MCQ stem on reso
 | **Process** | Solubilization of the mineral phase | Dissolution of the organic matrix |
 | **Agents** | Hydrogen ions via electrogenic transport; carbonic anhydrase | ROS, cysteine proteases (cathepsin B, L, K), metalloproteinases |
 | **Site** | Extracellular, under the ruffled border | Extracellular |
-| **Source** | ECP p270-p271 | ECP p271-p272 |
+| **Source** | ECP p270-271 | ECP p271-272 |
 
 ### In simple words
 
@@ -20901,11 +20901,11 @@ Bone is not worn away, it is taken away by cells that someone has called. The ge
 
 ### Remember
 
-- Bone destruction factors are bacterial and host mediated: plaque products induce osteoclast differentiation and act on osteoblasts, reducing their action and number (CCP Reference, p496).
+- Bone destruction factors are bacterial and host mediated: plaque products induce osteoclast differentiation and act on osteoblasts, reducing their action and number (CCP p496).
 - Host mediators in vitro: prostaglandins and precursors, IL-1 alpha and beta, TNF-alpha; PGE2 over a bone surface induces resorption with few osteoclasts (CCP p497).
 - NSAIDs (flurbiprofen, ibuprofen) inhibit PGE2, slowing bone loss in dogs and humans; the effect rebounds 6 months after stopping (CCP p497).
 - Bone formation also occurs next to active resorption: buttressing bone formation; bone loss results from predominance of resorption over formation (CCP p497).
-- ECP: three events: osteoblast stimulation, osteoclast formation and activation (RANK/RANKL/OPG), osteoclastic resorption in two extracellular steps (ECP Reference, p269-272).
+- ECP: three events: osteoblast stimulation, osteoclast formation and activation (RANK/RANKL/OPG), osteoclastic resorption in two extracellular steps (ECP p269-272).
 - ECP plaque-product pathways: direct action on progenitors, direct noncellular action on bone, gingival cell mediators, direct chemical action, cofactors (ECP p268-269).
 - Osteoprotegerin is a decoy receptor that blocks osteoclast formation (ECP p270, p268).
 - Aim of therapy: eliminate inflammation so constructive tendencies predominate (CCP p497).
@@ -21057,7 +21057,7 @@ No past papers are available; wording below is predicted except where an ECP que
 | --- | --- | --- |
 | **Change** | Compression and tension of PDL, osteoclasis, necrosis; funnel-shaped crestal widening if persistent | Aggravated destruction; bizarre bone patterns |
 | **Reversibility** | Reversible if forces removed | Depends on removing inflammation and forces |
-| **Source** | CCP p497-p498 | CCP p498 |
+| **Source** | CCP p497-498 | CCP p498 |
 
 ### In simple words
 
@@ -21065,7 +21065,7 @@ The final shape depends on how thick the wall was to begin with. A thin one goes
 
 ### Remember
 
-- Trauma from occlusion alone: increased compression and tension of the PDL, increased osteoclasis, necrosis of PDL and bone; reversible if forces are removed; persistent trauma gives funnel-shaped widening of the crestal PDL and angular crest (CCP Reference, p497-498; ECP Reference, p269).
+- Trauma from occlusion alone: increased compression and tension of the PDL, increased osteoclasis, necrosis of PDL and bone; reversible if forces are removed; persistent trauma gives funnel-shaped widening of the crestal PDL and angular crest (CCP p497-498; ECP p269).
 - With inflammation, trauma from occlusion aggravates bone destruction and gives bizarre bone patterns (CCP p498).
 - Glickman's bone factor: all periodontal disease has a systemic component; its nature, not presence, influences severity (CCP p498).
 - Osteoporosis: shared risk factors with periodontitis; relationship suggested (Groen et al., 1968) but final proof lacking; skeletal disorders (hyperparathyroidism, leukemia, Langerhans cell histiocytosis) may cause bone loss (CCP p498).
@@ -21121,7 +21121,7 @@ Effect of facial plate thickness on pattern of bone loss: thin plate gives horiz
 
 *Periodontal Diseases*
 
-> **Key point:** Defect shape decides treatment: the number of osseous walls remaining is the classification most helpful in judging the likelihood of repair after periodontal treatment (ECP MCQ answer b, ECP p276-p277), and only surgical exposure shows it (CCP p500).
+> **Key point:** Defect shape decides treatment: the number of osseous walls remaining is the classification most helpful in judging the likelihood of repair after periodontal treatment (ECP MCQ answer b, ECP p276-277), and only surgical exposure shows it (CCP p500).
 
 ### Likely questions
 
@@ -21259,7 +21259,7 @@ CCP gives defect proportions rather than author classifications (craters 35.2% a
 | **Walls** | One | Two | Three |
 | **Example** | Distal wall only (lateral incisor) | Distal and lingual (Figure 28-16B) | Distal, lingual, facial (Figure 28-16A) |
 | **Typical site** | - | Interdental (circumferential) | Mesial of upper and lower molars |
-| **Source** | CCP p500-p502 | CCP p500-p502 | CCP p502; ECP p274 |
+| **Source** | CCP p500-502 | CCP p500-502 | CCP p502; ECP p274 |
 
 ### In simple words
 
@@ -21267,7 +21267,7 @@ Snow can melt evenly across the roof or make a hole in one place. Horizontal los
 
 ### Remember
 
-- Horizontal bone loss is the most common pattern: height reduced, margin roughly perpendicular to the tooth (CCP Reference, p499; ECP Reference, p274).
+- Horizontal bone loss is the most common pattern: height reduced, margin roughly perpendicular to the tooth (CCP p499; ECP p274).
 - Vertical (angular) defects run obliquely, leaving a trough alongside the root with the base apical to surrounding bone; intrabony pockets always have an underlying angular defect (CCP p500).
 - Classified by number of walls: one (hemiseptum), two, three (intrabony), and combined (more walls apically than occlusally) (CCP p500-502; ECP p274).
 - Surgical exposure is the only sure way to determine defect configuration; radiographs are not reliable and facial and lingual defects are not seen (CCP p500; ECP p273).
@@ -21403,7 +21403,7 @@ ECP shows a **grade II** involvement in its figure of mandibular first and secon
 |---|---|---|
 | Plaque | Same etiology as progressive periodontal disease | CCP p503 |
 | Trauma from occlusion | **Controversial**: some assign a key role (furcations sensitive to excessive forces); others say plaque inflammation and edema extrude the tooth, which then becomes traumatized and sensitive; suspected when there are craterlike or angular defects, especially when destruction is **localized to one root** | CCP p503; ECP p275 |
-| Enamel projections into the furcation | In about **13%** of multirooted teeth | CCP p503-p504; ECP p275 |
+| Enamel projections into the furcation | In about **13%** of multirooted teeth | CCP p503-504; ECP p275 |
 | Proximity of the furcation to the CEJ | In about **75%** of furcation-involvement cases | CCP p504 |
 | Accessory pulpal canals | May extend pulpal inflammation to the furcation; explore when mesial and distal bone retain normal height | CCP p504; ECP p275 |
 
@@ -21648,7 +21648,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Bone height** | Normal | Reduced by marginal inflammation |
 | **Attachment level and pockets** | No change; no pocket | Periodontitis already present |
 | **Examples** | High filling, prosthesis, drifting, orthodontic movement | Periodontitis; systemic disorders (experimental) |
-| **Source** | CCP p508; ECP p136 | CCP p508-p509; ECP p136 |
+| **Source** | CCP p508; ECP p136 | CCP p508-509; ECP p136 |
 
 ### Acute vs Chronic Trauma from Occlusion
 
@@ -21666,7 +21666,7 @@ If you hit a tent pole too hard its ropes stretch and it wobbles. It is not the 
 
 ### Remember
 
-- The periodontium accommodates the forces exerted on the crown: this is its adaptive capacity; it varies between persons and in the same person at different times (CCP Reference, p507; ECP Reference, p135).
+- The periodontium accommodates the forces exerted on the crown: this is its adaptive capacity; it varies between persons and in the same person at different times (CCP p507; ECP p135).
 - Four factors decide the effect of occlusal force: magnitude, direction, duration and frequency (CCP p507; ECP p135).
 - Lateral (horizontal) and torque (rotational) forces are more likely to injure the periodontium; constant pressure is more injurious than intermittent force (CCP p507; ECP p135).
 - Trauma from occlusion (TFO) is the tissue injury, not the occlusal force; an occlusion that produces the injury is a traumatic occlusion (CCP p507; ECP p136).
@@ -21865,7 +21865,7 @@ No past question papers are available. The only repeated ECP stem here is "Write
 | **Slight force** | PDL widened; bone resorbed; vessels numerous but small | PDL fibers elongated; bone apposed; vessels enlarged |
 | **Severe force** | Compression, hyalinization, necrosis; surface resorption | Widening, thrombosis, hemorrhage, tearing; bone resorption |
 | **Extreme** | Root forced on bone: necrosis, undermining resorption | -- |
-| **Source** | CCP p509-p510; ECP p138 | CCP p509-p510; ECP p138 |
+| **Source** | CCP p509-510; ECP p138 | CCP p509-510; ECP p138 |
 
 ### Central vs Peripheral Buttressing Bone
 
@@ -21881,7 +21881,7 @@ First the ropes are hurt, then the body mends them, and if the blows go on it ma
 
 ### Remember
 
-- Tissue response occurs in three stages: injury, repair, adaptive remodeling of the periodontium (CCP Reference, p509; ECP Reference, p137).
+- Tissue response occurs in three stages: injury, repair, adaptive remodeling of the periodontium (CCP p509; ECP p137).
 - A tooth rotates around a fulcrum, at the junction of the middle and apical thirds of the clinical root in a single-rooted tooth, creating pressure and tension zones (CCP p509).
 - Slight pressure gives resorption and a widened PDL; slight tension gives PDL fiber elongation and bone apposition (CCP p509; ECP p138).
 - Greater pressure: compression, hyalinization, necrosis; vascular stasis within 30 minutes; undermining resorption if the root is forced against bone (CCP p509-510).
@@ -22073,7 +22073,7 @@ The conflicting results are probably due to the different methods used (CCP p513
 | **Angular defects and infrabony pockets** | Seen at traumatized teeth | Often at teeth not affected by TFO |
 | **Explanation** | Zone of irritation and zone of co-destruction | Subgingival plaque level of neighbor teeth; bone volume around roots |
 | **Support** | -- | Prichard (1965), Manson (1976) |
-| **Source** | ECP p139 | ECP p139-p140 |
+| **Source** | ECP p139 | ECP p139-140 |
 
 ### Eastman vs Gothenburg Experimental Groups (CCP)
 
@@ -22092,8 +22092,8 @@ The old quarrel is whether shaking the pole helps the fire to spread. Force alon
 
 ### Remember
 
-- Trauma from occlusion does not cause pockets or gingivitis and does not increase gingival fluid flow; the marginal gingiva is unaffected because its blood supply is not affected (CCP Reference, p513).
-- While inflammation is confined to the gingiva it is not affected by occlusal forces; once it extends into the supporting tissues it enters the zone of co-destruction (Glickman) (CCP p513; ECP Reference, p139).
+- Trauma from occlusion does not cause pockets or gingivitis and does not increase gingival fluid flow; the marginal gingiva is unaffected because its blood supply is not affected (CCP p513).
+- While inflammation is confined to the gingiva it is not affected by occlusal forces; once it extends into the supporting tissues it enters the zone of co-destruction (Glickman) (CCP p513; ECP p139).
 - Glickman: TFO alters the pathway of inflammation into the PDL, giving angular defects and infrabony pockets; Waerhaug refuted this (ECP p139-140).
 - Eastman group (squirrel monkeys) found no extra attachment loss; Gothenburg group (beagle dogs, severe inflammation, 1 year) found increased destruction (CCP p513).
 - Removing TFO reverses bone loss substantially except in the presence of periodontitis; inflammation inhibits regeneration (CCP p513).
@@ -22267,7 +22267,7 @@ Teeth stand in a balance of pushes, like people leaning on each other in a bus. 
 
 ### Remember
 
-- Pathologic migration is tooth displacement when the balance of factors that maintain physiologic tooth position is disturbed by periodontal disease (CCP Reference, p514; ECP Reference, p140).
+- Pathologic migration is tooth displacement when the balance of factors that maintain physiologic tooth position is disturbed by periodontal disease (CCP p514; ECP p140).
 - It is common, may be an early sign of disease, and occurs most frequently in the anterior region; teeth move in any direction with mobility and rotation (CCP p514; ECP p140).
 - Migration in the occlusal or incisal direction is termed extrusion (CCP p514; ECP p140).
 - Two major factors maintain tooth position: health and height of the periodontium, and the forces on the teeth, including lips, cheeks and tongue (CCP p514; ECP p140).
@@ -22484,7 +22484,7 @@ The jaw is a swing hung from two hinges and moved by strong ropes. Centric relat
 
 ### Remember
 
-- The masticatory system = temporomandibular joints (TMJs), masticatory muscles, teeth in occlusion, and the neurologic and vascular supplies supporting all of them (CCP Reference, p520).
+- The masticatory system = temporomandibular joints (TMJs), masticatory muscles, teeth in occlusion, and the neurologic and vascular supplies supporting all of them (CCP p520).
 - Research suggests masticatory system disorders are many varied conditions with multiple possible contributing factors, not different manifestations of a single disease or syndrome (CCP p520).
 - TMJ: head of the condyle in the articular fossa of the temporal bone; a compound joint with two joint cavities because the articular disc of dense connective tissue lies between them; capable of hinging (rotation) and gliding (translation) (CCP p520).
 - Articular surfaces are fibrous connective tissue (resistant to breakdown, capable of repair); the biconcave disc compensates for the opposing convexities of the bone surfaces (CCP p520).
@@ -22696,7 +22696,7 @@ No past question papers were available for this topic. **ECP Reference** has no 
 | **On opening** | Reduces onto the condyle with a click | Stays anterior: no reduction |
 | **Opening** | Click at some stage of opening | Limited; disc further misshapen in translation |
 | **Sounds** | Reciprocal click on opening and closing | History of sounds; may be silent now |
-| **Source** | CCP p524 | CCP p524-p525 |
+| **Source** | CCP p524 | CCP p524-525 |
 
 ### Bruxism vs Clenching
 
@@ -22722,7 +22722,7 @@ A door that is slammed, or used all night, wears out its hinge. Clenching is usi
 
 ### Remember
 
-- Pure rotation of up to approximately 25 mm (anterior teeth about 20 to 25 mm apart) occurs before condylar translation is required to continue to maximal opening; rotation occurs in the inferior joint space, translation in the superior joint space (CCP Reference, p523).
+- Pure rotation of up to approximately 25 mm (anterior teeth about 20 to 25 mm apart) occurs before condylar translation is required to continue to maximal opening; rotation occurs in the inferior joint space, translation in the superior joint space (CCP p523).
 - In combined translation/rotation the axis of rotation of each condyle changes as the condyle translates down the eminence to a position inferior to its fossa (CCP p523).
 - Acute trauma (blow, accident, a long dental appointment) can start a chronic condition; chronic trauma is any experience that repeatedly exceeds the tolerance of the structure (CCP p523).
 - Less correlation exists between static references such as class of malocclusion and masticatory system disorders than when functional or extrafunctional occlusal forces exceed tolerance (CCP p524).
@@ -22919,7 +22919,7 @@ The pain can be in one house and the fault in the next, since they share one lin
 
 ### Remember
 
-- Discomfort of masticatory system disorders falls under orofacial pain; pain associated with TMJ dysfunction is most frequently muscular in origin (CCP Reference, p525).
+- Discomfort of masticatory system disorders falls under orofacial pain; pain associated with TMJ dysfunction is most frequently muscular in origin (CCP p525).
 - A survey of 45,700 American households found 22% had experienced some type of orofacial pain in the previous 6 months (CCP p525).
 - Box 30-1 (American Academy of Orofacial Pain): intracranial, primary headache, neurogenic, intraoral, temporomandibular, associated structures, and Axis II mental disorders (CCP p526).
 - Dental and periodontal pain must be differentiated from heart attack, sinus pain and myofascial pain (CCP p525).
@@ -23176,7 +23176,7 @@ First ask, then feel, then watch it move, and take pictures only when the answer
 
 ### Remember
 
-- History and interview: open-ended; standard forms may need questions on painful or limited jaw movement, joint noise and muscle symptoms, documented for timing, duration, frequency and relation to trauma (CCP Reference, p526).
+- History and interview: open-ended; standard forms may need questions on painful or limited jaw movement, joint noise and muscle symptoms, documented for timing, duration, frequency and relation to trauma (CCP p526).
 - Clinical examination has seven parts: range of motion, auscultation and palpation of each TMJ, load testing, muscle palpation, soft tissue evaluation, periodontal and dental examination, complete occlusal analysis with accurately mounted models (CCP p527).
 - Average maximal opening is about 50 mm; less than 40 mm suggests limitation; lateral excursions about 9 mm; protrusion about 7 mm (CCP p527).
 - Deviation from a straight path of opening and closing suggests an intracapsular disorder or masticatory muscle incoordination (CCP p527).
@@ -23435,7 +23435,7 @@ Chronic periodontitis is rust on a bridge: slow, painless and in step with the d
 
 ### Remember
 
-- Chronic periodontitis (formerly adult or slowly progressive periodontitis) is the most prevalent form of periodontitis; generally slowly progressing, but diabetes, smoking or stress may make progression more aggressive (CCP Reference, p534; ECP Reference, p278).
+- Chronic periodontitis (formerly adult or slowly progressive periodontitis) is the most prevalent form of periodontitis; generally slowly progressing, but diabetes, smoking or stress may make progression more aggressive (CCP p534; ECP p278).
 - Definition quoted by both books: an infectious disease resulting in inflammation within the supporting tissues of the teeth, progressive attachment loss and bone loss (CCP p534; ECP p278).
 - Pocket formation is usually a sequela unless gingival recession accompanies attachment loss, in which case pockets may stay shallow (CCP p534).
 - Site-specific disease: localized when less than 30% of sites show attachment and bone loss; generalized when 30% or more (CCP p536); ECP says more than 30% (ECP p280).
@@ -23644,7 +23644,7 @@ It may go down like a slope, like stairs, or like a building where the lights go
 
 ### Remember
 
-- Chronic periodontitis is usually painless, so patients may be unaware; a negative answer to Are you in pain does not exclude it (CCP Reference, p537).
+- Chronic periodontitis is usually painless, so patients may be unaware; a negative answer to Are you in pain does not exclude it (CCP p537).
 - Symptoms: gums bleeding when brushing or eating, spaces from tooth movement, loose teeth; occasional pain from exposed sensitive roots, dull radiating jaw pain, food impaction discomfort, gingival tenderness or itchiness (CCP p537; ECP p279).
 - Patients appear to have the same susceptibility to plaque-induced chronic periodontitis throughout life; onset at any time, clinically significant in the mid-30s or later (CCP p537).
 - Progression is not equal at all sites: some remain static, rapid lesions occur most often interproximally and where plaque control is difficult (CCP p537).
@@ -23873,7 +23873,7 @@ The more switches are on, dirt, sugar, smoke, stress and genes, the brighter it 
 
 ### Remember
 
-- Plaque at the dentogingival junction is the primary initiating agent; attachment and bone loss go with more gram-negative organisms, especially the red complex (CCP Reference, p537-538).
+- Plaque at the dentogingival junction is the primary initiating agent; attachment and bone loss go with more gram-negative organisms, especially the red complex (CCP p537-538).
 - Specific plaque hypothesis: increased proportions of the red complex and perhaps other organisms precipitate attachment and bone loss; the specific bacteria causing infection in an individual are unknown (CCP p538).
 - Calculus is the most important plaque-retentive factor; others: subgingival and overhanging restoration margins, subgingival caries, exposed furcations, crowding and malalignment, root grooves and concavities (CCP p538).
 - Diabetes (type 2 is 90% of diabetic patients) increases severity and extent; uncontrolled type 1 may also increase destruction (CCP p538).
@@ -24088,7 +24088,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Pocket** | Not a feature | No conventional deep pocket; recession |
 | **Pain, bleeding** | Present | Present |
 | **Advanced result** | Confined to gingiva | Mobility and tooth loss |
-| **Source** | CCP p540-p541 | CCP p541; ECP p292 |
+| **Source** | CCP p540-541 | CCP p541; ECP p292 |
 
 ### Non-AIDS Type vs AIDS-Associated NUP
 
@@ -24098,7 +24098,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Rate** | Not stated | May lose over 90% attachment and 10 mm bone in 3 to 6 months |
 | **Soft tissue necrosis** | Papilla and margin | Large areas, bone exposure and sequestration |
 | **Extension** | Interdental craters | Vestibule and palate: necrotizing ulcerative stomatitis |
-| **Source** | ECP p292-p293 | CCP p542; ECP p293 |
+| **Source** | ECP p292-293 | CCP p542; ECP p293 |
 
 ### In simple words
 
@@ -24106,7 +24106,7 @@ In NUG the tips of the gum die, and in NUP the fire has reached the beams. When 
 
 ### Remember
 
-- NUP may be an extension of NUG into the periodontal structures with attachment and bone loss, but the two may be different diseases; no evidence so far proves progression or a single disease entity (CCP Reference, p540). ECP states directly that NUP results from extension of NUG (ECP Reference, p292).
+- NUP may be an extension of NUG into the periodontal structures with attachment and bone loss, but the two may be different diseases; no evidence so far proves progression or a single disease entity (CCP p540). ECP states directly that NUP results from extension of NUG (ECP p292).
 - NUP was adopted as a classification at the 1989 World Workshop, replacing the 1986 term necrotizing ulcerative gingivoperiodontitis; in 1999 NUG and NUP became separate diagnoses under necrotizing ulcerative periodontal diseases (CCP p541).
 - Distinguishing feature from NUG: periodontal attachment and bone loss, typically deep interdental osseous craters (CCP p541; ECP p292).
 - Conventional deep pockets are not found, because the ulcerative necrotizing lesion destroys the marginal epithelium and connective tissue, giving recession (CCP p541; ECP p292).
@@ -24274,7 +24274,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Typical group** | Soldiers, military personnel | Children aged 2 to 14 in Colombia |
 | **Mechanism** | Raised cortisol suppresses immunity | Impaired phagocytosis, cell-mediated immunity, complement, antibody, cytokines |
 | **Extreme outcome** | Noma-like lesions in rats given cortisone with injury | Noma with bone sequestration |
-| **Source** | CCP p543-p544 | CCP p544 |
+| **Source** | CCP p543-544 | CCP p544 |
 
 ### In simple words
 
@@ -24282,7 +24282,7 @@ It needs three things together: certain germs, tired guards and an empty stomach
 
 ### Remember
 
-- The etiology of NUP has not been determined, although a mixed fusiform-spirochete flora appears to play a key role; bacteria alone are not responsible, so host factors may be necessary (CCP Reference, p542).
+- The etiology of NUP has not been determined, although a mixed fusiform-spirochete flora appears to play a key role; bacteria alone are not responsible, so host factors may be necessary (CCP p542).
 - Murray et al.: HIV NUP has more Candida albicans and classic periodontal pathogens but low or variable spirochetes, like chronic periodontitis (CCP p543).
 - Cobb et al.: flora very similar to NUG; spirochetes in 87.5%, yeasts in 65.6%, herpeslike viruses in 56.5% of specimens (CCP p543).
 - Immune defects linked to NUP: impaired T-cell function and ratios in HIV, depressed PMN phagocytosis and killing, congenital immunodeficiency (CCP p543).
@@ -24440,7 +24440,7 @@ If the weeds come back because nobody pulled them, that is recurrence. If the ga
 
 ### Remember
 
-- Refractory periodontitis (AAP definition): those cases which do not respond to any treatment provided, whatever the thoroughness or frequency (ECP Reference, p293).
+- Refractory periodontitis (AAP definition): those cases which do not respond to any treatment provided, whatever the thoroughness or frequency (ECP p293).
 - Recurrent periodontitis: disease returns after remission because of inadequate plaque control by the patient or clinician (ECP p293).
 - Risk factors: abnormal host response, resistant pathogenic strains, failure to eliminate plaque-retentive factors; smoking and systemic disease may give generalized unresponsive lesions (ECP p293).
 - Haffajee et al. (1988) described three microbial complexes in refractory cases (ECP p294).
@@ -24608,7 +24608,7 @@ In these patients the gums tell a story about the whole body. Milk teeth lost to
 
 ### Remember
 
-- Severe periodontitis is seen in patients with defective numbers of neutrophils or defective neutrophil function (ECP Reference, p294).
+- Severe periodontitis is seen in patients with defective numbers of neutrophils or defective neutrophil function (ECP p294).
 - Six conditions: Papillon-Lefevre, Chediak-Higashi and Down syndromes, hypophosphatasia, neutropenia, leukocyte adhesion deficiency (ECP p294).
 - Papillon-Lefevre: autosomal recessive triad of calcification of dura, palmar-plantar hyperkeratosis, prepubertal destruction of alveolar bone (ECP p295).
 - Chediak-Higashi: defects in both neutrophils and monocytes; photophobia, recurrent infections, oral ulceration, rapidly destructive periodontitis (ECP p295).
@@ -24808,7 +24808,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Plaque and calculus** | Minimal; rarely calculus | Abundant |
 | **Bone defects** | Wider, angular, arc-shaped | Horizontal or vertical |
 | **Familial aggregation** | Characteristic | No clear determinants |
-| **Source** | CCP p546-p549 | CCP p535-p539 |
+| **Source** | CCP p546-549 | CCP p535-539 |
 
 ### In simple words
 
@@ -24816,8 +24816,8 @@ It takes the first molars and the front teeth and leaves the rest, in a teenager
 
 ### Remember
 
-- Aggressive periodontitis generally affects systemically healthy individuals under 30 years; it is distinguished from chronic periodontitis by age of onset, rapid progression, subgingival flora, altered host immune response and familial aggregation (CCP Reference, p546).
-- Localized aggressive periodontitis (LAP) was localized juvenile periodontitis (LJP); generalized aggressive periodontitis (GAP) covers generalized juvenile and rapidly progressive periodontitis (CCP p546; ECP Reference, p284).
+- Aggressive periodontitis generally affects systemically healthy individuals under 30 years; it is distinguished from chronic periodontitis by age of onset, rapid progression, subgingival flora, altered host immune response and familial aggregation (CCP p546).
+- Localized aggressive periodontitis (LAP) was localized juvenile periodontitis (LJP); generalized aggressive periodontitis (GAP) covers generalized juvenile and rapidly progressive periodontitis (CCP p546; ECP p284).
 - Striking feature: lack of clinical inflammation despite deep pockets and advanced bone loss, with minimal plaque that rarely mineralizes (CCP p547; ECP p286).
 - Bone loss is about three to four times faster than in chronic periodontitis (CCP p547; ECP p286).
 - Prevalence is less than 1%, about 0.2%; 0.53% in the U.S. survey of ages 14 to 17 (CCP p549).
@@ -25131,7 +25131,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Disease activity** | Elevated at progressing sites | No significant association in another study |
 | **Host** | Raised serum antibody | Often found in healthy subjects |
 | **Treatment** | Load reduction matches clinical success | Not stated |
-| **Source** | CCP p549-p550 | CCP p550 |
+| **Source** | CCP p549-550 | CCP p550 |
 
 ### In simple words
 
@@ -25139,7 +25139,7 @@ One germ, one weak guard and one family make a quick loss. Smoking pours oil on 
 
 ### Remember
 
-- Four groups: microbiologic, immunologic, genetic, environmental (CCP Reference, p549-551; ECP Reference, p289-290).
+- Four groups: microbiologic, immunologic, genetic, environmental (CCP p549-551; ECP p289-290).
 - A. actinomycetemcomitans is implicated as the primary pathogen of LAP; found in about 90% of characteristic lesions (CCP p549).
 - Bacteria invade connective tissue and reach the bone surface (CCP p550; ECP p289).
 - HLA A9 and B15 are consistently associated with aggressive periodontitis (CCP p550).
@@ -25263,7 +25263,7 @@ Scaling alone does not reach a germ that sits in the tissue. So clean, add the a
 
 ### Remember
 
-- Prognosis is no longer considered poor for patients with aggressive periodontitis (ECP Reference, p288).
+- Prognosis is no longer considered poor for patients with aggressive periodontitis (ECP p288).
 - Past treatments: extraction (with third molar transplantation), standard periodontal therapy, antibiotic therapy (ECP p288).
 - Current approach: systemic tetracycline hydrochloride 250 mg qid for at least a week with local mechanical therapy (ECP p288).
 - Alternative: doxycycline 100 mg/day; chlorhexidine rinses should be prescribed (ECP p288).
@@ -25456,9 +25456,9 @@ HIV slowly takes the officers out of the army. The count of T4 cells tells you h
 
 ### Remember
 
-- AIDS is characterized by profound impairment of the immune system; first reported in 1981, HIV identified in 1984 (CCP Reference, p553).
+- AIDS is characterized by profound impairment of the immune system; first reported in 1981, HIV identified in 1984 (CCP p553).
 - HIV has a strong affinity for cells carrying the CD4 surface receptor, most of all helper T lymphocytes (T4 cells) (CCP p553).
-- AIDS definition: T4 count below 200/mm3 or T4 percentage below 14% of total lymphocytes, or any of 25 specific clinical conditions in an HIV-positive individual (CCP p554; ECP Reference, p297).
+- AIDS definition: T4 count below 200/mm3 or T4 percentage below 14% of total lymphocytes, or any of 25 specific clinical conditions in an HIV-positive individual (CCP p554; ECP p297).
 - CDC 1993 clinical categories: A (acute or asymptomatic, lymphadenopathy), B (symptomatic), C (outright AIDS) (CCP p555; ECP p299).
 - Laboratory categories: 1, 500 or more; 2, 200 to 499; 3, below 200 CD4 lymphocytes/mm3 (ECP p299).
 - High quantities of virus are found only in blood, semen and cerebrospinal fluid (CCP p554).
@@ -25635,7 +25635,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Rubs off** | Yes | No |
 | **Agent** | Candida albicans mostly | EBV (CCP); HPV (ECP) |
 | **Treatment** | Antifungals | Usually none; HIV drugs, acyclovir |
-| **Source** | CCP p556-p558 | CCP p560-p561; ECP p299 |
+| **Source** | CCP p556-558 | CCP p560-561; ECP p299 |
 
 ### Topical vs Systemic Antifungal Therapy
 
@@ -25644,7 +25644,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Use** | Early lesions | Advanced, hyperplastic; mandatory in esophageal disease |
 | **Examples** | Clotrimazole, nystatin, amphotericin B suspension | Ketoconazole, fluconazole, itraconazole |
 | **Problem** | Sucrose content, caries | Resistant strains, liver damage |
-| **Source** | CCP p558-p559 | CCP p558-p560 |
+| **Source** | CCP p558-559 | CCP p558-560 |
 
 ### In simple words
 
@@ -25652,8 +25652,8 @@ White that wipes off is candida, and white that stays on the side of the tongue 
 
 ### Remember
 
-- Lesions strongly correlated with HIV: oral candidiasis, oral hairy leukoplakia, atypical periodontal diseases, oral Kaposi's sarcoma, oral non-Hodgkin's lymphoma (CCP Reference, p556).
-- ECP lists seven cardinal signs: candidiasis, hairy leukoplakia, Kaposi's sarcoma, LGE, NUG, NUP, non-Hodgkin's lymphoma (ECP Reference, p298).
+- Lesions strongly correlated with HIV: oral candidiasis, oral hairy leukoplakia, atypical periodontal diseases, oral Kaposi's sarcoma, oral non-Hodgkin's lymphoma (CCP p556).
+- ECP lists seven cardinal signs: candidiasis, hairy leukoplakia, Kaposi's sarcoma, LGE, NUG, NUP, non-Hodgkin's lymphoma (ECP p298).
 - Candidiasis is the most common oral lesion in HIV, in approximately 90% of AIDS patients; 85% to 95% are due to Candida albicans (CCP p556).
 - Four presentations: pseudomembranous, erythematous, hyperplastic, angular cheilitis (CCP p556; ECP p299).
 - Relapse: 30% within 4 weeks and 60% to 80% within 3 months (CCP p558).
@@ -25790,7 +25790,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Histology** | Spindle cells, hemorrhage, plasma cells | Epithelioid cells, acute inflammatory infiltrate |
 | **Special test** | Histologic diagnosis | Silver stain or electron microscopy |
 | **Treatment** | Vinblastine, laser, radiation, antiretrovirals | Erythromycin or doxycycline |
-| **Source** | CCP p561-p564 | CCP p564 |
+| **Source** | CCP p561-564 | CCP p564 |
 
 ### In simple words
 
@@ -25798,7 +25798,7 @@ A purple patch on the palate or gum in such a patient can be a bruise or a tumou
 
 ### Remember
 
-- Kaposi's sarcoma (KS) is the most common oral malignancy associated with AIDS; a multifocal vascular neoplasm (CCP Reference, p561; ECP Reference, p299).
+- Kaposi's sarcoma (KS) is the most common oral malignancy associated with AIDS; a multifocal vascular neoplasm (CCP p561; ECP p299).
 - An HIV-positive individual with KS or non-Hodgkin's lymphoma is categorized as having AIDS (CCP p561).
 - Human herpesvirus-8 is closely associated; HIV-infected individuals are 7000-fold more likely to develop KS (CCP p562).
 - 71% of HIV patients with KS develop oral lesions, particularly on the palate and gingiva (CCP p562).
@@ -25947,7 +25947,7 @@ In a healthy person the place of an ulcer tells you its name. Without guards the
 
 ### Remember
 
-- Nonspecific ulcers in HIV may come from neoplasms, neutropenia, viruses, bacteria or drugs (CCP Reference, p565-566).
+- Nonspecific ulcers in HIV may come from neoplasms, neutropenia, viruses, bacteria or drugs (CCP p565-566).
 - Mucocutaneous herpes lasting longer than 1 month is diagnostic of AIDS in HIV-infected individuals (CCP p565).
 - Herpes may involve all mucosal surfaces and skin and persist for months (CCP p565).
 - Acyclovir 200 to 800 mg five times daily for at least 10 days, then 200 mg two to five times daily for maintenance (CCP p566).
@@ -26121,7 +26121,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Attachment loss** | None | Limited to soft tissue | Rapid | Extensive |
 | **Pain** | Not described | Painful | Severe | Acute |
 | **Key treatment** | Scaling, irrigation, fluconazole if persistent | Gentle debridement, chlorhexidine | Debridement, irrigation, metronidazole | Metronidazole, bone removal |
-| **Source** | CCP p567-p568; ECP p298 | CCP p568; ECP p298 | CCP p569; ECP p298 | CCP p569-p570; ECP p299 |
+| **Source** | CCP p567-568; ECP p298 | CCP p568; ECP p298 | CCP p569; ECP p298 | CCP p569-570; ECP p299 |
 
 ### Linear Gingival Erythema vs Conventional Marginal Gingivitis
 
@@ -26131,7 +26131,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Response to plaque removal** | Often none | Responds |
 | **Flora** | May mimic periodontitis | Gingivitis flora |
 | **Candida** | Possible etiologic role | Not described here |
-| **Source** | CCP p568; ECP p298-p299 | ECP p299 |
+| **Source** | CCP p568; ECP p298-299 | ECP p299 |
 
 ### In simple words
 
@@ -26139,8 +26139,8 @@ A red line along the gum that does not go away with cleaning is a warning light.
 
 ### Remember
 
-- Older names: HIV-G, HIV-P, HIV-NG and necrotizing stomatitis; the prefix HIV was dropped for reasons of confidentiality and over-description (ECP Reference, p297-298).
-- Linear gingival erythema (LGE): persistent, linear, easily bleeding erythematous gingivitis; no ulceration or attachment loss; does not respond to plaque removal (CCP Reference, p567; ECP p298).
+- Older names: HIV-G, HIV-P, HIV-NG and necrotizing stomatitis; the prefix HIV was dropped for reasons of confidentiality and over-description (ECP p297-298).
+- Linear gingival erythema (LGE): persistent, linear, easily bleeding erythematous gingivitis; no ulceration or attachment loss; does not respond to plaque removal (CCP p567; ECP p298).
 - LGE may be limited to marginal tissue, extend into attached gingiva, or extend into alveolar mucosa (CCP p568).
 - Candida may have an etiologic role; Candida dubliniensis was implicated in four patients (CCP p568).
 - NUG in HIV is treated as in HIV-negative patients; hydrogen peroxide rinses are especially contraindicated (CCP p568).
@@ -26276,7 +26276,7 @@ Determine from health history, physical evaluation and **physician consultation*
 | **Surgery and implants** | Can be considered | May be limited |
 | **Complications** | Not a significant concern | Delayed healing, postoperative infection |
 | **Antibiotics** | With caution | May be required |
-| **Source** | CCP p570-p571 | CCP p567, p571 |
+| **Source** | CCP p570-571 | CCP p567, p571 |
 
 ### In simple words
 
@@ -26284,7 +26284,7 @@ The rules are the same as for everyone, only stricter: ask the physician how str
 
 ### Remember
 
-- Five considerations: health status, infection control measures, goals of therapy, maintenance therapy, psychologic factors (CCP Reference, p571-572).
+- Five considerations: health status, infection control measures, goals of therapy, maintenance therapy, psychologic factors (CCP p571-572).
 - Decisions rest on overall health, degree of periodontal involvement, and the patient's motivation and ability to perform oral hygiene (CCP p570).
 - Ask for CD4+ T4 level, viral load and trends, date of infection, history of drug abuse and infections, medications and side effects (CCP p571).
 - Strict universal precautions following ADA and CDC guidance (CCP p572).
@@ -26755,7 +26755,7 @@ The tissue findings then guide the search for the responsible contacts.
 | **Cause** | Unknown; acids, friction suggested | Mechanical wear other than mastication | Functional contact with opposing teeth | Occlusal load, tooth flexure |
 | **Site** | Cervical, facial | Exposed cementum near the cementoenamel junction | Incisal, occlusal, approximal | Cervical |
 | **Shape** | Sharply defined wedge | Saucer or wedge, ditching | Flat facets, cupped-out surface | Microfractures and substance loss |
-| **Source** | CCP p584-p585 | CCP p585 | CCP p585-p586 | CCP p586 |
+| **Source** | CCP p584-585 | CCP p585 | CCP p585-586 | CCP p586 |
 
 ### Initial vs Secondary Stage of Tooth Mobility
 
@@ -26988,7 +26988,7 @@ Record presence and distribution on each surface, depth, level of attachment, an
 | **From base of pocket to** | Gingival margin | Fixed point, cementoenamel junction |
 | **Changes when** | Margin moves, even without treatment | Attachment is gained or lost |
 | **Shows destruction** | May be unrelated | Better indication |
-| **Source** | CCP p592 | CCP p592-p593 |
+| **Source** | CCP p592 | CCP p592-593 |
 
 ### Biologic Depth vs Probing Depth
 
@@ -26997,7 +26997,7 @@ Record presence and distribution on each surface, depth, level of attachment, an
 | **Meaning** | Margin to coronal end of junctional epithelium | Distance the probe penetrates |
 | **Measured in** | Histologic sections | The patient |
 | **Affected by force and inflammation** | No | Yes |
-| **Source** | CCP p591 | CCP p591-p592 |
+| **Source** | CCP p591 | CCP p591-592 |
 
 ### Active vs Inactive Periodontal Lesion
 
@@ -27189,7 +27189,7 @@ Used when gingival or periodontal problems **cannot be explained by local causes
 | **Appearance** | Ovoid, red, shiny swelling | Sinus, beadlike granulation |
 | **Symptoms** | Throbbing pain, tenderness, mobility, lymphadenitis | Usually none; dull pain, wish to grind |
 | **Pus** | Expressed from the margin | Intermittent exudation |
-| **Source** | CCP p594-p595 | CCP p595 |
+| **Source** | CCP p594-595 | CCP p595 |
 
 ### In simple words
 
@@ -27265,7 +27265,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 1. Lamina dura.
 2. Vertical bite-wing films.
 
-### Printed Multiple Choice Question (ECP p331-p332)
+### Printed Multiple Choice Question (ECP p331-332)
 
 - **MCQ 8:** The level of the normal interproximal alveolar crest is related to the **position of the cementoenamel junction of the approximal teeth** (key a).
 
@@ -27335,7 +27335,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | --- | --- | --- |
 | **Bone level** | Most realistic image | Bone margin appears closer to the crown |
 | **Facial against lingual margin** | True relation | Facial margin distorted more |
-| **Source** | CCP p602 | CCP p602-p603 |
+| **Source** | CCP p602 | CCP p602-603 |
 
 ### Periapical vs Bite-Wing Film for Bone Level
 
@@ -27416,7 +27416,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 1. First radiographic sign of periodontitis.
 2. Radiographic features of localized aggressive periodontitis.
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 1:** Gingivitis on the radiograph: **no observed changes** (key d).
 - **MCQ 2:** Radiographs are of great value because they reveal: printed key **thickening of lamina dura** (d). Question 6 below agrees that they do **not** show the morphology of bone deformities.
@@ -27508,7 +27508,7 @@ The radiograph **alone** cannot be relied on for its diagnosis.
 | **Bone** | Interdental height remaining | Craters, facial and lingual loss, troughs |
 | **Furcation** | Large radiolucency | Early or masked involvement |
 | **Soft tissue** | Nothing | Pocket presence and depth |
-| **Source** | CCP p603-p608 | CCP p590, p604-p608 |
+| **Source** | CCP p603-608 | CCP p590, p604-608 |
 
 ### In simple words
 
@@ -27630,7 +27630,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | **Lamina dura** | Lost at apex, furcation, margin | Increased width |
 | **Ligament space** | Widened | Widened |
 | **Cancellous bone** | Not described | Sometimes condensed |
-| **Source** | CCP p612-p613 | CCP p613 |
+| **Source** | CCP p612-613 | CCP p613 |
 
 ### Bone Loss from Periodontitis vs from Traumatic Occlusion Alone
 
@@ -27822,7 +27822,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 1. Periotemp probe.
 2. Limitations of conventional probes.
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 4:** Mobility of the tooth is measured using a **periodontometer** (key a).
 - **MCQ 5:** PERIOTEST detects **tooth mobility** (key b).
@@ -27943,7 +27943,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | **Tool** | Probe or wooden cleaner | PerioTemp |
 | **Main value** | Absence means stability | Early inflammatory change |
 | **Confounder** | Smoking, force over 0.25 N | Smoking, depth, arch position |
-| **Source** | CCP p621 | CCP p621-p622 |
+| **Source** | CCP p621 | CCP p621-622 |
 
 ### In simple words
 
@@ -28019,7 +28019,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 1. CADIA.
 2. Nuclear medicine bone scan.
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 12:** Three-dimensional view of alveolar bone defects: **spiral computed tomography** (key d).
 - **MCQ 14:** CADIA is used to assess **periodontal disease progression** (key d).
@@ -28082,7 +28082,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | **Output** | Light for gain, dark for loss | Numerical density change |
 | **Sensitivity** | High | Higher than digital subtraction |
 | **Alignment** | Must be almost identical | Parallelization errors can be corrected |
-| **Source** | CCP p625-p626 | CCP p627; ECP p325 |
+| **Source** | CCP p625-626 | CCP p627; ECP p325 |
 
 ### Conventional Film vs Bone Scan
 
@@ -28245,7 +28245,7 @@ Antibodies recognize specific **bacterial antigens** (CCP p631).
 | **Antibiotic sensitivity** | Yes, only method | No | No |
 | **Speed** | Slow | Minutes for latex | Chairside kit |
 | **Detects** | Any cultivable species | Species with an available antibody | Trypsinlike enzyme group |
-| **Source** | CCP p629-p630 | CCP p631 | CCP p631-p632 |
+| **Source** | CCP p629-630 | CCP p631 | CCP p631-632 |
 
 ### Direct vs Indirect Immunofluorescence
 
@@ -28334,7 +28334,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 1. Checkerboard hybridization.
 2. Taq polymerase.
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 3:** DNA probes **identify a particular microorganism** (key b).
 - **MCQ 15:** Recently advanced diagnosis of periodontal organisms: **nucleic acid probes** (key b).
@@ -28406,7 +28406,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | **Action** | Binds the target sequence | Copies the target sequence |
 | **Detection limit** | 1,000 to 10,000 cells in the studies quoted | 25 to 100 cells |
 | **Quantity** | Counts in checkerboard | Only with real-time PCR |
-| **Source** | CCP p632-p633 | CCP p634-p635 |
+| **Source** | CCP p632-633 | CCP p634-635 |
 
 ### Standard vs Real-Time PCR
 
@@ -28415,7 +28415,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | **Result** | Qualitative | Quantitative |
 | **Reading** | Gel electrophoresis | Fluorescent signal |
 | **Cost** | Lower | Very expensive equipment |
-| **Source** | CCP p634-p635 | CCP p635 |
+| **Source** | CCP p634-635 | CCP p635 |
 
 ### In simple words
 
@@ -28766,7 +28766,7 @@ Used to confirm a risk factor as part of the **causal** chain (printed "casual")
 | **Studies** | Longitudinal | Cross-sectional only |
 | **Status** | Established | Probable or putative |
 | **Examples** | Smoking, diabetes | HIV/AIDS, osteoporosis |
-| **Source** | CCP p642-p643 | CCP p642-p643; ECP p319 |
+| **Source** | CCP p642-643 | CCP p642-643; ECP p319 |
 
 ### Risk Determinant vs Risk Marker
 
@@ -28774,7 +28774,7 @@ Used to confirm a risk factor as part of the **causal** chain (printed "casual")
 | --- | --- | --- |
 | **Meaning** | Cannot be modified | Predicts, does not cause |
 | **Examples** | Age, gender, genetics | Previous disease, bleeding on probing |
-| **Source** | CCP p642-p643; ECP p317 | CCP p642-p643; ECP p319 |
+| **Source** | CCP p642-643; ECP p317 | CCP p642-643; ECP p319 |
 
 ### In simple words
 
@@ -29098,7 +29098,7 @@ No past question papers were available for this topic. The question marked (ECP 
 | **Measured by** | How the patient feels, functions, survives | Clinician or laboratory |
 | **Periodontal example** | Tooth retained, abscess pain gone | Attachment gain, pocket reduction |
 | **Levels** | 1 and 2 | 3 and 4 |
-| **Source** | CCP p649-p650 | CCP p649-p650 |
+| **Source** | CCP p649-650 | CCP p649-650 |
 
 ### Level 1 vs Level 4
 
@@ -29107,7 +29107,7 @@ No past question papers were available for this topic. The question marked (ECP 
 | **Benefit** | Tangible, large | Intangible, small |
 | **Proof** | Epidemiologic methods can be enough | Large randomized trials |
 | **Example** | Vitamin C for scurvy | Small pocket depth reduction |
-| **Source** | CCP p650-p651 | CCP p650, p652 |
+| **Source** | CCP p650-651 | CCP p650, p652 |
 
 ### In simple words
 
@@ -29440,7 +29440,7 @@ No past question papers were available for this topic. Questions marked (ECP p31
 | --- | --- | --- |
 | **Correctable** | May be | Not likely |
 | **Prognosis** | Better | Worse |
-| **Source** | CCP p661; ECP p312 | CCP p661-p662; ECP p312 |
+| **Source** | CCP p661; ECP p312 | CCP p661-662; ECP p312 |
 
 ### Deep Pocket, Little Loss vs Shallow Pocket, Severe Loss
 
@@ -29587,7 +29587,7 @@ No past question papers were available for this topic. Questions marked (ECP p31
 | --- | --- | --- |
 | **Tissues** | Gingiva | Ligament and bone also |
 | **Prognosis** | Good; fair if repeated | Depends on local, secondary and systemic control |
-| **Source** | CCP p663-p664 | CCP p664; ECP p314 |
+| **Source** | CCP p663-664 | CCP p664; ECP p314 |
 
 ### In simple words
 
@@ -29654,7 +29654,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 1. Total treatment.
 2. How is a treatment plan explained to the patient?
 
-### Printed Multiple Choice Questions (ECP p334-p335)
+### Printed Multiple Choice Questions (ECP p334-335)
 
 - **MCQ 1:** The tissue response to oral hygiene is best assessed by **reduced tendency to bleed on probing the gingival margin** (key c).
 - **MCQ 2:** Pocket depth 5 mm with recession 3 mm: loss of attachment **8 mm** (key a).
@@ -29750,7 +29750,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | **Diagnosis** | You have periodontitis | You have trouble with your gums |
 | **Opening** | Teeth that can be kept | Teeth to be extracted |
 | **Plan** | One unit | Gums now, restorations later |
-| **Source** | CCP p667-p668 | CCP p667-p668 |
+| **Source** | CCP p667-668 | CCP p667-668 |
 
 ### In simple words
 
@@ -29902,7 +29902,7 @@ CCP: periodontal therapy including **implants**; **endodontic therapy** (CCP p66
 | **Other name** | Nonsurgical, etiotropic | Surgical |
 | **Aim** | Remove causes | Repair and improve tissues, rebuild lost structures |
 | **Includes** | Scaling, root planing, plaque control | Flaps, grafts, implants |
-| **Source** | CCP p667-p668; ECP p333 | CCP p667-p668; ECP p333-p334 |
+| **Source** | CCP p667-668; ECP p333 | CCP p667-668; ECP p333-334 |
 
 ### Phase III vs Phase IV Therapy
 
@@ -29911,7 +29911,7 @@ CCP: periodontal therapy including **implants**; **endodontic therapy** (CCP p66
 | **Name** | Restorative | Maintenance |
 | **Work** | Final restorations, prostheses | Periodic rechecking |
 | **Starts** | After surgery, during maintenance | Immediately after Phase I |
-| **Source** | CCP p667-p668; ECP p334 | CCP p667-p668; ECP p334 |
+| **Source** | CCP p667-668; ECP p334 | CCP p667-668; ECP p334 |
 
 ### In simple words
 
@@ -30071,7 +30071,7 @@ No past question papers were available for this topic. Questions marked (ECP p33
 | **Role** | Primary | Adjunct |
 | **Target** | Plaque and what favors it | Invading bacteria, complications, systemic disease |
 | **Main indication** | All cases | Aggressive periodontitis |
-| **Source** | CCP p670; ECP p336-p337 | CCP p670-p671; ECP p336-p337 |
+| **Source** | CCP p670; ECP p336-337 | CCP p670-671; ECP p336-337 |
 
 ### NSAIDs vs Alendronate in Host Modulation
 
@@ -30253,7 +30253,7 @@ Regeneration of cells and fibers and remodeling of lost structures, giving (CCP 
 | **Result** | Lost tissues restored | Continuity restored without the lost tissue |
 | **Attachment and bone gain** | Yes, in the ECP sense | No |
 | **Also called** | Reconstruction, for the therapeutic result in CCP | Healing by scar |
-| **Source** | CCP p672-p674; ECP p337 | CCP p672-p673; ECP p337 |
+| **Source** | CCP p672-674; ECP p337 | CCP p672-673; ECP p337 |
 
 ### Epithelial Adaptation vs New Attachment
 
@@ -30262,7 +30262,7 @@ Regeneration of cells and fibers and remodeling of lost structures, giving (CCP 
 | **Contact** | Close apposition only | Fibers embedded in new cementum |
 | **Gain of attachment** | None | Yes |
 | **Depth accepted** | 4 or even 5 mm if inactive | Shallow sulcus expected (Extra) |
-| **Source** | CCP p673-p674 | CCP p673 |
+| **Source** | CCP p673-674 | CCP p673 |
 
 ### In simple words
 
@@ -30430,7 +30430,7 @@ Controlled by the anterior pituitary (**FSH, LH**) and hypothalamus; estrogen an
 | **Peak level** | 0.2 ng/ml | 10.0 ng/ml |
 | **PMN chemotaxis** | Reduced | Enhanced |
 | **Main tissue effect** | Proliferation of stroma, vessels, glands | Vascular permeability, altered collagen, folate breakdown |
-| **Source** | CCP p677-p678 | CCP p677-p678 |
+| **Source** | CCP p677-678 | CCP p677-678 |
 
 ### Follicular vs Luteal Phase
 
@@ -30439,7 +30439,7 @@ Controlled by the anterior pituitary (**FSH, LH**) and hypothalamus; estrogen an
 | **Order** | First | Second |
 | **Dominant hormone** | Estradiol, FSH elevated | Progesterone with estradiol |
 | **Oral effect** | Indices rise at ovulation | Aphthae, herpes labialis, candida, reflux |
-| **Source** | CCP p677-p678 | CCP p677-p678 |
+| **Source** | CCP p677-678 | CCP p677-678 |
 
 ### In simple words
 
@@ -30840,7 +30840,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Analgesic** | Acetaminophen | Aspirin and ibuprofen in third trimester |
 | **Antibiotic** | Penicillins, cephalosporins, erythromycin (not estolate) | Tetracycline, ciprofloxacin, metronidazole |
 | **Sedative** | None freely safe | Benzodiazepines, barbiturates |
-| **Source** | CCP p684-p685 | CCP p684-p685 |
+| **Source** | CCP p684-685 | CCP p684-685 |
 
 ### In simple words
 
@@ -30988,7 +30988,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Exudate** | Less | More |
 | **Flora** | P. intermedia rises | Bacteroides 16-fold |
 | **Main step** | Plaque control, wait for delivery to operate | Hygiene, then surgery if initial therapy fails |
-| **Source** | CCP p680-p683 | CCP p683-p684 |
+| **Source** | CCP p680-683 | CCP p683-684 |
 
 ### Osteopenia vs Osteoporosis
 
@@ -31193,7 +31193,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Receptors** | Beta-1 | Beta-1 and beta-2 |
 | **Examples** | Atenolol, metoprolol | Propranolol, nadolol |
 | **Epinephrine risk** | Not described as a hazard in the chapter | Hypertension with reflex bradycardia |
-| **Source** | CCP p692-p693 | CCP p692-p693 |
+| **Source** | CCP p692-693 | CCP p692-693 |
 
 ### In simple words
 
@@ -31363,7 +31363,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Standard drug** | Amoxicillin 2.0 g | Cephalexin, cephradine or amoxicillin 2 g |
 | **Injection time** | Within 30 minutes before | 1 hour before |
 | **Adviser** | Physician, cardiologist | Orthopedic surgeon |
-| **Source** | CCP p695-p696 | CCP p704-p705 |
+| **Source** | CCP p695-696 | CCP p704-705 |
 
 ### In simple words
 
@@ -31540,7 +31540,7 @@ Fasting and casual values are **snapshots**. **HbA1c** shows control over **6 to
 | **Shows** | One moment | Preceding 6 to 8 weeks |
 | **Used for** | Diagnosis | Assessing control in a known diabetic |
 | **Key value** | 126 mg/dl | Under 7% good, over 10% poor |
-| **Source** | CCP p697-p698 | CCP p697-p698 |
+| **Source** | CCP p697-698 | CCP p697-698 |
 
 ### Hypoglycemia vs Hyperglycemia in the Office
 
@@ -31549,7 +31549,7 @@ Fasting and casual values are **snapshots**. **HbA1c** shows control over **6 to
 | **Frequency** | Most common complication | Rare emergency |
 | **Onset** | Rapid | Days to weeks |
 | **Treatment** | Sugar, dextrose, glucagon | Rule out ketoacidosis; medical care |
-| **Source** | CCP p698-p700 | CCP p700 |
+| **Source** | CCP p698-700 | CCP p700 |
 
 ### In simple words
 
@@ -31724,7 +31724,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Heparin** | Given systemically | Not given |
 | **Antibiotic prophylaxis** | Yes, for fistula or shunt | Generally not needed |
 | **Timing** | Day after dialysis | No special precaution |
-| **Source** | CCP p701-p702 | CCP p701-p702 |
+| **Source** | CCP p701-702 | CCP p701-702 |
 
 ### Hyperthyroid vs Hypothyroid Patient
 
@@ -31887,7 +31887,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Time limit** | Risk in each cycle, then recovery | ORN risk is lifelong |
 | **Best time to treat** | Before, or the day before a cycle | Before; extract 2 weeks earlier |
 | **Mouth problem** | Mucositis, infection, bleeding | Xerostomia, caries, trismus, ORN |
-| **Source** | CCP p703 | CCP p703-p704 |
+| **Source** | CCP p703 | CCP p703-704 |
 
 ### Acute vs Chronic Leukemia Care
 
@@ -32080,7 +32080,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Bleeding time** | Normal | Prolonged |
 | **PTT** | Prolonged | Prolonged |
 | **Drug for mild forms** | DDAVP | DDAVP |
-| **Source** | CCP p705-p707 | CCP p706-p707 |
+| **Source** | CCP p705-707 | CCP p706-707 |
 
 ### PT vs PTT
 
@@ -32244,7 +32244,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Chronic in adults** | 5% to 10% | About 85% |
 | **Vaccine** | Yes | No |
 | **After needle injury** | Immune globulin and vaccine | Generally no effective prophylaxis |
-| **Source** | CCP p709-p711 | CCP p709-p711 |
+| **Source** | CCP p709-711 | CCP p709-711 |
 
 ### Hepatitis A vs Hepatitis B
 
@@ -32253,7 +32253,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Route** | Fecal-oral | Blood, permucosal, sexual |
 | **Carrier state** | None | Yes |
 | **After recovery** | Routine care | Test HBsAg and anti-HBs |
-| **Source** | CCP p709-p711 | CCP p709-p711 |
+| **Source** | CCP p709-711 | CCP p709-711 |
 
 ### In simple words
 
@@ -32648,7 +32648,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Course** | Slow, continuous | Episodic, infrequent |
 | **Gingivitis** | Slowly becomes periodontitis | Few sites progress |
 | **Effect of age** | Susceptibility rises | Disease accumulates over time |
-| **Source** | CCP p721 | CCP p721-p722 |
+| **Source** | CCP p721 | CCP p721-722 |
 
 ### Frail vs Functionally Dependent
 
@@ -32861,7 +32861,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Nature** | Quantitative | Less quantitative |
 | **Time** | 5 to 15 minutes | About 5 seconds |
 | **Abnormal** | 0.0-0.2 ml/min unstimulated | Only the tip is wet |
-| **Source** | CCP p725-p727 | CCP p726-p727 |
+| **Source** | CCP p725-727 | CCP p726-727 |
 
 ### In simple words
 
@@ -33215,7 +33215,7 @@ Depends on three factors (CCP p733-734)
 | **Number of teeth** | Fewer | More |
 | **Prognosis** | Better | Poorer |
 | **Surgical problem** | Height discrepancy with healthy neighbor | More teeth with advanced loss |
-| **Source** | CCP p734-p735 | CCP p734-p735 |
+| **Source** | CCP p734-735 | CCP p734-735 |
 
 ### Resective vs Regenerative Surgery
 
@@ -33709,7 +33709,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Best flora** | Susceptible gram-negative flora | Gram-positive flora |
 | **Weak against** | A. actinomycetemcomitans, E. corrodens | Not stated |
 | **Warning** | Pseudomembranous colitis | Not stated here (extra: penicillin allergy) |
-| **Source** | CCP p739, p742 | CCP p739, p741-p742 |
+| **Source** | CCP p739, p742 | CCP p739, p741-742 |
 
 ### In simple words
 
@@ -34018,7 +34018,7 @@ Re-evaluate four factors (CCP p750)
 | **Papilla** | Refills | Entirely lost |
 | **Effect** | Self-cleansing contour | Plaque retention, poor esthetics |
 | **Treatment** | Plaque control | Plastic procedure or reshaping |
-| **Source** | CCP p748 | CCP p748-p749 |
+| **Source** | CCP p748 | CCP p748-749 |
 
 ### Local Therapy vs Antibiotic Alone
 
@@ -34147,7 +34147,7 @@ Decide **after acute symptoms subside** (CCP p750-751)
 | **Eruption outlook** | Good functional position likely | Unlikely |
 | **Procedure** | Flap excision | Early removal |
 | **Main concern** | Cleansable distal site | Bone loss distal to second molar |
-| **Source** | CCP p750-p751 | CCP p750-p751 |
+| **Source** | CCP p750-751 | CCP p750-751 |
 
 ### In simple words
 
@@ -34278,7 +34278,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Antibiotic** | If lymphadenopathy or systemic signs | Only against opportunistic infection |
 | **Periodontal therapy** | Superficial cleaning at once | Postponed until symptoms subside |
 | **Contagious** | Not in this chapter | Yes, mainly with vesicles |
-| **Source** | CCP p746-p747 | CCP p751-p753 |
+| **Source** | CCP p746-747 | CCP p751-753 |
 
 ### Diagnosis before vs after 3 Days
 
@@ -34442,7 +34442,7 @@ Typical setting: **untreated periodontitis with moderate to deep pockets**, as a
 | **Drainage** | Pus on gentle pressure | Intermittent, through a fistula |
 | **Tooth elevation** | Present | Slight |
 | **Systemic signs** | Occasional fever, nodes | Usually none |
-| **Source** | CCP p755, p757 | CCP p755-p757 |
+| **Source** | CCP p755, p757 | CCP p755-757 |
 
 ### Gingival vs Periodontal Abscess
 
@@ -34716,7 +34716,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Instrument** | Probe or curette | No. 15 blade |
 | **Anesthesia** | Topical and local, around the lesion | Topical and local, peripheral |
 | **Next step** | Scale if small and accessible | Approximate edges with moist gauze |
-| **Source** | CCP p758-p759 | CCP p759 |
+| **Source** | CCP p758-759 | CCP p759 |
 
 ### Amoxicillin vs Clindamycin
 
@@ -34861,7 +34861,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Defect** | Reachable pocket | Deep vertical or furcation defect |
 | **Access** | Closed | Full-thickness flap |
 | **Example** | Usual first choice | Canine with dehiscence and rough restoration |
-| **Source** | CCP p759 | CCP p759-p760 |
+| **Source** | CCP p759 | CCP p759-760 |
 
 ### In simple words
 
@@ -35073,7 +35073,7 @@ Phase I is weeding and digging before you plant anything. Whatever you do later 
 
 ### Remember
 
-- Phase I therapy is the first step in the chronologic sequence of procedures that constitute periodontal treatment (CCP Reference, p762).
+- Phase I therapy is the first step in the chronologic sequence of procedures that constitute periodontal treatment (CCP p762).
 - Synonyms: initial therapy, nonsurgical periodontal therapy, cause-related therapy, etiotropic phase of therapy (CCP p762).
 - The specific aim for every patient is effective plaque control (CCP p762).
 - Four means: complete calculus removal, correction of defective restorations, treatment of carious lesions, comprehensive daily plaque control (CCP p762).
@@ -35245,7 +35245,7 @@ Using the figures in the source (CCP p766):
 | **Roots** | Long, firm | Short, hypermobile |
 | **Access** | No deep pockets or furcations | Deep pockets, furcations |
 | **Age** | Loss in keeping with age | Young patient with extensive loss |
-| **Source** | CCP p765-p767 | CCP p766-p767 |
+| **Source** | CCP p765-767 | CCP p766-767 |
 
 ### In simple words
 
@@ -35253,12 +35253,12 @@ After weeding you wait some weeks and look again. What is still deep then needs 
 
 ### Remember
 
-- Scaling and root planing studies of 1 month to 2 years: up to 80% reduction in bleeding on probing (CCP Reference, p765).
+- Scaling and root planing studies of 1 month to 2 years: up to 80% reduction in bleeding on probing (CCP p765).
 - Mean probing depth reduction is 2 to 3 mm (CCP p765).
 - Pockets of 4 mm or greater were reduced in number by 52% to 80% (CCP p765).
 - Healing is by a long junctional epithelium, not new connective tissue attachment (CCP p765).
 - The attachment epithelium reappears in 1 to 2 weeks; inflammation is substantially reduced within 3 to 4 weeks (CCP p765).
-- Reevaluate about 4 weeks after scaling and root planing (CCP p765); ECP: not earlier than 2 weeks (ECP Reference, p358).
+- Reevaluate about 4 weeks after scaling and root planing (CCP p765); ECP: not earlier than 2 weeks (ECP p358).
 - Warn the patient about transient root hypersensitivity and gingival recession (CCP p765).
 
 ### Draw this
@@ -35525,7 +35525,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Gingival inflammation** | Reduced | Similar, or modestly better with oscillating-rotating heads |
 | **Best for** | Most patients | Poor brushers, children, caregivers, orthodontic patients |
 | **Cost** | Low | Higher |
-| **Source** | CCP p769-p774 | CCP p771-p774; ECP p367-p368 |
+| **Source** | CCP p769-774 | CCP p771-774; ECP p367-368 |
 
 ### In simple words
 
@@ -35533,10 +35533,10 @@ The brush is a broom: soft, small and used gently. If its hairs are bent after a
 
 ### Remember
 
-- Plaque control is the regular removal of dental plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces (CCP Reference, p768).
+- Plaque control is the regular removal of dental plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces (CCP p768).
 - Loe et al., 1965: without plaque control every subject developed gingivitis in 7 to 21 days; it resolved within 1 week of plaque removal (CCP p768).
 - Plaque must be completely removed at least every 48 hours in healthy subjects and every 24 hours in periodontal patients (CCP p769).
-- Two approaches: mechanical and chemical, each individual or professional (ECP Reference, p363-364).
+- Two approaches: mechanical and chemical, each individual or professional (ECP p363-364).
 - ADA brush head: 1 to 1 1/4 inch long, 5/16 to 3/8 inch wide, 2 to 4 rows, 5 to 12 tufts per row, 80 to 86 bristles per tuft (ECP p364).
 - Bristle diameters: soft 0.007, medium 0.012, hard 0.014 inch (CCP p771).
 - Hardness is proportional to the square of the diameter and inversely proportional to the square of bristle length (CCP p771).
@@ -35731,9 +35731,9 @@ The names are only directions. Some brush towards the gum to clean its edge, som
 
 ### Remember
 
-- Methods are classified by pattern of motion: roll, vibratory, circular, vertical, horizontal (CCP Reference, p773).
+- Methods are classified by pattern of motion: roll, vibratory, circular, vertical, horizontal (CCP p773).
 - No method has clear superiority in controlled studies (CCP p773).
-- The Bass (sulcular, intrasulcular) technique is the most often recommended (CCP p773; ECP Reference, p365).
+- The Bass (sulcular, intrasulcular) technique is the most often recommended (CCP p773; ECP p365).
 - Bass: bristles at the gingival margin at 45 degrees to the long axis, short vibratory strokes, gingiva blanches (CCP p773; ECP p365).
 - Modified Bass adds an occlusal sweep (ECP p366).
 - Modified Stillman suits progressive recession and root exposure (ECP p366).
@@ -35917,7 +35917,7 @@ The paste is the soap and the brush does the work. A tartar paste keeps new ston
 
 ### Remember
 
-- Dentifrices are aids for cleaning and polishing tooth surfaces, as pastes, powders and gels (CCP Reference, p772; ECP Reference, p368).
+- Dentifrices are aids for cleaning and polishing tooth surfaces, as pastes, powders and gels (CCP p772; ECP p368).
 - Abrasives form 20% to 40% of pastes and about 95% of tooth powders (CCP p772; ECP p368).
 - Compared with enamel, dentin is abraded 25 times and cementum 35 times faster (CCP p772).
 - Fluoride must be available at 1000 to 1100 ppm; 5000 ppm for high caries risk (CCP p772, p780).
@@ -36081,7 +36081,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Plaque removal in periodontitis** | Slightly less | Slightly more |
 | **Ease of use** | Harder; daily use is low | Easier |
 | **Probe depth and bleeding** | No difference | No difference |
-| **Source** | CCP p775-p778; ECP p369 | CCP p777-p778; ECP p369-p370 |
+| **Source** | CCP p775-778; ECP p369 | CCP p777-778; ECP p369-370 |
 
 ### In simple words
 
@@ -36089,7 +36089,7 @@ A brush does not go between two books on a shelf. In a narrow gap use a thread a
 
 ### Remember
 
-- No toothbrush or method completely removes interdental plaque (CCP Reference, p775; ECP Reference, p369).
+- No toothbrush or method completely removes interdental plaque (CCP p775; ECP p369).
 - The purpose of interdental cleaning is to remove plaque, not to dislodge food (CCP p775).
 - Type 1 embrasure: floss. Type 2: miniature interdental brush, wood tips. Type 3: unitufted brush (ECP p369; CCP p777).
 - Floss 12 to 18 inches, line angle to line angle, two or three up-and-down strokes on each surface (CCP p775; ECP p369).
@@ -36329,7 +36329,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Gingivitis reduction** | 27% to 67% | 25% to 35% |
 | **Alcohol** | 12% | Up to 24% |
 | **Side effects** | Brown stain, taste change | Fewer |
-| **Source** | CCP p781; ECP p371-p372 | CCP p781; ECP p370-p372 |
+| **Source** | CCP p781; ECP p371-372 | CCP p781; ECP p370-372 |
 
 ### First vs Second Generation Agents
 
@@ -36339,7 +36339,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Plaque reduction** | 20% to 50% | 70% to 90% |
 | **Frequency** | 4 to 6 times daily | 1 to 2 times daily |
 | **Example** | Quaternary ammonium compounds, phenols | Bisbiguanides |
-| **Source** | ECP p370-p371 | ECP p371 |
+| **Source** | ECP p370-371 | ECP p371 |
 
 ### In simple words
 
@@ -36347,7 +36347,7 @@ Chlorhexidine sticks to the walls and goes on working, as paint does, while othe
 
 ### Remember
 
-- Chemical control is an adjunct to mechanical control and does not replace it (ECP Reference, p370; CCP Reference, p781).
+- Chemical control is an adjunct to mechanical control and does not replace it (ECP p370; CCP p781).
 - ADA acceptance needs placebo-controlled trials of 6 months or longer (CCP p780-781; ECP p370).
 - Two agents accepted for gingivitis: chlorhexidine digluconate and essential oil rinse (CCP p781; ECP p370).
 - Chlorhexidine: 10 ml of 0.2% twice daily; 0.12% is equally effective (CCP p781; ECP p372).
@@ -36536,7 +36536,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Surfaces per tooth** | Four | Four |
 | **Goal** | 10% or fewer | 10% or fewer; 0 ideal |
 | **Meaning** | Compliance | Better indicator of inflammation control |
-| **Source** | CCP p783 | CCP p783-p784 |
+| **Source** | CCP p783 | CCP p783-784 |
 
 ### In simple words
 
@@ -36544,7 +36544,7 @@ Nobody learns to cycle from a lecture. Show it, let the patient do it, count the
 
 ### Remember
 
-- Average home care lasts less than 2 minutes and removes only 40% of plaque (CCP Reference, p782).
+- Average home care lasts less than 2 minutes and removes only 40% of plaque (CCP p782).
 - One meticulous cleaning a day with all necessary tools; add a second brushing if inadequate (CCP p782).
 - Only 20% of patients still used interdental aids after 6 months (Heasman) (CCP p782).
 - Three patient requirements: understand the concepts, change lifetime habits, adjust beliefs and values (CCP p782-783).
@@ -36767,7 +36767,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Tip** | Blunt, calibrated | Sharp, fine |
 | **Main use** | Locate, measure and mark pockets | Locate calculus and caries; check root smoothness |
 | **Adaptation** | Simple: tip and side flush with the tooth | More difficult; the sharp tip can lacerate |
-| **Source** | CCP p789-p790, p808 | CCP p789-p790, p808 |
+| **Source** | CCP p789-790, p808 | CCP p789-790, p808 |
 
 ### In simple words
 
@@ -36775,7 +36775,7 @@ The probe is a ruler and the explorer is a fingertip. One tells you how deep the
 
 ### Remember
 
-- Every instrument has three parts: handle, shank and working end (CCP Reference, p790; ECP Reference, p340).
+- Every instrument has three parts: handle, shank and working end (CCP p790; ECP p340).
 - CCP classifies by purpose into probes, explorers, scaling/root-planing/curettage instruments, the endoscope, and cleansing and polishing instruments (CCP p789).
 - ECP divides instruments into nonsurgical and surgical (ECP p341).
 - Probes locate, measure and mark pockets; explorers locate calculus and caries and check root smoothness (CCP p789-790).
@@ -37065,7 +37065,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Build** | Heavy | Fine |
 | **Main use** | Supragingival calculus | Subgingival scaling, root planing, curettage |
 | **Soft tissue** | Can lacerate | Minimal trauma |
-| **Source** | CCP p789-p792; ECP p343 | CCP p789-p792; ECP p343-p344 |
+| **Source** | CCP p789-792; ECP p343 | CCP p789-792; ECP p343-344 |
 
 ### Hoe vs Chisel vs File
 
@@ -37074,7 +37074,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Blade** | 99-degree bend, 45-degree bevel | Slightly curved, 45-degree bevel | Series of blades on a base |
 | **Stroke** | Pull | Push | Fractures or crushes |
 | **Use** | Ledges or rings of calculus | Closely spaced anterior proximal surfaces | Large tenacious or burnished calculus |
-| **Source** | CCP p798-p799; ECP p345 | CCP p799; ECP p345 | CCP p799; ECP p345 |
+| **Source** | CCP p798-799; ECP p345 | CCP p799; ECP p345 | CCP p799; ECP p345 |
 
 ### Standard Gracey vs After Five vs Mini Five
 
@@ -37083,7 +37083,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Terminal shank** | Standard | 3 mm longer | 3 mm longer |
 | **Blade** | Standard | Thinned | Half the length |
 | **Best for** | Routine subgingival work | Pockets of 5 mm or more | Furcations, line angles, deep narrow pockets |
-| **Source** | CCP p794 | CCP p795; ECP p345 | CCP p795-p796, p814; ECP p345 |
+| **Source** | CCP p794 | CCP p795; ECP p345 | CCP p795-796, p814; ECP p345 |
 
 ### In simple words
 
@@ -37091,8 +37091,7 @@ A sickle is a sharp knife for the top. A universal curette goes everywhere, and 
 
 ### Remember
 
-- Five basic scaling instruments: curette, sickle, file, chisel and hoe (CCP Reference, p791).
-- Sickle: triangular in section, two cutting edges, pointed tip, pull stroke, mainly supragingival (CCP p790-791; ECP Reference, p343).
+- Sickle: triangular in section, two cutting edges, pointed tip, pull stroke, mainly supragingival (CCP p790-791; ECP p343).
 - The curette is the instrument of choice for deep subgingival calculus, root planing and removing the pocket lining (CCP p791; ECP p343).
 - Universal curette blade is at 90 degrees to the lower shank; the Gracey is offset 60 to 70 degrees (CCP p792, p794; ECP p344).
 - Gracey: area specific, one cutting edge, curved in two planes, offset blade (CCP p811).
@@ -37299,7 +37298,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Active sides** | All | Two | Not stated |
 | **Heat** | Generates heat | No | No |
 | **Frequency (CCP)** | 20,000-45,000 cps | 20,000-45,000 cps | 2000-6500 cps |
-| **Source** | CCP p800-p801; ECP p346 | CCP p800-p801; ECP p346 | CCP p800-p801; ECP p346 |
+| **Source** | CCP p800-801; ECP p346 | CCP p800-801; ECP p346 | CCP p800-801; ECP p346 |
 
 ### Hand vs Ultrasonic Instruments
 
@@ -37318,7 +37317,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Agent** | Fluoride polishing paste | Warm water and sodium bicarbonate slurry |
 | **Best for** | Routine cleansing and polishing | Extrinsic stain and soft deposits |
 | **Main risk** | Loss of cervical cementum | Loss of cementum and dentin; roughened restorations; aerosol |
-| **Source** | CCP p803 | CCP p803-p804; ECP p347 |
+| **Source** | CCP p803 | CCP p803-804; ECP p347 |
 
 ### In simple words
 
@@ -37326,7 +37325,7 @@ These hum, they spray, they let you see and they polish. The polishing cup is sa
 
 ### Remember
 
-- Two ultrasonic types: magnetostrictive (elliptic, all sides of the tip active) and piezoelectric (linear, two sides active) (CCP Reference, p800; ECP Reference, p346).
+- Two ultrasonic types: magnetostrictive (elliptic, all sides of the tip active) and piezoelectric (linear, two sides active) (CCP p800; ECP p346).
 - Ultrasonic frequency: 20,000 to 45,000 cps (CCP p800; ECP p346); 18,000 to 50,000 in the ECP table and next chapter (ECP p346, p359).
 - Sonic units run on compressed air at 2000 to 6500 cps (CCP p800); ECP gives 2,500 to 6,500 (ECP p346).
 - Cavitation: tiny vacuum bubbles in the water spray collapse and release energy (CCP p801).
@@ -37616,7 +37615,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Middle finger** | Pad on the shank | Side on the shank | Not described |
 | **Control** | Greatest; tripod effect | Less | Poor maneuverability |
 | **Use** | All periodontal instruments | Not preferred | Sharpening; air and water syringes |
-| **Source** | CCP p806; ECP p354 | CCP p806 | CCP p806-p807; ECP p354 |
+| **Source** | CCP p806; ECP p354 | CCP p806 | CCP p806-807; ECP p354 |
 
 ### Exploratory vs Scaling vs Root-Planing Stroke
 
@@ -37643,7 +37642,7 @@ It is like writing: sit well, hold the pen firmly, rest your finger near the pap
 
 ### Remember
 
-- Prerequisites: proper patient and operator position, illumination and retraction, sharp instruments (CCP Reference, p804; ECP Reference, p351).
+- Prerequisites: proper patient and operator position, illumination and retraction, sharp instruments (CCP p804; ECP p351).
 - Two factors give stability: the instrument grasp and the finger rest (CCP p806; ECP p353).
 - The modified pen grasp is the most effective and stable; it creates a tripod effect (CCP p806).
 - The fourth (ring) finger is the preferred rest; kept with the middle finger it forms a built-up fulcrum (CCP p807; ECP p354).
@@ -37929,7 +37928,7 @@ You feel for the stone, take it off and make the wall smooth, without taking the
 
 ### Remember
 
-- Scaling removes plaque and calculus from supragingival and subgingival surfaces; root planing removes residual embedded calculus and portions of cementum to give a smooth, hard, clean surface (CCP Reference, p814; ECP Reference, p357).
+- Scaling removes plaque and calculus from supragingival and subgingival surfaces; root planing removes residual embedded calculus and portions of cementum to give a smooth, hard, clean surface (CCP p814; ECP p357).
 - Primary objective: restore gingival health by removing the elements that provoke inflammation (CCP p814; ECP p357).
 - Scaling and root planing are not separate procedures; the difference is only a matter of degree (CCP p816).
 - Scaling alone is enough on enamel; on roots calculus is embedded in cemental irregularities, so some root surface must be removed (CCP p816).
@@ -37991,9 +37990,9 @@ No past question papers were available for this topic. **ECP Reference** prints 
 
 **Brief answers, 2 marks**
 
-1. Which calculus does the ultrasonic scaler dislodge? `[ECP p348-p349 MCQ 6, key (c) that in direct contact with the tip]`
+1. Which calculus does the ultrasonic scaler dislodge? `[ECP p348-349 MCQ 6, key (c) that in direct contact with the tip]`
 2. Which instrument creates aerosols with many microorganisms? `[ECP p361 MCQ 8, key (b) ultrasonic scaler]`
-3. Functioning of a pacemaker can be affected by which scaler? `[ECP p361-p362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
+3. Functioning of a pacemaker can be affected by which scaler? `[ECP p361-362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
 4. In whom is the electronic device contraindicated? `[ECP p362 MCQ 14, key (a) pacemakers]`
 5. Optimal flow rate of coolant for subgingival scaling? `[ECP p362 MCQ 17, key (b) 14-23 mL/min]`
 6. What is acoustic streaming?
@@ -38151,9 +38150,9 @@ The tip shakes the stone loose, like a wet dog shaking off water. It works only 
 
 ### Remember
 
-- Ultrasonic devices convert electrical current into high-frequency vibration of a water-cooled tip (ECP Reference, p359).
+- Ultrasonic devices convert electrical current into high-frequency vibration of a water-cooled tip (ECP p359).
 - Water lavage gives three benefits: flushing, cavitation and acoustic streaming (ECP p359).
-- Hand and ultrasonic instrumentation both give satisfactory clinical results (CCP Reference, p824).
+- Hand and ultrasonic instrumentation both give satisfactory clinical results (CCP p824).
 - Technique: light touch, tip parallel to the tooth or at no more than 15 degrees, constantly moving (CCP p825-826).
 - Start on low power; flush the waterlines for 2 minutes (CCP p826).
 - Rinse for 1 minute with 0.12% chlorhexidine: fewer bacteria in the aerosol for about 1 hour (CCP p825).
@@ -38367,7 +38366,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | **Shank when the face is level** | Perpendicular to the floor | Not perpendicular |
 | **Edge shape** | Straight | Curved; turn the stone |
 | **Stone to face** | 100-110 degrees | 100-110 degrees |
-| **Source** | CCP p828-p829 | CCP p829-p830 |
+| **Source** | CCP p828-829 | CCP p829-830 |
 
 ### Natural vs Synthetic Stones
 
@@ -38375,7 +38374,7 @@ No past question papers were available for this topic. **ECP Reference** prints 
 | --- | --- | --- |
 | **Examples** | India, Arkansas (CCP listing) | Carborundum, ruby, ceramic |
 | **Lubricant** | Oil | Water |
-| **Source** | CCP p827-p828 | CCP p827-p828 |
+| **Source** | CCP p827-828 | CCP p827-828 |
 
 ### Mounted vs Unmounted Stones
 
@@ -38392,7 +38391,7 @@ A blunt knife is more dangerous than a sharp one, because you press harder. A sh
 
 ### Remember
 
-- The cutting edge is the angular junction of two surfaces of the blade; when sharp it is a fine line, when dull it is rounded (CCP Reference, p827).
+- The cutting edge is the angular junction of two surfaces of the blade; when sharp it is a fine line, when dull it is rounded (CCP p827).
 - Tests: a dull edge reflects a bright line of light; a sharp edge bites into an acrylic sharpening test stick (CCP p827).
 - Internal angle between face and lateral surface: 70 to 80 degrees for curettes and sickles (CCP p828, p831).
 - Stone to blade face: 100 to 110 degrees (CCP p828).
@@ -38671,7 +38670,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Concentration in the pocket** | Lower | Greater, with reduced dose |
 | **Side effects** | Gastrointestinal upset, resistance, interactions | Systemic effects reduced; superinfection or hypersensitivity possible |
 | **Compliance** | Depends on the patient | Independent, if professionally placed |
-| **Source** | CCP p839-p840; ECP p516, p521 | CCP p839; ECP p516, p519 |
+| **Source** | CCP p839-840; ECP p516, p521 | CCP p839; ECP p516, p519 |
 
 ### In simple words
 
@@ -38685,7 +38684,7 @@ Send the soldiers in after the wall has been broken, not before. The drug helps 
 - No ideal antibiotic exists, and no single antibiotic at body-fluid concentrations inhibits all putative periodontal pathogens (CCP p840).
 - Systemic antibiotics are adjuncts, never monotherapy; evidence is insufficient for use without scaling and root planing or surgery (CCP p841).
 - Sequence: antibiotics for 8 days at completion of root debridement (day 0), reevaluation at 6 to 8 weeks, supportive therapy every 3 to 4 months (CCP p842).
-- ECP classifies agents into first, second and third generation by efficacy and substantivity (ECP Reference, p515).
+- ECP classifies agents into first, second and third generation by efficacy and substantivity (ECP p515).
 
 ### Draw this
 
@@ -38957,7 +38956,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Main use** | Localized aggressive periodontitis | NUG, refractory periodontitis (combined) |
 | **Extra property** | Anticollagenase, inhibits bone resorption | None described |
 | **Warning** | Pregnancy, food and antacids | Alcohol, warfarin, lithium |
-| **Source** | CCP p842-p843; ECP p516-p517 | CCP p843-p844; ECP p517 |
+| **Source** | CCP p842-843; ECP p516-517 | CCP p843-844; ECP p517 |
 
 ### Amoxicillin vs Augmentin
 
@@ -38974,7 +38973,7 @@ Each drug has its own way of working, and some of them get in each other's way. 
 
 ### Remember
 
-- Tetracyclines are bacteriostatic and reach 2 to 10 times the serum concentration in the gingival crevice (CCP Reference, p843; ECP Reference, p516).
+- Tetracyclines are bacteriostatic and reach 2 to 10 times the serum concentration in the gingival crevice (CCP p843; ECP p516).
 - Doxycycline: 100 mg twice on day 1, then 100 mg once daily; 20 mg twice daily as a subantimicrobial dose (CCP p843).
 - Metronidazole is bactericidal to anaerobes and disrupts bacterial DNA synthesis; it has an Antabuse effect with alcohol and prolongs prothrombin time with warfarin (CCP p843-844).
 - Amoxicillin 500 mg three times daily for 8 days; Augmentin resists penicillinase (CCP p844).
@@ -39185,7 +39184,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Level in crevicular fluid** | Over 1300 micrograms/ml, 10 days | Over 100 micrograms/ml, at least 7 days |
 | **Removal** | Second visit at 10 days | None; degrades in 7 to 10 days |
 | **Problem** | 10 minutes or more per tooth; candidiasis | Slight pain and swelling in 24 hours |
-| **Source** | CCP p848 | CCP p849-p850 |
+| **Source** | CCP p848 | CCP p849-850 |
 
 ### In simple words
 
@@ -39193,7 +39192,7 @@ If one tap drips you do not turn off the water in the whole house. The drug is p
 
 ### Remember
 
-- Aim: target an antiinfective agent to infection sites and sustain an effective concentration long enough with minimal or no side effects (CCP Reference, p847; ECP Reference, p518).
+- Aim: target an antiinfective agent to infection sites and sustain an effective concentration long enough with minimal or no side effects (CCP p847; ECP p518).
 - Tetracycline fiber: ethylene/vinyl acetate, 0.5 mm in diameter, 12.7 mg per 9 inches, more than 1300 micrograms/ml for 10 days (CCP p848).
 - Atridox is 10% doxycycline gel in a syringe, the only local system accepted by the American Dental Association (CCP p848).
 - Arestin is 2% minocycline in bioresorbable microspheres (CCP p848).
@@ -39327,10 +39326,10 @@ The same drug in a small dose does another job. In the big dose it kills germs, 
 
 ### Remember
 
-- Doxycycline hyclate 20 mg twice daily acts by suppressing collagenase, particularly that of polymorphonuclear leukocytes (CCP Reference, p846).
+- Doxycycline hyclate 20 mg twice daily acts by suppressing collagenase, particularly that of polymorphonuclear leukocytes (CCP p846).
 - The dose is too low to affect bacteria, so resistance has not been seen (CCP p846).
 - First three studies: about 50% improvement in attachment in 4 to 6 mm pockets and 34% in pockets of 7 mm or more (CCP p846).
-- NSAIDs inhibit cyclooxygenase and so the formation of prostaglandins, thromboxanes and prostacyclin (CCP p846-847; ECP Reference, p518).
+- NSAIDs inhibit cyclooxygenase and so the formation of prostaglandins, thromboxanes and prostacyclin (CCP p846-847; ECP p518).
 - Flurbiprofen inhibits leukocyte migration, vascular permeability and platelet aggregation (CCP p847; ECP p518).
 - In a 3-year study flurbiprofen inhibited bone loss, but the difference had disappeared by 24 months and loss returned to baseline after stopping (CCP p847).
 
@@ -39555,7 +39554,7 @@ No past question papers were available for this topic. Questions printed in **EC
 | **Target** | Bacterial challenge | Host response |
 | **Examples** | Root planing, local or systemic antibiotics | SDD, Emdogain |
 | **Limitation** | Recolonization, resistance | Not a substitute for plaque control |
-| **Source** | CCP p854, p862 | CCP p854-p856 |
+| **Source** | CCP p854, p862 | CCP p854-856 |
 
 ### In simple words
 
@@ -39563,7 +39562,7 @@ You are not switching off the guards, only telling them not to smash the furnitu
 
 ### Remember
 
-- Host modulatory therapy aims to reduce tissue destruction and stabilize or even regenerate the periodontium by downregulating destructive and upregulating protective host responses (CCP Reference, p854; ECP Reference, p180).
+- Host modulatory therapy aims to reduce tissue destruction and stabilize or even regenerate the periodontium by downregulating destructive and upregulating protective host responses (CCP p854; ECP p180).
 - Most tissue destruction comes from the host immune-inflammatory response, not directly from bacteria (CCP p853).
 - Four targets: immune and inflammatory response, matrix metalloproteinases, arachidonic acid metabolites and bone metabolism (ECP p180).
 - Agents either prevent destruction or promote resolution and healing (ECP p182).
@@ -39762,7 +39761,7 @@ It takes the edge off the enzymes that eat collagen. If you stop after a month t
 
 ### Remember
 
-- Matrix metalloproteinases are zinc-dependent enzymes that degrade extracellular matrix, including collagen (CCP Reference, p857; ECP Reference, p181).
+- Matrix metalloproteinases are zinc-dependent enzymes that degrade extracellular matrix, including collagen (CCP p857; ECP p181).
 - MMP-8 and MMP-9 from polymorphonuclear leukocytes predominate in periodontitis and degrade type I collagen (CCP p857).
 - Doxycycline is a more effective collagenase inhibitor than minocycline or tetracycline (CCP p857).
 - It acts on epithelium, connective tissue and bone by several synergistic mechanisms (CCP p858).
@@ -39951,7 +39950,7 @@ First clean, then give the tablets, then look again when they are finished. It i
 
 ### Remember
 
-- Complementary strategies: reduction of bacterial burden, host modulation and risk factor modification (CCP Reference, p857).
+- Complementary strategies: reduction of bacterial burden, host modulation and risk factor modification (CCP p857).
 - SDD is an adjunct to scaling and root planing and never monotherapy (CCP p856, p861).
 - Start with the first episode of root planing; 3 months, up to a maximum of 9 months (CCP p861).
 - Contraindicated in tetracycline allergy, pregnancy, lactation and under 12 years (CCP p861).
@@ -40019,7 +40018,7 @@ No past question papers were available for this topic. **ECP Reference** has no 
 
 1. Define frequency, stroke and amplitude.
 2. Optimal flow rate of coolant for subgingival scaling: `[ECP p362 MCQ 17, key (b) 14-23 mL/min]`
-3. Functioning of a pacemaker can be affected by: `[ECP p361-p362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
+3. Functioning of a pacemaker can be affected by: `[ECP p361-362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
 4. How many active surfaces has a piezoelectric tip?
 5. What is a deplaquing stroke?
 
@@ -40110,7 +40109,7 @@ No past question papers were available for this topic. **ECP Reference** has no 
 | **Active surfaces** | Four | Two |
 | **Tip change** | Insert seated in the handpiece | Screwed in with a wrench |
 | **Pacemaker** | Avoid | Not specified in this chapter; ECP key includes it |
-| **Source** | CCP p870, p873 | CCP p870; ECP p361-p362 |
+| **Source** | CCP p870, p873 | CCP p870; ECP p361-362 |
 
 ### Manual-Tuned vs Auto-Tuned Ultrasonic Units
 
@@ -40126,7 +40125,7 @@ The tip hums at its own speed, like a tuning fork. If you press on a tuning fork
 
 ### Remember
 
-- Mechanism depends on frequency, stroke and water flow (CCP Reference, p868).
+- Mechanism depends on frequency, stroke and water flow (CCP p868).
 - Frequency decides the active tip area: 4.3 mm at 25K and 4.2 mm at 30K (CCP p868).
 - Stroke is the maximum distance the tip travels in one cycle; amplitude is half the stroke (CCP p869).
 - Water adds acoustic streaming, acoustic turbulence and cavitation (CCP p869).
@@ -40307,7 +40306,7 @@ No past question papers were available for this topic. **ECP Reference** has no 
 | **Root loss** | 108.9 micrometers | 11.6 ultrasonic, 93.5 sonic |
 | **Aerosol** | Less | More, with blood |
 | **Infectious disease** | Preferred | Avoid |
-| **Source** | CCP p870-p873 | CCP p870-p873 |
+| **Source** | CCP p870-873 | CCP p870-873 |
 
 ### In simple words
 
@@ -40315,7 +40314,7 @@ It is not better than the hand, but quicker, and its thin tip gets under the tab
 
 ### Remember
 
-- No difference in efficacy between power and hand debridement in single-rooted teeth; data are lacking for multirooted teeth (CCP Reference, p870).
+- No difference in efficacy between power and hand debridement in single-rooted teeth; data are lacking for multirooted teeth (CCP p870).
 - Neither method removes all calculus (CCP p870).
 - A glassy-smooth root is no longer considered necessary; cementum should be conserved (CCP p870).
 - Substance loss: ultrasonic 11.6, sonic 93.5, hand 108.9 and diamond bur 118.7 micrometers (CCP p871).
@@ -40489,7 +40488,7 @@ No past question papers were available for this topic. **ECP Reference** has no 
 | **Instrument** | Blunt cannula, 1 to 3 mm into the pocket | Pulsating irrigator with jet or soft tip |
 | **Penetration** | 70% to 95% | 50% jet tip; 64% to 90% subgingival tip |
 | **Benefit** | None or minimal beyond root planing | Less gingivitis, bleeding and pathogens |
-| **Source** | CCP p876-p877 | CCP p877-p880 |
+| **Source** | CCP p876-877 | CCP p877-880 |
 
 ### Standard Jet Tip vs Subgingival Tip
 
@@ -40498,7 +40497,7 @@ No past question papers were available for this topic. **ECP Reference** has no 
 | **Position** | At or coronal to the margin | Slightly below the margin |
 | **Penetration** | About 50% | 90% to 6 mm; 64% deeper |
 | **Use** | Full mouth | Deep pocket, furcation, implant, bridge |
-| **Source** | CCP p878-p879 | CCP p879 |
+| **Source** | CCP p878-879 | CCP p879 |
 
 ### In simple words
 
@@ -40506,12 +40505,12 @@ Rinsing the pocket is like watering a slope: the water is gone before it soaks i
 
 ### Remember
 
-- Two separate modalities: professionally delivered (chairside) and home (self-applied) irrigation (CCP Reference, p876, p882).
+- Two separate modalities: professionally delivered (chairside) and home (self-applied) irrigation (CCP p876, p882).
 - Efficacy of chairside irrigation depends on penetration, concentration and duration (CCP p876).
 - A cannula placed 1 to 3 mm into the pocket reaches 70% to 95% of its depth (CCP p876).
 - Bacteria in biofilm need 50 to 5000 times higher antimicrobial concentrations (CCP p877).
 - Crevicular fluid washes solutions out: half-life about 13 minutes (CCP p877).
-- Professional irrigation adds no or minimal benefit to scaling and root planing (CCP p877; ECP Reference, p520).
+- Professional irrigation adds no or minimal benefit to scaling and root planing (CCP p877; ECP p520).
 - Home irrigators work best at 1200 pulsations per minute and 50 to 90 psi (CCP p878).
 - Standard jet tip reaches about 50% of the pocket; the subgingival tip up to 90% in pockets of 6 mm or less and 64% in deeper ones (CCP p879).
 
@@ -40669,7 +40668,7 @@ The stream does not take off all the plaque, but it seems to make it less nasty,
 
 ### Remember
 
-- Evidence base: more than 45 studies in more than 25 settings (CCP Reference, p880).
+- Evidence base: more than 45 studies in more than 25 settings (CCP p880).
 - Effect on the plaque index is mixed with water, better with chlorhexidine (CCP p880).
 - Water with brushing reduced gingivitis by 52% against 30% for brushing alone (CCP p880).
 - Water irrigation was better than rinsing with 0.12% chlorhexidine for bleeding (CCP p881).
@@ -40876,7 +40875,7 @@ You want to know which tooth touches first and which touches too hard. A thin st
 
 ### Remember
 
-- Occlusion is a functional relationship between all components of the masticatory system, not only tooth contact (CCP Reference, p885; ECP Reference, p502).
+- Occlusion is a functional relationship between all components of the masticatory system, not only tooth contact (CCP p885; ECP p502).
 - Three classes: physiologic, nonphysiologic (traumatic) and therapeutic occlusion (CCP p886; ECP p502).
 - An occlusion is traumatic if it produces periodontal injury, not because of how the teeth meet (CCP p886).
 - TMD screening takes about 5 minutes and has five parts (CCP p887).
@@ -41065,7 +41064,7 @@ No past question papers were available for this topic. Questions printed at the 
 | **Method** | Hard acrylic or composite resin covering an arch | Selective reshaping of occlusal surfaces |
 | **Bruxism** | Effective in management | No evidence of benefit |
 | **Order** | First | After, if still needed |
-| **Source** | CCP p891-p892; ECP p503 | CCP p893; ECP p503 |
+| **Source** | CCP p891-892; ECP p503 | CCP p893; ECP p503 |
 
 ### Primary vs Secondary Occlusal Trauma: Management
 
@@ -41082,7 +41081,7 @@ First put in a cushion, and see if things settle. Only then grind, and only a li
 
 ### Remember
 
-- Control inflammation first; occlusal therapy waits for healing and reevaluation (CCP Reference, p887, p893; ECP Reference, p504).
+- Control inflammation first; occlusal therapy waits for healing and reevaluation (CCP p887, p893; ECP p504).
 - Occlusal therapy is an adjunct: it does not treat the periodontal disease itself (CCP p890).
 - Reversible: occlusal appliance. Irreversible: coronoplasty (ECP p503).
 - Coronoplasty is the selective reshaping of occlusal surfaces to give a stable, nontraumatic occlusion (CCP p893; ECP p503).
@@ -41274,7 +41273,7 @@ Straight teeth are easier to clean, and a tipped tooth stood upright loses its p
 
 ### Remember
 
-- Orthodontic treatment gives better access for cleaning, better bone and gingival form, easier restoration and better esthetics (CCP Reference, p896; ECP Reference, p505-506).
+- Orthodontic treatment gives better access for cleaning, better bone and gingival form, easier restoration and better esthetics (CCP p896; ECP p505-506).
 - The only contraindication is active disease that persists after phase I therapy (ECP p507).
 - Periodontal therapy comes first; pocket and osseous reduction may wait until tooth movement is finished (ECP p507).
 - Without plaque, orthodontic forces do not cause gingivitis; with plaque they cause angular bone defects and attachment loss (ECP p508).
@@ -41441,7 +41440,7 @@ Move a tooth and its bone moves with it, like a post that takes its soil along. 
 
 ### Remember
 
-- Osseous craters do not improve with orthodontic treatment; correct them first if surgery is needed (CCP Reference, p897).
+- Osseous craters do not improve with orthodontic treatment; correct them first if surgery is needed (CCP p897).
 - Three-wall defects are regenerated first; movement starts when stable at 3 to 6 months (CCP p898).
 - Hemiseptal defects are leveled by uprighting, eruption or intrusion; no preorthodontic bone surgery (CCP p898).
 - If bone is flat but marginal ridges differ, reduce the crown; do not level the ridges (CCP p899).
@@ -41602,7 +41601,7 @@ ECP calls them **"dark triangles"** due to interdental papillary recession (ECP 
 | **Gingival margin moves** | Coronally | Apically |
 | **Incisal edge** | Equilibrated | Restored |
 | **Used for** | Fractured root; longer central incisor | Abraded, overerupted incisor |
-| **Source** | CCP p905-p907 | CCP p907-p908 |
+| **Source** | CCP p905-907 | CCP p907-908 |
 
 ### In simple words
 
@@ -41610,7 +41609,7 @@ Pull a broken post slowly out of the ground and the soil rises with it. This bri
 
 ### Remember
 
-- A tooth fractured to bone level is erupted 4 mm: 2.5 mm for biologic width and 1.5 mm for ferrule (CCP Reference, p905).
+- A tooth fractured to bone level is erupted 4 mm: 2.5 mm for biologic width and 1.5 mm for ferrule (CCP p905).
 - The final root-to-crown ratio should be about 1:1 (CCP p905).
 - Slow eruption brings bone with the tooth; rapid eruption leaves it behind temporarily (CCP p905).
 - Stabilize after movement: periodontal fibers reorient in about 6 months (CCP p905).
@@ -41791,7 +41790,7 @@ Pulp and gum are two flats with doors between them: at the tip, in side canals, 
 
 ### Remember
 
-- Dental caries is the most common cause of pulpal disease (CCP Reference, p911; ECP Reference, p477).
+- Dental caries is the most common cause of pulpal disease (CCP p911; ECP p477).
 - Pathways between pulp and periodontium are developmental, pathologic or iatrogenic (ECP p476-477).
 - While the pulp is vital, pulpal inflammation rarely affects the periodontium; necrosis can cause bone resorption (CCP p912; ECP p477).
 - Retrograde periodontitis: pulpal infection reaching the periodontium. Retrograde pulpitis: the reverse (ECP p476; CCP p913).
@@ -42004,9 +42003,9 @@ Ask who made the mess first. If it was the pulp, the root filling often heals bo
 
 ### Remember
 
-- Simon et al. (1972), five groups: primary endodontic, primary endodontic with secondary periodontal, primary periodontal, primary periodontal with secondary endodontic, true combined (ECP Reference, p478).
+- Simon et al. (1972), five groups: primary endodontic, primary endodontic with secondary periodontal, primary periodontal, primary periodontal with secondary endodontic, true combined (ECP p478).
 - Weine has four classes; Oliet and Pollock classify by treatment (ECP p478).
-- Primary endodontic lesion: nonvital pulp, root canal treatment alone, excellent prognosis (ECP p479; CCP Reference, p914).
+- Primary endodontic lesion: nonvital pulp, root canal treatment alone, excellent prognosis (ECP p479; CCP p914).
 - In combined lesions, endodontic therapy comes before periodontal therapy (CCP p917; ECP p481).
 - Prognosis depends on the periodontal component (CCP p917; ECP p479).
 - A gutta-percha point in the sinus tract on a radiograph shows the origin (CCP p914; ECP p480).
@@ -42211,7 +42210,7 @@ Surgical pocket therapy is directed toward (CCP p922):
 | **Bleeding** | Spontaneous or on probing | Inflammatory changes subsided |
 | **When seen** | Before therapy | After Phase I therapy |
 | **Outlook** | Progression | May recur; may heal with long junctional epithelium |
-| **Source** | CCP p922 | CCP p922-p923 |
+| **Source** | CCP p922 | CCP p922-923 |
 
 ### Pocket Therapy vs Correction of Morphologic Defects
 
@@ -42228,9 +42227,9 @@ Surgery is lifting the carpet to clean properly beneath. It does not make the gu
 
 ### Remember
 
-- Phase II is the surgical phase: techniques that intentionally sever or incise gingival tissue. Scaling and root planing are not included (CCP Reference, p921).
+- Phase II is the surgical phase: techniques that intentionally sever or incise gingival tissue. Scaling and root planing are not included (CCP p921).
 - Two main objectives: improve the prognosis of teeth and their replacements, and improve esthetics (CCP p921).
-- Periodontal surgery is either pocket reduction (resective or regenerative) or correction of anatomic and morphologic defects (CCP p922; ECP Reference, p377).
+- Periodontal surgery is either pocket reduction (resective or regenerative) or correction of anatomic and morphologic defects (CCP p922; ECP p377).
 - Correction of morphologic defects does not treat disease; it is done on noninflamed tissue without pockets (CCP p922).
 - Absence of deep pockets after treatment is an excellent predictor of stability; individual probing depths are poor predictors of future loss (CCP p923).
 - The level of attachment, measured from the cementoenamel junction, is the most important variable for progression (CCP p924).
@@ -42411,7 +42410,7 @@ Scientific criteria are difficult to determine; clinical experience suggests (CC
 | **First therapy** | Scaling and root planing | Surgery frequently indicated |
 | **If reconstruction is possible** | Papilla preservation flap | Papilla preservation flap |
 | **Bone contouring** | Infrequent: apically displaced flap | Common for craters |
-| **Source** | CCP p925-p926 | CCP p926 |
+| **Source** | CCP p925-926 | CCP p926 |
 
 ### In simple words
 
@@ -42419,7 +42418,7 @@ If the wall is soft and wet it will shrink by itself after cleaning. If it is ha
 
 ### Remember
 
-- All patients start with scaling and root planing; the decision to operate comes after reevaluation (CCP Reference, p924; ECP Reference, p377).
+- All patients start with scaling and root planing; the decision to operate comes after reevaluation (CCP p924; ECP p377).
 - Reevaluation is no less than 1 to 3 months, sometimes 9 months, after Phase I (CCP p924); ECP MCQ key: 4 weeks (ECP p387-388).
 - Four critical zones: soft tissue wall, tooth surface, underlying bone and attached gingiva (CCP p924).
 - Three methods: new attachment, removal of the pocket wall, removal of the tooth side of the pocket (CCP p925).
@@ -42673,7 +42672,7 @@ Do the surgery on a prepared field: clean teeth, a calm patient, good numbing an
 
 ### Remember
 
-- Phase I therapy and reevaluation come first; persistence of findings confirms the indication (CCP Reference, p927; ECP Reference, p377).
+- Phase I therapy and reevaluation come first; persistence of findings confirms the indication (CCP p927; ECP p377).
 - Routine antibiotics for healthy patients are not clearly justified (CCP p927-928; ECP p377).
 - Ibuprofen 1 hour before surgery and one rinse with 0.12% chlorhexidine gluconate are used as premedication (CCP p928).
 - Smoking should stop for a minimum of 3 to 4 weeks after the procedure (CCP p928).
@@ -42891,7 +42890,7 @@ The pack is a plaster on a graze. It does not heal anything, but it keeps food a
 
 ### Remember
 
-- Dressings have no curative properties; they protect tissue and so assist healing (CCP Reference, p931; ECP Reference, p386).
+- Dressings have no curative properties; they protect tissue and so assist healing (CCP p931; ECP p386).
 - Zinc oxide-eugenol pack: Wondr-Pak, developed by Ward in 1923 (CCP p931).
 - Coe-Pak works by the reaction of a metallic oxide with fatty acids and is free of eugenol and asbestos (CCP p931; ECP p379).
 - Coe-Pak loses tackiness in 2 to 3 minutes and stays workable for 15 to 20 minutes (CCP p931).
@@ -43097,7 +43096,7 @@ Bleeding, swelling, pain and sensitive roots are what you tell the patient befor
 
 ### Remember
 
-- Four first-week complications: persistent bleeding, sensitivity to percussion, swelling and weakness (CCP Reference, p934; ECP Reference, p386).
+- Four first-week complications: persistent bleeding, sensitivity to percussion, swelling and weakness (CCP p934; ECP p386).
 - Persistent or painful swelling: amoxicillin 500 mg every 8 hours for 1 week (CCP p934; ECP p386).
 - The washed-out feeling is a reaction to transient bacteremia (CCP p934; ECP p386).
 - Of 304 procedures, 51.3% gave minimal or no pain and 4.6% severe pain (CCP p935).
@@ -43250,7 +43249,7 @@ Each tool does one thing: this cuts, this lifts, this shaves bone, this holds th
 
 ### Remember
 
-- Seven classes of surgical instruments are listed (CCP Reference, p938).
+- Seven classes of surgical instruments are listed (CCP p938).
 - Kirkland knife: kidney shaped, whole periphery cuts, for gingivectomy (CCP p938).
 - Orban and Merrifield knives: spear shaped, both sides cut, for interdental areas (CCP p938).
 - Common blades: #12D, #15 and #15C (CCP p938).
@@ -43409,7 +43408,7 @@ No past question papers were available for this topic, and the **ECP Reference**
 | --- | --- | --- |
 | **Danger area** | Premolars, buccal | Third molar, lingual |
 | **Injured by** | Implants and mucogingival surgery | Injections, extractions, partial-thickness flaps, releasing incisions |
-| **Source** | CCP p942-p943, p948 | CCP p943 |
+| **Source** | CCP p942-943, p948 | CCP p943 |
 
 ### In simple words
 
@@ -43417,7 +43416,7 @@ Before digging you ask where the pipes are. In the lower jaw it is the nerve nea
 
 ### Remember
 
-- The mandibular canal is nearest the apices at the third molar and moves away as it goes forward (CCP Reference, p942).
+- The mandibular canal is nearest the apices at the third molar and moves away as it goes forward (CCP p942).
 - The mental foramen lies below the premolar apices, sometimes closer to the second, and faces upward and distally (CCP p942).
 - Injury to the mental nerve causes lip paresthesia that recovers slowly (CCP p943).
 - The lingual nerve is close to the mucosal surface in the third molar area (CCP p943).
@@ -43533,7 +43532,7 @@ No past question papers were available for this topic, and the **ECP Reference**
 | **Relation to mylohyoid** | Above | Below |
 | **Main contents** | Sublingual gland, Wharton's duct, lingual and hypoglossal nerves | Submandibular gland, lymph nodes |
 | **Infection** | Raised floor of mouth, little facial swelling | Submandibular line obliterated |
-| **Source** | CCP p947 | CCP p947-p948 |
+| **Source** | CCP p947 | CCP p947-948 |
 
 ### Buccal vs Masticator Space Infection
 
@@ -43549,7 +43548,7 @@ The spaces around the jaw are rooms with thin doors. A small swelling in a deep 
 
 ### Remember
 
-- Anatomic spaces contain loose connective tissue and are easily distended by inflammatory fluid and infection (CCP Reference, p946).
+- Anatomic spaces contain loose connective tissue and are easily distended by inflammatory fluid and infection (CCP p946).
 - Seven spaces are described: canine fossa, buccal, mental, masticator, sublingual, submental and submandibular (CCP p946-948).
 - Canine fossa infection obliterates the nasolabial fold and closes the eye (CCP p946).
 - Masticator space infection gives severe trismus and pain; deep abscesses may show little swelling (CCP p946).
@@ -43745,7 +43744,7 @@ Very limited; after scaling and root planing (CCP p950-951; ECP p390)
 | **Tissue removed** | Inflamed tissue lateral to the pocket wall | Junctional epithelium and attachment apical to it |
 | **Extent** | Pocket wall only | Down to the osseous crest |
 | **Stroke** | Horizontal | Scooping toward the tooth |
-| **Source** | CCP p949, p951; ECP p389-p390 | CCP p949, p951; ECP p389-p390 |
+| **Source** | CCP p949, p951; ECP p389-390 | CCP p949, p951; ECP p389-390 |
 
 ### Basic Curettage vs ENAP
 
@@ -43754,7 +43753,7 @@ Very limited; after scaling and root planing (CCP p950-951; ECP p390)
 | **Instrument** | Curette | Knife |
 | **Incision** | None | Internal bevel to below the pocket |
 | **Closure** | Finger pressure; sutures if needed | Sutures and pack |
-| **Source** | CCP p951; ECP p390 | CCP p951; ECP p390-p391 |
+| **Source** | CCP p951; ECP p390 | CCP p951; ECP p390-391 |
 
 ### In simple words
 
@@ -43762,7 +43761,7 @@ Curettage is scraping the wall of the pocket as well as the tooth. We found that
 
 ### Remember
 
-- Curettage means scraping the gingival wall of a pocket to separate diseased soft tissue (CCP Reference, p949; ECP Reference, p389).
+- Curettage means scraping the gingival wall of a pocket to separate diseased soft tissue (CCP p949; ECP p389).
 - Gingival curettage works lateral to the pocket wall; subgingival curettage works apical to the epithelial attachment, down to the crest (CCP p949).
 - Adding curettage to scaling and root planing gives no extra improvement (CCP p950).
 - Indications are very limited: closed new attachment, nondefinitive reduction of inflammation, recall visits (CCP p950; ECP p390).
@@ -43985,7 +43984,7 @@ Current surgery must consider (CCP p956):
 | **Pockets** | Present | Absent |
 | **Typical use** | Suprabony pockets, enlargement | Craters, clefts, thick margins |
 | **Instruments** | Kirkland and Orban knives | Knives, scalpel, diamond stones, electrodes |
-| **Source** | CCP p952-p954; ECP p393-p394 | CCP p954; ECP p393-p398 |
+| **Source** | CCP p952-954; ECP p393-394 | CCP p954; ECP p393-398 |
 
 ### Gingivectomy vs Gingival Curettage
 
@@ -43995,7 +43994,7 @@ Current surgery must consider (CCP p956):
 | **Depth reduced by** | Excision | Shrinkage |
 | **Sulcus or surface epithelium** | 5 to 14 days | 2 to 7 days |
 | **Healing** | Secondary intention | Long junctional epithelium |
-| **Source** | CCP p952-p954; ECP p398 | CCP p949-p952; ECP p391 |
+| **Source** | CCP p952-954; ECP p398 | CCP p949-952; ECP p391 |
 
 ### In simple words
 
@@ -44003,7 +44002,7 @@ You cut off the extra and make the edge slope, like trimming a hedge. If you lea
 
 ### Remember
 
-- Gingivectomy means excision of the gingiva (CCP Reference, p952); excision of the soft tissue wall of the pocket (ECP Reference, p393).
+- Gingivectomy means excision of the gingiva (CCP p952); excision of the soft tissue wall of the pocket (ECP p393).
 - Term coined by Pickerill in 1912; modified by Kronfeld (1935) and Orban (about 1940) (ECP p393).
 - Main indications: fibrous suprabony pockets, gingival enlargement and suprabony abscesses (CCP p952-953).
 - Contraindicated when bone surgery is needed, when the pocket lies apical to the mucogingival junction and where esthetics matter (CCP p953; ECP p394).
@@ -44156,7 +44155,7 @@ No past question papers were available for this topic. Questions printed at the 
 | **Depth control** | Good | Risk near bone | Beam reflection risk | None |
 | **Healing** | Standard | Similar if shallow, poor if deep | Delayed | Slower |
 | **Status** | Recommended | Superficial procedures only | Excision of overgrowth | Not recommended |
-| **Source** | CCP p953-p954 | CCP p955; ECP p398 | CCP p955; ECP p399 | CCP p955; ECP p399 |
+| **Source** | CCP p953-954 | CCP p955; ECP p398 | CCP p955; ECP p399 | CCP p955; ECP p399 |
 
 ### In simple words
 
@@ -44164,7 +44163,7 @@ You can cut with a knife, with electricity or with light. Heat seals as it goes,
 
 ### Remember
 
-- Electrosurgery contours tissue well and controls hemorrhage (CCP Reference, p955; ECP Reference, p398).
+- Electrosurgery contours tissue well and controls hemorrhage (CCP p955; ECP p398).
 - Limit it to superficial procedures; never use it close to bone, for flaps or for mucogingival surgery (CCP p955).
 - Contraindicated with noncompatible or poorly shielded cardiac pacemakers (CCP p955; ECP p398).
 - Needle electrode incises, loop planes or relocates muscle, ball electrode coagulates (CCP p955; ECP p398).
@@ -44353,7 +44352,7 @@ First ask if the drug can be changed, then clean really well, and only then cut.
 
 ### Remember
 
-- Three drug groups cause it: anticonvulsants, calcium channel blockers and cyclosporine (CCP Reference, p959).
+- Three drug groups cause it: anticonvulsants, calcium channel blockers and cyclosporine (CCP p959).
 - Two components exist: fibrotic from the drug, inflammatory from plaque; they are almost always combined (CCP p959).
 - First consider changing the drug with the physician; wait 6 to 12 months before deciding on surgery (CCP p960).
 - Second, plaque control; third, surgery if the enlargement persists (CCP p960).
@@ -44520,7 +44519,7 @@ Find the reason and then treat: dirt, blood, pregnancy or puberty. In leukaemia 
 
 ### Remember
 
-- Soft, edematous chronic enlargement: scaling and root planing, if its size lets you reach all deposits (CCP Reference, p958).
+- Soft, edematous chronic enlargement: scaling and root planing, if its size lets you reach all deposits (CCP p958).
 - Fibrotic enlargement that does not shrink, or that hides deposits, needs surgical removal by gingivectomy or flap (CCP p958).
 - Tumorlike enlargement is excised at its base with a #12 blade under local anesthesia (CCP p958).
 - Leukemia: check bleeding time, clotting time and platelet count, and consult the hematologist first (CCP p963).
@@ -44589,7 +44588,7 @@ No past question papers were available for this topic. Questions printed at the 
 
 **Brief answers, 2 marks**
 
-1. In periodontal flap most important factor to be considered is: `[ECP p416-p417 MCQ 3, key (c) amount of attached gingiva]`
+1. In periodontal flap most important factor to be considered is: `[ECP p416-417 MCQ 3, key (c) amount of attached gingiva]`
 2. Lateral repositioning flap is done for: `[ECP p417 MCQ 6, key (a) gingival recession]`
 3. Mucoperiosteal versus mucosal flap.
 4. Why can a palatal flap not be displaced?
@@ -44720,7 +44719,7 @@ A flap is opening the bonnet of a car: you see the engine and close it again. Pl
 
 ### Remember
 
-- A flap is a section of gingiva and/or mucosa surgically separated from underlying tissue to give visibility of and access to bone and root (CCP Reference, p966; ECP Reference, p402).
+- A flap is a section of gingiva and/or mucosa surgically separated from underlying tissue to give visibility of and access to bone and root (CCP p966; ECP p402).
 - Three bases of classification: bone exposure, placement after surgery, management of the papilla (CCP p966; ECP p402-403).
 - Full-thickness (mucoperiosteal) flap includes the periosteum; used when resective osseous surgery is planned (CCP p966; ECP p402-403).
 - Partial-thickness (mucosal, split-thickness) flap leaves connective tissue and periosteum on the bone (CCP p966; ECP p402).
@@ -44889,7 +44888,7 @@ The first cut makes the edge, the second goes round the tooth and the third free
 
 ### Remember
 
-- Horizontal incisions: internal bevel (first), crevicular (second) and interdental (third) (CCP Reference, p968-969; ECP Reference, p403-404).
+- Horizontal incisions: internal bevel (first), crevicular (second) and interdental (third) (CCP p968-969; ECP p403-404).
 - It is also called the first incision or reverse bevel incision (CCP p969; ECP p404).
 - First and second incisions form a V-shaped wedge of inflamed tissue ending at or near the crest (CCP p969; ECP p404).
 - The Orban knife usually makes the third incision (CCP p969; ECP p404).
@@ -45122,8 +45121,8 @@ A stitch holds the cloth in place and does not drag it there. If it turns white 
 
 ### Remember
 
-- Sutures hold the flap in position until healing no longer needs them (CCP Reference, p971).
-- Use the smallest needle and suture, take an adequate bite, stay in keratinized tissue, use the fewest sutures (ECP Reference, p378).
+- Sutures hold the flap in position until healing no longer needs them (CCP p971).
+- Use the smallest needle and suture, take an adequate bite, stay in keratinized tissue, use the fewest sutures (ECP p378).
 - Monofilament avoids the wicking effect of braided sutures (CCP p971).
 - Plain gut lasts 30 days, chromic gut 45 to 60 days (CCP p971).
 - The needle enters at right angles, at least 2 to 3 mm from the incision; the knot never lies over the incision (CCP p971).
@@ -45246,7 +45245,7 @@ First a clot, then a soft bridge, then fibres. At two weeks it looks healed, but
 
 ### Remember
 
-- Up to 24 hours: a blood clot joins the flap to tooth or bone (CCP Reference, p975; ECP Reference, p414-416).
+- Up to 24 hours: a blood clot joins the flap to tooth or bone (CCP p975; ECP p414-416).
 - 1 to 3 days: the space thins and epithelial cells migrate over the flap border (CCP p975; ECP p415).
 - 1 week: epithelial attachment by hemidesmosomes and a basal lamina; clot replaced by granulation tissue (CCP p975; ECP p416).
 - 2 weeks: collagen fibers appear parallel to the tooth; union still weak (CCP p975; ECP p416).
@@ -45403,8 +45402,8 @@ The modified Widman flap opens only enough to see the root, cleans it and closes
 
 ### Remember
 
-- Flaps for pockets do three things: access, pocket reduction by resecting the wall, and exposure for regeneration (CCP Reference, p977).
-- Three techniques in current use: modified Widman, undisplaced and apically displaced flap (CCP p977; ECP Reference, p405).
+- Flaps for pockets do three things: access, pocket reduction by resecting the wall, and exposure for regeneration (CCP p977).
+- Three techniques in current use: modified Widman, undisplaced and apically displaced flap (CCP p977; ECP p405).
 - Choice rests on two landmarks: pocket depth and the mucogingival junction (CCP p977).
 - The modified Widman flap gives access and removes the lining; it is not meant to reduce pocket depth except by shrinkage (CCP p977; ECP p408).
 - Presented in 1974 by Ramfjord and Nissle (CCP p978; ECP p405).
@@ -45549,8 +45548,8 @@ Here the cut itself takes away the pocket wall. The palate does not stretch and 
 
 ### Remember
 
-- The undisplaced flap may be the most frequently performed type of periodontal surgery (CCP Reference, p980).
-- It removes the pocket wall with the first incision, so it may be called an internal bevel gingivectomy (CCP p980; ECP Reference, p405).
+- The undisplaced flap may be the most frequently performed type of periodontal surgery (CCP p980).
+- It removes the pocket wall with the first incision, so it may be called an internal bevel gingivectomy (CCP p980; ECP p405).
 - Enough attached gingiva must remain after the wall is removed (CCP p980; ECP p405).
 - Mark the pocket base with bleeding points; follow their scallop (CCP p980; ECP p405-408).
 - The first incision decides the final position of the flap (CCP p978; ECP p408).
@@ -45672,7 +45671,7 @@ The firm gum is not cut away but moved down, like lowering a blind. The pocket g
 
 ### Remember
 
-- Two uses: pocket eradication and widening the zone of attached gingiva (CCP Reference, p983; ECP Reference, p413).
+- Two uses: pocket eradication and widening the zone of attached gingiva (CCP p983; ECP p413).
 - It keeps the pocket wall and turns it into attached gingiva (CCP p977; ECP p408).
 - First incision: about 1 mm from the gingival crest, directed to the bone crest (CCP p983; ECP p413).
 - There is no need to mark the pocket bottom (CCP p983).
@@ -45779,11 +45778,11 @@ If you want something to grow in the hole, keep the lid. So you do not cut the p
 
 ### Remember
 
-- Aim: keep the most gingiva and papilla to cover the graft or membrane (CCP Reference, p985).
+- Aim: keep the most gingiva and papilla to cover the graft or membrane (CCP p985).
 - Papilla preservation flap is the design of choice (CCP p985).
 - It needs adequate interdental space (CCP p985).
 - If the space is very narrow, use a conventional flap with only crevicular incisions (CCP p985).
-- The semilunar palatal or lingual incision is at least 5 mm from the crest of the papilla (CCP p985; ECP Reference, p405).
+- The semilunar palatal or lingual incision is at least 5 mm from the crest of the papilla (CCP p985; ECP p405).
 - An Orban knife severs half to two-thirds of the papilla base (CCP p985).
 - Do not thin a reconstructive flap (CCP p985).
 
@@ -45908,10 +45907,10 @@ Behind the last tooth there is often a thick pad. You take a wedge out of the mi
 
 ### Remember
 
-- Distal pockets are complicated by bulbous tuberosity tissue or a prominent retromolar pad (CCP Reference, p985).
+- Distal pockets are complicated by bulbous tuberosity tissue or a prominent retromolar pad (CCP p985).
 - Gingivectomy is the most direct approach only with adequate attached gingiva and no osseous lesion (CCP p985).
 - A flap closes primarily, keeps attached gingiva and gives access to bone (CCP p985).
-- Two parallel incisions run from the distal of the tooth to the mucogingival junction (CCP p985-986; ECP Reference, p414).
+- Two parallel incisions run from the distal of the tooth to the mucogingival junction (CCP p985-986; ECP p414).
 - The deeper the pocket, the wider apart the incisions (CCP p986; ECP p414).
 - Keep the parallel incisions in attached gingiva (CCP p988).
 - Mandibular incisions follow the greatest attached gingiva, distolingually or distofacially (CCP p988-989; ECP p414).
@@ -46174,7 +46173,7 @@ Healthy bone is higher between the teeth than on the sides, like hills between v
 
 ### Remember
 
-- Osseous surgery changes alveolar bone to rid it of deformities from periodontal disease, exostosis or supraeruption (CCP Reference, p990; ECP Reference, p418).
+- Osseous surgery changes alveolar bone to rid it of deformities from periodontal disease, exostosis or supraeruption (CCP p990; ECP p418).
 - It is additive (restores bone to its original level) or subtractive (restores form at the present level or slightly apical) (CCP p990; ECP p419).
 - Rationale: mismatched levels and shapes of bone and gingiva predispose to recurrence of pocket depth after surgery (CCP p991; ECP p418).
 - Resective surgery is the most predictable pocket reduction technique, but it costs bone and attachment (CCP p991).
@@ -46396,12 +46395,12 @@ You can only level a small bump by digging. For a deep hole you would have to di
 
 ### Remember
 
-- The morphology of the osseous defect largely decides the treatment (CCP Reference, p990).
+- The morphology of the osseous defect largely decides the treatment (CCP p990).
 - One-wall defects are recontoured; narrow, deep three-wall defects are treated for new attachment; two-wall defects can go either way (CCP p990-991).
 - Ostectomy suits early to moderate bone loss (2-3 mm), moderate-length root trunks and one- or two-wall defects (CCP p993).
 - Two-wall defects (craters) are the most common bony defects in periodontitis (CCP p993).
 - Mean attachment loss from resection to a positive form is 0.6 mm at six probing sites (CCP p994).
-- Transgingival probing (sounding) under local anesthesia confirms the extent and configuration of the defect (CCP p994; ECP Reference, p420).
+- Transgingival probing (sounding) under local anesthesia confirms the extent and configuration of the defect (CCP p994; ECP p420).
 - Radiographs do not show the number of bony walls or facial and lingual lesions (CCP p994).
 - Good plaque control with residual pockets of 5 mm or more makes a patient a candidate for surgery (CCP p994).
 
@@ -46659,7 +46658,7 @@ First thin the thick edges, then round them off, then take out the small ledges,
 
 ### Remember
 
-- Four steps in order: vertical grooving, radicular blending, flattening interproximal bone, gradualizing marginal bone (CCP Reference, p996; ECP Reference, p420).
+- Four steps in order: vertical grooving, radicular blending, flattening interproximal bone, gradualizing marginal bone (CCP p996; ECP p420).
 - Not every step is needed, but the order must be kept (CCP p996).
 - The first two steps are purely osteoplastic; the last two are ostectomy (CCP p997-1000; ECP p421).
 - Vertical grooving is contraindicated with close roots or thin alveolar housing (CCP p997; ECP p421).
@@ -46879,8 +46878,8 @@ New bone on the X-ray may only be standing next to the root, without being tied 
 
 ### Remember
 
-- New attachment with regeneration is the ideal outcome: the pocket is obliterated and the periodontium rebuilt (CCP Reference, p1008).
-- Four ways to evaluate: clinical, radiographic, surgical reentry and histologic (CCP p1008; ECP Reference, p422).
+- New attachment with regeneration is the ideal outcome: the pocket is obliterated and the periodontium rebuilt (CCP p1008).
+- Four ways to evaluate: clinical, radiographic, surgical reentry and histologic (CCP p1008; ECP p422).
 - Attachment level is more useful than probing depth, because the gingival margin can move (CCP p1008).
 - The probing error is calculated as 1.2 mm, and more in furcations (CCP p1008).
 - Bone probing under anesthesia is as accurate as bone height measured at reentry (CCP p1008).
@@ -47139,7 +47138,7 @@ You put up a fence so that the skin stays out and the slow builders get in. The 
 
 ### Remember
 
-- Reconstruction without grafts works in meticulously treated three-wall defects and in periodontal abscesses (CCP Reference, p1011; ECP Reference, p422).
+- Reconstruction without grafts works in meticulously treated three-wall defects and in periodontal abscesses (CCP p1011; ECP p422).
 - New attachment is more likely when destruction was rapid (CCP p1011; ECP p423).
 - Curettage is unreliable for removing epithelium: up to 50% may persist (CCP p1012).
 - GTR excludes gingival epithelium and connective tissue so that periodontal ligament cells repopulate the root (CCP p1012; ECP p423).
@@ -47364,7 +47363,7 @@ The root is washed and prepared like a wall before painting, and then a gel tell
 
 ### Remember
 
-- Agents used on the root: citric acid, fibronectin and tetracycline (CCP Reference, p1013; ECP Reference, p425).
+- Agents used on the root: citric acid, fibronectin and tetracycline (CCP p1013; ECP p425).
 - Citric acid, pH 1.0: 2 to 5 minutes in CCP, 2-3 minutes in ECP (CCP p1014; ECP p425).
 - Citric acid removes the smear layer, opens dentinal tubules and exposes collagen (CCP p1014; ECP p425).
 - Results are good in dogs but contradictory in humans (CCP p1014).
@@ -47603,7 +47602,7 @@ The best soil comes from the patient's own garden, because it is alive. You take
 
 ### Remember
 
-- Autograft: same individual. Allograft: same species. Xenograft: different species. Alloplast: inert synthetic material (CCP Reference, p1016; ECP Reference, p426-427).
+- Autograft: same individual. Allograft: same species. Xenograft: different species. Alloplast: inert synthetic material (CCP p1016; ECP p426-427).
 - Osteogenesis is by cells in the graft, osteoinduction by its molecules (BMPs), osteoconduction by its scaffold (CCP p1016).
 - Schallhorn's six criteria guide the choice of material; none is ideal (CCP p1016; ECP p427).
 - The papilla preservation flap suits grafting best (CCP p1016; ECP p427).
@@ -47807,7 +47806,7 @@ The other soils come from another person, from an animal or from a bag. They mos
 
 ### Remember
 
-- FDBA is osteoconductive; DFDBA is osteoinductive and preferred (CCP Reference, p1019; ECP Reference, p429).
+- FDBA is osteoconductive; DFDBA is osteoinductive and preferred (CCP p1019; ECP p429).
 - Allograft particles are 250 to 750 micrometers; the HIV risk is 1 in 1 to 8 million (CCP p1019).
 - Bio-Oss is an osteoconductive anorganic bovine bone used successfully now (CCP p1020); ECP says xenografts are no longer used (ECP p429).
 - Hydroxyapatite has a calcium-to-phosphate ratio of 1.67 and is nonresorbable; TCP is 1.5 and partially resorbable (CCP p1022; ECP p430).
@@ -47988,8 +47987,8 @@ A furcation is a cave with an entrance narrower than your curette. The higher th
 
 ### Remember
 
-- Furcation involvement is invasion of the bifurcation or trifurcation of a multirooted tooth by disease (ECP Reference, p465).
-- The primary cause is bacterial plaque and long-standing inflammation (CCP Reference, p1031; ECP p466).
+- Furcation involvement is invasion of the bifurcation or trifurcation of a multirooted tooth by disease (ECP p465).
+- The primary cause is bacterial plaque and long-standing inflammation (CCP p1031; ECP p466).
 - 81% of furcation entrances are 1 mm or less, and 58% are 0.75 mm or less (CCP p1032).
 - Short root trunk: early involvement but easier treatment. Long root trunk: later involvement but harder treatment (CCP p1033-1034; ECP p466).
 - Root surfaces that face the furcation are concave, which hinders root planing (ECP p466).
@@ -48194,7 +48193,7 @@ The grades tell you whether you feel the entrance, get in a little, or come out 
 
 ### Remember
 
-- Glickman (1953) gave four grades: incipient, cul-de-sac, through-and-through but covered, through-and-through and visible (CCP Reference, p1032-1033; ECP Reference, p467).
+- Glickman (1953) gave four grades: incipient, cul-de-sac, through-and-through but covered, through-and-through and visible (CCP p1032-1033; ECP p467).
 - Hamp et al. (1975) measured horizontal loss: under 3 mm, over 3 mm, through-and-through (ECP p468).
 - Tarnow and Fletcher (1984) added the vertical component: subgroups A, B and C (ECP p467).
 - Mandibular first molars are the most common site, maxillary premolars the least (ECP p468).
@@ -48379,8 +48378,8 @@ For a small cave you smooth the entrance, for a middle one you may try to fill i
 
 ### Remember
 
-- Aims: facilitate maintenance, prevent further attachment loss, obliterate the defect as a maintenance problem (CCP Reference, p1035).
-- Two approaches: traditional and reconstructive (ECP Reference, p469).
+- Aims: facilitate maintenance, prevent further attachment loss, obliterate the defect as a maintenance problem (CCP p1035).
+- Two approaches: traditional and reconstructive (ECP p469).
 - Grade I: oral hygiene, scaling and root planing, with odontoplasty of grooves and projections (CCP p1035; ECP p469).
 - Shallow grade II: flap with osteoplasty and odontoplasty (CCP p1035; ECP p469).
 - Grade II is where regeneration works: grafts, GTR, citric acid with a coronally positioned flap (ECP p470).
@@ -48578,8 +48577,8 @@ If one leg of the table is rotten, saw it off and keep the table, or saw it thro
 
 ### Remember
 
-- Root resection removes a root; the crown may stay (ECP Reference, p470).
-- The books differ on hemisection: splitting the tooth in two (CCP Reference, p1036) or removing a root with its part of the crown (ECP p470).
+- Root resection removes a root; the crown may stay (ECP p470).
+- The books differ on hemisection: splitting the tooth in two (CCP p1036) or removing a root with its part of the crown (ECP p470).
 - Bicuspidization or root separation keeps all roots (ECP p470).
 - The distobuccal root of the maxillary first molar is resected most often (CCP p1037; ECP p470).
 - Hemisection is done mainly on mandibular molars; the distal root is usually kept (CCP p1036; ECP p470).
@@ -48809,8 +48808,8 @@ This is tailoring for gums: too short, too narrow, or pulled by a string. The ai
 
 ### Remember
 
-- Friedman introduced the term mucogingival surgery for problems of attached gingiva, shallow vestibule and frenum (CCP Reference, p1045).
-- Miller proposed periodontal plastic surgery in 1993; the 1996 World Workshop adopted and broadened it (CCP p1045; ECP Reference, p432).
+- Friedman introduced the term mucogingival surgery for problems of attached gingiva, shallow vestibule and frenum (CCP p1045).
+- Miller proposed periodontal plastic surgery in 1993; the 1996 World Workshop adopted and broadened it (CCP p1045; ECP p432).
 - Mucogingival therapy is the broader term: it also includes nonsurgical procedures (CCP p1045).
 - Width of attached gingiva = gingival margin to mucogingival junction, minus sulcus or pocket depth (CCP p1046; ECP p433).
 - No minimum width of attached gingiva is established as necessary for gingival health (CCP p1046; ECP p433-434).
@@ -49067,9 +49066,9 @@ A graft is a piece of turf laid on bare soil. It must lie still and close on the
 
 ### Remember
 
-- Augmentation is apical to the recession (root left bare) or coronal to it (root coverage) (CCP Reference, p1048).
+- Augmentation is apical to the recession (root left bare) or coronal to it (root coverage) (CCP p1048).
 - Free gingival grafts were first described by Bjorn in 1963 (CCP p1048).
-- Ideal graft thickness is 1.0 to 1.5 mm (CCP p1049; ECP Reference, p438).
+- Ideal graft thickness is 1.0 to 1.5 mm (CCP p1049; ECP p438).
 - Make the bed about twice the desired width, to allow for 50% contraction (CCP p1048; ECP p438).
 - Revascularization starts on day 2 or 3 and is complete by day 10; functional integration is on day 17 (CCP p1050-1051).
 - After 24 weeks grafts on bone shrink 25% and on periosteum 50% (CCP p1051).
@@ -49314,8 +49313,8 @@ To cover a bare root you slide the neighbour's blanket over it. The blanket is s
 
 ### Remember
 
-- Gingival recession is exposure of the root surface due to an apical shift of the marginal gingiva (ECP Reference, p583).
-- Sullivan and Atkins: shallow-narrow, shallow-wide, deep-narrow, deep-wide (CCP Reference, p1054; ECP p442).
+- Gingival recession is exposure of the root surface due to an apical shift of the marginal gingiva (ECP p583).
+- Sullivan and Atkins: shallow-narrow, shallow-wide, deep-narrow, deep-wide (CCP p1054; ECP p442).
 - Miller's classes depend on the mucogingival junction and interdental bone and soft tissue loss (CCP p1054-1055; ECP p442).
 - Prognosis: classes I and II good to excellent, class III partial coverage, class IV very poor (CCP p1055; ECP p442).
 - Nordland and Tarnow (1998) classify loss of papillary height (ECP p442).
@@ -49529,7 +49528,7 @@ The connective tissue graft is a sandwich: the piece lies between bone and flap 
 
 ### Remember
 
-- Miller applied the classic free gingival graft to root coverage, with butt-joint incisions in the papillae (CCP Reference, p1056; ECP Reference, p450).
+- Miller applied the classic free gingival graft to root coverage, with butt-joint incisions in the papillae (CCP p1056; ECP p450).
 - Langer and Langer described the subepithelial connective tissue graft in 1985 (CCP p1059; ECP p450).
 - The graft is sandwiched between the split flap and the root, a design that maximizes its blood supply (CCP p1059; CCP p1066).
 - At least half to two-thirds of the graft must be covered by the flap (CCP p1060).
@@ -49757,7 +49756,7 @@ If a string pulls at the edge of the curtain, you cut the string. High up near t
 
 ### Remember
 
-- Frenectomy removes the whole frenum with its attachment to bone; frenotomy is incision of the frenum (CCP Reference, p1063; ECP Reference, p456).
+- Frenectomy removes the whole frenum with its attachment to bone; frenotomy is incision of the frenum (CCP p1063; ECP p456).
 - Frenotomy generally suffices for periodontal purposes (CCP p1063; ECP p456).
 - Frenal attachment types: mucosal, gingival, papillary and papillary penetrating (ECP p456).
 - The frenum is held in a hemostat and removed as a triangle (CCP p1065; ECP p456-458).
@@ -49954,13 +49953,13 @@ With a magnifying glass you make smaller cuts and finer stitches, and they heal 
 
 ### Remember
 
-- Microsurgery refines surgical technique by increasing visual acuity with a microscope at magnifications exceeding 10x (CCP Reference, p1070).
+- Microsurgery refines surgical technique by increasing visual acuity with a microscope at magnifications exceeding 10x (CCP p1070).
 - Loupes are of three Keplerian types in CCP: simple, compound and prism telescopic (CCP p1071).
 - Dental loupes range from 1.5x to 6x; below 3x is usually inadequate and above 4x is impractical (CCP p1071-1072).
 - Microscopes use Galilean optics with parallel axes, so the eyes do not converge or tire (CCP p1072).
 - Coaxial lighting gives no shadows, even in deep pockets (CCP p1072).
 - Incisions are made at 90 degrees and closed as butt joints (CCP p1073).
-- Microsutures: 6-0 to 9-0 in CCP, 7-0 to 10-0 in ECP (CCP p1073; ECP Reference, p534).
+- Microsutures: 6-0 to 9-0 in CCP, 7-0 to 10-0 in ECP (CCP p1073; ECP p534).
 - Apotheker and Jako first introduced the microscope to dentistry (ECP p543).
 
 ### Draw this
@@ -50207,7 +50206,7 @@ A laser is light that a tissue drinks. Which tissue drinks it depends on the col
 
 ### Remember
 
-- Laser: light amplification by stimulated emission of radiation (CCP Reference, p1075; ECP Reference, p539).
+- Laser: light amplification by stimulated emission of radiation (CCP p1075; ECP p539).
 - Maiman built the first laser, a ruby laser, in 1960 (CCP p1075; ECP p539).
 - Laser light is monochromatic, coherent and collimated (CCP p1075; ECP p539).
 - Tissue reflects, scatters, absorbs or transmits laser energy (CCP p1075).
@@ -50359,7 +50358,7 @@ Cells are the workers, the scaffold is the frame and the signal is the plan. Gen
 
 ### Remember
 
-- Langer and Vacanti proposed tissue engineering in the 1980s (ECP Reference, p532).
+- Langer and Vacanti proposed tissue engineering in the 1980s (ECP p532).
 - Tissues are made outside the body and implanted to restore lost function (ECP p532).
 - The original triad did not include blood supply (ECP p542-543).
 - Three approaches: cell-based, scaffold-based and gene-based (ECP p532).
@@ -50527,7 +50526,7 @@ Spin the patient's own blood and you get a layer full of healing signals. PRP ne
 
 ### Remember
 
-- PRP is the first generation and PRF the second (ECP Reference, p537-538).
+- PRP is the first generation and PRF the second (ECP p537-538).
 - PRP was first developed by Whitman et al. (1974), as printed, for oral surgery (ECP p538).
 - PRF was first developed by Choukroun et al. (ECP p538).
 - Both work by degranulation of platelet alpha granules, which hold growth factors (ECP p538).
@@ -50703,7 +50702,7 @@ You paint the germs with a dye and shine a light on it, and the dye kills them. 
 
 ### Remember
 
-- Photodynamic therapy needs a photosensitizer, light of a specific wavelength and oxygen (ECP Reference, p535).
+- Photodynamic therapy needs a photosensitizer, light of a specific wavelength and oxygen (ECP p535).
 - Singlet oxygen is the highly reactive product that kills the cell (ECP p535).
 - Most photosensitizers are activated by red light of 630 to 700 nm, which penetrates 0.5 to 1.5 cm (ECP p535).
 - Toluidine blue O and methylene blue are the dyes for antimicrobial therapy (ECP p536).
@@ -50861,7 +50860,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Rubber** | No, except silicone | Yes |
 | **Glass, oils, powders** | Yes | Oils and powders go to the oven |
 | **Test spore** | Clostridium tetani, nontoxigenic | Bacillus stearothermophilus |
-| **Source** | ECP p523-p524 | ECP p524-p526 |
+| **Source** | ECP p523-524 | ECP p524-526 |
 
 ### Sterilization vs Disinfection
 
@@ -51287,7 +51286,7 @@ Besides root surface accretions (primary etiologic agents), treat **secondary lo
 | **Order** | First | Second |
 | **Includes** | Emergency care to orthodontics, 7 steps | Mucogingival, ridge preservation, crown lengthening, ridge reconstruction |
 | **Decision point** | Reevaluation at 4 weeks | Healing, for example 2 months after soft tissue grafts |
-| **Source** | CCP p1080-p1082 | CCP p1080, p1083 |
+| **Source** | CCP p1080-1082 | CCP p1080, p1083 |
 
 ### Restoring before vs after Periodontal Therapy
 
@@ -51297,7 +51296,7 @@ Besides root surface accretions (primary etiologic agents), treat **secondary lo
 | **Bleeding** | Disturbs procedures | Absent, more predictable result |
 | **Tooth position** | May shift as inflammation resolves | Settled |
 | **Tooth length** | May be inadequate | Can be corrected first |
-| **Source** | CCP p1079-p1080 | CCP p1079-p1080 |
+| **Source** | CCP p1079-1080 | CCP p1079-1080 |
 
 ### In simple words
 
@@ -51474,7 +51473,7 @@ Case steps (Figure 71-5):
 | **Aim** | Prevent collapse | Rebuild lost dimension |
 | **Methods** | Socket graft, ovate pontic 2 mm into socket | Soft tissue pouch graft, or bone graft with membrane |
 | **Healing in the cases shown** | 8 weeks | 8 months for the bone graft |
-| **Source** | CCP p1083 | CCP p1086-p1087 |
+| **Source** | CCP p1083 | CCP p1086-1087 |
 
 ### In simple words
 
@@ -51770,7 +51769,7 @@ Why protect the tissue: abrasion causes hemorrhage and can affect the stability 
 | **Deflection cords** | One, small diameter if thin tissue | Two, larger diameter |
 | **Total cords** | Two | Three |
 | **Electrosurgery** | Optional | Often required at 1.5 to 2.0 mm |
-| **Source** | CCP p1094-p1096 | CCP p1094-p1098 |
+| **Source** | CCP p1094-1096 | CCP p1094-1098 |
 
 ### Correct vs Incorrect Electrosurgery Tip
 
@@ -52052,7 +52051,7 @@ Source: (CCP p1099).
 | **Interproximal bone** | Apical | Level |
 | **Problem** | Periodontal | Contact too coronal, tapered or diverging teeth |
 | **Correction** | Bone cannot be restored by shape alone (extra) | Move the contact to the papilla |
-| **Source** | CCP p1099-p1100 | CCP p1099-p1100 |
+| **Source** | CCP p1099-1100 | CCP p1099-1100 |
 
 ### Wrong vs Correct Closure of an Embrasure
 
@@ -52188,7 +52187,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
 | **Site** | Receptor site in the ridge | Rests on the facial ridge |
 | **Esthetics** | Appears to emerge from tissue | Acceptable |
 | **Needs** | Adequate ridge or augmentation | Used if the ridge is inadequate |
-| **Source** | CCP p1101-p1102 | CCP p1101, p1103 |
+| **Source** | CCP p1101-1102 | CCP p1101, p1103 |
 
 ### Sanitary vs Full Ridge-Lap Pontic
 
@@ -52198,7 +52197,7 @@ If any one is inadequate, do **ridge augmentation before, or together with,** ma
 | **Cleaning** | Easiest | Uncleanable |
 | **Esthetics** | Poor | Better, but outdated design |
 | **Recommendation** | Rarely used | Never |
-| **Source** | CCP p1101 | CCP p1101-p1103 |
+| **Source** | CCP p1101 | CCP p1101-1103 |
 
 ### In simple words
 
@@ -52327,7 +52326,7 @@ The role of occlusion in periodontal disease and orofacial pain has been **deemp
 | **Best for** | One or two teeth | Many anterior teeth, flap and bone surgery |
 | **Lip movement** | Not shown | Seen at try-in (extra) |
 | **Use in surgery** | None | Incision, bone level and suturing template |
-| **Source** | CCP p1106 | CCP p1106-p1107 |
+| **Source** | CCP p1106 | CCP p1106-1107 |
 
 ### Overhanging vs Corrected Contour after Root Resection
 
@@ -52666,7 +52665,7 @@ For dentures in the edentulous **lower jaw**; placed through a **submandibular s
 | **Access** | Intraoral flap | Impression of exposed bone, second surgery | Submandibular skin incision |
 | **Main use** | Any missing teeth | Overdenture | Lower denture |
 | **Present use** | Standard | Rare | Rare |
-| **Source** | CCP p1113-p1114 | CCP p1114-p1115 | CCP p1115 |
+| **Source** | CCP p1113-1114 | CCP p1114-1115 | CCP p1115 |
 
 ### In simple words
 
@@ -52804,7 +52803,7 @@ Source: (CCP p1115, p1119).
 | **Ion leakage** | Less | More |
 | **Torque to remove** | Lower | Higher |
 | **Best use** | Good-quality bone, 99% at 15 years | Poor bone, early or immediate loading |
-| **Source** | CCP p1118-p1121 | CCP p1118-p1121 |
+| **Source** | CCP p1118-1121 | CCP p1118-1121 |
 
 ### Additive vs Subtractive Surface Treatment
 
@@ -52976,7 +52975,7 @@ Source: (CCP p1120-1121).
 | **Principle** | Deceleration of a rod | Resonance of a transducer |
 | **Acceptable** | Below +7 | Above 56 |
 | **Best reading** | -8 | Higher is stiffer |
-| **Source** | CCP p1120 | CCP p1120-p1121 |
+| **Source** | CCP p1120 | CCP p1120-1121 |
 
 ### In simple words
 
@@ -53114,7 +53113,7 @@ Source: (CCP p1122).
 | **Reference point** | Cementoenamel junction | Fixed point on the implant |
 | **Movement to adapt** | Intrusion, migration | None |
 | **Proprioception** | Good | Reduced, some osseoperception |
-| **Source** | CCP p1122-p1124 | CCP p1122-p1124 |
+| **Source** | CCP p1122-1124 | CCP p1122-1124 |
 
 ### Periimplant Gingivitis-Type Lesion vs Periimplantitis
 
@@ -53413,7 +53412,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Mesiodistal space** | 7 mm (standard) | 14 mm (standard) |
 | **Narrow implants** | 6 mm | 12 mm |
 | **Space of 7 to 14 mm** | Correct choice, consider wide | Not enough for standard implants |
-| **Source** | CCP p1134-p1135 | CCP p1134-p1135 |
+| **Source** | CCP p1134-1135 | CCP p1134-1135 |
 
 ### Clinician's vs Patient's View of Success
 
@@ -53580,7 +53579,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Examples** | Poorly controlled diabetes, osteoporosis, smoking, bruxism, current infection | Psychiatric syndromes, uncooperative patient, unrealistic expectations, substance abuse |
 | **Problem** | Healing or load | Cooperation and compliance |
 | **Action** | Control, inform, modify plan | Do not treat until resolved |
-| **Source** | CCP p1138-p1139 | CCP p1138-p1140 |
+| **Source** | CCP p1138-1139 | CCP p1138-1140 |
 
 ### Implant Failure: Diabetic vs Nondiabetic
 
@@ -53890,7 +53889,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Magnification** | Unpredictable | Average 25%, range 10% to 30% |
 | **Buccolingual width** | No | No |
 | **Best use** | Subtle pathology, during surgery | Screening |
-| **Source** | CCP p1146-p1147 | CCP p1147-p1148 |
+| **Source** | CCP p1146-1147 | CCP p1147-1148 |
 
 ### Occlusal vs Lateral Cephalometric Radiograph
 
@@ -53899,7 +53898,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Shows** | Buccolingual width of the mandible | Height and width at the midline |
 | **Magnification** | Unpredictable | Predictable |
 | **Type** | Intraoral | Extraoral |
-| **Source** | CCP p1146-p1147 | CCP p1146, p1148 |
+| **Source** | CCP p1146-1147 | CCP p1146, p1148 |
 
 ### In simple words
 
@@ -54029,7 +54028,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Contrast resolution** | Greater | Limited for soft tissue |
 | **Bone shape** | Clear | Clear |
 | **Cost to patient** | Comparable | Comparable |
-| **Source** | CCP p1146, p1150-p1151 | CCP p1146, p1151 |
+| **Source** | CCP p1146, p1150-1151 | CCP p1146, p1151 |
 
 ### Conventional Tomography vs CT
 
@@ -54040,7 +54039,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Artifact** | Blurring, ghost shadows | Ring artifacts from metal |
 | **Dose** | Limited | High |
 | **Best for** | One or few sites | Several sites |
-| **Source** | CCP p1149-p1150 | CCP p1151 |
+| **Source** | CCP p1149-1150 | CCP p1151 |
 
 ### In simple words
 
@@ -54337,7 +54336,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Head of implant** | 2 to 3 mm above bone crest | Flush with the crest |
 | **Best for** | Simple cases, easier tissue management | Grafting, poor bone |
 | **Healing** | 2 to 4 months mandible, 4 to 6 maxilla | The same |
-| **Source** | CCP p1163, p1171 | CCP p1163-p1164, p1171 |
+| **Source** | CCP p1163, p1171 | CCP p1163-1164, p1171 |
 
 ### Threaded vs Cylindrical Implant
 
@@ -54347,7 +54346,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Insertion** | Rotated | Pushed or tapped |
 | **Vertical stability** | Threads in the walls | Apical seating |
 | **Initial stability** | Usually superior | Press-fit |
-| **Source** | CCP p1160-p1161 | CCP p1160-p1161 |
+| **Source** | CCP p1160-1161 | CCP p1160-1161 |
 
 ### In simple words
 
@@ -54508,7 +54507,7 @@ For a standard **4.0 mm** implant (CCP p1164-1167)
 | **Tap** | Prudent | Not recommended |
 | **Risk** | Heat, implant binding | Poor initial stability |
 | **Healing** | Shorter | Longer |
-| **Source** | CCP p1164, p1167-p1168 | CCP p1164, p1167-p1168 |
+| **Source** | CCP p1164, p1167-1168 | CCP p1164, p1167-1168 |
 
 ### In simple words
 
@@ -54649,7 +54648,7 @@ No past question papers were available for this topic. Questions marked with an 
 | **Soft tissue** | Kept thick | Thinned posteriorly |
 | **Closure** | Tension free over the implant | Adapted around the implant |
 | **Denture** | Must not press on the site | Soft liner mandatory |
-| **Source** | CCP p1168, p1171 | CCP p1171-p1172 |
+| **Source** | CCP p1168, p1171 | CCP p1171-1172 |
 
 ### In simple words
 
@@ -54842,7 +54841,7 @@ Later you find the screw again and let it through the gum. If there is plenty of
 | **Barrier time** | As long as wanted | May end before bone is complete |
 | **Stiffness** | Good, best with titanium | Pliable, collapses |
 | **If exposed** | Must be removed | Not discussed here |
-| **Source** | CCP p1174-p1175 | CCP p1175 |
+| **Source** | CCP p1174-1175 | CCP p1175 |
 
 ### Osteoconduction vs Osteoinduction vs Osteogenesis
 
@@ -55028,7 +55027,7 @@ To grow bone you need a fence, a supply of blood, a space that stays open and qu
 | **Rigidity** | Poor, displaced easily | Good, screw fixed |
 | **Fixation** | Membrane with tacks or screws | Two fixation screws |
 | **Indication** | Walled defects, dehiscence, fenestration | Horizontal deficiency |
-| **Source** | CCP p1177-p1178 | CCP p1178 |
+| **Source** | CCP p1177-1178 | CCP p1178 |
 
 ### Implant Fenestration vs Dehiscence
 
@@ -55197,7 +55196,7 @@ The choice depends on **quantity, quality and support of bone** and on clinician
 | **Flap advancement** | Needed (two-stage implant) | Not needed | Not needed |
 | **Main merit** | Shortest treatment | Soft tissue closure | Vascularized bone, ideal position |
 | **Main drawback** | Later mucogingival surgery | Limited bone support | Long time |
-| **Source** | CCP p1184-p1185 | CCP p1184-p1185 | CCP p1184-p1185 |
+| **Source** | CCP p1184-1185 | CCP p1184-1185 | CCP p1184-1185 |
 
 ### In simple words
 
@@ -55609,7 +55608,7 @@ Posterior mandible with **5 mm** above the canal (CCP p1198, Figure 78-10)
 | **Donor site** | Usually needed | Not needed |
 | **Crest** | Regenerated bone | Native bone |
 | **Horizontal gain** | Possible | Limited, one direction |
-| **Source** | CCP p1197-p1198 | CCP p1199 |
+| **Source** | CCP p1197-1198 | CCP p1199 |
 
 ### BMP vs Platelet-Rich Plasma
 
@@ -55752,7 +55751,7 @@ Building upwards is the hardest, because nothing holds the pile together. In dis
 | **Errors** | Fabrication, movement, use | Registration, data, components |
 | **Preparation** | Less | Greatest |
 | **Feedback** | None | Stops drill or gives a cue |
-| **Source** | CCP p1201 | CCP p1201-p1202, p1205 |
+| **Source** | CCP p1201 | CCP p1201-1202, p1205 |
 
 ### Anatomic vs Fiducial Marker
 
@@ -55761,7 +55760,7 @@ Building upwards is the hardest, because nothing holds the pile together. In dis
 | **Nature** | Natural | Artificial |
 | **Examples** | Teeth, bony landmarks | Tacks, pins, screws, stent markers |
 | **Need** | Well defined and stable | Well defined and stable |
-| **Source** | CCP p1202-p1203 | CCP p1202-p1203 |
+| **Source** | CCP p1202-1203 | CCP p1202-1203 |
 
 ### In simple words
 
@@ -55895,7 +55894,7 @@ Source: (CCP p1203). Electromagnetic and ultrasound tracking have little use in 
 | **Accuracy** | High | Lost near metal | High |
 | **Main limit** | One instrument at a time | Drill motors | Line of sight |
 | **Fit for CAIS** | Less desirable | Impractical | Preferred |
-| **Source** | CCP p1203 | CCP p1203 | CCP p1203-p1204 |
+| **Source** | CCP p1203 | CCP p1203 | CCP p1203-1204 |
 
 ### Side Viewer vs Augmented Reality
 
@@ -56056,7 +56055,7 @@ Two cameras, marked handpiece and patient jig in clear line of sight, computer s
 | **Direction** | Down the long axis | At an angle, important from 20 degrees |
 | **Stress** | Better tolerated | Concentrated at the neck |
 | **Result** | Bone maintained | Resorption, higher failure |
-| **Source** | CCP p1209-p1211 | CCP p1209-p1211 |
+| **Source** | CCP p1209-1211 | CCP p1209-1211 |
 
 ### Mechanical vs Biologic Overload Failure
 
@@ -56189,7 +56188,7 @@ An implant is strong against pressing and weak against bending. A long lever, su
 | **Lip support** | Good, from the flange | Often lacking in the maxilla |
 | **Hygiene, cost** | Easier, lower | Harder, higher |
 | **Chewing** | Good | Only slightly better |
-| **Source** | CCP p1212, p1214-p1215 | CCP p1212-p1213, p1215 |
+| **Source** | CCP p1212, p1214-1215 | CCP p1212-1213, p1215 |
 
 ### Bar and Clip vs Individual Attachments
 
@@ -56199,7 +56198,7 @@ An implant is strong against pressing and weak against bending. A long lever, su
 | **Example** | Hader clip | Ball attachment |
 | **Parallel implants** | Not stressed | Essential |
 | **Simplicity** | More parts | Simple |
-| **Source** | CCP p1214-p1215 | CCP p1214-p1215 |
+| **Source** | CCP p1214-1215 | CCP p1214-1215 |
 
 ### In simple words
 
@@ -56667,7 +56666,7 @@ No past question papers were available for this topic. Questions marked (Printed
 | **Bone loss** | None | Progressive, trough-shaped |
 | **Mobility** | None | Only in late stages |
 | **Tooth counterpart (Extra)** | Gingivitis | Periodontitis |
-| **Source** | ECP p494 | ECP p494, CCP p1227-p1228 |
+| **Source** | ECP p494 | ECP p494, CCP p1227-1228 |
 
 ### Soft Tissue Support: Tooth vs Implant
 
@@ -57523,7 +57522,7 @@ No past question papers were available for this topic. Questions marked (Printed
 | **Treatment** | 36 minutes | 35 minutes |
 | **Report and schedule** | 10 minutes | No time given |
 | **First recall** | 3-month interval | 2-4 weeks, then 3 months after 3 or 4 sessions |
-| **Source** | CCP p1236 | ECP p498-p499 |
+| **Source** | CCP p1236 | ECP p498-499 |
 
 ### Incorrect vs Correct Sequence of Phases
 
@@ -57532,7 +57531,7 @@ No past question papers were available for this topic. Questions marked (Printed
 | **Maintenance begins** | After Phase III | After Phase I re-evaluation |
 | **Surgery and restorations** | Before maintenance | During maintenance |
 | **Effect** | Phase I result may be lost | Phase I result is held |
-| **Source** | CCP p1235 | CCP p1234-p1235 |
+| **Source** | CCP p1235 | CCP p1234-1235 |
 
 ### In simple words
 
@@ -57694,7 +57693,7 @@ No past question papers were available for this topic. Questions marked (Printed
 | **Teeth under 50% bone** | None | Some | Many |
 | **Recall** | 6 months to 1 year | 3-4 months | 1-3 months |
 | **Maintained by** | General dentist | Alternate | Specialist |
-| **Source** | CCP p1242-p1243 | CCP p1242-p1243 | CCP p1242-p1243 |
+| **Source** | CCP p1242-1243 | CCP p1242-1243 | CCP p1242-1243 |
 
 ### Mobility from Inflammation vs Occlusal Trauma at Recall
 
@@ -57820,7 +57819,7 @@ No past question papers were available for this topic. Questions marked (Printed
 | **Calculus removal** | Metal and ultrasonic tips allowed (Extra) | Plastic or gold-plated only |
 | **Fluoride** | Allowed (Extra) | Acidic type avoided |
 | **Paste** | Usual prophylaxis paste (Extra) | Nonabrasive |
-| **Source** | Extra | CCP p1242-p1243 |
+| **Source** | Extra | CCP p1242-1243 |
 
 ### In simple words
 
@@ -58086,7 +58085,7 @@ If you treat and maintain, most people lose very little. If you do nothing, most
 | **Teeth lost per 10 years** | 0.72 to 1.6 | 5 to 16 |
 | **Sites progressing per year** | 0.1% to 0.8% | 1.9% to 3.2% |
 | **Pockets** | Stay shallow | Deepen |
-| **Source** | CCP p1248, p1252-p1253 | CCP p1248, p1252 |
+| **Source** | CCP p1248, p1252-1253 | CCP p1248, p1252 |
 
 ### Well Maintained vs Downhill vs Extreme Downhill
 
@@ -58095,7 +58094,7 @@ If you treat and maintain, most people lose very little. If you do nothing, most
 | **Share (Goldman)** | 62% | 28% | 10% |
 | **Teeth per 10 years** | 0.45 | 2.6 | 6.4 |
 | **Teeth lost (Hirschfeld)** | Fewer than 3 | 4-9 | 10-23 |
-| **Source** | CCP p1250-p1251 | CCP p1250, p1252 | CCP p1250, p1252 |
+| **Source** | CCP p1250-1251 | CCP p1250, p1252 | CCP p1250, p1252 |
 
 ### In simple words
 
@@ -58218,8 +58217,8 @@ In groups that were treated and came back regularly, few teeth were lost in many
 
 ### Summary of Fiber, Cell, Cementum & Bone Classifications
 
-- **Gingival fibers:** CCP p97–p98 = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). ECP p43–p44 = **5 principal bundles** + **6/8 secondary fibers**.
-- **PDL cells:** CCP p111 = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). ECP p46–p48 = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense).
+- **Gingival fibers:** CCP p97-98 = **3 groups** (gingivodental, circular, transseptal) + **Page et al.** (semicircular, transgingival). ECP p43-44 = **5 principal bundles** + **6/8 secondary fibers**.
+- **PDL cells:** CCP p111 = **4 types** (connective tissue, epithelial rest, immune system, neurovascular). ECP p46-48 = **5 types** (synthetic, resorptive, progenitor, epithelial, connective tissue/defense).
 - **PDL principal fibers:** **6 groups**: transseptal, alveolar crest, horizontal, oblique, apical, interradicular (CCP p109-110; ECP p48).
 - **Cementum classification:** Attributed to **Schroeder** (CCP p115) vs **Schroeder & Page** (ECP p56): 5 types: AAC, AEFC, CMSC, CIFC, Intermediate cementum.
 - **Radiographic trabecular patterns of alveolar bone (ECP p53):**

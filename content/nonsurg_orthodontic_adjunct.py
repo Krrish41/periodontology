@@ -21,7 +21,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Orthodontic treatment gives better access for cleaning, better bone and gingival form, easier restoration and better esthetics (CCP Reference, p896; ECP Reference, p505-p506).",
+            "Orthodontic treatment gives better access for cleaning, better bone and gingival form, easier restoration and better esthetics (CCP p896; ECP p505-506).",
             "The only contraindication is active disease that persists after phase I therapy (ECP p507).",
             "Periodontal therapy comes first; pocket and osseous reduction may wait until tooth movement is finished (ECP p507).",
             "Without plaque, orthodontic forces do not cause gingivitis; with plaque they cause angular bone defects and attachment loss (ECP p508).",
@@ -62,7 +62,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Benefits and Rationale",
-                "content": """**Six benefits** `[CCP p896-p897]`
+                "content": """**Six benefits** `[CCP p896-897]`
 
 1. Aligned anterior teeth allow **access for cleaning**.
 2. **Vertical repositioning** improves some osseous defects, often avoiding resective surgery.
@@ -71,7 +71,7 @@ CHAPTERS = [
 5. **Open gingival embrasures** are corrected and papilla regained.
 6. Adjacent teeth are repositioned before **implants** or tooth replacement.
 
-**Rationale** `[ECP p505-p506]`
+**Rationale** `[ECP p505-506]`
 
 | Aim | Explanation |
 |---|---|
@@ -97,9 +97,9 @@ CHAPTERS = [
                 "content": """| Stage | What to do | Source |
 |---|---|---|
 | **Before** | Control inflammation: scaling, root planing, remove **all calculus**. Occasional surgery to ensure calculus-free roots | `[ECP p507]`, `[CCP p910]` |
-| **Osseous craters, three-wall defects** | Treat surgically **before** orthodontics when needed | `[CCP p897-p898]` |
+| **Osseous craters, three-wall defects** | Treat surgically **before** orthodontics when needed | `[CCP p897-898]` |
 | **Pocket or osseous reduction** | May wait until **after**, as movement changes gingival and bone form | `[ECP p507]` |
-| **During** | Low plaque; recall every **2 to 3 months** where defects are being leveled or furcations are involved | `[CCP p899-p900]` |
+| **During** | Low plaque; recall every **2 to 3 months** where defects are being leveled or furcations are involved | `[CCP p899-900]` |
 | **After** | Stabilize for at least **6 months**, then reassess | `[CCP p898, p905]` |
 
 - **Reading the two together:** ECP gives a general rule of postponing osseous reduction; CCP lists the two defects that do not improve with tooth movement and may need surgery first."""
@@ -186,7 +186,7 @@ CHAPTERS = [
         ],
         "must_draw": "Tooth under horizontal force showing the pressure and tension sides, and the effect of force magnitude.",
         "viva_questions": [
-            "Give six benefits of orthodontics in a periodontal patient. (Answer: Cleaning access, better osseous defects, level gingival margins, forced eruption, closed embrasures and implant space [CCP p896-p897].)",
+            "Give six benefits of orthodontics in a periodontal patient. (Answer: Cleaning access, better osseous defects, level gingival margins, forced eruption, closed embrasures and implant space [CCP p896-897].)",
             "Only contraindication to adjunctive orthodontics? (Answer: Active disease persisting after phase I therapy [ECP p507].)",
             "Why must inflammation be controlled first? (Answer: Moving teeth in inflamed tissue shifts plaque subgingivally and speeds attachment loss [ECP p507].)",
             "What happens on the pressure side? (Answer: Bone resorption [CCP p910; ECP p508].)",
@@ -211,7 +211,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Osseous craters do not improve with orthodontic treatment; correct them first if surgery is needed (CCP Reference, p897).",
+            "Osseous craters do not improve with orthodontic treatment; correct them first if surgery is needed (CCP p897).",
             "Three-wall defects are regenerated first; movement starts when stable at 3 to 6 months (CCP p898).",
             "Hemiseptal defects are leveled by uprighting, eruption or intrusion; no preorthodontic bone surgery (CCP p898).",
             "If bone is flat but marginal ridges differ, reduce the crown; do not level the ridges (CCP p899).",
@@ -252,7 +252,7 @@ CHAPTERS = [
 | **Hemiseptal** (one- or two-wall) | **Yes** | Upright, erupt or intrude; **no** prior bone surgery | `[CCP p898]` |
 | **Horizontal bone loss** | Crown-to-root ratio improves | Brackets by **bone level**, reduce crowns | `[CCP p900]` |
 | **Class III furcation** | By separating roots | Hemisection, or extraction and implant | `[CCP p902]` |
-| **Root proximity** | **Yes** | Move roots apart 2 to 3 mm | `[CCP p902-p904]` |"""
+| **Root proximity** | **Yes** | Move roots apart 2 to 3 mm | `[CCP p902-904]` |"""
             },
             {
                 "title": "3. Preorthodontic Osseous Surgery",
@@ -260,7 +260,7 @@ CHAPTERS = [
 
 > "An osseous crater is an interproximal, two-wall defect that does not improve with orthodontic treatment." `[CCP p897]`
 
-- Need for surgery depends on response to root planing, resistance, location, and how predictably it can be maintained with appliances `[CCP p897-p898]`.
+- Need for surgery depends on response to root planing, resistance, location, and how predictably it can be maintained with appliances `[CCP p897-898]`.
 - Example: a 6-mm defect fell to 3 mm at 6 weeks, when appliances were placed `[CCP p897]`.
 
 **Three-wall intrabony defect** `[CCP p898]`
@@ -309,21 +309,21 @@ CHAPTERS = [
                 "title": "7. Root Proximity",
                 "content": """- Close roots compromise periodontal health and restorative access `[CCP p902]`.
 - Moving them apart lets **bone form** between them, opens the embrasure and helps cleaning `[CCP p903]`, `[ECP p507]`.
-- Plan before bonding: place brackets **obliquely** so separation begins with the initial archwires `[CCP p903-p904]`.
+- Plan before bonding: place brackets **obliquely** so separation begins with the initial archwires `[CCP p903-904]`.
 - **2 to 3 mm** is generally adequate; monitor with radiographs; adjust the crowns as contacts change `[CCP p904]`.
 
-**Hopeless teeth as anchorage** `[CCP p905-p906]`: useful if inflammation can be controlled, sometimes by flap debridement. Protect the bone of adjacent teeth. Reevaluate after **6 months** of stabilization: occasionally retained, usually extracted."""
+**Hopeless teeth as anchorage** `[CCP p905-906]`: useful if inflammation can be controlled, sometimes by flap debridement. Protect the bone of adjacent teeth. Reevaluate after **6 months** of stabilization: occasionally retained, usually extracted."""
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
-                "content": """- **Crater:** bone surgery. **Hemiseptal:** orthodontics `[CCP p897-p898]`.
+                "content": """- **Crater:** bone surgery. **Hemiseptal:** orthodontics `[CCP p897-898]`.
 - Follow the **bone**, not the crown `[CCP p900]`.
 - Three-wall graft: wait **3 to 6 months** `[CCP p898]`.
 - Implant anchor: wait **4 to 6 months** `[CCP p902]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Uprighting a Tipped Molar",
-                "content": "Draw a mesially tipped molar with a hemiseptal defect on its mesial side, then the same tooth upright and erupted with level bone `[CCP p898-p899]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a mesially tipped molar with a hemiseptal defect on its mesial side, then the same tooth upright and erupted with level bone `[CCP p898-899]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -375,12 +375,12 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "A tooth fractured to bone level is erupted 4 mm: 2.5 mm for biologic width and 1.5 mm for ferrule (CCP Reference, p905).",
+            "A tooth fractured to bone level is erupted 4 mm: 2.5 mm for biologic width and 1.5 mm for ferrule (CCP p905).",
             "The final root-to-crown ratio should be about 1:1 (CCP p905).",
             "Slow eruption brings bone with the tooth; rapid eruption leaves it behind temporarily (CCP p905).",
             "Stabilize after movement: periodontal fibers reorient in about 6 months (CCP p905).",
             "Central incisor margins are level with the canines and apical to the lateral incisors (CCP p906).",
-            "Four steps decide between surgery, extrusion and intrusion for uneven margins (CCP p906-p907).",
+            "Four steps decide between surgery, extrusion and intrusion for uneven margins (CCP p906-907).",
             "Up to four maxillary incisors can be intruded using posterior anchorage (CCP p908).",
             "Open embrasures come from tooth shape, root angulation or bone loss (CCP p908)."
         ],
@@ -413,7 +413,7 @@ CHAPTERS = [
 
 | Criterion | Favorable | Unfavorable | Source |
 |---|---|---|---|
-| **1. Root length** | Root-to-crown ratio about **1:1** after eruption | Less than this | `[CCP p904-p905]` |
+| **1. Root length** | Root-to-crown ratio about **1:1** after eruption | Less than this | `[CCP p904-905]` |
 | **2. Root form** | **Broad, nontapering**; canal not more than **one third** of root width | Thin, tapered; wide canal | `[CCP p905]` |
 | **3. Level of fracture** | Root can be reached | **2 to 3 mm apical** to bone: difficult or impossible | `[CCP p905]` |
 | **4. Importance of the tooth** | Young patient, unrestored neighbors (example: 15 years) | Older patient, crowned neighbors (example: 70 years) | `[CCP p905]` |
@@ -449,7 +449,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Uneven Gingival Margins: Four Decision Steps",
-                "content": """`[CCP p906-p907]`
+                "content": """`[CCP p906-907]`
 
 | Step | Question | Decision |
 |---|---|---|
@@ -469,7 +469,7 @@ CHAPTERS = [
 | **Method** | Flap, bone removal, apical positioning | Up to **four maxillary incisors**, posterior teeth as anchorage; brackets close to the incisal edges |
 | **Limits** | Contraindicated with **short, tapered roots**; may open embrasures | Hold at least **6 months** |
 | **Preferred when** | Extremely long, broad roots, or extensive horizontal bone loss | Usually the better choice |
-| **Source** | `[CCP p907-p908]` | `[CCP p908]` |"""
+| **Source** | `[CCP p907-908]` | `[CCP p908]` |"""
             },
             {
                 "title": "7. Open Gingival Embrasures",
@@ -477,7 +477,7 @@ CHAPTERS = [
 
 | Cause | Finding | Correction | Source |
 |---|---|---|---|
-| **Root angulation** | Radiograph shows **divergent** roots | Reposition brackets, parallel the roots; restore uneven edges | `[CCP p908-p910]` |
+| **Root angulation** | Radiograph shows **divergent** roots | Reposition brackets, parallel the roots; restore uneven edges | `[CCP p908-910]` |
 | **Tooth shape** | Roots correct, **triangular** crowns | Restore the space, or **flatten the contact** and close it; the contact lengthens to meet the papilla | `[CCP p910]` |
 | **Bone loss** | Papilla deficient | Close open contacts to **squeeze** the papilla incisally, or erupt adjacent teeth | `[CCP p908]` |
 
@@ -492,7 +492,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Forced Eruption",
-                "content": "Draw a root fractured at the bone crest, then the same root erupted 4 mm, marked 2.5 mm for biologic width and 1.5 mm for ferrule `[CCP p904-p905]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a root fractured at the bone crest, then the same root erupted 4 mm, marked 2.5 mm for biologic width and 1.5 mm for ferrule `[CCP p904-905]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -512,7 +512,7 @@ CHAPTERS = [
                     ["**Gingival margin moves**", "Coronally", "Apically"],
                     ["**Incisal edge**", "Equilibrated", "Restored"],
                     ["**Used for**", "Fractured root; longer central incisor", "Abraded, overerupted incisor"],
-                    ["**Source**", "CCP p905-p907", "CCP p907-p908"]
+                    ["**Source**", "CCP p905-907", "CCP p907-908"]
                 ]
             }
         ],

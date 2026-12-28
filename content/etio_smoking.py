@@ -21,8 +21,8 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Smoking is a major risk factor for periodontitis: it raises prevalence, extent and severity (CCP Reference, p291; ECP Reference, p176).",
-            "Smokers show LESS gingival inflammation and bleeding for the same plaque, but MORE destruction (CCP p291-p292; ECP p177).",
+            "Smoking is a major risk factor for periodontitis: it raises prevalence, extent and severity (CCP p291; ECP p176).",
+            "Smokers show LESS gingival inflammation and bleeding for the same plaque, but MORE destruction (CCP p291-292; ECP p177).",
             "NHANES III: current smokers were four times as likely to have periodontitis; former smokers 1.68 times (CCP p292).",
             "Dose response: odds 2.79 at nine or fewer cigarettes a day, almost six times at 31 or more (CCP p292).",
             "About 42% of United States periodontitis cases are attributable to current smoking and 11% to former smoking (CCP p292).",
@@ -147,7 +147,7 @@ CHAPTERS = [
 - Former smokers carry **less risk than current smokers but more than nonsmokers**; risk falls with years since quitting.
 - Therefore (1) the host effects are **reversible**, and (2) cessation programs are an **integral part** of periodontal education and therapy.
 
-**The five As** (Agency for Healthcare Research and Quality) `[CCP p292-p293]`
+**The five As** (Agency for Healthcare Research and Quality) `[CCP p292-293]`
 
 1. **Ask:** identify tobacco use status.
 2. **Advise:** on the link between oral disease and smoking, and the benefits of stopping.
@@ -176,7 +176,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Smoking Dose and Periodontitis Risk",
-                "content": "Draw a bar chart of risk against never smokers: never 1, former 1.68, nine or fewer a day 2.79, current overall 4, 31 or more almost 6; add the five As as a chain below `[CCP p292-p293]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a bar chart of risk against never smokers: never 1, former 1.68, nine or fewer a day 2.79, current overall 4, 31 or more almost 6; add the five As as a chain below `[CCP p292-293]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -228,12 +228,12 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Smoking does not change the rate of plaque accumulation; any change is qualitative (CCP Reference, p293; ECP Reference, p177).",
+            "Smoking does not change the rate of plaque accumulation; any change is qualitative (CCP p293; ECP p177).",
             "Smokers were 2.3 times more likely to harbor T. forsythia (CCP p293).",
             "Orange and red complex species colonize shallow sites (under 4 mm) more in smokers (CCP p293).",
             "Neutrophil chemotaxis, phagocytosis and oxidative burst are altered; IgG2 is reduced (CCP p294; ECP p177).",
             "TNF-alpha, PGE2, neutrophil elastase and MMP-8 rise in crevicular fluid (CCP p294).",
-            "Fewer gingival vessels, less crevicular fluid and less bleeding with inflammation; lower subgingival temperature (CCP p293-p294; ECP p177-p178).",
+            "Fewer gingival vessels, less crevicular fluid and less bleeding with inflammation; lower subgingival temperature (CCP p293-294; ECP p177-178).",
             "Nicotine in crevicular fluid can reach nearly 300 times the plasma concentration (ECP p178).",
             "ANUG risk rises through vasoconstriction, weaker leukocytes and fusospirochetal growth (ECP p178)."
         ],
@@ -261,7 +261,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. The Basic Idea",
-                "content": """- Disease follows an **imbalance** between bacterial challenge and host response. Smoking may change the **plaque**, the **host**, or **both** `[CCP p293-p294]`.
+                "content": """- Disease follows an **imbalance** between bacterial challenge and host response. Smoking may change the **plaque**, the **host**, or **both** `[CCP p293-294]`.
 - CCP: the protective immune response is partly **downregulated**, while tissue-destructive enzymes **rise** `[CCP p294]`. The exact mechanisms of rapid destruction are **unclear** `[CCP p294]`.
 
 **Table 14-2** `[CCP p293; ECP p177]`
@@ -355,7 +355,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Pathways From Smoke to Destruction",
-                "content": "Draw tobacco smoke at the top with three arrows, to plaque (pathogens in shallow sites), host cells (weak neutrophils, low IgG2, high TNF-alpha, PGE2, MMP-8) and vessels (less flow, less bleeding); join them at more bone loss with fewer signs, and add nicotine on the root surface `[CCP p293-p295; ECP p177-p178]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw tobacco smoke at the top with three arrows, to plaque (pathogens in shallow sites), host cells (weak neutrophils, low IgG2, high TNF-alpha, PGE2, MMP-8) and vessels (less flow, less bleeding); join them at more bone loss with fewer signs, and add nicotine on the root surface `[CCP p293-295; ECP p177-178]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -369,7 +369,7 @@ CHAPTERS = [
                     ["**IgG2 to pathogens**", "Reduced", "Higher"],
                     ["**GCF flow and bleeding in inflammation**", "Smaller rise", "Full rise"],
                     ["**Subgingival temperature**", "Lower", "Higher"],
-                    ["**Source**", "CCP p293-p294", "CCP p293-p294"]
+                    ["**Source**", "CCP p293-294", "CCP p293-294"]
                 ]
             }
         ],
@@ -385,7 +385,7 @@ CHAPTERS = [
             "What does nicotine do to monocytes? (Answer: It increases PGE2 secretion in response to LPS [CCP p294].)",
             "How concentrated is nicotine in crevicular fluid? (Answer: Up to nearly 300 times the plasma level [ECP p178].)",
             "How does nicotine affect osteoblasts? (Answer: It suppresses proliferation but stimulates alkaline phosphatase activity [ECP p178].)",
-            "Why is bleeding on probing reduced in smokers? (Answer: The vascular response to plaque is altered, with fewer vessels and less flow [CCP p294-p295].)",
+            "Why is bleeding on probing reduced in smokers? (Answer: The vascular response to plaque is altered, with fewer vessels and less flow [CCP p294-295].)",
             "What happens to subgingival temperature? (Answer: It is lower in smokers [CCP p294; ECP p178].)",
             "How does smoking affect local anesthesia? (Answer: Recovery from the vasoconstriction takes longer [CCP p294; ECP p178].)",
             "Why are smokers prone to ANUG? (Answer: Vasoconstriction, reduced oral leukocyte activity and fusospirochetal proliferation [ECP p178].)",
@@ -400,13 +400,13 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "Current smokers respond less well to nonsurgical and surgical therapy than nonsmokers or former smokers (CCP Reference, p295; ECP Reference, p179).",
+            "Current smokers respond less well to nonsurgical and surgical therapy than nonsmokers or former smokers (CCP p295; ECP p179).",
             "Pockets averaging 7 mm: 2.5 mm reduction in nonsmokers, 1.9 mm in smokers after scaling and root planing (CCP p295).",
             "Excellent plaque control narrows the difference in 4 to 6 mm pockets (CCP p295).",
             "GTR: attachment gain 2.1 mm in smokers against 5.2 mm in nonsmokers (CCP p295).",
             "Membranes were exposed in all smokers and about half the nonsmokers (CCP p296).",
             "Flap surgery: 16% of deep pockets returned to 3 mm or less in smokers, 47% in nonsmokers (CCP p296).",
-            "Evidence on implants conflicts; advise stopping before implants (CCP p295-p296; ECP p179).",
+            "Evidence on implants conflicts; advise stopping before implants (CCP p295-296; ECP p179).",
             "About 90% of refractory patients were smokers (CCP p296; ECP p176)."
         ],
         "clinical_pearl": "Do not book root coverage, GTR or bone grafts until the patient has completed a successful smoking cessation program; these procedures suffer most (CCP p294).",
@@ -465,7 +465,7 @@ GTR = guided tissue regeneration. DFDBA = decalcified (ECP: demineralized) freez
 | Same: attachment gain | **1.8 mm** | **2.8 mm** | `[CCP p296]` |
 | Same: deep pockets now 3 mm or less | **16%** | **47%** | `[CCP p296]` |
 
-**Table 14-4: second GTR study** (73 smokers in the text; membrane counts in the table are 10 and 28) `[CCP p295-p296]`
+**Table 14-4: second GTR study** (73 smokers in the text; membrane counts in the table are 10 and 28) `[CCP p295-296]`
 
 | Parameter | Smokers | Nonsmokers | p value |
 |---|---|---|---|
@@ -521,7 +521,7 @@ GTR = guided tissue regeneration. DFDBA = decalcified (ECP: demineralized) freez
             },
             {
                 "title": "9. Must-Draw Diagram: Healing in Smokers and Nonsmokers",
-                "content": "Draw paired bars for smokers and nonsmokers: root planing 1.9 and 2.5 mm, open flap 3 and 4 mm, GTR attachment gain 2.1 and 5.2 mm, and deep pockets closed 16% and 47% `[CCP p295-p296]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw paired bars for smokers and nonsmokers: root planing 1.9 and 2.5 mm, open flap 3 and 4 mm, GTR attachment gain 2.1 and 5.2 mm, and deep pockets closed 16% and 47% `[CCP p295-296]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -534,7 +534,7 @@ GTR = guided tissue regeneration. DFDBA = decalcified (ECP: demineralized) freez
                     ["**GTR membrane exposure**", "10 of 10", "15 of 28"],
                     ["**DFDBA pocket reduction**", "41.9%", "48.3%"],
                     ["**Flap: deep pockets closed**", "16%", "47%"],
-                    ["**Source**", "CCP p295-p296", "CCP p295-p296"]
+                    ["**Source**", "CCP p295-296", "CCP p295-296"]
                 ]
             }
         ],
@@ -550,7 +550,7 @@ GTR = guided tissue regeneration. DFDBA = decalcified (ECP: demineralized) freez
             "How often was the GTR membrane exposed in smokers? (Answer: In all of them, 10 of 10 [CCP p296].)",
             "What did DFDBA achieve? (Answer: Pocket reduction of 41.9% in smokers and 48.3% in nonsmokers [CCP p296].)",
             "What proportion of deep pockets closed after open flap debridement? (Answer: 16% in smokers and 47% in nonsmokers [CCP p296].)",
-            "Does smoking cause implant failure? (Answer: The data conflict, but patients should be advised to stop before implants [CCP p295-p296; ECP p179].)",
+            "Does smoking cause implant failure? (Answer: The data conflict, but patients should be advised to stop before implants [CCP p295-296; ECP p179].)",
             "Does frequent maintenance cancel the effect? (Answer: No, the effect is independent of maintenance frequency [CCP p296].)",
             "What share of refractory patients smoke? (Answer: About 90% [CCP p296; ECP p176].)",
             "Why was refractory periodontitis dropped as a class? (Answer: Such patients are thought to have continuous or recurrent disease [CCP p296].)",

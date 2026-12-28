@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section III, Nonsurgical Therapy
-Chapter 53 Host Modulation Agents (CCP Reference, PDF pages 853-866; references p866-p867)
+Chapter 53 Host Modulation Agents (CCP Reference, PDF pages 853-866; references p866-867)
 merged with Chapter 15 Host Modulation in Periodontal Therapy (ECP Reference, PDF pages 180-184)
 
 Source gap: CCP Table 53-1 (PDF page 859) was recovered from the page scan; the study names are
@@ -24,11 +24,11 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "15 min read",
         "key_points": [
-            "Host modulatory therapy aims to reduce tissue destruction and stabilize or even regenerate the periodontium by downregulating destructive and upregulating protective host responses (CCP Reference, p854; ECP Reference, p180).",
+            "Host modulatory therapy aims to reduce tissue destruction and stabilize or even regenerate the periodontium by downregulating destructive and upregulating protective host responses (CCP p854; ECP p180).",
             "Most tissue destruction comes from the host immune-inflammatory response, not directly from bacteria (CCP p853).",
             "Four targets: immune and inflammatory response, matrix metalloproteinases, arachidonic acid metabolites and bone metabolism (ECP p180).",
             "Agents either prevent destruction or promote resolution and healing (ECP p182).",
-            "NSAIDs slow bone loss but show a rebound on withdrawal and serious side effects; they are not indicated (CCP p854-p855).",
+            "NSAIDs slow bone loss but show a rebound on withdrawal and serious side effects; they are not indicated (CCP p854-855).",
             "Bisphosphonates inhibit osteoclasts, but carry a risk of avascular necrosis of the jaws and are not approved for periodontal disease (CCP p855).",
             "Subantimicrobial-dose doxycycline is the only FDA-approved systemic host modulator for periodontitis (CCP p855).",
             "Emdogain is the only FDA-approved local host modulator, for use during surgery (CCP p855; ECP p182)."
@@ -79,7 +79,7 @@ CHAPTERS = [
 
 - **Disease resistant:** abundant plaque, widespread gingivitis, minimal deep pocketing. **Disease susceptible:** good plaque control, yet deep pockets, mobility and early tooth loss `[CCP p853]`.
 - Bacteria can damage directly (hydrogen sulfide, butyric acid, enzymes), but the **great majority** of destruction comes from the **host immune-inflammatory response**: protective by intent, yet it breaks down ligament fibers and resorbs bone `[CCP p853]`.
-- The response is modified by **genetic, systemic and environmental** factors (smoking, diabetes, stress). Periodontal disease is **multifactorial and complex** `[CCP p853-p854]`.
+- The response is modified by **genetic, systemic and environmental** factors (smoking, diabetes, stress). Periodontal disease is **multifactorial and complex** `[CCP p853-854]`.
 
 **The balance** `[CCP p854]`
 
@@ -133,7 +133,7 @@ CHAPTERS = [
 | **2. Enamel matrix derivative** | Emdogain |
 | **3. Growth and differentiation factors** | Platelet-derived growth factor; insulin-derived growth factor (as printed); BMP-2 and BMP-7 |
 
-- **By route** `[CCP p854-p855]`. **Systemic:** NSAIDs, bisphosphonates, SDD. **Local:** topical NSAIDs, enamel matrix proteins, growth factors, bone morphogenetic proteins, tetracyclines.
+- **By route** `[CCP p854-855]`. **Systemic:** NSAIDs, bisphosphonates, SDD. **Local:** topical NSAIDs, enamel matrix proteins, growth factors, bone morphogenetic proteins, tetracyclines.
 - **Cytokine therapy:** unresolved issues are how to maintain or inhibit cytokines for long periods and the systemic effect on tissue homeostasis `[ECP p181]`.
 - Possible future agents: lipoxins, resolvins and **probiotics** (lactobacilli, bifidobacteria) `[ECP p180]`."""
             },
@@ -149,7 +149,7 @@ CHAPTERS = [
 
 - Systemic indomethacin, flurbiprofen and naproxen, daily for up to **3 years**, significantly **slowed alveolar bone loss** `[CCP p854]`.
 
-**Why they are not used** `[CCP p854-p855]`
+**Why they are not used** `[CCP p854-855]`
 
 1. **Daily administration for long periods** is needed.
 2. **Side effects:** gastrointestinal problems, hemorrhage (reduced platelet aggregation), renal and hepatic impairment.
@@ -190,7 +190,7 @@ CHAPTERS = [
 - **Enamel matrix proteins (Emdogain)**, **BMP-2 and BMP-7**, **platelet-derived** and **insulin-like growth factor**, and tetracyclines.
 - Aim: better wound healing and **regeneration** of bone, ligament and cementum. Only **Emdogain** is FDA approved for adjunctive use during surgery.
 
-**Emerging therapies** `[CCP p864-p865]`
+**Emerging therapies** `[CCP p864-865]`
 
 | Agent | What it is | Significance |
 |---|---|---|
@@ -200,7 +200,7 @@ CHAPTERS = [
 | **Combinations** | SDD with bisphosphonates | Synergy in animal models of bone loss |
 
 - **10 CMTs** have been developed, **9** of which inhibit matrix metalloproteinases without antimicrobial effect. They reduce experimental periodontitis in animals; benefit in humans is **not established** `[ECP p182]`.
-- CMTs are also studied for tumor cell invasion and intimal thickening after arterial injury `[CCP p864-p865]`."""
+- CMTs are also studied for tumor cell invasion and intimal thickening after arterial injury `[CCP p864-865]`."""
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
@@ -234,7 +234,7 @@ CHAPTERS = [
                     ["**Target**", "Bacterial challenge", "Host response"],
                     ["**Examples**", "Root planing, local or systemic antibiotics", "SDD, Emdogain"],
                     ["**Limitation**", "Recolonization, resistance", "Not a substitute for plaque control"],
-                    ["**Source**", "CCP p854, p862", "CCP p854-p856"]
+                    ["**Source**", "CCP p854, p862", "CCP p854-856"]
                 ]
             }
         ],
@@ -265,7 +265,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Matrix metalloproteinases are zinc-dependent enzymes that degrade extracellular matrix, including collagen (CCP Reference, p857; ECP Reference, p181).",
+            "Matrix metalloproteinases are zinc-dependent enzymes that degrade extracellular matrix, including collagen (CCP p857; ECP p181).",
             "MMP-8 and MMP-9 from polymorphonuclear leukocytes predominate in periodontitis and degrade type I collagen (CCP p857).",
             "Doxycycline is a more effective collagenase inhibitor than minocycline or tetracycline (CCP p857).",
             "It acts on epithelium, connective tissue and bone by several synergistic mechanisms (CCP p858).",
@@ -314,7 +314,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Mechanisms of Action of Doxycycline (Figure 53-2)",
-                "content": """`[CCP p857-p858]`
+                "content": """`[CCP p857-858]`
 
 | Site | Effect |
 |---|---|
@@ -332,7 +332,7 @@ CHAPTERS = [
             {
                 "title": "4. Development and Biochemical Evidence",
                 "content": """- **Golub et al.:** semisynthetic compounds such as doxycycline were better than tetracycline at reducing crevicular collagenase. **Doxycycline** was chosen for its potency, safety, pharmacokinetics and ready absorption `[CCP p857]`.
-- **20-mg capsules** (against the antimicrobial 50 mg and 100 mg) were made to avoid resistant organisms. No difference in composition or resistance of the oral flora, no appreciable change in **fecal or vaginal** flora, no overgrowth of *Candida* `[CCP p857-p858]`.
+- **20-mg capsules** (against the antimicrobial 50 mg and 100 mg) were made to avoid resistant organisms. No difference in composition or resistance of the oral flora, no appreciable change in **fecal or vaginal** flora, no overgrowth of *Candida* `[CCP p857-858]`.
 
 | Regimen | Result (CCP p858) |
 |---|---|
@@ -346,7 +346,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Clinical Trials: General and Special Populations",
-                "content": """**General populations** `[CCP p858-p860]`
+                "content": """**General populations** `[CCP p858-860]`
 
 - Double-blind studies of **3, 6 and 9 months**: reduced depth, attachment gain, collagenase inhibition and protection of **alpha-1 antitrypsin**.
 - **9-month trial at five centers**, adjunct to root planing: reduced depth, attachment gain, prevention of progression. Improvement was **maintained for at least 3 months** after stopping, with no rebound, partly because doxycycline persists in bone and soft tissue.
@@ -356,7 +356,7 @@ CHAPTERS = [
 - **Periodontitis-associated genotype (PAG):** a polymorphism of the **IL-1** gene cluster, detected by the **PST** test. Evidence is conflicting. Cullinan et al.: IL-1 genotype is a **contributory but nonessential** risk factor.
 - **Ryan et al., 5 months:** root planing alone did not change IL-1 or MMP levels at 1 month; SDD lowered **IL-1 beta and MMP-9 by 50% to 61%** at 2 and 4 months, with clinical gains.
 
-**Severe generalized periodontitis, 9 months, 70% smokers** `[CCP p860-p861]`: depth reduction in pockets of **7 mm or more**
+**Severe generalized periodontitis, 9 months, 70% smokers** `[CCP p860-861]`: depth reduction in pockets of **7 mm or more**
 
 | Time | SDD + debridement | Debridement alone |
 |---|---|---|
@@ -459,14 +459,14 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Complementary strategies: reduction of bacterial burden, host modulation and risk factor modification (CCP Reference, p857).",
+            "Complementary strategies: reduction of bacterial burden, host modulation and risk factor modification (CCP p857).",
             "SDD is an adjunct to scaling and root planing and never monotherapy (CCP p856, p861).",
             "Start with the first episode of root planing; 3 months, up to a maximum of 9 months (CCP p861).",
             "Contraindicated in tetracycline allergy, pregnancy, lactation and under 12 years (CCP p861).",
             "Not used for gingivitis, periodontal abscess or when an antibiotic is indicated (CCP p861).",
             "Good response: plaque score below 15% and most sites below 5 mm (CCP p863).",
             "Moderate response: plaque 15% to 40%, isolated sites above 5 mm; poor response: plaque above 40% (CCP p863).",
-            "Typical recall interval is 3 months, matching pocket recolonization (CCP p862-p863)."
+            "Typical recall interval is 3 months, matching pocket recolonization (CCP p862-863)."
         ],
         "clinical_pearl": "The 3-month SDD course is planned to end at the first 3-month maintenance visit, so the need for more is judged at an appointment already booked (CCP p862).",
         "sections": [
@@ -512,7 +512,7 @@ CHAPTERS = [
 | **Poorly controlled diabetes** | Increased risk; periodontal therapy may affect diabetic control. Work with the physician. Doxycycline has improved periodontal health and **glycated hemoglobin** `[CCP p857]` |
 | **Genetics, gender, race** | **Nonmodifiable** |
 
-**Informing the patient** `[CCP p855-p856]`
+**Informing the patient** `[CCP p855-856]`
 
 - Explain the rationale; it improves compliance and ownership.
 - One tablet **morning and evening**, **not with calcium supplements**.
@@ -543,7 +543,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Sequencing the Prescription",
-                "content": """`[CCP p861-p862]`
+                "content": """`[CCP p861-862]`
 
 1. Prescribe SDD to coincide with the **first episode of scaling and root planing**.
 2. At the same time modify risk factors: smoking, nutrition, stress, contributing medications, faulty restorations, poor oral hygiene, poor diabetic control.
@@ -590,7 +590,7 @@ CHAPTERS = [
 
 **With local antibiotics** `[CCP p862]`: the two target different aspects. In a **6-month, 180-patient** trial, SDD with **Atridox** and root planing gave **more than 2 mm** improvement in mean attachment gain and depth reduction compared with root planing alone (p < 0.0001).
 
-**Monitoring** `[CCP p862-p864]`
+**Monitoring** `[CCP p862-864]`
 
 - Root planing alone may not lower destructive mediators in susceptible patients. MMP levels could in theory be followed, but **chairside MMP tests** are not in wide use because of doubts about specificity or sensitivity.
 - Rely on clinical monitoring: probing depth, attachment and **tissue quality** (pinker, firmer, more resilient, less inflamed).

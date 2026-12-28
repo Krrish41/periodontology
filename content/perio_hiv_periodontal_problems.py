@@ -25,14 +25,14 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "AIDS is characterized by profound impairment of the immune system; first reported in 1981, HIV identified in 1984 (CCP Reference, p553).",
+            "AIDS is characterized by profound impairment of the immune system; first reported in 1981, HIV identified in 1984 (CCP p553).",
             "HIV has a strong affinity for cells carrying the CD4 surface receptor, most of all helper T lymphocytes (T4 cells) (CCP p553).",
-            "AIDS definition: T4 count below 200/mm3 or T4 percentage below 14% of total lymphocytes, or any of 25 specific clinical conditions in an HIV-positive individual (CCP p554; ECP Reference, p297).",
+            "AIDS definition: T4 count below 200/mm3 or T4 percentage below 14% of total lymphocytes, or any of 25 specific clinical conditions in an HIV-positive individual (CCP p554; ECP p297).",
             "CDC 1993 clinical categories: A (acute or asymptomatic, lymphadenopathy), B (symptomatic), C (outright AIDS) (CCP p555; ECP p299).",
             "Laboratory categories: 1, 500 or more; 2, 200 to 499; 3, below 200 CD4 lymphocytes/mm3 (ECP p299).",
             "High quantities of virus are found only in blood, semen and cerebrospinal fluid (CCP p554).",
             "ELISA is the screening test; Western blot and polymerase chain reaction are confirmatory (ECP p300).",
-            "HAART combines antiretrovirals, protease inhibitors and fusion inhibitors (CCP p554-p555); ECP: three or more drugs (p300)."
+            "HAART combines antiretrovirals, protease inhibitors and fusion inhibitors (CCP p554-555); ECP: three or more drugs (p300)."
         ],
         "clinical_pearl": "A patient whose T4 count and viral load have returned to normal or undetectable levels on HAART is still considered to have AIDS and remains potentially infectious, because the virus is sequestered in the body and activity may resume if drugs are stopped or resistance develops (CCP p555).",
         "sections": [
@@ -70,7 +70,7 @@ CHAPTERS = [
                 "title": "3. Pathogenesis and Transmission",
                 "content": """**Target cells** `[CCP p553]`: helper T lymphocytes (T4 cells) most profoundly; also monocytes, macrophages, Langerhans cells and some neuronal and glial brain cells. Replication is continuous in lymph nodes, spleen, gut-associated lymphoid cells and macrophages.
 
-**Immune effect** `[CCP p553-p554]`
+**Immune effect** `[CCP p553-554]`
 
 1. Untreated infection gradually impairs T4 lymphocytes and other immune cells.
 2. **B lymphocytes are not infected**, but altered T4 function causes **B-cell dysregulation and altered neutrophil function**.
@@ -78,7 +78,7 @@ CHAPTERS = [
 
 **Latency** `[CCP p553]`: the virus is never completely eradicated; it is sequestered at low levels in **resting CD4 cells**, so lifelong therapy may be needed. Drugs have many side effects and resistant strains develop readily.
 
-**Transmission** `[CCP p553-p554]`
+**Transmission** `[CCP p553-554]`
 
 - Sexual contact, illicit injection drugs, or exposure to blood or blood products, almost exclusively. **High quantities only in blood, semen and cerebrospinal fluid.**
 - Oral transmucosal transmission occurs after mild or severe trauma or puncture, infecting lymphocytes, macrophages and dendritic cells.
@@ -142,7 +142,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Diagnostic Tests and Antiretroviral Therapy",
-                "content": """**Tests (ECP)** `[ECP p299-p300]`
+                "content": """**Tests (ECP)** `[ECP p299-300]`
 
 | Purpose | Tests |
 |---|---|
@@ -151,7 +151,7 @@ CHAPTERS = [
 | **Screening** | ELISA |
 | **Confirmatory** | Western blot, polymerase chain reaction |
 
-**HAART** `[CCP p554-p555; ECP p300]`
+**HAART** `[CCP p554-555; ECP p300]`
 
 - CCP: antiretroviral drugs, protease inhibitors and fusion inhibitors.
 - ECP: **three or more drugs**, including at least one protease inhibitor or NNRTI; called the drug **cocktail** or **triple therapy**.
@@ -162,14 +162,14 @@ CHAPTERS = [
 | **NNRTI** | Viramine, nevirapine (as printed) |
 | **Protease inhibitors** | Ritonavir, indinavir |
 
-- **Effect:** marked rise in T4 cells and fall in viral load; many protocols delay HAART until suppression is relatively severe and stop it when immunity is stable or resistance appears `[CCP p555-p556]`.
+- **Effect:** marked rise in T4 cells and fall in viral load; many protocols delay HAART until suppression is relatively severe and stop it when immunity is stable or resistance appears `[CCP p555-556]`.
 
 **Goals of HIV treatment (ECP)** `[ECP p300]`: **clinical** (prolong life, improve quality); **virological** (reduce viral load as far and as long as possible, limit resistant variants); **immunologic** (quantitative and qualitative immune reconstitution; prevent opportunistic infection and malignancy)."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
                 "content": """- **1981** reported, **1984** HIV identified `[CCP p553]`.
-- **CD4 receptor**; T4 cells hit hardest; **B cells not infected** `[CCP p553-p554]`.
+- **CD4 receptor**; T4 cells hit hardest; **B cells not infected** `[CCP p553-554]`.
 - AIDS: **below 200/mm3 or below 14%** `[CCP p554; ECP p297]`.
 - **25** defining conditions `[CCP p554]`.
 - Seroconversion **3 to 8 weeks** after the acute phase `[CCP p555]`.
@@ -209,7 +209,7 @@ CHAPTERS = [
             "Fluids with high quantities of HIV? (Answer: Blood, semen and cerebrospinal fluid [CCP p554].)",
             "Has a dental worker seroconverted from occupational injury? (Answer: No documented case [CCP p554, p556].)",
             "Screening and confirmatory tests? (Answer: ELISA; Western blot and polymerase chain reaction [ECP p300].)",
-            "What is HAART? (Answer: Highly active antiretroviral therapy, three or more drugs including a protease inhibitor or NNRTI [ECP p300; CCP p554-p555].)",
+            "What is HAART? (Answer: Highly active antiretroviral therapy, three or more drugs including a protease inhibitor or NNRTI [ECP p300; CCP p554-555].)",
             "Three goals of HIV treatment? (Answer: Clinical, virological and immunologic [ECP p300].)",
             "Why are most opportunistic infections fungal, viral or protozoan? (Answer: The cell-mediated response against them is impaired [ECP p297].)"
         ]
@@ -221,8 +221,8 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "Lesions strongly correlated with HIV: oral candidiasis, oral hairy leukoplakia, atypical periodontal diseases, oral Kaposi's sarcoma, oral non-Hodgkin's lymphoma (CCP Reference, p556).",
-            "ECP lists seven cardinal signs: candidiasis, hairy leukoplakia, Kaposi's sarcoma, LGE, NUG, NUP, non-Hodgkin's lymphoma (ECP Reference, p298).",
+            "Lesions strongly correlated with HIV: oral candidiasis, oral hairy leukoplakia, atypical periodontal diseases, oral Kaposi's sarcoma, oral non-Hodgkin's lymphoma (CCP p556).",
+            "ECP lists seven cardinal signs: candidiasis, hairy leukoplakia, Kaposi's sarcoma, LGE, NUG, NUP, non-Hodgkin's lymphoma (ECP p298).",
             "Candidiasis is the most common oral lesion in HIV, in approximately 90% of AIDS patients; 85% to 95% are due to Candida albicans (CCP p556).",
             "Four presentations: pseudomembranous, erythematous, hyperplastic, angular cheilitis (CCP p556; ECP p299).",
             "Relapse: 30% within 4 weeks and 60% to 80% within 3 months (CCP p558).",
@@ -282,11 +282,11 @@ CHAPTERS = [
 | Type | Features | Source |
 |---|---|---|
 | **Pseudomembranous (thrush)** | Painless or slightly sensitive **yellow-white curdlike** lesions, **readily scraped off**; commonest on hard and soft palate, buccal or labial mucosa | `[CCP p556]` |
-| **Erythematous** | **Red patches** on buccal or palatal mucosa, or depapillated tongue; on gingiva may be misdiagnosed as **desquamative gingivitis** | `[CCP p556-p557]` |
+| **Erythematous** | **Red patches** on buccal or palatal mucosa, or depapillated tongue; on gingiva may be misdiagnosed as **desquamative gingivitis** | `[CCP p556-557]` |
 | **Hyperplastic** | **Least common**; buccal mucosa and tongue; **more resistant to removal** | `[CCP p557]` |
 | **Angular cheilitis** | Erythematous commissures with **surface crusting and fissuring** | `[CCP p557]` |
 
-**Diagnosis** `[CCP p557-p558]`: clinical evaluation, **culture**, or microscopy of a tissue sample or smear showing **hyphae and yeast forms** (periodic acid-Schiff staining).
+**Diagnosis** `[CCP p557-558]`: clinical evaluation, **culture**, or microscopy of a tissue sample or smear showing **hyphae and yeast forms** (periodic acid-Schiff staining).
 
 - Many patients also have **esophageal candidiasis**, a diagnostic sign of AIDS.
 - Often **refractory or recurrent**: 30% relapse within **4 weeks**, 60% to 80% within **3 months**, from falling immunity or resistant strains.
@@ -322,7 +322,7 @@ CHAPTERS = [
 | **Fluconazole** 100-mg tablets | 2 tablets immediately, then 1 tablet daily for 7 to 14 days |
 | **Itraconazole** 100-mg capsules | 200 mg once daily with meals for 4 weeks (AIDS and neutropenic patients) |
 
-**Points of use** `[CCP p558-p560]`
+**Points of use** `[CCP p558-560]`
 
 - **Early lesions:** topical. **Advanced or hyperplastic lesions:** systemic may be required; **systemic is mandatory for esophageal candidiasis**.
 - Most topical agents contain **sucrose** and may be cariogenic; hence vaginal tablets, powder nystatin, or sucrose-free suspensions. Vaginal tablets are low in active units (100,000) compared with usual oral doses of 200,000 to 600,000.
@@ -346,7 +346,7 @@ CHAPTERS = [
 
 **Differential diagnosis** `[CCP p560]`: dysplasia, carcinoma, frictional and idiopathic keratosis, lichen planus, tobacco-related leukoplakia, secondary syphilis, psoriasiform lesions (geographic tongue), hyperplastic candidiasis.
 
-**Significance** `[CCP p560-p561]`: specific early sign of HIV in a high-risk patient. Before effective therapy, **83%** developed AIDS within **31 months**, eventually approaching **100%**. Severity does not correlate with the likelihood of AIDS. OHL despite HAART may mean therapeutic failure, poor compliance or reduced dosage.
+**Significance** `[CCP p560-561]`: specific early sign of HIV in a high-risk patient. Before effective therapy, **83%** developed AIDS within **31 months**, eventually approaching **100%**. Severity does not correlate with the likelihood of AIDS. OHL despite HAART may mean therapeutic failure, poor compliance or reduced dosage.
 
 **Treatment** `[CCP p561]`: vigorous treatment usually **not indicated**; responds to HIV drugs or **acyclovir, valacyclovir**; laser or conventional surgery; topical podophyllin, retinoids or interferon (unwanted side effects). Tends to **recur** when treatment stops."""
             },
@@ -362,7 +362,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Must-Draw Diagram: Candidiasis Types and Hairy Leukoplakia",
-                "content": "Draw a tongue with corrugated white lesions on both lateral borders labelled hairy leukoplakia, and four boxes for the clinical types of candidiasis with the key feature of each `[CCP p556-p560]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a tongue with corrugated white lesions on both lateral borders labelled hairy leukoplakia, and four boxes for the clinical types of candidiasis with the key feature of each `[CCP p556-560]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -375,7 +375,7 @@ CHAPTERS = [
                     ["**Rubs off**", "Yes", "No"],
                     ["**Agent**", "Candida albicans mostly", "EBV (CCP); HPV (ECP)"],
                     ["**Treatment**", "Antifungals", "Usually none; HIV drugs, acyclovir"],
-                    ["**Source**", "CCP p556-p558", "CCP p560-p561; ECP p299"]
+                    ["**Source**", "CCP p556-558", "CCP p560-561; ECP p299"]
                 ]
             },
             {
@@ -385,7 +385,7 @@ CHAPTERS = [
                     ["**Use**", "Early lesions", "Advanced, hyperplastic; mandatory in esophageal disease"],
                     ["**Examples**", "Clotrimazole, nystatin, amphotericin B suspension", "Ketoconazole, fluconazole, itraconazole"],
                     ["**Problem**", "Sucrose content, caries", "Resistant strains, liver damage"],
-                    ["**Source**", "CCP p558-p559", "CCP p558-p560"]
+                    ["**Source**", "CCP p558-559", "CCP p558-560"]
                 ]
             }
         ],
@@ -418,7 +418,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "Kaposi's sarcoma (KS) is the most common oral malignancy associated with AIDS; a multifocal vascular neoplasm (CCP Reference, p561; ECP Reference, p299).",
+            "Kaposi's sarcoma (KS) is the most common oral malignancy associated with AIDS; a multifocal vascular neoplasm (CCP p561; ECP p299).",
             "An HIV-positive individual with KS or non-Hodgkin's lymphoma is categorized as having AIDS (CCP p561).",
             "Human herpesvirus-8 is closely associated; HIV-infected individuals are 7000-fold more likely to develop KS (CCP p562).",
             "71% of HIV patients with KS develop oral lesions, particularly on the palate and gingiva (CCP p562).",
@@ -451,7 +451,7 @@ CHAPTERS = [
                 "content": """**Nature (CCP)** `[CCP p561]`
 > "This angiomatous tumor is a rare, multifocal, vascular neoplasm; it was originally described in 1872 as occurring in the skin of the lower extremities of older men of Mediterranean origin."
 
-**Etiology** `[CCP p561-p562]`: unknown, but **human herpesvirus-8 (HHV-8)**, the Kaposi's sarcoma-associated herpesvirus, is closely associated with AIDS and non-AIDS KS. It was found in **53 of 54** AIDS-related lesions in one study, but also in **29%** of American adults and **8%** of children without AIDS. Falling immunity activates latent HHV-8. Spread: sexual, and from infected mothers to children.
+**Etiology** `[CCP p561-562]`: unknown, but **human herpesvirus-8 (HHV-8)**, the Kaposi's sarcoma-associated herpesvirus, is closely associated with AIDS and non-AIDS KS. It was found in **53 of 54** AIDS-related lesions in one study, but also in **29%** of American adults and **8%** of children without AIDS. Falling immunity activates latent HHV-8. Spread: sexual, and from infected mothers to children.
 
 **Behavior** `[CCP p562]`: classic KS is localized and slow growing; in HIV it is **much more aggressive**, and **71%** develop oral lesions, particularly on **palate and gingiva**. The mouth may be the **first or only site**.
 
@@ -470,7 +470,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Kaposi's Sarcoma: Treatment",
-                "content": """`[CCP p563-p564]`
+                "content": """`[CCP p563-564]`
 
 - **Options:** antiretroviral agents, laser excision, cryotherapy, radiation therapy, intralesional **vinblastine**, interferon-alpha, sclerosing agents or other chemotherapeutic drugs.
 - **Intralesional vinblastine (Nichols et al.):** dose **0.1 mg/cm2** using a **0.2 mg/ml** solution of vinblastine sulfate in saline, repeated at **2-week intervals** until resolution or stabilization. Total resolution in **70% of 82** lesions with one to six treatments. Side effects: some pain, occasional ulceration. Lesions tended to **recur**.
@@ -498,7 +498,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Oral Hyperpigmentation",
-                "content": """`[CCP p564-p565]`
+                "content": """`[CCP p564-565]`
 
 - Spots or striations on **buccal mucosa, palate, gingiva or tongue**.
 - **Drugs:** prolonged **zidovudine, ketoconazole or clofazimine**; zidovudine also pigments **skin and nails**, though some affected individuals never took it.
@@ -506,7 +506,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- KS: **HHV-8**, palate and gingiva, **AIDS-defining** `[CCP p561-p562]`.
+                "content": """- KS: **HHV-8**, palate and gingiva, **AIDS-defining** `[CCP p561-562]`.
 - **Endothelium, hemorrhage, spindle cells, plasma cells** `[CCP p563]`.
 - Vinblastine: **0.1 mg/cm2, 2-week intervals, 70%** `[CCP p563]`.
 - BA: **antibiotics cure what looks like KS** `[CCP p564]`.
@@ -514,7 +514,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: KS vs Bacillary Angiomatosis",
-                "content": "Draw two panels: KS with atypical vascular channels, spindle cells, extravasated red cells and plasma cells; bacillary angiomatosis with epithelioid vessel cells, neutrophils and organisms `[CCP p563-p564]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two panels: KS with atypical vascular channels, spindle cells, extravasated red cells and plasma cells; bacillary angiomatosis with epithelioid vessel cells, neutrophils and organisms `[CCP p563-564]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -528,7 +528,7 @@ CHAPTERS = [
                     ["**Histology**", "Spindle cells, hemorrhage, plasma cells", "Epithelioid cells, acute inflammatory infiltrate"],
                     ["**Special test**", "Histologic diagnosis", "Silver stain or electron microscopy"],
                     ["**Treatment**", "Vinblastine, laser, radiation, antiretrovirals", "Erythromycin or doxycycline"],
-                    ["**Source**", "CCP p561-p564", "CCP p564"]
+                    ["**Source**", "CCP p561-564", "CCP p564"]
                 ]
             }
         ],
@@ -559,7 +559,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "9 min read",
         "key_points": [
-            "Nonspecific ulcers in HIV may come from neoplasms, neutropenia, viruses, bacteria or drugs (CCP Reference, p565-p566).",
+            "Nonspecific ulcers in HIV may come from neoplasms, neutropenia, viruses, bacteria or drugs (CCP p565-566).",
             "Mucocutaneous herpes lasting longer than 1 month is diagnostic of AIDS in HIV-infected individuals (CCP p565).",
             "Herpes may involve all mucosal surfaces and skin and persist for months (CCP p565).",
             "Acyclovir 200 to 800 mg five times daily for at least 10 days, then 200 mg two to five times daily for maintenance (CCP p566).",
@@ -568,7 +568,7 @@ CHAPTERS = [
             "HIV status alone does not call for special precautions in prophylaxis, scaling, periodontal surgery, extraction or implants (CCP p567).",
             "HAART side effects include lipodystrophy, insulin resistance, lichenoid reactions, xerostomia, exfoliative cheilitis (CCP p567)."
         ],
-        "clinical_pearl": "Site helps in healthy patients (herpes on keratinizing mucosa, aphthae on nonkeratinizing mucosa), but in HIV this rule fails: herpes may involve all surfaces. Atypical or nonhealing ulcers may require biopsy, microbial culture or both (CCP p565-p566).",
+        "clinical_pearl": "Site helps in healthy patients (herpes on keratinizing mucosa, aphthae on nonkeratinizing mucosa), but in HIV this rule fails: herpes may involve all surfaces. Atypical or nonhealing ulcers may require biopsy, microbial culture or both (CCP p565-566).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -588,7 +588,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Causes of Atypical Ulcers",
-                "content": """`[CCP p565-p566; ECP p299]`
+                "content": """`[CCP p565-566; ECP p299]`
 
 | Cause | Details |
 |---|---|
@@ -604,7 +604,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Herpetic Lesions",
-                "content": """`[CCP p565-p566]`
+                "content": """`[CCP p565-566]`
 
 - About **10%** of HIV-infected patients have herpes infection, with multiple episodes common.
 - **Longer than 1 month** (mucocutaneous): **diagnostic of AIDS** in an HIV-infected person.
@@ -618,7 +618,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Recurrent Aphthous Stomatitis",
-                "content": """`[CCP p566-p567]`
+                "content": """`[CCP p566-567]`
 
 - Overall incidence may be **no greater than in the general population**, but it may occur in the **acute seroconversion illness**, and **major aphthae** may increase, involving oropharynx, esophagus and gastrointestinal tract.
 
@@ -664,7 +664,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Approach to an Atypical Ulcer",
-                "content": "Draw a flowchart: nonhealing ulcer in an HIV-positive patient; culture and biopsy; branches for viral, aphthous, bacterial, neutropenic and neoplastic causes with the treatment of each `[CCP p565-p567]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart: nonhealing ulcer in an HIV-positive patient; culture and biopsy; branches for viral, aphthous, bacterial, neutropenic and neoplastic causes with the treatment of each `[CCP p565-567]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -681,7 +681,7 @@ CHAPTERS = [
         ],
         "must_draw": "Flowchart for an atypical nonhealing oral ulcer in an HIV-positive patient.",
         "viva_questions": [
-            "Causes of atypical ulcers in HIV? (Answer: Neoplasms, neutropenia, viruses, bacteria, aphthae and drugs [CCP p565-p567].)",
+            "Causes of atypical ulcers in HIV? (Answer: Neoplasms, neutropenia, viruses, bacteria, aphthae and drugs [CCP p565-567].)",
             "When is herpes diagnostic of AIDS? (Answer: Mucocutaneous herpes lasting longer than 1 month [CCP p565].)",
             "How does herpes differ in HIV? (Answer: May involve all mucosa and skin and persist for months [CCP p565].)",
             "Acyclovir regimen? (Answer: 200 to 800 mg five times daily for at least 10 days; maintenance 200 mg two to five times daily [CCP p566].)",
@@ -705,8 +705,8 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Older names: HIV-G, HIV-P, HIV-NG and necrotizing stomatitis; the prefix HIV was dropped for reasons of confidentiality and over-description (ECP Reference, p297-p298).",
-            "Linear gingival erythema (LGE): persistent, linear, easily bleeding erythematous gingivitis; no ulceration or attachment loss; does not respond to plaque removal (CCP Reference, p567; ECP p298).",
+            "Older names: HIV-G, HIV-P, HIV-NG and necrotizing stomatitis; the prefix HIV was dropped for reasons of confidentiality and over-description (ECP p297-298).",
+            "Linear gingival erythema (LGE): persistent, linear, easily bleeding erythematous gingivitis; no ulceration or attachment loss; does not respond to plaque removal (CCP p567; ECP p298).",
             "LGE may be limited to marginal tissue, extend into attached gingiva, or extend into alveolar mucosa (CCP p568).",
             "Candida may have an etiologic role; Candida dubliniensis was implicated in four patients (CCP p568).",
             "NUG in HIV is treated as in HIV-negative patients; hydrogen peroxide rinses are especially contraindicated (CCP p568).",
@@ -740,7 +740,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Classification (ECP)",
-                "content": """`[ECP p297-p298]`
+                "content": """`[ECP p297-298]`
 
 | Original name | Description | New name |
 |---|---|---|
@@ -757,7 +757,7 @@ CHAPTERS = [
                 "content": """**Linear gingival erythema** `[CCP p567]`
 > "A persistent, linear, easily bleeding, erythematous gingivitis has been described in some HIV-positive patients."
 
-**Features** `[CCP p567-p568; ECP p298]`
+**Features** `[CCP p567-568; ECP p298]`
 
 - **Marginal linear erythema**; punctate lesions coalesce to give a **bright-red** gingiva; ECP: generally all teeth; CCP: localized or generalized.
 - **Spontaneous bleeding** or bleeding on probing; erythema **not proportional** to supragingival plaque.
@@ -795,7 +795,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Necrotizing Ulcerative Periodontitis and Stomatitis",
-                "content": """**NUP** `[CCP p568-p569; ECP p298]`
+                "content": """**NUP** `[CCP p568-569; ECP p298]`
 
 - Soft tissue necrosis, rapid destruction, interproximal bone loss; usually **localized to a few teeth**, generalized after marked CD4+ depletion.
 - **Bone exposed**, with necrosis and sequestration. **Severely painful**; immediate treatment needed.
@@ -817,7 +817,7 @@ CHAPTERS = [
 
 - **Caution** `[CCP p569]`: antibiotics can provoke localized candidiasis or candidal septicemia.
 
-**Necrotizing ulcerative stomatitis (NUS)** `[CCP p569-p570; ECP p299-p300]`
+**Necrotizing ulcerative stomatitis (NUS)** `[CCP p569-570; ECP p299-300]`
 
 - Severely destructive and acutely painful necrosis of soft tissue and bone; separate, or an **extension of NUP**; severe **CD4** suppression.
 - Appears identical to **cancrum oris (noma)**; ECP: the **most severe form** of periodontal infection in HIV.
@@ -845,7 +845,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Spectrum from LGE to NUS",
-                "content": "Draw four gingival panels in order: LGE (red marginal line), NUG (necrotic papilla tips), NUP (crater and exposed bone), NUS (necrosis extending beyond the gingiva with a sequestrum), with an arrow for increasing severity `[CCP p567-p570; ECP p298-p299]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw four gingival panels in order: LGE (red marginal line), NUG (necrotic papilla tips), NUP (crater and exposed bone), NUS (necrosis extending beyond the gingiva with a sequestrum), with an arrow for increasing severity `[CCP p567-570; ECP p298-299]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -857,7 +857,7 @@ CHAPTERS = [
                     ["**Attachment loss**", "None", "Limited to soft tissue", "Rapid", "Extensive"],
                     ["**Pain**", "Not described", "Painful", "Severe", "Acute"],
                     ["**Key treatment**", "Scaling, irrigation, fluconazole if persistent", "Gentle debridement, chlorhexidine", "Debridement, irrigation, metronidazole", "Metronidazole, bone removal"],
-                    ["**Source**", "CCP p567-p568; ECP p298", "CCP p568; ECP p298", "CCP p569; ECP p298", "CCP p569-p570; ECP p299"]
+                    ["**Source**", "CCP p567-568; ECP p298", "CCP p568; ECP p298", "CCP p569; ECP p298", "CCP p569-570; ECP p299"]
                 ]
             },
             {
@@ -868,7 +868,7 @@ CHAPTERS = [
                     ["**Response to plaque removal**", "Often none", "Responds"],
                     ["**Flora**", "May mimic periodontitis", "Gingivitis flora"],
                     ["**Candida**", "Possible etiologic role", "Not described here"],
-                    ["**Source**", "CCP p568; ECP p298-p299", "ECP p299"]
+                    ["**Source**", "CCP p568; ECP p298-299", "ECP p299"]
                 ]
             }
         ],
@@ -889,7 +889,7 @@ CHAPTERS = [
             "Drug of choice in severe NUP? (Answer: Metronidazole 250 mg, two tablets immediately then one four times daily for 5 to 7 days [CCP p569].)",
             "Danger of antibiotics in HIV? (Answer: Opportunistic candidiasis or candidal septicemia [CCP p569].)",
             "NUS resembles? (Answer: Cancrum oris, or noma [CCP p569; ECP p299].)",
-            "Treatment of NUS? (Answer: Metronidazole, chlorhexidine rinse, removal of necrotic bone, mouthguard if possible [CCP p569-p570; ECP p300].)",
+            "Treatment of NUS? (Answer: Metronidazole, chlorhexidine rinse, removal of necrotic bone, mouthguard if possible [CCP p569-570; ECP p300].)",
             "Is chronic periodontitis much worse in HIV? (Answer: Most are similar to the general population, with slightly greater susceptibility [CCP p570].)",
             "Findings of Riley et al.? (Answer: Of 200 patients, 85 healthy, 59 gingivitis, 54 periodontitis, 2 NUP, none NUG [CCP p569].)"
         ]
@@ -901,7 +901,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "7 min read",
         "key_points": [
-            "Five considerations: health status, infection control measures, goals of therapy, maintenance therapy, psychologic factors (CCP Reference, p571-p572).",
+            "Five considerations: health status, infection control measures, goals of therapy, maintenance therapy, psychologic factors (CCP p571-572).",
             "Decisions rest on overall health, degree of periodontal involvement, and the patient's motivation and ability to perform oral hygiene (CCP p570).",
             "Ask for CD4+ T4 level, viral load and trends, date of infection, history of drug abuse and infections, medications and side effects (CCP p571).",
             "Strict universal precautions following ADA and CDC guidance (CCP p572).",
@@ -996,7 +996,7 @@ Determine from health history, physical evaluation and **physician consultation*
             },
             {
                 "title": "7. Must-Draw Diagram: Treatment Protocol Flowchart",
-                "content": "Draw a flowchart: health status (CD4+, viral load, drugs, physician), infection control, control of acute and mucosal disease, nonsurgical therapy, reevaluation, elective surgery or implants if healthy, recall every 2 to 3 months `[CCP p571-p572]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart: health status (CD4+, viral load, drugs, physician), infection control, control of acute and mucosal disease, nonsurgical therapy, reevaluation, elective surgery or implants if healthy, recall every 2 to 3 months `[CCP p571-572]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1008,13 +1008,13 @@ Determine from health history, physical evaluation and **physician consultation*
                     ["**Surgery and implants**", "Can be considered", "May be limited"],
                     ["**Complications**", "Not a significant concern", "Delayed healing, postoperative infection"],
                     ["**Antibiotics**", "With caution", "May be required"],
-                    ["**Source**", "CCP p570-p571", "CCP p567, p571"]
+                    ["**Source**", "CCP p570-571", "CCP p567, p571"]
                 ]
             }
         ],
         "must_draw": "Treatment protocol flowchart from health status to recall every 2 to 3 months.",
         "viva_questions": [
-            "What are the five parts of the protocol? (Answer: Health status, infection control, goals of therapy, maintenance, psychologic factors [CCP p571-p572].)",
+            "What are the five parts of the protocol? (Answer: Health status, infection control, goals of therapy, maintenance, psychologic factors [CCP p571-572].)",
             "On what are treatment decisions based? (Answer: Overall health, degree of periodontal involvement, and motivation and ability for oral hygiene [CCP p570].)",
             "First two laboratory questions? (Answer: CD4+ T4 lymphocyte level and current viral load [CCP p571].)",
             "Which co-existing conditions are asked about? (Answer: Hepatitis B and C, neutropenia, thrombocytopenia, nutritional deficiency, adrenocorticoid insufficiency [CCP p571].)",

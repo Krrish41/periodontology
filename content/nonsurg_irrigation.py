@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section III, Nonsurgical Therapy
-Chapter 55 Supragingival and Subgingival Irrigation (CCP Reference, PDF pages 876-883; references p883-p884)
+Chapter 55 Supragingival and Subgingival Irrigation (CCP Reference, PDF pages 876-883; references p883-884)
 ECP Reference has no separate chapter; related statements are taken from its Chapters 37 and 52 (PDF pages 373, 520)
 
 Essay topics:
@@ -20,12 +20,12 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Two separate modalities: professionally delivered (chairside) and home (self-applied) irrigation (CCP Reference, p876, p882).",
+            "Two separate modalities: professionally delivered (chairside) and home (self-applied) irrigation (CCP p876, p882).",
             "Efficacy of chairside irrigation depends on penetration, concentration and duration (CCP p876).",
             "A cannula placed 1 to 3 mm into the pocket reaches 70% to 95% of its depth (CCP p876).",
             "Bacteria in biofilm need 50 to 5000 times higher antimicrobial concentrations (CCP p877).",
             "Crevicular fluid washes solutions out: half-life about 13 minutes (CCP p877).",
-            "Professional irrigation adds no or minimal benefit to scaling and root planing (CCP p877; ECP Reference, p520).",
+            "Professional irrigation adds no or minimal benefit to scaling and root planing (CCP p877; ECP p520).",
             "Home irrigators work best at 1200 pulsations per minute and 50 to 90 psi (CCP p878).",
             "Standard jet tip reaches about 50% of the pocket; the subgingival tip up to 90% in pockets of 6 mm or less and 64% in deeper ones (CCP p879)."
         ],
@@ -73,7 +73,7 @@ CHAPTERS = [
                 "title": "3. Professionally Delivered Irrigation",
                 "content": """**Rationale** `[CCP p876]`: biofilm and calculus often remain in deep pockets; it was assumed that an antimicrobial solution could eradicate the bacteria left behind.
 
-**Three factors in efficacy** `[CCP p876-p877]`
+**Three factors in efficacy** `[CCP p876-877]`
 
 | Factor | Requirement | Obstacle |
 |---|---|---|
@@ -94,7 +94,7 @@ CHAPTERS = [
                 "title": "4. Home Irrigation: Device and Mechanism of Action",
                 "content": """- Developed in the **1960s** by a dentist and his patient, an engineer. It lost favor when trials showed limited plaque reduction, yet gingivitis, bleeding and pathogens fell consistently, often more than with brushing and flossing alone. A **host modulation effect** may explain this `[CCP p877]`.
 
-**Mechanism** `[CCP p877-p878]`
+**Mechanism** `[CCP p877-878]`
 
 - Direct application of a **pulsed or steady** stream. **Pulsation and pressure** are the critical components.
 - Pulsating devices are **three times** as effective as continuous-stream syringes. Pulsation gives **compression and decompression** phases that help clear bacteria from the pocket.
@@ -116,7 +116,7 @@ CHAPTERS = [
 | **Placed** | At or **coronal** to the gingival margin | **Slightly below** the gingival margin |
 | **Penetration** | About **50%** of the sulcus or pocket | Up to **90%** in pockets of **6 mm or less**; **64%** in deeper pockets |
 | **Use** | Full mouth | Deep pocket, furcation, implant, crown and bridge |
-| **Source** | `[CCP p878-p879]` | `[CCP p879]` |
+| **Source** | `[CCP p878-879]` | `[CCP p879]` |
 
 - The names refer to **placement of the tip**, not to where the fluid goes: both reach subgingivally.
 - The text says 64% in pockets **greater than 6 mm**; the figure legend says **7 mm or greater** `[CCP p879]`.
@@ -133,7 +133,7 @@ CHAPTERS = [
 - No trauma or adverse reaction with a pulsating irrigator. Scanning electron microscopy of untreated pockets showed no difference in topography, cavitations, microulcerations or cells.
 - Twice-daily irrigation: less inflammation, better connective tissue organization and **thicker keratin** (Krajewski et al.); less inflammation in the **col** but no change in keratinization (Cantor and Stahl).
 
-**Bacteria driven deeper?** `[CCP p879-p880]`
+**Bacteria driven deeper?** `[CCP p879-880]`
 
 - Carbon particles entered crevicular epithelium, but this was not influenced by water pressure and occurred in nonirrigated areas too; the biopsy knife may drag them in.
 - Bacteria are in fact **reduced up to 6 mm** deep.
@@ -160,7 +160,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Tips and Penetration",
-                "content": "Draw two teeth with pockets: a jet tip at the margin with impact and flushing zones and 50% penetration, and a soft subgingival tip with 90% penetration `[CCP p878-p879]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two teeth with pockets: a jet tip at the margin with impact and flushing zones and 50% penetration, and a soft subgingival tip with 90% penetration `[CCP p878-879]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -172,7 +172,7 @@ CHAPTERS = [
                     ["**Instrument**", "Blunt cannula, 1 to 3 mm into the pocket", "Pulsating irrigator with jet or soft tip"],
                     ["**Penetration**", "70% to 95%", "50% jet tip; 64% to 90% subgingival tip"],
                     ["**Benefit**", "None or minimal beyond root planing", "Less gingivitis, bleeding and pathogens"],
-                    ["**Source**", "CCP p876-p877", "CCP p877-p880"]
+                    ["**Source**", "CCP p876-877", "CCP p877-880"]
                 ]
             },
             {
@@ -182,7 +182,7 @@ CHAPTERS = [
                     ["**Position**", "At or coronal to the margin", "Slightly below the margin"],
                     ["**Penetration**", "About 50%", "90% to 6 mm; 64% deeper"],
                     ["**Use**", "Full mouth", "Deep pocket, furcation, implant, bridge"],
-                    ["**Source**", "CCP p878-p879", "CCP p879"]
+                    ["**Source**", "CCP p878-879", "CCP p879"]
                 ]
             }
         ],
@@ -203,7 +203,7 @@ CHAPTERS = [
             "How deep does a standard jet tip irrigate? (Answer: About 50% of the pocket depth [CCP p879].)",
             "And the soft subgingival tip? (Answer: Up to 90% in pockets of 6 mm or less, 64% in deeper pockets [CCP p879].)",
             "Bacteremia after irrigation? (Answer: 7% in gingivitis to 50% in periodontitis [CCP p880].)",
-            "Does irrigation drive bacteria deeper? (Answer: No evidence supports this; bacteria are reduced up to 6 mm [CCP p879-p880].)"
+            "Does irrigation drive bacteria deeper? (Answer: No evidence supports this; bacteria are reduced up to 6 mm [CCP p879-880].)"
         ]
     },
     {
@@ -213,14 +213,14 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "Evidence base: more than 45 studies in more than 25 settings (CCP Reference, p880).",
+            "Evidence base: more than 45 studies in more than 25 settings (CCP p880).",
             "Effect on the plaque index is mixed with water, better with chlorhexidine (CCP p880).",
             "Water with brushing reduced gingivitis by 52% against 30% for brushing alone (CCP p880).",
             "Water irrigation was better than rinsing with 0.12% chlorhexidine for bleeding (CCP p881).",
             "Probing depth falls only 0.1 to 0.4 mm: statistically, not clinically, significant (CCP p881).",
             "Daily water irrigation for 14 days lowered IL-1 beta and PGE2 and raised IL-10 (CCP p881).",
             "Chlorhexidine dilutions of 0.02%, 0.04% and 0.06% are effective as irrigants (CCP p882).",
-            "Suitable for orthodontic, fixation, crown and bridge, implant and diabetic patients (CCP p881-p883)."
+            "Suitable for orthodontic, fixation, crown and bridge, implant and diabetic patients (CCP p881-883)."
         ],
         "clinical_pearl": "Bleeding can fall although the plaque index does not. In one study the drop in bleeding followed the fall in interleukin-1 beta, not the fall in plaque (CCP p881).",
         "sections": [
@@ -299,7 +299,7 @@ CHAPTERS = [
 | **Orthodontic adolescents** | **80%** more effective on total aerobic flora and **60%** on lactobacillus count than brushing and rinsing (Hurst and Madonia) | `[CCP p881]` |
 | **Maxillary fixation** | Less inflammation than with Proxy Brush or Perio-Aid | `[CCP p881]` |
 | **Crowns and bridges** | Significant fall in inflammation with water | `[CCP p881]` |
-| **Implants** | **Soft subgingival tip** with 0.06% chlorhexidine better than 0.12% rinse. The **jet tip has not been studied** on implants | `[CCP p881-p882]` |
+| **Implants** | **Soft subgingival tip** with 0.06% chlorhexidine better than 0.12% rinse. The **jet tip has not been studied** on implants | `[CCP p881-882]` |
 | **Type 1 or 2 diabetes** | Safe and effective | `[CCP p882]` |"""
             },
             {
@@ -321,7 +321,7 @@ CHAPTERS = [
 
 **Compliance** `[CCP p882]`: **91.5%** in one study. One year after another study, **two thirds** still used the device and had less gingivitis than those who had stopped.
 
-**Summary** `[CCP p882-p883]`: professional irrigation is of limited value, though chlorhexidine may reduce pain and healing time; home irrigation is safe and effective for a wide range of patients."""
+**Summary** `[CCP p882-883]`: professional irrigation is of limited value, though chlorhexidine may reduce pain and healing time; home irrigation is safe and effective for a wide range of patients."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
@@ -333,7 +333,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Bleeding Reduction and Dilutions",
-                "content": "Draw a paired bar chart of marginal bleeding and bleeding on probing for the three treatments, with the dilution table beside it `[CCP p881-p882]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a paired bar chart of marginal bleeding and bleeding on probing for the three treatments, with the dilution table beside it `[CCP p881-882]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -351,7 +351,7 @@ CHAPTERS = [
         "must_draw": "Paired bar chart of bleeding reduction with chlorhexidine irrigation, water irrigation and chlorhexidine rinse, and the dilution table.",
         "viva_questions": [
             "Does home irrigation reduce the plaque index? (Answer: Results are mixed with water; chlorhexidine generally reduces it [CCP p880].)",
-            "Why may bleeding fall without a fall in plaque index? (Answer: Indices measure plaque mass, not quality, and irrigation also affects pathogens and host mediators [CCP p880-p881].)",
+            "Why may bleeding fall without a fall in plaque index? (Answer: Indices measure plaque mass, not quality, and irrigation also affects pathogens and host mediators [CCP p880-881].)",
             "Effect on gingivitis in the 1960s study? (Answer: 52% reduction with irrigation against 30% with brushing alone [CCP p880].)",
             "Is water irrigation better than a chlorhexidine rinse? (Answer: Yes, for marginal bleeding and bleeding on probing [CCP p881].)",
             "Effect on probing depth? (Answer: Only 0.1 to 0.4 mm, not clinically significant [CCP p881].)",

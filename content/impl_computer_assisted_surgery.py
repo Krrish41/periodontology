@@ -125,7 +125,7 @@ CHAPTERS = [
                     ["**Errors**", "Fabrication, movement, use", "Registration, data, components"],
                     ["**Preparation**", "Less", "Greatest"],
                     ["**Feedback**", "None", "Stops drill or gives a cue"],
-                    ["**Source**", "CCP p1201", "CCP p1201-p1202, p1205"]
+                    ["**Source**", "CCP p1201", "CCP p1201-1202, p1205"]
                 ]
             },
             {
@@ -135,7 +135,7 @@ CHAPTERS = [
                     ["**Nature**", "Natural", "Artificial"],
                     ["**Examples**", "Teeth, bony landmarks", "Tacks, pins, screws, stent markers"],
                     ["**Need**", "Well defined and stable", "Well defined and stable"],
-                    ["**Source**", "CCP p1202-p1203", "CCP p1202-p1203"]
+                    ["**Source**", "CCP p1202-1203", "CCP p1202-1203"]
                 ]
             }
         ],
@@ -253,7 +253,7 @@ Source: `[CCP p1203]`. Electromagnetic and ultrasound tracking have little use i
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
-                "content": """- Metal spoils magnetic tracking; people spoil optical tracking `[CCP p1203-p1204]`."""
+                "content": """- Metal spoils magnetic tracking; people spoil optical tracking `[CCP p1203-1204]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Navigation Set-Up",
@@ -269,7 +269,7 @@ Source: `[CCP p1203]`. Electromagnetic and ultrasound tracking have little use i
                     ["**Accuracy**", "High", "Lost near metal", "High"],
                     ["**Main limit**", "One instrument at a time", "Drill motors", "Line of sight"],
                     ["**Fit for CAIS**", "Less desirable", "Impractical", "Preferred"],
-                    ["**Source**", "CCP p1203", "CCP p1203", "CCP p1203-p1204"]
+                    ["**Source**", "CCP p1203", "CCP p1203", "CCP p1203-1204"]
                 ]
             },
             {

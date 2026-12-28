@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section III, Nonsurgical Therapy
-Chapter 58 The Periodontic-Endodontic Continuum (CCP Reference, PDF pages 911-919; references p919-p920)
+Chapter 58 The Periodontic-Endodontic Continuum (CCP Reference, PDF pages 911-919; references p919-920)
 Merged with ECP Reference Chapter 45 Pulpoperiodontal Problems (PDF pages 476-481)
 
 Essay topics:
@@ -20,8 +20,8 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Dental caries is the most common cause of pulpal disease (CCP Reference, p911; ECP Reference, p477).",
-            "Pathways between pulp and periodontium are developmental, pathologic or iatrogenic (ECP p476-p477).",
+            "Dental caries is the most common cause of pulpal disease (CCP p911; ECP p477).",
+            "Pathways between pulp and periodontium are developmental, pathologic or iatrogenic (ECP p476-477).",
             "While the pulp is vital, pulpal inflammation rarely affects the periodontium; necrosis can cause bone resorption (CCP p912; ECP p477).",
             "Retrograde periodontitis: pulpal infection reaching the periodontium. Retrograde pulpitis: the reverse (ECP p476; CCP p913).",
             "Periodontitis rarely damages the pulp until plaque reaches the main apical foramina (CCP p913).",
@@ -29,7 +29,7 @@ CHAPTERS = [
             "Pulpal disease is classified by clinical signs, as symptoms correlate poorly with histology (CCP p911).",
             "Pulpal infection is polymicrobial, mostly gram-negative anaerobes, with a mean of five strains (CCP p911)."
         ],
-        "clinical_pearl": "The pulp survives as long as its apical blood supply does. That is why severe periodontitis usually leaves a vital pulp, and why a nonvital tooth with one isolated deep pocket suggests an endodontic origin (CCP p913-p914; ECP p479).",
+        "clinical_pearl": "The pulp survives as long as its apical blood supply does. That is why severe periodontitis usually leaves a vital pulp, and why a nonvital tooth with one isolated deep pocket suggests an endodontic origin (CCP p913-914; ECP p479).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -95,7 +95,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Pathways of Communication",
-                "content": """**Classification** `[ECP p476-p477]`
+                "content": """**Classification** `[ECP p476-477]`
 
 | Developmental | Pathologic | Iatrogenic |
 |---|---|---|
@@ -150,7 +150,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Pathways",
-                "content": "Draw a molar with its pulp and label the apical foramen, lateral canal, furcation accessory canal, dentinal tubules, perforation and vertical fracture `[CCP p912]`, `[ECP p476-p477]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a molar with its pulp and label the apical foramen, lateral canal, furcation accessory canal, dentinal tubules, perforation and vertical fracture `[CCP p912]`, `[ECP p476-477]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -178,9 +178,9 @@ CHAPTERS = [
         "must_draw": "Molar section showing the pathways between pulp and periodontium: apical foramen, lateral and accessory canals, tubules, perforation and fracture.",
         "viva_questions": [
             "Most common cause of pulpal disease? (Answer: Dental caries [CCP p911; ECP p477].)",
-            "Three groups of pathways between pulp and periodontium? (Answer: Developmental, pathologic and iatrogenic [ECP p476-p477].)",
+            "Three groups of pathways between pulp and periodontium? (Answer: Developmental, pathologic and iatrogenic [ECP p476-477].)",
             "Name developmental pathways. (Answer: Apical foramen, accessory and lateral canals, grooves, enamel projections and absent cementum [ECP p476].)",
-            "Name iatrogenic pathways. (Answer: Tubules exposed by root planing, lateral perforation and root fracture [ECP p476-p477].)",
+            "Name iatrogenic pathways. (Answer: Tubules exposed by root planing, lateral perforation and root fracture [ECP p476-477].)",
             "What is retrograde periodontitis? (Answer: Periodontal destruction from pulpal inflammation through the apical foramen or lateral canals [ECP p480].)",
             "What is retrograde pulpitis? (Answer: Pulpal involvement by bacteria and products of periodontitis [CCP p913].)",
             "When does pulpal disease harm the periodontium? (Answer: After pulpal necrosis [CCP p912].)",
@@ -202,9 +202,9 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "14 min read",
         "key_points": [
-            "Simon et al. (1972), five groups: primary endodontic, primary endodontic with secondary periodontal, primary periodontal, primary periodontal with secondary endodontic, true combined (ECP Reference, p478).",
+            "Simon et al. (1972), five groups: primary endodontic, primary endodontic with secondary periodontal, primary periodontal, primary periodontal with secondary endodontic, true combined (ECP p478).",
             "Weine has four classes; Oliet and Pollock classify by treatment (ECP p478).",
-            "Primary endodontic lesion: nonvital pulp, root canal treatment alone, excellent prognosis (ECP p479; CCP Reference, p914).",
+            "Primary endodontic lesion: nonvital pulp, root canal treatment alone, excellent prognosis (ECP p479; CCP p914).",
             "In combined lesions, endodontic therapy comes before periodontal therapy (CCP p917; ECP p481).",
             "Prognosis depends on the periodontal component (CCP p917; ECP p479).",
             "A gutta-percha point in the sinus tract on a radiograph shows the origin (CCP p914; ECP p480).",
@@ -256,7 +256,7 @@ CHAPTERS = [
 | **III** | **No pulpal problem**, but needs endodontics plus **root amputation** for periodontal healing |
 | **IV** | Simulates pulpal or periapical disease, but has **periodontal** disease |
 
-**CCP groups them for treatment** `[CCP p914-p915]`: primary endodontic lesion; **independent** periodontal and endodontic lesions; **combined** lesions."""
+**CCP groups them for treatment** `[CCP p914-915]`: primary endodontic lesion; **independent** periodontal and endodontic lesions; **combined** lesions."""
             },
             {
                 "title": "3. The Five Lesions (Table 45.1)",
@@ -317,7 +317,7 @@ CHAPTERS = [
 - Two **abscesses**: start endodontics before or at the visit when the periodontal abscess is drained.
 - Endodontics has little or no effect on the pocket; periodontal therapy is still required.
 
-**Combined lesion** `[CCP p915-p917]`
+**Combined lesion** `[CCP p915-917]`
 
 - An endodontic lesion extends coronally into a preexisting, chronic, **wide-based** pocket. Rarely, a periodontal lesion along a **developmental groove** reaches an endodontic lesion.
 - Most common complaint: **pain** from loss of vitality. The contaminated root surface is the main complication.
@@ -335,20 +335,20 @@ CHAPTERS = [
 
 | Complication | Features | Source |
 |---|---|---|
-| **Perforation** | Pulp chamber floor or root. Treat **immediately**; healing depends on sealing out bacteria. Cervical: flap access. Lateral: **guarded** prognosis | `[CCP p917-p918]` |
+| **Perforation** | Pulp chamber floor or root. Treat **immediately**; healing depends on sealing out bacteria. Cervical: flap access. Lateral: **guarded** prognosis | `[CCP p917-918]` |
 | **Root resorption** | Internal or external; external follows luxation or avulsion, most often after **reimplantation** | `[CCP p918]` |
 | **Vertical root fracture** | Longitudinal, toward the apex. During obturation, post placement or cementation; may appear years later | `[CCP p918]` |
 
 **Signs of vertical root fracture** `[CCP p918]`: pain on chewing; localized defect or sinus tract with no other cause; **halo-like** apical radiolucency; fragments seen only if separated. Use iodine or disclosing solution, indirect illumination, or surgical exposure. Prognosis generally **hopeless** for that root.
 
-**Restoration** `[CCP p918-p919]`: long-term success depends greatly on restoring the tooth. Reserve complex treatment for teeth critical to the plan."""
+**Restoration** `[CCP p918-919]`: long-term success depends greatly on restoring the tooth. Reserve complex treatment for teeth critical to the plan."""
             },
             {
                 "title": "7. Differences Between the Books",
                 "content": """| Point | CCP Reference | ECP Reference |
 |---|---|---|
 | **True combined lesion** | An **endodontic** lesion extends into an existing pocket `[CCP p915]` | Lesions develop **independently** and unite; usually of **periodontal** origin `[ECP p479]` |
-| **Grouping** | Three treatment groups `[CCP p914-p915]` | Five groups of Simon `[ECP p478]` |
+| **Grouping** | Three treatment groups `[CCP p914-915]` | Five groups of Simon `[ECP p478]` |
 | **Sequence** | Endodontics first, without debate `[CCP p917]` | Controversy noted; endodontics first advised `[ECP p481]` |"""
             },
             {
@@ -360,7 +360,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Types of Endo-Perio Lesion",
-                "content": "Draw the five lesions side by side on a single-rooted tooth with arrows for the direction of spread `[CCP p912]`, `[ECP p478-p479]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the five lesions side by side on a single-rooted tooth with arrows for the direction of spread `[CCP p912]`, `[ECP p478-479]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section IV, Surgical Therapy
-Chapter 62 Gingival Surgical Techniques (CCP Reference, PDF pages 949-956; references p956-p957)
+Chapter 62 Gingival Surgical Techniques (CCP Reference, PDF pages 949-956; references p956-957)
 Merged with ECP Reference Chapter 39 Gingival Curettage (PDF pages 389-392)
 and ECP Reference Chapter 40 Gingivectomy (PDF pages 393-400)
 
@@ -22,7 +22,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Curettage means scraping the gingival wall of a pocket to separate diseased soft tissue (CCP Reference, p949; ECP Reference, p389).",
+            "Curettage means scraping the gingival wall of a pocket to separate diseased soft tissue (CCP p949; ECP p389).",
             "Gingival curettage works lateral to the pocket wall; subgingival curettage works apical to the epithelial attachment, down to the crest (CCP p949).",
             "Adding curettage to scaling and root planing gives no extra improvement (CCP p950).",
             "Indications are very limited: closed new attachment, nondefinitive reduction of inflammation, recall visits (CCP p950; ECP p390).",
@@ -75,7 +75,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Rationale and the Case Against",
-                "content": """**What is removed** `[CCP p949]`, `[ECP p389-p390]`
+                "content": """**What is removed** `[CCP p949]`, `[ECP p389-390]`
 
 - Chronically inflamed **granulation tissue** in the lateral wall: fibroblastic and angioblastic proliferation, areas of chronic inflammation, dislodged **calculus** and **bacterial colonies**, which may hinder healing.
 - It is lined by **epithelium** with deep strands, thought to be a **barrier to attachment** of new fibers.
@@ -103,7 +103,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Indications",
-                "content": """Very limited; after scaling and root planing `[CCP p950-p951]`, `[ECP p390]`
+                "content": """Very limited; after scaling and root planing `[CCP p950-951]`, `[ECP p390]`
 
 1. **New attachment** attempts in **moderately deep intrabony pockets** in **accessible** areas, as "closed" surgery. Technical difficulty and poor access often contraindicate it.
 2. **Nondefinitive procedure** to reduce inflammation before pocket elimination, or when flaps are contraindicated by **age, systemic or psychologic problems**. Pocket elimination is compromised and prognosis impaired; both clinician and patient must understand this.
@@ -121,7 +121,7 @@ CHAPTERS = [
 6. **Subgingival curettage:** remove tissue between the pocket bottom and the crest with a **scooping motion** toward the tooth.
 7. **Flush**, adapt the tissue with finger pressure. Suture separated papillae and pack if needed.
 
-**Excisional new attachment procedure (ENAP)** `[CCP p951]`, `[ECP p390-p391]`
+**Excisional new attachment procedure (ENAP)** `[CCP p951]`, `[ECP p390-391]`
 
 > "It is a definitive subgingival curettage procedure performed with a knife." `[CCP p951]`
 
@@ -182,7 +182,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Must-Draw Diagram: Gingival, Subgingival Curettage and ENAP",
-                "content": "Draw the pocket in three panels: gingival curettage lateral to the wall, subgingival curettage down to the crest, and the ENAP incision `[CCP p950-p951]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the pocket in three panels: gingival curettage lateral to the wall, subgingival curettage down to the crest, and the ENAP incision `[CCP p950-951]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -193,7 +193,7 @@ CHAPTERS = [
                     ["**Tissue removed**", "Inflamed tissue lateral to the pocket wall", "Junctional epithelium and attachment apical to it"],
                     ["**Extent**", "Pocket wall only", "Down to the osseous crest"],
                     ["**Stroke**", "Horizontal", "Scooping toward the tooth"],
-                    ["**Source**", "CCP p949, p951; ECP p389-p390", "CCP p949, p951; ECP p389-p390"]
+                    ["**Source**", "CCP p949, p951; ECP p389-390", "CCP p949, p951; ECP p389-390"]
                 ]
             },
             {
@@ -203,7 +203,7 @@ CHAPTERS = [
                     ["**Instrument**", "Curette", "Knife"],
                     ["**Incision**", "None", "Internal bevel to below the pocket"],
                     ["**Closure**", "Finger pressure; sutures if needed", "Sutures and pack"],
-                    ["**Source**", "CCP p951; ECP p390", "CCP p951; ECP p390-p391"]
+                    ["**Source**", "CCP p951; ECP p390", "CCP p951; ECP p390-391"]
                 ]
             }
         ],
@@ -235,9 +235,9 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "14 min read",
         "key_points": [
-            "Gingivectomy means excision of the gingiva (CCP Reference, p952); excision of the soft tissue wall of the pocket (ECP Reference, p393).",
+            "Gingivectomy means excision of the gingiva (CCP p952); excision of the soft tissue wall of the pocket (ECP p393).",
             "Term coined by Pickerill in 1912; modified by Kronfeld (1935) and Orban (about 1940) (ECP p393).",
-            "Main indications: fibrous suprabony pockets, gingival enlargement and suprabony abscesses (CCP p952-p953).",
+            "Main indications: fibrous suprabony pockets, gingival enlargement and suprabony abscesses (CCP p952-953).",
             "Contraindicated when bone surgery is needed, when the pocket lies apical to the mucogingival junction and where esthetics matter (CCP p953; ECP p394).",
             "External bevel at about 45 degrees to the tooth surface (CCP p953; ECP p394).",
             "Gingivoplasty reshapes the gingiva in the absence of pockets (CCP p954; ECP p393).",
@@ -306,7 +306,7 @@ CHAPTERS = [
 
 **Indications**
 
-| CCP Reference `[CCP p952-p953]` | ECP Reference `[ECP p393-p394]` |
+| CCP Reference `[CCP p952-953]` | ECP Reference `[ECP p393-394]` |
 |---|---|
 | Suprabony pockets of **any depth**, if the wall is **fibrous and firm** | Supra-alveolar pockets and abscesses |
 | Gingival enlargements | **Fibrous or edematous** enlargements |
@@ -340,7 +340,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Surgical Technique",
-                "content": """`[CCP p953-p954]`, `[ECP p394]`
+                "content": """`[CCP p953-954]`, `[ECP p394]`
 
 **Step 1. Mark.** Explore pockets with a probe and mark them with a **pocket marker** in several areas on each surface: the bleeding points outline the pocket.
 
@@ -433,7 +433,7 @@ CHAPTERS = [
                     ["**Pockets**", "Present", "Absent"],
                     ["**Typical use**", "Suprabony pockets, enlargement", "Craters, clefts, thick margins"],
                     ["**Instruments**", "Kirkland and Orban knives", "Knives, scalpel, diamond stones, electrodes"],
-                    ["**Source**", "CCP p952-p954; ECP p393-p394", "CCP p954; ECP p393-p398"]
+                    ["**Source**", "CCP p952-954; ECP p393-394", "CCP p954; ECP p393-398"]
                 ]
             },
             {
@@ -444,7 +444,7 @@ CHAPTERS = [
                     ["**Depth reduced by**", "Excision", "Shrinkage"],
                     ["**Sulcus or surface epithelium**", "5 to 14 days", "2 to 7 days"],
                     ["**Healing**", "Secondary intention", "Long junctional epithelium"],
-                    ["**Source**", "CCP p952-p954; ECP p398", "CCP p949-p952; ECP p391"]
+                    ["**Source**", "CCP p952-954; ECP p398", "CCP p949-952; ECP p391"]
                 ]
             }
         ],
@@ -454,7 +454,7 @@ CHAPTERS = [
             "Who coined the term gingivectomy? (Answer: Pickerill, in 1912 [ECP p393].)",
             "Define gingivoplasty. (Answer: Reshaping of the gingiva to create physiologic contours in the absence of pockets [CCP p954; ECP p393].)",
             "Three prerequisites for gingivectomy? (Answer: Adequate attached gingiva, normal or horizontally resorbed bone and no infrabony pockets [ECP p393].)",
-            "Three indications in CCP? (Answer: Fibrous suprabony pockets, gingival enlargements and suprabony abscesses [CCP p952-p953].)",
+            "Three indications in CCP? (Answer: Fibrous suprabony pockets, gingival enlargements and suprabony abscesses [CCP p952-953].)",
             "Three contraindications in CCP? (Answer: Need for bone surgery, pocket apical to the mucogingival junction and esthetics [CCP p953].)",
             "What does the pocket marker do? (Answer: Makes pinpoint perforations that indicate pocket depth [CCP p953; ECP p394].)",
             "Where does the incision start? (Answer: Apical to the points marking the course of the pocket [CCP p953; ECP p394].)",
@@ -478,7 +478,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "7 min read",
         "key_points": [
-            "Electrosurgery contours tissue well and controls hemorrhage (CCP Reference, p955; ECP Reference, p398).",
+            "Electrosurgery contours tissue well and controls hemorrhage (CCP p955; ECP p398).",
             "Limit it to superficial procedures; never use it close to bone, for flaps or for mucogingival surgery (CCP p955).",
             "Contraindicated with noncompatible or poorly shielded cardiac pacemakers (CCP p955; ECP p398).",
             "Needle electrode incises, loop planes or relocates muscle, ball electrode coagulates (CCP p955; ECP p398).",
@@ -600,7 +600,7 @@ CHAPTERS = [
                     ["**Depth control**", "Good", "Risk near bone", "Beam reflection risk", "None"],
                     ["**Healing**", "Standard", "Similar if shallow, poor if deep", "Delayed", "Slower"],
                     ["**Status**", "Recommended", "Superficial procedures only", "Excision of overgrowth", "Not recommended"],
-                    ["**Source**", "CCP p953-p954", "CCP p955; ECP p398", "CCP p955; ECP p399", "CCP p955; ECP p399"]
+                    ["**Source**", "CCP p953-954", "CCP p955; ECP p398", "CCP p955; ECP p399", "CCP p955; ECP p399"]
                 ]
             }
         ],

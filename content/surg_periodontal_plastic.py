@@ -23,13 +23,13 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Friedman introduced the term mucogingival surgery for problems of attached gingiva, shallow vestibule and frenum (CCP Reference, p1045).",
-            "Miller proposed periodontal plastic surgery in 1993; the 1996 World Workshop adopted and broadened it (CCP p1045; ECP Reference, p432).",
+            "Friedman introduced the term mucogingival surgery for problems of attached gingiva, shallow vestibule and frenum (CCP p1045).",
+            "Miller proposed periodontal plastic surgery in 1993; the 1996 World Workshop adopted and broadened it (CCP p1045; ECP p432).",
             "Mucogingival therapy is the broader term: it also includes nonsurgical procedures (CCP p1045).",
             "Width of attached gingiva = gingival margin to mucogingival junction, minus sulcus or pocket depth (CCP p1046; ECP p433).",
-            "No minimum width of attached gingiva is established as necessary for gingival health (CCP p1046; ECP p433-p434).",
+            "No minimum width of attached gingiva is established as necessary for gingival health (CCP p1046; ECP p433-434).",
             "Abrasive, traumatic toothbrushing is the most common cause of these defects (CCP p1046).",
-            "Five criteria guide selection: clean site, blood supply, anatomy, graft stability and minimal trauma (CCP p1065-p1066).",
+            "Five criteria guide selection: clean site, blood supply, anatomy, graft stability and minimal trauma (CCP p1065-1066).",
             "Blood supply is the most significant concern in every mucogingival procedure (CCP p1066)."
         ],
         "clinical_pearl": "Smoking is a contraindication for root coverage, because the compromised gingival blood supply results in many failures (CCP p1066).",
@@ -93,7 +93,7 @@ CHAPTERS = [
 **Scope after 1996**
 
 - **CCP list** `[CCP p1045]`: periodontal-prosthetic corrections, crown lengthening, ridge augmentation, esthetic surgical corrections, coverage of the denuded root, reconstruction of papillae, esthetic correction around implants, and exposure of unerupted teeth for orthodontics.
-- **ECP list of problems** `[ECP p432-p433]`: lack of vestibular depth, inadequate crown length for restorations, denuded roots, alveolar defects, open gingival embrasures, excessive gingival pigmentation, aberrant frenum, inadequate attached gingiva, impacted or unerupted teeth needing orthodontics, and excessive gingival display with gingival asymmetry.
+- **ECP list of problems** `[ECP p432-433]`: lack of vestibular depth, inadequate crown length for restorations, denuded roots, alveolar defects, open gingival embrasures, excessive gingival pigmentation, aberrant frenum, inadequate attached gingiva, impacted or unerupted teeth needing orthodontics, and excessive gingival display with gingival asymmetry.
 - **Procedures under the definition** `[ECP p433]`: gingival augmentation (also around implants), root coverage, gingival preservation at ectopic tooth eruption, frenum removal, ridge augmentation and crown lengthening."""
             },
             {
@@ -123,7 +123,7 @@ CHAPTERS = [
                 "title": "5. Attached Gingiva: How Much Is Needed?",
                 "content": """- **Width** = (crest of the gingival margin to the mucogingival junction) **minus** (depth of the sulcus or pocket) `[CCP p1046]`, `[ECP p433]`.
 - It is **not the same as keratinized gingiva**, which also includes the free gingival margin `[CCP p1046]`.
-- **Old view:** a minimal width is needed for health. **Later studies challenged this:** no minimum width is established as a necessary standard. With excellent hygiene, areas with almost no attached gingiva can stay healthy `[CCP p1046]`, `[ECP p433-p434]`.
+- **Old view:** a minimal width is needed for health. **Later studies challenged this:** no minimum width is established as a necessary standard. With excellent hygiene, areas with almost no attached gingiva can stay healthy `[CCP p1046]`, `[ECP p433-434]`.
 
 **Who benefits from more width** `[CCP p1046]`
 
@@ -162,7 +162,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Factors That Affect Surgical Outcome",
-                "content": """**Irregularity of teeth** `[CCP p1046-p1048]`
+                "content": """**Irregularity of teeth** `[CCP p1046-1048]`
 
 - On labially tilted or rotated teeth the labial plate is **thinner and farther apical**, and the gingiva recedes. On the lingual side the gingiva is bulbous and bone lies closer to the CEJ.
 - Correct the position **orthodontically**. If that is not feasible, reduce the prominent tooth to within the alveolar bone, without injuring the pulp.
@@ -176,7 +176,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Criteria for Selection of Technique",
-                "content": """`[CCP p1065-p1066, Box 69-1]`
+                "content": """`[CCP p1065-1066, Box 69-1]`
 
 | Criterion | Why, and what follows |
 |---|---|
@@ -188,7 +188,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Science Transfer and Conclusion",
-                "content": """`[CCP p1066-p1067]`
+                "content": """`[CCP p1066-1067]`
 
 - **Blood supply** is the most significant concern. The **avascular root** is the major complicating factor.
 - Diffusion of fluid is short term and of less benefit as tissue size increases. Survival depends on **anastomosis and angiogenesis**, driven by molecules such as **vascular endothelial growth factor (VEGF)**.
@@ -207,7 +207,7 @@ CHAPTERS = [
             },
             {
                 "title": "12. Must-Draw Diagram: Choosing a Technique",
-                "content": "Draw a flowchart from the aim (width only, root coverage, frenum) through blood supply and anatomy to the technique `[CCP p1055]`, `[CCP p1065-p1066]`, `[ECP p442]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart from the aim (width only, root coverage, frenum) through blood supply and anatomy to the technique `[CCP p1055]`, `[CCP p1065-1066]`, `[ECP p442]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -242,7 +242,7 @@ CHAPTERS = [
             "Which root coverage procedure is most predictable? (Answer: Connective tissue graft combined with a split-thickness flap [CCP p1066].)",
             "Why is smoking a contraindication for root coverage? (Answer: The compromised gingival blood supply causes many failures [CCP p1066].)",
             "Which graft type can create a vestibule? (Answer: Only a free graft [CCP p1066].)",
-            "Name four tests for the width of attached gingiva. (Printed case question, ECP Ch 55.) (Answer: Measurement approach, Schiller's potassium iodide staining, tension test and roll test [ECP p557-p558].)",
+            "Name four tests for the width of attached gingiva. (Printed case question, ECP Ch 55.) (Answer: Measurement approach, Schiller's potassium iodide staining, tension test and roll test [ECP p557-558].)",
             "Name the mucogingival problems. (Printed case question, ECP Ch 55.) (Answer: Inadequate attached gingiva, recession to the mucogingival junction, shallow vestibule, abnormal frenum, pockets to the mucogingival junction [ECP p558].)"
         ]
     },
@@ -253,11 +253,11 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "15 min read",
         "key_points": [
-            "Augmentation is apical to the recession (root left bare) or coronal to it (root coverage) (CCP Reference, p1048).",
+            "Augmentation is apical to the recession (root left bare) or coronal to it (root coverage) (CCP p1048).",
             "Free gingival grafts were first described by Bjorn in 1963 (CCP p1048).",
-            "Ideal graft thickness is 1.0 to 1.5 mm (CCP p1049; ECP Reference, p438).",
+            "Ideal graft thickness is 1.0 to 1.5 mm (CCP p1049; ECP p438).",
             "Make the bed about twice the desired width, to allow for 50% contraction (CCP p1048; ECP p438).",
-            "Revascularization starts on day 2 or 3 and is complete by day 10; functional integration is on day 17 (CCP p1050-p1051).",
+            "Revascularization starts on day 2 or 3 and is complete by day 10; functional integration is on day 17 (CCP p1050-1051).",
             "After 24 weeks grafts on bone shrink 25% and on periosteum 50% (CCP p1051).",
             "Connective tissue carries the genetic message for keratinization: the basis of Edel's graft (CCP p1052).",
             "The apically displaced flap widens keratinized gingiva but does not predictably deepen the vestibule (CCP p1053)."
@@ -296,7 +296,7 @@ CHAPTERS = [
 5. Recession that is an **esthetic** concern
 6. Soft-tissue augmentation of an edentulous ridge
 
-- CCP: base the decision on **progressive recession and inflammation**. Graft when recession continues for a few months in spite of good plaque control. A graft does not "improve" the status of healthy gingiva `[CCP p1051-p1052]`."""
+- CCP: base the decision on **progressive recession and inflammation**. Graft when recession continues for a few months in spite of good plaque control. A graft does not "improve" the status of healthy gingiva `[CCP p1051-1052]`."""
             },
             {
                 "title": "3. Classification of Techniques",
@@ -327,7 +327,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Classic Technique",
-                "content": """`[CCP p1048-p1050]`, `[ECP p434-p438]`. ECP begins with pocket elimination as step I.
+                "content": """`[CCP p1048-1050]`, `[ECP p434-438]`. ECP begins with pocket elimination as step I.
 
 **1. Eliminate pockets.** Gingivectomy incision, then scale and plane. No pockets: leave the margin intact `[ECP p434]`.
 
@@ -372,7 +372,7 @@ CHAPTERS = [
                 "title": "8. Healing (Fate) of the Free Gingival Graft",
                 "content": """Success depends on survival of the **connective tissue**; the epithelium usually sloughs `[CCP p1050]`.
 
-**CCP timeline** `[CCP p1050-p1051]`
+**CCP timeline** `[CCP p1050-1051]`
 
 | Time | Event |
 |---|---|
@@ -409,7 +409,7 @@ CHAPTERS = [
             {
                 "title": "10. Free Connective Tissue Autograft (Edel)",
                 "content": """- **Principle:** connective tissue carries the genetic message for the overlying epithelium to keratinize, so the donor must be a **keratinized** zone `[CCP p1052]`.
-- **Advantages:** donor tissue comes from beneath the palatal flap, which is closed primarily, so healing is by **first intention** with less discomfort; the **color match** is better `[CCP p1052-p1053]`, `[ECP p438]`.
+- **Advantages:** donor tissue comes from beneath the palatal flap, which is closed primarily, so healing is by **first intention** with less discomfort; the **color match** is better `[CCP p1052-1053]`, `[ECP p438]`.
 - Tissue removed while thinning a palatal flap can be used as the graft `[CCP p1053]`."""
             },
             {
@@ -419,7 +419,7 @@ CHAPTERS = [
 
 **Steps** `[ECP p440]`: internal bevel incision **0.5-1 mm** from the crest of the marginal gingiva; crevicular and interdental incisions; vertical incisions beyond the mucogingival junction; reflect; debride; displace apically and suture.
 
-**Where to place the edge** `[CCP p1053-p1054]`, `[ECP p440-p441]`
+**Where to place the edge** `[CCP p1053-1054]`, `[ECP p440-441]`
 
 | Position | Result |
 |---|---|
@@ -444,13 +444,13 @@ CHAPTERS = [
             },
             {
                 "title": "13. Viva Pearls & Rapid Review",
-                "content": """- Thickness **1-1.5 mm**; bed **twice** the width; shrinkage **25% on bone, 50% on periosteum** `[CCP p1048-p1051]`.
+                "content": """- Thickness **1-1.5 mm**; bed **twice** the width; shrinkage **25% on bone, 50% on periosteum** `[CCP p1048-1051]`.
 - Free gingival graft is placed on **periosteum** `[ECP p462 MCQ 3]`.
-- **Bjorn 1963, Edel, Rateitschak (accordion), Han (strip)** `[CCP p1048-p1052]`."""
+- **Bjorn 1963, Edel, Rateitschak (accordion), Han (strip)** `[CCP p1048-1052]`."""
             },
             {
                 "title": "14. Must-Draw Diagram: Free Gingival Graft and Its Healing",
-                "content": "Draw the recipient bed with periosteum, the sutured graft, and a time line of healing from day 0 to 16 weeks `[CCP p1048-p1051]`, `[ECP p440, Figure 43.5]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the recipient bed with periosteum, the sutured graft, and a time line of healing from day 0 to 16 weeks `[CCP p1048-1051]`, `[ECP p440, Figure 43.5]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -463,7 +463,7 @@ CHAPTERS = [
                     ["**Discomfort**", "Greater", "Less"],
                     ["**Color match**", "Lighter; may not match", "Better"],
                     ["**First described by**", "Bjorn, 1963", "Edel"],
-                    ["**Source**", "`[CCP p1048-p1056; ECP p434]`", "`[CCP p1052-p1053; ECP p438]`"]
+                    ["**Source**", "`[CCP p1048-1056; ECP p434]`", "`[CCP p1052-1053; ECP p438]`"]
                 ]
             },
             {
@@ -511,9 +511,9 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "14 min read",
         "key_points": [
-            "Gingival recession is exposure of the root surface due to an apical shift of the marginal gingiva (ECP Reference, p583).",
-            "Sullivan and Atkins: shallow-narrow, shallow-wide, deep-narrow, deep-wide (CCP Reference, p1054; ECP p442).",
-            "Miller's classes depend on the mucogingival junction and interdental bone and soft tissue loss (CCP p1054-p1055; ECP p442).",
+            "Gingival recession is exposure of the root surface due to an apical shift of the marginal gingiva (ECP p583).",
+            "Sullivan and Atkins: shallow-narrow, shallow-wide, deep-narrow, deep-wide (CCP p1054; ECP p442).",
+            "Miller's classes depend on the mucogingival junction and interdental bone and soft tissue loss (CCP p1054-1055; ECP p442).",
             "Prognosis: classes I and II good to excellent, class III partial coverage, class IV very poor (CCP p1055; ECP p442).",
             "Nordland and Tarnow (1998) classify loss of papillary height (ECP p442).",
             "The laterally displaced flap was described by Grupe and Warren in 1956 (CCP p1056; ECP p442).",
@@ -564,7 +564,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Miller's Classification (1985)",
-                "content": """`[CCP p1054-p1055, Figure 69-8]`, `[ECP p442, Table 43.1]`
+                "content": """`[CCP p1054-1055, Figure 69-8]`, `[ECP p442, Table 43.1]`
 
 | Class | Recession | Interdental bone and soft tissue | Prognosis |
 |---|---|---|---|
@@ -591,7 +591,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Procedures for Root Coverage",
-                "content": """**Why cover roots** `[ECP p441-p442]`: reduces sensitivity, improves esthetics, manages defects after root caries removal or cervical abrasion, and manages mucogingival defects that do not respond to changes in brushing or plaque removal.
+                "content": """**Why cover roots** `[ECP p441-442]`: reduces sensitivity, improves esthetics, manages defects after root caries removal or cervical abrasion, and manages mucogingival defects that do not respond to changes in brushing or plaque removal.
 
 | Donor site (ECP p442) | Procedures |
 |---|---|
@@ -618,7 +618,7 @@ CHAPTERS = [
 | Good vascularity of the pedicle | Possible recession, dehiscence or fenestration at the donor site |
 | Covers isolated denuded roots | Limited to one or two teeth |
 
-**Steps** `[CCP p1056-p1057]`, `[ECP p445]`
+**Steps** `[CCP p1056-1057]`, `[ECP p445]`
 
 1. **Recipient site:** remove epithelium (the marginal band) around the root to expose connective tissue. Scale and plane.
 2. **Flap:** No. 15 blade, vertical incision from the margin into the oral mucosa to the level of the base of the recipient site. The flap must be **wider** than the recipient site and include the distal papilla. **Partial thickness** is preferred: quicker donor healing and less risk to facial bone. If gingiva is thin, it may not survive.
@@ -646,7 +646,7 @@ CHAPTERS = [
             {
                 "title": "8. Double-Papilla Flap",
                 "content": """- First described by **Wainberg** as the double lateral repositioned flap; refined by **Cohen and Ross** `[ECP p445]`.
-- Joins the contiguous halves of the two adjacent papillae over the root `[CCP p1057-p1058]`.
+- Joins the contiguous halves of the two adjacent papillae over the root `[CCP p1057-1058]`.
 
 **Indications** `[ECP p445]`: wide papillae beside the defect, too little attached gingiva on the next tooth for a lateral flap, and no pockets.
 
@@ -681,7 +681,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Semilunar Coronally Displaced Flap (Tarnow)",
-                "content": """`[CCP p1059]`, `[ECP p449-p450]`
+                "content": """`[CCP p1059]`, `[ECP p449-450]`
 
 1. **Semilunar incision** following the curve of the receded margin, ending **2-3 mm short of the papilla tips**. It may reach alveolar mucosa if attached gingiva is narrow.
 2. **Split-thickness dissection** coronally, joined to an intrasulcular incision.
@@ -699,8 +699,8 @@ CHAPTERS = [
             },
             {
                 "title": "11. Viva Pearls & Rapid Review",
-                "content": """- **Miller:** I short of the junction; II to or beyond; III with interdental loss; IV severe `[CCP p1054-p1055]`.
-- **Grupe and Warren 1956:** lateral. **Cohen and Ross:** double papilla. **Tarnow:** semilunar `[CCP p1056-p1059]`, `[ECP p445]`.
+                "content": """- **Miller:** I short of the junction; II to or beyond; III with interdental loss; IV severe `[CCP p1054-1055]`.
+- **Grupe and Warren 1956:** lateral. **Cohen and Ross:** double papilla. **Tarnow:** semilunar `[CCP p1056-1059]`, `[ECP p445]`.
 - Lower anterior teeth: the semilunar flap is **not** recommended `[CCP p1059]`."""
             },
             {
@@ -718,7 +718,7 @@ CHAPTERS = [
                     ["**Adjacent tooth**", "Involved; may recede", "Not involved"],
                     ["**Needs**", "Adjacent attached gingiva and vestibular depth", "Keratinized gingiva apical to the defect, or a graft first"],
                     ["**Described by**", "Grupe and Warren, 1956", "Semilunar variation: Tarnow"],
-                    ["**Source**", "`[CCP p1056; ECP p445]`", "`[CCP p1058-p1059; ECP p449]`"]
+                    ["**Source**", "`[CCP p1056; ECP p445]`", "`[CCP p1058-1059; ECP p449]`"]
                 ]
             }
         ],
@@ -754,12 +754,12 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Miller applied the classic free gingival graft to root coverage, with butt-joint incisions in the papillae (CCP Reference, p1056; ECP Reference, p450).",
+            "Miller applied the classic free gingival graft to root coverage, with butt-joint incisions in the papillae (CCP p1056; ECP p450).",
             "Langer and Langer described the subepithelial connective tissue graft in 1985 (CCP p1059; ECP p450).",
             "The graft is sandwiched between the split flap and the root, a design that maximizes its blood supply (CCP p1059; CCP p1066).",
             "At least half to two-thirds of the graft must be covered by the flap (CCP p1060).",
             "Nelson (1987) placed a pedicle over the graft: the subpedicle connective tissue graft (CCP p1060).",
-            "The pouch and tunnel technique avoids large flaps and thickens the margin (CCP p1061-p1062).",
+            "The pouch and tunnel technique avoids large flaps and thickens the margin (CCP p1061-1062).",
             "GTR for root coverage (Pini-Prato et al.) is better than a coronal flap when recession exceeds 4.98 mm (CCP p1061).",
             "VISTA uses a vestibular incision and a subperiosteal tunnel for multiple adjacent recessions (ECP p452)."
         ],
@@ -824,7 +824,7 @@ CHAPTERS = [
 | Minimal palatal trauma | |
 | Increased graft vascularity | |
 
-**CCP steps** `[CCP p1059-p1060]`
+**CCP steps** `[CCP p1059-1060]`
 
 1. **Partial-thickness flap:** horizontal incision **2 mm** from the papilla tip; two vertical incisions **1-2 mm** from the margins of the adjoining teeth, **half to one tooth wider** than the recession. Extend to the mucobuccal fold **without perforation**.
 2. **Plane the root** and reduce its convexity.
@@ -842,7 +842,7 @@ CHAPTERS = [
 3. **Root treatment:** citric acid **pH 1.0**, or tetracycline HCl **250 mg in 5 mL** sterile water, for **2-3 minutes**.
 4. Measure the mesiodistal width with a probe.
 5. **Donor:** first incision **2-3 mm** apical to the gingival margin, perpendicular to the long axis; second **1-2 mm** apical to the first, parallel to the long axis. Raise with a small periosteal elevator. Close with **4-0 silk**.
-6. Secure the graft to the papillae and replace the flap. **No attempt** is made to cover the graft completely `[ECP p450-p452]`.
+6. Secure the graft to the papillae and replace the flap. **No attempt** is made to cover the graft completely `[ECP p450-452]`.
 7. Remove dressing and sutures after **7 days** `[ECP p452]`.
 
 - **Alternative harvest** `[ECP p452]`: a partial-thickness palatal flap with two vertical releasing incisions; then two horizontal and two vertical incisions to bone free the connective tissue."""
@@ -855,7 +855,7 @@ CHAPTERS = [
 | **Envelope** | Internal bevel removes sulcular epithelium; a split incision makes an "envelope" apically and laterally `[ECP p452]` |
 | **Pouch and tunnel** | "Envelopes" on each tooth, for **multiple adjacent** recessions `[ECP p452]` |
 | **VISTA** | Vestibular Incision Subperiosteal Tunnel Approach: minimally invasive; the graft slides through a **vestibular incision** into the tunnel `[ECP p452]` |
-| **Subpedicle graft (Nelson, 1987)** | A **pedicle** over the connective tissue increases blood supply `[CCP p1060-p1061]` |
+| **Subpedicle graft (Nelson, 1987)** | A **pedicle** over the connective tissue increases blood supply `[CCP p1060-1061]` |
 
 - In VISTA the margins are advanced coronally and anchored to the teeth with **composite resin** `[ECP p455, Figure 43.21]`."""
             },
@@ -863,9 +863,9 @@ CHAPTERS = [
                 "title": "7. Pouch and Tunnel Technique",
                 "content": """**Best site:** anterior maxilla with adequate vestibule and good gingival thickness `[CCP p1062]`.
 
-**Advantages:** minimal incisions and reflection, abundant blood supply, excellent esthetics. The **thicker margin** is more stable and allows "**creeping reattachment**" `[CCP p1061-p1062]`.
+**Advantages:** minimal incisions and reflection, abundant blood supply, excellent esthetics. The **thicker margin** is more stable and allows "**creeping reattachment**" `[CCP p1061-1062]`.
 
-**Steps** `[CCP p1062-p1063]`
+**Steps** `[CCP p1062-1063]`
 
 1. **Sulcular incision** (No. 15C or 12D blade) around the adjacent teeth.
 2. **Tunnel** beneath the buccal papilla with a curette or small blade.
@@ -884,7 +884,7 @@ CHAPTERS = [
 - **Advantages** `[ECP p454]`: no second donor site, so less discomfort; new tissue blends evenly.
 - **Disadvantages** `[ECP p454]`: technique sensitive; added cost of the membrane.
 
-**Steps** `[CCP p1061]`, `[ECP p454-p456]`
+**Steps** `[CCP p1061]`, `[ECP p454-456]`
 
 1. **Full-thickness** flap to the mucogingival junction, then **partial thickness 8 mm** apical to it.
 2. Plane the root. Fit a microporous membrane (GoreTex in ECP) covering at least **2 mm** of marginal periosteum.
@@ -913,7 +913,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. Viva Pearls & Rapid Review",
-                "content": """- **Langer and Langer 1985; Levine 1991; Nelson 1987; Bruno 1994** `[CCP p1056-p1060]`, `[ECP p450]`.
+                "content": """- **Langer and Langer 1985; Levine 1991; Nelson 1987; Bruno 1994** `[CCP p1056-1060]`, `[ECP p450]`.
 - Pouch size: **10-12 mm apical, 6-8 mm to each side** `[CCP p1062]`.
 - GTR wins over the coronal flap beyond **4.98 mm** `[CCP p1061]`."""
             },
@@ -932,7 +932,7 @@ CHAPTERS = [
                     ["**Second operation**", "No", "Yes, unless the membrane is resorbable"],
                     ["**Best suited to**", "Large or multiple defects, esthetics", "Single wide, deep recession"],
                     ["**Described by**", "Langer and Langer, 1985", "Pini-Prato et al."],
-                    ["**Source**", "`[CCP p1059-p1060; ECP p450]`", "`[CCP p1061; ECP p452-p456]`"]
+                    ["**Source**", "`[CCP p1059-1060; ECP p450]`", "`[CCP p1061; ECP p452-456]`"]
                 ]
             }
         ],
@@ -968,12 +968,12 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Frenectomy removes the whole frenum with its attachment to bone; frenotomy is incision of the frenum (CCP Reference, p1063; ECP Reference, p456).",
+            "Frenectomy removes the whole frenum with its attachment to bone; frenotomy is incision of the frenum (CCP p1063; ECP p456).",
             "Frenotomy generally suffices for periodontal purposes (CCP p1063; ECP p456).",
             "Frenal attachment types: mucosal, gingival, papillary and papillary penetrating (ECP p456).",
-            "The frenum is held in a hemostat and removed as a triangle (CCP p1065; ECP p456-p458).",
+            "The frenum is held in a hemostat and removed as a triangle (CCP p1065; ECP p456-458).",
             "Only free autogenous grafts and their variants deepen the vestibule predictably (CCP p1063).",
-            "Clark's vestibuloplasty: horizontal incision, supraperiosteal dissection, mucosa sutured at the depth (ECP p459-p460).",
+            "Clark's vestibuloplasty: horizontal incision, supraperiosteal dissection, mucosa sutured at the depth (ECP p459-460).",
             "Crown lengthening must not violate the biologic width (ECP p459).",
             "Abrams' roll technique augments moderate ridge defects with a palatal split flap (ECP p460)."
         ],
@@ -1045,7 +1045,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Procedure for Removal of the Frenum",
-                "content": """`[CCP p1064-p1065]`, `[ECP p456-p458]`
+                "content": """`[CCP p1064-1065]`, `[ECP p456-458]`
 
 1. Anesthetize. **Engage the frenum with a hemostat** to the depth of the vestibule.
 2. **Incise along the upper surface** of the hemostat, beyond its tip.
@@ -1056,7 +1056,7 @@ CHAPTERS = [
 7. Pack with gauze until bleeding stops, then dry foil and periodontal pack.
 8. Remove the pack after **2 weeks**. About **1 month** is needed for an intact mucosa with the frenum in its new position `[CCP p1065]`.
 
-- **Vestibule deep enough:** confine the procedure to the frenum. If not, deepen the vestibule `[CCP p1064-p1065]`.
+- **Vestibule deep enough:** confine the procedure to the frenum. If not, deepen the vestibule `[CCP p1064-1065]`.
 - **High lingual frenum:** uncommon. Separate about **2 mm** at **weekly** intervals, with a pack in between `[CCP p1065]`."""
             },
             {
@@ -1065,7 +1065,7 @@ CHAPTERS = [
 - **Bohannan** (early 1960s): deepening **without** free grafts was not successful when evaluated years later `[CCP p1063]`.
 - Predictable deepening needs **free autogenous grafts** and their variants `[CCP p1063]`.
 
-**Vestibuloplasty: Clark's technique** `[ECP p459-p460, Figure 43.25]`
+**Vestibuloplasty: Clark's technique** `[ECP p459-460, Figure 43.25]`
 
 Used when inadequate depth causes tension or pull on the gingiva, which can lead to recession.
 
@@ -1088,7 +1088,7 @@ Used when inadequate depth causes tension or pull on the gingiva, which can lead
             },
             {
                 "title": "7. Surgical Crown Lengthening",
-                "content": """`[ECP p458-p459]`
+                "content": """`[ECP p458-459]`
 
 - **Aim:** a longer clinical crown **without violating the biologic width**.
 - **Short clinical crown** results from deep subgingival caries or tooth fracture, with poor retention form and improper preparation.
@@ -1119,7 +1119,7 @@ Used when inadequate depth causes tension or pull on the gingiva, which can lead
             },
             {
                 "title": "9. Ridge Augmentation",
-                "content": """`[ECP p460-p461]`
+                "content": """`[ECP p460-461]`
 
 - **Why:** loss of alveolar bone leaves a long pontic, or a gap between the pontic and the resorbed ridge.
 
@@ -1143,7 +1143,7 @@ Used when inadequate depth causes tension or pull on the gingiva, which can lead
                 "title": "10. Viva Pearls & Rapid Review",
                 "content": """- Frenectomy: **complete, with the attachment to bone**. Frenotomy: **incision** `[CCP p1063]`.
 - Pack off at **2 weeks**, mucosa intact at **1 month** `[CCP p1065]`.
-- **Clark:** vestibuloplasty. **Abrams:** roll. **Beagle; Han and Takei:** papilla `[ECP p456-p460]`."""
+- **Clark:** vestibuloplasty. **Abrams:** roll. **Beagle; Han and Takei:** papilla `[ECP p456-460]`."""
             },
             {
                 "title": "11. Must-Draw Diagram: Frenal Attachments and Frenectomy",
@@ -1179,7 +1179,7 @@ Used when inadequate depth causes tension or pull on the gingiva, which can lead
             "How is a high lingual frenum treated? (Answer: About 2 mm is separated at weekly intervals [CCP p1065].)",
             "What deepens the vestibule predictably? (Answer: Free autogenous graft techniques and their variants [CCP p1063].)",
             "What did Bohannan show? (Answer: Vestibular deepening without free grafts was not successful years later [CCP p1063].)",
-            "What are the steps of Clark's vestibuloplasty? (Answer: Horizontal incision, supraperiosteal dissection and suturing the mucosa at the vestibular depth [ECP p459-p460].)",
+            "What are the steps of Clark's vestibuloplasty? (Answer: Horizontal incision, supraperiosteal dissection and suturing the mucosa at the vestibular depth [ECP p459-460].)",
             "Name recent methods of depigmentation. (Answer: Cryotherapy, free gingival autograft and laser therapy [ECP p458].)",
             "What must crown lengthening not violate? (Answer: The biologic width [ECP p459].)",
             "Name three crown lengthening methods. (Answer: Gingivectomy, apically repositioned flap and orthodontic forced eruption [ECP p459].)",

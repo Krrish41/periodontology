@@ -29,9 +29,9 @@ CHAPTERS = [
             "Poorly controlled diabetes predisposes; an abscess may be its first sign (CCP p754, p756).",
             "Not from periodontitis: tooth perforation or fracture, foreign body impaction (CCP p754).",
             "Acute: painful red ovoid swelling, tooth elevated and tender (CCP p755, p757).",
-            "Chronic: little or dull pain, intermittent exudate, fistulous tract (CCP p755-p757)."
+            "Chronic: little or dull pain, intermittent exudate, fistulous tract (CCP p755-757)."
         ],
-        "clinical_pearl": "Repeated or multiple abscesses should make you ask about diabetes. For some patients the abscess is the first sign of the disease (CCP p755-p756).",
+        "clinical_pearl": "Repeated or multiple abscesses should make you ask about diabetes. For some patients the abscess is the first sign of the disease (CCP p755-756).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -65,9 +65,9 @@ CHAPTERS = [
             },
             {
                 "title": "3. Causes of the Periodontal Abscess",
-                "content": """Typical setting: **untreated periodontitis with moderate to deep pockets**, as an acute exacerbation of an existing pocket. Deep **furcation** invasions are a common site, because their anatomy prevents full removal of calculus and plaque `[CCP p754-p755]`.
+                "content": """Typical setting: **untreated periodontitis with moderate to deep pockets**, as an acute exacerbation of an existing pocket. Deep **furcation** invasions are a common site, because their anatomy prevents full removal of calculus and plaque `[CCP p754-755]`.
 
-**Related to periodontal disease** `[CCP p754-p755]`
+**Related to periodontal disease** `[CCP p754-755]`
 
 1. **Incomplete calculus removal** (the main factor).
 2. After periodontal **surgery**.
@@ -97,7 +97,7 @@ CHAPTERS = [
 
 - Localized, acute lesion from **plaque infection, trauma or foreign body impaction**.
 - **Red, smooth, sometimes painful, often fluctuant** swelling.
-- ECP: arises in previously healthy sites; rapidly expanding, pointing within **24 to 48 hours**, with pus from a surface orifice `[ECP p213-p214]`.
+- ECP: arises in previously healthy sites; rapidly expanding, pointing within **24 to 48 hours**, with pus from a surface orifice `[ECP p213-214]`.
 
 **Pericoronal abscess** `[CCP p754]`
 
@@ -110,7 +110,7 @@ CHAPTERS = [
 - Exacerbation of a chronic lesion: **more bacteria, greater virulence, lower tissue resistance, no spontaneous drainage**.
 - Drainage is blocked by a **deep, tortuous pocket, debris, or closely adapted pocket epithelium**.
 
-**How it becomes chronic** `[CCP p755-p756]`
+**How it becomes chronic** `[CCP p755-756]`
 
 - Spread is controlled by **spontaneous drainage, host response or therapy**, and host and infection reach balance.
 
@@ -146,7 +146,7 @@ CHAPTERS = [
                     ["**Drainage**", "Pus on gentle pressure", "Intermittent, through a fistula"],
                     ["**Tooth elevation**", "Present", "Slight"],
                     ["**Systemic signs**", "Occasional fever, nodes", "Usually none"],
-                    ["**Source**", "CCP p755, p757", "CCP p755-p757"]
+                    ["**Source**", "CCP p755, p757", "CCP p755-757"]
                 ]
             },
             {
@@ -191,7 +191,7 @@ CHAPTERS = [
             "A pulpal lesion may have no pocket or a narrow defect on probing (CCP p757).",
             "Pain: dull and localized if periodontal; severe and hard to localize if pulpal (CCP p757).",
             "A probe passed through the fistula shows where the lesion comes from (CCP p757).",
-            "A fistula on attached gingiva may hide a root fracture or failed endodontics (CCP p756-p757)."
+            "A fistula on attached gingiva may hide a root fracture or failed endodontics (CCP p756-757)."
         ],
         "clinical_pearl": "Vitality test plus probing shape settles most cases: vital pulp with a wide pocket is periodontal; nonvital pulp with a narrow tract is pulpal (CCP p757).",
         "sections": [
@@ -292,7 +292,7 @@ CHAPTERS = [
             "Where is the swelling of a pulpal abscess? (Answer: Often localized to the apex with a fistulous tract [CCP p757].)",
             "What bone change is seen in a periodontal abscess? (Answer: Angular bone loss and furcation radiolucency [CCP p757].)",
             "How is a fistula traced clinically? (Answer: With a periodontal probe passed through it under local anesthesia [CCP p757].)",
-            "What may flap elevation reveal under a fistula? (Answer: Root fracture or failed endodontic therapy [CCP p756-p757].)",
+            "What may flap elevation reveal under a fistula? (Answer: Root fracture or failed endodontic therapy [CCP p756-757].)",
             "Which abscess is tender on lateral percussion? (Answer: Periodontal [ECP p214].)",
             "Which abscess shows no bone loss and an impacted object? (Answer: Gingival [ECP p214].)",
             "Which abscess may interfere with occlusion? (Answer: Pericoronal [ECP p214].)"
@@ -310,7 +310,7 @@ CHAPTERS = [
             "Aims in the acute phase: relieve symptoms, control spread, establish drainage (CCP p758).",
             "First try drainage through the pocket with a probe or curette under anesthesia (CCP p758).",
             "Otherwise a vertical incision through the most fluctuant center with a No. 15 blade (CCP p759).",
-            "Large lesion that cannot be drained: delay root debridement or surgery until major signs abate, with antibiotics (CCP p758-p759).",
+            "Large lesion that cannot be drained: delay root debridement or surgery until major signs abate, with antibiotics (CCP p758-759).",
             "Amoxicillin: 1.0 g loading dose, then 500 mg three times a day for 3 days (CCP p758).",
             "Antibiotic alone without drainage and subgingival scaling is contraindicated (CCP p759)."
         ],
@@ -350,7 +350,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Drainage through the Periodontal Pocket",
-                "content": """`[CCP p758-p759]`
+                "content": """`[CCP p758-759]`
 
 1. **Anesthetize** the area around the abscess with topical and local anesthetic.
 2. **Gently retract the pocket wall** with a periodontal probe or curette to start drainage through the pocket entrance.
@@ -418,7 +418,7 @@ CHAPTERS = [
                     ["**Instrument**", "Probe or curette", "No. 15 blade"],
                     ["**Anesthesia**", "Topical and local, around the lesion", "Topical and local, peripheral"],
                     ["**Next step**", "Scale if small and accessible", "Approximate edges with moist gauze"],
-                    ["**Source**", "CCP p758-p759", "CCP p759"]
+                    ["**Source**", "CCP p758-759", "CCP p759"]
                 ]
             },
             {
@@ -439,7 +439,7 @@ CHAPTERS = [
             "List five treatment options. (Answer: Drainage, scaling and root planing, surgery, systemic antibiotics, tooth removal [CCP p758].)",
             "How is the pocket opened for drainage? (Answer: The wall is gently retracted with a probe or curette [CCP p758].)",
             "When may scaling be done at once? (Answer: When the lesion is small and access is easy [CCP p758].)",
-            "What if a large lesion cannot be drained? (Answer: Delay debridement and give short-term high-dose antibiotics [CCP p758-p759].)",
+            "What if a large lesion cannot be drained? (Answer: Delay debridement and give short-term high-dose antibiotics [CCP p758-759].)",
             "What incision is used externally? (Answer: A vertical incision through the most fluctuant center [CCP p759].)",
             "Which blade is used? (Answer: No. 15 [CCP p759].)",
             "Where is local anesthetic injected? (Answer: Peripheral to the lesion [CCP p759].)",
@@ -530,7 +530,7 @@ CHAPTERS = [
 4. **Systemic antibiotics** if there is regional swelling, lymphadenopathy or systemic signs.
 5. **Warm salt water every 2 hours**; analgesic if painful; reassess after **24 hours**.
 
-**Definitive** `[CCP p759]`: **excise the overlying tissue or remove the tooth**. (The choice is explained in the Chapter 47 topic, `[CCP p750-p751]`.)"""
+**Definitive** `[CCP p759]`: **excise the overlying tissue or remove the tooth**. (The choice is explained in the Chapter 47 topic, `[CCP p750-751]`.)"""
             },
             {
                 "title": "5. Viva Pearls & Rapid Review",
@@ -561,7 +561,7 @@ CHAPTERS = [
                     ["**Defect**", "Reachable pocket", "Deep vertical or furcation defect"],
                     ["**Access**", "Closed", "Full-thickness flap"],
                     ["**Example**", "Usual first choice", "Canine with dehiscence and rough restoration"],
-                    ["**Source**", "CCP p759", "CCP p759-p760"]
+                    ["**Source**", "CCP p759", "CCP p759-760"]
                 ]
             }
         ],

@@ -23,11 +23,11 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "NUP may be an extension of NUG into the periodontal structures with attachment and bone loss, but the two may be different diseases; no evidence so far proves progression or a single disease entity (CCP Reference, p540). ECP states directly that NUP results from extension of NUG (ECP Reference, p292).",
+            "NUP may be an extension of NUG into the periodontal structures with attachment and bone loss, but the two may be different diseases; no evidence so far proves progression or a single disease entity (CCP p540). ECP states directly that NUP results from extension of NUG (ECP p292).",
             "NUP was adopted as a classification at the 1989 World Workshop, replacing the 1986 term necrotizing ulcerative gingivoperiodontitis; in 1999 NUG and NUP became separate diagnoses under necrotizing ulcerative periodontal diseases (CCP p541).",
             "Distinguishing feature from NUG: periodontal attachment and bone loss, typically deep interdental osseous craters (CCP p541; ECP p292).",
             "Conventional deep pockets are not found, because the ulcerative necrotizing lesion destroys the marginal epithelium and connective tissue, giving recession (CCP p541; ECP p292).",
-            "Four electron microscopic zones of NUG: bacterial, neutrophil-rich, necrotic, spirochetal infiltration (CCP p540-p541).",
+            "Four electron microscopic zones of NUG: bacterial, neutrophil-rich, necrotic, spirochetal infiltration (CCP p540-541).",
             "ECP divides NUP into non-AIDS type and AIDS-associated NUP (ECP p292).",
             "HIV-positive NUP can lose more than 90% of attachment and 10 mm of bone in 3 to 6 months (CCP p542).",
             "NUP patients were 20.8 times more likely to have CD4+ counts below 200 cells/mm3; NUP is regarded as a marker of immune deterioration and a predictor of AIDS (CCP p542)."
@@ -88,7 +88,7 @@ CHAPTERS = [
 
 **Types (ECP)** `[ECP p292]`: on the basis of relationship to AIDS, (1) **Non-AIDS type NUP** and (2) **AIDS-associated NUP**.
 
-- **Answer:** NUP **may** be an extension of NUG, but this is **not proven**. The books: ECP states extension from NUG as fact, and that non-AIDS NUP occurs after **repeated attacks of NUG** `[ECP p292-p293]`; CCP says there is **no evidence to date** to support progression of NUG to NUP or a single disease entity, although case reports show many clinical similarities `[CCP p540]`."""
+- **Answer:** NUP **may** be an extension of NUG, but this is **not proven**. The books: ECP states extension from NUG as fact, and that non-AIDS NUP occurs after **repeated attacks of NUG** `[ECP p292-293]`; CCP says there is **no evidence to date** to support progression of NUG to NUP or a single disease entity, although case reports show many clinical similarities `[CCP p540]`."""
             },
             {
                 "title": "3. Background: Clinical and Microscopic Description of NUG",
@@ -104,7 +104,7 @@ CHAPTERS = [
 
 **Microscopy** `[CCP p540]`: nonspecific necrotizing inflammation, with a predominant **PMN infiltrate** in the ulcerated areas and an abundant **chronic infiltrate of lymphocytes and plasma cells** in the peripheral and deeper areas.
 
-**Four electron microscopic zones** `[CCP p540-p541]`
+**Four electron microscopic zones** `[CCP p540-541]`
 
 | Zone | Contents |
 |---|---|
@@ -184,7 +184,7 @@ CHAPTERS = [
                 "content": """- NUP = NUG-like lesion **plus attachment and bone loss** `[CCP p541]`.
 - Hallmark: **deep interdental craters without deep pockets** `[CCP p541; ECP p292]`.
 - Terms: **1986** gingivoperiodontitis, **1989** NUP, **1999** necrotizing ulcerative periodontal diseases `[CCP p541]`.
-- Zones: **bacterial, neutrophil-rich, necrotic, spirochetal infiltration** `[CCP p540-p541]`.
+- Zones: **bacterial, neutrophil-rich, necrotic, spirochetal infiltration** `[CCP p540-541]`.
 - **Plaut 1894, Vincent 1896** `[CCP p541]`.
 - HIV NUP: **over 90% attachment, 10 mm bone, 3 to 6 months** `[CCP p542]`.
 - **20.8 times** more likely CD4+ below **200** `[CCP p542]`.
@@ -193,7 +193,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Interdental Crater of NUP and the Four Zones",
-                "content": "Draw two adjacent posterior teeth with a punched-out necrotic papilla covered by slough, a red halo, recession and a deep interdental bone crater without a deep pocket; beside it draw the four stacked microscopic zones from surface to depth `[CCP p540-p541]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two adjacent posterior teeth with a punched-out necrotic papilla covered by slough, a red halo, recession and a deep interdental bone crater without a deep pocket; beside it draw the four stacked microscopic zones from surface to depth `[CCP p540-541]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -207,7 +207,7 @@ CHAPTERS = [
                     ["**Pocket**", "Not a feature", "No conventional deep pocket; recession"],
                     ["**Pain, bleeding**", "Present", "Present"],
                     ["**Advanced result**", "Confined to gingiva", "Mobility and tooth loss"],
-                    ["**Source**", "CCP p540-p541", "CCP p541; ECP p292"]
+                    ["**Source**", "CCP p540-541", "CCP p541; ECP p292"]
                 ]
             },
             {
@@ -218,7 +218,7 @@ CHAPTERS = [
                     ["**Rate**", "Not stated", "May lose over 90% attachment and 10 mm bone in 3 to 6 months"],
                     ["**Soft tissue necrosis**", "Papilla and margin", "Large areas, bone exposure and sequestration"],
                     ["**Extension**", "Interdental craters", "Vestibule and palate: necrotizing ulcerative stomatitis"],
-                    ["**Source**", "ECP p292-p293", "CCP p542; ECP p293"]
+                    ["**Source**", "ECP p292-293", "CCP p542; ECP p293"]
                 ]
             }
         ],
@@ -232,7 +232,7 @@ CHAPTERS = [
             "What changed in 1999? (Answer: NUG and NUP became separate diagnoses under necrotizing ulcerative periodontal diseases [CCP p541].)",
             "Why was acute dropped from ANUG? (Answer: The disease has a sudden onset and no chronic form [CCP p540].)",
             "What is pathognomonic for NUG? (Answer: Ulcerated punched-out papilla, pain and bleeding [CCP p540].)",
-            "Name the four zones. (Answer: Bacterial, neutrophil-rich, necrotic and spirochetal infiltration [CCP p540-p541].)",
+            "Name the four zones. (Answer: Bacterial, neutrophil-rich, necrotic and spirochetal infiltration [CCP p540-541].)",
             "What is special about the deepest zone? (Answer: Intact tissue infiltrated by spirochetes but no other bacteria, suggesting an invasive role [CCP p541].)",
             "Why are deep pockets absent in NUP? (Answer: The lesion destroys marginal epithelium and connective tissue, producing recession [CCP p541; ECP p292].)",
             "Typical bone lesion? (Answer: Deep interdental osseous craters [CCP p541; ECP p292].)",
@@ -254,8 +254,8 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "The etiology of NUP has not been determined, although a mixed fusiform-spirochete flora appears to play a key role; bacteria alone are not responsible, so host factors may be necessary (CCP Reference, p542).",
-            "Predisposing factors attributed to NUG: poor oral hygiene, preexisting periodontal disease, smoking, viral infections, immunocompromised status, psychosocial stress and malnutrition (CCP p542-p543).",
+            "The etiology of NUP has not been determined, although a mixed fusiform-spirochete flora appears to play a key role; bacteria alone are not responsible, so host factors may be necessary (CCP p542).",
+            "Predisposing factors attributed to NUG: poor oral hygiene, preexisting periodontal disease, smoking, viral infections, immunocompromised status, psychosocial stress and malnutrition (CCP p542-543).",
             "Murray et al.: HIV NUP has more Candida albicans and classic periodontal pathogens but low or variable spirochetes, like chronic periodontitis (CCP p543).",
             "Cobb et al.: flora very similar to NUG; spirochetes in 87.5%, yeasts in 65.6%, herpeslike viruses in 56.5% of specimens (CCP p543).",
             "Immune defects linked to NUP: impaired T-cell function and ratios in HIV, depressed PMN phagocytosis and killing, congenital immunodeficiency (CCP p543).",
@@ -307,7 +307,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Predisposing Factors and Microbial Flora",
-                "content": """**Factors attributed to NUG, which may also act in NUP** `[CCP p542-p543]`: **poor oral hygiene, preexisting periodontal disease, smoking, viral infections, immunocompromised status, psychosocial stress, malnutrition**.
+                "content": """**Factors attributed to NUG, which may also act in NUP** `[CCP p542-543]`: **poor oral hygiene, preexisting periodontal disease, smoking, viral infections, immunocompromised status, psychosocial stress, malnutrition**.
 
 **Microbial flora** `[CCP p543]`: studies are almost exclusively in HIV-positive and AIDS patients, and conflict.
 
@@ -331,7 +331,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Psychologic Stress",
-                "content": """`[CCP p543-p544]`
+                "content": """`[CCP p543-544]`
 
 - Most studies evaluated **NUG**, not NUP specifically; the similarities suggest a similar relationship may exist.
 - **Trench mouth** referred to soldiers in the trenches under stress and unable to change their circumstances.
@@ -369,7 +369,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Etiologic Web of NUP",
-                "content": "Draw a flowchart: predisposing host factors (HIV, stress and cortisol, malnutrition, smoking, viral infection) leading to impaired host resistance, which combines with the fusiform-spirochete flora to give necrotizing disease, then attachment and bone loss `[CCP p542-p544]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart: predisposing host factors (HIV, stress and cortisol, malnutrition, smoking, viral infection) leading to impaired host resistance, which combines with the fusiform-spirochete flora to give necrotizing disease, then attachment and bone loss `[CCP p542-544]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -392,14 +392,14 @@ CHAPTERS = [
                     ["**Typical group**", "Soldiers, military personnel", "Children aged 2 to 14 in Colombia"],
                     ["**Mechanism**", "Raised cortisol suppresses immunity", "Impaired phagocytosis, cell-mediated immunity, complement, antibody, cytokines"],
                     ["**Extreme outcome**", "Noma-like lesions in rats given cortisone with injury", "Noma with bone sequestration"],
-                    ["**Source**", "CCP p543-p544", "CCP p544"]
+                    ["**Source**", "CCP p543-544", "CCP p544"]
                 ]
             }
         ],
         "must_draw": "Etiologic web of NUP: host factors, impaired resistance and fusiform-spirochete flora leading to necrosis and bone loss.",
         "viva_questions": [
             "What is the etiology of NUP? (Answer: Not determined; a mixed fusiform-spirochete flora plays a key role with predisposing host factors [CCP p542].)",
-            "List the predisposing factors attributed to NUG. (Answer: Poor oral hygiene, preexisting periodontal disease, smoking, viral infections, immunocompromise, psychosocial stress, malnutrition [CCP p542-p543].)",
+            "List the predisposing factors attributed to NUG. (Answer: Poor oral hygiene, preexisting periodontal disease, smoking, viral infections, immunocompromise, psychosocial stress, malnutrition [CCP p542-543].)",
             "What did Murray et al. find? (Answer: More Candida and classic periodontal pathogens with low or variable spirochetes, resembling chronic periodontitis [CCP p543].)",
             "What did Cobb et al. find? (Answer: Flora very similar to NUG, with spirochetes in 87.5% of specimens [CCP p543].)",
             "How are the two reports reconciled? (Answer: Spirochetes are difficult to culture, while electron microscopy shows them definitively [CCP p543].)",
@@ -424,7 +424,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "8 min read",
         "key_points": [
-            "Refractory periodontitis (AAP definition): those cases which do not respond to any treatment provided, whatever the thoroughness or frequency (ECP Reference, p293).",
+            "Refractory periodontitis (AAP definition): those cases which do not respond to any treatment provided, whatever the thoroughness or frequency (ECP p293).",
             "Recurrent periodontitis: disease returns after remission because of inadequate plaque control by the patient or clinician (ECP p293).",
             "Risk factors: abnormal host response, resistant pathogenic strains, failure to eliminate plaque-retentive factors; smoking and systemic disease may give generalized unresponsive lesions (ECP p293).",
             "Haffajee et al. (1988) described three microbial complexes in refractory cases (ECP p294).",
@@ -535,7 +535,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Recurrent vs Refractory Course",
-                "content": "Draw attachment level against time: the recurrent line improves after therapy, stays stable, then falls when maintenance fails; the refractory line keeps falling despite repeated therapy `[ECP p293-p294]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw attachment level against time: the recurrent line improves after therapy, stays stable, then falls when maintenance fails; the refractory line keeps falling despite repeated therapy `[ECP p293-294]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -580,7 +580,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "8 min read",
         "key_points": [
-            "Severe periodontitis is seen in patients with defective numbers of neutrophils or defective neutrophil function (ECP Reference, p294).",
+            "Severe periodontitis is seen in patients with defective numbers of neutrophils or defective neutrophil function (ECP p294).",
             "Six conditions: Papillon-Lefevre, Chediak-Higashi and Down syndromes, hypophosphatasia, neutropenia, leukocyte adhesion deficiency (ECP p294).",
             "Papillon-Lefevre: autosomal recessive triad of calcification of dura, palmar-plantar hyperkeratosis, prepubertal destruction of alveolar bone (ECP p295).",
             "Chediak-Higashi: defects in both neutrophils and monocytes; photophobia, recurrent infections, oral ulceration, rapidly destructive periodontitis (ECP p295).",
@@ -588,7 +588,7 @@ CHAPTERS = [
             "Hypophosphatasia: low serum alkaline phosphatase, reduced cementum, loss of primary incisors without gingival inflammation (ECP p295).",
             "LAD begins during or immediately after eruption of the primary teeth; leukocytes are absent from gingival tissues (ECP p296)."
         ],
-        "clinical_pearl": "Premature loss of primary incisors with no clinical gingival inflammation points to hypophosphatasia (check serum alkaline phosphatase), whereas early loss with extreme acute gingival inflammation and proliferation at eruption points to leukocyte adhesion deficiency (ECP p295-p296).",
+        "clinical_pearl": "Premature loss of primary incisors with no clinical gingival inflammation points to hypophosphatasia (check serum alkaline phosphatase), whereas early loss with extreme acute gingival inflammation and proliferation at eruption points to leukocyte adhesion deficiency (ECP p295-296).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -662,7 +662,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Hypophosphatasia, Neutropenia and Leukocyte Adhesion Deficiency",
-                "content": """**Hypophosphatasia** `[ECP p295-p296]`
+                "content": """**Hypophosphatasia** `[ECP p295-296]`
 
 - Rare familial skeletal disease: **rickets, poor cranial formation**, premature loss of primary teeth, particularly **incisors**.
 - **Low serum alkaline phosphatase.** Teeth are lost with **no clinical evidence of gingival inflammation**; **reduced cementum formation**.
@@ -691,7 +691,7 @@ CHAPTERS = [
 | **Neutropenia** | Low neutrophil count | Drugs, infections, inherent | Destructive generalized lesions |
 | **LAD** | Neutrophil and monocyte defects | Respiratory infections, otitis media | Acute proliferative gingiva at primary eruption |
 
-`[ECP p295-p296]`"""
+`[ECP p295-296]`"""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
@@ -703,7 +703,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Neutrophil Defects and Periodontitis",
-                "content": "Draw a central box, defective neutrophil number or function leading to severe periodontitis, with six surrounding boxes giving each condition and its key sign `[ECP p294-p296]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a central box, defective neutrophil number or function leading to severe periodontitis, with six surrounding boxes giving each condition and its key sign `[ECP p294-296]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [

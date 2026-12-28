@@ -23,7 +23,7 @@ CHAPTERS = [
             "Therapy works because periodontal tissues heal remarkably well (CCP p670).",
             "Removing plaque and everything that favors it is the first aim of local therapy (CCP p670; ECP p336).",
             "Systemic therapy is an adjunct, indicated with local therapy in aggressive periodontitis (CCP p671; ECP p337).",
-            "Host modulation: NSAIDs such as flurbiprofen block cyclooxygenase; alendronate limits bone resorption (CCP p671; ECP p336-p337).",
+            "Host modulation: NSAIDs such as flurbiprofen block cyclooxygenase; alendronate limits bone resorption (CCP p671; ECP p336-337).",
             "Plaque microorganisms are the commonest local deterrent to healing (CCP p672).",
             "Debridement, immobilization and pressure improve healing (CCP p672; ECP p337).",
             "Healing falls with age, infection, diabetes, and lack of vitamin C or protein (CCP p672; ECP p337).",
@@ -86,16 +86,16 @@ CHAPTERS = [
             },
             {
                 "title": "4. Systemic Therapy and Host Modulation",
-                "content": """**Systemic therapy: adjunct to local measures for** `[CCP p670-p671; ECP p336]`
+                "content": """**Systemic therapy: adjunct to local measures for** `[CCP p670-671; ECP p336]`
 
 1. Systemic complications of **acute infections**.
 2. Harmful effects of **posttreatment bacteremia**.
 3. **Systemic diseases** that aggravate the periodontal condition or need precautions.
 
-- With local therapy it is **indicated in aggressive periodontitis**: antibiotics remove bacteria that invade tissue and repopulate the pocket after root planing `[CCP p671; ECP p336-p337]`.
+- With local therapy it is **indicated in aggressive periodontitis**: antibiotics remove bacteria that invade tissue and repopulate the pocket after root planing `[CCP p671; ECP p336-337]`.
 - Manifestations of systemic disease are treated mainly by other means, but local therapy still reduces complicating inflammation `[CCP p671]`.
 
-**Host modulation** `[CCP p671-p672]`
+**Host modulation** `[CCP p671-672]`
 
 | Drug | Action | Evidence |
 |---|---|---|
@@ -151,7 +151,7 @@ CHAPTERS = [
                     ["**Role**", "Primary", "Adjunct"],
                     ["**Target**", "Plaque and what favors it", "Invading bacteria, complications, systemic disease"],
                     ["**Main indication**", "All cases", "Aggressive periodontitis"],
-                    ["**Source**", "CCP p670; ECP p336-p337", "CCP p670-p671; ECP p336-p337"]
+                    ["**Source**", "CCP p670; ECP p336-337", "CCP p670-671; ECP p336-337"]
                 ]
             },
             {
@@ -194,8 +194,8 @@ CHAPTERS = [
             "Regeneration is the natural renewal of a structure from the same tissue or its precursor (CCP p672).",
             "Repair restores a normal sulcus at the level of the old pocket base: healing by scar (CCP p672).",
             "New attachment is on a root surface previously denuded by disease (CCP p673).",
-            "Reattachment is on a root not previously exposed to the pocket (CCP p673; ECP p338-p339).",
-            "Epithelial adaptation is close apposition without attachment gain; 4 or 5 mm may be acceptable (CCP p673-p674).",
+            "Reattachment is on a root not previously exposed to the pocket (CCP p673; ECP p338-339).",
+            "Epithelial adaptation is close apposition without attachment gain; 4 or 5 mm may be acceptable (CCP p673-674).",
             "The first cells to arrive decide the outcome: epithelium, connective tissue, bone or ligament (CCP p674; ECP p338).",
             "Only ligament cells give new cementum and new ligament (CCP p674; ECP p338)."
         ],
@@ -247,14 +247,14 @@ CHAPTERS = [
             },
             {
                 "title": "4. Repair",
-                "content": """`[CCP p672-p673]`
+                "content": """`[CCP p672-673]`
 
 - **"Healing by scar":** stops bone destruction with **no gain** in attachment or bone height.
 - To regain level on the root, **special materials and techniques** are needed; otherwise only repair follows."""
             },
             {
                 "title": "5. New Attachment, Reattachment, Epithelial Adaptation",
-                "content": """`[CCP p673-p674]`
+                "content": """`[CCP p673-674]`
 
 - The critical phrase for new attachment is "tooth surface previously **denuded by disease**."
 - **Reattachment** follows surgical detachment, traumatic tears in cementum, tooth fracture or treatment of periapical lesions.
@@ -272,7 +272,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Cells That Repopulate the Pocket",
-                "content": """**Four sources** `[CCP p673-p674; ECP p337-p338]`
+                "content": """**Four sources** `[CCP p673-674; ECP p337-338]`
 
 | First to arrive | Result |
 |---|---|
@@ -312,7 +312,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Four Cell Sources",
-                "content": """Draw a healing pocket with arrows from epithelium, connective tissue, bone and ligament, and write the result of each `[CCP p673-p674; ECP p338]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a healing pocket with arrows from epithelium, connective tissue, bone and ligament, and write the result of each `[CCP p673-674; ECP p338]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -333,7 +333,7 @@ CHAPTERS = [
                     ["**Result**", "Lost tissues restored", "Continuity restored without the lost tissue"],
                     ["**Attachment and bone gain**", "Yes, in the ECP sense", "No"],
                     ["**Also called**", "Reconstruction, for the therapeutic result in CCP", "Healing by scar"],
-                    ["**Source**", "CCP p672-p674; ECP p337", "CCP p672-p673; ECP p337"]
+                    ["**Source**", "CCP p672-674; ECP p337", "CCP p672-673; ECP p337"]
                 ]
             },
             {
@@ -343,7 +343,7 @@ CHAPTERS = [
                     ["**Contact**", "Close apposition only", "Fibers embedded in new cementum"],
                     ["**Gain of attachment**", "None", "Yes"],
                     ["**Depth accepted**", "4 or even 5 mm if inactive", "Shallow sulcus expected (Extra)"],
-                    ["**Source**", "CCP p673-p674", "CCP p673"]
+                    ["**Source**", "CCP p673-674", "CCP p673"]
                 ]
             }
         ],
@@ -353,14 +353,14 @@ CHAPTERS = [
             "Define repair. (Answer: Healing that restores continuity without fully restoring lost tissue [CCP p672; ECP p337].)",
             "What is healing by scar? (Answer: Repair, with a normal sulcus at the level of the old pocket base [CCP p672].)",
             "Define new attachment. (Answer: New ligament fibers embedded in new cementum on a root previously denuded by disease [CCP p673].)",
-            "Define reattachment. (Answer: Reunion on a root not previously exposed to the pocket [CCP p673; ECP p338-p339].)",
+            "Define reattachment. (Answer: Reunion on a root not previously exposed to the pocket [CCP p673; ECP p338-339].)",
             "What is epithelial adaptation? (Answer: Close apposition of epithelium to the tooth without gain in fiber attachment [CCP p673].)",
             "What depth may be accepted after therapy? (Answer: 4 or even 5 mm if there are no signs of activity [CCP p674].)",
             "Name the four sources of cells in a healing pocket. (Answer: Oral epithelium, gingival connective tissue, bone and periodontal ligament [CCP p674; ECP p338].)",
             "What happens if epithelium arrives first? (Answer: Long junctional epithelium [CCP p674; ECP p338].)",
             "What happens if bone cells arrive first? (Answer: Root resorption and ankylosis may occur [CCP p674; ECP p338].)",
             "What happens if connective tissue arrives first? (Answer: Fibers parallel to the root with no attachment to cementum [CCP p674; ECP p338].)",
-            "Which cells give new attachment? (Answer: Periodontal ligament cells [CCP p674; ECP p338-p339].)",
+            "Which cells give new attachment? (Answer: Periodontal ligament cells [CCP p674; ECP p338-339].)",
             "Who called the ligament the key to reconstruction? (Answer: Melcher [CCP p674; ECP p338].)",
             "Which cells first proliferate into the pocket? (Answer: Epithelial cells [ECP p339].)",
             "What are the three results of reconstruction? (Answer: Attachment gain, new ligament fibers and more coronal bone [CCP p674].)",

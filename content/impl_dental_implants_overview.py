@@ -2,7 +2,7 @@
 """
 Periodontology: Oral Implantology
 ECP Reference Chapter 47 Dental Implants: Periodontal Considerations (PDF pages 486-496)
-Compared with CCP Reference Chapters 73 to 77. The peri-implant disease part (ECP p494-p496)
+Compared with CCP Reference Chapters 73 to 77. The peri-implant disease part (ECP p494-496)
 is merged with CCP Chapter 81.
 
 Essay topics:

@@ -61,7 +61,7 @@ CHAPTERS = [
 
 - So gingivitis is **reversible** by daily, effective plaque removal.
 
-**California telephone workers, 1248 people, 3 years** `[CCP p1246-p1247]`
+**California telephone workers, 1248 people, 3 years** `[CCP p1246-1247]`
 
 - Frequent prophylaxis plus instruction, against a matched control group.
 - Plaque and debris rose **four times** as much in controls; gingivitis scores were much higher."""
@@ -78,7 +78,7 @@ CHAPTERS = [
 | **Yearly loss, interproximal** | **0.08 mm** | **0.30 mm** |
 | **Yearly loss, buccal** | **0.10 mm** | **0.20 mm** |
 
-**Three groups among the laborers** `[CCP p1247-p1248]`
+**Three groups among the laborers** `[CCP p1247-1248]`
 
 | Group | Share | Loss at 35 | Loss at 45 |
 |---|---|---|---|
@@ -90,7 +90,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Preventing Attachment Loss",
-                "content": """- Telephone workers after 3 years: **0.08 mm** loss with care, **0.30 mm** in controls, and less radiographic bone loss with care `[CCP p1247-p1248]`."""
+                "content": """- Telephone workers after 3 years: **0.08 mm** loss with care, **0.30 mm** in controls, and less radiographic bone loss with care `[CCP p1247-1248]`."""
             },
             {
                 "title": "6. Treating Attachment Loss",
@@ -168,7 +168,7 @@ CHAPTERS = [
             "Scaling every 3 to 6 months cuts tooth loss even with poor hygiene (CCP p1249).",
             "A few patients lose most of the teeth: 17% of patients, 69% of periodontal losses (CCP p1252).",
             "Only 14% of furcation teeth were lost in 10 years; 31.6% in 22 years (CCP p1251).",
-            "Groups: well maintained, downhill, extreme downhill (CCP p1251-p1252)."
+            "Groups: well maintained, downhill, extreme downhill (CCP p1251-1252)."
         ],
         "clinical_pearl": "A furcation or half the bone gone is not by itself a reason to extract. In a maintained practice about 6 of 7 such teeth were still there after 10 years (CCP p1251).",
         "sections": [
@@ -210,7 +210,7 @@ CHAPTERS = [
 | **Not good** | 1.8 | 0.9 |
 
 - **Michigan, 104 patients, 2604 teeth:** 53 teeth lost (2%); 30 for periodontal reasons (**1.15%**); 32 of the 53 in the first two years `[CCP p1249]`.
-- **Lindhe and Nyman, 75 patients with 50% or more support lost:** none lost in 5 years. By 14 years 30 of 1330 teeth in 61 patients were lost (**2.3%**) `[CCP p1249-p1250]`."""
+- **Lindhe and Nyman, 75 patients with 50% or more support lost:** none lost in 5 years. By 14 years 30 of 1330 teeth in 61 patients were lost (**2.3%**) `[CCP p1249-1250]`."""
             },
             {
                 "title": "4. Private Practice Studies",
@@ -223,7 +223,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Three Patient Patterns",
-                "content": """| Group | Goldman, teeth per 10 years `[CCP p1250]` | Hirschfeld, teeth in 22 years `[CCP p1251-p1252]` |
+                "content": """| Group | Goldman, teeth per 10 years `[CCP p1250]` | Hirschfeld, teeth in 22 years `[CCP p1251-1252]` |
 |---|---|---|
 | **Well maintained** | 62% of patients; 0.45 | 83%; fewer than 3 |
 | **Downhill** | 28%; 2.6 | 4-9 |
@@ -242,7 +242,7 @@ CHAPTERS = [
             {
                 "title": "7. Conclusion and Duty",
                 "content": """- "overwhelming evidence suggests that periodontal therapy greatly reduces tooth mortality." `[CCP p1252]`
-- Failure to diagnose, treat or make treatment available causes unnecessary tooth loss and may add **systemic risk** (pregnancy complications, heart disease, stroke, diabetes) `[CCP p1252-p1253]`.
+- Failure to diagnose, treat or make treatment available causes unnecessary tooth loss and may add **systemic risk** (pregnancy complications, heart disease, stroke, diabetes) `[CCP p1252-1253]`.
 - The next part of the book opens with **informed consent**, ethics and insurance: patient education must come before consent `[CCP p1255]`."""
             },
             {
@@ -262,7 +262,7 @@ CHAPTERS = [
                     ["**Teeth lost per 10 years**", "0.72 to 1.6", "5 to 16"],
                     ["**Sites progressing per year**", "0.1% to 0.8%", "1.9% to 3.2%"],
                     ["**Pockets**", "Stay shallow", "Deepen"],
-                    ["**Source**", "CCP p1248, p1252-p1253", "CCP p1248, p1252"]
+                    ["**Source**", "CCP p1248, p1252-1253", "CCP p1248, p1252"]
                 ]
             },
             {
@@ -272,7 +272,7 @@ CHAPTERS = [
                     ["**Share (Goldman)**", "62%", "28%", "10%"],
                     ["**Teeth per 10 years**", "0.45", "2.6", "6.4"],
                     ["**Teeth lost (Hirschfeld)**", "Fewer than 3", "4-9", "10-23"],
-                    ["**Source**", "CCP p1250-p1251", "CCP p1250, p1252", "CCP p1250, p1252"]
+                    ["**Source**", "CCP p1250-1251", "CCP p1250, p1252", "CCP p1250, p1252"]
                 ]
             }
         ],

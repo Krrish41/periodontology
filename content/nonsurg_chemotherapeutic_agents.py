@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section III, Nonsurgical Therapy
-Chapter 52 Chemotherapeutic Agents (CCP Reference, PDF pages 838-850; references p850-p852)
+Chapter 52 Chemotherapeutic Agents (CCP Reference, PDF pages 838-850; references p850-852)
 merged with Chapter 52 Drugs Used in Periodontal Therapy (ECP Reference, PDF pages 514-521)
 
 Essay topics:
@@ -22,14 +22,14 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Chemotherapeutic agent: a general term for a chemical substance that provides a clinical therapeutic benefit (CCP Reference, p839).",
+            "Chemotherapeutic agent: a general term for a chemical substance that provides a clinical therapeutic benefit (CCP p839).",
             "Bacteria arranged in biofilm may need an antibiotic strength 500 times the usual therapeutic dose, so the biofilm must be disrupted mechanically first (CCP p838, p841).",
             "Bacteria cause direct bone loss; the host's own immunologic response causes even more, indirect bone loss (CCP p838).",
             "Tetracyclines, especially doxycycline, have a dual action: antibiotic and anticollagenase (CCP p839).",
             "No ideal antibiotic exists, and no single antibiotic at body-fluid concentrations inhibits all putative periodontal pathogens (CCP p840).",
             "Systemic antibiotics are adjuncts, never monotherapy; evidence is insufficient for use without scaling and root planing or surgery (CCP p841).",
             "Sequence: antibiotics for 8 days at completion of root debridement (day 0), reevaluation at 6 to 8 weeks, supportive therapy every 3 to 4 months (CCP p842).",
-            "ECP classifies agents into first, second and third generation by efficacy and substantivity (ECP Reference, p515)."
+            "ECP classifies agents into first, second and third generation by efficacy and substantivity (ECP p515)."
         ],
         "clinical_pearl": "Break the biofilm first, then prescribe. An antibiotic given over undisturbed plaque may need 500 times the usual dose, which is why systemic therapy is always an adjunct to debridement (CCP p841).",
         "sections": [
@@ -141,7 +141,7 @@ CHAPTERS = [
 | **Direct** | Bacteria and their toxic products |
 | **Indirect** | The host's own immunologic response: can cause **even more** destruction |
 
-- The response is influenced by **environmental** (tobacco), **acquired** (systemic disease) and **genetic** risk factors. Chemotherapeutic agents can modulate it. Patients must also be counselled about systemic factors, including **stress and tobacco** `[CCP p838-p839]`.
+- The response is influenced by **environmental** (tobacco), **acquired** (systemic disease) and **genetic** risk factors. Chemotherapeutic agents can modulate it. Patients must also be counselled about systemic factors, including **stress and tobacco** `[CCP p838-839]`.
 - Mechanical therapy is the **foundation** of periodontal therapy. In the past only **NUG** was treated with antibiotics, as a **fusospirochetal** infection. Evidence of **bacterial specificity** in aggressive periodontitis and the difficulty of suppressing tissue-invading pathogens led to antimicrobial strategies `[ECP p514]`.
 
 **Science Transfer: the limits** `[CCP p846]`
@@ -163,7 +163,7 @@ CHAPTERS = [
 4. Not in general use for other diseases.
 5. Inexpensive.
 
-- **It does not exist at present** `[CCP p840]`. The causative organism should ideally be identified and the drug chosen by **antibiotic-sensitivity tests**; the difficulty is separating **etiologic** organisms from those merely **associated** with disease `[CCP p839-p840]`.
+- **It does not exist at present** `[CCP p840]`. The causative organism should ideally be identified and the drug chosen by **antibiotic-sensitivity tests**; the difficulty is separating **etiologic** organisms from those merely **associated** with disease `[CCP p839-840]`.
 - A **combination** may be needed to eliminate all putative pathogens from some pockets `[CCP p840]`.
 
 **Treatment of the individual is based on** `[CCP p840]`: clinical status, nature of the colonizing bacteria, and risks and benefits of the proposed plan. The clinician is responsible for the choice.
@@ -191,7 +191,7 @@ CHAPTERS = [
                 "title": "6. Guidelines for Antibiotics in Periodontal Therapy",
                 "content": """**Biologic basis** `[CCP p840]`: systemic antibiotics are released from the **pocket wall into the gingival crevicular fluid**. The putative pathogens (**"red complex"**) tend to reside in the part of the biofilm attached to the **epithelial surface** of the pocket.
 
-**The nine guidelines** `[CCP p840-p842]`
+**The nine guidelines** `[CCP p840-842]`
 
 1. **Clinical diagnosis and situation** dictate the need. The diagnosis can change: mild chronic periodontitis may return to health after initial therapy, or become **refractory** if active disease continues after appropriate treatment.
 2. **Continuing disease activity** is an indication for intervention and possible plaque sampling: continuing attachment loss (pocket depth plus recession), purulent exudate, and pockets of **5 mm or greater that bleed** on probing. Refractory or aggressive periodontitis may also need antimicrobials.
@@ -220,7 +220,7 @@ CHAPTERS = [
 4. Place it in **reduced transfer fluid** and send overnight to the laboratory.
 5. The report lists the pathogens and any appropriate antibiotic regimen.
 
-**Other chemotherapeutic adjuncts** `[CCP p841-p842]`
+**Other chemotherapeutic adjuncts** `[CCP p841-842]`
 
 - Local subgingival antiinfective agents, chlorhexidine rinse after debridement, and home intraoral irrigation with or without agents.
 - **Chlorhexidine gluconate:** effective as an antiplaque **rinse** to reduce gingivitis, **not** as a subgingival irrigant to reduce pocketing. Its activity is greatly reduced by **organic matter** in the pocket.
@@ -284,7 +284,7 @@ CHAPTERS = [
                     ["**Concentration in the pocket**", "Lower", "Greater, with reduced dose"],
                     ["**Side effects**", "Gastrointestinal upset, resistance, interactions", "Systemic effects reduced; superinfection or hypersensitivity possible"],
                     ["**Compliance**", "Depends on the patient", "Independent, if professionally placed"],
-                    ["**Source**", "CCP p839-p840; ECP p516, p521", "CCP p839; ECP p516, p519"]
+                    ["**Source**", "CCP p839-840; ECP p516, p521", "CCP p839; ECP p516, p519"]
                 ]
             }
         ],
@@ -304,7 +304,7 @@ CHAPTERS = [
             "When does the antibiotic course start, and for how long? (Answer: At completion of root debridement, for 8 days [CCP p842].)",
             "When is the case reevaluated after antimicrobial therapy? (Answer: At 6 to 8 weeks [CCP p842].)",
             "Which antibiotics gave the least attachment improvement? (Answer: Spiramycin and penicillin [CCP p842].)",
-            "Is chlorhexidine useful as a subgingival irrigant? (Answer: No, it does not reduce pocketing because organic matter greatly reduces its activity [CCP p841-p842].)",
+            "Is chlorhexidine useful as a subgingival irrigant? (Answer: No, it does not reduce pocketing because organic matter greatly reduces its activity [CCP p841-842].)",
             "Name a third-generation antiplaque agent. (Answer: Delmopinol [ECP p515].)",
             "Who needs caution with povidone-iodine? (Answer: Iodine-sensitive, pregnant or lactating patients [CCP p842].)",
             "How much gain do these drugs usually add? (Answer: Often less than 1 mm over conventional initial therapy [CCP p846].)"
@@ -317,9 +317,9 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "15 min read",
         "key_points": [
-            "Tetracyclines are bacteriostatic and reach 2 to 10 times the serum concentration in the gingival crevice (CCP Reference, p843; ECP Reference, p516).",
+            "Tetracyclines are bacteriostatic and reach 2 to 10 times the serum concentration in the gingival crevice (CCP p843; ECP p516).",
             "Doxycycline: 100 mg twice on day 1, then 100 mg once daily; 20 mg twice daily as a subantimicrobial dose (CCP p843).",
-            "Metronidazole is bactericidal to anaerobes and disrupts bacterial DNA synthesis; it has an Antabuse effect with alcohol and prolongs prothrombin time with warfarin (CCP p843-p844).",
+            "Metronidazole is bactericidal to anaerobes and disrupts bacterial DNA synthesis; it has an Antabuse effect with alcohol and prolongs prothrombin time with warfarin (CCP p843-844).",
             "Amoxicillin 500 mg three times daily for 8 days; Augmentin resists penicillinase (CCP p844).",
             "Clindamycin suits penicillin-allergic patients but is linked with pseudomembranous colitis (CCP p844).",
             "Ciprofloxacin is the only antibiotic in periodontal therapy to which all strains of A. actinomycetemcomitans are susceptible (CCP p845; ECP p518).",
@@ -390,10 +390,10 @@ CHAPTERS = [
                 "content": """- **Source:** natural, from species of *Streptomyces*, or semisynthetic `[CCP p843; ECP p516]`.
 - **Bacteriostatic**; effective against **rapidly multiplying** bacteria; generally more effective against **gram-positive** than gram-negative bacteria.
 - **Concentration in the gingival crevice: 2 to 10 times that in serum.** Even low crevicular concentration (**2-4 micrograms/ml**) is very effective against many pathogens `[CCP p843]`.
-- They concentrate in the periodontal tissues, inhibit *A. actinomycetemcomitans*, and exert an **anticollagenase** effect that can inhibit tissue destruction and may aid bone regeneration `[CCP p842-p843]`.
+- They concentrate in the periodontal tissues, inhibit *A. actinomycetemcomitans*, and exert an **anticollagenase** effect that can inhibit tissue destruction and may aid bone regeneration `[CCP p842-843]`.
 - **Chelation** `[ECP p516]`: tetracycline hydrochloride chelates **calcium, magnesium and aluminium** in the gut and is then poorly absorbed; take it **half an hour before or after food** (as printed).
 
-**Other useful properties** `[ECP p516-p517]`
+**Other useful properties** `[ECP p516-517]`
 
 | Property | Detail |
 |---|---|
@@ -458,7 +458,7 @@ CHAPTERS = [
 - Not the drug of choice for *A. actinomycetemcomitans*, but may be effective at therapeutic levels through its **hydroxy metabolite**, and is effective in combination with other antibiotics.
 - Effective against *Porphyromonas gingivalis* and *Prevotella intermedia*.
 
-**Clinical use** `[CCP p843-p844]`
+**Clinical use** `[CCP p843-844]`
 
 - Gingivitis, **NUG** (used successfully), chronic periodontitis and aggressive periodontitis; ECP adds rapidly progressive periodontitis `[ECP p517]`.
 - A single **250 mg** oral dose reaches inhibitory levels in serum and crevicular fluid.
@@ -502,7 +502,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Clindamycin, Ciprofloxacin and Macrolides",
-                "content": """**Clindamycin** `[CCP p844-p845]`
+                "content": """**Clindamycin** `[CCP p844-845]`
 
 - Effective against **anaerobes**; useful in **penicillin allergy** and in periodontitis refractory to tetracycline.
 - **Doses:** 150 mg four times daily for 10 days (Walker et al.); 300 mg **twice** daily for 8 days (Jorgensen and Slots, text p844). Table 52-2, from the same authors, prints 300 mg **three times** daily for 10 days `[CCP p840]`. **Answer: 300 mg three times daily for 8 to 10 days.**
@@ -548,16 +548,16 @@ CHAPTERS = [
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",
-                "content": """- Tetracycline **static**; penicillin and metronidazole **cidal** `[CCP p843-p844]`.
+                "content": """- Tetracycline **static**; penicillin and metronidazole **cidal** `[CCP p843-844]`.
 - All strains of *A. actinomycetemcomitans*: **ciprofloxacin** `[CCP p845]`.
 - Phagocytes deliver **azithromycin** `[CCP p845]`.
 - Alcohol, warfarin and lithium: avoid with **metronidazole** `[CCP p844]`.
-- Vertigo: **minocycline**. Colitis: **clindamycin**. Metallic taste: **ciprofloxacin** `[CCP p843-p845]`.
+- Vertigo: **minocycline**. Colitis: **clindamycin**. Metallic taste: **ciprofloxacin** `[CCP p843-845]`.
 - Erythromycin fails because it does not reach **crevicular fluid** `[CCP p845]`."""
             },
             {
                 "title": "10. Must-Draw Diagram: Sites of Action of Periodontal Antibiotics",
-                "content": "Draw one bacterial cell and mark cell wall (penicillins), DNA (metronidazole) and 50S ribosome (macrolides), with a note of static or cidal action `[CCP p843-p845]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw one bacterial cell and mark cell wall (penicillins), DNA (metronidazole) and 50S ribosome (macrolides), with a note of static or cidal action `[CCP p843-845]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -570,7 +570,7 @@ CHAPTERS = [
                     ["**Main use**", "Localized aggressive periodontitis", "NUG, refractory periodontitis (combined)"],
                     ["**Extra property**", "Anticollagenase, inhibits bone resorption", "None described"],
                     ["**Warning**", "Pregnancy, food and antacids", "Alcohol, warfarin, lithium"],
-                    ["**Source**", "CCP p842-p843; ECP p516-p517", "CCP p843-p844; ECP p517"]
+                    ["**Source**", "CCP p842-843; ECP p516-517", "CCP p843-844; ECP p517"]
                 ]
             },
             {
@@ -586,7 +586,7 @@ CHAPTERS = [
         ],
         "must_draw": "Bacterial cell with the sites of action of penicillins, metronidazole and macrolides, and static or cidal labels.",
         "viva_questions": [
-            "Why are tetracyclines useful in periodontal disease? (Answer: They concentrate in the crevice at 2 to 10 times the serum level, inhibit A. actinomycetemcomitans and are anticollagenase [CCP p842-p843].)",
+            "Why are tetracyclines useful in periodontal disease? (Answer: They concentrate in the crevice at 2 to 10 times the serum level, inhibit A. actinomycetemcomitans and are anticollagenase [CCP p842-843].)",
             "Are tetracyclines static or cidal? (Answer: Bacteriostatic [CCP p843; ECP p516].)",
             "What is the antiinfective dose of doxycycline? (Answer: 100 mg twice on the first day, then 100 mg once daily [CCP p843; ECP p517].)",
             "Why not take tetracycline with food? (Answer: It chelates calcium, magnesium and aluminium and is poorly absorbed [ECP p516].)",
@@ -614,7 +614,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Aim: target an antiinfective agent to infection sites and sustain an effective concentration long enough with minimal or no side effects (CCP Reference, p847; ECP Reference, p518).",
+            "Aim: target an antiinfective agent to infection sites and sustain an effective concentration long enough with minimal or no side effects (CCP p847; ECP p518).",
             "Tetracycline fiber: ethylene/vinyl acetate, 0.5 mm in diameter, 12.7 mg per 9 inches, more than 1300 micrograms/ml for 10 days (CCP p848).",
             "Atridox is 10% doxycycline gel in a syringe, the only local system accepted by the American Dental Association (CCP p848).",
             "Arestin is 2% minocycline in bioresorbable microspheres (CCP p848).",
@@ -623,7 +623,7 @@ CHAPTERS = [
             "Chlorhexidine chip with scaling and root planing: 0.95 mm depth reduction against 0.65 mm for scaling and root planing alone (CCP p850).",
             "Controlled-release systems are reservoirs with or without a rate-controlling system (ECP p519)."
         ],
-        "clinical_pearl": "The tetracycline fiber must be removed at a second visit after 10 days; the chip, the gels and the microspheres degrade by themselves (CCP p848-p849).",
+        "clinical_pearl": "The tetracycline fiber must be removed at a second visit after 10 days; the chip, the gels and the microspheres degrade by themselves (CCP p848-849).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -681,7 +681,7 @@ CHAPTERS = [
 | **Reservoirs without a rate-controlling system** | Hollow fibers, gels, dialysis tubing | Only **24 hours** |
 | **Reservoirs with a rate-controlling system** | Polymeric matrices, polymer membranes, monolithic matrices, coated particles | **More than 24 hours** |
 
-**Methods of delivery** `[ECP p519-p520]`
+**Methods of delivery** `[ECP p519-520]`
 
 1. **Keyes technique:** slurry of **sodium bicarbonate and hydrogen peroxide** applied by toothbrushing. Minimal clinical benefit, because a brush cannot deliver medicaments into the pocket.
 2. **Root biomodification:** tetracycline, doxycycline, citric acid or fibronectin applied to the root during surgery. May enhance connective tissue attachment; data are inconclusive.
@@ -698,7 +698,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Products at a Glance",
-                "content": """**Locally delivered antimicrobials** `[CCP p847 Table 52-3; ECP p520-p521 Tables 52.2 and 52.3]`
+                "content": """**Locally delivered antimicrobials** `[CCP p847 Table 52-3; ECP p520-521 Tables 52.2 and 52.3]`
 
 | Agent | Product | Form | Degrades | FDA clearance | Release |
 |---|---|---|---|---|---|
@@ -730,7 +730,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Minocycline and Metronidazole",
-                "content": """**Subgingival minocycline** `[CCP p848-p849]`
+                "content": """**Subgingival minocycline** `[CCP p848-849]`
 
 - **Arestin:** 2% minocycline in **bioresorbable microspheres** in a gel carrier, an adjunct to scaling and root planing. Significant gain in attachment in pockets of **6 mm or greater**.
 - **Four-center trial:** 2% gel or vehicle once every **2 weeks for four applications** after scaling and root planing, in pockets of at least 5 mm (343 teeth, 976 sites against 299 teeth, 810 sites). *P. gingivalis* and *P. intermedia* fell at weeks 2, 4, 6 and 12; *A. actinomycetemcomitans* at 6 and 12. Probing depth fell significantly more with the gel, most at sites of **7 mm or more** with bleeding.
@@ -751,7 +751,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Local Delivery of an Antiseptic: PerioChip",
-                "content": """`[CCP p849-p850]`
+                "content": """`[CCP p849-850]`
 
 - **Composition:** chip of **4.0 x 5.0 x 0.35 mm**; biodegradable **hydrolyzed gelatin** cross-linked with **glutaraldehyde**, with glycerin and water; **2.5 mg chlorhexidine gluconate** per chip.
 - **Release:** crevicular concentration above **100 micrograms/ml for at least 7 days**, well above the tolerance of most oral bacteria.
@@ -784,7 +784,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Local Delivery Devices in a Pocket",
-                "content": "Draw a tooth with a periodontal pocket and show the coiled fiber, the syringe gel and the chip in place, each with its drug and duration `[CCP p847-p849]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a tooth with a periodontal pocket and show the coiled fiber, the syringe gel and the chip in place, each with its drug and duration `[CCP p847-849]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -797,7 +797,7 @@ CHAPTERS = [
                     ["**Level in crevicular fluid**", "Over 1300 micrograms/ml, 10 days", "Over 100 micrograms/ml, at least 7 days"],
                     ["**Removal**", "Second visit at 10 days", "None; degrades in 7 to 10 days"],
                     ["**Problem**", "10 minutes or more per tooth; candidiasis", "Slight pain and swelling in 24 hours"],
-                    ["**Source**", "CCP p848", "CCP p849-p850"]
+                    ["**Source**", "CCP p848", "CCP p849-850"]
                 ]
             }
         ],
@@ -829,10 +829,10 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "7 min read",
         "key_points": [
-            "Doxycycline hyclate 20 mg twice daily acts by suppressing collagenase, particularly that of polymorphonuclear leukocytes (CCP Reference, p846).",
+            "Doxycycline hyclate 20 mg twice daily acts by suppressing collagenase, particularly that of polymorphonuclear leukocytes (CCP p846).",
             "The dose is too low to affect bacteria, so resistance has not been seen (CCP p846).",
             "First three studies: about 50% improvement in attachment in 4 to 6 mm pockets and 34% in pockets of 7 mm or more (CCP p846).",
-            "NSAIDs inhibit cyclooxygenase and so the formation of prostaglandins, thromboxanes and prostacyclin (CCP p846-p847; ECP Reference, p518).",
+            "NSAIDs inhibit cyclooxygenase and so the formation of prostaglandins, thromboxanes and prostacyclin (CCP p846-847; ECP p518).",
             "Flurbiprofen inhibits leukocyte migration, vascular permeability and platelet aggregation (CCP p847; ECP p518).",
             "In a 3-year study flurbiprofen inhibited bone loss, but the difference had disappeared by 24 months and loss returned to baseline after stopping (CCP p847)."
         ],
@@ -911,7 +911,7 @@ CHAPTERS = [
                 "content": """- **20 mg twice daily** = collagenase inhibitor, not an antibiotic `[CCP p846]`.
 - **50% and 34%** improvement in moderate and deep pockets `[CCP p846]`.
 - NSAID effect is lost when the drug is **stopped** `[CCP p847]`.
-- NSAIDs block **cyclooxygenase**, not lipoxygenase `[CCP p846-p847]`."""
+- NSAIDs block **cyclooxygenase**, not lipoxygenase `[CCP p846-847]`."""
             },
             {
                 "title": "6. Must-Draw Diagram: Arachidonic Acid Pathway",

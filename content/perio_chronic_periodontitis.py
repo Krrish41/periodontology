@@ -21,16 +21,16 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Chronic periodontitis (formerly adult or slowly progressive periodontitis) is the most prevalent form of periodontitis; generally slowly progressing, but diabetes, smoking or stress may make progression more aggressive (CCP Reference, p534; ECP Reference, p278).",
+            "Chronic periodontitis (formerly adult or slowly progressive periodontitis) is the most prevalent form of periodontitis; generally slowly progressing, but diabetes, smoking or stress may make progression more aggressive (CCP p534; ECP p278).",
             "Definition quoted by both books: an infectious disease resulting in inflammation within the supporting tissues of the teeth, progressive attachment loss and bone loss (CCP p534; ECP p278).",
             "Three major characteristics: microbial plaque formation, periodontal inflammation, and loss of attachment and alveolar bone (CCP p534).",
             "Pocket formation is usually a sequela unless gingival recession accompanies attachment loss, in which case pockets may stay shallow (CCP p534).",
             "Site-specific disease: localized when less than 30% of sites show attachment and bone loss; generalized when 30% or more (CCP p536); ECP says more than 30% (ECP p280).",
             "Severity by clinical attachment loss: slight 1 to 2 mm; moderate 3 to 4 mm; severe 5 mm or more (CCP p537). Answer 5 mm; ECP prints 7 mm or more (ECP p280).",
-            "Bone loss pattern: vertical (angular defects, intrabony pockets) or horizontal (suprabony pockets) (CCP p536; ECP p279-p280).",
+            "Bone loss pattern: vertical (angular defects, intrabony pockets) or horizontal (suprabony pockets) (CCP p536; ECP p279-280).",
             "Differential diagnosis from aggressive periodontitis: age, rate of progression, familial nature, and relative absence of local factors in the aggressive disease (CCP p535)."
         ],
-        "clinical_pearl": "In patients who perform regular home care the colour, contour and consistency changes of gingival inflammation may not be visible, and inflammation may be detected only as bleeding on probing of the pocket; long-standing low-grade inflammation can also give thickened fibrotic marginal tissue that masks the inflammatory change (CCP p534-p535). Smokers show minimal inflammation and negligible bleeding on probing despite advanced attachment and bone loss (CCP p536 Figure 31-3).",
+        "clinical_pearl": "In patients who perform regular home care the colour, contour and consistency changes of gingival inflammation may not be visible, and inflammation may be detected only as bleeding on probing of the pocket; long-standing low-grade inflammation can also give thickened fibrotic marginal tissue that masks the inflammatory change (CCP p534-535). Smokers show minimal inflammation and negligible bleeding on probing despite advanced attachment and bone loss (CCP p536 Figure 31-3).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Printed)",
@@ -107,7 +107,7 @@ CHAPTERS = [
 **Severe periodontitis (ECP)** `[ECP p280]`
 > "When attachment loss is 7 mm or more, the condition is severe."
 
-**Vertical bone loss (ECP)** `[ECP p279-p280]`
+**Vertical bone loss (ECP)** `[ECP p279-280]`
 > "When attachment loss and bone loss on one tooth surface is greater than that on an adjacent surface, it is referred to as vertical bone loss, and is usually associated with angular bony defects and infrabony pockets."
 
 **Horizontal bone loss (ECP)** `[ECP p280]`
@@ -116,7 +116,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Clinical Features and Diagnostic Criteria",
-                "content": """**General characteristics of untreated disease (CCP)** `[CCP p534-p535, Figure 31-1]`: supragingival and subgingival **plaque** (frequently with **calculus**), **gingival inflammation**, **pocket formation**, **loss of periodontal attachment**, **loss of alveolar bone** and **occasional suppuration**.
+                "content": """**General characteristics of untreated disease (CCP)** `[CCP p534-535, Figure 31-1]`: supragingival and subgingival **plaque** (frequently with **calculus**), **gingival inflammation**, **pocket formation**, **loss of periodontal attachment**, **loss of alveolar bone** and **occasional suppuration**.
 
 | Feature | Detail | Source |
 |---|---|---|
@@ -128,7 +128,7 @@ CHAPTERS = [
 | **Pockets and bone** | Pocket depths **variable**; **horizontal and vertical** bone loss (ECP: suprabony and infrabony pockets) | `[CCP p535; ECP p279]` |
 | **Mobility** | Often in **advanced** cases with extensive attachment and bone loss | `[CCP p535; ECP p279]` |
 
-**Diagnostic criteria, clinical features (ECP)** `[ECP p278-p279]`
+**Diagnostic criteria, clinical features (ECP)** `[ECP p278-279]`
 
 1. **Age of onset** usually **30 to 35 years**.
 2. Disease usually **generalized**, though some areas are more deeply involved.
@@ -149,10 +149,10 @@ CHAPTERS = [
 
 | Book | Organisms named |
 |---|---|
-| **CCP** | **Red complex**: *Porphyromonas gingivalis*, *Tannerella forsythia* (formerly *Bacteroides forsythus*), *Treponema denticola*; gram-negative proportion rises in the subgingival biofilm `[CCP p537-p538]` |
+| **CCP** | **Red complex**: *Porphyromonas gingivalis*, *Tannerella forsythia* (formerly *Bacteroides forsythus*), *Treponema denticola*; gram-negative proportion rises in the subgingival biofilm `[CCP p537-538]` |
 | **ECP** | *Porphyromonas gingivalis*, *Prevotella intermedia*, *Capnocytophaga*, *Aggregatibacter actinomycetemcomitans*, *Eikenella corrodens*, *Campylobacter rectus* `[ECP p279]`; in the risk-factor text, *P. gingivalis*, *Bacteroides forsythus* and *Treponema denticola* `[ECP p281]` |
 
-**Radiographic features** `[CCP p535-p536; ECP p279-p280, Figure 25.3]`: pattern of bone loss **vertical or horizontal**; radiographs in the CCP figures show localized vertical angular loss distal to the maxillary left first molar (Figure 31-2 B) and severe generalized horizontal loss with molars already lost (Figure 31-3 B)."""
+**Radiographic features** `[CCP p535-536; ECP p279-280, Figure 25.3]`: pattern of bone loss **vertical or horizontal**; radiographs in the CCP figures show localized vertical angular loss distal to the maxillary left first molar (Figure 31-2 B) and severe generalized horizontal loss with molars already lost (Figure 31-3 B)."""
             },
             {
                 "title": "4. Classification: Distribution and Severity",
@@ -162,14 +162,14 @@ CHAPTERS = [
 - **Localized** (Figure 31-2): **less than 30%** of sites assessed show attachment and bone loss (CCP and ECP).
 - **Generalized** (Figure 31-3): **30% or more** of sites (CCP); **more than 30%** (ECP).
 
-**By pattern of bone loss** `[CCP p536; ECP p279-p280]`
+**By pattern of bone loss** `[CCP p536; ECP p279-280]`
 
 | Pattern | Definition | Associated defects |
 |---|---|---|
 | **Vertical** | Attachment and bone loss on one surface **greater than on the adjacent surface** (Figure 31-2 C) | **Angular bony defects** and **intrabony (infrabony) pockets** |
 | **Horizontal** | Loss proceeds at a **uniform rate** on most surfaces (Figure 31-3 B) | **Suprabony** pockets (see Chapter 28) |
 
-**By severity** `[CCP p536-p537; ECP p280]`
+**By severity** `[CCP p536-537; ECP p280]`
 
 CCP: severity is generally a **function of time**; with age, attachment and bone loss become more prevalent and severe because of accumulated destruction. Terms can describe the whole mouth, part of it (quadrant, sextant) or an individual tooth.
 
@@ -212,7 +212,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             },
             {
                 "title": "7. Must-Draw Diagram: Localized vs Generalized and Vertical vs Horizontal Bone Loss",
-                "content": "Draw two tooth rows: a localized pattern with a single vertical angular defect (one site affected, under 30% of sites) and a generalized horizontal pattern with uniform bone height reduction on most surfaces (30% or more), with an intrabony pocket on one and suprabony pockets on the other, and a severity strip below (1 to 2 mm, 3 to 4 mm, 5 mm or more clinical attachment loss) `[CCP p536-p537 Figures 31-2, 31-3]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw two tooth rows: a localized pattern with a single vertical angular defect (one site affected, under 30% of sites) and a generalized horizontal pattern with uniform bone height reduction on most surfaces (30% or more), with an intrabony pocket on one and suprabony pockets on the other, and a severity strip below (1 to 2 mm, 3 to 4 mm, 5 mm or more clinical attachment loss) `[CCP p536-537 Figures 31-2, 31-3]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -254,7 +254,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             "Three major characteristics? (Answer: Microbial plaque formation, periodontal inflammation, and loss of attachment and alveolar bone [CCP p534].)",
             "When may pockets stay shallow? (Answer: When gingival recession accompanies attachment loss [CCP p534].)",
             "Clinical findings of untreated disease? (Answer: Plaque and calculus, gingival inflammation, pockets, attachment loss, bone loss, occasional suppuration [CCP p534].)",
-            "Gingival colour and topography? (Answer: Pale red to magenta; loss of stippling, blunted or rolled margins, flattened or cratered papillae [CCP p534; ECP p278-p279].)",
+            "Gingival colour and topography? (Answer: Pale red to magenta; loss of stippling, blunted or rolled margins, flattened or cratered papillae [CCP p534; ECP p278-279].)",
             "How is inflammation detected in well-maintained patients? (Answer: Only as bleeding on probing of the pocket [CCP p534].)",
             "Why may inflammation be hidden? (Answer: Thickened fibrotic marginal tissue from long-standing low-grade inflammation [CCP p535].)",
             "How is it diagnosed clinically and radiographically? (Answer: Chronic marginal inflammation, pockets and clinical attachment loss; bone loss on radiographs [CCP p535].)",
@@ -271,7 +271,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             "Is serum neutrophil function abnormal? (Answer: No serum neutrophil or monocyte abnormalities are seen [ECP p279].)",
             "Why do smokers show little bleeding despite severe disease? (Answer: Smokers show minimal plaque and inflammation and negligible bleeding on probing, common with smoking [CCP p536 Figure 31-3].)",
             "Organisms named in ECP? (Answer: P. gingivalis, P. intermedia, Capnocytophaga, A. actinomycetemcomitans, E. corrodens, C. rectus [ECP p279].)",
-            "ECP MCQ: first radiographic sign of periodontitis as printed? (Answer: Key (d), loss of lamina dura, although option (b) is loss of crestal bone; kept as printed [ECP p282-p283].)",
+            "ECP MCQ: first radiographic sign of periodontitis as printed? (Answer: Key (d), loss of lamina dura, although option (b) is loss of crestal bone; kept as printed [ECP p282-283].)",
             "How do you justify a diagnosis of gingivitis or periodontitis? (Printed case question, ECP Ch 55.) (Answer: Gingivitis: inflammation, depth often 4 mm or less, no attachment or bone loss. Periodontitis: measurable attachment loss, for example over 2 mm, often depth over 4 mm, with bone loss [ECP p566].)"
         ]
     },
@@ -282,7 +282,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
         "category": "Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Chronic periodontitis is usually painless, so patients may be unaware; a negative answer to Are you in pain does not exclude it (CCP Reference, p537).",
+            "Chronic periodontitis is usually painless, so patients may be unaware; a negative answer to Are you in pain does not exclude it (CCP p537).",
             "Symptoms: gums bleeding when brushing or eating, spaces from tooth movement, loose teeth; occasional pain from exposed sensitive roots, dull radiating jaw pain, food impaction discomfort, gingival tenderness or itchiness (CCP p537; ECP p279).",
             "Patients appear to have the same susceptibility to plaque-induced chronic periodontitis throughout life; onset at any time, clinically significant in the mid-30s or later (CCP p537).",
             "Progression is not equal at all sites: some remain static, rapid lesions occur most often interproximally and where plaque control is difficult (CCP p537).",
@@ -424,7 +424,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 - **Age-associated, not age-related** `[CCP p537]`.
 - Prior history = **predictor**, not true risk factor `[CCP p537]`.
 - Treated patients relapse if plaque accumulates: **maintenance** `[CCP p537]`.
-- ECP MCQ 1 printed key: **(a) chronic inflammatory disease with periods of remission and exacerbation**; option (b) says it usually does not manifest before age 40 `[ECP p282-p283]`."""
+- ECP MCQ 1 printed key: **(a) chronic inflammatory disease with periods of remission and exacerbation**; option (b) says it usually does not manifest before age 40 `[ECP p282-283]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Models of Disease Progression",
@@ -484,13 +484,13 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Plaque at the dentogingival junction is the primary initiating agent; attachment and bone loss go with more gram-negative organisms, especially the red complex (CCP Reference, p537-p538).",
+            "Plaque at the dentogingival junction is the primary initiating agent; attachment and bone loss go with more gram-negative organisms, especially the red complex (CCP p537-538).",
             "Specific plaque hypothesis: increased proportions of the red complex and perhaps other organisms precipitate attachment and bone loss; the specific bacteria causing infection in an individual are unknown (CCP p538).",
             "Calculus is the most important plaque-retentive factor; others: subgingival and overhanging restoration margins, subgingival caries, exposed furcations, crowding and malalignment, root grooves and concavities (CCP p538).",
             "Diabetes (type 2 is 90% of diabetic patients) increases severity and extent; uncontrolled type 1 may also increase destruction (CCP p538).",
             "Smoking: more attachment and bone loss, more furcation involvement, deeper pockets, more supragingival and less subgingival calculus, less bleeding on probing than nonsmokers (CCP p538).",
             "Emotional stress may influence the extent and severity of chronic periodontitis (CCP p539; ECP p282).",
-            "Genetic: IL-1alpha and IL-1beta polymorphism linked to more aggressive disease in subjects of Northern European origin; risk figures 2.7, 2.9 and 7.7 times quoted (CCP p538-p539).",
+            "Genetic: IL-1alpha and IL-1beta polymorphism linked to more aggressive disease in subjects of Northern European origin; risk figures 2.7, 2.9 and 7.7 times quoted (CCP p538-539).",
             "Treatment (ECP): nonsurgical therapy (scaling and root planing, antimicrobials, plaque control, removal of plaque-retentive factors) and surgical therapy (flap, pocket elimination, regeneration) (ECP p282)."
         ],
         "clinical_pearl": "Because plaque is the primary initiating agent, anything that facilitates plaque accumulation or prevents its removal is detrimental, so periodic monitoring, plaque removal and management of risk factors aim to keep the host-bacteria relationship tipped in favour of the host response (CCP p538). A heavy smoker may look clinically quiet (minimal plaque, inflammation and bleeding) yet have severe generalized horizontal loss with lost molars (CCP p536).",
@@ -550,7 +550,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             },
             {
                 "title": "3. Local Factors: Plaque, Red Complex and Plaque-Retentive Factors",
-                "content": """**Plaque and microbiology** `[CCP p537-p538; ECP p281]`
+                "content": """**Plaque and microbiology** `[CCP p537-538; ECP p281]`
 
 - Plaque at the **dentogingival junction** is the **primary initiating agent** (ECP: primary etiologic factor).
 - Attachment and bone loss go with an **increase in the proportion of gram-negative organisms** in the subgingival biofilm, with specific increases in organisms known to be exceptionally pathogenic and virulent: the **red complex** (*P. gingivalis*, *T. forsythia*, *T. denticola*; see CCP Chapters 9 and 13).
@@ -581,13 +581,13 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             },
             {
                 "title": "4. Systemic, Environmental and Behavioral Factors",
-                "content": """**Systemic factors: diabetes** `[CCP p538; ECP p281-p282]`
+                "content": """**Systemic factors: diabetes** `[CCP p538; ECP p281-282]`
 
 - In a patient whose systemic disease influences host response effectiveness the **rate of destruction may be significantly increased**.
 - **Diabetes** increases the **severity and extent** of periodontal disease. **Type 2 (non-insulin-dependent, NIDDM)** is the most prevalent form and **accounts for 90% of diabetic patients**; it is most likely to develop in adults at the same time as chronic periodontitis.
 - **Synergy** of plaque accumulation and host response modulation by diabetes can give **severe and extensive destruction**, difficult to manage with standard clinical techniques **without controlling the systemic condition**.
 - An **increase in type 2 diabetes in teenagers and young adults** has been observed, possibly with **juvenile obesity**; **type 1 (insulin-dependent, IDDM)**, seen in children, teenagers and young adults, may increase destruction **when uncontrolled**. Chronic periodontitis aggravated by complications of both types is likely to increase in prevalence.
-- ECP: diabetes mostly **type II** is among the most important systemic conditions increasing extent and severity (Flowchart 25.2, below) `[ECP p281-p282]`.
+- ECP: diabetes mostly **type II** is among the most important systemic conditions increasing extent and severity (Flowchart 25.2, below) `[ECP p281-282]`.
 
 **Flowchart 25.2: Role of host status and defense mechanisms in influencing the progression of periodontal diseases** `[ECP p282]`
 
@@ -618,7 +618,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
 | Tooth loss risk, IL-1 genotype and smoking combined | **7.7 times** | Text, p539 |
 | Tooth loss risk, genetic profile that accentuates IL-1 production | **2.9 times**; **7.7 times** if also smokers | Science Transfer, p538 |
 
-- **Answer:** **2.7 times** for the IL-1 genotype, **2.9 times** for heavy smokers without it. The books: the Science Transfer box (p538) gives 2.9 times for the IL-1-accentuating profile, whereas the text (p539) gives 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 genotype negative `[CCP p538-p539]`.
+- **Answer:** **2.7 times** for the IL-1 genotype, **2.9 times** for heavy smokers without it. The books: the Science Transfer box (p538) gives 2.9 times for the IL-1-accentuating profile, whereas the text (p539) gives 2.7 times for the IL-1 genotype and 2.9 times for heavy smokers who are IL-1 genotype negative `[CCP p538-539]`.
 - With more polymorphisms characterized, a **complex genotype** is likely to be identified for many clinical forms of periodontitis."""
             },
             {
@@ -656,7 +656,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             },
             {
                 "title": "8. Must-Draw Diagram: Risk Factors and Host-Bacteria Balance",
-                "content": "Draw a balance with the host response on one side and plaque (red complex, calculus, retentive factors) on the other, with arrows for modifying factors: diabetes, smoking, stress and IL-1 genotype tilting the balance toward attachment and bone loss `[CCP p537-p539]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a balance with the host response on one side and plaque (red complex, calculus, retentive factors) on the other, with arrows for modifying factors: diabetes, smoking, stress and IL-1 genotype tilting the balance toward attachment and bone loss `[CCP p537-539]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -702,7 +702,7 @@ CCP: severity is generally a **function of time**; with age, attachment and bone
             "What suggests a genetic basis? (Answer: Familial destruction across generations, familial aggregation of aggressive periodontitis, monozygotic twin studies [CCP p539].)",
             "Which gene polymorphism is associated with more aggressive disease? (Answer: IL-1alpha and IL-1beta, in subjects of Northern European origin [CCP p539].)",
             "Tooth loss risk with the combined IL-1 genotype and smoking? (Answer: 7.7 times [CCP p539].)",
-            "How much does the IL-1 genotype raise the risk of tooth loss? (Answer: 2.7 times; 2.9 times for heavy smokers who are IL-1 negative. The Science Transfer box prints 2.9 for the genotype [CCP p538-p539].)",
+            "How much does the IL-1 genotype raise the risk of tooth loss? (Answer: 2.7 times; 2.9 times for heavy smokers who are IL-1 negative. The Science Transfer box prints 2.9 for the genotype [CCP p538-539].)",
             "Nonsurgical therapy in ECP? (Answer: Scaling and root planing, adjunctive antimicrobials, plaque control instruction, removal of plaque-retentive factors [ECP p282].)",
             "Surgical therapy in ECP? (Answer: Flap surgery, pocket elimination, regenerative therapy with bone grafts and barrier membranes [ECP p282].)",
             "ECP risk factor summary? (Answer: Local (plaque and retentive factors), systemic (diabetes), environmental (smoking), genetic (no clear determinants) [ECP p281].)"

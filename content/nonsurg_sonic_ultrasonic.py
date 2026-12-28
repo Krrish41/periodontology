@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section III, Nonsurgical Therapy
-Chapter 54 Sonic and Ultrasonic Instrumentation (CCP Reference, PDF pages 868-873; references p873-p875)
+Chapter 54 Sonic and Ultrasonic Instrumentation (CCP Reference, PDF pages 868-873; references p873-875)
 ECP Reference has no separate chapter; related statements are taken from its Chapters 35 and 36 (PDF pages 346, 359-362)
 
 Essay topics:
@@ -20,7 +20,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "Mechanism depends on frequency, stroke and water flow (CCP Reference, p868).",
+            "Mechanism depends on frequency, stroke and water flow (CCP p868).",
             "Frequency decides the active tip area: 4.3 mm at 25K and 4.2 mm at 30K (CCP p868).",
             "Stroke is the maximum distance the tip travels in one cycle; amplitude is half the stroke (CCP p869).",
             "Water adds acoustic streaming, acoustic turbulence and cavitation (CCP p869).",
@@ -49,7 +49,7 @@ CHAPTERS = [
 
 1. Define frequency, stroke and amplitude. (Predicted)
 2. Optimal flow rate of coolant for subgingival scaling: `[ECP p362 MCQ 17, key (b) 14-23 mL/min]`
-3. Functioning of a pacemaker can be affected by: `[ECP p361-p362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
+3. Functioning of a pacemaker can be affected by: `[ECP p361-362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
 4. How many active surfaces has a piezoelectric tip? (Predicted)
 5. What is a deplaquing stroke? (Predicted)"""
             },
@@ -61,7 +61,7 @@ CHAPTERS = [
 **Stroke** `[CCP p869]`
 > "Stroke is the maximum distance the insert tip travels during one cycle or stoke path. Amplitude is equal to one-half the distance of the stroke."
 
-| Factor | What it is | Why it matters (CCP p868-p869) |
+| Factor | What it is | Why it matters (CCP p868-869) |
 |---|---|---|
 | **Frequency** | 25K = 25,000 and 30K = 30,000 movements per second | Decides the **active area** of the tip. Only the active portion removes debris. **Higher frequency, smaller area:** 30K gives **4.2 mm**, 25K gives **4.3 mm**; not determined for sonic tips |
 | **Stroke** | Set by the **power knob** | More power: longer stroke, **same frequency** |
@@ -94,7 +94,7 @@ CHAPTERS = [
 | **Stroke** | Elliptic to orbital | **Linear** | Elliptic or orbital |
 | **Active surfaces** | Adapts to all tooth surfaces | **Two** | **Four** |
 | **Tips** | Large diameter, universal | Many designs; changed with a **wrench** | Inserts **seated** into the handpiece |
-| **Source** | `[CCP p869]` | `[CCP p869-p870]` | `[CCP p869-p870]` |
+| **Source** | `[CCP p869]` | `[CCP p869-870]` | `[CCP p869-870]` |
 
 - Sonic water comes through the same tubing as the dental handpiece `[CCP p869]`.
 
@@ -105,7 +105,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Tip Designs",
-                "content": """`[CCP p871-p872]`
+                "content": """`[CCP p871-872]`
 
 | Tip | Use | Power |
 |---|---|---|
@@ -140,7 +140,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Stroke Patterns and Water Effects",
-                "content": "Draw the stroke path of each scaler (orbital, linear, elliptic) with its active surfaces, frequency and power source, and the three water effects at a working tip `[CCP p868-p870]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the stroke path of each scaler (orbital, linear, elliptic) with its active surfaces, frequency and power source, and the three water effects at a working tip `[CCP p868-870]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -153,7 +153,7 @@ CHAPTERS = [
                     ["**Active surfaces**", "Four", "Two"],
                     ["**Tip change**", "Insert seated in the handpiece", "Screwed in with a wrench"],
                     ["**Pacemaker**", "Avoid", "Not specified in this chapter; ECP key includes it"],
-                    ["**Source**", "CCP p870, p873", "CCP p870; ECP p361-p362"]
+                    ["**Source**", "CCP p870, p873", "CCP p870; ECP p361-362"]
                 ]
             },
             {
@@ -191,11 +191,11 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "No difference in efficacy between power and hand debridement in single-rooted teeth; data are lacking for multirooted teeth (CCP Reference, p870).",
+            "No difference in efficacy between power and hand debridement in single-rooted teeth; data are lacking for multirooted teeth (CCP p870).",
             "Neither method removes all calculus (CCP p870).",
             "A glassy-smooth root is no longer considered necessary; cementum should be conserved (CCP p870).",
             "Substance loss: ultrasonic 11.6, sonic 93.5, hand 108.9 and diamond bur 118.7 micrometers (CCP p871).",
-            "Ultrasonics are better than hand instruments in class II and III furcations (CCP p870-p871).",
+            "Ultrasonics are better than hand instruments in class II and III furcations (CCP p870-871).",
             "Time per tooth: 3.9 minutes with ultrasonic against 5.9 with hand instruments (CCP p872).",
             "Chlorhexidine or povidone-iodine as coolant is no better than water (CCP p871).",
             "Three levels of defense against aerosol: barriers, preprocedural rinse and high-speed evacuation (CCP p873)."
@@ -242,7 +242,7 @@ CHAPTERS = [
                 "title": "3. Bacteria, Endotoxin, Cementum and Root Surface",
                 "content": """**Change of paradigm** `[CCP p870]`: thirty years ago the "nonspecific bacteria hypothesis" demanded a glassy-smooth root to remove endotoxin. Now specific pathogens are recognized, and **gentle washing** that removes endotoxin and **preserves cementum** prevails.
 
-**Bacteria** `[CCP p870-p871]`
+**Bacteria** `[CCP p870-871]`
 
 | Study | Finding |
 |---|---|
@@ -281,7 +281,7 @@ CHAPTERS = [
 - **Class I:** ultrasonic equals hand. **Class II and III:** ultrasonic better (Leon et al.).
 - Special furcation tips are better in class II, or horizontal depth **greater than 2 mm** (Sugaya et al.). Diamond-coated sonic tips are effective, but generally for **open** debridement.
 
-**Efficiency** `[CCP p871-p872]`
+**Efficiency** `[CCP p871-872]`
 
 - Less demanding, less time and more ergonomic; slim tips work at **low power**, which is more comfortable.
 - **3.9 against 5.9 minutes** per tooth, ultrasonic against hand (Copulos et al.).
@@ -310,7 +310,7 @@ CHAPTERS = [
 - Magnetostrictive units inhibited atrial and ventricular pacing by **electromagnetic interference**; a **sonic** scaler did not (Miller et al.).
 - Newer pacemakers often have **bipolar titanium insulation**. Even so, avoid magnetostrictive units.
 
-**Answer:** avoid **magnetostrictive** scalers, prefer piezoelectric or hand instruments, and ask the cardiologist. Modern shielded pacemakers are rarely affected (extra). The books: CCP p825 limits the risk to older pacemakers; this chapter advises avoiding magnetostrictive scalers in all pacemaker patients `[CCP p873]`; the ECP key names piezoelectric, magnetostrictive **and sonic** `[ECP p361-p362 MCQ 13]`."""
+**Answer:** avoid **magnetostrictive** scalers, prefer piezoelectric or hand instruments, and ask the cardiologist. Modern shielded pacemakers are rarely affected (extra). The books: CCP p825 limits the risk to older pacemakers; this chapter advises avoiding magnetostrictive scalers in all pacemaker patients `[CCP p873]`; the ECP key names piezoelectric, magnetostrictive **and sonic** `[ECP p361-362 MCQ 13]`."""
             },
             {
                 "title": "6. Uses, Advantages and Limitations in Summary",
@@ -349,7 +349,7 @@ CHAPTERS = [
                     ["**Root loss**", "108.9 micrometers", "11.6 ultrasonic, 93.5 sonic"],
                     ["**Aerosol**", "Less", "More, with blood"],
                     ["**Infectious disease**", "Preferred", "Avoid"],
-                    ["**Source**", "CCP p870-p873", "CCP p870-p873"]
+                    ["**Source**", "CCP p870-873", "CCP p870-873"]
                 ]
             }
         ],
@@ -366,7 +366,7 @@ CHAPTERS = [
             "How much time is saved? (Answer: 3.9 minutes per tooth against 5.9 with hand instruments [CCP p872].)",
             "Is ultrasonic aerosol contaminated with blood? (Answer: Yes, regardless of the level of inflammation [CCP p873].)",
             "Name the three levels of defense against aerosol. (Answer: Personal barriers, preprocedural antiseptic rinse and high-speed evacuation [CCP p873].)",
-            "Which scaler interferes with pacemakers? (Answer: Magnetostrictive in CCP [CCP p873]; piezoelectric, magnetostrictive and sonic in the ECP key [ECP p361-p362].)",
+            "Which scaler interferes with pacemakers? (Answer: Magnetostrictive in CCP [CCP p873]; piezoelectric, magnetostrictive and sonic in the ECP key [ECP p361-362].)",
             "Which scaler for a patient with infectious disease? (Answer: Hand scalers only [CCP p873].)",
             "Do power scalers damage hearing or hand nerves? (Answer: No direct proof exists [CCP p873].)"
         ]

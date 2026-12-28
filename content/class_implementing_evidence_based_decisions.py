@@ -20,7 +20,7 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "9 min read",
         "key_points": [
-            "Significant variation in clinical decisions among dentists comes from discrepancies in diagnosis, in the need for and types of treatment, and in outcomes (CCP Reference, p76).",
+            "Significant variation in clinical decisions among dentists comes from discrepancies in diagnosis, in the need for and types of treatment, and in outcomes (CCP p76).",
             "Decisions must be made in the face of clinical uncertainty; establishing a prognosis in periodontics is an inherently imprecise skill (CCP p76).",
             "Traditional (linear) model: condition, then treatment, then outcome; it raises the question of overtreatment (CCP p77, Figure 3-1).",
             "Pedagogical learning: children as 'empty vessels'; androgical learning: adults learn by internal motivation and the urgency to solve problems (CCP p77).",
@@ -78,7 +78,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Managing Uncertainty",
-                "content": """**Sources of uncertainty** `[CCP p76-p77]`
+                "content": """**Sources of uncertainty** `[CCP p76-77]`
 
 1. Lack of precision of **diagnostic tests, diagnosis and treatments**, and variability of outcomes.
 2. **Prognosis** in periodontics is inherently imprecise.
@@ -102,7 +102,7 @@ Students are not given skills to discriminate **scientific from anecdotal** info
             },
             {
                 "title": "5. Incorporating Evidence into Practice: Barriers and Solutions",
-                "content": """| Barrier `[CCP p77-p78, p80]` | Detail | Solution |
+                "content": """| Barrier `[CCP p77-78, p80]` | Detail | Solution |
 |---|---|---|
 | **Awareness** | Sheer number of journals and rate of publication; practitioners may not know the current best evidence | Evidence-based journals; systematic reviews (Cochrane Collaboration) |
 | **Searching** | A difficult skill that develops over time; few training opportunities | Online tutorials, medical librarians; Boolean operators, **MeSH**, truncations and limits |
@@ -176,14 +176,14 @@ Technical excellence requires a focus that can **obscure other skills**, such as
         "category": "Classification and Epidemiology",
         "reading_time": "11 min read",
         "key_points": [
-            "Traditional outcomes are elimination of pathology and restoration of an 'ideal' occlusion; patient-relevant outcomes are pain relief, mastication, quality of life and morbidity (CCP Reference, p78).",
+            "Traditional outcomes are elimination of pathology and restoration of an 'ideal' occlusion; patient-relevant outcomes are pain relief, mastication, quality of life and morbidity (CCP p78).",
             "Level of intervention is linked to prognosis, and prognosis to disease susceptibility (CCP p79).",
             "Underestimating susceptibility risks undertreatment; overestimating it, which is more frequent among students, leads to overtreatment (CCP p79).",
             "Risk factors for periodontal disease: smoking, previous attachment loss, medical conditions (diabetes, AIDS), certain pathogenic bacteria, genetic risks; susceptible age fourth and fifth decades (CCP p79, Table 3-1).",
             "Without a diagnosis, avoid irreversible interventions: limit to medical management and referral (CCP p80).",
             "Two kinds of bias in private practice: comfort or familiarity bias, and financial bias (CCP p80).",
             "Key elements of evidence-based practice (Sackett et al.): clinical experience, research evidence, patient preferences (CCP p81).",
-            "The decision to intervene is the third step of a four-step process: condition, diagnosis, treatment decision, outcome (CCP p81-p82)."
+            "The decision to intervene is the third step of a four-step process: condition, diagnosis, treatment decision, outcome (CCP p81-82)."
         ],
         "clinical_pearl": "An isolated 5 to 6 mm pocket with mobility and a vertical defect, when all other sites are 3 mm or less, suggests root fracture rather than periodontal disease. Extraction may be justified, yet a symptom-free patient's preference for no treatment must still be weighed (CCP p81, Box 3-4).",
         "sections": [
@@ -257,7 +257,7 @@ Technical excellence requires a focus that can **obscure other skills**, such as
             },
             {
                 "title": "4. Treatment: Errors and Bias",
-                "content": """**Why students are treatment oriented** `[CCP p79-p80]`: (1) graduation requirements count procedures; (2) dentistry is a **surgical discipline** that values technical ability.
+                "content": """**Why students are treatment oriented** `[CCP p79-80]`: (1) graduation requirements count procedures; (2) dentistry is a **surgical discipline** that values technical ability.
 
 - Patients in pain expect treatment. **Without a diagnosis, avoid irreversible interventions; limit treatment to medical management and referral to a specialist** `[CCP p80]`.
 - **Case (Box 3-3):** a 65-year-old with 2 months of pain had endodontic therapy and then extraction of tooth #18 without relief; the offending tooth was the lower left second bicuspid. Errors in diagnosis lead to **overtreatment** `[CCP p80]`.
@@ -270,7 +270,7 @@ Technical excellence requires a focus that can **obscure other skills**, such as
             },
             {
                 "title": "5. Implementing Evidence-Based Decisions",
-                "content": """- Medical models use **algorithms, decision trees, chance trees and clinical balance sheets**, many of them quantitative. They are less common in dentistry because of limited quantitative data on prognosis; algorithms are used for temporomandibular disorders `[CCP p80-p81]`.
+                "content": """- Medical models use **algorithms, decision trees, chance trees and clinical balance sheets**, many of them quantitative. They are less common in dentistry because of limited quantitative data on prognosis; algorithms are used for temporomandibular disorders `[CCP p80-81]`.
 - **Three key elements (Sackett et al., Figure 3-3):** clinical experience and expertise, research evidence, patient values `[CCP p81]`.
 
 **Clinical examples** `[CCP p81]`
@@ -288,7 +288,7 @@ Technical excellence requires a focus that can **obscure other skills**, such as
 4. Estimate **disease susceptibility**, then the **diagnosis**.
 5. **Prognosis:** the least scientific area. Age and risk factors help: an **elderly smoker with mild periodontitis may have a more favorable prognosis** than the same condition in a young nonsmoker.
 
-**Four-step process (Figure 3-4)** `[CCP p81-p82]`
+**Four-step process (Figure 3-4)** `[CCP p81-82]`
 
 | Step 1 | Step 2 | Step 3 | Step 4 |
 |---|---|---|---|
@@ -328,7 +328,7 @@ Evidence is **not the ultimate authority** for an individual patient."""
 - Novices **overdiagnose** periodontal disease; experienced clinicians **underdiagnose** it `[CCP p79]`.
 - No diagnosis: **no irreversible treatment** `[CCP p80]`.
 - Missing teeth: replacement is **elective** `[CCP p81]`.
-- Decision to intervene: **third of four steps** `[CCP p81-p82]`.
+- Decision to intervene: **third of four steps** `[CCP p81-82]`.
 - Prognosis evidence: **cohort studies**; diagnosis: **cross-sectional studies** `[CCP p82]`."""
             },
             {
@@ -345,7 +345,7 @@ Evidence is **not the ultimate authority** for an individual patient."""
                     ["**Diagnosis**", "Skipped", "Attempted first"],
                     ["**No-treatment option**", "Not considered", "Considered with its outcome"],
                     ["**Risk**", "Overtreatment", "Lower; long-term outcomes weighed"],
-                    ["**Source**", "CCP p77", "CCP p81-p82"]
+                    ["**Source**", "CCP p77", "CCP p81-82"]
                 ]
             }
         ],
@@ -366,7 +366,7 @@ Evidence is **not the ultimate authority** for an individual patient."""
             "Isolated 5 to 6 mm pocket with mobility, others 3 mm or less: likely diagnosis? (Answer: Root fracture [CCP p81].)",
             "Which area of patient management is least scientific? (Answer: Prognosis [CCP p81].)",
             "Who may have the better prognosis with mild periodontitis: an elderly smoker or a young nonsmoker? (Answer: The elderly smoker may have [CCP p81].)",
-            "At which step is the decision to intervene made? (Answer: The third of four steps [CCP p81-p82].)",
+            "At which step is the decision to intervene made? (Answer: The third of four steps [CCP p81-82].)",
             "How does Bader and Shugars' model differ? (Answer: It has three steps, and the decision to intervene immediately follows initial assessment [CCP p82].)",
             "Which study design answers questions of diagnosis and of prognosis? (Answer: Cross-sectional and cohort studies respectively [CCP p82].)",
             "First requirement for change? (Answer: Recognition of the need for change [CCP p82].)",

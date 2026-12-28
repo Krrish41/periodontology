@@ -30,7 +30,7 @@ CHAPTERS = [
             "The orifice is superomedial and drains into the middle meatus (CCP p1190).",
             "About 5 mm of native bone allows simultaneous implants; otherwise wait about 6 months (CCP p1191)."
         ],
-        "clinical_pearl": "Because the opening lies high on the medial wall, the sinus drains by cilia and not by gravity. Swollen mucosa at the orifice blocks it, so treat sinusitis before any graft (CCP p1189-p1190).",
+        "clinical_pearl": "Because the opening lies high on the medial wall, the sinus drains by cilia and not by gravity. Swollen mucosa at the orifice blocks it, so treat sinusitis before any graft (CCP p1189-1190).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -56,7 +56,7 @@ CHAPTERS = [
                 "content": """- Bone volume is short because of **pneumatization** of the sinus plus loss of crestal bone; earlier choices were removable prostheses, **short implants** or **cantilevers** `[CCP p1188]`.
 - **1970s:** first described in unpublished talks, to graft the sinus so that a large **tuberosity** could be reduced without an oral-antral defect `[CCP p1190]`.
 - **1980, Boyne and James:** autogenous marrow and bone through a **Caldwell-Luc** opening, for a **blade** implant `[CCP p1188]`.
-- **1996 Consensus Conference:** allografts, alloplasts and xenografts, alone or with autogenous bone, can be effective; the procedure is **highly predictable** `[CCP p1188-p1189]`.
+- **1996 Consensus Conference:** allografts, alloplasts and xenografts, alone or with autogenous bone, can be effective; the procedure is **highly predictable** `[CCP p1188-1189]`.
 - Success is **equal to or better** than in nongrafted posterior maxilla `[CCP p1189]`."""
             },
             {
@@ -82,10 +82,10 @@ Source: Box 78-1 `[CCP p1189]`."""
 | **Maxillary sinus** | Largest paranasal sinus; **pyramid**, apex in the zygomatic arch, base at the lateral nasal wall. Size varies greatly | Decides window size and graft volume `[CCP p1189]` |
 | **Walls** | Medial: lateral nasal wall. Superior: orbital floor. Lateral: lateral maxillary wall, alveolar process, zygomatic arch | Lateral wall is the usual entry `[CCP p1189]` |
 | **Septa** | Incomplete partitions, up to **35.9%** of sinuses; anterior 24%, middle 41%, posterior 35%; height 0 to 20.6 mm; only **0.5%** complete | Raise the risk of tearing; block osteotomes `[CCP p1189, p1191, p1196]` |
-| **Schneiderian membrane** | Thin ciliated, vascular respiratory lining | Must be lifted untorn `[CCP p1189-p1190]` |
+| **Schneiderian membrane** | Thin ciliated, vascular respiratory lining | Must be lifted untorn `[CCP p1189-1190]` |
 | **Orifice (maxillary duct)** | **Superomedial**; 3 to 6 mm in length and diameter; accessory opening inferior and posterior at times | Drains to the **semilunar hiatus** in the **middle meatus** by spiral ciliary beat; blocked by swelling `[CCP p1190]` |
 | **Floor** | Below nasal level, in the alveolar process; close to **first and second molar** roots, less often premolars and third molar | Expands with age; roots may be covered only by mucosa `[CCP p1190]` |
-| **Arteries** | Superior alveolar branches (anterior, middle, posterior) of the maxillary artery; lesser part from the greater palatine | Large vessel in the lateral wall may bleed `[CCP p1190-p1191]` |
+| **Arteries** | Superior alveolar branches (anterior, middle, posterior) of the maxillary artery; lesser part from the greater palatine | Large vessel in the lateral wall may bleed `[CCP p1190-1191]` |
 | **Veins** | Pterygoid plexus | `[CCP p1190]` |
 | **Nerves** | Superior alveolar branches of the maxillary nerve | `[CCP p1190]` |"""
             },
@@ -147,7 +147,7 @@ Source: Box 78-1 `[CCP p1189]`."""
         "viva_questions": [
             "What is the primary indication for sinus elevation? (Answer: Posterior maxillary bone height less than 10 mm [CCP p1189].)",
             "Who first described sinus grafting for an implant? (Answer: Boyne and James, 1980 [CCP p1188].)",
-            "What did the 1996 Consensus Conference conclude? (Answer: Sinus grafting with implants is highly predictable and bone substitutes are effective [CCP p1188-p1189].)",
+            "What did the 1996 Consensus Conference conclude? (Answer: Sinus grafting with implants is highly predictable and bone substitutes are effective [CCP p1188-1189].)",
             "Name four local contraindications. (Answer: Sinus tumor, sinus infection, severe chronic sinusitis, chronic topical steroid use [CCP p1189].)",
             "What is the shape of the maxillary sinus? (Answer: A pyramid with its base at the lateral nasal wall and apex in the zygomatic arch [CCP p1189].)",
             "What lines the sinus? (Answer: The schneiderian membrane, a ciliated respiratory mucosa [CCP p1189].)",
@@ -169,7 +169,7 @@ Source: Box 78-1 `[CCP p1189]`."""
         "category": "Implants",
         "reading_time": "10 min read",
         "key_points": [
-            "Four entries: superior lateral (Caldwell-Luc), middle lateral, inferior lateral, crestal (CCP p1190-p1191).",
+            "Four entries: superior lateral (Caldwell-Luc), middle lateral, inferior lateral, crestal (CCP p1190-1191).",
             "Osteotome technique: native height more than 7 mm and less than 10 mm (CCP p1191).",
             "Drill to 2 to 3 mm from the floor, then fracture it inward with graft and osteotomes (CCP p1191).",
             "Average crestal gain 3.8 mm; use the lateral window for more than about 4 mm (CCP p1191).",
@@ -201,7 +201,7 @@ Source: Box 78-1 `[CCP p1189]`."""
             },
             {
                 "title": "2. Four Entries to the Sinus",
-                "content": """| Approach | Position (CCP p1190-p1191) |
+                "content": """| Approach | Position (CCP p1190-1191) |
 |---|---|
 | **Superior lateral wall, "Caldwell-Luc"** | Just anterior to the zygomatic arch |
 | **Middle lateral wall** | Midway between alveolar ridge and zygomatic arch |
@@ -244,7 +244,7 @@ Source: Box 78-1 `[CCP p1189]`."""
             },
             {
                 "title": "5. Complications",
-                "content": """| Complication | Facts | Prevention or treatment (CCP p1196-p1197) |
+                "content": """| Complication | Facts | Prevention or treatment (CCP p1196-1197) |
 |---|---|---|
 | **Membrane perforation** | Up to **60%**; depends on anatomy, skill and **septa** | Small: **resorbable membrane** over the hole, careful packing. Extensive: **abort**, close, try later |
 | **Bleeding** | Vascular membrane; worse if an **intraosseous artery** is cut | Find large channels on CT or CBCT; keep **bone wax and topical hemostatics** ready |
@@ -286,7 +286,7 @@ Source: Box 78-1 `[CCP p1189]`."""
         ],
         "must_draw": "Crestal osteotome lift beside a lateral window lift with the bony wall turned in as the new roof.",
         "viva_questions": [
-            "Name the four entries to the sinus. (Answer: Superior lateral, middle lateral, inferior lateral and crestal [CCP p1190-p1191].)",
+            "Name the four entries to the sinus. (Answer: Superior lateral, middle lateral, inferior lateral and crestal [CCP p1190-1191].)",
             "Where is the Caldwell-Luc opening? (Answer: Superior lateral wall, just anterior to the zygomatic arch [CCP p1190].)",
             "What native bone height suits osteotomes? (Answer: More than 7 mm and less than 10 mm [CCP p1191].)",
             "How close to the floor is the site drilled? (Answer: About 2 to 3 mm [CCP p1191].)",
@@ -404,7 +404,7 @@ Source: Box 78-1 `[CCP p1189]`."""
                     ["**Donor site**", "Usually needed", "Not needed"],
                     ["**Crest**", "Regenerated bone", "Native bone"],
                     ["**Horizontal gain**", "Possible", "Limited, one direction"],
-                    ["**Source**", "CCP p1197-p1198", "CCP p1199"]
+                    ["**Source**", "CCP p1197-1198", "CCP p1199"]
                 ]
             },
             {

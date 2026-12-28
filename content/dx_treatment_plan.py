@@ -27,7 +27,7 @@ CHAPTERS = [
             "Success is measured in years of healthy function, not in number of teeth kept (CCP p666).",
             "Extract a tooth if painfully mobile, a source of acute abscesses during therapy, or of no use in the plan (CCP p667).",
             "A tooth may be kept temporarily for posterior stops or anterior esthetics (CCP p667).",
-            "Tell the patient the diagnosis plainly, start positively and present one plan (CCP p667-p668)."
+            "Tell the patient the diagnosis plainly, start positively and present one plan (CCP p667-668)."
         ],
         "clinical_pearl": "Open the conversation with the teeth you can keep, not the ones you must take out. A list of extractions confirms the patient's fear that the mouth is hopeless (CCP p668).",
         "sections": [
@@ -45,7 +45,7 @@ CHAPTERS = [
 1. Total treatment. (Predicted)
 2. How is a treatment plan explained to the patient? (Predicted)
 
-### Printed Multiple Choice Questions (ECP p334-p335)
+### Printed Multiple Choice Questions (ECP p334-335)
 
 - **MCQ 1:** The tissue response to oral hygiene is best assessed by **reduced tendency to bleed on probing the gingival margin** (key c).
 - **MCQ 2:** Pocket depth 5 mm with recession 3 mm: loss of attachment **8 mm** (key a).
@@ -110,13 +110,13 @@ CHAPTERS = [
             },
             {
                 "title": "5. Explaining the Plan to the Patient",
-                "content": """`[CCP p667-p668]`
+                "content": """`[CCP p667-668]`
 
 - **Be specific:** "You have gingivitis" or "You have periodontitis," then explain it, its treatment and prognosis. Avoid "trouble with your gums."
 - **Begin positively:** talk about teeth that can be kept. Do not dwell on loose ones.
 - **Present the plan as a unit:** not separate items to choose from. Restorations matter as much as removing pockets.
 
-**Why doing nothing is unwise** `[CCP p668-p669]`
+**Why doing nothing is unwise** `[CCP p668-669]`
 
 1. Periodontal disease is an **infection** and a risk factor for stroke, cardiovascular disease, pulmonary disease, diabetes and premature low-birth-weight babies, in some cases as dangerous as **smoking**.
 2. Restorations or bridges on **untreated** teeth are not feasible.
@@ -132,7 +132,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Must-Draw Diagram: Keep, Keep for Now, or Extract",
-                "content": """Draw three columns with one tooth each: retain, retain temporarily, extract `[CCP p666-p667]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw three columns with one tooth each: retain, retain temporarily, extract `[CCP p666-667]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -153,7 +153,7 @@ CHAPTERS = [
                     ["**Diagnosis**", "You have periodontitis", "You have trouble with your gums"],
                     ["**Opening**", "Teeth that can be kept", "Teeth to be extracted"],
                     ["**Plan**", "One unit", "Gums now, restorations later"],
-                    ["**Source**", "CCP p667-p668", "CCP p667-p668"]
+                    ["**Source**", "CCP p667-668", "CCP p667-668"]
                 ]
             }
         ],
@@ -183,7 +183,7 @@ CHAPTERS = [
         "reading_time": "9 min read",
         "key_points": [
             "Preliminary phase: emergencies and extraction of hopeless teeth (CCP p668; ECP p333).",
-            "Phase I is nonsurgical or etiotropic: it removes the causes (CCP p667-p668; ECP p333).",
+            "Phase I is nonsurgical or etiotropic: it removes the causes (CCP p667-668; ECP p333).",
             "Phase II is surgical, including implants and endodontic therapy (CCP p668).",
             "Phase III is restorative: final restorations and prostheses (CCP p668; ECP p334).",
             "Phase IV is maintenance (CCP p668; ECP p334).",
@@ -238,7 +238,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Phase II: Surgical",
-                "content": """CCP: periodontal therapy including **implants**; **endodontic therapy** `[CCP p668]`. ECP lists the procedures `[ECP p333-p334]`:
+                "content": """CCP: periodontal therapy including **implants**; **endodontic therapy** `[CCP p668]`. ECP lists the procedures `[ECP p333-334]`:
 
 | Group | Procedures |
 |---|---|
@@ -255,7 +255,7 @@ CHAPTERS = [
                 "content": """`[CCP p668; ECP p334]`
 
 - Final restorations; fixed and removable prostheses; evaluation of response to restorative procedures; periodontal examination.
-- CCP's box prints "Phase II Therapy" for this phase; its text calls it **Phase III** `[CCP p667-p668]`."""
+- CCP's box prints "Phase II Therapy" for this phase; its text calls it **Phase III** `[CCP p667-668]`."""
             },
             {
                 "title": "6. Phase IV: Maintenance",
@@ -304,7 +304,7 @@ CHAPTERS = [
                     ["**Other name**", "Nonsurgical, etiotropic", "Surgical"],
                     ["**Aim**", "Remove causes", "Repair and improve tissues, rebuild lost structures"],
                     ["**Includes**", "Scaling, root planing, plaque control", "Flaps, grafts, implants"],
-                    ["**Source**", "CCP p667-p668; ECP p333", "CCP p667-p668; ECP p333-p334"]
+                    ["**Source**", "CCP p667-668; ECP p333", "CCP p667-668; ECP p333-334"]
                 ]
             },
             {
@@ -314,15 +314,15 @@ CHAPTERS = [
                     ["**Name**", "Restorative", "Maintenance"],
                     ["**Work**", "Final restorations, prostheses", "Periodic rechecking"],
                     ["**Starts**", "After surgery, during maintenance", "Immediately after Phase I"],
-                    ["**Source**", "CCP p667-p668; ECP p334", "CCP p667-p668; ECP p334"]
+                    ["**Source**", "CCP p667-668; ECP p334", "CCP p667-668; ECP p334"]
                 ]
             }
         ],
         "must_draw": "Emergency, nonsurgical, maintenance, with surgical and restorative phases linked by two-way arrows.",
         "viva_questions": [
-            "Name the phases of periodontal therapy. (Answer: Preliminary, nonsurgical, surgical, restorative and maintenance [CCP p668; ECP p333-p334].)",
+            "Name the phases of periodontal therapy. (Answer: Preliminary, nonsurgical, surgical, restorative and maintenance [CCP p668; ECP p333-334].)",
             "What is the etiotropic phase? (Answer: Phase I, nonsurgical therapy aimed at the causes [CCP p667; ECP p333].)",
-            "Which phase follows Phase I? (Answer: Phase IV, maintenance [CCP p667-p668; ECP p334].)",
+            "Which phase follows Phase I? (Answer: Phase IV, maintenance [CCP p667-668; ECP p334].)",
             "Which phase includes implant placement? (Answer: Phase II, surgical [CCP p668; ECP p334].)",
             "Which phase includes final restorations? (Answer: Phase III [CCP p668; ECP p334].)",
             "In which phase is occlusal therapy done? (Answer: Phase I [CCP p668; ECP p333].)",
@@ -333,7 +333,7 @@ CHAPTERS = [
             "What are the objectives of reevaluation? (Answer: Assess tissue response and compliance, and plan further therapy [ECP p334].)",
             "Where does crown lengthening belong? (Answer: Preprosthetic surgery, Phase II [ECP p334].)",
             "What does successful Phase I therapy do? (Answer: It stops progression of dental and periodontal disease [CCP p667].)",
-            "Give the treatment sequence for a case. (Printed case question, ECP Ch 55.) (Answer: Preliminary or emergency, Phase I etiotropic, evaluation, Phase II surgical, Phase III restorative, Phase IV maintenance [ECP p566-p567].)"
+            "Give the treatment sequence for a case. (Printed case question, ECP Ch 55.) (Answer: Preliminary or emergency, Phase I etiotropic, evaluation, Phase II surgical, Phase III restorative, Phase IV maintenance [ECP p566-567].)"
         ]
     }
 ]

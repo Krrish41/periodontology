@@ -21,7 +21,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Bone destruction is responsible for tooth loss; alveolar bone height and density are held by an equilibrium between formation and resorption (CCP Reference, p492; ECP Reference, p266).",
+            "Bone destruction is responsible for tooth loss; alveolar bone height and density are held by an equilibrium between formation and resorption (CCP p492; ECP p266).",
             "The level of bone reflects past pathologic experience; pocket-wall soft tissue reflects the present: bone loss does not necessarily match pocket depth, ulceration or pus (CCP p492).",
             "Most common cause of bone destruction: extension of inflammation from the marginal gingiva; the inflammatory invasion of the bone surface marks the transition from gingivitis to periodontitis (CCP p492; ECP p267).",
             "Interproximal pathway: gingiva to bone (through vessel channels in the septal crest) to PDL, or less commonly gingiva directly to PDL; facial and lingual: along the outer periosteum into bone (CCP p493; ECP p267).",
@@ -90,7 +90,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Pathway of Spread and Histopathology",
-                "content": """**Pathways of inflammation (CCP Figure 28-4; ECP)** `[CCP p493-p495; ECP p267]`
+                "content": """**Pathways of inflammation (CCP Figure 28-4; ECP)** `[CCP p493-495; ECP p267]`
 
 | Region | Pathway |
 |---|---|
@@ -209,12 +209,12 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
         "category": "Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Bone destruction factors are bacterial and host mediated: plaque products induce osteoclast differentiation and act on osteoblasts, reducing their action and number (CCP Reference, p496).",
+            "Bone destruction factors are bacterial and host mediated: plaque products induce osteoclast differentiation and act on osteoblasts, reducing their action and number (CCP p496).",
             "Host mediators in vitro: prostaglandins and precursors, IL-1 alpha and beta, TNF-alpha; PGE2 over a bone surface induces resorption with few osteoclasts (CCP p497).",
             "NSAIDs (flurbiprofen, ibuprofen) inhibit PGE2, slowing bone loss in dogs and humans; the effect rebounds 6 months after stopping (CCP p497).",
             "Bone formation also occurs next to active resorption: buttressing bone formation; bone loss results from predominance of resorption over formation (CCP p497).",
-            "ECP: three events: osteoblast stimulation, osteoclast formation and activation (RANK/RANKL/OPG), osteoclastic resorption in two extracellular steps (ECP Reference, p269-p272).",
-            "ECP plaque-product pathways: direct action on progenitors, direct noncellular action on bone, gingival cell mediators, direct chemical action, cofactors (ECP p268-p269).",
+            "ECP: three events: osteoblast stimulation, osteoclast formation and activation (RANK/RANKL/OPG), osteoclastic resorption in two extracellular steps (ECP p269-272).",
+            "ECP plaque-product pathways: direct action on progenitors, direct noncellular action on bone, gingival cell mediators, direct chemical action, cofactors (ECP p268-269).",
             "Osteoprotegerin is a decoy receptor that blocks osteoclast formation (ECP p270, p268).",
             "Aim of therapy: eliminate inflammation so constructive tendencies predominate (CCP p497)."
         ],
@@ -262,7 +262,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
             },
             {
                 "title": "3. CCP: Bacterial and Host Mechanisms of Bone Destruction",
-                "content": """**Bacterial and host mediated** `[CCP p496-p497]`
+                "content": """**Bacterial and host mediated** `[CCP p496-497]`
 
 - Plaque products induce **differentiation of bone progenitor cells into osteoclasts** and stimulate gingival cells to release mediators with the same effect.
 - Plaque products and inflammatory mediators can act **directly on osteoblasts or progenitors**, **inhibiting their action and reducing their numbers**.
@@ -276,9 +276,9 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
             },
             {
                 "title": "4. ECP: Local Factors, Plaque Pathways and the Two Cell Types",
-                "content": """**Local factors responsible for bone destruction** `[ECP p266-p267]`: chronic gingival inflammation, trauma from occlusion, or both. Chronic gingival inflammation is the most common cause.
+                "content": """**Local factors responsible for bone destruction** `[ECP p266-267]`: chronic gingival inflammation, trauma from occlusion, or both. Chronic gingival inflammation is the most common cause.
 
-**Hausmann: possible pathways by which plaque causes destruction** `[ECP p267-p269]`
+**Hausmann: possible pathways by which plaque causes destruction** `[ECP p267-269]`
 
 1. Direct action of **plaque products on bone progenitor cells** to release osteoclasts.
 2. Plaque products act **directly on bone**, destroying it through a **noncellular mechanism**.
@@ -297,14 +297,14 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 - **Local factors:** prostaglandins, leukotrienes, cytokines.
 - **Systemic factors:** parathormone (PTH), vitamin D3.
 
-**Second event** `[ECP p269-p270]`: stimulated osteoblasts, through secondary messenger systems, secrete factors that **prepare the bone for osteoclastic resorption** and **stimulate osteoclast development**.
+**Second event** `[ECP p269-270]`: stimulated osteoblasts, through secondary messenger systems, secrete factors that **prepare the bone for osteoclastic resorption** and **stimulate osteoclast development**.
 
 - Precursor cells form from **stem cells in the bone marrow**, migrate to the bone surface and remain **preosteoclasts** until stimulated; osteoblasts promote osteoclast formation by cytokines and cell-to-cell contact.
 - Osteoblasts, lymphocytes and macrophages secrete **GM-CSF, M-CSF and IL-6**; with **IL-3** these stimulate development of marrow precursors.
 - **RANK/RANKL/OPG axis:** **RANK** is on osteoclasts and is activated by **RANKL**, a cell-surface protein on osteoblasts; **OPG** is a **decoy receptor** and natural inhibitor. These cytokines regulate bone remodeling; imbalance may switch from physiologic state to enhanced resorption or formation. **RANKL from lymphocytes and macrophages** stimulates differentiation and maturation of preosteoclasts into functioning osteoclasts.
 - Stimulated osteoblasts secrete **activation factor** (activates mature osteoclasts), **procollagenase** and **plasminogen activator**. Plasminogen activator generates **plasmin** from plasminogen, which activates procollagenase; this removes **non-mineralized bone covering the surface** before osteoclastic resorption.
 
-**Third event: osteoclastic resorption** `[ECP p270-p272]`: two steps, both **extracellular**.
+**Third event: osteoclastic resorption** `[ECP p270-272]`: two steps, both **extracellular**.
 
 | Step | What happens |
 |---|---|
@@ -343,7 +343,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 |---|---|
 | Inflammatory mediators: prostaglandin (PGE2), leukotrienes, heparin, thrombin, bradykinin. Cytokines: IL-1, IL-6, TNF, transforming growth factor-beta, platelet-derived growth factor | Lipopolysaccharides (LPS), lipoteichoic acid (LTA), capsular and surface associated material, peptidoglycan, muramyl dipeptide, lipoprotein |
 
-**Pharmacological agents** `[ECP p272-p273]`: prostaglandins and precursors and osteoclast activating factors are present in inflamed gingiva; **complement** can induce resorption by enhancing prostaglandin synthesis; prostaglandins are synthesized from fatty acid precursors such as **arachidonic acid**, controlled by the **cyclooxygenase pathway**."""
+**Pharmacological agents** `[ECP p272-273]`: prostaglandins and precursors and osteoclast activating factors are present in inflamed gingiva; **complement** can induce resorption by enhancing prostaglandin synthesis; prostaglandins are synthesized from fatty acid precursors such as **arachidonic acid**, controlled by the **cyclooxygenase pathway**."""
             },
             {
                 "title": "7. Bone Formation in Periodontal Disease (CCP)",
@@ -359,14 +359,14 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 - Host mediators: PGs, IL-1 alpha and beta, TNF-alpha `[CCP p497]`.
 - NSAIDs: flurbiprofen, ibuprofen; rebound at 6 months `[CCP p497]`.
 - RANK on osteoclast; RANKL on osteoblast, T cells; OPG decoy `[ECP p270]`.
-- Osteoclast steps: acidify (carbonic anhydrase, proton pump), then cysteine proteases (cathepsin B, L, K) and MMPs `[ECP p270-p272]`.
+- Osteoclast steps: acidify (carbonic anhydrase, proton pump), then cysteine proteases (cathepsin B, L, K) and MMPs `[ECP p270-272]`.
 - Plasminogen activator, plasmin, procollagenase remove unmineralized bone `[ECP p270]`.
 - Estrogen, androgen, calcitonin and OPG inhibit resorption `[ECP p268]`.
 - Buttressing bone: reinforcing bone formation next to resorption `[CCP p497]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: RANK, RANKL and OPG Axis with Osteoclastic Resorption",
-                "content": "Draw an osteoblast carrying RANKL, a preosteoclast carrying RANK, OPG as the decoy receptor, then the sequence of attachment, ruffled border, acid secretion, cathepsin and metalloproteinase action `[ECP p270-p272 Figs 24.3 to 24.6; Flowchart 24.2]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw an osteoblast carrying RANKL, a preosteoclast carrying RANK, OPG as the decoy receptor, then the sequence of attachment, ruffled border, acid secretion, cathepsin and metalloproteinase action `[ECP p270-272 Figs 24.3 to 24.6; Flowchart 24.2]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -386,7 +386,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
                     ["**Process**", "Solubilization of the mineral phase", "Dissolution of the organic matrix"],
                     ["**Agents**", "Hydrogen ions via electrogenic transport; carbonic anhydrase", "ROS, cysteine proteases (cathepsin B, L, K), metalloproteinases"],
                     ["**Site**", "Extracellular, under the ruffled border", "Extracellular"],
-                    ["**Source**", "ECP p270-p271", "ECP p271-p272"]
+                    ["**Source**", "ECP p270-271", "ECP p271-272"]
                 ]
             }
         ],
@@ -408,7 +408,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
             "What is OPG? (Answer: Decoy receptor, natural inhibitor of resorption [ECP p270].)",
             "What does plasmin do? (Answer: Activates procollagenase, which removes non-mineralized bone before resorption [ECP p270].)",
             "What is the ruffled border? (Answer: Highly specialized cytoplasmic infolding of the osteoclast membrane with podosomes [ECP p270].)",
-            "How is mineral solubilized? (Answer: Hydrogen ion secretion regulated by carbonic anhydrase [ECP p270-p271].)",
+            "How is mineral solubilized? (Answer: Hydrogen ion secretion regulated by carbonic anhydrase [ECP p270-271].)",
             "Which cathepsins? (Answer: B, L and K, from lysosomal cysteine proteases [ECP p272].)",
             "Bacterial factors in Table 24.2? (Answer: LPS, LTA, capsular and surface material, peptidoglycan, muramyl dipeptide, lipoprotein [ECP p270].)",
             "Which hormones inhibit resorption? (Answer: Calcitonin, estrogen, androgen [ECP p268].)",
@@ -424,7 +424,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
         "category": "Periodontal Diseases",
         "reading_time": "9 min read",
         "key_points": [
-            "Trauma from occlusion alone: increased compression and tension of the PDL, increased osteoclasis, necrosis of PDL and bone; reversible if forces are removed; persistent trauma gives funnel-shaped widening of the crestal PDL and angular crest (CCP Reference, p497-p498; ECP Reference, p269).",
+            "Trauma from occlusion alone: increased compression and tension of the PDL, increased osteoclasis, necrosis of PDL and bone; reversible if forces are removed; persistent trauma gives funnel-shaped widening of the crestal PDL and angular crest (CCP p497-498; ECP p269).",
             "With inflammation, trauma from occlusion aggravates bone destruction and gives bizarre bone patterns (CCP p498).",
             "Glickman's bone factor: all periodontal disease has a systemic component; its nature, not presence, influences severity (CCP p498).",
             "Osteoporosis: shared risk factors with periodontitis; relationship suggested (Groen et al., 1968) but final proof lacking; skeletal disorders (hyperparathyroidism, leukemia, Langerhans cell histiocytosis) may cause bone loss (CCP p498).",
@@ -433,7 +433,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
             "Buttressing bone formation: central (within the jaw) or peripheral (external, giving lipping) (CCP p499).",
             "Food impaction: usually a complicating factor rather than the cause; aggressive periodontitis: vertical loss around first molars (CCP p499)."
         ],
-        "clinical_pearl": "Thin facial or lingual plates cannot support angular defects because they have little or no cancellous bone between the cortical layers: the whole crest is destroyed and height is reduced, giving horizontal loss (CCP p498; ECP p273-p274).",
+        "clinical_pearl": "Thin facial or lingual plates cannot support angular defects because they have little or no cancellous bone between the cortical layers: the whole crest is destroyed and height is reduced, giving horizontal loss (CCP p498; ECP p273-274).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
@@ -481,10 +481,10 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
             {
                 "title": "3. Bone Destruction Caused by Trauma from Occlusion",
                 "content": """- Trauma from occlusion can produce bone destruction **in the absence or presence of inflammation** (see CCP Chapter 29) `[CCP p497]`.
-- **Without inflammation:** from increased **compression and tension of the PDL** and increased **osteoclasis of alveolar bone**, to **necrosis of PDL and bone** and resorption of bone and tooth structure `[CCP p497-p498; ECP p269]`.
+- **Without inflammation:** from increased **compression and tension of the PDL** and increased **osteoclasis of alveolar bone**, to **necrosis of PDL and bone** and resorption of bone and tooth structure `[CCP p497-498; ECP p269]`.
 - **Reversible** if the offending forces are removed; **persistent trauma** produces **funnel-shaped widening of the crestal PDL** with resorption of adjacent bone, which may give the bony crest an **angular shape**: adaptation that cushions force but may weaken tooth support and cause **mobility** `[CCP p498]`. ECP: persistent trauma results in funnel-shaped bony defects.
 - **With inflammation:** trauma aggravates the destruction and gives **bizarre bone patterns** `[CCP p498]`.
-- Trauma may also decide the **dimension and shape** of deformities: thickened cervical bone margin, or changed morphology (angular defects, buttressing bone) on which inflammation is later superimposed `[CCP p498-p499]`.
+- Trauma may also decide the **dimension and shape** of deformities: thickened cervical bone margin, or changed morphology (angular defects, buttressing bone) on which inflammation is later superimposed `[CCP p498-499]`.
 - MCQ: bone loss with trauma from occlusion is **vertical** (b); with increased occlusal forces cancellous trabeculae **increase in number** (a) `[ECP p277]`."""
             },
             {
@@ -508,7 +508,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 | Root position within the alveolar process | -- |
 | Proximity with another tooth surface | -- |
 
-**Thin plates:** angular defects **cannot form** in thin facial or lingual plates; the entire crest is destroyed and height is reduced (Figure 28-10) `[CCP p498; ECP p273-p274]`.
+**Thin plates:** angular defects **cannot form** in thin facial or lingual plates; the entire crest is destroyed and height is reduced (Figure 28-10) `[CCP p498; ECP p273-274]`.
 
 **Exostoses** `[CCP p498]`: outgrowths of varied size and shape; palatal exostoses in **40% of human skulls**; may be small nodules, large nodules, sharp ridges, spike-like projections or combinations (Figure 28-11); rarely develop after **free gingival grafts**.
 
@@ -550,13 +550,13 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
                 "rows": [
                     ["**Change**", "Compression and tension of PDL, osteoclasis, necrosis; funnel-shaped crestal widening if persistent", "Aggravated destruction; bizarre bone patterns"],
                     ["**Reversibility**", "Reversible if forces removed", "Depends on removing inflammation and forces"],
-                    ["**Source**", "CCP p497-p498", "CCP p498"]
+                    ["**Source**", "CCP p497-498", "CCP p498"]
                 ]
             }
         ],
         "must_draw": "Effect of facial plate thickness on pattern of bone loss: thin plate gives horizontal loss, thick plate allows vertical loss, buttressing gives lipping.",
         "viva_questions": [
-            "What does trauma from occlusion alone do to bone? (Answer: Compression and tension of PDL, osteoclasis, possible necrosis; reversible [CCP p497-p498].)",
+            "What does trauma from occlusion alone do to bone? (Answer: Compression and tension of PDL, osteoclasis, possible necrosis; reversible [CCP p497-498].)",
             "What does persistent trauma do? (Answer: Funnel-shaped widening of the crestal PDL and angular crest [CCP p498].)",
             "Trauma with inflammation? (Answer: Aggravates destruction, bizarre bone patterns [CCP p498].)",
             "Who proposed a systemic component in all periodontal disease? (Answer: Glickman, early 1950s [CCP p498].)",
@@ -585,16 +585,16 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Horizontal bone loss is the most common pattern: height reduced, margin roughly perpendicular to the tooth (CCP Reference, p499; ECP Reference, p274).",
+            "Horizontal bone loss is the most common pattern: height reduced, margin roughly perpendicular to the tooth (CCP p499; ECP p274).",
             "Vertical (angular) defects run obliquely, leaving a trough alongside the root with the base apical to surrounding bone; intrabony pockets always have an underlying angular defect (CCP p500).",
-            "Classified by number of walls: one (hemiseptum), two, three (intrabony), and combined (more walls apically than occlusally) (CCP p500-p502; ECP p274).",
+            "Classified by number of walls: one (hemiseptum), two, three (intrabony), and combined (more walls apically than occlusally) (CCP p500-502; ECP p274).",
             "Surgical exposure is the only sure way to determine defect configuration; radiographs are not reliable and facial and lingual defects are not seen (CCP p500; ECP p273).",
             "Vertical defects increase with age; about 60% of persons with interdental angular defects have a single defect; three-wall defects most common on mesial surfaces of molars (CCP p500, p502).",
             "Craters: concavities in the interdental crest between facial and lingual walls, 35.2% of all defects and 62% of mandibular defects, twice as common in posterior segments (CCP p502).",
             "Other patterns: bulbous contours (more in maxilla), reversed architecture (more in maxilla), ledges (CCP p502).",
             "ECP classifications: Goldman and Cohen (1958), Glickman (1964), Prichard (1967) (ECP p276)."
         ],
-        "clinical_pearl": "Defect shape decides treatment: the number of osseous walls remaining is the classification most helpful in judging the likelihood of repair after periodontal treatment (ECP MCQ answer b, ECP p276-p277), and only surgical exposure shows it (CCP p500).",
+        "clinical_pearl": "Defect shape decides treatment: the number of osseous walls remaining is the classification most helpful in judging the likelihood of repair after periodontal treatment (ECP MCQ answer b, ECP p276-277), and only surgical exposure shows it (CCP p500).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
@@ -668,7 +668,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 
 **Relation to pockets** `[CCP p500; ECP p274]`: most angular defects have accompanying intrabony pockets; **intrabony pockets always have an underlying angular defect**.
 
-**Classification by number of osseous walls** `[CCP p500-p502; ECP p274]`
+**Classification by number of osseous walls** `[CCP p500-502; ECP p274]`
 
 | Type | Description |
 |---|---|
@@ -679,7 +679,7 @@ ECP adds a fourth item in its list: **presence of antibodies** `[ECP p273]`. Bot
 
 (CCP's text cites "Figure 23-20" for the combined defect; the figure is 28-20 on p502.)
 
-**Features** `[CCP p500-p502]`
+**Features** `[CCP p500-502]`
 
 - Interdental vertical defects can generally be seen on radiographs, but thick bony plates may obscure them; **facial, lingual and palatal defects are not visible**; **surgical exposure** is the only sure way.
 - **Vertical defects increase with age**; about **60%** of persons with interdental angular defects have only **a single defect**.
@@ -729,7 +729,7 @@ CCP gives defect proportions rather than author classifications (craters 35.2% a
             },
             {
                 "title": "9. Must-Draw Diagram: Types of Osseous Defects",
-                "content": "Draw horizontal loss, a one-wall (hemiseptum), two-wall and three-wall defect, a combined defect, a crater (faciolingual section between lower molars), and reversed architecture `[CCP p499-p502 Figures 28-13 to 28-22; ECP Figs 24.9A to D, 24.10]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw horizontal loss, a one-wall (hemiseptum), two-wall and three-wall defect, a combined defect, a crater (faciolingual section between lower molars), and reversed architecture `[CCP p499-502 Figures 28-13 to 28-22; ECP Figs 24.9A to D, 24.10]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -751,7 +751,7 @@ CCP gives defect proportions rather than author classifications (craters 35.2% a
                     ["**Walls**", "One", "Two", "Three"],
                     ["**Example**", "Distal wall only (lateral incisor)", "Distal and lingual (Figure 28-16B)", "Distal, lingual, facial (Figure 28-16A)"],
                     ["**Typical site**", "-", "Interdental (circumferential)", "Mesial of upper and lower molars"],
-                    ["**Source**", "CCP p500-p502", "CCP p500-p502", "CCP p502; ECP p274"]
+                    ["**Source**", "CCP p500-502", "CCP p500-502", "CCP p502; ECP p274"]
                 ]
             }
         ],
@@ -790,13 +790,13 @@ CCP gives defect proportions rather than author classifications (craters 35.2% a
         "category": "Periodontal Diseases",
         "reading_time": "9 min read",
         "key_points": [
-            "Furcation involvement = invasion of the bifurcation and trifurcation of multirooted teeth by periodontal disease (CCP Reference, p502; ECP Reference, p275).",
+            "Furcation involvement = invasion of the bifurcation and trifurcation of multirooted teeth by periodontal disease (CCP p502; ECP p275).",
             "CCP grades: I incipient bone loss; II partial bone loss (cul-de-sac); III total through-and-through loss; IV as III with recession exposing the furcation (CCP p503).",
             "Prevalence unclear: mandibular first molars most common and maxillary premolars least (CCP, ECP); other studies higher in upper molars; increases with age (CCP p502).",
             "Microscopically no unique features: a phase in the rootward extension of the pocket; plaque and calculus occupy the denuded furcation (CCP p503).",
-            "Contributing factors: trauma from occlusion (controversial), enamel projections (about 13% of multirooted teeth), furcation close to CEJ (about 75% of cases), accessory pulpal canals (CCP p503-p504).",
+            "Contributing factors: trauma from occlusion (controversial), enamel projections (about 13% of multirooted teeth), furcation close to CEJ (about 75% of cases), accessory pulpal canals (CCP p503-504).",
             "Accessory canals to the furcation: 36% maxillary first molars, 12% maxillary second molars, 32% mandibular first molars, 24% mandibular second molars (CCP p504).",
-            "Diagnosis: blunt probe with warm air blast (CCP) or Nabers probe (ECP); radiographs can be obscured (CCP p502-p504; ECP p275).",
+            "Diagnosis: blunt probe with warm air blast (CCP) or Nabers probe (ECP); radiographs can be obscured (CCP p502-504; ECP p275).",
             "Probe horizontally and vertically around each root and the crater to get the vertical component (CCP p503)."
         ],
         "clinical_pearl": "Suspect pulpal involvement when furcation disease is present but mesial and distal bone keep their normal height: accessory canals connecting pulp chamber floor to the furcation may carry pulpal inflammation there (CCP p504).",
@@ -844,7 +844,7 @@ CCP gives defect proportions rather than author classifications (craters 35.2% a
                 "title": "3. Prevalence, Clinical Detection and Classification",
                 "content": """**Prevalence** `[CCP p502; ECP p275]`: not clear. Some reports: **mandibular first molars** most common and **maxillary premolars** least common (ECP states this directly); other studies found higher prevalence in **upper molars**. The number of involvements **increases with age**.
 
-**Detection** `[CCP p502-p503]`: the denuded furcation may be visible or **covered by the pocket wall**; extent is determined by exploration with a **blunt probe** with a simultaneous **blast of warm air** for visualization (Figure 28-24). ECP: careful probing with a **Nabers probe** `[ECP p275]`.
+**Detection** `[CCP p502-503]`: the denuded furcation may be visible or **covered by the pocket wall**; extent is determined by exploration with a **blunt probe** with a simultaneous **blast of warm air** for visualization (Figure 28-24). ECP: careful probing with a **Nabers probe** `[ECP p275]`.
 
 **Grades (CCP)** `[CCP p503]`
 
@@ -876,7 +876,7 @@ ECP shows a **grade II** involvement in its figure of mandibular first and secon
 |---|---|---|
 | Plaque | Same etiology as progressive periodontal disease | CCP p503 |
 | Trauma from occlusion | **Controversial**: some assign a key role (furcations sensitive to excessive forces); others say plaque inflammation and edema extrude the tooth, which then becomes traumatized and sensitive; suspected when there are craterlike or angular defects, especially when destruction is **localized to one root** | CCP p503; ECP p275 |
-| Enamel projections into the furcation | In about **13%** of multirooted teeth | CCP p503-p504; ECP p275 |
+| Enamel projections into the furcation | In about **13%** of multirooted teeth | CCP p503-504; ECP p275 |
 | Proximity of the furcation to the CEJ | In about **75%** of furcation-involvement cases | CCP p504 |
 | Accessory pulpal canals | May extend pulpal inflammation to the furcation; explore when mesial and distal bone retain normal height | CCP p504; ECP p275 |
 
@@ -895,7 +895,7 @@ ECP shows a **grade II** involvement in its figure of mandibular first and secon
                 "title": "6. Viva Pearls & Rapid Review",
                 "content": """- Grades I to IV; II = cul-de-sac; III = through-and-through; IV = with recession `[CCP p503]`.
 - Commonest: mandibular first molar; rarest: maxillary premolars `[ECP p275]`.
-- Enamel projections 13%; furcation near CEJ 75% `[CCP p503-p504]`.
+- Enamel projections 13%; furcation near CEJ 75% `[CCP p503-504]`.
 - Accessory canals: 36%, 12%, 32%, 24% `[CCP p504]`.
 - Probe horizontally and vertically; craters common `[CCP p503]`.
 - Nabers probe (ECP); blunt probe with warm air (CCP) `[CCP p502; ECP p275]`.
@@ -942,7 +942,7 @@ ECP shows a **grade II** involvement in its figure of mandibular first and secon
             "Bone patterns in furcation? (Answer: Horizontal or angular around each root; interradicular crater common [CCP p503].)",
             "How should probing be done? (Answer: Horizontally and vertically around each root and in the crater [CCP p503].)",
             "Role of trauma from occlusion? (Answer: Controversial [CCP p503; ECP p275].)",
-            "Enamel projections prevalence? (Answer: About 13% of multirooted teeth [CCP p503-p504].)",
+            "Enamel projections prevalence? (Answer: About 13% of multirooted teeth [CCP p503-504].)",
             "Furcation near CEJ in what share of cases? (Answer: About 75% [CCP p504].)",
             "Accessory canal prevalence in maxillary first molars? (Answer: 36% [CCP p504].)",
             "In mandibular first molars? (Answer: 32% [CCP p504].)",

@@ -31,7 +31,7 @@ CHAPTERS = [
             "Single tooth: early problems were screw loosening and fracture, solved by wide implants and internal connection (CCP p1130).",
             "High smile line, thin tissue and high expectations make the hardest single-tooth case (CCP p1131)."
         ],
-        "clinical_pearl": "Look at the lip before promising a fixed bridge. A fixed implant prosthesis has no flange, so a patient with much ridge loss may look and speak better with an overdenture (CCP p1128-p1129).",
+        "clinical_pearl": "Look at the lip before promising a fixed bridge. A fixed implant prosthesis has no flange, so a patient with much ridge loss may look and speak better with an overdenture (CCP p1128-1129).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -59,7 +59,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Edentulous Patients",
-                "content": """| Design | Features (CCP p1128-p1129) | Limits |
+                "content": """| Design | Features (CCP p1128-1129) | Limits |
 |---|---|---|
 | **Fixed hybrid** (original fixed bone-anchored bridge) | **Five to six** implants in the anterior mandible or maxilla; denture teeth on a metal framework; **no flange**, wholly implant supported; **bilateral distal cantilevers** to premolars or first molars | Little **lip support**; air escapes under the framework: **phonetic** problems, worse in the maxilla |
 | **Ceramic-metal fixed bridge** | Emerges from the gingiva like natural teeth | Same lip support limit |
@@ -71,7 +71,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Partially Edentulous: Multiple Teeth",
-                "content": """`[CCP p1129-p1130]`
+                "content": """`[CCP p1129-1130]`
 
 **Advantages**
 
@@ -87,7 +87,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Single Tooth and Esthetic Cases",
-                "content": """`[CCP p1130-p1131]`
+                "content": """`[CCP p1130-1131]`
 
 - Much **more conservative** than cutting two teeth for a bridge; excellent success.
 - **Challenges:** screw loosening, and implant or component fracture, especially posteriorly where forces are higher.
@@ -154,13 +154,13 @@ CHAPTERS = [
         "category": "Implants",
         "reading_time": "11 min read",
         "key_points": [
-            "Order: chief complaint, medical history, dental history, intraoral examination, models, hard tissue, radiographs, soft tissue (CCP p1132-p1136).",
+            "Order: chief complaint, medical history, dental history, intraoral examination, models, hard tissue, radiographs, soft tissue (CCP p1132-1136).",
             "Patients judge success by comfort, function and appearance, so check expectations first (CCP p1133).",
             "For a 4 by 10 mm implant: bone 6 to 7 mm wide and 10 mm high, 12 mm in the posterior mandible (CCP p1134).",
             "Leave 1.0 to 1.5 mm of bone around all implant surfaces (CCP p1134).",
-            "Mesiodistal space: 7 mm for one standard implant, 14 mm for two (CCP p1134-p1135).",
+            "Mesiodistal space: 7 mm for one standard implant, 14 mm for two (CCP p1134-1135).",
             "Narrow 6 mm; wide 5.0 mm needs 8 mm and 6.0 mm needs 9 mm (CCP p1135).",
-            "Interocclusal space: 7 mm for an external hex implant (CCP p1134-p1135).",
+            "Interocclusal space: 7 mm for an external hex implant (CCP p1134-1135).",
             "Need for keratinized tissue around implants is still debated (CCP p1137)."
         ],
         "clinical_pearl": "Crown space is not root space. Roots can converge below a wide enough gap, and the reverse is also true, so take a radiograph before measuring only the crowns (CCP p1134).",
@@ -186,7 +186,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. General Evaluation",
-                "content": """`[CCP p1132-p1133]`
+                "content": """`[CCP p1132-1133]`
 
 - Review **medical history, medications and treatments**; ask about **clenching, grinding, tobacco, alcohol and drugs**; judge **motivation, understanding and compliance**. Doubtful behavior may call for a professional psychologic assessment.
 - Give a comprehensive plan with **several options**, including periodontal and restorative ones, and agree on it with the patient. It should show any need for ridge or sinus augmentation.
@@ -209,7 +209,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Intraoral Examination",
-                "content": """`[CCP p1133-p1134]`
+                "content": """`[CCP p1133-1134]`
 
 - Diagnose and treat **all oral lesions, especially infections, before** implant therapy.
 - Check habits, hygiene, dental and periodontal health, occlusion, jaw relation, temporomandibular joint and **ability to open wide**.
@@ -224,12 +224,12 @@ CHAPTERS = [
 | **Bone height** | **10 mm**; **12 mm** in the posterior mandible (safety over the nerve) | `[CCP p1134]` |
 | **Bone around the implant** | **1.0 to 1.5 mm** on all surfaces | `[CCP p1134]` |
 | **Narrow implant (3.25 mm)** between teeth | **6 mm** | `[CCP p1135]` |
-| **Standard (4.0 or 4.1 mm)** | **7 mm** | `[CCP p1134-p1135]` |
+| **Standard (4.0 or 4.1 mm)** | **7 mm** | `[CCP p1134-1135]` |
 | **Wide (5.0 mm)** | **8 mm** | `[CCP p1135]` |
-| **Wide (6.0 mm)** | **9 mm** | `[CCP p1134-p1135]` |
-| **Two standard implants** | **14 mm** (about 2 mm between tooth and implant and between implants) | `[CCP p1134-p1135]` |
+| **Wide (6.0 mm)** | **9 mm** | `[CCP p1134-1135]` |
+| **Two standard implants** | **14 mm** (about 2 mm between tooth and implant and between implants) | `[CCP p1134-1135]` |
 | **Two narrow implants** | **12 mm**, but smaller implants fracture more easily | `[CCP p1134]` |
-| **Interocclusal** (external hex, UCLA abutment) | **7 mm** for the restorative "stack" | `[CCP p1134-p1135]` |
+| **Interocclusal** (external hex, UCLA abutment) | **7 mm** for the restorative "stack" | `[CCP p1134-1135]` |
 
 - Between 7 and 14 mm: place **only one** implant; consider a **wide** one.
 - **Stack** = abutment, abutment screw, crown, and any crown-retaining screw.
@@ -237,7 +237,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Hard Tissue and Radiographs",
-                "content": """**Clinical** `[CCP p1134-p1135]`
+                "content": """**Clinical** `[CCP p1134-1135]`
 
 1. **Look:** obvious deficiencies are seen at once, but a wide ridge may still hide a defect.
 2. **Palpate** for concavities and undercuts.
@@ -281,7 +281,7 @@ CHAPTERS = [
                     ["**Mesiodistal space**", "7 mm (standard)", "14 mm (standard)"],
                     ["**Narrow implants**", "6 mm", "12 mm"],
                     ["**Space of 7 to 14 mm**", "Correct choice, consider wide", "Not enough for standard implants"],
-                    ["**Source**", "CCP p1134-p1135", "CCP p1134-p1135"]
+                    ["**Source**", "CCP p1134-1135", "CCP p1134-1135"]
                 ]
             },
             {
@@ -323,13 +323,13 @@ CHAPTERS = [
             "Few absolute medical contraindications exist; most conditions are risk factors (CCP p1137).",
             "Poorly controlled diabetes: relative contraindication, mainly more late failures (CCP p1138).",
             "Osteoporosis: no clear evidence of failure; longer healing advised by some (CCP p1138).",
-            "Radiation above 60 Gy: risk of osteoradionecrosis, relative or absolute contraindication (CCP p1138-p1139).",
+            "Radiation above 60 Gy: risk of osteoradionecrosis, relative or absolute contraindication (CCP p1138-1139).",
             "Psychologic conditions are listed as absolute contraindications, though not biologic risk factors (CCP p1138).",
             "Moderate to heavy smoking raises early failure (CCP p1139).",
             "Bruxism: risk factor; protect with narrow table, flat cusps and guards (CCP p1139).",
-            "Substance abuse: refuse elective implants until controlled (CCP p1139-p1140)."
+            "Substance abuse: refuse elective implants until controlled (CCP p1139-1140)."
         ],
-        "clinical_pearl": "Separate the two questions: \"Will the bone heal?\" (risk factor) and \"Can this patient go through with it?\" (contraindication). Psychologic conditions fail the second, not the first (CCP p1138-p1139).",
+        "clinical_pearl": "Separate the two questions: \"Will the bone heal?\" (risk factor) and \"Can this patient go through with it?\" (contraindication). Psychologic conditions fail the second, not the first (CCP p1138-1139).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -381,14 +381,14 @@ CHAPTERS = [
             },
             {
                 "title": "4. Diabetes and Osteoporosis",
-                "content": """**Diabetes mellitus** `[CCP p1137-p1138]`
+                "content": """**Diabetes mellitus** `[CCP p1137-1138]`
 
 - Poor control: impaired healing and infection. Well controlled: few if any problems.
 - Implant success **85.6% to 94.3%** in several studies. One prospective study: **2.2% early, 7.3% late** failures, overall success **90%** at 5 years.
 - Nondiabetic patients (meta-analysis): **3.2% early, 5.2% late** failures.
 - Extra **late** failures may come from reduced tissue turnover and perfusion. No study could link failure to sex, age, smoking, diabetes type or level of control. The risk is **not particularly high**.
 
-**Osteoporosis** `[CCP p1138-p1139]`
+**Osteoporosis** `[CCP p1138-1139]`
 
 - Decreased mineral density. **Primary:** type I menopausal, type II age related, type III idiopathic. **Secondary:** diabetes, alcoholism, malnutrition, smoking and others.
 - Concern is reasonable, since success is best in dense bone, but there is **no clear evidence** that implants fail. Some advise **longer healing** before loading. Success was **significantly lower in augmented sinus bone**.
@@ -424,7 +424,7 @@ CHAPTERS = [
 - Repeated **lateral forces** harm osseointegration, especially early. Many call bruxism a contraindication for a **short-span bridge or single tooth**.
 - Protect: **narrow occlusal table, flat cusp angles, protected occlusion, regular occlusal guard**.
 
-**Substance abuse** `[CCP p1139-p1140]`
+**Substance abuse** `[CCP p1139-1140]`
 
 - Noncompliance, malnutrition, organ damage. **Refuse all elective treatment** until the addiction is treated and controlled."""
             },
@@ -446,7 +446,7 @@ CHAPTERS = [
                     ["**Examples**", "Poorly controlled diabetes, osteoporosis, smoking, bruxism, current infection", "Psychiatric syndromes, uncooperative patient, unrealistic expectations, substance abuse"],
                     ["**Problem**", "Healing or load", "Cooperation and compliance"],
                     ["**Action**", "Control, inform, modify plan", "Do not treat until resolved"],
-                    ["**Source**", "CCP p1138-p1139", "CCP p1138-p1140"]
+                    ["**Source**", "CCP p1138-1139", "CCP p1138-1140"]
                 ]
             },
             {
@@ -544,7 +544,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Stability Measures",
-                "content": """`[CCP p1140-p1141]`
+                "content": """`[CCP p1140-1141]`
 
 - **Low sensitivity:** much bone can be lost while the implant stays stable. **High specificity:** detected mobility means likely failure. **Mobility is the cardinal sign of failure**.
 
@@ -564,7 +564,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Hygiene and Maintenance",
-                "content": """`[CCP p1141-p1142]`
+                "content": """`[CCP p1141-1142]`
 
 - The soft tissue seal is best when mucosa is **not inflamed**. Start hygiene teaching **before placement** and check at each visit.
 - **Design for cleaning:** embrasures that pass a **proxybrush**. Show the aids for each implant area.

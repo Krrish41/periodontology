@@ -22,13 +22,13 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Furcation involvement is invasion of the bifurcation or trifurcation of a multirooted tooth by disease (ECP Reference, p465).",
-            "The primary cause is bacterial plaque and long-standing inflammation (CCP Reference, p1031; ECP p466).",
+            "Furcation involvement is invasion of the bifurcation or trifurcation of a multirooted tooth by disease (ECP p465).",
+            "The primary cause is bacterial plaque and long-standing inflammation (CCP p1031; ECP p466).",
             "81% of furcation entrances are 1 mm or less, and 58% are 0.75 mm or less (CCP p1032).",
-            "Short root trunk: early involvement but easier treatment. Long root trunk: later involvement but harder treatment (CCP p1033-p1034; ECP p466).",
+            "Short root trunk: early involvement but easier treatment. Long root trunk: later involvement but harder treatment (CCP p1033-1034; ECP p466).",
             "Root surfaces that face the furcation are concave, which hinders root planing (ECP p466).",
             "Cervical enamel projections: 8.6% to 28.6% of molars in CCP, about 15% in ECP (CCP p1034; ECP p466).",
-            "Masters and Hoskins (1964) graded enamel projections I to III (CCP p1034; ECP p466-p467).",
+            "Masters and Hoskins (1964) graded enamel projections I to III (CCP p1034; ECP p466-467).",
             "Accessory pulpal canals can link pulp disease and furcation disease (ECP p467)."
         ],
         "clinical_pearl": "Most furcation entrances are 1 mm wide or less, so a probe of small cross section is needed to find early involvement (CCP p1032).",
@@ -74,7 +74,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Terminology of the Root Complex",
-                "content": """`[ECP p465-p466]`
+                "content": """`[ECP p465-466]`
 
 | Term | Meaning |
 |---|---|
@@ -105,7 +105,7 @@ CHAPTERS = [
                 "title": "5. Tooth Factors: What It Is, Then Why It Matters",
                 "content": """| Factor | What it is | Why it matters |
 |---|---|---|
-| **Root trunk length** | CEJ to the furcation entrance; short, moderate or fused almost to the apex | **Short:** involved early, but easier to maintain and operate. **Long or fused:** involved late, harder to instrument, may not suit treatment `[CCP p1033-p1034]`, `[ECP p466]` |
+| **Root trunk length** | CEJ to the furcation entrance; short, moderate or fused almost to the apex | **Short:** involved early, but easier to maintain and operate. **Long or fused:** involved late, harder to instrument, may not suit treatment `[CCP p1033-1034]`, `[ECP p466]` |
 | **Root length** | Directly related to the attachment that supports the tooth | Long trunk with short roots: most support is lost by the time the furcation opens. Long roots with short to moderate trunk are treated more readily `[CCP p1034]` |
 | **Root form** | Mesial root of mandibular molars and mesiofacial root of the maxillary first molar curve **distally** in the apical third; distal aspect heavily **fluted** | Risk of perforation, difficult post placement, more vertical root fracture `[CCP p1034]` |
 | **Root concavity** | All surfaces facing the furcation are somewhat concave occlusoapically | Blocks instruments, but adds attachment area and resists **torque** `[ECP p466]` |
@@ -119,7 +119,7 @@ CHAPTERS = [
                 "content": """- **Prevalence:** **8.6% to 28.6%** of molars, highest in mandibular and maxillary **second** molars `[CCP p1034]`; about **15%** of molars `[ECP p466]`.
 - They hold plaque and complicate root planing. **Remove them** to help maintenance `[CCP p1034]`, `[ECP p466]`.
 
-**Classification: Masters and Hoskins, 1964** `[CCP p1034, Box 68-1]`, `[ECP p466-p467]`
+**Classification: Masters and Hoskins, 1964** `[CCP p1034, Box 68-1]`, `[ECP p466-467]`
 
 | Grade | Extent |
 |---|---|
@@ -132,7 +132,7 @@ CHAPTERS = [
                 "content": """**Bone**
 
 - **Horizontal component:** sets the grade. **Vertical component:** often a crater-like depression in the center, or an angular loss toward one root with one, two or three walls, or a funnel around one root `[ECP p467]`.
-- **Thin** facial or lingual plates may be lost completely. **Thick ledges** persist and favor deep vertical components `[CCP p1034-p1035]`.
+- **Thin** facial or lingual plates may be lost completely. **Thick ledges** persist and favor deep vertical components `[CCP p1034-1035]`.
 - Deep multiwalled defects may suit **regeneration**. Advanced loss on **one root** suits **resection** `[CCP p1035]`.
 
 **Gingiva**
@@ -151,7 +151,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: The Root Complex",
-                "content": "Draw a mandibular molar and label the CEJ, root trunk, furcation entrance, fornix, root cones, divergence and a cervical enamel projection `[ECP p465-p466]`, `[CCP p1034, Figure 68-3]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a mandibular molar and label the CEJ, root trunk, furcation entrance, fornix, root cones, divergence and a cervical enamel projection `[ECP p465-466]`, `[CCP p1034, Figure 68-3]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -163,7 +163,7 @@ CHAPTERS = [
                     ["**Attachment lost first**", "Little", "Much; with short roots, most of it"],
                     ["**Access after exposure**", "Easier", "Harder"],
                     ["**Surgery**", "Some procedures are easier", "May not be suitable for treatment"],
-                    ["**Source**", "`[CCP p1033-p1034; ECP p466]`", "`[CCP p1034; ECP p466]`"]
+                    ["**Source**", "`[CCP p1033-1034; ECP p466]`", "`[CCP p1034; ECP p466]`"]
                 ]
             }
         ],
@@ -195,11 +195,11 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Glickman (1953) gave four grades: incipient, cul-de-sac, through-and-through but covered, through-and-through and visible (CCP Reference, p1032-p1033; ECP Reference, p467).",
+            "Glickman (1953) gave four grades: incipient, cul-de-sac, through-and-through but covered, through-and-through and visible (CCP p1032-1033; ECP p467).",
             "Hamp et al. (1975) measured horizontal loss: under 3 mm, over 3 mm, through-and-through (ECP p468).",
             "Tarnow and Fletcher (1984) added the vertical component: subgroups A, B and C (ECP p467).",
             "Mandibular first molars are the most common site, maxillary premolars the least (ECP p468).",
-            "Use a curved Nabers probe; radiographs only confirm (ECP p468-p469).",
+            "Use a curved Nabers probe; radiographs only confirm (ECP p468-469).",
             "Probe the mesial furcation of maxillary molars from the palatal side (ECP p469).",
             "Prognosis: good in mandibular first molars, not good in maxillary molars, poor in maxillary first premolars (ECP p469).",
             "All grade I, most grade II and early grade III furcations have a good prognosis if treated properly (CCP p1040)."
@@ -229,7 +229,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Glickman's Classification (1953)",
-                "content": """`[CCP p1032-p1033]`, `[ECP p467]`
+                "content": """`[CCP p1032-1033]`, `[ECP p467]`
 
 | Grade | Bone and soft tissue | Probe | Radiograph |
 |---|---|---|---|
@@ -238,7 +238,7 @@ CHAPTERS = [
 | **III** Through-and-through, covered | Bone not attached to the dome; opening **filled or covered by soft tissue** | May not pass fully, because of ridges or bony margins | **Radiolucent** area in the crotch, if angulation is correct |
 | **IV** Through-and-through, visible | Interradicular bone lost and gingiva **receded**; opening visible | Passes readily from one side to the other: a **tunnel** | Same as grade III |
 
-- **Grade II:** the horizontal extent makes it **early or advanced**. Vertical loss complicates therapy. Overlapping roots hide it in maxillary molars; **furcation arrows** may hint at it `[CCP p1032-p1033]`.
+- **Grade II:** the horizontal extent makes it **early or advanced**. Vertical loss complicates therapy. Overlapping roots hide it in maxillary molars; **furcation arrows** may hint at it `[CCP p1032-1033]`.
 - **Grade III test:** the sum of buccal and lingual probing is equal to or greater than the buccolingual dimension at the furcation `[CCP p1033]`."""
             },
             {
@@ -276,7 +276,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Clinical and Microscopic Features",
-                "content": """`[ECP p468-p469]`
+                "content": """`[ECP p468-469]`
 
 **Clinically**
 
@@ -295,7 +295,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Diagnosis",
-                "content": """**Aim of the examination** `[CCP p1031-p1032]`: find the presence, extent and configuration of the defect, the attachment level relative to the furca, and the factors that caused it or could affect treatment:
+                "content": """**Aim of the examination** `[CCP p1031-1032]`: find the presence, extent and configuration of the defect, the attachment level relative to the furca, and the factors that caused it or could affect treatment:
 
 1. Morphology of the tooth
 2. Position relative to adjacent teeth
@@ -306,7 +306,7 @@ CHAPTERS = [
 **Probing**
 
 - Curved, graduated **Nabers probe**; also an explorer or small curette `[ECP p469]`. A blast of **warm air** helps vision `[ECP p468]`.
-- **Transgingival sounding** defines the anatomy further `[CCP p1031-p1032]`.
+- **Transgingival sounding** defines the anatomy further `[CCP p1031-1032]`.
 
 | Furcation | Probe from | Reason |
 |---|---|---|
@@ -341,7 +341,7 @@ CHAPTERS = [
             {
                 "title": "8. Viva Pearls & Rapid Review",
                 "content": """- Grade III and IV: same bone loss. The difference is **gingival cover** `[ECP p467]`.
-- **Glickman 1953, Hamp 1975, Tarnow and Fletcher 1984** `[ECP p467-p468]`.
+- **Glickman 1953, Hamp 1975, Tarnow and Fletcher 1984** `[ECP p467-468]`.
 - Poor prognosis: **maxillary first premolar** `[ECP p474 MCQ 3, key p475]`."""
             },
             {
@@ -369,13 +369,13 @@ CHAPTERS = [
                     ["**Basis**", "Horizontal spread and visibility", "Horizontal loss in millimeters", "Vertical loss from the roof"],
                     ["**Classes**", "Grades I to IV", "Degrees I to III", "Subgroups A, B, C"],
                     ["**Cut-off**", "None in millimeters", "3 mm", "3 mm and 7 mm"],
-                    ["**Source**", "`[CCP p1032-p1033; ECP p467]`", "`[CCP p1033; ECP p468]`", "`[CCP p1033; ECP p467]`"]
+                    ["**Source**", "`[CCP p1032-1033; ECP p467]`", "`[CCP p1033; ECP p468]`", "`[CCP p1033; ECP p467]`"]
                 ]
             }
         ],
         "must_draw": "Glickman's grades I to IV on four mandibular molars with bone level, gingival margin and probe.",
         "viva_questions": [
-            "Name Glickman's four grades. (Answer: Incipient, cul-de-sac, through-and-through covered by gingiva, and through-and-through visible [CCP p1032-p1033; ECP p467].)",
+            "Name Glickman's four grades. (Answer: Incipient, cul-de-sac, through-and-through covered by gingiva, and through-and-through visible [CCP p1032-1033; ECP p467].)",
             "What kind of pocket is in grade I? (Answer: Suprabony [CCP p1032; ECP p467].)",
             "Why is grade II called a cul-de-sac? (Answer: Part of the bone remains, so the probe enters only partly [CCP p1032; ECP p467].)",
             "How do grades III and IV differ? (Answer: In grade IV the gingiva has receded and the opening is visible [CCP p1033; ECP p467].)",
@@ -389,7 +389,7 @@ CHAPTERS = [
             "From which side is the mesial furcation of an upper molar probed? (Answer: From the palatal side [ECP p469].)",
             "Which maxillary furcation is most often involved? (Answer: The distal [ECP p469].)",
             "What is the role of radiographs? (Answer: Only to confirm the findings of probing [ECP p469].)",
-            "Why may a radiograph miss a grade II maxillary furcation? (Answer: The roots overlap [CCP p1032-p1033].)",
+            "Why may a radiograph miss a grade II maxillary furcation? (Answer: The roots overlap [CCP p1032-1033].)",
             "Which furcated tooth has the worst prognosis? (Answer: The maxillary first premolar [ECP p469].)",
             "Which has a good prognosis? (Answer: The mandibular first molar [ECP p469].)",
             "What must be prevented for long-term success? (Answer: Caries in the furcation [CCP p1043].)",
@@ -404,8 +404,8 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "Aims: facilitate maintenance, prevent further attachment loss, obliterate the defect as a maintenance problem (CCP Reference, p1035).",
-            "Two approaches: traditional and reconstructive (ECP Reference, p469).",
+            "Aims: facilitate maintenance, prevent further attachment loss, obliterate the defect as a maintenance problem (CCP p1035).",
+            "Two approaches: traditional and reconstructive (ECP p469).",
             "Grade I: oral hygiene, scaling and root planing, with odontoplasty of grooves and projections (CCP p1035; ECP p469).",
             "Shallow grade II: flap with osteoplasty and odontoplasty (CCP p1035; ECP p469).",
             "Grade II is where regeneration works: grafts, GTR, citric acid with a coronally positioned flap (ECP p470).",
@@ -503,7 +503,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Reconstruction: What the Evidence Says",
-                "content": """`[CCP p1039-p1040]`
+                "content": """`[CCP p1039-1040]`
 
 - Some investigators report clinical success with grafts. Others find little advantage over surgical controls in class II, III or IV furcations.
 - Suitable defects: furcations with **deep two-walled** or significant **three-walled** components.
@@ -512,7 +512,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Extraction and Implants",
-                "content": """`[CCP p1039-p1041]`
+                "content": """`[CCP p1039-1041]`
 
 **Consider extraction** in through-and-through defects (classes III and IV) with advanced attachment loss, especially when the patient
 
@@ -526,13 +526,13 @@ CHAPTERS = [
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
-                "content": """- **Clean I, reshape or regenerate II, resect or extract III and IV** `[CCP p1035-p1039]`, `[ECP p469-p470]`.
+                "content": """- **Clean I, reshape or regenerate II, resect or extract III and IV** `[CCP p1035-1039]`, `[ECP p469-470]`.
 - Osteoplasty reshapes bone; **odontoplasty** reshapes tooth `[CCP p1035]`, `[ECP p469]`.
 - Tunneling fails from **root caries** `[ECP p470]`."""
             },
             {
                 "title": "9. Must-Draw Flowchart: Treatment by Grade",
-                "content": "Draw a flowchart with one column for each grade: conservative therapy, flap with osteoplasty or regeneration, resection or separation, extraction `[CCP p1035-p1039]`, `[ECP p469-p470]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart with one column for each grade: conservative therapy, flap with osteoplasty or regeneration, resection or separation, extraction `[CCP p1035-1039]`, `[ECP p469-470]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -544,7 +544,7 @@ CHAPTERS = [
                     ["**Regeneration**", "Not needed", "Best chance of success", "Limited success"],
                     ["**Nonsurgical care alone**", "Effective", "Not enough in advanced defects", "Usually ineffective"],
                     ["**Extra step**", "Remove overhangs, grooves, enamel projections", "Grafts, GTR, citric acid with coronal flap", "Endodontics and restoration"],
-                    ["**Source**", "`[CCP p1035; ECP p469-p470]`", "`[CCP p1035; ECP p469-p470]`", "`[CCP p1035-p1039; ECP p470]`"]
+                    ["**Source**", "`[CCP p1035; ECP p469-470]`", "`[CCP p1035; ECP p469-470]`", "`[CCP p1035-1039; ECP p470]`"]
                 ]
             },
             {
@@ -554,7 +554,7 @@ CHAPTERS = [
                     ["**Aim**", "Stop progression, allow plaque control", "Rebuild lost periodontium"],
                     ["**Methods**", "Scaling, odontoplasty, osteoplasty, resection", "Grafts, GTR, root conditioning"],
                     ["**Best grade**", "All", "Grade II"],
-                    ["**Source**", "`[ECP p469-p470]`", "`[ECP p470]`"]
+                    ["**Source**", "`[ECP p469-470]`", "`[ECP p470]`"]
                 ]
             }
         ],
@@ -585,8 +585,8 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Root resection removes a root; the crown may stay (ECP Reference, p470).",
-            "The books differ on hemisection: splitting the tooth in two (CCP Reference, p1036) or removing a root with its part of the crown (ECP p470).",
+            "Root resection removes a root; the crown may stay (ECP p470).",
+            "The books differ on hemisection: splitting the tooth in two (CCP p1036) or removing a root with its part of the crown (ECP p470).",
             "Bicuspidization or root separation keeps all roots (ECP p470).",
             "The distobuccal root of the maxillary first molar is resected most often (CCP p1037; ECP p470).",
             "Hemisection is done mainly on mandibular molars; the distal root is usually kept (CCP p1036; ECP p470).",
@@ -636,7 +636,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Indications and Contraindications",
-                "content": """**Teeth suited to root resection** (Bassaraba) `[CCP p1035-p1036]`
+                "content": """**Teeth suited to root resection** (Bassaraba) `[CCP p1035-1036]`
 
 1. Teeth of **critical importance** to the treatment plan, such as abutments
 2. Teeth with **enough remaining attachment** for function
@@ -658,7 +658,7 @@ CHAPTERS = [
 | Systemic disease; poor oral hygiene | `[ECP p470]`; hygiene also in `[CCP p1036]` |
 | Fused roots; unfavorable tissue architecture | `[ECP p470]` |
 | Roots that are endodontically untreatable | `[ECP p470]` |
-| Advanced interproximal and interradicular bone loss, unless the lesions have three bony walls | `[CCP p1035-p1036]` |
+| Advanced interproximal and interradicular bone loss, unless the lesions have three bony walls | `[CCP p1035-1036]` |
 | Uniform advanced horizontal bone loss | `[CCP p1036]` |
 
 - Resected teeth need **endodontic treatment** and usually **cast restorations**. The cost is large, so offer alternatives `[CCP p1036]`."""
@@ -696,7 +696,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Surgical Procedure, Step by Step",
-                "content": """`[CCP p1037-p1039]`, `[ECP p470]`
+                "content": """`[CCP p1037-1039]`, `[ECP p470]`
 
 1. **Local anesthesia.** Raise a **full-thickness mucoperiosteal flap**, facial and lingual or palatal when attachment loss is advanced.
 2. **Debride.** Expose the furcation on the root to be removed. Remove a little facial or palatal bone if needed for access.
@@ -720,13 +720,13 @@ CHAPTERS = [
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",
-                "content": """- **Upper: resect the distobuccal root. Lower: hemisect and keep the distal root** `[CCP p1036-p1037]`, `[ECP p470]`.
+                "content": """- **Upper: resect the distobuccal root. Lower: hemisect and keep the distal root** `[CCP p1036-1037]`, `[ECP p470]`.
 - Vital tooth: **horizontal** cut `[CCP p1038]`, `[ECP p470]`.
 - By the ECP key, half the crown removed with its root is **hemisection** `[ECP p474 MCQ 2, key p475]`."""
             },
             {
                 "title": "10. Must-Draw Diagram: Resection, Hemisection and Bicuspidization",
-                "content": "Draw three panels: upper molar with the distobuccal root cut away, lower molar split with one half removed, and lower molar split with both halves kept as premolar-like units `[CCP p1038-p1040, Figures 68-9 and 68-11]`, `[ECP p472-p473]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw three panels: upper molar with the distobuccal root cut away, lower molar split with one half removed, and lower molar split with both halves kept as premolar-like units `[CCP p1038-1040, Figures 68-9 and 68-11]`, `[ECP p472-473]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -739,7 +739,7 @@ CHAPTERS = [
                     ["**Usual tooth**", "Maxillary first molar, distobuccal root", "Mandibular molar", "Mandibular molar"],
                     ["**Cut**", "Oblique; horizontal if vital", "Vertical, faciolingual", "Vertical, faciolingual"],
                     ["**CCP usage**", "Same", "Same word for any split into two", "Same as hemisection"],
-                    ["**Source**", "`[CCP p1035-p1038; ECP p470]`", "`[CCP p1036, p1038; ECP p470]`", "`[CCP p1036; ECP p470]`"]
+                    ["**Source**", "`[CCP p1035-1038; ECP p470]`", "`[CCP p1036, p1038; ECP p470]`", "`[CCP p1036; ECP p470]`"]
                 ]
             },
             {

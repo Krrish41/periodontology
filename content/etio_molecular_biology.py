@@ -21,12 +21,12 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "Innate immunity acts within minutes; acquired immunity needs at least 7 to 10 days (CCP Reference, p299).",
-            "Pattern recognition receptors (PRRs) recognize pathogen-associated molecular patterns (PAMPs), conserved structures absent from the host (CCP p299-p300).",
+            "Innate immunity acts within minutes; acquired immunity needs at least 7 to 10 days (CCP p299).",
+            "Pattern recognition receptors (PRRs) recognize pathogen-associated molecular patterns (PAMPs), conserved structures absent from the host (CCP p299-300).",
             "Ten mammalian toll-like receptors have been identified in humans (CCP p300).",
             "TLR-2: lipoproteins, peptidoglycan, atypical LPS; TLR-4: LPS and heat-shock proteins; TLR-5: flagellin; TLR-9: CpG DNA (CCP p300).",
             "P. gingivalis LPS preferentially uses TLR-2, not TLR-4 (CCP p300).",
-            "Signal chain: TLR, MyD88, IRAK, TRAF6, TAK1, then NF-kappa B and AP-1 to cytokine genes (CCP p300-p301).",
+            "Signal chain: TLR, MyD88, IRAK, TRAF6, TAK1, then NF-kappa B and AP-1 to cytokine genes (CCP p300-301).",
             "The MyD88-independent pathway gives delayed NF-kappa B and interferon-beta, probably not cytokine induction (CCP p302).",
             "TLR-2 and TLR-4 expression appears increased in severe periodontal disease (CCP p300)."
         ],
@@ -51,7 +51,7 @@ CHAPTERS = [
 2. Ligands of TLR-2 and TLR-4. (Predicted)
 3. What is NF-kappa B? (Predicted)
 
-*Source: CCP Reference, Ch 15 (p299-p302).*"""
+*Source: CCP Reference, Ch 15 (p299-302).*"""
             },
             {
                 "title": "2. Innate and Acquired Immunity",
@@ -106,7 +106,7 @@ CHAPTERS = [
                 "title": "5. Receptor Structure and MyD88 Signaling",
                 "content": """**Structure** `[CCP p300]`: extracellular **leucine-rich** domain; intracellular domain homologous with the **IL-1 receptor type I**, called the **toll/IL-1R (TIR) domain**.
 
-**MyD88-dependent pathway (Figure 15-1)** `[CCP p300-p301]`
+**MyD88-dependent pathway (Figure 15-1)** `[CCP p300-301]`
 
 1. PAMP binds the TLR; **MyD88** associates with the receptor tail. (Mal is another adapter.)
 2. MyD88 recruits **IRAK-4**, which phosphorylates **IRAK-1**.
@@ -129,7 +129,7 @@ CHAPTERS = [
 | **MyD88-independent** | TIRAP, TRIF, TRAM | No IRAK; NF-kappa B with **delayed** kinetics; **interferon-beta** and IFN-dependent genes |
 
 - **First branch point:** the receptor's cytoplasmic domain. **Second:** **TAK-1** (a MAPKKK), leading to **AP-1** (through MAPK) or **NF-kappa B** (through IKK).
-- **Adapters:** MyD88 is common to all known TLRs; **MD-2** belongs only to TLR-4; **TIRAP (Mal)** serves TLR-2 and TLR-4 `[CCP p301-p302]`.
+- **Adapters:** MyD88 is common to all known TLRs; **MD-2** belongs only to TLR-4; **TIRAP (Mal)** serves TLR-2 and TLR-4 `[CCP p301-302]`.
 - **MAP kinases:** **ERK** mainly by growth factors and hormones; **JNK and p38** by environmental stress and inflammatory cytokines.
 - Why one receptor uses several pathways is not fully understood: perhaps compensation, or specificity of the response."""
             },
@@ -137,7 +137,7 @@ CHAPTERS = [
                 "title": "7. Receptors on Periodontal Fibroblasts",
                 "content": """- Gingival and PDL fibroblasts make **IL-1, IL-6 and IL-8** when stimulated by LPS of *P. gingivalis*, *P. intermedia* or *A. actinomycetemcomitans* `[CCP p300]`.
 - **CD14** is the membrane receptor for common surface components such as LPS and peptidoglycan. Fibroblasts are generally **devoid** of it `[CCP p300]`.
-- **Controversy:** some report activation through **soluble** CD14, others found **membrane** CD14 on gingival fibroblasts. Expression is heterogeneous; in PDL fibroblasts **5% to 22.9%** of cells were CD14 positive `[CCP p300-p301]`.
+- **Controversy:** some report activation through **soluble** CD14, others found **membrane** CD14 on gingival fibroblasts. Expression is heterogeneous; in PDL fibroblasts **5% to 22.9%** of cells were CD14 positive `[CCP p300-301]`.
 - Both types **constitutively** express TLR-2 and TLR-4. PDL cells express **more TLR-2**, and similar TLR-4 `[CCP p301]`.
 - **Cementoblasts** express TLR-2, TLR-4 and CD14 `[CCP p301]`.
 - Whether TLR-4 is specific for LPS and TLR-2 for peptidoglycan and lipoprotein is **controversial**; both can respond to LPS `[CCP p301]`."""
@@ -173,7 +173,7 @@ CHAPTERS = [
                     ["**Ligands**", "Peptidoglycan, lipoproteins, atypical LPS, zymosan", "LPS, heat-shock proteins"],
                     ["**Oral examples**", "P. gingivalis LPS and fimbriae, treponemes", "A. actinomycetemcomitans and F. nucleatum LPS"],
                     ["**Special adapter**", "TIRAP (Mal)", "TIRAP (Mal) and MD-2"],
-                    ["**Source**", "CCP p300-p302", "CCP p300-p302"]
+                    ["**Source**", "CCP p300-302", "CCP p300-302"]
                 ]
             }
         ],
@@ -190,7 +190,7 @@ CHAPTERS = [
             "What does TLR-9 recognize? (Answer: CpG motifs of bacterial DNA [CCP p300].)",
             "Which TLR does P. gingivalis LPS prefer? (Answer: TLR-2 [CCP p300].)",
             "What is the TIR domain? (Answer: The intracellular domain shared by toll-like receptors and the IL-1 receptor [CCP p300].)",
-            "Name the first adapter of the main pathway. (Answer: MyD88 [CCP p300-p302].)",
+            "Name the first adapter of the main pathway. (Answer: MyD88 [CCP p300-302].)",
             "Which transcription factors are activated? (Answer: NF-kappa B and AP-1 [CCP p300].)",
             "What holds NF-kappa B back in the cytoplasm? (Answer: I-kappa B, until it is phosphorylated by the IKK complex [CCP p301].)",
             "What does p38 do besides activating AP-1? (Answer: It stabilizes cytokine mRNA through RNA-binding proteins [CCP p301].)",
@@ -205,12 +205,12 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Resident cells meet PAMPs first; the epithelial cell is the first type stimulated (CCP Reference, p302).",
+            "Resident cells meet PAMPs first; the epithelial cell is the first type stimulated (CCP p302).",
             "Epithelial IL-8 calls neutrophils; ICAM-1 guides leukocytes to the pocket (CCP p302).",
             "P. gingivalis LPS downregulates ICAM-1 and IL-8, which helps it evade defense (CCP p302).",
             "Dendritic cells link innate and acquired immunity through MHC class II and co-stimulation (CCP p302).",
             "The fibroblast is the most abundant cell of the periodontium (CCP p303).",
-            "Gingival fibroblasts and cementoblasts raise osteoprotegerin under LPS, a protective effect (CCP p303-p304).",
+            "Gingival fibroblasts and cementoblasts raise osteoprotegerin under LPS, a protective effect (CCP p303-304).",
             "LPS makes osteoblasts release resorptive mediators and lowers osteoprotegerin (CCP p304).",
             "LPS can turn monocytes into osteoclasts even without osteoblasts (CCP p305)."
         ],
@@ -231,7 +231,7 @@ CHAPTERS = [
 2. How does P. gingivalis evade the host? (Predicted)
 3. Most abundant cell of the periodontium. (Predicted)
 
-*Source: CCP Reference, Ch 15 (p302-p305).*"""
+*Source: CCP Reference, Ch 15 (p302-305).*"""
             },
             {
                 "title": "2. General Principles",
@@ -283,7 +283,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Macrophages, Fibroblasts and Cementoblasts",
-                "content": """**Macrophage** `[CCP p302-p303]`: few in health; efficient **antigen-presenting cell** derived from blood monocytes. CpG DNA and LPS make it release cytokines, **MMP-1** and **nitric oxide**.
+                "content": """**Macrophage** `[CCP p302-303]`: few in health; efficient **antigen-presenting cell** derived from blood monocytes. CpG DNA and LPS make it release cytokines, **MMP-1** and **nitric oxide**.
 
 **Fibroblast: most abundant cell of the periodontium** `[CCP p303]`
 
@@ -334,7 +334,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
-                "content": """- First cell stimulated: **epithelial**. Most abundant: **fibroblast** `[CCP p302-p303]`.
+                "content": """- First cell stimulated: **epithelial**. Most abundant: **fibroblast** `[CCP p302-303]`.
 - **IL-8** calls neutrophils `[CCP p302]`.
 - B cells: **TLR-9 yes, TLR-4 no** `[CCP p305]`.
 - **IL-12 gives Th1; IL-10 gives Th2** `[CCP p305]`."""
@@ -395,16 +395,16 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "LPS raises osteoblastic RANKL, IL-1, PGE2 and TNF-alpha, all of which drive osteoclasts (CCP Reference, p305).",
-            "RANKL binds RANK on osteoclast precursors; osteoprotegerin is the soluble decoy receptor (CCP p308-p309).",
+            "LPS raises osteoblastic RANKL, IL-1, PGE2 and TNF-alpha, all of which drive osteoclasts (CCP p305).",
+            "RANKL binds RANK on osteoclast precursors; osteoprotegerin is the soluble decoy receptor (CCP p308-309).",
             "Active osteoclast formation also requires M-CSF (CCP p308).",
             "IL-1 with TNF: IL-1 activity doubles, TNF or lymphotoxin activity rises 100-fold (CCP p307).",
             "C-reactive protein is twofold in periodontal or cardiovascular disease and threefold in both (CCP p307).",
             "Periodontitis and rheumatoid arthritis share high cytokines and MMPs with low TIMPs (CCP p306).",
-            "Pyridinoline cross-links are markers of collagen resorption (CCP p307-p308).",
+            "Pyridinoline cross-links are markers of collagen resorption (CCP p307-308).",
             "Targets of therapy: osteoclast formation, RANKL, MMPs, IL-1 and TNF, NF-kappa B and p38 (CCP p309)."
         ],
-        "clinical_pearl": "RANKL opens the lock, RANK is the lock, osteoprotegerin blocks the key. A low OPG or a high RANKL both end in bone loss (CCP p308-p309).",
+        "clinical_pearl": "RANKL opens the lock, RANK is the lock, osteoprotegerin blocks the key. A low OPG or a high RANKL both end in bone loss (CCP p308-309).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -426,7 +426,7 @@ CHAPTERS = [
 2. Name four stimulators of bone resorption. (Predicted)
 3. What are gingipains? (Predicted)
 
-*Source: CCP Reference, Ch 15 (p305-p309).*"""
+*Source: CCP Reference, Ch 15 (p305-309).*"""
             },
             {
                 "title": "2. LPS-Mediated Bone Destruction",
@@ -491,13 +491,13 @@ CHAPTERS = [
 - Bacterial enzymes: hyaluronidases, collagenases, proteases. ***P. gingivalis* gingipains** (Arg- and Lys-specific cysteine proteinases) are key virulence factors `[CCP p307]`.
 - Other *P. gingivalis* factors: cytoplasmic membranes, peptidoglycans, outer membrane proteins, LPS, capsules, fimbriae `[CCP p307]`.
 - Host proteases break collagen and open **inroads for leukocytes** `[CCP p307]`.
-- **Markers** `[CCP p307-p308]`: collagen cross-links **hydroxylysylpyridinoline (HP, pyridinoline)** and **lysylpyridinoline (LP, deoxypyridinoline)**. LP is most prominent in **bone and dentin**. Both rise when collagen is resorbed.
+- **Markers** `[CCP p307-308]`: collagen cross-links **hydroxylysylpyridinoline (HP, pyridinoline)** and **lysylpyridinoline (LP, deoxypyridinoline)**. LP is most prominent in **bone and dentin**. Both rise when collagen is resorbed.
 - **MMPs outweigh** their inhibitors `[CCP p308]`.
-- **Course** `[CCP p308-p309]`: attachment lost, epithelium migrates apically, pocket deepens, osteoclasts act, plaque and anaerobes increase, tooth is finally lost."""
+- **Course** `[CCP p308-309]`: attachment lost, epithelium migrates apically, pocket deepens, osteoclasts act, plaque and anaerobes increase, tooth is finally lost."""
             },
             {
                 "title": "6. RANKL, RANK and Osteoprotegerin",
-                "content": """`[CCP p308-p309]`
+                "content": """`[CCP p308-309]`
 
 | Molecule | What it is | Action |
 |---|---|---|
@@ -552,12 +552,12 @@ CHAPTERS = [
 
 - **Low-dose doxycycline** (an MMP inhibitor) is used with root planing or surgery; diabetic and refractory patients benefited. (CCP prints "systemic MMP administration" here; MMP **inhibitor** is evidently meant.)
 - **Soluble IL-1 and TNF antagonists**, given locally: encouraging in nonhuman primates. **Gene therapy vectors** may lengthen delivery.
-- **NF-kappa B and p38 inhibitors** are being developed: they act before gene expression or mRNA stability `[CCP p308-p309]`.
+- **NF-kappa B and p38 inhibitors** are being developed: they act before gene expression or mRNA stability `[CCP p308-309]`.
 - Clinical use is in Ch 53, Host Modulation Agents."""
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",
-                "content": """- **RANKL up or OPG down = bone loss** `[CCP p308-p309]`.
+                "content": """- **RANKL up or OPG down = bone loss** `[CCP p308-309]`.
 - **100-fold** synergy of TNF with IL-1 `[CCP p307]`.
 - CRP **2 times**, then **3 times** `[CCP p307]`.
 - **R1 rouses, R2 restrains** (TNF receptors) `[CCP p307]`."""
@@ -576,7 +576,7 @@ CHAPTERS = [
                     ["**Made by**", "Stromal cells, osteoblasts, T cells", "Osteoblasts, marrow stromal cells, others"],
                     ["**Effect on bone**", "Osteoclasts form and survive", "Osteoclast formation blocked"],
                     ["**Effect of LPS on osteoblasts**", "Raised", "Lowered"],
-                    ["**Source**", "CCP p304-p308", "CCP p304, p308-p309"]
+                    ["**Source**", "CCP p304-308", "CCP p304, p308-309"]
                 ]
             },
             {
@@ -593,7 +593,7 @@ CHAPTERS = [
         "viva_questions": [
             "What is RANKL? (Answer: Receptor activator of NF-kappa B ligand, a TNF family member essential for osteoclast formation [CCP p308].)",
             "Where is RANK found? (Answer: On osteoclasts and their precursors [CCP p308].)",
-            "What is osteoprotegerin? (Answer: A soluble decoy receptor that stops RANKL from binding RANK [CCP p308-p309].)",
+            "What is osteoprotegerin? (Answer: A soluble decoy receptor that stops RANKL from binding RANK [CCP p308-309].)",
             "Which other factor is required for osteoclast formation? (Answer: M-CSF [CCP p308].)",
             "Which osteoblastic products does LPS raise? (Answer: RANKL, IL-1, PGE2 and TNF-alpha [CCP p305].)",
             "How long is the bone-remodeling cycle? (Answer: About 3 months [CCP p306].)",

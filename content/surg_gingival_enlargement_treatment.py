@@ -20,7 +20,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "Three drug groups cause it: anticonvulsants, calcium channel blockers and cyclosporine (CCP Reference, p959).",
+            "Three drug groups cause it: anticonvulsants, calcium channel blockers and cyclosporine (CCP p959).",
             "Two components exist: fibrotic from the drug, inflammatory from plaque; they are almost always combined (CCP p959).",
             "First consider changing the drug with the physician; wait 6 to 12 months before deciding on surgery (CCP p960).",
             "Second, plaque control; third, surgery if the enlargement persists (CCP p960).",
@@ -87,7 +87,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Step Two: Plaque Control",
-                "content": """- Good hygiene, frequent professional removal of plaque, and **chlorhexidine** rinses reduce the degree of enlargement and improve gingival health `[CCP p960-p961]`.
+                "content": """- Good hygiene, frequent professional removal of plaque, and **chlorhexidine** rinses reduce the degree of enlargement and improve gingival health `[CCP p960-961]`.
 - Enlargement forms **pseudopockets** with abundant plaque, which may lead to **periodontitis**. Plaque control therefore helps maintain attachment levels `[CCP p960]`.
 - It may also help **prevent recurrence** after surgery `[CCP p960]`.
 
@@ -107,7 +107,7 @@ CHAPTERS = [
 | **Keratinized tissue** | At least **3 mm** remains apicocoronally | Limited, or a mucogingival problem would be created |
 | **Advantage** | Simple and quick | Less discomfort and hemorrhage, primary closure, earlier home care |
 | **Disadvantage** | More discomfort and bleeding, sacrifices keratinized tissue, no osseous recontouring | Technically more difficult |
-| **Source** | `[CCP p960-p961]` | `[CCP p960-p963]` |
+| **Source** | `[CCP p960-961]` | `[CCP p960-963]` |
 
 - Gingivectomy can also be done by **electrosurgery** or **laser** `[CCP p960]`.
 - **Pitfall:** the external bevel may **not remove all** the hyperplastic tissue and may leave a **wide wound** `[CCP p961]`."""
@@ -134,7 +134,7 @@ CHAPTERS = [
                 "content": """- Recurrence is a reality in drug-associated enlargement. It may be seen as early as **3 to 6 months**, but results are generally maintained for **at least 12 months** `[CCP p962]`.
 - In a study of cyclosporine patients seen at **6 months**, pocket depth returned **more slowly with the flap** `[CCP p963]`.
 
-**To limit it** `[CCP p961-p962]`
+**To limit it** `[CCP p961-962]`
 
 1. Meticulous home care
 2. Chlorhexidine rinses
@@ -142,7 +142,7 @@ CHAPTERS = [
 4. **Hard, natural rubber, fitted bite guard** at night (positive pressure appliance)
 5. Periodic surgical retreatment, if needed
 
-**Case patterns shown** `[CCP p962-p963]`
+**Case patterns shown** `[CCP p962-963]`
 
 - Age 16, kidney allograft 2 years earlier: treated by **gingivectomy**.
 - Age 35, allograft 3 years earlier, on **cyclosporine and nifedipine**: treated by **flap**, shown at 12 months."""
@@ -161,7 +161,7 @@ CHAPTERS = [
                 "content": """- **Six and three:** six teeth and 3 mm of keratinized tissue separate gingivectomy from flap `[CCP p960]`.
 - Nifedipine **44%**, diltiazem **20%**, verapamil **4%** `[CCP p960]`.
 - Never stop a drug yourself: **consult the physician** `[CCP p960]`.
-- Plaque is worth controlling whether it is the cause or the result `[CCP p959-p960]`."""
+- Plaque is worth controlling whether it is the cause or the result `[CCP p959-960]`."""
             },
             {
                 "title": "10. Must-Draw Diagram: Decision Tree for Drug-Associated Enlargement",
@@ -179,7 +179,7 @@ CHAPTERS = [
                     ["**Bevel**", "External", "Internal, scalloped"],
                     ["**Bleeding and discomfort**", "More", "Less"],
                     ["**Difficulty**", "Simple, quick", "More demanding"],
-                    ["**Source**", "`[CCP p960-p961]`", "`[CCP p960-p963]`"]
+                    ["**Source**", "`[CCP p960-961]`", "`[CCP p960-963]`"]
                 ]
             }
         ],
@@ -214,7 +214,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "Soft, edematous chronic enlargement: scaling and root planing, if its size lets you reach all deposits (CCP Reference, p958).",
+            "Soft, edematous chronic enlargement: scaling and root planing, if its size lets you reach all deposits (CCP p958).",
             "Fibrotic enlargement that does not shrink, or that hides deposits, needs surgical removal by gingivectomy or flap (CCP p958).",
             "Tumorlike enlargement is excised at its base with a #12 blade under local anesthesia (CCP p958).",
             "Leukemia: check bleeding time, clotting time and platelet count, and consult the hematologist first (CCP p963).",
@@ -274,7 +274,7 @@ CHAPTERS = [
 
 **Before treatment** `[CCP p963]`: **bleeding time, clotting time, platelet count**, and consult the **hematologist**.
 
-**Sequence** `[CCP p963-p964]`
+**Sequence** `[CCP p963-964]`
 
 1. Treat the **acute gingival involvement** first.
 2. After it subsides, treat the enlargement: remove local irritants to control the **inflammatory component**.
@@ -319,7 +319,7 @@ CHAPTERS = [
 | **After healing is complete** | **Inadequate plaque control** by the patient | Improve hygiene |
 | **Familial, hereditary, idiopathic** | Recurs even if all irritants are removed | Kept minimal by preventing secondary inflammation |
 
-`[CCP p964-p965]`
+`[CCP p964-965]`
 
 - **Escharotic drugs are not recommended:** destruction is hard to control; healthy tissue and roots are injured, healing is delayed and postoperative pain is excessive `[CCP p965]`."""
             },
@@ -332,7 +332,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Treatment by Type of Enlargement",
-                "content": "Draw a five-column chart of inflammatory, tumorlike, leukemic, pregnancy and pubertal enlargement with the treatment of each, and add the recurrence timeline `[CCP p958, p964-p965]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a five-column chart of inflammatory, tumorlike, leukemic, pregnancy and pubertal enlargement with the treatment of each, and add the recurrence timeline `[CCP p958, p964-965]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -345,7 +345,7 @@ CHAPTERS = [
                     ["**Main treatment**", "Staged scaling under topical anesthesia, small areas", "Scaling and curettage; excision if tumorlike"],
                     ["**Antibiotics**", "Evening before and 48 hours after", "Not stated in this chapter"],
                     ["**Outcome**", "Inflammatory component controlled", "Shrinks after pregnancy, usually does not disappear"],
-                    ["**Source**", "`[CCP p963-p964]`", "`[CCP p964]`"]
+                    ["**Source**", "`[CCP p963-964]`", "`[CCP p964]`"]
                 ]
             }
         ],

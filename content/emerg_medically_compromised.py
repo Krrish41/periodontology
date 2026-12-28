@@ -26,12 +26,12 @@ CHAPTERS = [
         "category": "Special Patients and Emergencies",
         "reading_time": "14 min read",
         "key_points": [
-            "Cardiovascular diseases are the most prevalent systemic diseases; hypertension is the most common of them (CCP p690-p691).",
+            "Cardiovascular diseases are the most prevalent systemic diseases; hypertension is the most common of them (CCP p690-691).",
             "JNC-7: normal under 120/80; prehypertension 120 to 139 or 80 to 89; stage 1 is 140 to 159 or 90 to 99; stage 2 is 160 or more or 100 or more (CCP p691).",
             "Systolic above 180 or diastolic above 110 mm Hg: emergency care only (CCP p692).",
             "Local anesthetic: epinephrine no stronger than 1:100,000, smallest dose, aspirate, no intraligamentary injection (CCP p692).",
             "Epinephrine with a nonselective beta-blocker may cause severe hypertension with reflex bradycardia (CCP p693).",
-            "Angina in the chair: stop, nitroglycerin 0.3 to 0.6 mg sublingually, reassure, oxygen reclined; pain after 3 tablets suggests infarction (CCP p693-p694).",
+            "Angina in the chair: stop, nitroglycerin 0.3 to 0.6 mg sublingually, reassure, oxygen reclined; pain after 3 tablets suggests infarction (CCP p693-694).",
             "Defer treatment for at least 6 months after a myocardial infarction or a stroke (CCP p694, p697).",
             "In heart failure with orthopnea do not lay the patient supine (CCP p694)."
         ],
@@ -62,7 +62,7 @@ CHAPTERS = [
                 "content": """- The older average age of periodontal patients makes underlying disease more likely. Take a thorough history; consult or refer to a physician. This gives correct management and medicolegal cover `[CCP p690]`.
 - The periodontal-systemic link works **both ways** `[CCP p691]`.
 - Emergency drugs and equipment must be available and staff **trained** `[CCP p691]`.
-- **Ask about:** hypertension, angina, infarction, bypass surgery, stroke, heart failure, pacemaker or defibrillator, endocarditis. **Short appointments in a calm setting** `[CCP p690-p691]`."""
+- **Ask about:** hypertension, angina, infarction, bypass surgery, stroke, heart failure, pacemaker or defibrillator, endocarditis. **Short appointments in a calm setting** `[CCP p690-691]`."""
             },
             {
                 "title": "3. Hypertension: Classification and Dental Changes",
@@ -76,7 +76,7 @@ CHAPTERS = [
 | **Stage 2** | 160 or more | or 100 or more | Inform; medical referral; monitor. **Below 180 and below 110:** selective care (examination, prophylaxis, restorative, nonsurgical endodontics and periodontics). **180 or more, or diastolic 100 or more as printed:** immediate referral, emergency care only |
 
 - **Answer: emergency care only at a diastolic of 110 or more** (p692). The table prints **100** (p691). The table's own selective-care line also uses 110, so 100 looks like a misprint.
-- Classification uses the **average of two or more readings at two or more appointments**; the higher of the two values decides `[CCP p691-p692]`.
+- Classification uses the **average of two or more readings at two or more appointments**; the higher of the two values decides `[CCP p691-692]`.
 - **Primary (essential): 95%**, no cause found. **Secondary: 5%**: renal disease, endocrinologic changes, neurogenic disorders `[CCP p692]`.
 - Untreated, it leads to coronary disease, angina, infarction, heart failure, stroke or kidney failure `[CCP p692]`."""
             },
@@ -102,7 +102,7 @@ CHAPTERS = [
 | **Nonselective** | Beta-1 cardiac and beta-2 peripheral | Carvedilol, carteolol, nadolol, penbutolol, pindolol, propranolol, timolol |
 | **Selective** | Beta-1 cardiac only | Acebutolol, atenolol, betaxolol, bisoprolol, metoprolol |
 
-`[CCP p692-p693]`
+`[CCP p692-693]`
 
 1. Epinephrine stimulates **alpha** receptors: vasoconstriction, BP rises.
 2. Beta-2 receptors are blocked, so there is **no compensating vasodilation**.
@@ -122,7 +122,7 @@ CHAPTERS = [
 
 - Profound anesthesia, sedation if anxious, **oxygen by nasal cannula**. Patient's nitroglycerin on the tray; check **expiry dates**. Epinephrine limits as for hypertension; caution with **intraosseous** injection `[CCP p693]`.
 
-**Emergency treatment of angina** `[CCP p693-p694]`
+**Emergency treatment of angina** `[CCP p693-694]`
 
 1. **Stop** the procedure.
 2. **Nitroglycerin 1 tablet (0.3 to 0.6 mg) sublingually.**
@@ -175,7 +175,7 @@ CHAPTERS = [
             },
             {
                 "title": "11. Must-Draw Diagram: Angina Ladder and Blood Pressure Scale",
-                "content": """Draw a vertical BP scale with four bands and a line at 180/110, beside a three-step nitroglycerin ladder ending in hospital `[CCP p691-p694]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a vertical BP scale with four bands and a line at 180/110, beside a three-step nitroglycerin ladder ending in hospital `[CCP p691-694]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -196,7 +196,7 @@ CHAPTERS = [
                     ["**Receptors**", "Beta-1", "Beta-1 and beta-2"],
                     ["**Examples**", "Atenolol, metoprolol", "Propranolol, nadolol"],
                     ["**Epinephrine risk**", "Not described as a hazard in the chapter", "Hypertension with reflex bradycardia"],
-                    ["**Source**", "CCP p692-p693", "CCP p692-p693"]
+                    ["**Source**", "CCP p692-693", "CCP p692-693"]
                 ]
             }
         ],
@@ -300,7 +300,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Preventive Program",
-                "content": """`[CCP p695-p696]`
+                "content": """`[CCP p695-696]`
 
 1. **Define the susceptible patient** by history; consult if in doubt.
 2. **Oral hygiene:** first gentle (rinses, soft brush); more vigorous as health improves. **Oral irrigators are not recommended** (bacteremia).
@@ -341,7 +341,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Who Gets Cover and With What",
-                "content": """Draw a decision flow: risk group, allergy, able to swallow, drug and dose `[CCP p695-p696]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a decision flow: risk group, allergy, able to swallow, drug and dose `[CCP p695-696]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -363,7 +363,7 @@ CHAPTERS = [
                     ["**Standard drug**", "Amoxicillin 2.0 g", "Cephalexin, cephradine or amoxicillin 2 g"],
                     ["**Injection time**", "Within 30 minutes before", "1 hour before"],
                     ["**Adviser**", "Physician, cardiologist", "Orthopedic surgeon"],
-                    ["**Source**", "CCP p695-p696", "CCP p704-p705"]
+                    ["**Source**", "CCP p695-696", "CCP p704-705"]
                 ]
             }
         ],
@@ -393,7 +393,7 @@ CHAPTERS = [
         "key_points": [
             "Classic signs: polydipsia, polyuria, polyphagia, often with unexplained weight loss (CCP p697).",
             "Diagnosis: casual glucose 200 mg/dl or more with symptoms, fasting 126 or more, or 2-hour value 200 or more; confirm on another day (CCP p697).",
-            "HbA1c reflects glucose over the preceding 6 to 8 weeks; normal 4% to 6%, good control under 7% (CCP p697-p698).",
+            "HbA1c reflects glucose over the preceding 6 to 8 weeks; normal 4% to 6%, good control under 7% (CCP p697-698).",
             "Below 8% the response is like that of nondiabetic patients; above 10% it is poor (CCP p698).",
             "Hypoglycemia is the most common dental office complication; usually below 60 mg/dl (CCP p698).",
             "Treat hypoglycemia with 15 g oral carbohydrate; otherwise 25 to 30 ml of 50% dextrose IV or 1 mg glucagon (CCP p699).",
@@ -442,7 +442,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Glycemic Control and Treatment Decisions",
-                "content": """Fasting and casual values are **snapshots**. **HbA1c** shows control over **6 to 8 weeks** `[CCP p697-p698]`.
+                "content": """Fasting and casual values are **snapshots**. **HbA1c** shows control over **6 to 8 weeks** `[CCP p697-698]`.
 
 | HbA1c | Meaning | Periodontal response |
 |---|---|---|
@@ -452,7 +452,7 @@ CHAPTERS = [
 | **Over 8%** | Action suggested | |
 | **Over 10%** | Poor control | Poor response, more complications |
 
-`[CCP p697-p698]`
+`[CCP p697-698]`
 
 - Establish **under 10%** before surgery when possible.
 - Antibiotics are **not routine**; tetracyclines with scaling and root planing may help glycemic control. If control is poor and surgery is absolutely needed, prophylactic antibiotics, usually **penicillins**.
@@ -521,7 +521,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
-                "content": """- Metformin alone generally does **not** cause hypoglycemia `[CCP p698-p699]`.
+                "content": """- Metformin alone generally does **not** cause hypoglycemia `[CCP p698-699]`.
 - Glucagon releases glucose stored in the **liver** `[CCP p699]`."""
             },
             {
@@ -537,7 +537,7 @@ CHAPTERS = [
                     ["**Shows**", "One moment", "Preceding 6 to 8 weeks"],
                     ["**Used for**", "Diagnosis", "Assessing control in a known diabetic"],
                     ["**Key value**", "126 mg/dl", "Under 7% good, over 10% poor"],
-                    ["**Source**", "CCP p697-p698", "CCP p697-p698"]
+                    ["**Source**", "CCP p697-698", "CCP p697-698"]
                 ]
             },
             {
@@ -547,7 +547,7 @@ CHAPTERS = [
                     ["**Frequency**", "Most common complication", "Rare emergency"],
                     ["**Onset**", "Rapid", "Days to weeks"],
                     ["**Treatment**", "Sugar, dextrose, glucagon", "Rule out ketoacidosis; medical care"],
-                    ["**Source**", "CCP p698-p700", "CCP p700"]
+                    ["**Source**", "CCP p698-700", "CCP p700"]
                 ]
             }
         ],
@@ -581,7 +581,7 @@ CHAPTERS = [
             "Adrenal crisis: stop, call for help, oxygen, vital signs, supine, hydrocortisone 100 mg IV over 30 seconds or IM (CCP p701).",
             "No steroid supplement is generally needed for low doses taken for less than 1 month or for topical steroids (CCP p701).",
             "Treat renal patients before, rather than after, transplant or dialysis (CCP p701).",
-            "Hemodialysis: treat the day after dialysis, protect the shunt arm, screen for hepatitis B and C (CCP p701-p702).",
+            "Hemodialysis: treat the day after dialysis, protect the shunt arm, screen for hepatitis B and C (CCP p701-702).",
             "Liver disease: check PT and PTT because most clotting factors are made there (CCP p702).",
             "Lung disease: avoid respiratory depressants and bilateral mandibular blocks; treat emphysema in the afternoon (CCP p702)."
         ],
@@ -665,7 +665,7 @@ CHAPTERS = [
 4. Eliminate infection: good hygiene, easy maintenance, extract questionable teeth, frequent recall.
 5. **Avoid** nephrotoxic or kidney-metabolized drugs: phenacetin, tetracycline, aminoglycosides. **Can use:** acetaminophen, diazepam, lidocaine.
 
-**Hemodialysis** (peritoneal types, IPD and CAPD, need no special precautions) `[CCP p701-p702]`
+**Hemodialysis** (peritoneal types, IPD and CAPD, need no special precautions) `[CCP p701-702]`
 
 1. Screen for **hepatitis B and C**.
 2. **Antibiotic prophylaxis** to prevent endarteritis of the fistula or shunt.
@@ -708,7 +708,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Hemodialysis Week and Adrenal Crisis Steps",
-                "content": """Draw a week strip with dialysis days and treatment on the day after, an arm with a shunt marked no cuff, and six numbered steps for adrenal crisis `[CCP p701-p702]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a week strip with dialysis days and treatment on the day after, an arm with a shunt marked no cuff, and six numbered steps for adrenal crisis `[CCP p701-702]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -719,7 +719,7 @@ CHAPTERS = [
                     ["**Heparin**", "Given systemically", "Not given"],
                     ["**Antibiotic prophylaxis**", "Yes, for fistula or shunt", "Generally not needed"],
                     ["**Timing**", "Day after dialysis", "No special precaution"],
-                    ["**Source**", "CCP p701-p702", "CCP p701-p702"]
+                    ["**Source**", "CCP p701-702", "CCP p701-702"]
                 ]
             },
             {
@@ -758,7 +758,7 @@ CHAPTERS = [
         "category": "Special Patients and Emergencies",
         "reading_time": "12 min read",
         "key_points": [
-            "Evaluate and treat before chemotherapy or radiation whenever possible (CCP p703-p704).",
+            "Evaluate and treat before chemotherapy or radiation whenever possible (CCP p703-704).",
             "Between cycles, treat the day before chemotherapy, with white cells above 2000/mm3 and granulocytes 1000 to 1500/mm3 (CCP p703).",
             "Full-course radiation is 5000 to 7000 cGy, given as 150 to 200 cGy per day over 6 to 7 weeks (CCP p703).",
             "The parotid is the most radiosensitive salivary gland (CCP p703).",
@@ -767,7 +767,7 @@ CHAPTERS = [
             "In leukemia extract at least 10 days before chemotherapy; in the acute phase give emergency care only (CCP p708; ECP p224).",
             "Rinse twice daily with 0.12% chlorhexidine in leukemia (CCP p708)."
         ],
-        "clinical_pearl": "After radiation the jaw never forgives an extraction. Decide on doubtful teeth before the first dose, not after the last (CCP p703-p704).",
+        "clinical_pearl": "After radiation the jaw never forgives an extraction. Decide on doubtful teeth before the first dose, not after the last (CCP p703-704).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -809,7 +809,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Before Radiation",
-                "content": """`[CCP p703-p704]`
+                "content": """`[CCP p703-704]`
 
 1. Early consultation; panoramic and intraoral films; dental and periodontal examination.
 2. Ask the physician: amount of radiation, site and extent, surgery done or planned, number of **ports**, exact **fields**, mode, prognosis.
@@ -850,7 +850,7 @@ CHAPTERS = [
 
 **Acute abscess (ECP):** systemic antibiotics, gentle incision and drainage, peroxide pellets, pressure 15 to 20 minutes. NUG: routine treatment `[ECP p224]`.
 
-**Ulcers and mucositis:** viscous lidocaine; antibiotics may be needed `[CCP p708-p709]`. ECP adds bland rinses, promethazine syrup and topical protective ointments `[ECP p224]`.
+**Ulcers and mucositis:** viscous lidocaine; antibiotics may be needed `[CCP p708-709]`. ECP adds bland rinses, promethazine syrup and topical protective ointments `[ECP p224]`.
 
 **Candidiasis:** nystatin suspension **100,000 U/ml four times daily** or clotrimazole vaginal suppositories **10 mg four or five times daily** `[CCP p709]`.
 
@@ -870,7 +870,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Cancer Therapy Timeline",
-                "content": """Draw a time line with extractions 2 weeks before radiation, weekly care during it, and a lifelong ORN bar after it; add the chemotherapy white cell curve with the treatment day `[CCP p703-p704]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a time line with extractions 2 weeks before radiation, weekly care during it, and a lifelong ORN bar after it; add the chemotherapy white cell curve with the treatment day `[CCP p703-704]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -882,7 +882,7 @@ CHAPTERS = [
                     ["**Time limit**", "Risk in each cycle, then recovery", "ORN risk is lifelong"],
                     ["**Best time to treat**", "Before, or the day before a cycle", "Before; extract 2 weeks earlier"],
                     ["**Mouth problem**", "Mucositis, infection, bleeding", "Xerostomia, caries, trismus, ORN"],
-                    ["**Source**", "CCP p703", "CCP p703-p704"]
+                    ["**Source**", "CCP p703", "CCP p703-704"]
                 ]
             },
             {
@@ -902,7 +902,7 @@ CHAPTERS = [
             "When in the chemotherapy cycle is treatment best? (Answer: The day before chemotherapy is given [CCP p703].)",
             "What is full-course head and neck radiation? (Answer: 5000 to 7000 cGy [CCP p703].)",
             "Which salivary gland is most radiosensitive? (Answer: The parotid [CCP p703].)",
-            "Which surfaces does radiation caries attack? (Answer: Smooth surfaces, cervical areas, incisal edges and cusp tips [CCP p703-p704].)",
+            "Which surfaces does radiation caries attack? (Answer: Smooth surfaces, cervical areas, incisal edges and cusp tips [CCP p703-704].)",
             "How long before radiation are teeth extracted? (Answer: Ideally at least 2 weeks [CCP p704].)",
             "How long does the risk of osteoradionecrosis last? (Answer: For life [CCP p703].)",
             "Which fluoride gels are used during radiation? (Answer: 0.4% stannous or 1.0% sodium fluoride [CCP p704].)",
@@ -1012,7 +1012,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Periodontal Treatment in Coagulation Disorders",
-                "content": """`[CCP p706-p707]`
+                "content": """`[CCP p706-707]`
 
 - **Probing, scaling, prophylaxis:** usually no medical modification. **Block anesthesia, root planing, surgery:** physician first.
 - **Local measures:** complete wound closure, pressure, oxidized cellulose, purified bovine collagen.
@@ -1039,7 +1039,7 @@ CHAPTERS = [
 `[CCP p707]`
 
 - **Stopping** was common; most clinicians no longer advise it for many procedures. If the physician elects to stop: **2 to 3 days** before (half-life 36 to 42 hours), check INR on the day, resume immediately after.
-- Persistent bleeding: pressure, closure, oxidized cellulose, microfibrillar collagen, topical thrombin, tranexamic acid `[CCP p707-p708]`.
+- Persistent bleeding: pressure, closure, oxidized cellulose, microfibrillar collagen, topical thrombin, tranexamic acid `[CCP p707-708]`.
 - **Aspirin:** binds platelets irreversibly, effect at least **4 to 7 days**. Up to **325 mg/day**: need not stop. More: may stop **7 to 10 days** before, with the physician `[CCP p708]`.
 - **NSAIDs:** reversible, short. Do not prescribe aspirin with anticoagulants or bleeding illness `[CCP p708]`.
 - **Heparin:** IV, hospital use, lasts **4 to 8 hours** `[CCP p708]`."""
@@ -1063,7 +1063,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: INR Ladder and Platelet Scale",
-                "content": """Draw three INR steps with the procedures allowed, and a platelet scale marked at 150,000, 100,000, 80,000, 60,000 and 20,000 `[CCP p706-p708]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw three INR steps with the procedures allowed, and a platelet scale marked at 150,000, 100,000, 80,000, 60,000 and 20,000 `[CCP p706-708]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -1075,7 +1075,7 @@ CHAPTERS = [
                     ["**Bleeding time**", "Normal", "Prolonged"],
                     ["**PTT**", "Prolonged", "Prolonged"],
                     ["**Drug for mild forms**", "DDAVP", "DDAVP"],
-                    ["**Source**", "CCP p705-p707", "CCP p706-p707"]
+                    ["**Source**", "CCP p705-707", "CCP p706-707"]
                 ]
             },
             {
@@ -1127,10 +1127,10 @@ CHAPTERS = [
         "key_points": [
             "Treat every patient as if infected: universal (standard) precautions (CCP p709).",
             "Hepatitis A and E are fecal-oral, self-limiting and never chronic (CCP p709).",
-            "Chronic infection follows hepatitis B in 5% to 10% of adults and hepatitis C in 85% (CCP p709-p710).",
+            "Chronic infection follows hepatitis B in 5% to 10% of adults and hepatitis C in 85% (CCP p709-710).",
             "Hepatitis D needs hepatitis B; the HBV vaccine protects against both (CCP p709).",
             "Vaccines exist for A and B, not for C, E, G or TTV (CCP p710).",
-            "Active hepatitis: emergency treatment only, with full barrier technique and minimal aerosol (CCP p709-p711).",
+            "Active hepatitis: emergency treatment only, with full barrier technique and minimal aerosol (CCP p709-711).",
             "HBsAg positive means probably infective; anti-HBs positive means treat routinely (CCP p711).",
             "Tuberculosis: emergency care only until sputum cultures are negative and clearance is given (CCP p711)."
         ],
@@ -1184,7 +1184,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Treating Hepatitis Patients",
-                "content": """`[CCP p709-p711]`
+                "content": """`[CCP p709-711]`
 
 1. **Active disease, any type:** no periodontal therapy unless an emergency.
 2. **Past hepatitis:** ask the physician about type, course, transmission, chronic disease or carrier state.
@@ -1223,12 +1223,12 @@ CHAPTERS = [
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- A and E by the **bowel**, B, C and D by the **blood** `[CCP p709-p710]`.
+                "content": """- A and E by the **bowel**, B, C and D by the **blood** `[CCP p709-710]`.
 - Prevent D by vaccinating against **B** `[CCP p709]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Two Routes and the Carrier Test",
-                "content": """Draw a fecal-oral branch (A, E) and a blood branch (B, C, D, G), then a small flow for HBsAg and anti-HBs `[CCP p709-p711]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a fecal-oral branch (A, E) and a blood branch (B, C, D, G), then a small flow for HBsAg and anti-HBs `[CCP p709-711]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -1240,7 +1240,7 @@ CHAPTERS = [
                     ["**Chronic in adults**", "5% to 10%", "About 85%"],
                     ["**Vaccine**", "Yes", "No"],
                     ["**After needle injury**", "Immune globulin and vaccine", "Generally no effective prophylaxis"],
-                    ["**Source**", "CCP p709-p711", "CCP p709-p711"]
+                    ["**Source**", "CCP p709-711", "CCP p709-711"]
                 ]
             },
             {
@@ -1250,7 +1250,7 @@ CHAPTERS = [
                     ["**Route**", "Fecal-oral", "Blood, permucosal, sexual"],
                     ["**Carrier state**", "None", "Yes"],
                     ["**After recovery**", "Routine care", "Test HBsAg and anti-HBs"],
-                    ["**Source**", "CCP p709-p711", "CCP p709-p711"]
+                    ["**Source**", "CCP p709-711", "CCP p709-711"]
                 ]
             }
         ],

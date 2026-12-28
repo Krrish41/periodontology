@@ -18,9 +18,9 @@ CHAPTERS = [
         "category": "Gingival Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "Adult periodontal disease is postulated to be at least partly precipitated by gingival inflammation in childhood and early adolescence (CCP Reference, p444).",
-            "Deciduous gingiva: pale pink but less pale than adult (thin keratin) (CCP p444) versus more reddish (thin epithelium, less cornification, more vascularity) (ECP Reference, p240); stippling appears at about 3 years, 35% at 5-15 years (both); Bimstein 56.4% at 1-10 years (CCP p444).",
-            "Mean sulcus depth in the primary dentition 2.1 mm (+/- 0.2), shallower than permanent (CCP p444-p445); ECP: greater sulcular depth from easy retraction (ECP p240).",
+            "Adult periodontal disease is postulated to be at least partly precipitated by gingival inflammation in childhood and early adolescence (CCP p444).",
+            "Deciduous gingiva: pale pink but less pale than adult (thin keratin) (CCP p444) versus more reddish (thin epithelium, less cornification, more vascularity) (ECP p240); stippling appears at about 3 years, 35% at 5-15 years (both); Bimstein 56.4% at 1-10 years (CCP p444).",
+            "Mean sulcus depth in the primary dentition 2.1 mm (+/- 0.2), shallower than permanent (CCP p444-445); ECP: greater sulcular depth from easy retraction (ECP p240).",
             "Radiographs: prominent lamina dura (CCP p445) versus thinner lamina dura (ECP p241); wider PDL; larger marrow spaces; flat crests within 1-2 mm of the CEJ.",
             "Chronic marginal gingivitis is the commonest childhood gingival disease; the lesion is T-cell dominated with few B and plasma cells, resembling the adult early lesion, so it rarely progresses (CCP p446).",
             "Marginal gingivitis peaks at 11-13 years (puberty gingivitis) (CCP p446).",
@@ -81,7 +81,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 | Stippling | Appears about **3 years**; **35%** of children aged 5-15 `[CCP p444; ECP p240]`; **Bimstein et al.: 56.4%** at 1-10 years `[CCP p444]`; ECP: lacking because of shorter, flatter lamina propria papillae `[ECP p240]` | Absence is not a disease sign |
 | Interdental gingiva | Broad buccolingually, narrow mesiodistally; adult-like structure `[CCP p444]` | Follows deciduous tooth form |
 | Margins | Rounded, rolled from hyperemia and edema after eruption `[ECP p240]` | Physiologic |
-| Sulcus depth | Shallower than permanent; mean **2.1 mm (+/- 0.2)** `[CCP p444-p445]` / greater, from easy retraction `[ECP p240]` | **Answer: about 2.1 mm**; it looks deeper because the margin retracts easily |
+| Sulcus depth | Shallower than permanent; mean **2.1 mm (+/- 0.2)** `[CCP p444-445]` / greater, from easy retraction `[ECP p240]` | **Answer: about 2.1 mm**; it looks deeper because the margin retracts easily |
 | Attached gingiva | Widest at incisors, narrower over cuspids, wider over posterior molars; increases with age `[CCP p445]` | Recession in children may self-correct |
 | Free gingival collar | Fewer collagen bundles; easily retracted `[CCP p445]` | Probe gently |
 | Consistency | Flabbier: lower connective tissue density `[ECP p240]` | |
@@ -140,7 +140,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 - **Cystic fibrosis:** much higher incidence and amount (raised salivary calcium and phosphate).
 - **Gastric or nasogastric tube feeding:** significant calculus from lack of function and raised oral pH.
 
-**Local predisposing conditions** `[CCP p447-p448; ECP p244]`
+**Local predisposing conditions** `[CCP p447-448; ECP p244]`
 
 1. **Eruption gingivitis:** eruption itself does not cause gingivitis; plaque around erupting teeth does (brushing friable areas is uncomfortable); margins look red because not yet keratinized and sulcus not formed.
 2. **Exfoliating and carious deciduous teeth:** plaque from painful brushing, food impaction, unilateral chewing.
@@ -149,7 +149,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             },
             {
                 "title": "7. Mucogingival Problems & Localized Recession in Children",
-                "content": """`[CCP p447-p448; ECP p244]`
+                "content": """`[CCP p447-448; ECP p244]`
 - **Maynard and Wilson:** mucogingival problems start in the primary dentition from developmental aberrations of eruption and thin periodontium; with poor plaque control or excessive brushing trauma a problem develops; attached gingiva increases with age, so many resolve.
 - Prevalence of mucogingival problems and recession in children **1% to 19%** depending on criteria.
 - Mixed dentition: recession most often on the **facial of mandibular permanent incisors**, from rotation or labial position due to insufficient arch length; minimal attached gingiva on erupting lower incisors often increases as bone develops.
@@ -164,7 +164,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             },
             {
                 "title": "8. Acute Gingival Infections in Children",
-                "content": """**Primary herpetic gingivostomatitis** `[CCP p448-p449; ECP p242-p243]`
+                "content": """**Primary herpetic gingivostomatitis** `[CCP p448-449; ECP p242-243]`
 - Heightened incidence at **1 to 3 years** (CCP); ECP: under 6 years.
 - **99%** of primary infections symptom free or attributed to teething; the remaining **1%** develop significant gingival inflammation and ulceration of lips and mucosa.
 - Mostly attached gingiva, tongue, palate and lips; control **hydration** with bland, non-acidic fluids (printed "non-acetic"); hospitalization for rehydration in severe cases `[CCP p449 Fig 25-14]`.
@@ -178,11 +178,11 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 - ECP treatment (as printed): "cotrimoxazole" oral troches every 3 hours (6 per day) for 7-10 days. Printed as cotrimoxazole; kept as printed.
 - **Chronic candidiasis:** rare granulomatous form starting in infancy or early childhood, persisting for years `[ECP p244]`.
 
-**NUG** `[CCP p449; ECP p243-p244]`
+**NUG** `[CCP p449; ECP p243-244]`
 
 - Low incidence in children except with **severe illness or chronic malnutrition**; increased tendency in **Down syndrome**; fetid breath and pain on eating.
 - ECP: lateral and deep ulceration patterns; gnawing pain, metallic taste, pasty saliva; sequelae noma, fusospirochetal meningitis, toxemia, brain abscess; constant flora fusospirochetes, variable flora spirochetes and *Bacteroides intermedius*; local factors (incubation zones, malocclusion injury, smoking) and systemic factors.
-- **ECP treatment in children** `[ECP p243-p244]`: first visit, topical anesthesia, swab pseudomembrane, ultrasonic removal of superficial calculus, rinse every 2 hours with a glass of equal parts warm water and 3% H2O2 (chlorhexidine also), **penicillin, erythromycin or metronidazole** with systemic symptoms; second visit scaling after 1-2 days; third visit after 1-2 days, SRP, stop H2O2, chlorhexidine for 2-3 weeks."""
+- **ECP treatment in children** `[ECP p243-244]`: first visit, topical anesthesia, swab pseudomembrane, ultrasonic removal of superficial calculus, rinse every 2 hours with a glass of equal parts warm water and 3% H2O2 (chlorhexidine also), **penicillin, erythromycin or metronidazole** with systemic symptoms; second visit scaling after 1-2 days; third visit after 1-2 days, SRP, stop H2O2, chlorhexidine for 2-3 weeks."""
             },
             {
                 "title": "9. Traumatic Changes & Oral Mucosa in Childhood Diseases",
@@ -203,12 +203,12 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 - T-cell lesion; rarely progresses `[CCP p446]`.
 - Gingivitis peak 11-13 years `[CCP p446]`.
 - Calculus 9%, 18%, 33-43% by age `[CCP p447]`.
-- Herpes 1-3 years; 99% subclinical `[CCP p448-p449]`.
+- Herpes 1-3 years; 99% subclinical `[CCP p448-449]`.
 - Recession in children 1-19% `[CCP p448]`."""
             },
             {
                 "title": "11. Must-Draw Diagram: Child vs Adult Periodontium",
-                "content": "Draw two side-by-side columns comparing child and adult gingiva, sulcus, PDL, lamina dura and crestal bone, with the sulcus at about 2.1 mm and a prominent lamina dura `[CCP p444-p445; ECP p240-p241]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw two side-by-side columns comparing child and adult gingiva, sulcus, PDL, lamina dura and crestal bone, with the sulcus at about 2.1 mm and a prominent lamina dura `[CCP p444-445; ECP p240-241]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -229,7 +229,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             "Why is the child's gingiva less pale than the adult's? (Answer: The thin keratinized layer lets underlying vessels show [CCP p444].)",
             "When does stippling appear in children? (Answer: About 3 years; present in 35% of children aged 5-15 [CCP p444; ECP p240].)",
             "Stippling prevalence found by Bimstein et al.? (Answer: 56.4% of children aged 1-10 [CCP p444].)",
-            "Mean sulcus depth in the primary dentition? (Answer: 2.1 mm (+/- 0.2) [CCP p444-p445].)",
+            "Mean sulcus depth in the primary dentition? (Answer: 2.1 mm (+/- 0.2) [CCP p444-445].)",
             "Pattern of attached gingiva width in children? (Answer: Widest at incisors, narrower over cuspids, wider again over posterior molars; increases with age [CCP p445].)",
             "Radiographic features of the primary dentition? (Answer: Prominent lamina dura (ECP: thinner), wider PDL, larger marrow spaces, flat crests within 1-2 mm of the CEJ [CCP p445; ECP p241].)",
             "What is an eruption cyst? (Answer: Bluish, sometimes blood-filled, gingival enlargement over an erupting tooth, commonly lower incisors and first molars [CCP p445].)",
@@ -243,11 +243,11 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             "Who described mucogingival problems beginning in the primary dentition? (Answer: Maynard and Wilson [CCP p447].)",
             "Commonest site of recession in the mixed dentition? (Answer: Facial of mandibular permanent incisors [CCP p448].)",
             "Two forms of factitious gingivitis? (Answer: Minor (fingernail picking) and major (deeper tissues, psychological) [ECP p244].)",
-            "Peak age of primary herpes in children (CCP)? (Answer: 1 to 3 years; 99% subclinical [CCP p448-p449].)",
+            "Peak age of primary herpes in children (CCP)? (Answer: 1 to 3 years; 99% subclinical [CCP p448-449].)",
             "Four types of oral candidiasis (ECP)? (Answer: Pseudomembranous, atrophic, hyperplastic, epidermal and perioral [ECP p244].)",
             "Which ankylosed primary molar usually needs intervention? (Answer: The second primary molar, before premolar root completion [CCP p449].)",
             "PDL changes from minor trauma in children? (Answer: Compression, ischemia, hyalinization [CCP p449].)",
-            "Laboratory test for ANUG in ECP's MCQ key? (Answer: Dark field examination [ECP p247-p248].)",
+            "Laboratory test for ANUG in ECP's MCQ key? (Answer: Dark field examination [ECP p247-248].)",
             "Which acute lesion may leave gingival deformities needing gingivoplasty? (Answer: Necrotizing ulcerative gingivitis [ECP p248].)"
         ]
     },
@@ -261,7 +261,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             "This topic comes from ECP Reference Chapter 21 (pages 241-247); CCP Reference treats aggressive periodontitis in its Chapter 33.",
             "AAP 1989: early-onset periodontitis (prepubertal and juvenile, each localized or generalized), adult, NUP, refractory, and periodontitis with systemic disease (ECP p242).",
             "1999 World Workshop: localized aggressive periodontitis replaces localized juvenile periodontitis; generalized aggressive periodontitis replaces generalized juvenile and rapidly progressive periodontitis; prepubertal becomes childhood periodontitis (ECP p245).",
-            "LAP: 11-15 years, possible female predilection; first molars and incisors; little inflammation despite deep pockets; distolabial migration of maxillary incisors; arc-shaped mirror-image bone loss (ECP p245-p246).",
+            "LAP: 11-15 years, possible female predilection; first molars and incisors; little inflammation despite deep pockets; distolabial migration of maxillary incisors; arc-shaped mirror-image bone loss (ECP p245-246).",
             "About 70% of LAP patients have defective PMN chemotaxis (cell associated) and phagocytosis (serum associated); reduced receptors for FMLP and C5a; reduced GP-110 (ECP p246).",
             "Tetracycline 250 mg qid for at least 1 week with mechanical therapy; amoxicillin with metronidazole for tetracycline-resistant A. actinomycetemcomitans (ECP p246).",
             "Papillon-Lefevre: autosomal recessive palmoplantar hyperkeratosis with severe periodontal destruction before age 4; primary teeth lost by 5-6 years (ECP p246)."
@@ -316,7 +316,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             },
             {
                 "title": "4. Aggressive Periodontitis in Adolescents (ECP)",
-                "content": """**Localized aggressive periodontitis (LAP)** `[ECP p245-p246]`
+                "content": """**Localized aggressive periodontitis (LAP)** `[ECP p245-246]`
 - **Age 11-15 years**; some studies show female predilection.
 - Distribution: (1) first molars and/or incisors; (2) first molars and/or incisors plus additional teeth (not more than 14); (3) generalized.
 - **Lack of clinical inflammation despite deep pockets**; small amount of plaque that rarely mineralizes.
@@ -325,7 +325,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
 - **Pathogenesis:** specific subgingival microbiology, cementum defects, heredity, impaired PMN function, immune disorders.
 - **Microbiology:** *A. actinomycetemcomitans* and *Capnocytophaga*.
 
-**Virulence factors of A. actinomycetemcomitans** `[ECP p245-p246]`
+**Virulence factors of A. actinomycetemcomitans** `[ECP p245-246]`
 
 | Factor | Effect |
 |---|---|
@@ -375,7 +375,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
-                "content": """- LAP 11-15 y; GAP 20-30 y `[ECP p245-p246]`.
+                "content": """- LAP 11-15 y; GAP 20-30 y `[ECP p245-246]`.
 - Arc-shaped, mirror-image bone loss `[ECP p246]`.
 - 70% PMN defect; GP-110 `[ECP p246]`.
 - Tetracycline 250 mg qid at least 1 week `[ECP p246]`.
@@ -397,7 +397,7 @@ ECP: most common lesions in children are acute gingivitis, chronic marginal ging
                     ["**Teeth**", "First molars and incisors (not more than 14 teeth in type 2)", "Generalized; may be one arch"],
                     ["**Inflammation and plaque**", "Little inflammation; little plaque", "Bone loss out of proportion to hygiene"],
                     ["**Replaces (1999)**", "Localized juvenile periodontitis", "Generalized juvenile and rapidly progressive periodontitis"],
-                    ["**Source**", "ECP p245-p246", "ECP p245-p246"]
+                    ["**Source**", "ECP p245-246", "ECP p245-246"]
                 ]
             }
         ],

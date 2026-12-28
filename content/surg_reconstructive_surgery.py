@@ -24,9 +24,9 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "New attachment with regeneration is the ideal outcome: the pocket is obliterated and the periodontium rebuilt (CCP Reference, p1008).",
+            "New attachment with regeneration is the ideal outcome: the pocket is obliterated and the periodontium rebuilt (CCP p1008).",
             "Other outcomes: long junctional epithelium, ankylosis with root resorption, recession, recurrence of the pocket, or a mix (CCP p1008).",
-            "Four ways to evaluate: clinical, radiographic, surgical reentry and histologic (CCP p1008; ECP Reference, p422).",
+            "Four ways to evaluate: clinical, radiographic, surgical reentry and histologic (CCP p1008; ECP p422).",
             "Attachment level is more useful than probing depth, because the gingival margin can move (CCP p1008).",
             "The probing error is calculated as 1.2 mm, and more in furcations (CCP p1008).",
             "Bone probing under anesthesia is as accurate as bone height measured at reentry (CCP p1008).",
@@ -121,7 +121,7 @@ CHAPTERS = [
 | Bone level | Same fixed point to bone | `[CCP p1009]` |
 
 - **Attachment level** is more useful than depth, because the margin may be displaced `[CCP p1008]`.
-- Probe penetration **varies with inflammation** beneath the pocket. In an untreated pocket the tip passes the junctional epithelium and inflamed tissue. It stops at the first intact collagen fibers `[CCP p1008-p1009]`.
+- Probe penetration **varies with inflammation** beneath the pocket. In an untreated pocket the tip passes the junctional epithelium and inflamed tissue. It stops at the first intact collagen fibers `[CCP p1008-1009]`.
 - After scaling and root planing, the probe enters only about **one-third** of the length of the junctional epithelium. A smaller reading may not mean a gain in attachment `[CCP p1009]`.
 - **Fowler et al.** calculated the error as **1.2 mm**; it is greater in furcations `[CCP p1008]`.
 - **Bone probing under anesthesia** is free of this error and as accurate as reentry `[CCP p1008]`.
@@ -130,7 +130,7 @@ CHAPTERS = [
             {
                 "title": "6. Radiographic Methods",
                 "content": """- Need **standardized**, reproducible positions of film and tube `[CCP p1009]`, `[ECP p422]`.
-- Even then they do **not show the entire topography** `[CCP p1009-p1010]`, `[ECP p422]`.
+- Even then they do **not show the entire topography** `[CCP p1009-1010]`, `[ECP p422]`.
 - **Thin trabeculae** present before treatment may go undetected, because a minimal amount of mineral is needed to register `[CCP p1010]`, `[ECP p422]`.
 - Less reliable than clinical probing. Compared with 12-month reentry, linear analysis **underestimates** both pretreatment bone loss and posttreatment fill `[CCP p1010]`.
 - **Subtraction radiography** makes radiographs more useful `[CCP p1010]`, `[ECP p422]`. The **linear-CADIA** (computer-assisted densitometric image analysis) method gave the highest accuracy `[CCP p1010]`."""
@@ -148,7 +148,7 @@ CHAPTERS = [
                 "title": "8. Histologic Methods",
                 "content": """- The **only** way to determine the type of attachment, from tissue blocks of the healed area `[CCP p1010]`, `[ECP p422]`.
 
-**Problems** `[CCP p1010-p1011]`, `[ECP p422]`
+**Problems** `[CCP p1010-1011]`, `[ECP p422]`
 
 - A successfully treated tooth must be removed with its periodontium. This limits it to **volunteers** who need the extraction for other reasons.
 - **Animal studies** (rodents, dogs, monkeys, baboons, pigs) clarify healing, but species differ.
@@ -204,7 +204,7 @@ CHAPTERS = [
                     ["**Shows**", "Depth, attachment level, bone level", "Bone beside the tooth", "Bone crest directly", "Type of attachment"],
                     ["**Main limit**", "1.2 mm error; angulation", "Not the entire topography", "Second operation", "Tooth must be removed"],
                     ["**Aid**", "Grooved stent; bone probing", "Subtraction, linear-CADIA", "Models from impressions", "Notch on the root"],
-                    ["**Source**", "`[CCP p1008-p1009; ECP p422]`", "`[CCP p1009-p1010; ECP p422]`", "`[CCP p1010; ECP p422]`", "`[CCP p1010-p1011; ECP p422]`"]
+                    ["**Source**", "`[CCP p1008-1009; ECP p422]`", "`[CCP p1009-1010; ECP p422]`", "`[CCP p1010; ECP p422]`", "`[CCP p1010-1011; ECP p422]`"]
                 ]
             }
         ],
@@ -222,7 +222,7 @@ CHAPTERS = [
             "What is the calculated probing error? (Answer: 1.2 mm, by Fowler et al. [CCP p1008].)",
             "Where does the probe stop in an untreated pocket? (Answer: At the first intact attached collagen fibers [CCP p1009].)",
             "Which probing is as accurate as reentry? (Answer: Bone probing under anesthesia [CCP p1008].)",
-            "What standardizes the probe direction? (Answer: A grooved acrylic stent [CCP p1009-p1010].)",
+            "What standardizes the probe direction? (Answer: A grooved acrylic stent [CCP p1009-1010].)",
             "Give two shortcomings of reentry. (Answer: A second operation, and it does not show the type of attachment [CCP p1010; ECP p422].)",
             "Which method shows the type of attachment? (Answer: Histologic analysis only [CCP p1010; ECP p422].)",
             "Why is a notch cut on the root? (Answer: To mark the pocket base, because healing below it is not new attachment [CCP p1011; ECP p422].)",
@@ -239,16 +239,16 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "15 min read",
         "key_points": [
-            "Reconstruction without grafts works in meticulously treated three-wall defects and in periodontal abscesses (CCP Reference, p1011; ECP Reference, p422).",
+            "Reconstruction without grafts works in meticulously treated three-wall defects and in periodontal abscesses (CCP p1011; ECP p422).",
             "New attachment is more likely when destruction was rapid (CCP p1011; ECP p423).",
             "Curettage is unreliable for removing epithelium: up to 50% may persist (CCP p1012).",
             "GTR excludes gingival epithelium and connective tissue so that periodontal ligament cells repopulate the root (CCP p1012; ECP p423).",
             "GTR rests on the studies of Nyman, Lindhe, Karring and Gottlow (CCP p1012).",
-            "First-generation membranes are nonresorbable (ePTFE), second resorbable, third bioactive with growth factors (ECP p423-p424).",
+            "First-generation membranes are nonresorbable (ePTFE), second resorbable, third bioactive with growth factors (ECP p423-424).",
             "An ePTFE membrane is removed with a gentle tug 5 weeks after surgery (CCP p1013; ECP p425).",
             "Protecting the clot and creating space may explain why grafts, membranes and coronal flaps all work (CCP p1013; ECP p425)."
         ],
-        "clinical_pearl": "The flap must cover the membrane completely. Suture it at its original level or slightly coronal, and take the ePTFE out at 5 weeks (CCP p1013; ECP p424-p425).",
+        "clinical_pearl": "The flap must cover the membrane completely. Suture it at its original level or slightly coronal, and take the ePTFE out at 5 weeks (CCP p1013; ECP p424-425).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -345,7 +345,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Classification of Barrier Membranes",
-                "content": """`[ECP p423-p424]`
+                "content": """`[ECP p423-424]`
 
 | Generation | Type | Examples |
 |---|---|---|
@@ -420,7 +420,7 @@ CHAPTERS = [
 4. Suture the membrane tightly around the tooth with a **sling suture** `[CCP p1013]`, `[ECP p424]`.
 5. Suture the flap at its **original position or slightly coronal**, with independent (interrupted) sutures. It must **cover the membrane completely** `[CCP p1013]`, `[ECP p424]`.
 6. Dressing is optional; give **antibiotics for 1 week** `[CCP p1013]`.
-7. The margin becomes exposed at 4 to 6 weeks. Remove it with a **gentle tug at 5 weeks** `[CCP p1013]`, `[ECP p424-p425]`. If it resists, anesthetize and use a **miniflap** `[CCP p1013]`.
+7. The margin becomes exposed at 4 to 6 weeks. Remove it with a **gentle tug at 5 weeks** `[CCP p1013]`, `[ECP p424-425]`. If it resists, anesthetize and use a **miniflap** `[CCP p1013]`.
 
 - Results improve when GTR is **combined with grafts** `[CCP p1013]`."""
             },
@@ -435,9 +435,9 @@ CHAPTERS = [
             },
             {
                 "title": "11. Viva Pearls & Rapid Review",
-                "content": """- GTR numbers: **2 teeth, 1 tooth, 5 weeks** `[CCP p1013]`, `[ECP p424-p425]`.
+                "content": """- GTR numbers: **2 teeth, 1 tooth, 5 weeks** `[CCP p1013]`, `[ECP p424-425]`.
 - GTR works better in **lower** than **upper** molar furcations `[CCP p1012]`.
-- Three generations: **nonresorbable, resorbable, bioactive** `[ECP p423-p424]`."""
+- Three generations: **nonresorbable, resorbable, bioactive** `[ECP p423-424]`."""
             },
             {
                 "title": "12. Must-Draw Diagram: Principle of GTR",
@@ -454,7 +454,7 @@ CHAPTERS = [
                     ["**Control of duration**", "Clinician removes it at about 5 weeks", "No control over biodegradation"],
                     ["**If infected**", "Can be removed", "Hard to retrieve"],
                     ["**Patient acceptance**", "Lower", "Higher"],
-                    ["**Source**", "`[CCP p1012-p1013; ECP p423-p425]`", "`[CCP p1013; ECP p423-p424]`"]
+                    ["**Source**", "`[CCP p1012-1013; ECP p423-425]`", "`[CCP p1013; ECP p423-424]`"]
                 ]
             },
             {
@@ -481,7 +481,7 @@ CHAPTERS = [
             "What is root submergence? (Answer: Crown amputation with the root covered by the flap, to exclude epithelium [CCP p1012].)",
             "State the biologic principle of GTR. (Answer: Only periodontal ligament cells can regenerate the attachment apparatus, so epithelium and gingival connective tissue are excluded [CCP p1012; ECP p423].)",
             "Whose studies led to GTR? (Answer: Nyman, Lindhe, Karring and Gottlow [CCP p1012].)",
-            "Name the three generations of membranes. (Answer: Nonresorbable, resorbable, and resorbable bioactive with growth factors [ECP p423-p424].)",
+            "Name the three generations of membranes. (Answer: Nonresorbable, resorbable, and resorbable bioactive with growth factors [ECP p423-424].)",
             "Why is ePTFE inert? (Answer: Its carbon chain is protected by a dense sheath of fluorine atoms [ECP p424].)",
             "Give four indications of GTR. (Answer: Narrow two- or three-wall defects, circumferential defects, class II furcations and recession [ECP p424].)",
             "What minimum defect depth does GTR need? (Answer: 4 mm; shallower is a contraindication [ECP p424].)",
@@ -503,7 +503,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Agents used on the root: citric acid, fibronectin and tetracycline (CCP Reference, p1013; ECP Reference, p425).",
+            "Agents used on the root: citric acid, fibronectin and tetracycline (CCP p1013; ECP p425).",
             "Citric acid, pH 1.0: 2 to 5 minutes in CCP, 2-3 minutes in ECP (CCP p1014; ECP p425).",
             "Citric acid removes the smear layer, opens dentinal tubules and exposes collagen (CCP p1014; ECP p425).",
             "Results are good in dogs but contradictory in humans (CCP p1014).",
@@ -543,7 +543,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Citric Acid",
-                "content": """**Background:** Urist showed that demineralized bone, enamel and dentin matrix implanted in muscle made mesenchymal cells become osteoblasts. Citric acid was then used to demineralize roots, to induce cementogenesis and collagen attachment `[CCP p1013-p1014]`.
+                "content": """**Background:** Urist showed that demineralized bone, enamel and dentin matrix implanted in muscle made mesenchymal cells become osteoblasts. Citric acid was then used to demineralize roots, to induce cementogenesis and collagen attachment `[CCP p1013-1014]`.
 
 **Actions in CCP** `[CCP p1014]`
 
@@ -553,7 +553,7 @@ CHAPTERS = [
 4. In vitro, eliminates **endotoxins and bacteria**
 5. Early **fibrin linkage** to exposed collagen stops epithelium from migrating
 
-**Actions in ECP** (Register and Burdick, 1975) `[ECP p425-p426]`
+**Actions in ECP** (Register and Burdick, 1975) `[ECP p425-426]`
 
 - Removes the smear layer and may open tubules. Cementum forms inside them, giving the **blunderbuss effect** and **cementum pins**, with accelerated cementogenesis
 - Exposes collagen that may splice with the fibers of a graft or flap: **collagen splicing**. This gives **collagen adhesion without cementum** and faster healing
@@ -637,7 +637,7 @@ CHAPTERS = [
 6. Suture with **perfect abutment** of the flaps. If needed, correct the scallop or do slight osteoplasty. Dressing is optional.
 7. **Doxycycline 100 mg daily** for **10 to 21 days**.
 
-**Results** `[CCP p1015-p1016]`
+**Results** `[CCP p1015-1016]`
 
 | Study | Finding |
 |---|---|
@@ -646,7 +646,7 @@ CHAPTERS = [
 | **Yukna and Mellonig** | 10 defects in 8 patients: regeneration in **3**, new attachment in **3**, long junctional epithelium in **4**; no resorption or ankylosis |
 | **Baboon studies** | Better reconstruction, alone or with autogenous bone, in one-wall defects of 1 to 6 mm |
 
-- Promotes bone cell attachment and spreading, and ligament fibroblast wound healing `[CCP p1015-p1016]`.
+- Promotes bone cell attachment and spreading, and ligament fibroblast wound healing `[CCP p1015-1016]`.
 - **Not osteoinductive but "osteopromotive":** stimulates bone when combined with demineralized freeze-dried allograft `[CCP p1016]`."""
             },
             {
@@ -661,7 +661,7 @@ CHAPTERS = [
             {
                 "title": "8. Viva Pearls & Rapid Review",
                 "content": """- Acid works only on a **planed** root `[CCP p1014]`.
-- **4 micrometers**, **pH 1.0**, **24% EDTA pH 6.7, 15 seconds** `[CCP p1014-p1015]`.
+- **4 micrometers**, **pH 1.0**, **24% EDTA pH 6.7, 15 seconds** `[CCP p1014-1015]`.
 - Fibronectin is a **glycoprotein**; growth factors are **polypeptides** `[CCP p1014]`, `[ECP p426]`."""
             },
             {
@@ -688,7 +688,7 @@ CHAPTERS = [
                     ["**Strength**", "pH 1.0", "24%, pH 6.7"],
                     ["**Time**", "2-5 min (CCP), 2-3 min (ECP) as a separate treatment", "15 seconds"],
                     ["**Choice before Emdogain**", "Acceptable", "Preferred"],
-                    ["**Source**", "`[CCP p1014-p1015; ECP p425]`", "`[CCP p1015]`"]
+                    ["**Source**", "`[CCP p1014-1015; ECP p425]`", "`[CCP p1015]`"]
                 ]
             }
         ],
@@ -699,7 +699,7 @@ CHAPTERS = [
             "What is the pH and time for citric acid? (Answer: pH 1.0 for 2 to 5 minutes in CCP and 2 to 3 minutes in ECP [CCP p1014; ECP p425].)",
             "How deep is the zone demineralized by citric acid? (Answer: 4 micrometers [CCP p1014].)",
             "Does citric acid act on unplaned roots? (Answer: No effect [CCP p1014].)",
-            "What is the blunderbuss effect? (Answer: Widened dentinal tubules in which cementum forms pins [ECP p425-p426].)",
+            "What is the blunderbuss effect? (Answer: Widened dentinal tubules in which cementum forms pins [ECP p425-426].)",
             "What is collagen splicing? (Answer: Exposed root collagen joining the collagen of a graft or flap [ECP p425].)",
             "Who reported the actions of citric acid in 1975? (Answer: Register and Burdick [ECP p425].)",
             "What are the human results with citric acid? (Answer: Contradictory [CCP p1014].)",
@@ -725,14 +725,14 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Autograft: same individual. Allograft: same species. Xenograft: different species. Alloplast: inert synthetic material (CCP Reference, p1016; ECP Reference, p426-p427).",
+            "Autograft: same individual. Allograft: same species. Xenograft: different species. Alloplast: inert synthetic material (CCP p1016; ECP p426-427).",
             "Osteogenesis is by cells in the graft, osteoinduction by its molecules (BMPs), osteoconduction by its scaffold (CCP p1016).",
             "Schallhorn's six criteria guide the choice of material; none is ideal (CCP p1016; ECP p427).",
             "The papilla preservation flap suits grafting best (CCP p1016; ECP p427).",
             "Hegedus first tried bone grafts for periodontal defects in 1923 (CCP p1016).",
             "Osseous coagulum is bone dust mixed with blood (Robinson) (CCP p1016; ECP p428).",
             "Bone blend is triturated in an autoclaved plastic capsule with a pestle (CCP p1017; ECP p428).",
-            "Iliac autografts work but are no longer used, mainly because of root resorption and morbidity (CCP p1017-p1018; ECP p429)."
+            "Iliac autografts work but are no longer used, mainly because of root resorption and morbidity (CCP p1017-1018; ECP p429)."
         ],
         "clinical_pearl": "When harvesting from the tuberosity, check the maxillary sinus on the radiograph and do not carry the incision too far distally, to spare the palatine muscle tendons (CCP p1017).",
         "sections": [
@@ -855,7 +855,7 @@ CHAPTERS = [
                 "content": """- Described by **R. Earl Robinson:** a mixture of **bone dust and blood** `[CCP p1016]`.
 - **Rationale:** small particles are better resorbed and replaced, and give more **surface area** for cells and vessels `[CCP p1016]`, `[ECP p428]`.
 - **Sources:** lingual ridge of the mandible, exostoses, tori, edentulous ridges, bone distal to a terminal tooth `[CCP p1016]`, `[ECP p428]`; also bone from osteoplasty or ostectomy, and the lingual surface of the jaws at least **5 mm from the roots** `[CCP p1016]`.
-- **Method:** carbide bur **#6 or #8** at **5000 to 30,000 rpm**. Collect in a sterile dappen dish or amalgam cloth `[CCP p1016-p1017]`. Fill the defect to **considerable excess** and replace the flap `[ECP p428]`.
+- **Method:** carbide bur **#6 or #8** at **5000 to 30,000 rpm**. Collect in a sterile dappen dish or amalgam cloth `[CCP p1016-1017]`. Fill the defect to **considerable excess** and replace the flap `[ECP p428]`.
 - **Advantage:** easy to obtain from an exposed site `[CCP p1017]`.
 - **Disadvantages:** low predictability; not enough material for large defects `[CCP p1017]`, `[ECP p428]`; **aspiration cannot be used**, so visibility is poor `[CCP p1017]`, `[ECP p428]`; fragment quantity and quality unknown `[CCP p1017]`."""
             },
@@ -868,7 +868,7 @@ CHAPTERS = [
 - Take bone with chisels or rongeurs, add a few drops of **saline**, triturate for **60 seconds** `[ECP p428]` to a plastic-like mass, and pack it.
 - **Froum et al.:** at least as effective as iliac autografts and open curettage `[CCP p1017]`.
 
-**Intraoral cancellous bone marrow** `[CCP p1017]`, `[ECP p428-p429]`
+**Intraoral cancellous bone marrow** `[CCP p1017]`, `[ECP p428-429]`
 
 | Site | Point |
 |---|---|
@@ -897,7 +897,7 @@ CHAPTERS = [
             {
                 "title": "9. Viva Pearls & Rapid Review",
                 "content": """- **Cells = genesis, chemicals = induction, scaffold = conduction** `[CCP p1016]`.
-- Bur **#6 or #8**; sockets **8-12 weeks**; bone blend **60 seconds** `[CCP p1016-p1017]`, `[ECP p428]`.
+- Bur **#6 or #8**; sockets **8-12 weeks**; bone blend **60 seconds** `[CCP p1016-1017]`, `[ECP p428]`.
 - **1923 Hegedus**, **1965 Nabers and O'Leary** `[CCP p1016]`."""
             },
             {
@@ -914,7 +914,7 @@ CHAPTERS = [
                     ["**Nature**", "Cellular", "Chemical process", "Physical effect"],
                     ["**What happens**", "Graft cells form bone", "Neighboring cells become osteoblasts", "Outside cells grow into the scaffold"],
                     ["**Example**", "Fresh autograft", "DFDBA", "FDBA, alloplasts, Bio-Oss"],
-                    ["**Source**", "`[CCP p1016]`", "`[CCP p1016, p1019; ECP p429]`", "`[CCP p1016, p1019-p1020; ECP p429-p430]`"]
+                    ["**Source**", "`[CCP p1016]`", "`[CCP p1016, p1019; ECP p429]`", "`[CCP p1016, p1019-1020; ECP p429-430]`"]
                 ]
             },
             {
@@ -925,7 +925,7 @@ CHAPTERS = [
                     ["**Instrument**", "Carbide bur #6 or #8", "Chisel or rongeur; capsule and pestle"],
                     ["**Aspiration**", "Cannot be used", "Possible"],
                     ["**Quality of bone**", "Unknown", "From a predetermined site"],
-                    ["**Source**", "`[CCP p1016-p1017; ECP p428]`", "`[CCP p1017; ECP p428]`"]
+                    ["**Source**", "`[CCP p1016-1017; ECP p428]`", "`[CCP p1017; ECP p428]`"]
                 ]
             }
         ],
@@ -961,7 +961,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "FDBA is osteoconductive; DFDBA is osteoinductive and preferred (CCP Reference, p1019; ECP Reference, p429).",
+            "FDBA is osteoconductive; DFDBA is osteoinductive and preferred (CCP p1019; ECP p429).",
             "Demineralization exposes bone morphogenetic proteins (CCP p1019; ECP p429).",
             "Allograft particles are 250 to 750 micrometers; the HIV risk is 1 in 1 to 8 million (CCP p1019).",
             "Bio-Oss is an osteoconductive anorganic bovine bone used successfully now (CCP p1020); ECP says xenografts are no longer used (ECP p429).",
@@ -970,7 +970,7 @@ CHAPTERS = [
             "No nonbone material reliably replaces bone (CCP p1021).",
             "Deeper, three-wall, narrow-angled defects respond best (Froum et al.) (CCP p1022; ECP p425)."
         ],
-        "clinical_pearl": "For a deep, well-contained defect enamel matrix derivative alone is enough. As the defect becomes less contained, add a graft, then a barrier (CCP p1022-p1023).",
+        "clinical_pearl": "For a deep, well-contained defect enamel matrix derivative alone is enough. As the defect becomes less contained, add a graft, then a barrier (CCP p1022-1023).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -996,7 +996,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Allografts: Why and How They Are Prepared",
-                "content": """- **Why:** an autograft needs **surgery at a second site**. A commercial substitute avoids it `[CCP p1018-p1019]`, `[ECP p429]`.
+                "content": """- **Why:** an autograft needs **surgery at a second site**. A commercial substitute avoids it `[CCP p1018-1019]`, `[ECP p429]`.
 - **Risk:** allografts and xenografts are **foreign** and may provoke an immune response. Radiation, freezing and chemical treatment are used to suppress it `[CCP p1019]`.
 
 **Preparation in tissue banks** `[CCP p1019]`
@@ -1036,7 +1036,7 @@ CHAPTERS = [
 
 - **Answer: xenografts are in current use** as deproteinized bovine bone. The books: ECP says xenografts cause severe immunologic reactions, "therefore it is not used any longer" `[ECP p429]`. CCP says the older ones were discarded, but **Bio-Oss** is used successfully and causes no systemic immune response `[CCP p1020]`.
 
-**Bio-Oss** `[CCP p1020-p1021]`
+**Bio-Oss** `[CCP p1020-1021]`
 
 - **Osteoconductive** porous mineral matrix. Allows clot stabilization and revascularization, so osteoblasts migrate in.
 - Used for periodontal defects, around implants and in sinus grafting.
@@ -1049,7 +1049,7 @@ CHAPTERS = [
 
 | Material | Points | Source |
 |---|---|---|
-| **Sclera** | Dense fibrous tissue, few vessels and cells, low antigenicity. A barrier to epithelium that protects the clot. Does not induce bone or cementum. Routine use **not warranted** | `[CCP p1021-p1022]` |
+| **Sclera** | Dense fibrous tissue, few vessels and cells, low antigenicity. A barrier to epithelium that protects the clot. Does not induce bone or cementum. Routine use **not warranted** | `[CCP p1021-1022]` |
 | **Cartilage** | A scaffold. New attachment in **60 of 70** case studies; limited evaluation | `[CCP p1022]` |
 | **Plaster of Paris (calcium sulfate)** | Porous; fluid exchange prevents flap necrosis. Resorbs in **1 to 2 weeks**. Usefulness in humans not proved | `[CCP p1022]` |
 | **HTR polymer** | Nonresorbable composite of polymethylmethacrylate and polyhydroxyethylmethacrylate. Defect fill at 6 months, but encapsulated by connective tissue, with **no new attachment** | `[CCP p1022]` |
@@ -1079,7 +1079,7 @@ CHAPTERS = [
 3. **Root surface exposed**, and the ability to get adequate flap coverage
 4. **Angle** of the defect to the long axis of the tooth: the **smaller**, the better
 
-**Clinical decision tree (Froum et al.)** `[CCP p1022-p1023]`
+**Clinical decision tree (Froum et al.)** `[CCP p1022-1023]`
 
 | Defect | Treatment |
 |---|---|
@@ -1101,11 +1101,11 @@ CHAPTERS = [
                 "content": """- **D** in DFDBA: demineralized, so BMPs are exposed and it **induces** `[CCP p1019]`, `[ECP p429]`.
 - Nonbone materials by the ECP key: **cartilage, sclera, dura, dentin** `[ECP p430 MCQ 4]`.
 - HA **1.67**, TCP **1.5** `[CCP p1022]`.
-- By the ECP keys, the best way to fill a bony defect is an **autograft**, and **hydroxyapatite** is osteoconductive `[ECP p474-p475 MCQ 6 and 10]`."""
+- By the ECP keys, the best way to fill a bony defect is an **autograft**, and **hydroxyapatite** is osteoconductive `[ECP p474-475 MCQ 6 and 10]`."""
             },
             {
                 "title": "9. Must-Draw Flowchart: Froum's Decision Tree",
-                "content": "Draw three defects from contained to noncontained, with EMD alone, EMD plus graft, and EMD plus graft plus barrier under each `[CCP p1022-p1023]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw three defects from contained to noncontained, with EMD alone, EMD plus graft, and EMD plus graft plus barrier under each `[CCP p1022-1023]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1117,7 +1117,7 @@ CHAPTERS = [
                     ["**Action**", "Osteoconductive", "Osteoinductive"],
                     ["**BMPs**", "Not exposed", "Exposed"],
                     ["**Osteogenic potential**", "Lower", "Higher; preferred"],
-                    ["**Source**", "`[CCP p1019; ECP p429]`", "`[CCP p1019-p1020; ECP p429]`"]
+                    ["**Source**", "`[CCP p1019; ECP p429]`", "`[CCP p1019-1020; ECP p429]`"]
                 ]
             },
             {

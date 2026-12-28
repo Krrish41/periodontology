@@ -14,7 +14,7 @@ Essay topics:
 6. Frequency, Motivation, Education and Scoring Systems
 """
 
-_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-p375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS = """No past question papers were available for this topic. **ECP Reference** prints two long essays, 17 short essays and 29 MCQs for this chapter (p373-375); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -24,10 +24,10 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "14 min read",
         "key_points": [
-            "Plaque control is the regular removal of dental plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces (CCP Reference, p768).",
+            "Plaque control is the regular removal of dental plaque and the prevention of its accumulation on the teeth and adjacent gingival surfaces (CCP p768).",
             "Loe et al., 1965: without plaque control every subject developed gingivitis in 7 to 21 days; it resolved within 1 week of plaque removal (CCP p768).",
             "Plaque must be completely removed at least every 48 hours in healthy subjects and every 24 hours in periodontal patients (CCP p769).",
-            "Two approaches: mechanical and chemical, each individual or professional (ECP Reference, p363-p364).",
+            "Two approaches: mechanical and chemical, each individual or professional (ECP p363-364).",
             "ADA brush head: 1 to 1 1/4 inch long, 5/16 to 3/8 inch wide, 2 to 4 rows, 5 to 12 tufts per row, 80 to 86 bristles per tuft (ECP p364).",
             "Bristle diameters: soft 0.007, medium 0.012, hard 0.014 inch (CCP p771).",
             "Hardness is proportional to the square of the diameter and inversely proportional to the square of bristle length (CCP p771).",
@@ -89,7 +89,7 @@ CHAPTERS = [
 - Flora shifted so that **gram-negative** organisms predominated.
 - Reversible: daily plaque removal gave complete resolution **within 1 week**.
 
-**Effects of good supragingival control** `[CCP p768-p769]`
+**Effects of good supragingival control** `[CCP p768-769]`
 
 - Changes the growth and composition of **subgingival** plaque toward a healthier microflora, and reduces calculus formation.
 - Daily home care plus frequent professional removal reduces supragingival plaque, reduces total microorganisms in **moderately deep pockets including furcations**, and greatly reduces sites with **Porphyromonas gingivalis**.
@@ -121,7 +121,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Classification of Plaque Control Measures",
-                "content": """`[ECP p363-p364]`
+                "content": """`[ECP p363-364]`
 
 | Approach | Individual | Professional |
 |---|---|---|
@@ -197,9 +197,9 @@ CHAPTERS = [
                 "title": "6. Evidence, Injury and Replacement",
                 "content": """- No one design is superior: four commercial brushes removed plaque **equally** in one study. Research shows no significant differences in **gingivitis scores or bleeding indices**, the more important measures `[CCP p770]`.
 - **Ease of use** and the patient's perception that the brush works are important `[CCP p770]`.
-- Novel designs that brush buccal, lingual and occlusal surfaces at one time (curved bristles, U-shaped head) may help some patients; differences are slight `[CCP p770-p771]`.
+- Novel designs that brush buccal, lingual and occlusal surfaces at one time (curved bristles, U-shaped head) may help some patients; differences are slight `[CCP p770-771]`.
 
-**Injury from faulty brushing** `[CCP p770-p771; ECP p367]`
+**Injury from faulty brushing** `[CCP p770-771; ECP p367]`
 
 - Causes: hard brushes, **vigorous horizontal brushing**, extremely abrasive dentifrices.
 - Results: **cervical abrasion**, **gingival recession**, wedge-shaped root defects, painful gingival ulceration, and **bacteremia**, especially with pronounced gingivitis.
@@ -222,7 +222,7 @@ CHAPTERS = [
 | **Second** | Vibrating, reciprocal, rotating head; rechargeable; pressure sensor heads | Braun Oral-B Ultra plaque remover, Interplak, Rotadent |
 | **Third** | Sonic; premium priced | Rowenta Denta Sonic, Sonicare |
 
-**Mechanism** `[CCP p771-p772]`
+**Mechanism** `[CCP p771-772]`
 
 - Primarily **mechanical contact** between bristles and tooth.
 - Low-frequency acoustic energy generates **dynamic fluid movement**; **hydrodynamic shear forces** disrupt plaque a short distance from the bristle tips and give additional interproximal removal.
@@ -230,7 +230,7 @@ CHAPTERS = [
 
 **Indications**
 
-| CCP: shown to improve oral health `[p772]` | ECP: recommended for `[p367-p368]` |
+| CCP: shown to improve oral health `[p772]` | ECP: recommended for `[p367-368]` |
 |---|---|
 | Children and adolescents | Individuals lacking fine motor skills |
 | Children with physical or mental disabilities | Small children, handicapped or hospitalized patients cleaned by someone else |
@@ -273,7 +273,7 @@ CHAPTERS = [
                     ["**Gingival inflammation**", "Reduced", "Similar, or modestly better with oscillating-rotating heads"],
                     ["**Best for**", "Most patients", "Poor brushers, children, caregivers, orthodontic patients"],
                     ["**Cost**", "Low", "Higher"],
-                    ["**Source**", "CCP p769-p774", "CCP p771-p774; ECP p367-p368"]
+                    ["**Source**", "CCP p769-774", "CCP p771-774; ECP p367-368"]
                 ]
             }
         ],
@@ -293,8 +293,8 @@ CHAPTERS = [
             "When is a brush replaced? (Answer: About every 3 months, or when it frays [CCP p771; ECP p365, p367].)",
             "Damage caused by vigorous brushing? (Answer: Recession, bacteremia, wedge-shaped cervical defects, painful ulceration [CCP p771].)",
             "When was the powered brush invented? (Answer: 1939 [CCP p771; ECP p367].)",
-            "How does a sonic brush clean beyond its bristles? (Answer: By hydrodynamic shear forces from dynamic fluid movement [CCP p771-p772].)",
-            "Who benefits from powered brushes? (Answer: Children, the disabled, hospitalized patients, caregivers and orthodontic patients [CCP p772; ECP p367-p368].)",
+            "How does a sonic brush clean beyond its bristles? (Answer: By hydrodynamic shear forces from dynamic fluid movement [CCP p771-772].)",
+            "Who benefits from powered brushes? (Answer: Children, the disabled, hospitalized patients, caregivers and orthodontic patients [CCP p772; ECP p367-368].)",
             "Give a second generation example. (Answer: Interplak or Rotadent [ECP p368].)",
             "Which powered design has the best research? (Answer: The counterrotational oscillatory brush [CCP p769].)",
             "What are the two types of plaque control? (Printed case question, ECP Ch 55.) (Answer: Mechanical (brushes, interdental aids, wooden tips, gum stimulators, irrigation, dentifrices) and chemical (chlorhexidine, phenolic compounds, quaternary ammonium), the chemical only as an adjunct [ECP p549].)"
@@ -307,16 +307,16 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Methods are classified by pattern of motion: roll, vibratory, circular, vertical, horizontal (CCP Reference, p773).",
+            "Methods are classified by pattern of motion: roll, vibratory, circular, vertical, horizontal (CCP p773).",
             "No method has clear superiority in controlled studies (CCP p773).",
-            "The Bass (sulcular, intrasulcular) technique is the most often recommended (CCP p773; ECP Reference, p365).",
+            "The Bass (sulcular, intrasulcular) technique is the most often recommended (CCP p773; ECP p365).",
             "Bass: bristles at the gingival margin at 45 degrees to the long axis, short vibratory strokes, gingiva blanches (CCP p773; ECP p365).",
             "Modified Bass adds an occlusal sweep (ECP p366).",
             "Modified Stillman suits progressive recession and root exposure (ECP p366).",
             "Charters: bristles point toward the crown at 45 degrees; used for healing wounds after periodontal surgery and receded papillae (ECP p367).",
             "The scrub method is the simplest and commonest but causes abrasion and recession (CCP p773; ECP p367)."
         ],
-        "clinical_pearl": "Remember the direction of the bristles: Bass points into the sulcus, Stillman rests half on gingiva and half on tooth, Charters points toward the crown (CCP p773; ECP p365-p367).",
+        "clinical_pearl": "Remember the direction of the bristles: Bass points into the sulcus, Stillman rests half on gingiva and half on tooth, Charters points toward the crown (CCP p773; ECP p365-367).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -378,7 +378,7 @@ CHAPTERS = [
 
 **Limitation** `[CCP p774]`: requires patience and placement in many positions; instruct a controlled, systematic sequence.
 
-**Errors (described by Perry and Schmid)** `[ECP p365-p366]`
+**Errors (described by Perry and Schmid)** `[ECP p365-366]`
 
 | Error | Result |
 |---|---|
@@ -447,15 +447,15 @@ CHAPTERS = [
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- **45 degrees** in Bass, Stillman and Charters; the **direction** differs `[ECP p365-p367]`.
+                "content": """- **45 degrees** in Bass, Stillman and Charters; the **direction** differs `[ECP p365-367]`.
 - **Blanching** shows correct pressure `[CCP p773]`.
-- Bass = **sulcus**; modified Stillman = **recession**; Charters = **after surgery** `[ECP p365-p367]`.
+- Bass = **sulcus**; modified Stillman = **recession**; Charters = **after surgery** `[ECP p365-367]`.
 - Fones = **circular**; Leonard = **vertical**; Smith-Bell = **physiological** `[CCP p773; ECP p365]`.
 - Scrub = simplest, most damaging `[ECP p367]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Bristle Position in Bass, Modified Stillman and Charters",
-                "content": "Draw three teeth with gingiva: Bass with bristles at 45 degrees entering the sulcus, modified Stillman with bristles half on gingiva pointing apically and an arrow coronally, Charters with bristles pointing to the crown `[ECP p365-p367]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw three teeth with gingiva: Bass with bristles at 45 degrees entering the sulcus, modified Stillman with bristles half on gingiva pointing apically and an arrow coronally, Charters with bristles pointing to the crown `[ECP p365-367]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -483,7 +483,7 @@ CHAPTERS = [
             "How do you know the pressure is right? (Answer: Perceptible blanching of the gingiva [CCP p773; ECP p365].)",
             "How many strokes? (Answer: Several [CCP p773]; 20 [ECP p365].)",
             "What does modified Bass add? (Answer: An occlusal sweep of the bristles after vibration in the sulcus [ECP p366].)",
-            "Three errors in the Bass method? (Answer: Bristles on attached gingiva, bristles against the teeth, brush sliding out of the occlusal plane [ECP p365-p366].)",
+            "Three errors in the Bass method? (Answer: Bristles on attached gingiva, bristles against the teeth, brush sliding out of the occlusal plane [ECP p365-366].)",
             "Indication for modified Stillman? (Answer: Progressing recession and root exposure [ECP p366].)",
             "Why is modified Stillman less abrasive to the sulcus? (Answer: The sides of the bristles are used, avoiding sulcular penetration [ECP p366].)",
             "Method after periodontal surgery? (Answer: Charters [ECP p367].)",
@@ -495,7 +495,7 @@ CHAPTERS = [
             "How is a powered brush used? (Answer: Head placed at the gingival margin, moved systematically around the dentition [CCP p774].)",
             "Which toothbrushing method is best? (Printed case question, ECP Ch 55.) (Answer: No one method is clearly superior; the best is the one that suits the patient's needs and abilities [ECP p549].)",
             "How does the modified Bass method differ from the Bass method? (Printed case question, ECP Ch 55.) (Answer: After the vibratory motion in the sulcus, the bristles are swept toward the occlusal surface; it also cleans interdental areas [ECP p550].)",
-            "Demonstrate the modified Bass method. (Printed case question, ECP Ch 55.) (Answer: Soft brush, bristles at the gingival margin at 45 degrees to the long axis, start at the most distal tooth, 3-4 teeth at a time, 20 short strokes, then sweep occlusally [ECP p550-p551].)"
+            "Demonstrate the modified Bass method. (Printed case question, ECP Ch 55.) (Answer: Soft brush, bristles at the gingival margin at 45 degrees to the long axis, start at the most distal tooth, 3-4 teeth at a time, 20 short strokes, then sweep occlusally [ECP p550-551].)"
         ]
     },
     {
@@ -505,14 +505,14 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "Dentifrices are aids for cleaning and polishing tooth surfaces, as pastes, powders and gels (CCP Reference, p772; ECP Reference, p368).",
+            "Dentifrices are aids for cleaning and polishing tooth surfaces, as pastes, powders and gels (CCP p772; ECP p368).",
             "Abrasives form 20% to 40% of pastes and about 95% of tooth powders (CCP p772; ECP p368).",
             "Compared with enamel, dentin is abraded 25 times and cementum 35 times faster (CCP p772).",
             "Fluoride must be available at 1000 to 1100 ppm; 5000 ppm for high caries risk (CCP p772, p780).",
             "Pyrophosphate reduces new supragingival calculus by 30% or more (CCP p773); 10% to 50% (ECP p368).",
             "Pyrophosphate does not affect existing or subgingival calculus or gingival inflammation (CCP p773).",
             "Toothbrush abrasion is greatest on maxillary teeth and the left half of the arch (CCP p772; ECP p375).",
-            "Disclosing agents stain bacterial deposits; the two-tone dye separates old from new plaque (CCP p781; ECP p372-p373)."
+            "Disclosing agents stain bacterial deposits; the two-tone dye separates old from new plaque (CCP p781; ECP p372-373)."
         ],
         "clinical_pearl": "Tartar control paste prevents only new supragingival calculus. The teeth must be completely free of supragingival calculus when the patient starts using it (CCP p773).",
         "sections": [
@@ -579,7 +579,7 @@ CHAPTERS = [
 - Hard tissue damage is mainly from **abrasive dentifrices**; gingival lesions can be produced by the **brush alone**.
 - Pattern: more wear on **maxillary** than mandibular teeth, and on the **left half** than the right.
 
-**Fluoride** `[CCP p772-p773]`
+**Fluoride** `[CCP p772-773]`
 
 - Caries-preventive effect proved beyond question. Fluoride ion must be available at **1000 to 1100 ppm**. ADA-tested products carry the ADA seal.
 
@@ -613,9 +613,9 @@ CHAPTERS = [
                 "content": """**Disclosing agents** `[CCP p781]`
 > "Disclosing agents are solutions or wafers capable of staining bacterial deposits on the surfaces of teeth, tongue, and gingiva."
 
-**Advantages** `[CCP p781-p782; ECP p372]`: disclose plaque; educational and motivational; patients can evaluate their performance at home.
+**Advantages** `[CCP p781-782; ECP p372]`: disclose plaque; educational and motivational; patients can evaluate their performance at home.
 
-**Agents** `[ECP p372-p373]`
+**Agents** `[ECP p372-373]`
 
 | Agent | Detail |
 |---|---|
@@ -623,7 +623,7 @@ CHAPTERS = [
 | **Two-tone dye** | FDC No. 3 red and No. 3 green. **Old plaque stains deep violet, new plaque pale violet** |
 | **Plak-Lite system** | Wafers, tablets or solutions, swished around the mouth; excess dye is removed by rinsing |
 
-**Use** `[CCP p781-p782; ECP p373]`
+**Use** `[CCP p781-782; ECP p373]`
 
 - **Solutions:** concentrate on cotton swabs, or diluted as rinses. Heavy staining of plaque, gingiva, tongue, lips, fingers and sink.
 - **Wafers:** crushed between the teeth, swished for a few seconds and spat out.
@@ -685,16 +685,16 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "No toothbrush or method completely removes interdental plaque (CCP Reference, p775; ECP Reference, p369).",
+            "No toothbrush or method completely removes interdental plaque (CCP p775; ECP p369).",
             "The purpose of interdental cleaning is to remove plaque, not to dislodge food (CCP p775).",
             "Type 1 embrasure: floss. Type 2: miniature interdental brush, wood tips. Type 3: unitufted brush (ECP p369; CCP p777).",
             "Floss 12 to 18 inches, line angle to line angle, two or three up-and-down strokes on each surface (CCP p775; ECP p369).",
             "All types of floss work equally well; wax is not deposited on teeth (CCP p775).",
             "Interdental brush diameter should be slightly larger than the embrasure (CCP p777).",
-            "Interdental brushes clean concave roots better than floss (CCP p777-p778).",
-            "Gingival massage thickens and keratinizes oral gingiva only; the benefit is from plaque removal (CCP p778-p779; ECP p370)."
+            "Interdental brushes clean concave roots better than floss (CCP p777-778).",
+            "Gingival massage thickens and keratinizes oral gingiva only; the benefit is from plaque removal (CCP p778-779; ECP p370)."
         ],
-        "clinical_pearl": "The larger the space, the larger the device. The largest brush that fits the space cleans most efficiently (CCP p777-p778).",
+        "clinical_pearl": "The larger the space, the larger the device. The largest brush that fits the space cleans most efficiently (CCP p777-778).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -788,7 +788,7 @@ CHAPTERS = [
 | **Rubber tip** | Into the embrasure, **circular** motion | Adapts to all proximal and lingual surfaces; can be rinsed and reused | -- |
 | **Plastic tip** | As wooden or rubber | Reusable, portable | Triangular form has the same limits |
 
-`[CCP p777-p778; ECP p370]`
+`[CCP p777-778; ECP p370]`
 
 **Recommendations** `[CCP p778]`: brush and floss are often not sufficient; find a device the patient **likes and will use**; several may need to be tried; the **largest** device that fits cleans best."""
             },
@@ -824,7 +824,7 @@ CHAPTERS = [
                     ["**Plaque removal in periodontitis**", "Slightly less", "Slightly more"],
                     ["**Ease of use**", "Harder; daily use is low", "Easier"],
                     ["**Probe depth and bleeding**", "No difference", "No difference"],
-                    ["**Source**", "CCP p775-p778; ECP p369", "CCP p777-p778; ECP p369-p370"]
+                    ["**Source**", "CCP p775-778; ECP p369", "CCP p777-778; ECP p369-370"]
                 ]
             }
         ],
@@ -841,7 +841,7 @@ CHAPTERS = [
             "Is powered flossing better? (Answer: No better than finger flossing [CCP p776].)",
             "How large should an interdental brush be? (Answer: Slightly larger than the embrasure [CCP p777].)",
             "Use of a single-tufted brush? (Answer: Furcations, isolated deep recession, lingual of mandibular molars and premolars [CCP p777; ECP p370].)",
-            "Why is floss poor on long roots? (Answer: It cannot clean concavities [CCP p777-p778].)",
+            "Why is floss poor on long roots? (Answer: It cannot clean concavities [CCP p777-778].)",
             "How is a triangular wood tip placed? (Answer: Base on the gingiva, sides against the proximal surfaces [CCP p778; ECP p370].)",
             "What is Perio-Aid? (Answer: A toothpick attached to a handle, usable on facial and lingual surfaces throughout the mouth [ECP p370].)",
             "Length of the broken toothpick on a handle? (Answer: 6 or 7 mm [CCP p778].)",
@@ -858,8 +858,8 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "15 min read",
         "key_points": [
-            "Chemical control is an adjunct to mechanical control and does not replace it (ECP Reference, p370; CCP Reference, p781).",
-            "ADA acceptance needs placebo-controlled trials of 6 months or longer (CCP p780-p781; ECP p370).",
+            "Chemical control is an adjunct to mechanical control and does not replace it (ECP p370; CCP p781).",
+            "ADA acceptance needs placebo-controlled trials of 6 months or longer (CCP p780-781; ECP p370).",
             "Two agents accepted for gingivitis: chlorhexidine digluconate and essential oil rinse (CCP p781; ECP p370).",
             "Chlorhexidine: 10 ml of 0.2% twice daily; 0.12% is equally effective (CCP p781; ECP p372).",
             "Chlorhexidine reduces plaque by 45% to 61% and gingivitis by 27% to 67% (CCP p781).",
@@ -867,7 +867,7 @@ CHAPTERS = [
             "Main side effects: brown staining and altered taste (CCP p781; ECP p372).",
             "Subgingival home irrigation is avoided in patients who need antibiotic prophylaxis (CCP p780)."
         ],
-        "clinical_pearl": "Generations by substantivity: first generation agents reduce plaque 20% to 50% and need 4 to 6 uses a day; second generation (chlorhexidine) reduces it 70% to 90% with 1 to 2 uses (ECP p370-p371).",
+        "clinical_pearl": "Generations by substantivity: first generation agents reduce plaque 20% to 50% and need 4 to 6 uses a day; second generation (chlorhexidine) reduces it 70% to 90% with 1 to 2 uses (ECP p370-371).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -910,7 +910,7 @@ CHAPTERS = [
 - **Nonspecific** agents affect all plaque bacteria uniformly: quantitative reduction.
 - **Specific** agents act as a **"silver bullet"** against only the periodontopathic bacteria.
 
-**ADA acceptance** `[CCP p780-p781; ECP p370]`: placebo-controlled trials of **6 months or longer** showing significantly improved gingival health. Accepted for gingivitis: **chlorhexidine digluconate** (prescription) and **essential oil** rinse (nonprescription). (The ADA body is the Council on Scientific Affairs in CCP and the Council on Dental Therapeutics in ECP.)
+**ADA acceptance** `[CCP p780-781; ECP p370]`: placebo-controlled trials of **6 months or longer** showing significantly improved gingival health. Accepted for gingivitis: **chlorhexidine digluconate** (prescription) and **essential oil** rinse (nonprescription). (The ADA body is the Council on Scientific Affairs in CCP and the Council on Dental Therapeutics in ECP.)
 
 **Ideal properties of a mouthwash** `[ECP p370]`
 
@@ -927,7 +927,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Classification of Agents",
-                "content": """**By efficacy and substantivity** `[ECP p370-p371]`
+                "content": """**By efficacy and substantivity** `[ECP p370-371]`
 
 | Generation | Plaque reduction | Use | Examples |
 |---|---|---|---|
@@ -973,7 +973,7 @@ CHAPTERS = [
 - Poorly absorbed from the gut and **excreted in feces**; no ill effects from swallowing small quantities `[ECP p372]`.
 - Very low systemic toxicity, no appreciable resistance, no teratogenic alterations `[CCP p781]`.
 
-**Indications** `[ECP p371-p372]`
+**Indications** `[ECP p371-372]`
 
 1. Adjunct in initial periodontal therapy.
 2. Postsurgical period, immediately after pack removal.
@@ -991,7 +991,7 @@ CHAPTERS = [
 - ECP adds `[ECP p372]`: painful **desquamative** mucosal lesions with burning; **parotid swelling** (rare, mechanical duct obstruction); dryness and soreness; **increased calculus** with prolonged use.
 - **Alcohol (12%)** `[CCP p781]`: existing data do **not** support an association between alcohol-containing rinses and oropharyngeal cancer; alcohol-free rinses are available.
 
-**Limits** `[ECP p371-p372]`: less striking as monotherapy; not a substitute for scaling and root planing. **Duration** `[CCP p785]`: rinses may be continued indefinitely; no specific duration has been recommended."""
+**Limits** `[ECP p371-372]`: less striking as monotherapy; not a substitute for scaling and root planing. **Duration** `[CCP p785]`: rinses may be continued indefinitely; no specific duration has been recommended."""
             },
             {
                 "title": "5. Essential Oils and Other Agents",
@@ -1019,7 +1019,7 @@ CHAPTERS = [
 
 **Actions** `[CCP p779; ECP p370]`: clears **nonadherent** bacteria and debris better than brushes and rinses; helpful around **orthodontic appliances and fixed prostheses**; disrupts and **detoxifies** subgingival plaque; delivers antimicrobials into pockets.
 
-| Feature | Supragingival `[CCP p779-p780]` | Subgingival `[CCP p780]` |
+| Feature | Supragingival `[CCP p779-780]` | Subgingival `[CCP p780]` |
 |---|---|---|
 | **Tip** | Plastic nozzle, **90-degree bend** | **Soft rubber tip** (home); **cannula** type (office) `[ECP p370]` |
 | **Technique** | Aim across the papilla, hold **10 to 15 seconds**, trace along the margin to the next space; buccal and lingual; lean over the sink | Insert gently **3 mm** if possible; flush each pocket for a **few seconds** |
@@ -1072,7 +1072,7 @@ CHAPTERS = [
                     ["**Gingivitis reduction**", "27% to 67%", "25% to 35%"],
                     ["**Alcohol**", "12%", "Up to 24%"],
                     ["**Side effects**", "Brown stain, taste change", "Fewer"],
-                    ["**Source**", "CCP p781; ECP p371-p372", "CCP p781; ECP p370-p372"]
+                    ["**Source**", "CCP p781; ECP p371-372", "CCP p781; ECP p370-372"]
                 ]
             },
             {
@@ -1083,7 +1083,7 @@ CHAPTERS = [
                     ["**Plaque reduction**", "20% to 50%", "70% to 90%"],
                     ["**Frequency**", "4 to 6 times daily", "1 to 2 times daily"],
                     ["**Example**", "Quaternary ammonium compounds, phenols", "Bisbiguanides"],
-                    ["**Source**", "ECP p370-p371", "ECP p371"]
+                    ["**Source**", "ECP p370-371", "ECP p371"]
                 ]
             }
         ],
@@ -1097,9 +1097,9 @@ CHAPTERS = [
             "Is chlorhexidine bactericidal? (Answer: At high concentration, by cytoplasmic precipitation; bacteriostatic at low concentration [ECP p372].)",
             "Commonest side effects? (Answer: Brown staining and altered taste [CCP p781; ECP p372].)",
             "Why may the parotid swell? (Answer: Mechanical obstruction of the duct, rare [ECP p372].)",
-            "Give four indications. (Answer: Initial therapy, after surgery, orthodontic appliances or fixation, handicapped patients [ECP p371-p372].)",
+            "Give four indications. (Answer: Initial therapy, after surgery, orthodontic appliances or fixation, handicapped patients [ECP p371-372].)",
             "Constituents of essential oil rinse? (Answer: Thymol, eucalyptol, menthol and methyl salicylate [CCP p781; ECP p372].)",
-            "Classify antimicrobials by generation. (Answer: First, poor substantivity; second, high, such as chlorhexidine; third, specific and not yet developed clinically [ECP p370-p371].)",
+            "Classify antimicrobials by generation. (Answer: First, poor substantivity; second, high, such as chlorhexidine; third, specific and not yet developed clinically [ECP p370-371].)",
             "Two quaternary ammonium compounds? (Answer: Cetylpyridinium chloride and benzalkonium chloride [ECP p371].)",
             "What improves triclosan? (Answer: Zinc citrate or a copolymer of methoxyethylene [CCP p781].)",
             "Are prebrushing rinses useful? (Answer: No more effective than brushing alone [CCP p781].)",
@@ -1116,12 +1116,12 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "Average home care lasts less than 2 minutes and removes only 40% of plaque (CCP Reference, p782).",
+            "Average home care lasts less than 2 minutes and removes only 40% of plaque (CCP p782).",
             "One meticulous cleaning a day with all necessary tools; add a second brushing if inadequate (CCP p782).",
             "Only 20% of patients still used interdental aids after 6 months (Heasman) (CCP p782).",
-            "Three patient requirements: understand the concepts, change lifetime habits, adjust beliefs and values (CCP p782-p783).",
+            "Three patient requirements: understand the concepts, change lifetime habits, adjust beliefs and values (CCP p782-783).",
             "Plaque Control Record (O'Leary): four surfaces per tooth, percentage with plaque, goal 10% or fewer (CCP p783).",
-            "Bleeding points index: probe 1 mm into the sulcus, wait 30 seconds, goal 10% or fewer, 0 ideal (CCP p783-p784).",
+            "Bleeding points index: probe 1 mm into the sulcus, wait 30 seconds, goal 10% or fewer, 0 ideal (CCP p783-784).",
             "Bleeding is a much better indicator than plaque for predicting control of inflammation (CCP p784).",
             "Positive reinforcement works; threats are not effective (CCP p784)."
         ],
@@ -1169,7 +1169,7 @@ CHAPTERS = [
 | **1280** patients, most after surgery | **25%** never returned; only **40%** returned regularly |
 | Wilson et al., **20-year** private practice review | **67%** noncompliant with return visits |
 
-**The patient must** `[CCP p782-p783]`
+**The patient must** `[CCP p782-783]`
 
 1. Be receptive and **understand** pathogenesis, treatment and prevention.
 2. Be willing to **change the habits of a lifetime**.
@@ -1201,7 +1201,7 @@ CHAPTERS = [
 - Persistent sites: give a tool and instructions for those areas.
 - Unstained indices such as **Silness and Loe** are more convenient but do not highlight plaque for the patient.
 
-**Bleeding Points Index** `[CCP p783-p784]`
+**Bleeding Points Index** `[CCP p783-784]`
 
 1. Retract the cheek; place the probe **1 mm** into the sulcus or pocket at the **distal of the most posterior tooth** in the quadrant.
 2. Carry it lightly along the sulcus to the mesial interproximal area on the facial aspect; continue along the quadrant.
@@ -1241,7 +1241,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Summary of the Home Care Prescription",
-                "content": """`[CCP p784-p785]`
+                "content": """`[CCP p784-785]`
 
 | Element | Advice |
 |---|---|
@@ -1258,7 +1258,7 @@ CHAPTERS = [
                 "content": """- **Under 2 minutes, 40%** removed `[CCP p782]`.
 - **20%** still use interdental aids at 6 months `[CCP p782]`.
 - O'Leary: **stain, 4 surfaces, 10%** `[CCP p783]`.
-- Bleeding index: **1 mm, 30 seconds, 4 scores** `[CCP p783-p784]`.
+- Bleeding index: **1 mm, 30 seconds, 4 scores** `[CCP p783-784]`.
 - No bleeding = progression **unlikely** `[CCP p784]`."""
             },
             {
@@ -1277,7 +1277,7 @@ CHAPTERS = [
                     ["**Surfaces per tooth**", "Four", "Four"],
                     ["**Goal**", "10% or fewer", "10% or fewer; 0 ideal"],
                     ["**Meaning**", "Compliance", "Better indicator of inflammation control"],
-                    ["**Source**", "CCP p783", "CCP p783-p784"]
+                    ["**Source**", "CCP p783", "CCP p783-784"]
                 ]
             }
         ],
@@ -1287,11 +1287,11 @@ CHAPTERS = [
             "Is brushing three times a day better than twice? (Answer: No further improvement [CCP p782].)",
             "Ideal advice on frequency? (Answer: One meticulous cleaning daily with all tools, with a second brushing if needed [CCP p782].)",
             "How many patients still use interdental aids at 6 months? (Answer: 20% [CCP p782].)",
-            "What must a patient do to succeed? (Answer: Understand the concepts, change lifetime habits, adjust beliefs and values [CCP p782-p783].)",
+            "What must a patient do to succeed? (Answer: Understand the concepts, change lifetime habits, adjust beliefs and values [CCP p782-783].)",
             "Describe the O'Leary index. (Answer: Stained plaque at the dentogingival junction on four surfaces per tooth, as a percentage of surfaces scored [CCP p783].)",
             "Its target? (Answer: 10% or fewer surfaces with plaque [CCP p783].)",
             "Which surfaces are excluded? (Answer: Occlusal [CCP p783].)",
-            "How is the bleeding points index done? (Answer: Probe 1 mm into the sulcus, run along it, wait 30 seconds, record four surfaces per tooth [CCP p783-p784].)",
+            "How is the bleeding points index done? (Answer: Probe 1 mm into the sulcus, run along it, wait 30 seconds, record four surfaces per tooth [CCP p783-784].)",
             "Why are only direct lingual scores recorded on that side? (Answer: To avoid scoring mesial and distal surfaces twice [CCP p784].)",
             "Which predicts better, plaque or bleeding? (Answer: Bleeding [CCP p784].)",
             "What does absence of bleeding mean? (Answer: Periodontal disease is unlikely to progress at that site [CCP p784].)",

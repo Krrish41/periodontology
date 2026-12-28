@@ -25,12 +25,12 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "14 min read",
         "key_points": [
-            "Systemic disorders do not initiate periodontitis; they predispose, accelerate or increase its progression (CCP Reference, p325; ECP Reference, p144).",
+            "Systemic disorders do not initiate periodontitis; they predispose, accelerate or increase its progression (CCP p325; ECP p144).",
             "Type 1 is autoimmune beta-cell destruction (5% to 10%); type 2 is insulin resistance (90% to 95%) (CCP p325).",
-            "Periodontal disease is considered the sixth complication of diabetes (CCP p325; ECP p154-p155).",
+            "Periodontal disease is considered the sixth complication of diabetes (CCP p325; ECP p154-155).",
             "Diabetic patients are twice as likely to show attachment loss; Pima Indians have a threefold risk of destructive periodontitis (CCP p327).",
             "Frequent periodontal abscesses are an important feature (CCP p326; ECP p149).",
-            "Mechanisms: impaired neutrophils, vascular change, more collagenase and less collagen, AGEs, altered flora (CCP p327; ECP p149-p150).",
+            "Mechanisms: impaired neutrophils, vascular change, more collagenase and less collagen, AGEs, altered flora (CCP p327; ECP p149-150).",
             "AGEs cross-link collagen: less soluble, less repaired, more easily destroyed (CCP p327).",
             "The relationship is two way: infection raises insulin resistance (ECP p151)."
         ],
@@ -56,7 +56,7 @@ CHAPTERS = [
 1. What are AGEs? (Predicted)
 2. Differentiate type 1 and type 2 diabetes. (Predicted)
 
-### Printed Multiple Choice Question (ECP p154-p155)
+### Printed Multiple Choice Question (ECP p154-155)
 
 1. The sixth complication of diabetes: **periodontitis** (key d)."""
             },
@@ -109,7 +109,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Periodontal Features",
-                "content": """**Clinical** `[CCP p325-p326; ECP p149]`
+                "content": """**Clinical** `[CCP p325-326; ECP p149]`
 
 - Enlarged gingiva, **sessile or pedunculated polyps**, polypoid proliferations, **abscesses**, periodontitis, loose teeth.
 - Extensive bone loss, mobility, **widened ligament space**, suppuration.
@@ -117,7 +117,7 @@ CHAPTERS = [
 - In CCP's example, glucose fell from **400 mg/dl to under 100 mg/dl** in 4 days of insulin and the gingiva improved without local therapy.
 - Some studies found **no correlation**, but most well-controlled studies show higher prevalence and severity for similar local factors: more attachment loss, **bleeding on probing** and mobility. The inconsistency reflects different degrees of diabetes and control, indices and sampling `[CCP p326]`.
 
-**Numbers** `[CCP p325-p327]`
+**Numbers** `[CCP p325-327]`
 
 | Finding | Figure |
 |---|---|
@@ -137,7 +137,7 @@ CHAPTERS = [
 
 **2. Neutrophils** `[CCP p327; ECP p150]`: impaired **chemotaxis, phagocytosis, adherence** and intracellular killing. **Monocytes/macrophages** are impaired too (CCP). Suggested causes (ECP): inhibited glycolytic pathway; abnormal cyclic nucleotide metabolism, which disrupts microtubules and microfilaments; fewer membrane receptors. **IgA, IgG, IgM are unchanged** `[CCP p327]`.
 
-**3. Vessels** `[ECP p149-p150]`: thickened, hyalinized walls; endothelial cells swollen and at times proliferating; **thick, split capillary basement membrane** (PAS-positive, diastase-resistant), which slows the transport of oxygen, white cells, immune factors and waste.
+**3. Vessels** `[ECP p149-150]`: thickened, hyalinized walls; endothelial cells swollen and at times proliferating; **thick, split capillary basement membrane** (PAS-positive, diastase-resistant), which slows the transport of oxygen, white cells, immune factors and waste.
 
 **4. Collagen** `[CCP p327; ECP p150]`: **more collagenase, less synthesis**; collagen is aged and fragile. Diabetic animals show osteoporosis and lower alveolar bone height.
 
@@ -216,7 +216,7 @@ CHAPTERS = [
                     ["**Neutrophils**", "Normal defense", "Impaired"],
                     ["**Collagen**", "Not described as altered", "More collagenase, AGE cross-links"],
                     ["**Periodontal treatment**", "The state in which to treat", "Contraindicated until controlled"],
-                    ["**Source**", "CCP p325; ECP p150", "CCP p326-p327, p347; ECP p150"]
+                    ["**Source**", "CCP p325; ECP p150", "CCP p326-327, p347; ECP p150"]
                 ]
             }
         ],
@@ -235,7 +235,7 @@ CHAPTERS = [
             "What are AGEs? (Answer: Advanced glycation end products formed by nonenzymatic glycosylation [CCP p327].)",
             "How do AGEs harm collagen? (Answer: They cross-link it, so it is less soluble and less likely to be replaced [CCP p327].)",
             "What is RAGE? (Answer: The cellular receptor for AGEs, raised in inflammation and diabetes [ECP p150].)",
-            "What happens to the capillary basement membrane? (Answer: It thickens and slows transport of oxygen and white cells [ECP p149-p150].)",
+            "What happens to the capillary basement membrane? (Answer: It thickens and slows transport of oxygen and white cells [ECP p149-150].)",
             "How can periodontitis worsen diabetes? (Answer: Bacterial products cause insulin resistance and hyperglycemia [ECP p151].)",
             "Best time to treat a diabetic patient? (Answer: In the morning after breakfast and insulin [ECP p151].)",
             "What is the limit for epinephrine? (Answer: Not greater than 1:100,000 [ECP p151].)",
@@ -249,8 +249,8 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "11 min read",
         "key_points": [
-            "Hormonal gingival changes are nonspecific inflammation with a predominant vascular component and marked bleeding (CCP Reference, p328).",
-            "Pregnancy does not cause gingivitis; plaque does, and pregnancy accentuates the response (CCP p328; ECP Reference, p152).",
+            "Hormonal gingival changes are nonspecific inflammation with a predominant vascular component and marked bleeding (CCP p328).",
+            "Pregnancy does not cause gingivitis; plaque does, and pregnancy accentuates the response (CCP p328; ECP p152).",
             "Severity rises from the second or third month, peaks by the eighth and falls in the ninth (CCP p328; ECP p152).",
             "P. intermedia is the only organism that rises significantly in pregnancy (CCP p329).",
             "Progesterone dilates and twists the gingival microvasculature (CCP p329; ECP p152).",
@@ -279,7 +279,7 @@ CHAPTERS = [
 1. What is a pregnancy tumor? (Predicted)
 2. Role of progesterone in pregnancy gingivitis. (Predicted)
 
-### Printed Multiple Choice Questions (ECP p154-p155)
+### Printed Multiple Choice Questions (ECP p154-155)
 
 1. Seen in pregnancy gingivitis: ***Bacteroides melaninogenicus*** (key b). CCP names *P. intermedia*.
 2. Probable etiology of gingivosis: **deficiency of estrogen and testosterone** (key b).
@@ -317,7 +317,7 @@ CHAPTERS = [
 - **Two peaks** also suggested: **first trimester** (gonadotropins) and **third trimester** (estrogen and progesterone highest) `[CCP p329]`.
 - Better by **2 months** postpartum; at **1 year** similar to women never pregnant. Mobility, pocket depth and fluid also fall. **No significant attachment loss** to 15 months.
 
-**Features** `[CCP p328-p329; ECP p152]`
+**Features** `[CCP p328-329; ECP p152]`
 
 - **Pronounced ease of bleeding**: the most striking sign.
 - **Bright red to bluish red**; margins and papillae edematous, **pit on pressure**, smooth, shiny, soft, sometimes **raspberry-like**. Usually **painless**.
@@ -338,7 +338,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Pregnancy: Management",
-                "content": """`[ECP p152-p153]`
+                "content": """`[ECP p152-153]`
 
 1. Eliminate **all local irritants**.
 2. Marginal and interdental inflammation: **scaling and root planing**.
@@ -349,7 +349,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "7. Contraceptives and Menopause",
-                "content": """**Hormonal contraceptives** `[CCP p329-p330]`
+                "content": """**Hormonal contraceptives** `[CCP p329-330]`
 
 - Aggravate the response as pregnancy does; beyond **1.5 years** more periodontal destruction.
 - Some brands produce more dramatic changes, but there is no correlation with estrogen or progesterone **content of the brand**. **Cumulative** exposure apparently does not affect inflammation or debris scores.
@@ -371,7 +371,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "9. Must-Draw Diagram: Gingival Severity Through Pregnancy",
-                "content": "Draw a curve of gingivitis severity rising from month 2 to 3, peaking at month 8, falling in month 9 and improving by 2 months postpartum; add progesterone acting on dilated vessels and P. intermedia rising `[CCP p328-p329]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a curve of gingivitis severity rising from month 2 to 3, peaking at month 8, falling in month 9 and improving by 2 months postpartum; add progesterone acting on dilated vessels and P. intermedia rising `[CCP p328-329]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -384,7 +384,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
                     ["**Main complaint**", "Swelling", "Bleeding", "Burning, altered taste"],
                     ["**Frequency**", "Increased, not universal", "50% to 100%", "Uncommon"],
                     ["**Local plaque needed**", "Yes", "Yes", "Hormonal change is the basis"],
-                    ["**Source**", "CCP p328", "CCP p328-p329", "CCP p330"]
+                    ["**Source**", "CCP p328", "CCP p328-329", "CCP p330"]
                 ]
             }
         ],
@@ -414,13 +414,13 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
         "category": "Periodontal Medicine",
         "reading_time": "12 min read",
         "key_points": [
-            "Uncontrollable gingival bleeding, petechiae and ecchymosis suggest a blood disorder (CCP Reference, p331).",
+            "Uncontrollable gingival bleeding, petechiae and ecchymosis suggest a blood disorder (CCP p331).",
             "Leukemia: marrow replacement, immature white cells in blood, infiltrates in liver, spleen and nodes (CCP p332).",
             "Four oral signs of leukemia: infiltration, bleeding, ulceration and infection; mostly acute and subacute forms (CCP p332).",
             "Gingival enlargement is commonest in acute monocytic leukemia (66.7%) (CCP p332).",
             "Leukemic enlargement does not occur in edentulous patients or in chronic leukemia (CCP p332).",
             "Oral bleeding is a presenting sign in 17.7% of acute and 4.4% of chronic leukemia (CCP p334).",
-            "No periodontal surgery in thrombocytopenia unless platelets are at least 80,000 cells/mm3 (ECP Reference, p148).",
+            "No periodontal surgery in thrombocytopenia unless platelets are at least 80,000 cells/mm3 (ECP p148).",
             "Pernicious anemia changes the tongue in 75%; sickle cell anemia gives stepladder trabeculae (CCP p336)."
         ],
         "clinical_pearl": "Swollen bluish gingiva that bleeds spontaneously and does not match the plaque: order a blood count before you scale or biopsy (CCP p331, p334).",
@@ -445,7 +445,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
 2. What is leukemia cutis? (Predicted)
 3. What is Plummer-Vinson syndrome? (Predicted)
 
-### Printed Multiple Choice Questions (ECP p154-p155)
+### Printed Multiple Choice Questions (ECP p154-155)
 
 1. Leukemia with dermal and oral manifestations: **monocytic** (key a).
 2. In leukemic patients gingival bleeding during oral prophylaxis occurs because of: **platelet disorder** (key c)."""
@@ -480,7 +480,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "4. Leukemia: Periodontal Manifestations",
-                "content": """**1. Leukemic infiltration (enlargement)** `[CCP p332-p334]`
+                "content": """**1. Leukemic infiltration (enlargement)** `[CCP p332-334]`
 
 - Study of **1076** adults: **3.6%** of those with teeth had gingival lesions. **Acute monocytic 66.7%**, acute myelocytic-monocytic **18.7%**, acute myelocytic **3.7%**. Monocytic leukemia itself is **extremely rare**.
 - Infiltrate thickens the corium, makes **gingival pockets**, plaque collects, secondary inflammation adds.
@@ -491,7 +491,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
 
 **2. Bleeding** `[CCP p334]`: from **thrombocytopenia** (marrow replaced, normal stem cells inhibited), even without gingivitis; petechiae and ecchymosis; can be an **early sign**. Presenting sign in **17.7%** acute, **4.4%** chronic. Also a side effect of chemotherapy.
 
-**3. Ulceration and infection** `[CCP p334-p335]`
+**3. Ulceration and infection** `[CCP p334-335]`
 
 - **Granulocytopenia:** punched-out ulcers with firm white slough at sites of trauma (buccal line of occlusion, palate).
 - **Herpes** may recur in large atypical forms, especially after chemotherapy.
@@ -539,7 +539,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
 - **Oral:** petechiae and hemorrhagic vesicles (palate, tonsillar pillars, buccal mucosa); gingiva **swollen, soft, friable**; spontaneous bleeding. ECP adds diffuse gingivitis with ulcerated buccal mucosa `[ECP p148]`.
 - Removing local factors relieves it **dramatically** `[CCP p337]`.
 
-**Treatment** `[ECP p147-p148]`
+**Treatment** `[ECP p147-148]`
 
 1. Physician referral; oral hygiene instruction; prophylactic treatment of potential abscesses.
 2. **No surgery below 80,000 cells/mm3.** Scaling and root planing may be done carefully at low levels.
@@ -569,7 +569,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "9. Must-Draw Diagram: How Leukemia Affects the Gingiva",
-                "content": "Draw bone marrow filled with leukemic cells and three outflows (fewer red cells, fewer normal white cells, fewer platelets) leading to pallor, infection and bleeding, and a fourth arrow of leukemic cells infiltrating the papilla `[CCP p332-p334]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw bone marrow filled with leukemic cells and three outflows (fewer red cells, fewer normal white cells, fewer platelets) leading to pallor, infection and bleeding, and a fourth arrow of leukemic cells infiltrating the papilla `[CCP p332-334]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -582,7 +582,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
                     ["**Gingival enlargement**", "Present, most in monocytic", "Not found"],
                     ["**Oral bleeding at presentation**", "17.7%", "4.4%"],
                     ["**Periodontal care**", "Control bleeding and infection", "Scaling allowed, avoid surgery"],
-                    ["**Source**", "CCP p332-p334; ECP p147", "CCP p332-p335; ECP p147"]
+                    ["**Source**", "CCP p332-334; ECP p147", "CCP p332-335; ECP p147"]
                 ]
             },
             {
@@ -625,16 +625,16 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
         "category": "Periodontal Medicine",
         "reading_time": "13 min read",
         "key_points": [
-            "Neutrophils are the first line of defense; too few or faulty ones bring severe periodontitis (CCP Reference, p337).",
+            "Neutrophils are the first line of defense; too few or faulty ones bring severe periodontitis (CCP p337).",
             "Neutropenia: absolute count under 1500 cells per microliter; under 500 is life threatening (CCP p337).",
-            "Cyclic neutropenia: cycles of 19 to 21 days (ECP Reference, p146).",
+            "Cyclic neutropenia: cycles of 19 to 21 days (ECP p146).",
             "Agranulocytosis: necrotic ulcers without notable inflammation; drug idiosyncrasy is the usual cause (CCP p337).",
             "Chediak-Higashi: giant lysosomes, partial albinism, mild bleeding, infections (CCP p338).",
             "LAD: lack of CD18; disease starts with eruption of the primary teeth (CCP p338).",
             "Papillon-Lefevre: palms and soles; primary teeth lost by 5 to 6 years, edentulous by 15 except third molars (CCP p338).",
             "Down syndrome: periodontal disease in almost 100% under 30, from poor neutrophil chemotaxis and phagocytosis (CCP p339)."
         ],
-        "clinical_pearl": "Severe bone loss in a child is a systemic question first. Check a blood count, the palms and soles, and a history of ear, chest or skin infections (CCP p337-p340).",
+        "clinical_pearl": "Severe bone loss in a child is a systemic question first. Check a blood count, the palms and soles, and a history of ear, chest or skin infections (CCP p337-340).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -656,7 +656,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
 2. Lazy leukocyte syndrome. (Predicted)
 3. Defect in leukocyte adhesion deficiency. (Predicted)
 
-### Printed Multiple Choice Question (ECP p154-p155)
+### Printed Multiple Choice Question (ECP p154-155)
 
 1. Ailment most commonly causing periodontal disorder: **AIDS** (key d)."""
             },
@@ -671,14 +671,14 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
 | **Secondary** (CCP p337) | Down syndrome, Papillon-Lefevre syndrome, inflammatory bowel disease |
 | **Neutropenias** (ECP p146) | Cyclic; chronic benign of childhood; benign familial; severe familial; chronic idiopathic |
 | **Function** (ECP p148) | Chediak-Higashi, lazy leukocyte, chronic granulomatous disease |
-| **Antibody** (CCP p339-p340) | Agammaglobulinemia; AIDS is discussed with it |"""
+| **Antibody** (CCP p339-340) | Agammaglobulinemia; AIDS is discussed with it |"""
             },
             {
                 "title": "3. Neutropenia and Agranulocytosis",
                 "content": """**Neutropenia** `[CCP p337]`
 > "Neutropenia is a blood disorder that results in low levels of circulating neutrophils."
 
-- **Absolute neutrophil count under 1500 cells per microliter**; under **500** infections may be **life threatening**. Genetic, drug induced or viral; chronic or cyclic. Up to **1 in 3** on cancer chemotherapy. **Aggressive periodontitis** is described in cyclic neutropenia `[CCP p337-p338]`.
+- **Absolute neutrophil count under 1500 cells per microliter**; under **500** infections may be **life threatening**. Genetic, drug induced or viral; chronic or cyclic. Up to **1 in 3** on cancer chemotherapy. **Aggressive periodontitis** is described in cyclic neutropenia `[CCP p337-338]`.
 
 | Type | Features | Periodontal signs | Treatment |
 |---|---|---|---|
@@ -687,9 +687,9 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
 | **Benign familial** | **Autosomal dominant** | Hyperplastic bright red gingiva, profuse bleeding, bone loss at first molars | Plaque control, antimicrobial rinse |
 | **Chronic idiopathic** | From birth, **not cyclical**; lifelong infections | Severe gingivitis, **cherry red**, hypertrophic, desquamation | Strict hygiene, scaling; antiseptic irrigation and antibiotic cover before tissue manipulation |
 
-`[ECP p146-p147]`
+`[ECP p146-147]`
 
-**Agranulocytosis** `[CCP p337-p338]`
+**Agranulocytosis** `[CCP p337-338]`
 
 - Fewer circulating **granulocytes**, severe infection with **ulcerative necrotizing** lesions of mouth, skin, gut and genitourinary tract. Milder forms: neutropenia, granulocytopenia.
 - **Cause:** mostly **drug idiosyncrasy**: aminopyrine, barbiturates, benzene derivatives, sulfonamides, gold salts, arsenicals.
@@ -718,7 +718,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "5. Papillon-Lefevre Syndrome",
-                "content": """`[CCP p338-p339]`
+                "content": """`[CCP p338-339]`
 
 - **Autosomal recessive**; parents unaffected carriers; siblings; sexes equal; **1 to 4 per million**.
 - **Triad:** **hyperkeratotic skin** (palms, soles, knees, elbows), **severe periodontal destruction**, sometimes **calcification of the dura**.
@@ -739,7 +739,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "7. Antibody Deficiency and AIDS",
-                "content": """**Agammaglobulinemia (hypogammaglobulinemia)** `[CCP p339-p340]`: too little antibody because of **B-cell** deficiency. **T cells are normal**.
+                "content": """**Agammaglobulinemia (hypogammaglobulinemia)** `[CCP p339-340]`: too little antibody because of **B-cell** deficiency. **T cells are normal**.
 
 | Feature | Congenital (Bruton's, X-linked) | Acquired (CVID) |
 |---|---|---|
@@ -776,7 +776,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "9. Must-Draw Diagram: Where the Neutrophil Fails",
-                "content": "Draw the path of a neutrophil from marrow to vessel to tissue to phagocytosis and mark each fault: number (neutropenia, agranulocytosis), adhesion (LAD), chemotaxis (lazy leukocyte, Down syndrome), killing (Chediak-Higashi) `[CCP p337-p339]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the path of a neutrophil from marrow to vessel to tissue to phagocytosis and mark each fault: number (neutropenia, agranulocytosis), adhesion (LAD), chemotaxis (lazy leukocyte, Down syndrome), killing (Chediak-Higashi) `[CCP p337-339]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -789,7 +789,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
                     ["**Defect in blood leukocytes**", "None significant reported", "CD18 lacking"],
                     ["**Healing after extraction**", "Uneventful", "Not described"],
                     ["**Survival**", "Not described", "Many children die"],
-                    ["**Source**", "CCP p338-p339", "CCP p338"]
+                    ["**Source**", "CCP p338-339", "CCP p338"]
                 ]
             }
         ],
@@ -822,7 +822,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
         "category": "Periodontal Medicine",
         "reading_time": "9 min read",
         "key_points": [
-            "Stress is a risk indicator; the clearest link is with necrotizing ulcerative gingivitis, 'trench mouth' (CCP Reference, p340).",
+            "Stress is a risk indicator; the clearest link is with necrotizing ulcerative gingivitis, 'trench mouth' (CCP p340).",
             "The type of stress and the ability to cope matter more than stress itself (CCP p340).",
             "High financial stress with poor coping: twice as much periodontal disease (Genco) (CCP p340).",
             "Problem-focused coping protects better than emotion-focused coping (CCP p340).",
@@ -831,7 +831,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             "Depression was associated with less favorable treatment outcomes (Elter) (CCP p341).",
             "Stress alone does not cause periodontitis without pathogens (CCP p341)."
         ],
-        "clinical_pearl": "A defensive patient hears blame. Give findings to patients with emotional coping in a neutral way, or they will refuse responsibility and play the disease down (CCP p340-p341).",
+        "clinical_pearl": "A defensive patient hears blame. Give findings to patients with emotional coping in a neutral way, or they will refuse responsibility and play the disease down (CCP p340-341).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -848,7 +848,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
 2. Effect of cortisol on periodontal defense. (Predicted)
 3. Name neurotic oral habits. (Predicted)
 
-*Source: CCP Reference, Ch 17 (p340-p341); ECP Reference, Ch 10 (p154).*"""
+*Source: CCP Reference, Ch 17 (p340-341); ECP Reference, Ch 10 (p154).*"""
             },
             {
                 "title": "2. The Evidence",
@@ -867,7 +867,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "3. Type of Stress and Coping",
-                "content": """`[CCP p340-p341]`
+                "content": """`[CCP p340-341]`
 
 - Harmful stress is **chronic** and **not controllable**: loss of spouse or family member, failed relationship, loss of job, money trouble. The person feels "**helpless**." The **duration** of the event also affects the damage.
 - **Problem-focused (practical, active)** coping fares better than **emotion-focused (avoidance, defensive)** coping.
@@ -928,7 +928,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
                     ["**Other names**", "Practical, active", "Avoidance, defensive"],
                     ["**Behavior**", "Tries to control the situation", "Averts blame, plays the condition down"],
                     ["**Periodontal disease**", "Less", "More"],
-                    ["**Source**", "CCP p340-p341", "CCP p340-p341"]
+                    ["**Source**", "CCP p340-341", "CCP p340-341"]
                 ]
             }
         ],
@@ -957,7 +957,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
         "category": "Periodontal Medicine",
         "reading_time": "13 min read",
         "key_points": [
-            "No nutritional deficiency by itself causes gingivitis or periodontitis (CCP Reference, p342; ECP Reference, p145).",
+            "No nutritional deficiency by itself causes gingivitis or periodontitis (CCP p342; ECP p145).",
             "Deficiency can accentuate the effect of plaque and can change the oral tissues (CCP p342).",
             "Scurvy: hemorrhagic diathesis, delayed healing, defective collagen, swollen bleeding gingiva, loose teeth (CCP p343; ECP p145).",
             "Vitamin C deficiency increases the severity, not the incidence, of gingivitis (CCP p344).",
@@ -966,7 +966,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             "Vitamin D deficiency: loss of lamina dura and trabeculae, like hyperparathyroidism (CCP p342; ECP p146).",
             "Protein deficiency: osteoporosis from less bone formation, not more resorption (CCP p344)."
         ],
-        "clinical_pearl": "Swollen bleeding gingiva in an old person living alone on a poor diet, or in an alcoholic: think of scurvy, but still remove the plaque; gingivitis stays while bacteria stay (CCP p343-p344).",
+        "clinical_pearl": "Swollen bleeding gingiva in an old person living alone on a poor diet, or in an alcoholic: think of scurvy, but still remove the plaque; gingivitis stays while bacteria stay (CCP p343-344).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -1021,7 +1021,7 @@ Timing, drugs and radiographs in pregnancy are in Ch 43 (the female patient)."""
             },
             {
                 "title": "4. Vitamin C: Possible Mechanisms and Evidence",
-                "content": """**Six suggested mechanisms** `[CCP p343-p344; ECP p145]`
+                "content": """**Six suggested mechanisms** `[CCP p343-344; ECP p145]`
 
 | Mechanism | CCP comment |
 |---|---|
@@ -1045,7 +1045,7 @@ ECP lists the six without these limits.
             },
             {
                 "title": "5. Vitamin B Complex",
-                "content": """- Members: thiamin, riboflavin, niacin, pyridoxine (B6), biotin, folic acid, cobalamin (B12). Deficiency is generally **multiple** `[CCP p342-p343]`.
+                "content": """- Members: thiamin, riboflavin, niacin, pyridoxine (B6), biotin, folic acid, cobalamin (B12). Deficiency is generally **multiple** `[CCP p342-343]`.
 - **Common oral changes** `[CCP p343; ECP p146]`: gingivitis, glossitis, glossodynia, angular cheilitis, inflammation of the whole mucosa. The gingivitis is **nonspecific**, due to plaque.
 
 | Vitamin | Disease | Oral findings (CCP p343) |
@@ -1077,7 +1077,7 @@ ECP lists the six without these limits.
                 "title": "7. Protein Deficiency",
                 "content": """- **General** `[CCP p344]`: hypoproteinemia, muscle atrophy, weakness, weight loss, anemia, leukopenia, edema, impaired lactation, infection, slow healing, lymphoid depletion, fewer hormones and enzymes.
 - **Animals** `[CCP p344]`: degenerated connective tissue of gingiva and ligament, **alveolar osteoporosis**, impaired cementum deposition, slow healing, atrophic tongue epithelium.
-- **Mechanism:** less osteoid and fewer osteoblasts, **not** more osteoclasts `[CCP p344-p345]`.
+- **Mechanism:** less osteoid and fewer osteoblasts, **not** more osteoclasts `[CCP p344-345]`.
 - It accentuates the effect of **plaque and occlusal trauma**, but plaque still initiates inflammation `[CCP p345]`.
 - ECP: protein is part of the organic matrix of all dental tissues; deprivation causes marked degeneration of support `[ECP p145]`."""
             },
@@ -1090,7 +1090,7 @@ ECP lists the six without these limits.
             },
             {
                 "title": "9. Must-Draw Diagram: Deficiency and Its Oral Sign",
-                "content": "Draw a mouth outline in the center with labelled lines to the tongue (B complex), lip angles (riboflavin), gingiva (vitamin C, niacin), epithelium (vitamin A) and bone (vitamin D, protein), each with its sign `[CCP p342-p345]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a mouth outline in the center with labelled lines to the tongue (B complex), lip angles (riboflavin), gingiva (vitamin C, niacin), epithelium (vitamin A) and bone (vitamin D, protein), each with its sign `[CCP p342-345]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1102,7 +1102,7 @@ ECP lists the six without these limits.
                     ["**Gingiva**", "Brilliant red to purple, spongy, bleeds spontaneously", "Microscopically quite different from deficiency"],
                     ["**Without plaque**", "Minimal change, if any", "Does not occur"],
                     ["**General signs**", "Petechiae at hair follicles, joint and muscle hemorrhage", "Not described"],
-                    ["**Source**", "CCP p343-p344; ECP p145", "CCP p344"]
+                    ["**Source**", "CCP p343-344; ECP p145", "CCP p344"]
                 ]
             },
             {
@@ -1143,13 +1143,13 @@ ECP lists the six without these limits.
         "category": "Periodontal Medicine",
         "reading_time": "11 min read",
         "key_points": [
-            "Hyperparathyroidism: ground-glass bone, absent lamina dura, widened ligament space, brown tumors (CCP Reference, p330).",
+            "Hyperparathyroidism: ground-glass bone, absent lamina dura, widened ligament space, brown tumors (CCP p330).",
             "Loss of lamina dura is not diagnostic: also Paget's disease, fibrous dysplasia, osteomalacia (CCP p330).",
             "Systemic cortisone seems not to change human gingival disease; stress cortisol may (CCP p330).",
-            "Hypothyroidism causes no notable periodontal change (ECP Reference, p151).",
+            "Hypothyroidism causes no notable periodontal change (ECP p151).",
             "Hypophosphatasia: low alkaline phosphatase, less cementum, early loss of primary incisors without inflammation (CCP p345).",
             "Tetralogy of Fallot: purplish red gingiva and lips that return to normal after surgery (CCP p345; ECP p153).",
-            "Bismuth: bluish black line; lead: steel gray burtonian line; mercury: line from mercuric sulfide (CCP p346; ECP p153-p154).",
+            "Bismuth: bluish black line; lead: steel gray burtonian line; mercury: line from mercuric sulfide (CCP p346; ECP p153-154).",
             "A metal line shows the metal is in the blood and the margin is inflamed, not necessarily poisoning (CCP p346)."
         ],
         "clinical_pearl": "Evaluate the need for prophylactic antibiotics before treating any patient with a congenital heart defect; turbulent flow puts them at risk of infective endocarditis (CCP p345).",
@@ -1170,7 +1170,7 @@ ECP lists the six without these limits.
 2. What is the burtonian line? (Predicted)
 3. Oral findings of hypophosphatasia. (Predicted)
 
-### Printed Multiple Choice Question (ECP p154-p155)
+### Printed Multiple Choice Question (ECP p154-155)
 
 1. Bluish black discoloration of gingiva in inflammatory condition: **bismuth intoxication** (key b)."""
             },
@@ -1230,11 +1230,11 @@ ECP lists the six without these limits.
 - Severe cyanosis, heart murmurs, breathlessness; cerebral anoxia and syncope.
 - Purplish red lips and gingiva, **severe marginal gingivitis**, periodontal destruction; tongue coated, fissured, edematous, with very red papillae. Subepithelial capillaries increased. Color and capillaries return to normal after **corrective surgery** (CCP).
 
-**Eisenmenger's syndrome** `[CCP p345-p346]`: about half of large septal defects (**over 1.5 cm**). Extra lung flow leads to pulmonary fibrosis and small-vessel occlusion; resistance rises, the **right ventricle hypertrophies**, until the shunt **reverses** to right-to-left. Untreated: cyanosis rises over years, then cardiac failure. Cyanosis milder than in Fallot. Severe generalized periodontitis reported, perhaps from poor care."""
+**Eisenmenger's syndrome** `[CCP p345-346]`: about half of large septal defects (**over 1.5 cm**). Extra lung flow leads to pulmonary fibrosis and small-vessel occlusion; resistance rises, the **right ventricle hypertrophies**, until the shunt **reverses** to right-to-left. Untreated: cyanosis rises over years, then cardiac failure. Cyanosis milder than in Fallot. Severe generalized periodontitis reported, perhaps from poor care."""
             },
             {
                 "title": "7. Metal and Chemical Intoxication",
-                "content": """`[CCP p346-p347; ECP p153-p154]`
+                "content": """`[CCP p346-347; ECP p153-154]`
 
 | Agent | General signs | Gingival sign |
 |---|---|---|
@@ -1277,7 +1277,7 @@ ECP lists the six without these limits.
                     ["**Origin**", "Four congenital defects", "Large septal defect with rising lung resistance"],
                     ["**Cyanosis**", "Severe, often at birth", "Gradual, milder"],
                     ["**Periodontium**", "Severe marginal gingivitis", "Severe generalized periodontitis reported"],
-                    ["**Source**", "CCP p345; ECP p153", "CCP p345-p346"]
+                    ["**Source**", "CCP p345; ECP p153", "CCP p345-346"]
                 ]
             }
         ],

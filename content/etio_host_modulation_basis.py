@@ -21,7 +21,7 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "Modulation is the alteration of function in response to a stimulus or an altered environment (CCP Reference, p315).",
+            "Modulation is the alteration of function in response to a stimulus or an altered environment (CCP p315).",
             "Host modulation was introduced to dentistry by Williams (1990) and Golub and colleagues (1992) (CCP p315).",
             "Bacteria are essential for periodontitis but insufficient alone; a susceptible host is also needed (CCP p318).",
             "Periodontal disease behaves more as an opportunistic than a classic infection (CCP p316).",
@@ -30,7 +30,7 @@ CHAPTERS = [
             "Cytokines acting on fibroblasts set up positive-feedback loops (CCP p317).",
             "Protective mediators: IL-4, IL-10, IL-1ra and TIMPs (CCP p318)."
         ],
-        "clinical_pearl": "Plaque starts the disease, the host finishes the damage. Scaling treats the first half; host modulation is an addition for the second half, never a replacement (CCP p318-p319).",
+        "clinical_pearl": "Plaque starts the disease, the host finishes the damage. Scaling treats the first half; host modulation is an addition for the second half, never a replacement (CCP p318-319).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -51,7 +51,7 @@ CHAPTERS = [
 2. Name four protective mediators. (Predicted)
 3. What was "Riggs' disease"? (Predicted)
 
-*Source: CCP Reference, Ch 16 (p315-p318).*"""
+*Source: CCP Reference, Ch 16 (p315-318).*"""
             },
             {
                 "title": "2. Definitions",
@@ -68,7 +68,7 @@ or, in transplantation, "the individual who receives the graft."
             },
             {
                 "title": "3. Historical Perspective",
-                "content": """`[CCP p315-p316]`
+                "content": """`[CCP p315-316]`
 
 | Time | Person or event | Contribution |
 |---|---|---|
@@ -96,7 +96,7 @@ or, in transplantation, "the individual who receives the graft."
             },
             {
                 "title": "5. Pathogenesis Step by Step",
-                "content": """**From plaque to gingivitis** `[CCP p316-p317]`
+                "content": """**From plaque to gingivitis** `[CCP p316-317]`
 
 1. LPS, microbial peptides and other antigens cross the **junctional epithelium**, which ends on the **nonliving** tooth surface: the only such break in the body's lining.
 2. Epithelial and connective tissue cells release mediators; vessels **dilate** and become **permeable**; fluid collects.
@@ -104,7 +104,7 @@ or, in transplantation, "the individual who receives the graft."
 4. Antigen reaches the circulation; committed lymphocytes return; **B cells become plasma cells**; antibody with **complement** aids phagocytosis.
 5. Clinical **gingivitis**. The intent is **protective**. In resistant persons it may persist indefinitely.
 
-**From gingivitis to periodontitis, in the susceptible** `[CCP p317-p318]`
+**From gingivitis to periodontitis, in the susceptible** `[CCP p317-318]`
 
 6. Inflammation extends **apically and laterally**; junctional epithelium proliferates, ulcerates and leaks.
 7. Large numbers of **neutrophils** secrete excess enzymes, including **collagenases**.
@@ -130,7 +130,7 @@ or, in transplantation, "the individual who receives the graft."
 - Enough protective mediators: the person is **disease resistant**. Excess destructive mediators: tissue is lost.
 - **Purpose of therapy:** to restore the balance seen in healthy individuals.
 
-**Targets for modulation** `[CCP p317-p318]`
+**Targets for modulation** `[CCP p317-318]`
 
 1. **MMPs** (a primary target).
 2. **Cytokines and prostanoids**.
@@ -159,7 +159,7 @@ or, in transplantation, "the individual who receives the graft."
                     ["**Prostanoid**", "PGE2", "Not listed"],
                     ["**In excess**", "Connective tissue and bone loss", "Response kept in check"],
                     ["**Aim of therapy**", "Reduce", "Raise or mimic"],
-                    ["**Source**", "CCP p317-p318", "CCP p318"]
+                    ["**Source**", "CCP p317-318", "CCP p318"]
                 ]
             }
         ],
@@ -178,7 +178,7 @@ or, in transplantation, "the individual who receives the graft."
             "How do neutrophils kill bacteria? (Answer: Intracellularly after phagocytosis and extracellularly by enzymes and oxygen radicals [CCP p316].)",
             "What is the positive-feedback loop? (Answer: Cytokines stimulate fibroblasts to make more PGE2, interleukins, TNF-alpha and MMPs [CCP p317].)",
             "Name the protective mediators. (Answer: IL-4, IL-10, IL-1 receptor antagonist and TIMPs [CCP p318].)",
-            "What are the targets of host modulation? (Answer: MMPs, cytokines, prostanoids and osteoclasts [CCP p317-p318].)",
+            "What are the targets of host modulation? (Answer: MMPs, cytokines, prostanoids and osteoclasts [CCP p317-318].)",
             "What tips the balance to disease? (Answer: Risk factors, excess destructive mediators, abnormal host response, poor compliance and subgingival bacteria [CCP p318].)"
         ]
     },
@@ -189,7 +189,7 @@ or, in transplantation, "the individual who receives the graft."
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "9 min read",
         "key_points": [
-            "Host modulatory therapy is adjunctive: in addition to conventional or other established therapies (CCP Reference, p318-p319).",
+            "Host modulatory therapy is adjunctive: in addition to conventional or other established therapies (CCP p318-319).",
             "Two main approaches: tetracycline-related MMP inhibition, and agents limiting prostanoids and cytokines (CCP p320).",
             "Risk factors affect onset, rate of progression, severity and response to therapy (CCP p319).",
             "HMT suits risks that are hard to manage (smoking, diabetes) or cannot be changed (genes) (CCP p320).",
@@ -216,11 +216,11 @@ or, in transplantation, "the individual who receives the graft."
 2. What is ICTP? (Predicted)
 3. What is the PST test? (Predicted)
 
-*Source: CCP Reference, Ch 16 (p318-p321).*"""
+*Source: CCP Reference, Ch 16 (p318-321).*"""
             },
             {
                 "title": "2. What Adjunctive Means",
-                "content": """> **Adjunctive:** "in addition to conventional therapies" or "in addition to other established therapies." `[CCP p318-p319]`
+                "content": """> **Adjunctive:** "in addition to conventional therapies" or "in addition to other established therapies." `[CCP p318-319]`
 
 - Conventional: **surgery, scaling and root planing**. Older adjuncts were only **antimicrobial**; new ones **modulate the host** `[CCP p319]`.
 - **Two approaches** `[CCP p320]`
@@ -268,7 +268,7 @@ or, in transplantation, "the individual who receives the graft."
             },
             {
                 "title": "5. Why Root Planing Alone May Fall Short",
-                "content": """`[CCP p320-p321]`
+                "content": """`[CCP p320-321]`
 
 - Crevicular **IL-1, MMPs and ICTP** (a pyridinoline-containing cross-linked peptide of type I collagen) show **little to no change** with mechanical therapy alone.
 - **Al Shammari:** no change in IL-1 beta and ICTP before and after root planing.
@@ -315,7 +315,7 @@ or, in transplantation, "the individual who receives the graft."
         ],
         "must_draw": "Cascade of periodontal destruction with the site of each adjunct.",
         "viva_questions": [
-            "What does adjunctive therapy mean? (Answer: Given in addition to conventional therapy, not in place of it [CCP p318-p319].)",
+            "What does adjunctive therapy mean? (Answer: Given in addition to conventional therapy, not in place of it [CCP p318-319].)",
             "Name the two approaches to host modulation. (Answer: Tetracycline-related MMP inhibition and agents limiting prostanoids and cytokines [CCP p320].)",
             "Where do NSAIDs act? (Answer: On prostaglandin production [CCP p319].)",
             "Where do bisphosphonates act? (Answer: On osteoclasts [CCP p319].)",

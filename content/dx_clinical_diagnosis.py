@@ -26,7 +26,7 @@ CHAPTERS = [
             "Attention belongs to the patient who has the disease, not simply to the disease (CCP p581; ECP p302).",
             "Sensitivity detects disease when it is present; specificity separates one disease from another (ECP p302).",
             "Three broad groups: gingival diseases, types of periodontitis, periodontal manifestations of systemic diseases (CCP p580).",
-            "The medical history covers nine areas, including anticoagulant and corticosteroid dosage and duration (CCP p581-p582).",
+            "The medical history covers nine areas, including anticoagulant and corticosteroid dosage and duration (CCP p581-582).",
             "A radiographic survey needs at least 14 intraoral films and 4 posterior bite-wings (CCP p582).",
             "Casts show gingival margins, tooth inclination, contacts, food impaction and lingual-cuspal relations (CCP p582).",
             "Clinical findings, not radiographs or casts, are the basis for diagnosis (CCP p583)."
@@ -127,7 +127,7 @@ CHAPTERS = [
 - **Tell the patient why:** (1) systemic diseases, conditions or behavioral factors may help **cause** periodontal disease; (2) oral infection may powerfully influence **systemic** diseases.
 - **What it gives the clinician:** diagnosis of oral manifestations of systemic disease; detection of conditions that affect the tissue response to local factors, or that need **special precautions** in treatment.
 
-**Nine areas** `[CCP p581-p582]`
+**Nine areas** `[CCP p581-582]`
 
 | No. | Area | Details |
 |---|---|---|
@@ -175,12 +175,12 @@ CHAPTERS = [
             },
             {
                 "title": "6. Radiographs, Casts, Photographs and Review",
-                "content": """**Intraoral radiographic survey** `[CCP p582-p583]`
+                "content": """**Intraoral radiographic survey** `[CCP p582-583]`
 
 - Minimum **14 intraoral films and 4 posterior bite-wing films**. The series in Figure 35-1 has **16 periapical and 4 bite-wing** films.
 - **Panoramic film:** simple survey of the arch and surrounding structures; detects developmental anomalies, pathologic lesions, fractures; screens large groups; shows overall distribution and severity of bone destruction. A **complete intraoral series is still required** for periodontal diagnosis and treatment planning.
 
-**Casts: significance** `[CCP p582-p583]`
+**Casts: significance** `[CCP p582-583]`
 
 1. Position of the **gingival margins**.
 2. Position and **inclination of teeth**, proximal contacts, **food impaction areas**.
@@ -189,7 +189,7 @@ CHAPTERS = [
 5. **Visual aid** in talking to the patient.
 6. Pretreatment and post-treatment **comparison**, and reference at checkups.
 
-**Clinical photographs** `[CCP p582-p583]`: color photographs are useful, not essential. Do not rely on them for subtle color change; they do show **morphologic** change. Digital photography is important for **mucogingival** records (recession, frenum involvement, papilla loss).
+**Clinical photographs** `[CCP p582-583]`: color photographs are useful, not essential. Do not rely on them for subtle color change; they do show **morphologic** change. Digital photography is important for **mucogingival** records (recession, frenum involvement, papilla loss).
 
 **Review of the initial examination** `[CCP p583]`: if there is no emergency the patient is dismissed and told about the second visit. Radiographs are correlated with casts. Mark on the casts: abnormal wear, **plunger cusps**, uneven marginal ridges, malposed or extruded teeth, crossbite, other causes of occlusal disharmony or food impaction. The **clinical findings** remain the basis for diagnosis."""
             },
@@ -197,7 +197,7 @@ CHAPTERS = [
                 "title": "7. Key Stages and Case History Proforma",
                 "content": """**Flowchart 29.1** `[ECP p303]`: **history recording**, then **examination** (extraoral; intraoral soft and hard tissue), **investigations**, **diagnosis**, **treatment plan**.
 
-**Proforma** `[ECP p305-p307]`
+**Proforma** `[ECP p305-307]`
 
 | Part | Contents |
 |---|---|
@@ -230,13 +230,13 @@ CHAPTERS = [
             {
                 "title": "8. Viva Pearls & Rapid Review",
                 "content": """- **14 + 4** films minimum `[CCP p582]`.
-- Photographs: poor for **color**, good for **shape** `[CCP p582-p583]`.
+- Photographs: poor for **color**, good for **shape** `[CCP p582-583]`.
 - Casts are checked against radiographs **between** the two visits `[CCP p583]`.
 - Response to therapy: chronic **very good**, prepubertal **poor**, LAP **good** `[CCP p581]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Route to a Diagnosis",
-                "content": """Draw the flowchart from history to treatment plan with the extraoral and intraoral branches `[ECP p303; CCP p580-p583]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw the flowchart from history to treatment plan with the extraoral and intraoral branches `[ECP p303; CCP p580-583]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -276,7 +276,7 @@ CHAPTERS = [
             "What is sensitivity of a test? (Answer: The ability to detect the disease whenever it is present [ECP p302].)",
             "What is specificity of a test? (Answer: The ability to clearly differentiate one disease from another [ECP p302].)",
             "What is a provisional diagnosis? (Answer: The diagnosis reached after analysis of the case history and clinical examination [ECP p302].)",
-            "Which two drug groups need special inquiry in the medical history? (Answer: Anticoagulants and corticosteroids, with dosage and duration [CCP p581-p582].)",
+            "Which two drug groups need special inquiry in the medical history? (Answer: Anticoagulants and corticosteroids, with dosage and duration [CCP p581-582].)",
             "Why must the medical history be explained to the patient? (Answer: Patients omit facts they cannot relate to their dental problems [CCP p581].)",
             "Which bleeding tendencies are asked about? (Answer: Nosebleeds, prolonged bleeding from cuts, spontaneous ecchymoses, excessive bruising and menstrual bleeding [CCP p582].)",
             "What relieves the itchy feeling in the gums? (Answer: Digging with a toothpick [CCP p582].)",
@@ -288,7 +288,7 @@ CHAPTERS = [
             "What is the basis for diagnosis? (Answer: The clinical findings in the oral cavity [CCP p583].)",
             "Which periodontitis responds poorly to therapy? (Answer: Prepubertal [CCP p581].)",
             "Give the order of case history taking. (Answer: Patient particulars, chief complaint, history of present illness, past medical history [ECP p308].)",
-            "Why record chief complaint, history of present illness, dental, family and medical history? (Printed case question, ECP Ch 55.) (Answer: Complaint: the symptom, in the patient's own words. Present illness: onset, duration, relieving and aggravating factors. Dental: past treatment, bleeding, drug allergy. Family: inherited disease such as hemophilia. Medical: systemic factors, drugs and precautions [ECP p547-p548].)",
+            "Why record chief complaint, history of present illness, dental, family and medical history? (Printed case question, ECP Ch 55.) (Answer: Complaint: the symptom, in the patient's own words. Present illness: onset, duration, relieving and aggravating factors. Dental: past treatment, bleeding, drug allergy. Family: inherited disease such as hemophilia. Medical: systemic factors, drugs and precautions [ECP p547-548].)",
             "Which oral conditions cause cervical lymph node enlargement? (Printed case question, ECP Ch 55.) (Answer: Periodontal or periapical abscess, acute necrotizing ulcerative gingivitis, acute herpetic gingivostomatitis, aphthous ulcers, oral signs of systemic disease, and malignancy [ECP p551].)"
         ]
     },
@@ -353,7 +353,7 @@ CHAPTERS = [
                 "content": """**Wasting** `[CCP p584]`
 > "Wasting is defined as any gradual loss of tooth substance characterized by the formation of smooth, polished surfaces, without regard to the possible mechanism of this loss."
 
-**Erosion (also called corrosion)** `[CCP p584-p585]`
+**Erosion (also called corrosion)** `[CCP p584-585]`
 > "a sharply defined, wedge-shaped depression in the cervical area of the facial tooth surface."
 
 - Long axis of the eroded area is **perpendicular** to the vertical axis of the tooth. Smooth, hard, polished. Usually a **group** of teeth. Enamel first, then dentin and cementum.
@@ -367,7 +367,7 @@ CHAPTERS = [
 - Causes: **toothbrushing with abrasive dentifrice** (most prevalent), **clasps**; at incisal edges, holding bobby pins or tacks.
 - Depends on the dentifrice and the **angle of brushing**. **Horizontal brushing** at right angles to the tooth causes the severest loss.
 
-**Attrition** `[CCP p585-p586]`
+**Attrition** `[CCP p585-586]`
 > "Attrition is occlusal wear resulting from functional contacts with opposing teeth."
 
 - Incisal, occlusal and approximal surfaces. Some wear is physiologic; abnormal anatomic or functional factors accelerate it.
@@ -460,7 +460,7 @@ The tissue findings then guide the search for the responsible contacts.
             },
             {
                 "title": "9. Must-Draw Diagram: Wasting and Mobility",
-                "content": """Draw four teeth, one for each form of wasting, and a tooth held between two instrument handles with the grades beside it `[CCP p584-p586]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw four teeth, one for each form of wasting, and a tooth held between two instrument handles with the grades beside it `[CCP p584-586]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -471,7 +471,7 @@ The tissue findings then guide the search for the responsible contacts.
                     ["**Cause**", "Unknown; acids, friction suggested", "Mechanical wear other than mastication", "Functional contact with opposing teeth", "Occlusal load, tooth flexure"],
                     ["**Site**", "Cervical, facial", "Exposed cementum near the cementoenamel junction", "Incisal, occlusal, approximal", "Cervical"],
                     ["**Shape**", "Sharply defined wedge", "Saucer or wedge, ditching", "Flat facets, cupped-out surface", "Microfractures and substance loss"],
-                    ["**Source**", "CCP p584-p585", "CCP p585", "CCP p585-p586", "CCP p586"]
+                    ["**Source**", "CCP p584-585", "CCP p585", "CCP p585-586", "CCP p586"]
                 ]
             },
             {
@@ -523,7 +523,7 @@ The tissue findings then guide the search for the responsible contacts.
             "Biologic depth is margin to base of pocket in histologic sections; probing depth is how far the probe goes (CCP p591).",
             "In periodontitis the probe passes the last junctional epithelium cells and enters connective tissue by about 0.3 mm (CCP p592).",
             "A force of 0.75 N is well tolerated and accurate (CCP p592; ECP p308).",
-            "Attachment level is measured from a fixed point, the cementoenamel junction, so it shows true destruction better than pocket depth (CCP p592-p593).",
+            "Attachment level is measured from a fixed point, the cementoenamel junction, so it shows true destruction better than pocket depth (CCP p592-593).",
             "Absence of bleeding on probing is an excellent predictor of stability (CCP p593).",
             "Attached gingiva width is total gingival width minus sulcus or pocket depth (CCP p594).",
             "Suppuration is present in only 3% to 5% of diseased sites (CCP p594)."
@@ -557,11 +557,11 @@ The tissue findings then guide the search for the responsible contacts.
 4. Pocket depth is measured from **junctional epithelium to the free gingival margin** (key b).
 5. Gingivitis on radiographs: **no observed changes** (key d).
 6. Standard force for evaluating pockets: **0.75 N** (key b).
-7. Determined most accurately by radiographs alone: printed key **periodontal abscess** (b). This disagrees with CCP, where early acute abscesses show **no** radiographic change `[CCP p597]`; the same question is printed again on `[ECP p331-p332]` with the key **anatomical root length** (c), which fits CCP."""
+7. Determined most accurately by radiographs alone: printed key **periodontal abscess** (b). This disagrees with CCP, where early acute abscesses show **no** radiographic change `[CCP p597]`; the same question is printed again on `[ECP p331-332]` with the key **anatomical root length** (c), which fits CCP."""
             },
             {
                 "title": "2. System of Examination and Charting",
-                "content": """`[CCP p588-p590]`
+                "content": """`[CCP p588-590]`
 
 - **Systematic:** start in the **molar region** of either jaw and go around the arch, so that striking findings do not hide others. Detect the **earliest** signs.
 - **Charts** guide the examination, record the condition, show response to treatment and allow comparison at recall. Overcomplicated charting is a "frustrating maze of minutiae".
@@ -591,7 +591,7 @@ The tissue findings then guide the search for the responsible contacts.
 
 **Symptoms** `[CCP p590]`: generally **painless**; localized or radiating pain, or pressure after eating that slowly fades; foul taste in localized areas; sensitivity to hot and cold; toothache without caries.
 
-**Detection** `[CCP p590-p591]`: only by careful **probing**. The pocket is a **soft tissue** change; radiographs show bone loss where pockets may be suspected and look the same before and after pocket elimination unless bone was modified. **Gutta-percha or calibrated silver points** with a radiograph help to locate the attachment; useful for single pockets and research, cumbersome as a routine."""
+**Detection** `[CCP p590-591]`: only by careful **probing**. The pocket is a **soft tissue** change; radiographs show bone loss where pockets may be suspected and look the same before and after pocket elimination unless bone was modified. **Gutta-percha or calibrated silver points** with a radiograph help to locate the attachment; useful for single pockets and research, cumbersome as a routine."""
             },
             {
                 "title": "5. Pocket Probing",
@@ -600,7 +600,7 @@ The tissue findings then guide the search for the responsible contacts.
 - **Biologic (histologic) depth:** gingival margin to base of pocket (coronal end of junctional epithelium); measured only in histologic sections.
 - **Clinical (probing) depth:** distance the probe penetrates into the pocket.
 
-**What alters penetration** `[CCP p591-p592]`: size of probe and shape of tip, force, direction, tissue resistance, convexity of the crown, degree of inflammation. **ECP list** `[ECP p303]`: physical qualities of the probe, angulation, force, inflammatory status, availability of a reference point.
+**What alters penetration** `[CCP p591-592]`: size of probe and shape of tip, force, direction, tissue resistance, convexity of the crown, degree of inflammation. **ECP list** `[ECP p303]`: physical qualities of the probe, angulation, force, inflammatory status, availability of a reference point.
 
 **How deep does the probe go?** `[CCP p592]`
 
@@ -614,7 +614,7 @@ The tissue findings then guide the search for the responsible contacts.
 - In **humans** the tip reaches the most **coronal intact connective tissue fibers**, about **0.3 mm** apical to the junctional epithelium. So less penetration after treatment may mean **less inflammation**, not gain of attachment.
 - Force **0.75 N**. Interexaminer error up to **2.1 mm**, average **1.5 mm**.
 
-**Technique** `[CCP p592-p593]`
+**Technique** `[CCP p592-593]`
 
 1. Insert **parallel to the vertical axis** of the tooth.
 2. **"Walk"** circumferentially around each surface.
@@ -634,7 +634,7 @@ The tissue findings then guide the search for the responsible contacts.
             {
                 "title": "6. Level of Attachment",
                 "content": """- **Pocket depth:** base of pocket to **gingival margin**; changes with the margin even in untreated disease.
-- **Level of attachment:** base of pocket to a **fixed point on the crown**, such as the cementoenamel junction; changes only by gain or loss of attachment `[CCP p592-p593]`.
+- **Level of attachment:** base of pocket to a **fixed point on the crown**, such as the cementoenamel junction; changes only by gain or loss of attachment `[CCP p592-593]`.
 
 | Gingival margin | Loss of attachment `[CCP p593]` |
 |---|---|
@@ -691,7 +691,7 @@ The tissue findings then guide the search for the responsible contacts.
             },
             {
                 "title": "10. Must-Draw Diagram: Attachment Loss in Three Positions",
-                "content": """Draw three teeth with the margin on the crown, at the cementoenamel junction and below it, with the sum for attachment loss under each, and the attached gingiva marked on one `[CCP p593-p594]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw three teeth with the margin on the crown, at the cementoenamel junction and below it, with the sum for attachment loss under each, and the attached gingiva marked on one `[CCP p593-594]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -702,7 +702,7 @@ The tissue findings then guide the search for the responsible contacts.
                     ["**From base of pocket to**", "Gingival margin", "Fixed point, cementoenamel junction"],
                     ["**Changes when**", "Margin moves, even without treatment", "Attachment is gained or lost"],
                     ["**Shows destruction**", "May be unrelated", "Better indication"],
-                    ["**Source**", "CCP p592", "CCP p592-p593"]
+                    ["**Source**", "CCP p592", "CCP p592-593"]
                 ]
             },
             {
@@ -712,7 +712,7 @@ The tissue findings then guide the search for the responsible contacts.
                     ["**Meaning**", "Margin to coronal end of junctional epithelium", "Distance the probe penetrates"],
                     ["**Measured in**", "Histologic sections", "The patient"],
                     ["**Affected by force and inflammation**", "No", "Yes"],
-                    ["**Source**", "CCP p591", "CCP p591-p592"]
+                    ["**Source**", "CCP p591", "CCP p591-592"]
                 ]
             },
             {
@@ -731,7 +731,7 @@ The tissue findings then guide the search for the responsible contacts.
             "What is the only accurate way to detect a pocket? (Answer: Careful exploration with a periodontal probe [CCP p590].)",
             "What is biologic depth? (Answer: Distance from gingival margin to the coronal end of the junctional epithelium, seen only in sections [CCP p591].)",
             "What is probing depth? (Answer: The distance to which a probe penetrates into the pocket [CCP p591].)",
-            "Name factors that affect probe penetration. (Answer: Probe size, force, direction, tissue resistance, crown convexity and inflammation [CCP p591-p592; ECP p303].)",
+            "Name factors that affect probe penetration. (Answer: Probe size, force, direction, tissue resistance, crown convexity and inflammation [CCP p591-592; ECP p303].)",
             "How far does the probe enter connective tissue in a pocket? (Answer: About 0.3 mm apical to the junctional epithelium [CCP p592].)",
             "What probing force is recommended? (Answer: 0.75 N [CCP p592; ECP p308].)",
             "How large can interexaminer error be? (Answer: As much as 2.1 mm, average 1.5 mm [CCP p592].)",
@@ -762,12 +762,12 @@ The tissue findings then guide the search for the responsible contacts.
         "reading_time": "10 min read",
         "key_points": [
             "A periodontal abscess is a localized accumulation of pus within the gingival wall of a pocket (CCP p594).",
-            "Acute: ovoid, red, shiny swelling with throbbing pain; chronic: a sinus, usually without symptoms (CCP p594-p595).",
+            "Acute: ovoid, red, shiny swelling with throbbing pain; chronic: a sinus, usually without symptoms (CCP p594-595).",
             "Continuity of the lesion with the gingival margin proves a periodontal origin (CCP p595).",
-            "A nonvital tooth points to a periapical lesion; lateral radiolucency points to a periodontal one (CCP p597-p598).",
+            "A nonvital tooth points to a periapical lesion; lateral radiolucency points to a periodontal one (CCP p597-598).",
             "A gingival abscess lies in the marginal gingiva and follows a foreign body in a healthy area (CCP p597).",
             "PSR uses a probe with a 0.5 mm ball tip and a colored band from 3.5 to 5.5 mm (CCP p598).",
-            "PSR codes 0 to 4 and an asterisk are recorded for six sextants (CCP p598-p599).",
+            "PSR codes 0 to 4 and an asterisk are recorded for six sextants (CCP p598-599).",
             "Two or more sextants with code 3, or any code 4, need a full-mouth examination (CCP p599)."
         ],
         "clinical_pearl": "The swelling may not lie over its pocket. A winding pocket drains badly, so an abscess often appears on a different root surface from the one where the pocket began (CCP p595).",
@@ -795,7 +795,7 @@ The tissue findings then guide the search for the responsible contacts.
                 "content": """**Periodontal abscess** `[CCP p594]`
 > "A periodontal abscess is a localized accumulation of pus within the gingival wall of a periodontal pocket"
 
-**Acute** `[CCP p594-p595]`
+**Acute** `[CCP p594-595]`
 
 - **Ovoid elevation** along the lateral aspect of the root; edematous, red, smooth, shiny. Domelike and firm, or pointed and soft. Pus expressed from the margin with gentle pressure. Fibrotic **palatal** tissue can mask it.
 - **Symptoms:** throbbing, radiating pain; exquisite tenderness; tooth sensitive to palpation; mobility; lymphadenitis; less often fever, leukocytosis, malaise. Sometimes symptoms **without** a visible lesion or radiographic change.
@@ -819,9 +819,9 @@ The tissue findings then guide the search for the responsible contacts.
 | **Sinus** | Lateral aspect of root | Farther apically |
 | **Associated** | Pocket | Extensive caries |
 
-`[CCP p597-p598]`
+`[CCP p597-598]`
 
-**Exceptions** `[CCP p597-p598]`
+**Exceptions** `[CCP p597-598]`
 
 - A nonvital tooth can have a deep pocket that abscesses; a deep pocket can reach the apex and kill the pulp.
 - **Early acute** abscesses of both kinds show **no** radiographic change. An old periapical lesion on the film may not be the cause of today's pain.
@@ -864,7 +864,7 @@ The tissue findings then guide the search for the responsible contacts.
 | **4** | **Disappears**: over 5.5 mm | | Comprehensive **full-mouth** examination, charting, treatment planning |
 | **Asterisk (*)** | Added to the code | Furcation involvement, mobility, mucogingival problem, or recession to the colored band (3.5 mm or greater) | |
 
-`[CCP p598-p599]`. Codes and date go on a **sticker** on the patient's record."""
+`[CCP p598-599]`. Codes and date go on a **sticker** on the patient's record."""
             },
             {
                 "title": "6. What a Full Examination Must Record",
@@ -883,7 +883,7 @@ The tissue findings then guide the search for the responsible contacts.
             },
             {
                 "title": "8. Must-Draw Diagram: PSR Codes",
-                "content": """Draw the ball-tipped probe with its colored band in five sulci, codes 0 to 4, with the asterisk list beside them `[CCP p598-p599]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw the ball-tipped probe with its colored band in five sulci, codes 0 to 4, with the asterisk list beside them `[CCP p598-599]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -904,7 +904,7 @@ The tissue findings then guide the search for the responsible contacts.
                     ["**Appearance**", "Ovoid, red, shiny swelling", "Sinus, beadlike granulation"],
                     ["**Symptoms**", "Throbbing pain, tenderness, mobility, lymphadenitis", "Usually none; dull pain, wish to grind"],
                     ["**Pus**", "Expressed from the margin", "Intermittent exudation"],
-                    ["**Source**", "CCP p594-p595", "CCP p595"]
+                    ["**Source**", "CCP p594-595", "CCP p595"]
                 ]
             }
         ],
@@ -915,7 +915,7 @@ The tissue findings then guide the search for the responsible contacts.
             "How does a chronic periodontal abscess present? (Answer: As a sinus on the mucosa, usually without symptoms [CCP p595].)",
             "What clinical evidence proves a periodontal origin? (Answer: Continuity of the lesion with the gingival margin [CCP p595].)",
             "What does a nonvital tooth suggest? (Answer: A periapical lesion [CCP p597].)",
-            "What does a lateral radiolucency suggest? (Answer: A periodontal abscess [CCP p597-p598].)",
+            "What does a lateral radiolucency suggest? (Answer: A periodontal abscess [CCP p597-598].)",
             "Do early acute abscesses show on radiographs? (Answer: No [CCP p597].)",
             "How does a gingival abscess differ? (Answer: It is confined to the marginal gingiva and follows a foreign body in a healthy area [CCP p597].)",
             "What is a sinus along the root in a child usually due to? (Answer: Periapical infection of a deciduous tooth [CCP p597].)",
@@ -923,7 +923,7 @@ The tissue findings then guide the search for the responsible contacts.
             "Why do low-residue diets cause gingivitis? (Answer: They lack cleansing action, so plaque collects [CCP p598].)",
             "Who developed PSR? (Answer: The American Academy of Periodontology and the American Dental Association [CCP p598].)",
             "Describe the PSR probe. (Answer: 0.5 mm ball tip with a colored band from 3.5 to 5.5 mm [CCP p598].)",
-            "What is PSR code 2? (Answer: Band visible, with bleeding, calculus and/or defective margins [CCP p598-p599].)",
+            "What is PSR code 2? (Answer: Band visible, with bleeding, calculus and/or defective margins [CCP p598-599].)",
             "What is PSR code 3? (Answer: The colored band is partly submerged [CCP p599].)",
             "What is PSR code 4? (Answer: The band disappears, depth over 5.5 mm [CCP p599].)",
             "What does the asterisk record? (Answer: Furcation involvement, mobility, mucogingival problem or recession of 3.5 mm or more [CCP p599].)",

@@ -21,16 +21,16 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Osseous surgery changes alveolar bone to rid it of deformities from periodontal disease, exostosis or supraeruption (CCP Reference, p990; ECP Reference, p418).",
+            "Osseous surgery changes alveolar bone to rid it of deformities from periodontal disease, exostosis or supraeruption (CCP p990; ECP p418).",
             "It is additive (restores bone to its original level) or subtractive (restores form at the present level or slightly apical) (CCP p990; ECP p419).",
             "Rationale: mismatched levels and shapes of bone and gingiva predispose to recurrence of pocket depth after surgery (CCP p991; ECP p418).",
             "Resective surgery is the most predictable pocket reduction technique, but it costs bone and attachment (CCP p991).",
-            "Osteoplasty reshapes bone without removing tooth-supporting bone; ostectomy removes tooth-supporting bone (CCP p992; ECP p418-p419).",
+            "Osteoplasty reshapes bone without removing tooth-supporting bone; ostectomy removes tooth-supporting bone (CCP p992; ECP p418-419).",
             "Positive architecture: radicular bone is apical to interdental bone. Negative: the reverse. Flat: same height (CCP p992; ECP p419).",
             "Definitive reshaping cannot be improved further; compromise reshaping could be improved only by harmful bone removal (CCP p993; ECP p419).",
             "Normal bone margins mimic the cementoenamel junction; interproximal bone is more coronal and pyramidal (CCP p991)."
         ],
-        "clinical_pearl": "Say 'positive means the interdental bone stands higher'. Resecting only the ledges and crater walls leaves a negative architecture with widow's peaks, and the pocket can recur (CCP p992-p993).",
+        "clinical_pearl": "Say 'positive means the interdental bone stands higher'. Resecting only the ledges and crater walls leaves a negative architecture with widow's peaks, and the pocket can recur (CCP p992-993).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -148,7 +148,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Normal Alveolar Bone Morphology",
-                "content": """`[CCP p991-p992]`
+                "content": """`[CCP p991-992]`
 
 | Feature | What it is | Why it matters in resection |
 |---|---|---|
@@ -186,7 +186,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Why Reversed Architecture Is a Problem",
-                "content": """`[CCP p993-p994]`
+                "content": """`[CCP p993-994]`
 
 1. Resecting only the ledges and crater leaves interproximal bone **more apical** than facial and lingual bone: **reversed architecture**.
 2. This keeps ostectomy to a minimum, but peaks of bone remain at the facial and lingual line angles: **widow's peaks**.
@@ -201,7 +201,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Osteoplasty and Ostectomy: Indications",
-                "content": """**Osteoplasty** `[ECP p418-p419]`
+                "content": """**Osteoplasty** `[ECP p418-419]`
 
 - Removal of tori, exostoses, and buccal and lingual bony ledges
 - Grade I (incipient) furcation involvement
@@ -240,7 +240,7 @@ CHAPTERS = [
                     ["**Order**", "Usually first", "Usually second"],
                     ["**Instruments**", "Rotary instruments are useful", "Hand instruments are most precise and safe"],
                     ["**Examples**", "Tori, exostoses, ledges, grade I furcation", "Hemiseptal defects, widow's peaks, crown lengthening"],
-                    ["**Source**", "`[CCP p992, p996-p997; ECP p418-p421]`", "`[CCP p992, p996-p1000; ECP p419-p421]`"]
+                    ["**Source**", "`[CCP p992, p996-997; ECP p418-421]`", "`[CCP p992, p996-1000; ECP p419-421]`"]
                 ]
             },
             {
@@ -251,7 +251,7 @@ CHAPTERS = [
                     ["**Attachment**", "Regained more coronally", "Healthy but more apical"],
                     ["**Best defect**", "Narrow, deep three-wall", "One-wall; shallow craters"],
                     ["**Predictability**", "Used where feasible", "Most predictable pocket reduction"],
-                    ["**Source**", "`[CCP p990; ECP p419]`", "`[CCP p990-p991, p1004; ECP p419]`"]
+                    ["**Source**", "`[CCP p990; ECP p419]`", "`[CCP p990-991, p1004; ECP p419]`"]
                 ]
             },
             {
@@ -261,7 +261,7 @@ CHAPTERS = [
                     ["**Interdental bone**", "Coronal to radicular bone", "Apical to radicular bone", "Same height"],
                     ["**Widow's peaks**", "Removed", "Remain at line angles", "Not described"],
                     ["**Result**", "Uniform, thin soft tissue; easy care", "Tissue rebounds; pocket can recur", "Not described"],
-                    ["**Source**", "`[CCP p992-p994; ECP p419]`", "`[CCP p992-p993; ECP p419]`", "`[CCP p992; ECP p419]`"]
+                    ["**Source**", "`[CCP p992-994; ECP p419]`", "`[CCP p992-993; ECP p419]`", "`[CCP p992; ECP p419]`"]
                 ]
             }
         ],
@@ -298,12 +298,12 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "The morphology of the osseous defect largely decides the treatment (CCP Reference, p990).",
-            "One-wall defects are recontoured; narrow, deep three-wall defects are treated for new attachment; two-wall defects can go either way (CCP p990-p991).",
+            "The morphology of the osseous defect largely decides the treatment (CCP p990).",
+            "One-wall defects are recontoured; narrow, deep three-wall defects are treated for new attachment; two-wall defects can go either way (CCP p990-991).",
             "Ostectomy suits early to moderate bone loss (2-3 mm), moderate-length root trunks and one- or two-wall defects (CCP p993).",
             "Two-wall defects (craters) are the most common bony defects in periodontitis (CCP p993).",
             "Mean attachment loss from resection to a positive form is 0.6 mm at six probing sites (CCP p994).",
-            "Transgingival probing (sounding) under local anesthesia confirms the extent and configuration of the defect (CCP p994; ECP Reference, p420).",
+            "Transgingival probing (sounding) under local anesthesia confirms the extent and configuration of the defect (CCP p994; ECP p420).",
             "Radiographs do not show the number of bony walls or facial and lingual lesions (CCP p994).",
             "Good plaque control with residual pockets of 5 mm or more makes a patient a candidate for surgery (CCP p994)."
         ],
@@ -332,7 +332,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Defect Morphology Decides the Treatment",
-                "content": """`[CCP p990-p991]`
+                "content": """`[CCP p990-991]`
 
 | Defect | Usual treatment |
 |---|---|
@@ -346,7 +346,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Factors in Selection",
-                "content": """`[CCP p993-p994]`
+                "content": """`[CCP p993-994]`
 
 - The depth and configuration of the lesion, in relation to **root morphology and the adjacent teeth**, decide how much bone and attachment are removed.
 - **Best case for ostectomy:** early to moderate bone loss (**2-3 mm**), **moderate-length root trunks**, defects with **one or two walls**.
@@ -410,7 +410,7 @@ CHAPTERS = [
 3. The **number of bony walls**
 4. **Furcation** defects
 
-**Transgingival probing (sounding)** `[CCP p994-p995]`, `[ECP p420]`
+**Transgingival probing (sounding)** `[CCP p994-995]`, `[ECP p420]`
 
 - Done under **local anesthesia**, just before flap reflection.
 - **"Walk"** the probe along the tissue-tooth interface to feel the bone.
@@ -429,7 +429,7 @@ CHAPTERS = [
 | Other dental pathoses | |
 | Success of therapy and long-term stability | |
 
-`[CCP p994-p995]`
+`[CCP p994-995]`
 
 **Suspect an intrabony pocket** when there is `[CCP p995]`
 
@@ -439,7 +439,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Treatment Planning",
-                "content": """`[CCP p994-p995]`
+                "content": """`[CCP p994-995]`
 
 1. Plan for active disease, for deformities left by periodontitis, and for other dental procedures. Several steps may be combined in one area.
 2. Do oral hygiene instruction, scaling and root planing, and other disease control.
@@ -451,13 +451,13 @@ CHAPTERS = [
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",
-                "content": """- **0.6 mm** mean attachment loss; **2-3 mm** bone loss; **1-3 mm** lesions; **5 mm** residual pockets `[CCP p993-p994]`.
+                "content": """- **0.6 mm** mean attachment loss; **2-3 mm** bone loss; **1-3 mm** lesions; **5 mm** residual pockets `[CCP p993-994]`.
 - Long root trunks favor resection; short ones bring the furcation close (compare Chapter 68) `[CCP p994]`.
 - Long-term data: very effective in **reducing pocket depth**, with associated attachment loss and recession `[CCP p1004]`."""
             },
             {
                 "title": "10. Must-Draw Flowchart: Choosing Resection",
-                "content": "Draw a flowchart from phase I therapy and reexamination to sounding, then to the number of walls: one wall, shallow crater, deep three wall `[CCP p990-p995]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart from phase I therapy and reexamination to sounding, then to the number of walls: one wall, shallow crater, deep three wall `[CCP p990-995]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -470,7 +470,7 @@ CHAPTERS = [
                     ["**Bone loss**", "Early to moderate, 2-3 mm", "Advanced intrabony"],
                     ["**Root trunk**", "Moderate to long", "Not the deciding factor here"],
                     ["**Result**", "Shallow sulcus at an apical level", "New attachment and bone"],
-                    ["**Source**", "`[CCP p990-p994]`", "`[CCP p990-p994]`"]
+                    ["**Source**", "`[CCP p990-994]`", "`[CCP p990-994]`"]
                 ]
             },
             {
@@ -482,7 +482,7 @@ CHAPTERS = [
                     ["**Shows**", "Depth, pocket base, walls, furcations", "Thickness, height and shape of bone"],
                     ["**When**", "At examination", "Just before flap reflection"],
                     ["**Limit**", "Can miss intrabony pockets", "Still blind"],
-                    ["**Source**", "`[CCP p994-p995]`", "`[CCP p994-p995; ECP p420]`"]
+                    ["**Source**", "`[CCP p994-995]`", "`[CCP p994-995; ECP p420]`"]
                 ]
             }
         ],
@@ -515,9 +515,9 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Four steps in order: vertical grooving, radicular blending, flattening interproximal bone, gradualizing marginal bone (CCP Reference, p996; ECP Reference, p420).",
+            "Four steps in order: vertical grooving, radicular blending, flattening interproximal bone, gradualizing marginal bone (CCP p996; ECP p420).",
             "Not every step is needed, but the order must be kept (CCP p996).",
-            "The first two steps are purely osteoplastic; the last two are ostectomy (CCP p997-p1000; ECP p421).",
+            "The first two steps are purely osteoplastic; the last two are ostectomy (CCP p997-1000; ECP p421).",
             "Vertical grooving is contraindicated with close roots or thin alveolar housing (CCP p997; ECP p421).",
             "Hand instruments are the most precise and safe for ostectomy (CCP p996).",
             "Cover the new bony margin with the flap: fewer complications and optimal pocket depth (CCP p1000).",
@@ -566,7 +566,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. The Four Steps",
-                "content": """Raise a flap and remove all soft tissue around the teeth first. The bone may show exostoses, ledges, troughs, craters, vertical defects or combinations `[CCP p995-p996]`.
+                "content": """Raise a flap and remove all soft tissue around the teeth first. The bone may show exostoses, ledges, troughs, craters, vertical defects or combinations `[CCP p995-996]`.
 
 ### Step 1. Vertical grooving
 
@@ -625,7 +625,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Specific Osseous Reshaping Situations",
-                "content": """`[CCP p1000-p1003]`
+                "content": """`[CCP p1000-1003]`
 
 | Situation | Management |
 |---|---|
@@ -751,7 +751,7 @@ CHAPTERS = [
             "Name the four steps of resective osseous surgery in order. (Answer: Vertical grooving, radicular blending, flattening interproximal bone and gradualizing marginal bone [CCP p996; ECP p420, p430].)",
             "Are all four steps always needed? (Answer: No, but the order must be kept [CCP p996].)",
             "Which steps are osteoplasty? (Answer: Vertical grooving and radicular blending [CCP p997; ECP p421, p430].)",
-            "Which steps are ostectomy? (Answer: Flattening interproximal bone and gradualizing marginal bone [CCP p997-p1000; ECP p421].)",
+            "Which steps are ostectomy? (Answer: Flattening interproximal bone and gradualizing marginal bone [CCP p997-1000; ECP p421].)",
             "What does vertical grooving do? (Answer: Reduces the thickness of the alveolar housing and gives the roots prominence [CCP p997].)",
             "When is vertical grooving contraindicated? (Answer: With close roots or thin alveolar housing [CCP p997; ECP p421].)",
             "What does radicular blending provide? (Answer: A smooth, blended surface for good flap adaptation [CCP p997; ECP p421].)",

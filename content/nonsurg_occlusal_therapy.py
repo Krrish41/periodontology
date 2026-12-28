@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 7 section III, Nonsurgical Therapy
-Chapter 56 Occlusal Evaluation and Therapy (CCP Reference, PDF pages 885-894; references p894-p895)
+Chapter 56 Occlusal Evaluation and Therapy (CCP Reference, PDF pages 885-894; references p894-895)
 Merged with ECP Reference Chapter 49 (PDF pages 502-504)
 
 Essay topics:
@@ -20,7 +20,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Occlusion is a functional relationship between all components of the masticatory system, not only tooth contact (CCP Reference, p885; ECP Reference, p502).",
+            "Occlusion is a functional relationship between all components of the masticatory system, not only tooth contact (CCP p885; ECP p502).",
             "Three classes: physiologic, nonphysiologic (traumatic) and therapeutic occlusion (CCP p886; ECP p502).",
             "An occlusion is traumatic if it produces periodontal injury, not because of how the teeth meet (CCP p886).",
             "TMD screening takes about 5 minutes and has five parts (CCP p887).",
@@ -124,7 +124,7 @@ CHAPTERS = [
 |---|---|---|
 | **1. Maximal interincisal opening** | Open as wide as possible; ruler on the lower incisors; millimeters | `[CCP p887]` |
 | **2. Opening/closing pathway** | Diagram deviations from the midline | `[CCP p887]` |
-| **3. TMJ sounds** | Light finger pressure, stethoscope or Doppler. **Discrete clicks** or diffuse grating, **crepitus**. Note the point in the cycle and any pain | `[CCP p887-p888]` |
+| **3. TMJ sounds** | Light finger pressure, stethoscope or Doppler. **Discrete clicks** or diffuse grating, **crepitus**. Note the point in the cycle and any pain | `[CCP p887-888]` |
 | **4. TMJ tenderness** | Light bilateral palpation over the **lateral aspect of the condyles**: mild, moderate, severe | `[CCP p888]`, `[ECP p502]` |
 | **5. Muscle tenderness** | **Moderate** finger pressure on masseter, pterygoid and temporalis, both sides. Common error: **too little pressure** | `[CCP p888]` |
 
@@ -142,7 +142,7 @@ CHAPTERS = [
 
 **Clenching** may wear teeth less but intrudes and rocks them in the socket: likely the most damaging parafunction to the periodontium `[CCP p888]`.
 
-**Articulated casts** `[CCP p888-p889]`: not absolutely necessary. Useful to find contacts that deflect the mandible or mobile teeth, record occlusion, locate facets, try an adjustment and monitor change."""
+**Articulated casts** `[CCP p888-889]`: not absolutely necessary. Useful to find contacts that deflect the mandible or mobile teeth, record occlusion, locate facets, try an adjustment and monitor change."""
             },
             {
                 "title": "7. Interpretation of Findings",
@@ -164,7 +164,7 @@ CHAPTERS = [
 3. No trauma from occlusion.
 4. Favorable subjective response to form and function.
 
-**Diagnostic interocclusal appliance** `[CCP p889-p890]`: relaxes muscles, helps locate centric relation, and splints mobile teeth until they tighten, so discrepancies can be judged before any irreversible change."""
+**Diagnostic interocclusal appliance** `[CCP p889-890]`: relaxes muscles, helps locate centric relation, and splints mobile teeth until they tighten, so discrepancies can be judged before any irreversible change."""
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
@@ -230,7 +230,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Control inflammation first; occlusal therapy waits for healing and reevaluation (CCP Reference, p887, p893; ECP Reference, p504).",
+            "Control inflammation first; occlusal therapy waits for healing and reevaluation (CCP p887, p893; ECP p504).",
             "Occlusal therapy is an adjunct: it does not treat the periodontal disease itself (CCP p890).",
             "Reversible: occlusal appliance. Irreversible: coronoplasty (ECP p503).",
             "Coronoplasty is the selective reshaping of occlusal surfaces to give a stable, nontraumatic occlusion (CCP p893; ECP p503).",
@@ -239,7 +239,7 @@ CHAPTERS = [
             "A maxillary appliance is chosen when a maxillary canine or the maxillary incisors are mobile (CCP p891).",
             "Trial adjustment on mounted casts and informed consent come before coronoplasty (CCP p893)."
         ],
-        "clinical_pearl": "Give the appliance before the grinding. It tightens mobile teeth and relaxes the muscles, so the interferences you find are real. Ask the patient to wear it overnight and until seated for the adjustment (CCP p893-p894).",
+        "clinical_pearl": "Give the appliance before the grinding. It tightens mobile teeth and relaxes the muscles, so the interferences you find are real. Ask the patient to wear it overnight and until seated for the adjustment (CCP p893-894).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -328,7 +328,7 @@ CHAPTERS = [
 6. **Multiple adjustments** as teeth tighten and muscles and joints change.
 7. May or may not be followed by occlusal adjustment.
 
-**Uses:** mobile teeth, **bruxism** and, less so, clenching; protection of **implants**, especially in sleep bruxism. Usually worn during **sleep** `[CCP p891-p892]`."""
+**Uses:** mobile teeth, **bruxism** and, less so, clenching; protection of **implants**, especially in sleep bruxism. Usually worn during **sleep** `[CCP p891-892]`."""
             },
             {
                 "title": "5. Occlusal Adjustment (Coronoplasty)",
@@ -348,7 +348,7 @@ CHAPTERS = [
 - **TMD:** rarely a primary treatment, **never preventive**. ECP agrees: rarely considered, never preventive `[ECP p503]`.
 - **Bruxism:** no evidence of benefit.
 
-**Steps** `[CCP p893-p894]`
+**Steps** `[CCP p893-894]`
 
 1. Consider restorative needs; **provisional restorations** may restore stability.
 2. Informed consent.
@@ -371,7 +371,7 @@ CHAPTERS = [
             {
                 "title": "7. Viva Pearls & Rapid Review",
                 "content": """- **Inflammation first, occlusion second** `[CCP p887]`.
-- **Appliance before adjustment** `[CCP p893-p894]`.
+- **Appliance before adjustment** `[CCP p893-894]`.
 - Better **attachment**, same mobility and depth: Burgett `[CCP p893]`.
 - Coronoplasty is **irreversible** and never preventive `[ECP p503]`."""
             },
@@ -389,7 +389,7 @@ CHAPTERS = [
                     ["**Method**", "Hard acrylic or composite resin covering an arch", "Selective reshaping of occlusal surfaces"],
                     ["**Bruxism**", "Effective in management", "No evidence of benefit"],
                     ["**Order**", "First", "After, if still needed"],
-                    ["**Source**", "CCP p891-p892; ECP p503", "CCP p893; ECP p503"]
+                    ["**Source**", "CCP p891-892; ECP p503", "CCP p893; ECP p503"]
                 ]
             },
             {
@@ -417,7 +417,7 @@ CHAPTERS = [
             "What are interocclusal appliances made of? (Answer: Hard acrylic or composite resin [CCP p891].)",
             "When is a maxillary appliance preferred? (Answer: When a maxillary canine or the group of maxillary incisors is mobile [CCP p891].)",
             "When is a mandibular appliance helpful? (Answer: When mandibular incisors are mobile or a maxillary one is hard to wear [CCP p891].)",
-            "What happens to posterior teeth in excursions on an appliance? (Answer: Immediate and sustained disclusion [CCP p891-p892].)",
+            "What happens to posterior teeth in excursions on an appliance? (Answer: Immediate and sustained disclusion [CCP p891-892].)",
             "Why trial adjustment on casts? (Answer: To determine how much alteration is needed [CCP p893].)",
             "Why are several visits needed when teeth are mobile? (Answer: As teeth tighten, new interferences appear [CCP p893].)",
             "Does occlusal therapy treat periodontitis itself? (Answer: No, it is an adjunct [CCP p890].)"

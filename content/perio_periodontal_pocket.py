@@ -21,7 +21,7 @@ CHAPTERS = [
         "category": "Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "Periodontal pocket = a pathologically deepened gingival sulcus; one of the most important clinical features of periodontal disease (CCP Reference, p474). ECP: \"Pocket can be defined as deepening of the gingival sulcus\" (ECP Reference, p255).",
+            "Periodontal pocket = a pathologically deepened gingival sulcus; one of the most important clinical features of periodontal disease (CCP p474). ECP: \"Pocket can be defined as deepening of the gingival sulcus\" (ECP p255).",
             "Sulcus deepens by coronal movement of the gingival margin, apical displacement of the gingival attachment, or both (CCP p474).",
             "Two main types: gingival pocket (pseudopocket, no destruction of supporting tissues) and periodontal pocket (true or absolute, with destruction); ECP adds a combined pocket (CCP p474; ECP p255).",
             "Relation to bone: suprabony (base coronal to bone, horizontal loss) versus intrabony (base apical to bone, vertical or angular loss) (CCP p475).",
@@ -239,7 +239,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
             "Where is probing depth measured from, and where is attachment level measured from? (Answer: Crest of the marginal gingiva; the CEJ [ECP p262].)",
             "How do you tell suprabony from infrabony on probing? (Answer: Soft tissue resistance to lateral pressure = suprabony; hard tissue resistance = infrabony [ECP p262].)",
             "Which pocket type can be treated successfully by regenerative procedures? (Answer: Only infrabony pockets [ECP p262].)",
-            "Which pockets offer the least possibility of bone regeneration (MCQ)? (Answer: One-wall infrabony pocket [ECP p264-p265].)",
+            "Which pockets offer the least possibility of bone regeneration (MCQ)? (Answer: One-wall infrabony pocket [ECP p264-265].)",
             "ECP classification by soft tissue wall? (Answer: Edematous and fibrotic [ECP p256].)",
             "ECP classification by disease activity? (Answer: Active and inactive [ECP p256].)",
             "Name some ECP symptoms of a pocket. (Answer: Pressure after eating, foul taste, sucking material from interproximal spaces, pain deep in the bone, urge to dig into the gums, sensitivity to heat and cold without caries [ECP p256].)",
@@ -253,7 +253,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
         "category": "Periodontal Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "Pocket formation starts as an inflammatory change in the connective tissue wall of the sulcus; collagen just apical to the junctional epithelium is destroyed (CCP Reference, p476).",
+            "Pocket formation starts as an inflammatory change in the connective tissue wall of the sulcus; collagen just apical to the junctional epithelium is destroyed (CCP p476).",
             "Two mechanisms of collagen loss: extracellular collagenases and other matrix metalloproteinases (from fibroblasts, PMNs, macrophages), and fibroblast phagocytosis of collagen fibers at the ligament-cementum interface (CCP p476).",
             "Apical cells of the junctional epithelium proliferate along the root as fingerlike projections two or three cells thick; the coronal portion detaches (CCP p476).",
             "When PMNs reach about 60% or more of the junctional epithelium by volume, it loses cohesiveness and detaches from the tooth (CCP p476).",
@@ -324,7 +324,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
   1. **Collagenases and other enzymes** secreted by fibroblasts, PMNs and macrophages become extracellular and destroy collagen; enzymes that degrade collagen and other matrix macromolecules into small peptides are **matrix metalloproteinases**.
   2. **Fibroblasts phagocytize collagen fibers** by extending cytoplasmic processes to the ligament-cementum interface, degrading the inserted collagen fibrils and the fibrils of the cementum matrix.
 
-**Changes in the junctional epithelium** `[CCP p476-p477]`
+**Changes in the junctional epithelium** `[CCP p476-477]`
 
 - Because of collagen loss, the **apical cells of the junctional epithelium proliferate along the root**, extending **fingerlike projections two or three cells in thickness** (Figure 27-6).
 - The **coronal portion detaches** from the root as the apical portion migrates.
@@ -338,7 +338,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
             },
             {
                 "title": "4. Pathogenesis (ECP Reference): Two Major Events",
-                "content": """**First event (Flowchart 23.1)** `[ECP p256, p258-p259]`: a lawn of **gram-positive bacteria** forms on the supragingival surface and extends into the sulcus; gram-positive aerobes convert to **gram-negative anaerobes**. Pockets are caused by microorganisms and their products.
+                "content": """**First event (Flowchart 23.1)** `[ECP p256, p258-259]`: a lawn of **gram-positive bacteria** forms on the supragingival surface and extends into the sulcus; gram-positive aerobes convert to **gram-negative anaerobes**. Pockets are caused by microorganisms and their products.
 
 **Changes in the junctional epithelium** `[ECP p256, p259]`
 
@@ -353,7 +353,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
 - Subgingival extension of plaque increases neutrophil transmigration through higher concentrations of chemotactic factors; substances cause **vasculitis**; neutrophils adhere to endothelium, migrate, and rapidly pass through the junctional or pocket epithelium to form a thick layer covering the **subgingival plaque** surface.
 - At the plaque surface they are partly viable, **not completely functional**; their role is to limit spread by phagocytosis and killing; this may be inhibited by **lipopolysaccharides and leukotoxin**. A constant battle occurs at the neutrophil-plaque interface; increasing bacterial growth **swamps** the neutrophil system and allows tissue destruction.
 
-**Second event: ulceration (Flowchart 23.2)** `[ECP p258-p259]`
+**Second event: ulceration (Flowchart 23.2)** `[ECP p258-259]`
 
 - Aggressive bacterial growth or ever-increasing neutrophil transmigration **disrupts the epithelial barrier**, giving **open communication** between pocket and connective tissue.
 - The chemotactic gradient is lost; neutrophils lose their guidance system and move randomly in connective tissue; connective tissue is flooded with bacterial substances and bacteria may enter.
@@ -399,7 +399,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
             },
             {
                 "title": "7. Microtopography of the Gingival Wall (Scanning Electron Microscopy)",
-                "content": """SEM describes areas of different activity in the soft tissue wall: irregularly oval or elongated, adjacent to one another, about **50 to 200 um**; the pocket wall is **constantly changing** with host-bacteria interaction `[CCP p479-p480]`.
+                "content": """SEM describes areas of different activity in the soft tissue wall: irregularly oval or elongated, adjacent to one another, about **50 to 200 um**; the pocket wall is **constantly changing** with host-bacteria interaction `[CCP p479-480]`.
 
 | Area | Features | Source |
 |---|---|---|
@@ -411,7 +411,7 @@ Source: `[CCP p476 Table 27-1]`. CCP refers the reader to Chapter 35 for clinica
 | 6. Ulceration | Exposed connective tissue (Figure 27-14) | CCP p480 |
 | 7. Hemorrhage | Numerous erythrocytes | CCP p480 |
 
-**Postulated transition** `[CCP p481; ECP p259-p260]`: bacteria accumulate in previously quiescent areas, triggering emergence of leukocytes and leukocyte-bacteria interaction, then intense epithelial desquamation, finally ulceration and hemorrhage.
+**Postulated transition** `[CCP p481; ECP p259-260]`: bacteria accumulate in previously quiescent areas, triggering emergence of leukocytes and leukocyte-bacteria interaction, then intense epithelial desquamation, finally ulceration and hemorrhage.
 
 ECP lists the same seven areas under "Microtopography of the Gingival Wall of the Pocket" `[ECP p259]`."""
             },
@@ -423,13 +423,13 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 - Fingerlike JE projections **two or three cells** thick `[CCP p476]`.
 - Maximum degeneration at the **lateral wall** `[CCP p478; ECP p265 MCQ 10]`.
 - Pocket epithelium: **proliferative and degenerative** changes (MCQ answer d) `[ECP p265]`.
-- SEM areas **50-200 um**; seven types `[CCP p479-p480]`.
+- SEM areas **50-200 um**; seven types `[CCP p479-480]`.
 - Neutrophils: first line of defense; epithelial barrier: second `[ECP p258]`.
 - Gradient lost after ulceration; destruction subsides only if the barrier re-forms `[ECP p258]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Formation of the Pocket",
-                "content": "Draw four stages: normal sulcus with attached junctional epithelium; plaque extension and loss of collagen; JE apical migration with coronal detachment; established pocket with ulcerated lateral wall `[CCP p476-p477 Figures 27-5 to 27-7; ECP Figs 23.2A to G]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw four stages: normal sulcus with attached junctional epithelium; plaque extension and loss of collagen; JE apical migration with coronal detachment; established pocket with ulcerated lateral wall `[CCP p476-477 Figures 27-5 to 27-7; ECP Figs 23.2A to G]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -440,7 +440,7 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
                     ["**Length / form**", "Shortened to 50-100 um", "Epithelial buds and cords projecting into connective tissue, may extend farther apically"],
                     ["**Degeneration**", "Usually less severe; cells may be well formed", "Most severe; vacuolar degeneration, vesicles, necrosis, ulceration"],
                     ["**Needs healthy cells**", "Yes, to migrate along the root", "Not applicable"],
-                    ["**Source**", "CCP p477-p478", "CCP p478"]
+                    ["**Source**", "CCP p477-478", "CCP p478"]
                 ]
             },
             {
@@ -488,12 +488,12 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
         "category": "Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "A pocket is a chronic inflammatory lesion constantly undergoing repair; complete healing does not occur because bacterial attack persists (CCP Reference, p481).",
+            "A pocket is a chronic inflammatory lesion constantly undergoing repair; complete healing does not occur because bacterial attack persists (CCP p481).",
             "Edematous wall: bluish red, soft, spongy, friable, smooth and shiny; fibrotic wall: firm and pink; they are opposite extremes of one process (CCP p481).",
             "Pocket contents: microorganisms and products, gingival fluid, food remnants, salivary mucin, desquamated epithelial cells, leukocytes; plaque-covered calculus projects from the tooth (CCP p482; ECP p260).",
             "Pus is only a secondary sign: it is not an indication of pocket depth or severity of destruction (CCP p482).",
             "Viable bacteria in the roots of 87% of periodontally diseased noncarious teeth; penetration can reach the cementodentinal junction and dentinal tubules (CCP p482).",
-            "Exposed cementum shows increased mineral (calcium, magnesium, phosphorus, fluoride); microhardness unchanged; hypermineralized layer 10-20 um (up to 50 um) (CCP p482-p483).",
+            "Exposed cementum shows increased mineral (calcium, magnesium, phosphorus, fluoride); microhardness unchanged; hypermineralized layer 10-20 um (up to 50 um) (CCP p482-483).",
             "Root caries: Actinomyces viscosus dominant; 42% of 20- to 64-year-olds had one or more lesions; necrotic cementum must be removed by scaling and root planing (CCP p484).",
             "Pocket-bottom zones: calculus-covered cementum, attached plaque (100-500 um), unattached plaque, JE attachment (under 100 um), semidestroyed fibers (CCP p484)."
         ],
@@ -588,7 +588,7 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 - Root fragments from diseased teeth placed in **tissue culture** induce **irreversible morphologic changes** in cells; **normal roots do not**. Diseased root fragments prevent **in vitro attachment** of human gingival fibroblasts (normal roots allow it). Reimplanted in the patient's oral mucosa, diseased fragments induce **inflammation even if autoclaved**.
 - **Clinically:** softening of the cementum surface, usually asymptomatic but **painful when a probe or explorer penetrates**; a **reservoir for reinfection** after treatment. These areas are removed by **root planing until a hard, smooth surface** is reached. Cementum is very thin cervically; scaling and root planing often remove it entirely, exposing dentin and causing **sensitivity to cold** until secondary dentin forms.
 
-**Decalcification and remineralization of cementum** `[CCP p482-p484]`
+**Decalcification and remineralization of cementum** `[CCP p482-484]`
 
 - Areas of **increased mineralization** probably result from exchange of minerals and organic components at the **cementum-saliva interface**. **Increased:** calcium, magnesium, phosphorus and fluoride. **Microhardness unchanged.** A highly mineralized superficial layer may increase resistance to decay.
 - Hypermineralized zones: increased perfection of crystal structure, changes suggesting a **subsurface cuticle**; microradiography shows a layer **10 to 20 um thick**, with areas as thick as **50 um**; no decrease in deeper mineralization, so the increase is not from adjacent areas. Also a loss of cross-banding of collagen near the cementum surface and a subsurface condensation of organic material of exogenous origin.
@@ -696,16 +696,16 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
         "category": "Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Disease activity concept: pockets pass through episodic bursts of exacerbation followed by remission; quiescence has reduced inflammation and little or no bone or attachment loss (CCP Reference, p484-p485).",
+            "Disease activity concept: pockets pass through episodic bursts of exacerbation followed by remission; quiescence has reduced inflammation and little or no bone or attachment loss (CCP p484-485).",
             "Active periods: bleeding spontaneously or on probing, more gingival exudate, thin ulcerated pocket epithelium, plasma cells and/or PMNs, motile organisms and spirochetes (CCP p485).",
             "Site specificity: destruction occurs on a few teeth, or some aspects of some teeth, at a time (CCP p485).",
             "Pulp involvement occurs through the apical foramen or lateral canals after spread through the PDL; atrophic and inflammatory pulp changes (CCP p485).",
-            "Pocket depth and attachment loss are generally, not always, correlated: same depth with different attachment loss and vice versa (CCP p485-p486).",
-            "Distance from apical calculus to alveolar crest: mean 1.97 mm; attached plaque to bone never less than 0.5 mm and never more than 2.7 mm (CCP p485-p486).",
+            "Pocket depth and attachment loss are generally, not always, correlated: same depth with different attachment loss and vice versa (CCP p485-486).",
+            "Distance from apical calculus to alveolar crest: mean 1.97 mm; attached plaque to bone never less than 0.5 mm and never more than 2.7 mm (CCP p485-486).",
             "Suprabony: horizontal bone loss, horizontal transseptal fibers; intrabony: vertical (angular) loss, oblique transseptal fibers (CCP p486, p488 Table 27-2).",
             "ECP treatment of pocket: new attachment techniques, removal of the pocket wall, removal of the tooth side of the pocket (ECP p263)."
         ],
-        "clinical_pearl": "Bone loss and attachment loss do not track pocket depth exactly: extensive attachment and bone loss may sit with shallow pockets if the margin has receded, and slight bone loss can accompany deep pockets (CCP p485-p486). Record attachment level from the CEJ, not depth alone.",
+        "clinical_pearl": "Bone loss and attachment loss do not track pocket depth exactly: extensive attachment and bone loss may sit with shallow pockets if the margin has receded, and slight bone loss can accompany deep pockets (CCP p485-486). Record attachment level from the CEJ, not depth alone.",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted and Repeated)",
@@ -733,7 +733,7 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
             },
             {
                 "title": "2. Definitions",
-                "content": """**Periodontal disease activity** `[CCP p484-p485]`
+                "content": """**Periodontal disease activity** `[CCP p484-485]`
 > "According to this concept, periodontal pockets go through periods of exacerbation and quiescence, resulting from episodic bursts of activity followed by periods of remission."
 
 **Quiescence** `[CCP p485]`
@@ -756,7 +756,7 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
             },
             {
                 "title": "3. Periodontal Disease Activity",
-                "content": """**Concept** `[CCP p484-p485; ECP p260 Flowchart 23.3]`
+                "content": """**Concept** `[CCP p484-485; ECP p260 Flowchart 23.3]`
 
 - Long thought a slow, continuously progressive loss of attachment; studies on specificity of plaque bacteria produced the **disease activity** concept.
 - Pockets go through **exacerbation (activity)** and **quiescence/remission (inactivity)**: episodic bursts followed by remission.
@@ -764,14 +764,14 @@ ECP lists the same seven areas under "Microtopography of the Gingival Wall of th
 - **Exacerbation:** buildup of **unattached plaque** with **gram-negative, motile, anaerobic** bacteria starts it; bone and attachment are lost and the pocket deepens; it may last **days, weeks or months**, followed by remission in which **gram-positive** bacteria proliferate and a more stable condition develops.
 - McHenry et al. (radioiodine 125I absorptiometry) confirmed that bone loss in untreated periodontal disease is **episodic**.
 
-**Active periods** `[CCP p485; ECP p262-p263]`
+**Active periods** `[CCP p485; ECP p262-263]`
 
 - **Clinical:** bleeding spontaneously or on probing; greater gingival exudate.
 - **Histology:** pocket epithelium **thin and ulcerated**; infiltrate mainly **plasma cells, PMNs, or both**.
 - **Microbiology:** dark-field microscopy shows high proportions of **motile organisms and spirochetes**.
 - Bone loss should be detected radiographically over time.
 
-**ECP methods of detecting disease activity** `[ECP p262-p263]`
+**ECP methods of detecting disease activity** `[ECP p262-263]`
 
 | Group | Methods |
 |---|---|
@@ -798,7 +798,7 @@ CCP says methods to detect activity are under investigation and refers to Chapte
             },
             {
                 "title": "5. Relationship of Attachment Loss and Bone Loss to Pocket Depth",
-                "content": """**Attachment loss** `[CCP p485-p486]`
+                "content": """**Attachment loss** `[CCP p485-486]`
 
 - Pocket formation causes loss of gingival attachment and denudation of the root.
 - Severity is **generally, but not always**, correlated with depth, because attachment loss depends on the **location of the pocket base on the root surface**, whereas depth is the distance from the base to the **gingival margin crest**.
@@ -807,7 +807,7 @@ CCP says methods to detect activity are under investigation and refers to Chapte
 
 **Bone loss** `[CCP p486]`: severity generally, but not always, correlates with depth; **extensive attachment and bone loss may accompany shallow pockets** if attachment loss comes with **gingival recession**, and **slight bone loss can occur with deep pockets**.
 
-**Area between the base of the pocket and the alveolar bone** `[CCP p485-p486; ECP p260]`
+**Area between the base of the pocket and the alveolar bone** `[CCP p485-486; ECP p260]`
 
 - Normally the distance from the apical end of the junctional epithelium to bone is **relatively constant**.
 - Apical extent of calculus to alveolar crest in human pockets: **most constant**, mean **1.97 mm (+/- 33.16%)**.
@@ -871,7 +871,7 @@ CCP adds: in deep pockets with bone loss, initial therapy is followed by surgica
                 "content": """- Exacerbation: gram-negative motile anaerobes; remission: gram-positive `[CCP p485]`.
 - Active periods last days, weeks or months `[CCP p485]`.
 - Active pocket: thin ulcerated epithelium, plasma cells and/or PMNs, spirochetes `[CCP p485]`.
-- Calculus to crest 1.97 mm; plaque to bone 0.5-2.7 mm `[CCP p485-p486]`.
+- Calculus to crest 1.97 mm; plaque to bone 0.5-2.7 mm `[CCP p485-486]`.
 - JE to bone distance constant with age (MCQ) `[ECP p265]`.
 - Supra: horizontal, horizontal fibers; intra: vertical, oblique fibers `[CCP p488]`.
 - Only infrabony pockets respond to regenerative procedures `[ECP p262]`.
@@ -879,7 +879,7 @@ CCP adds: in deep pockets with bone loss, initial therapy is followed by surgica
             },
             {
                 "title": "9. Must-Draw Diagram: Suprabony versus Intrabony Pocket",
-                "content": "Draw two side-by-side interdental sections: suprabony (horizontal bone loss, horizontal transseptal fibers) and intrabony (angular defect, oblique fibers over the crest) `[CCP p486-p488 Figures 27-22 to 27-24, Table 27-2; ECP Fig 23.6]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw two side-by-side interdental sections: suprabony (horizontal bone loss, horizontal transseptal fibers) and intrabony (angular defect, oblique fibers over the crest) `[CCP p486-488 Figures 27-22 to 27-24, Table 27-2; ECP Fig 23.6]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -910,7 +910,7 @@ CCP adds: in deep pockets with bone loss, initial therapy is followed by surgica
         ],
         "must_draw": "Suprabony and intrabony pockets in interdental section showing bone level, transseptal fiber direction and base of the pocket.",
         "viva_questions": [
-            "What is the disease activity concept? (Answer: Pockets pass through episodic exacerbation and remission rather than continuous progression [CCP p484-p485].)",
+            "What is the disease activity concept? (Answer: Pockets pass through episodic exacerbation and remission rather than continuous progression [CCP p484-485].)",
             "What is quiescence? (Answer: Reduced inflammation with little or no bone and attachment loss [CCP p485].)",
             "Which bacteria start exacerbation? (Answer: Buildup of unattached plaque with gram-negative, motile, anaerobic bacteria [CCP p485].)",
             "How long may an active period last? (Answer: Days, weeks or months [CCP p485].)",
@@ -944,10 +944,10 @@ CCP adds: in deep pockets with bone loss, initial therapy is followed by surgica
         "category": "Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "Periodontal abscess = localized purulent inflammation in the periodontal tissues; also called lateral or parietal abscess (CCP Reference, p486; ECP Reference, p263).",
+            "Periodontal abscess = localized purulent inflammation in the periodontal tissues; also called lateral or parietal abscess (CCP p486; ECP p263).",
             "Gingival abscess: localized in the gingiva, caused by injury to the outer surface, not involving supporting structures; may occur with or without a pocket (CCP p486).",
             "Five ways of formation (CCP): extension from a pocket, lateral extension into the pocket wall with poor drainage, tortuous pocket cul-de-sac, incomplete calculus removal sealing the orifice, trauma or endodontic perforation (CCP p488).",
-            "Location classification: abscess in supporting tissues along the lateral root (sinus through bone) and abscess in the soft tissue wall of a deep pocket (CCP p488-p489).",
+            "Location classification: abscess in supporting tissues along the lateral root (sinus through bone) and abscess in the soft tissue wall of a deep pocket (CCP p488-489).",
             "ECP also classifies by onset and course (acute, chronic) and number (single, multiple) (ECP p263).",
             "Acute abscess becomes chronic when pus drains through a fistula and the infection is unresolved (CCP p489).",
             "ECP antibiotic options for acute abscess: amoxicillin 500 mg three times a day for 3 days; clindamycin 600 mg loading then 300 mg four times a day for 3 days; azithromycin 500 mg (as printed) for 3 days (ECP p264).",
@@ -1019,7 +1019,7 @@ ECP list of ways: deep extension from a pocket; lateral extension into the pocke
             },
             {
                 "title": "4. Classification of Periodontal Abscess",
-                "content": """**CCP: by location** `[CCP p488-p489]`
+                "content": """**CCP: by location** `[CCP p488-489]`
 
 1. Abscess in the **supporting periodontal tissues along the lateral aspect of the root**: a **sinus** generally occurs in the bone extending laterally from the abscess to the external surface.
 2. Abscess in the **soft tissue wall of a deep periodontal pocket**.
@@ -1039,7 +1039,7 @@ ECP list of ways: deep extension from a pocket; lateral extension into the pocke
 - A **localized accumulation of viable and nonviable PMNs** in the pocket wall. PMNs liberate **enzymes that digest cells and tissue structures**, forming the liquid product **pus** at the center.
 - An **acute inflammatory reaction** surrounds the purulent area; the overlying epithelium shows **intracellular and extracellular edema** and **leukocyte invasion** (Figure 27-27).
 
-**Acute to chronic** `[CCP p488-p489]`: the localized acute abscess becomes **chronic** when its purulent content **drains through a fistula** into the outer gingival surface or into the pocket and the infection is **not resolved**.
+**Acute to chronic** `[CCP p488-489]`: the localized acute abscess becomes **chronic** when its purulent content **drains through a fistula** into the outer gingival surface or into the pocket and the infection is **not resolved**.
 
 **Microbiology** `[CCP p489]`
 
@@ -1066,7 +1066,7 @@ ECP list of ways: deep extension from a pocket; lateral extension into the pocke
 
 The azithromycin line is printed as "500 mg four times a day for 3 days" in ECP; the source frequency is quoted exactly and is not corrected here. Verify the dose against a current formulary before clinical use (extra, not from the source pages).
 
-CCP gives no drug doses in this chapter; it records only the microscopic and microbiologic features `[CCP p488-p489]`."""
+CCP gives no drug doses in this chapter; it records only the microscopic and microbiologic features `[CCP p488-489]`."""
             },
             {
                 "title": "7. Periodontal Cyst",
@@ -1107,7 +1107,7 @@ CCP gives no drug doses in this chapter; it records only the microscopic and mic
                     ["**Site**", "Lateral root; pocket wall", "Lateral root surface, mandibular canine-premolar area"],
                     ["**Symptoms**", "Pus at the centre; acute inflammatory reaction around it", "Usually asymptomatic; may be a tender swelling"],
                     ["**Radiograph**", "Radiolucent area", "Radiolucent area bordered by a radiopaque line; not distinguishable from abscess"],
-                    ["**Source**", "CCP p486-p489", "CCP p489"]
+                    ["**Source**", "CCP p486-489", "CCP p489"]
                 ]
             },
             {
@@ -1129,7 +1129,7 @@ CCP gives no drug doses in this chapter; it records only the microscopic and mic
             "How can an abscess occur without periodontitis? (Answer: Tooth trauma or lateral root perforation during endodontic therapy [CCP p488].)",
             "What is an oral hygiene abscess? (Answer: Abscess from impacted foreign bodies such as toothbrush bristle or floss [ECP p264].)",
             "What do systemic antibiotics with root planing do in advanced cases? (Answer: May result in abscess formation (ECP) [ECP p264].)",
-            "CCP location classification? (Answer: Along the lateral root in supporting tissues (sinus through bone), and in the soft tissue wall of a deep pocket [CCP p488-p489].)",
+            "CCP location classification? (Answer: Along the lateral root in supporting tissues (sinus through bone), and in the soft tissue wall of a deep pocket [CCP p488-489].)",
             "ECP classification by onset and number? (Answer: Acute or chronic; single or multiple [ECP p263].)",
             "What is the microscopic centre of the abscess? (Answer: Pus formed by PMN enzymes digesting cells and tissue [CCP p489].)",
             "What does the overlying epithelium show? (Answer: Intracellular and extracellular edema and leukocyte invasion [CCP p489].)",

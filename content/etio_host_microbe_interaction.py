@@ -25,7 +25,7 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Virulence factors are the properties of a microorganism that enable it to cause disease (CCP Reference, p269; ECP Reference, p162).",
+            "Virulence factors are the properties of a microorganism that enable it to cause disease (CCP p269; ECP p162).",
             "Two groups: factors to colonize and invade, and factors to damage tissue directly or indirectly (CCP p269).",
             "Bacteria must attach or crevicular fluid washes them away; adherence is a virulence factor (CCP p269; ECP p163).",
             "Three surfaces for attachment: tooth or root, tissues and preexisting plaque mass (CCP p269; ECP p163).",
@@ -231,11 +231,11 @@ Micrographs show P. gingivalis attached to the epithelial cell membrane by its *
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Proteases of P. gingivalis, P. intermedia, P. melaninogenica and Capnocytophaga degrade IgA and IgG (CCP Reference, p273).",
+            "Proteases of P. gingivalis, P. intermedia, P. melaninogenica and Capnocytophaga degrade IgA and IgG (CCP p273).",
             "A. actinomycetemcomitans makes two toxins: leukotoxin and cytolethal distending toxin (CCP p272).",
             "T. forsythia and F. nucleatum induce apoptosis of lymphocytes (CCP p272).",
             "Many pathogens stimulate IL-8, but P. gingivalis inhibits its production by epithelial cells (CCP p272).",
-            "Endotoxin lies in the outer membrane of all gram-negative bacteria (ECP Reference, p163).",
+            "Endotoxin lies in the outer membrane of all gram-negative bacteria (ECP p163).",
             "Endotoxin causes leukopenia, activates factor XII and alternative complement, and resorbs bone (ECP p163).",
             "Peptidoglycan is a cell wall component that activates complement and aids bone resorption (ECP p163).",
             "Bacterial enzymes appear able to degrade essentially all host tissue and matrix molecules (CCP p272)."
@@ -400,7 +400,7 @@ Cells of the periodontium, like immune cells, carry **toll-like receptors**; sig
             },
             {
                 "title": "8. Must-Draw Diagram: Direct and Indirect Bacterial Damage",
-                "content": "Draw a gram-negative bacterium with two arms: direct (metabolites, enzymes, leukotoxin) and indirect (endotoxin on a macrophage releasing IL-1, TNF and PGE2), both ending in tissue and bone loss `[CCP p272-p274; ECP p162-p163]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a gram-negative bacterium with two arms: direct (metabolites, enzymes, leukotoxin) and indirect (endotoxin on a macrophage releasing IL-1, TNF and PGE2), both ending in tissue and bone loss `[CCP p272-274; ECP p162-163]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -443,7 +443,7 @@ Cells of the periodontium, like immune cells, carry **toll-like receptors**; sig
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Paradigm: innate factors signal endothelium, neutrophils guard the crevice, chronic cells protect the entire host (CCP Reference, p274).",
+            "Paradigm: innate factors signal endothelium, neutrophils guard the crevice, chronic cells protect the entire host (CCP p274).",
             "C3a and C5a degranulate mast cells, which causes the vascular changes of edema and erythema (CCP p274).",
             "Crevicular complement is about 3% of serum in health; C3 and C4 can rise to 25% and 85% (CCP p275).",
             "About 1% to 2% of all neutrophils cross the junctional epithelium daily (CCP p276).",
@@ -452,7 +452,7 @@ Cells of the periodontium, like immune cells, carry **toll-like receptors**; sig
             "Neutrophil disorders are associated with invasive infection and aggressive periodontitis (CCP p276).",
             "Scaling and root planing stimulates antibody production against pathogens (CCP p277)."
         ],
-        "clinical_pearl": "Severe gingival inflammation and bone loss in the primary dentition should make you think of a neutrophil disorder: neutropenia, Papillon-Lefevre syndrome or leukocyte adhesion deficiency (CCP p276-p277).",
+        "clinical_pearl": "Severe gingival inflammation and bone loss in the primary dentition should make you think of a neutrophil disorder: neutropenia, Papillon-Lefevre syndrome or leukocyte adhesion deficiency (CCP p276-277).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -503,7 +503,7 @@ Cells of the periodontium, like immune cells, carry **toll-like receptors**; sig
 - Mast cells **constitutively** transcribe TNF-alpha, TGF-beta, IL-4 and IL-6. When **stimulated** they induce IL-1, IL-6, interferon-gamma and others `[CCP p275]`.
 - C5a, IL-1 beta, TNF-alpha and LPS make endothelium express **selectins** and release **chemokines**: leukocytes migrate into tissue `[CCP p275]`.
 
-**Complement in crevicular fluid** `[CCP p275-p276]`
+**Complement in crevicular fluid** `[CCP p275-276]`
 
 | State | Level compared with serum |
 |---|---|
@@ -527,7 +527,7 @@ This is more than adequate for recruiting cells, opsonization, neutralization an
                 "content": """**Opsonization** `[CCP p276]`
 > "Opsonization refers to the coating of particles, such as bacteria, with host proteins that facilitate phagocytosis"
 
-**Routes** `[CCP p277-p278]`
+**Routes** `[CCP p277-278]`
 
 1. **iC3b** from the alternative pathway, bound by **CR3**.
 2. Specific antibody fixes complement; **C3b** is deposited and recognized by CR3 once converted to **iC3b**.
@@ -612,7 +612,7 @@ This is more than adequate for recruiting cells, opsonization, neutralization an
             "What is periodontain? (Answer: An alpha-1-proteinase inhibitor of human neutrophil elastase made by P. gingivalis [CCP p276].)",
             "What does lipoxin A4 do? (Answer: It reduces the inflammation induced by TNF-alpha [CCP p276].)",
             "Define opsonization. (Answer: The coating of particles such as bacteria with host proteins that facilitate phagocytosis [CCP p276].)",
-            "Which antibody isotype is essential to phagocytose A. actinomycetemcomitans? (Answer: Specific IgG [CCP p277-p278].)",
+            "Which antibody isotype is essential to phagocytose A. actinomycetemcomitans? (Answer: Specific IgG [CCP p277-278].)",
             "What does scaling and root planing do to antibody? (Answer: It stimulates antibody production against P. gingivalis and A. actinomycetemcomitans [CCP p277].)",
             "Which molecule is missing in LAD-1? (Answer: The integrin beta-2 subunit, CD18 [CCP p276].)",
             "Which molecule is missing in LAD-2? (Answer: CD15, the ligand for P- and E-selectins [CCP p276].)",
@@ -627,10 +627,10 @@ This is more than adequate for recruiting cells, opsonization, neutralization an
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Gingivitis becomes periodontitis when soft tissue attachment to the tooth, then bone, is lost (CCP Reference, p278).",
+            "Gingivitis becomes periodontitis when soft tissue attachment to the tooth, then bone, is lost (CCP p278).",
             "Three groups of host mediators destroy tissue: proteinases, cytokines and prostaglandins (CCP p278).",
             "MMP-8 comes from infiltrating neutrophils; MMP-1 comes from resident cells (CCP p278).",
-            "MMPs are secreted latent; TIMPs and alpha-macroglobulins inactivate them (CCP p279; ECP Reference, p166).",
+            "MMPs are secreted latent; TIMPs and alpha-macroglobulins inactivate them (CCP p279; ECP p166).",
             "IL-1, IL-6 and TNF have the central role in tissue destruction (CCP p279).",
             "IL-1 is a potent stimulant of osteoclasts; TNF-alpha is much less potent (CCP p279).",
             "Blocking IL-1 and TNF in primates cut inflammatory cells by 80% and bone loss by 60% (CCP p279).",
@@ -673,7 +673,7 @@ This is more than adequate for recruiting cells, opsonization, neutralization an
 - **Sources:** neutrophils, macrophages, fibroblasts, epithelial cells, osteoblasts, osteoclasts `[CCP p278]`; fibroblasts, macrophages, keratinocytes and PMNLs `[ECP p166]`.
 - **Examples:** collagenase, gelatinase, stromelysin, matrilysin `[ECP p166]`.
 - **MMP-8 and MMP-1** are both collagenases (see the comparison).
-- P. gingivalis and A. actinomycetemcomitans also make MMPs, not considered a major factor in progression `[CCP p278-p279]`.
+- P. gingivalis and A. actinomycetemcomitans also make MMPs, not considered a major factor in progression `[CCP p278-279]`.
 - Collagenase is **higher** in periodontitis than in gingivitis or health `[CCP p279]`.
 
 **Control** `[CCP p279]`
@@ -768,7 +768,7 @@ ECP prints that IL-2, IL-4, IL-5 and IL-10 act on "beta cells" `[ECP p166]`; thi
             },
             {
                 "title": "9. Must-Draw Diagram: Mediators of Bone and Collagen Loss",
-                "content": "Draw LPS acting on a macrophage; IL-1, TNF-alpha and PGE2 to the osteoclast on bone; fibroblast with MMP-1 and neutrophil with MMP-8 on collagen; TIMP and IL-1ra as brakes `[CCP p275, p278-p279]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw LPS acting on a macrophage; IL-1, TNF-alpha and PGE2 to the osteoclast on bone; fibroblast with MMP-1 and neutrophil with MMP-8 on collagen; TIMP and IL-1ra as brakes `[CCP p275, p278-279]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -822,7 +822,7 @@ ECP prints that IL-2, IL-4, IL-5 and IL-10 act on "beta cells" `[ECP p166]`; thi
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "9 min read",
         "key_points": [
-            "Healing consists of regeneration and repair (CCP Reference, p280).",
+            "Healing consists of regeneration and repair (CCP p280).",
             "Regeneration gives new, identical tissue with the same function; repair gives another tissue (CCP p280).",
             "Periodontal healing is mainly postinflammatory, without the platelet-rich clot of trauma (CCP p280).",
             "Repair phases overlap: inflammation shutdown, angiogenesis, fibrogenesis (CCP p280).",
@@ -965,7 +965,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Health: mostly gram-positive facultative species such as Actinomyces and Streptococcus (CCP Reference, p280).",
+            "Health: mostly gram-positive facultative species such as Actinomyces and Streptococcus (CCP p280).",
             "Even healthy gingiva usually holds chronic inflammatory cells, generally lymphocytes (CCP p281).",
             "Experimental gingivitis proves that plaque invariably causes gingivitis and that it is reversible (CCP p281).",
             "Page and Schroeder: initial, early and established lesions; T cells first, then B and plasma cells (CCP p281).",
@@ -997,7 +997,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
             },
             {
                 "title": "2. Gingival Health",
-                "content": """- **Flora:** largely **gram-positive facultative**, mainly Actinomyces and Streptococcus. Gram-negative species and spirochetes may occur but in much smaller numbers `[CCP p280-p281]`.
+                "content": """- **Flora:** largely **gram-positive facultative**, mainly Actinomyces and Streptococcus. Gram-negative species and spirochetes may occur but in much smaller numbers `[CCP p280-281]`.
 - **Serum antibody** usually in **low titers**: minimal systemic stimulation by plaque `[CCP p281]`.
 - **Tissue** typically shows some inflammation: chronic cells, generally **lymphocytes**; neutrophils in the junctional epithelium and crevice `[CCP p281]`.
 - **Physical defenses:** intact epithelial layer, **shedding** of epithelial cells, **flow** of crevicular fluid. Complement, neutrophils and antibody likely contribute `[CCP p281]`."""
@@ -1031,7 +1031,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
 
 **Species** `[CCP p281]`: P. gingivalis, T. forsythia, P. intermedia, C. rectus, E. corrodens, F. nucleatum, A. actinomycetemcomitans, P. micros, T. denticola.
 
-**Evidence** `[CCP p281-p282]`
+**Evidence** `[CCP p281-282]`
 
 | Finding | Species |
 |---|---|
@@ -1089,7 +1089,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
             },
             {
                 "title": "8. Must-Draw Diagram: From Health to Chronic Periodontitis",
-                "content": "Draw three panels (health, gingivitis, chronic periodontitis) showing flora, dominant cells, collagen and bone level in each `[CCP p280-p282]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw three panels (health, gingivitis, chronic periodontitis) showing flora, dominant cells, collagen and bone level in each `[CCP p280-282]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1111,7 +1111,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
                     ["**Collagen loss in tissue**", "Present histologically", "Net loss with attachment"],
                     ["**Crevicular collagenase**", "Lower", "As much as sixfold greater"],
                     ["**Outcome of plaque removal**", "Reversible", "Majority managed by conventional treatment"],
-                    ["**Source**", "CCP p281-p282", "CCP p281-p283"]
+                    ["**Source**", "CCP p281-282", "CCP p281-283"]
                 ]
             }
         ],
@@ -1142,7 +1142,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Aggressive periodontitis: rapid attachment and bone loss, otherwise healthy patient, familial pattern (CCP Reference, p283).",
+            "Aggressive periodontitis: rapid attachment and bone loss, otherwise healthy patient, familial pattern (CCP p283).",
             "A. actinomycetemcomitans was isolated in up to 97% of localized cases, 21% of adult periodontitis and 17% of healthy subjects (CCP p283).",
             "About 75% of localized aggressive patients have dysfunctional neutrophils with fewer G-protein coupled receptors (CCP p284).",
             "The defect goes with a 40% deficiency of the 110-kD glycoprotein GP110 (CCP p284).",
@@ -1198,7 +1198,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
                 "title": "3. A. actinomycetemcomitans in the Localized Form",
                 "content": """**Other species found:** P. gingivalis, E. corrodens, C. rectus, F. nucleatum, Bacillus capillus, Capnocytophaga and spirochetes `[CCP p283]`.
 
-**Six lines of evidence for a primary role** `[CCP p283-p284]`
+**Six lines of evidence for a primary role** `[CCP p283-284]`
 
 1. **Humoral response** to it is elevated. Isolated in up to **97%** of LAP, **21%** of adult periodontitis and **17%** of healthy subjects; prevalence **six times** that of health. **Serotype b** is the most common, then serotype a.
 2. **More frequent in younger** patients, whose destruction develops in a shorter time: presence correlates with activity.
@@ -1234,7 +1234,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
 - Raised to A. actinomycetemcomitans; antibody **and** complement are essential for opsonization.
 - Dominant isotype **IgG2**, against LPS and at least one major outer membrane protein.
 - The **R131 allele** of the neutrophil Fc receptor (Fc gamma RII-alpha) binds IgG2 poorly: a possible basis of susceptibility. A **more vigorous** antibody response is then needed.
-- A strong response may **limit** progression: patients with high antibody have less attachment loss. Generalized early-onset cases do **not** develop a strong response `[CCP p284-p285]`.
+- A strong response may **limit** progression: patients with high antibody have less attachment loss. Generalized early-onset cases do **not** develop a strong response `[CCP p284-285]`.
 
 **Summary** `[CCP p285]`: LAP is clearly distinct from chronic periodontitis: a **highly specific infection**, neutrophil chemotaxis defects, and high **IgG2** titers."""
             },
@@ -1278,7 +1278,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
             },
             {
                 "title": "8. Must-Draw Diagram: Pathogenesis of Localized Aggressive Periodontitis",
-                "content": "Draw a flow: A. actinomycetemcomitans (leukotoxin, immunosuppressive factor) meets a neutrophil with few receptors and an IgG2 response, ending in bone loss at first molars and incisors, or limitation by strong antibody `[CCP p283-p285]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flow: A. actinomycetemcomitans (leukotoxin, immunosuppressive factor) meets a neutrophil with few receptors and an IgG2 response, ending in bone loss at first molars and incisors, or limitation by strong antibody `[CCP p283-285]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1291,7 +1291,7 @@ Angiogenesis and fibrogenesis, with the cytokines that induce them (IL-1 beta, T
                     ["**Bacteria**", "Variable pattern of several species", "Predominantly A. actinomycetemcomitans"],
                     ["**Collagenase**", "MMP-8; TIMP-1 not raised", "MMP-1; TIMP-1 raised"],
                     ["**Host feature**", "Variable response; systemic and environmental modifiers", "Neutrophil chemotaxis defect in about 75%; IgG2"],
-                    ["**Source**", "CCP p281-p282", "CCP p283-p285"]
+                    ["**Source**", "CCP p281-282", "CCP p283-285"]
                 ]
             },
             {

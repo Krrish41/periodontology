@@ -18,9 +18,9 @@ CHAPTERS = [
         "category": "Gingival Diseases",
         "reading_time": "18 min read",
         "key_points": [
-            "More than 82% of U.S. adolescents have overt gingivitis; more than half of U.S. adults bleed; 53.2 million (50.3%) U.S. adults aged 30 or more show gingival bleeding (CCP Reference, p402, p404).",
-            "Chronic gingivitis: slow onset, long duration, painless unless complicated, the type most often encountered; a fluctuating disease (CCP p402; ECP Reference, p202).",
-            "Distribution: localized or generalized; marginal, papillary or diffuse; papillae are involved more often and earliest (CCP p402-p403).",
+            "More than 82% of U.S. adolescents have overt gingivitis; more than half of U.S. adults bleed; 53.2 million (50.3%) U.S. adults aged 30 or more show gingival bleeding (CCP p402, p404).",
+            "Chronic gingivitis: slow onset, long duration, painless unless complicated, the type most often encountered; a fluctuating disease (CCP p402; ECP p202).",
+            "Distribution: localized or generalized; marginal, papillary or diffuse; papillae are involved more often and earliest (CCP p402-403).",
             "Two earliest signs preceding established gingivitis: increased GCF production and bleeding on gentle probing; BOP precedes color change and is more objective (CCP p404).",
             "Absence of BOP is an excellent negative predictor of future attachment loss; smoking suppresses BOP in a dose-dependent way (NHANES III), and BOP rises after quitting (CCP p404).",
             "Most common cause of abnormal BOP is chronic inflammation: engorged capillaries close to a thinned or ulcerated sulcular epithelium (CCP p404).",
@@ -92,7 +92,7 @@ CHAPTERS = [
 | **Recurrent** | Reappears after elimination by treatment or after disappearing spontaneously |
 | **Chronic** | Slow onset, long duration, painless unless complicated by acute or subacute exacerbations; the type most often encountered; fluctuating (inflammation persists or resolves and normal areas become inflamed) |
 
-**By distribution** `[CCP p402-p403; ECP p202]`
+**By distribution** `[CCP p402-403; ECP p202]`
 
 - **Localized:** gingiva of a single tooth or group of teeth. **Generalized:** the entire mouth.
 - **Marginal:** gingival margin, may include part of contiguous attached gingiva.
@@ -110,7 +110,7 @@ CHAPTERS = [
             {
                 "title": "4. Systematic Clinical Examination",
                 "content": """- CCP: an orderly examination of the gingiva for **color, contour, consistency, position, and ease and severity of bleeding and pain**, with attention to subtle alterations `[CCP p404]`.
-- ECP: **color, contour, consistency, size, position, severity of bleeding, surface texture** `[ECP p202-p203]`."""
+- ECP: **color, contour, consistency, size, position, severity of bleeding, surface texture** `[ECP p202-203]`."""
             },
             {
                 "title": "5. Gingival Bleeding on Probing: Significance",
@@ -140,7 +140,7 @@ CHAPTERS = [
 - Gingival **burns** from hot foods or chemicals.
 - **Spontaneous** or slight-provocation bleeding in **ANUG**, where engorged vessels are exposed by ulceration of necrotic surface epithelium.
 
-**Systemic causes** `[CCP p405-p406; ECP p206]`: common feature is **failure of the hemostatic mechanism**.
+**Systemic causes** `[CCP p405-406; ECP p206]`: common feature is **failure of the hemostatic mechanism**.
 
 - **Vascular abnormalities:** vitamin C deficiency; allergy (e.g. Schonlein-Henoch purpura).
 - **Platelet disorders:** thrombocytopenic purpura.
@@ -148,7 +148,7 @@ CHAPTERS = [
 - **Other coagulation defects:** hemophilia, leukemia, Christmas disease.
 - **Deficient platelet thromboplastic factor (PF3)** from uremia; multiple myeloma; postrubella purpura.
 - **Hormones:** hormonal replacement therapy, oral contraceptives, pregnancy, menstrual cycle; androgenic hormones in adolescents; estrogen/progesterone effects from puberty; **diabetes**.
-- **Drugs:** anticonvulsants, calcium channel blockers and immunosuppressants cause enlargement that secondarily bleeds; **aspirin** (recommended by the American Heart Association for cardiovascular disease; prescribed for arthritis and rheumatic fever) must be considered to avoid false-positive BOP `[CCP p405-p406]`.
+- **Drugs:** anticonvulsants, calcium channel blockers and immunosuppressants cause enlargement that secondarily bleeds; **aspirin** (recommended by the American Heart Association for cardiovascular disease; prescribed for arthritis and rheumatic fever) must be considered to avoid false-positive BOP `[CCP p405-406]`.
 - ECP adds: excessive **salicylates** and anticoagulants such as **dicumarol and heparin** `[ECP p206]`."""
             },
             {
@@ -167,7 +167,7 @@ CHAPTERS = [
 - **Acute inflammation:** marginal, diffuse or patchlike: **marginal in ANUG, diffuse in herpetic gingivostomatitis, patchlike or diffuse in chemical irritation** `[CCP p406]`.
 - Intensity: initially increased erythema; in severe acute inflammation the red becomes **dull, whitish gray**; necrotic gray areas are demarcated by a thin, sharply defined erythematous zone `[CCP p406]`. ECP adds **shiny slate gray** `[ECP p204]`.
 
-**Metallic pigmentation** `[CCP p406; ECP p206-p207]`
+**Metallic pigmentation** `[CCP p406; ECP p206-207]`
 
 - **Bismuth, arsenic, mercury, lead and silver** absorbed from therapeutic, occupational or household sources; rare but must be ruled out.
 - Typically a **black or bluish line following the contour of the margin**, or isolated black blotches; differs from **amalgam tattoo** (accidentally embedded fragments).
@@ -183,7 +183,7 @@ CHAPTERS = [
 | Bismuth, arsenic and mercury | Black marginal line |
 | Mesentric line (as printed) | Delicate brown or black pigmented noncariogenic plaque on enamel at the cervical margin |
 
-**Systemic color changes** `[CCP p406-p407; ECP p207]`
+**Systemic color changes** `[CCP p406-407; ECP p207]`
 
 - Endogenous: **melanin, bilirubin, iron**.
 - Increased melanin: **Addison's disease** (adrenal dysfunction; bluish black to brown patches), **Peutz-Jeghers syndrome** (intestinal polyposis with oral and lip melanin), **Albright's syndrome** (polyostotic fibrous dysplasia), **von Recklinghausen's disease** (neurofibromatosis).
@@ -207,11 +207,11 @@ CHAPTERS = [
 | 2. Sloughing with grayish flakelike debris on an eroded surface | Necrosis with a pseudomembrane of bacteria, PMNs and degenerated epithelial cells in a fibrinous meshwork |
 | 3. Vesicle formation | Intercellular and intracellular edema with degeneration of nucleus and cytoplasm and rupture of cell wall |
 
-Source: `[CCP p408 Table 22-1; ECP p204-p205 Table 18.1]`.
+Source: `[CCP p408 Table 22-1; ECP p204-205 Table 18.1]`.
 
 **Calcified masses in the gingiva** `[CCP p407]`: microscopic, single or grouped; calcified material displaced during **scaling**, root remnants, cementum fragments or **cementicles**; with chronic inflammation, fibrosis, occasionally foreign-body giant cells; sometimes in osteoid-like matrix; crystalline foreign bodies of undetermined origin.
 
-**Toothbrushing** `[CCP p407-p408]`: promotes keratinization, enhances capillary circulation, thickens alveolar bone; in dogs it raised **junctional basal-cell proliferation 2.5 times** compared with a scaler, increasing turnover and desquamation that may repair small breaks in JE."""
+**Toothbrushing** `[CCP p407-408]`: promotes keratinization, enhances capillary circulation, thickens alveolar bone; in dogs it raised **junctional basal-cell proliferation 2.5 times** compared with a scaler, increasing turnover and desquamation that may repair small breaks in JE."""
             },
             {
                 "title": "10. Changes in Size, Surface Texture & Contour",
@@ -250,7 +250,7 @@ Source: `[CCP p408; ECP p205]`.
 | Position | 1 mm above CEJ | Tooth position in arch; root-bone angle; mesiodistal curvature | Apical (recession) or coronal (pseudopocket) | Brush trauma, inflammation, high frenum, malposition, soft-tissue friction |
 | Bleeding on probing | Absent | Intact sulcular epithelium, normal capillaries | Chronic recurrent, spontaneous or on slight provocation (chronic gingivitis, ANUG, systemic disease) | Engorged capillaries; thinned or ulcerated sulcular epithelium |
 
-Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
+Source: `[ECP p204-205 Table 18.1]` (page 204 checked as an image)."""
             },
             {
                 "title": "12. Viva Pearls & Rapid Review",
@@ -264,7 +264,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
             },
             {
                 "title": "13. Must-Draw Diagram: Types of Gingivitis by Distribution",
-                "content": "Draw three teeth showing marginal, papillary and diffuse involvement, and a flow of bleeding pathology (engorged capillary under thinned sulcular epithelium) `[CCP p402-p404]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw three teeth showing marginal, papillary and diffuse involvement, and a flow of bleeding pathology (engorged capillary under thinned sulcular epithelium) `[CCP p402-404]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -275,7 +275,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
                     ["**Consistency**", "Soggy, pits on pressure; soft and friable", "Firm, leathery"],
                     ["**Surface**", "Smooth and shiny", "Firm and nodular"],
                     ["**Microscopy**", "Fluid and inflammatory cell infiltrate; degeneration", "Fibrosis and epithelial proliferation"],
-                    ["**Source**", "CCP p407-p408", "CCP p407-p408"]
+                    ["**Source**", "CCP p407-408", "CCP p407-408"]
                 ]
             },
             {
@@ -285,7 +285,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
                     ["**Cause**", "Systemically absorbed bismuth, arsenic, mercury, lead, silver", "Accidental embedding of amalgam or metal fragments"],
                     ["**Pattern**", "Line following the margin, or blotches, in inflamed areas", "Localized bluish black area"],
                     ["**Mechanism**", "Perivascular precipitation of metallic sulfides", "Implanted particles"],
-                    ["**Source**", "CCP p406", "CCP p406-p407"]
+                    ["**Source**", "CCP p406", "CCP p406-407"]
                 ]
             }
         ],
@@ -299,7 +299,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
             "Histologic basis of BOP? (Answer: Dilated, engorged capillaries close to a thinned or ulcerated sulcular epithelium [CCP p404].)",
             "Predominant infiltrate in sites that bleed? (Answer: Lymphocytic, as in stage II early gingivitis [CCP p405].)",
             "How long of plaque can start BOP, and how long to stop it? (Answer: 2 days to start; 7 days or more of plaque control to eliminate [CCP p405].)",
-            "Which drug can give false-positive BOP? (Answer: Aspirin [CCP p405-p406].)",
+            "Which drug can give false-positive BOP? (Answer: Aspirin [CCP p405-406].)",
             "Systemic bleeding disorders listed in CCP? (Answer: Vitamin C deficiency, allergy (Schonlein-Henoch purpura), thrombocytopenic purpura, vitamin K deficiency, hemophilia, leukemia, Christmas disease, PF3 deficiency from uremia, multiple myeloma, postrubella purpura [CCP p405].)",
             "Where do the earliest signs of gingivitis appear? (Answer: Interdental papillae [CCP p403].)",
             "Define localized diffuse gingivitis. (Answer: Extends from the margin to the mucobuccal fold in a limited area [CCP p403].)",
@@ -333,7 +333,7 @@ Source: `[ECP p204-p205 Table 18.1]` (page 204 checked as an image)."""
         "category": "Gingival Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Recession: \"exposure of the root surface by an apical shift in the position of the gingiva\" (CCP Reference, p409; ECP Reference, p207).",
+            "Recession: \"exposure of the root surface by an apical shift in the position of the gingiva\" (CCP p409; ECP p207).",
             "Actual position = level of the epithelial attachment; apparent position = crest of the gingival margin; severity is judged by the actual position (CCP p409).",
             "Total recession = visible plus hidden (covered by the inflamed pocket wall) (CCP p409; ECP p207).",
             "Prevalence rises with age, from 8% in children to 100% after 50 years; more in males; no convincing evidence of a physiologic shift (CCP p409).",
@@ -434,7 +434,7 @@ CCP Chapter 22 does not give a recession classification; both systems above are 
             },
             {
                 "title": "5. Etiology of Gingival Recession",
-                "content": """**CCP view** `[CCP p409-p410]`
+                "content": """**CCP view** `[CCP p409-410]`
 - Prevalence, extent and severity increase with **age** and are greater in **males**; incidence **8% in children to 100% after age 50**.
 - No convincing evidence of a **physiologic** shift; the apical shift is most likely the cumulative effect of minor pathologic involvement and repeated minor direct trauma; in populations without dental care it may reflect periodontal disease.
 - Implicated factors: **faulty toothbrushing (gingival abrasion)**, **tooth malposition**, **friction from soft tissues (gingival ablation)**, **gingival inflammation**, **abnormal frenum attachment**, **iatrogenic dentistry**.
@@ -445,7 +445,7 @@ CCP Chapter 22 does not give a recession classification; both systems above are 
 - **Restorations:** ill-fitting partial denture clasps; overhangs retain plaque; margins **within the biologic width** cause inflammation, attachment loss, bone loss, deep pockets or recession.
 - **Smoking:** possible relationship (reduced gingival blood flow, altered immunity), not conclusive.
 
-**ECP view** `[ECP p208-p209]`
+**ECP view** `[ECP p208-209]`
 
 - **Primary factor: plaque-induced gingival inflammation**; next most common: **faulty toothbrushing**.
 - **Anatomic:** tooth malposition (thin labial periodontium); dehiscence and fenestration; gingival ablation from cheek and lips; root-bone angle and mesiodistal curvature.
@@ -482,7 +482,7 @@ CCP Chapter 22 does not give a recession classification; both systems above are 
 - Severity judged by actual position `[CCP p409]`.
 - Gingival abrasion = brushing; gingival ablation = soft tissue friction `[CCP p409]`.
 - Miller III: only partial coverage; IV: poor `[ECP p207]`.
-- Stillman: apostrophe; McCall: lifesaver `[ECP p209-p210]`."""
+- Stillman: apostrophe; McCall: lifesaver `[ECP p209-210]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Actual vs Apparent Position",

@@ -22,7 +22,7 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "10 min read",
         "key_points": [
-            "Halitosis is unpleasant breath from any source; oral malodor comes from the mouth only (CCP Reference, p370; ECP Reference, p156).",
+            "Halitosis is unpleasant breath from any source; oral malodor comes from the mouth only (CCP p370; ECP p156).",
             "Classes by patient criteria: genuine halitosis, pseudohalitosis, halitophobia (ECP p157).",
             "The mouth is the source in 85% (CCP p370) or at least 90% (ECP p157).",
             "Incidence is up to 50% in industrialized countries (CCP p370); chronic in at least 25% (ECP p156).",
@@ -31,7 +31,7 @@ CHAPTERS = [
             "Cysteine gives hydrogen sulfide; methionine gives methylmercaptan (CCP p371).",
             "Morning breath comes from low saliva flow and disappears after breakfast or hygiene (CCP p370)."
         ],
-        "clinical_pearl": "More than 90% of people have gingivitis or periodontitis, so it is easy to blame the gums and miss a more important disease. Exclude other causes before you stop looking (CCP p370-p371).",
+        "clinical_pearl": "More than 90% of people have gingivitis or periodontitis, so it is easy to blame the gums and miss a more important disease. Exclude other causes before you stop looking (CCP p370-371).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -51,7 +51,7 @@ CHAPTERS = [
 1. What is halitophobia? (Predicted)
 2. Name the volatile sulfur compounds. (Predicted)
 
-### Printed Multiple Choice Question (ECP p160-p161)
+### Printed Multiple Choice Question (ECP p160-161)
 
 1. Halitosis is primarily because of: **hydrogen sulfide** (key a)."""
             },
@@ -71,7 +71,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Classification",
-                "content": """**A. By etiology (Dominic et al., 1982)** `[ECP p156-p157]`
+                "content": """**A. By etiology (Dominic et al., 1982)** `[ECP p156-157]`
 
 | Factor | Pathologic | Nonpathologic |
 |---|---|---|
@@ -80,7 +80,7 @@ CHAPTERS = [
 
 - **Xerostomia** is listed separately: Sjogren's syndrome, radiation therapy.
 
-**B. By patient criteria (printed "Iwakuru et al., 1994")** `[ECP p156-p157]`
+**B. By patient criteria (printed "Iwakuru et al., 1994")** `[ECP p156-157]`
 
 | Class | Meaning |
 |---|---|
@@ -171,16 +171,16 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "11 min read",
         "key_points": [
-            "Sulfur compounds in breath rise with number, depth and bleeding of pockets (CCP Reference, p371).",
+            "Sulfur compounds in breath rise with number, depth and bleeding of pockets (CCP p371).",
             "They also worsen periodontitis: more permeability, collagenase and IL-1 (CCP p372).",
             "The dorsum of the tongue is a primary source; its area is 25 cm2 (CCP p372).",
             "Tongue coating is six times more prevalent in periodontitis (CCP p372).",
             "The stomach is rarely the cause: under 1% (CCP p373).",
-            "Rotten apples: diabetes; fish: kidney failure or trimethylaminuria; sweet: liver (CCP p375; ECP Reference, p157).",
+            "Rotten apples: diabetes; fish: kidney failure or trimethylaminuria; sweet: liver (CCP p375; ECP p157).",
             "Ozena is caused by Klebsiella ozenae (CCP p372).",
-            "Most common extraoral cause in the ECP key: chronic sinusitis (ECP p160-p161)."
+            "Most common extraoral cause in the ECP key: chronic sinusitis (ECP p160-161)."
         ],
-        "clinical_pearl": "Look at the back of the tongue before you blame the stomach. Gut disease explains fewer than 1 case in 100, and Helicobacter pylori has no convincing link (CCP p372-p373).",
+        "clinical_pearl": "Look at the back of the tongue before you blame the stomach. Gut disease explains fewer than 1 case in 100, and Helicobacter pylori has no convincing link (CCP p372-373).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -196,7 +196,7 @@ CHAPTERS = [
 1. Role of tongue coating in malodor. (Predicted)
 2. Effect of volatile sulfur compounds on the periodontium. (Predicted)
 
-### Printed Multiple Choice Questions (ECP p160-p161)
+### Printed Multiple Choice Questions (ECP p160-161)
 
 1. Most common extraoral cause of halitosis is: **chronic sinusitis** (key b).
 2. A sweet odor could be associated with: **liver insufficiency** (key a)."""
@@ -205,7 +205,7 @@ CHAPTERS = [
                 "title": "2. Physiologic and Pathologic Causes (ECP Lists)",
                 "content": """**Physiologic** `[ECP p157]`: mouth breathing, medications, ageing and poor dental hygiene, fasting or starvation, tobacco, foods (onion, garlic) and alcohol.
 
-**Pathologic, oral** `[ECP p157-p158]`: periodontal infection (subgingival biofilm, acute NUG, pericoronitis); tongue coating; stomatitis, xerostomia; faulty restorations; unclean dentures; oral cancer, candidiasis; parotitis, cleft palate; aphthous ulcers, dental abscesses.
+**Pathologic, oral** `[ECP p157-158]`: periodontal infection (subgingival biofilm, acute NUG, pericoronitis); tongue coating; stomatitis, xerostomia; faulty restorations; unclean dentures; oral cancer, candidiasis; parotitis, cleft palate; aphthous ulcers, dental abscesses.
 
 **Pathologic, systemic and extraoral** `[ECP p158]`
 
@@ -228,7 +228,7 @@ CHAPTERS = [
 - Producers: *P. gingivalis*, *P. intermedia/nigrescens*, *A. actinomycetemcomitans*, *C. rectus*, *F. nucleatum*, *P. micros*, *T. forsythia*, *Eubacterium*, spirochetes.
 - Gas levels correlate with pocket **depth, number and bleeding**.
 - Low oxygen in deep pockets lowers **pH** and activates decarboxylation of lysine and ornithine to **cadaverine and putrescine**.
-- Not every periodontitis patient complains of odor, and vice versa `[CCP p371-p372]`.
+- Not every periodontitis patient complains of odor, and vice versa `[CCP p371-372]`.
 
 **Odor compounds worsen periodontitis** `[CCP p372]`
 
@@ -257,7 +257,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Extraoral Causes (CCP Detail)",
-                "content": """**Ear, nose, throat** `[CCP p372-p373]`
+                "content": """**Ear, nose, throat** `[CCP p372-373]`
 
 - Acute pharyngitis, purulent sinusitis, **postnasal drip** (with chronic sinusitis or regurgitation esophagitis).
 - **Ozena** (*Klebsiella ozenae*): rare atrophy of nasal mucosa with crusts; very strong odor.
@@ -299,7 +299,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Map of Causes",
-                "content": "Draw a head and trunk with the mouth largest (tongue, pockets, caries, dentures) and smaller labels for nose and tonsils, lungs, esophagus and stomach, liver, kidney and pancreas with the odor of each `[CCP p371-p375; ECP p157-p158]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a head and trunk with the mouth largest (tongue, pockets, caries, dentures) and smaller labels for nose and tonsils, lungs, esophagus and stomach, liver, kidney and pancreas with the odor of each `[CCP p371-375; ECP p157-158]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -311,7 +311,7 @@ CHAPTERS = [
                     ["**Main sources**", "Tongue coating, pockets", "Sinus, tonsils, lungs, metabolism"],
                     ["**Main gases**", "Volatile sulfur compounds", "Ketones, ammonium, trimethylamine"],
                     ["**Who treats**", "Dentist or periodontist", "Concerned specialist"],
-                    ["**Source**", "CCP p370-p372; ECP p157", "CCP p371-p373; ECP p157, p159"]
+                    ["**Source**", "CCP p370-372; ECP p157", "CCP p371-373; ECP p157, p159"]
                 ]
             }
         ],
@@ -329,7 +329,7 @@ CHAPTERS = [
             "What are tonsilloliths? (Answer: Calculus formed in the crypts of the tonsils [CCP p372].)",
             "What does a smell of rotten apples mean? (Answer: Ketones of uncontrolled diabetes [CCP p375; ECP p157].)",
             "What does a fishy odor mean? (Answer: Kidney insufficiency or trimethylaminuria [CCP p373, p375; ECP p157].)",
-            "What does a sweet odor suggest? (Answer: Liver insufficiency [CCP p375; ECP p157, p160-p161].)",
+            "What does a sweet odor suggest? (Answer: Liver insufficiency [CCP p375; ECP p157, p160-161].)",
             "Which antimicrobial can cause malodor? (Answer: Metronidazole [CCP p373].)",
             "When do sulfur compounds rise in women? (Answer: About ovulation and in the perimenstrual period, two to four times [CCP p373].)",
             "Why do dentures smell? (Answer: The porous fitting surface retains bacteria, yeasts and debris [CCP p371].)"
@@ -342,12 +342,12 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "13 min read",
         "key_points": [
-            "Organoleptic rating by a trained judge is the gold standard (CCP Reference, p374; ECP Reference, p160-p161).",
+            "Organoleptic rating by a trained judge is the gold standard (CCP p374; ECP p160-161).",
             "Scale: 0 to 5 in CCP (p374); 1 to 5 in ECP (p158).",
             "Preparation: no fragrance, smoking, alcohol or garlic for 12 hours, for patient and judge (CCP p375).",
             "Halimeter: total sulfides only; 100 ppb or lower means no malodor (CCP p375).",
             "Gas chromatography separates the gases and helps in nonoral causes (CCP p375; ECP p158).",
-            "BANA test detects trypsin-like enzyme of P. gingivalis, T. denticola and B. forsythus (ECP p158-p161).",
+            "BANA test detects trypsin-like enzyme of P. gingivalis, T. denticola and B. forsythus (ECP p158-161).",
             "Nose smells, mouth does not: suspect a nasal or sinus cause (CCP p375).",
             "Smelling breath in cupped hands is not a valid test (CCP p374)."
         ],
@@ -368,7 +368,7 @@ CHAPTERS = [
 1. What is a Halimeter? (Predicted)
 2. What is the wrist-lick test? (Predicted)
 
-### Printed Multiple Choice Questions (ECP p160-p161)
+### Printed Multiple Choice Questions (ECP p160-161)
 
 1. Halitosis is measured with: **osmoscope** (key b).
 2. BANA test measures activity of: **trypsin like enzyme** (key d).
@@ -396,13 +396,13 @@ CHAPTERS = [
 | **Hydrogen sulfide** | 6.4 x 10^-10 | 5.0 x 10^-10 | 4.8-fold | about 1.7 x 10^1 |
 | **Methylmercaptan** | 1.0 x 10^-11 | 1.0 x 10^-11 | 7.2-fold | about 1.7 x 10^1 |
 
-- Odor power is strongest for the **three sulfides** (fivefold to tenfold rise needed). The text says the others need **25 to 100 times**, yet its table gives butyrate 10-fold and skatole 8-fold `[CCP p373-p374]`.
+- Odor power is strongest for the **three sulfides** (fivefold to tenfold rise needed). The text says the others need **25 to 100 times**, yet its table gives butyrate 10-fold and skatole 8-fold `[CCP p373-374]`.
 - **Skatole and methylmercaptan** are detected at the lowest concentrations. The sulfides leave the liquid phase **first** `[CCP p373]`.
 - Rating against concentration is **exponential**: instrument readings need **log transformation** `[CCP p373]`."""
             },
             {
                 "title": "3. History and Clinical Examination",
-                "content": """**History** `[CCP p373-p374]`
+                "content": """**History** `[CCP p373-374]`
 
 - "**Listen to the patient, and the patient will tell you the diagnosis.**" In private, at the desk, before examination.
 - Ask: frequency; time of day (**after meals:** stomach hernia); noticed by **others**; medicines; dryness; other symptoms.
@@ -436,7 +436,7 @@ CHAPTERS = [
 | **4** | Strong offensive | Strong, objectionable but tolerable |
 | **5** | Extremely foul | Severe, overwhelming, cannot be tolerated |
 
-**The judge** `[CCP p374-p375]`
+**The judge** `[CCP p374-375]`
 
 - Must not have **anosmia**; acuity falls after **60**. Tests: **Smell Identification Test** (quality) and dilutions of isovaleric acid, phenethyl alcohol, thiophene, pyridine (quantity) by the **psychophysical staircase method**; threshold is the average of ascending and descending levels.
 - Viral infection affects smell **transiently**; **concussion and smoking** permanently.
@@ -472,7 +472,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Other Tests",
-                "content": """**BANA test** `[ECP p158-p159]`
+                "content": """**BANA test** `[ECP p158-159]`
 
 - **Benzoyl-DL-arginine-naphthylamide**. *P. gingivalis*, *T. denticola* and *B. forsythus* have an enzyme (**trypsin-like**) that breaks it down.
 - Saliva sample on the compound; **color change** is positive.
@@ -498,12 +498,12 @@ CHAPTERS = [
                 "title": "7. Viva Pearls & Rapid Review",
                 "content": """- Gold standard: the **human nose** `[CCP p374]`.
 - Halimeter: **sulfur gases only** `[CCP p375]`.
-- **BANA:** three bacteria, trypsin-like enzyme `[ECP p158-p161]`.
+- **BANA:** three bacteria, trypsin-like enzyme `[ECP p158-161]`.
 - **12 hours** rule `[CCP p375; ECP p158]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Four Samples and the Tests",
-                "content": "Draw a face in profile with four numbered sniff points (open mouth, expired breath, tongue scraping, nose) and, beside it, boxes for the Halimeter, gas chromatograph, BANA and Diamond probe with what each detects `[CCP p375; ECP p158-p159]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a face in profile with four numbered sniff points (open mouth, expired breath, tongue scraping, nose) and, beside it, boxes for the Halimeter, gas chromatograph, BANA and Diamond probe with what each detects `[CCP p375; ECP p158-159]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -515,13 +515,13 @@ CHAPTERS = [
                     ["**Objective**", "No, judge dependent", "Yes, in ppb", "Yes, most detailed"],
                     ["**Availability**", "Any clinic", "Portable", "Centers; OralChroma is portable"],
                     ["**Main weakness**", "Needs a tested judge, repeated visits", "Misses diamines; alcohol interferes", "Elaborate"],
-                    ["**Source**", "CCP p374-p375", "CCP p375; ECP p158", "CCP p375; ECP p158"]
+                    ["**Source**", "CCP p374-375", "CCP p375; ECP p158", "CCP p375; ECP p158"]
                 ]
             }
         ],
         "must_draw": "Four organoleptic samples and four instrument tests.",
         "viva_questions": [
-            "What is the gold standard for halitosis? (Answer: Organoleptic rating by a trained judge [CCP p374; ECP p160-p161].)",
+            "What is the gold standard for halitosis? (Answer: Organoleptic rating by a trained judge [CCP p374; ECP p160-161].)",
             "What is the CCP scale? (Answer: 0 no odor to 5 extremely foul odor [CCP p374].)",
             "How does the ECP scale differ? (Answer: It runs from 1, absence of odor, to 5 [ECP p158].)",
             "What must patient and judge avoid? (Answer: Fragrance, smoking, alcohol and garlic for 12 hours [CCP p375].)",
@@ -548,12 +548,12 @@ CHAPTERS = [
         "category": "Periodontal Medicine",
         "reading_time": "11 min read",
         "key_points": [
-            "Four strategies: mechanical, chemical, conversion to nonvolatile form, masking (CCP Reference, p377).",
+            "Four strategies: mechanical, chemical, conversion to nonvolatile form, masking (CCP p377).",
             "Clean the tongue as far back as possible, gently, with a scraper (CCP p378).",
             "Brushing teeth and tongue: 73% less sulfur gas; teeth alone 30%; up to 1 hour (CCP p378).",
             "One-stage full-mouth disinfection cut organoleptic levels up to 90% (CCP p378).",
             "Chlorhexidine 0.2%: 43% less sulfur gas, over 50% better odor rating (CCP p378).",
-            "Halita: 0.05% chlorhexidine, 0.05% CPC, 0.14% zinc lactate, no alcohol (CCP p379; ECP Reference, p160).",
+            "Halita: 0.05% chlorhexidine, 0.05% CPC, 0.14% zinc lactate, no alcohol (CCP p379; ECP p160).",
             "Zinc binds sulfur and is nontoxic, noncumulative and does not stain (CCP p379).",
             "Masking works only for a short time (CCP p380)."
         ],
@@ -574,7 +574,7 @@ CHAPTERS = [
 2. Role of zinc in halitosis. (Predicted)
 3. What is the cysteine challenge test? (Predicted)
 
-*Source: CCP Reference, Ch 19 (p377-p380); ECP Reference, Ch 11 (p159-p160).*"""
+*Source: CCP Reference, Ch 19 (p377-380); ECP Reference, Ch 11 (p159-160).*"""
             },
             {
                 "title": "2. Plan of Treatment",
@@ -598,7 +598,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Mechanical Reduction",
-                "content": """`[CCP p377-p378]`
+                "content": """`[CCP p377-378]`
 
 - **Tongue cleaning** reduces coating and organisms. (Other reports: microbes fall negligibly; the loss of **nutrients** explains the effect.)
 - **Technique:** toothbrush, preferably a **scraper**; **gentle**; as far **back** as possible; repeat until almost no coating comes off. Pull the tongue out with gauze. **Gagging** lessens with practice. **Taste** improves.
@@ -609,7 +609,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Chemical Reduction",
-                "content": """All agents lower total organisms only **temporarily** `[CCP p378-p379]`.
+                "content": """All agents lower total organisms only **temporarily** `[CCP p378-379]`.
 
 | Agent | Evidence |
 |---|---|
@@ -639,7 +639,7 @@ CHAPTERS = [
 - **Zinc citrate/triclosan** on the tongue: morning odor controlled for 4 hours; less effective without flavor oil.
 - **Triclosan with copolymer**, 7 days: up to **41%**; benefit over placebo **17%**.
 
-**Chewing gum** `[CCP p379-p380]`
+**Chewing gum** `[CCP p379-380]`
 
 - With fluoride or chlorhexidine: mechanical and chemical.
 - **Tea extract:** epigallocatechin (EGCg) turns methylmercaptan into a nonvolatile product.
@@ -663,7 +663,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Must-Draw Diagram: Four Strategies",
-                "content": "Draw a tongue and tooth as the source and four arrows: scraper (mechanical), rinse bottle (chemical), zinc joining sulfur (conversion), mint (masking), with the best figure beside each `[CCP p377-p380; ECP p160]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a tongue and tooth as the source and four arrows: scraper (mechanical), rinse bottle (chemical), zinc joining sulfur (conversion), mint (masking), with the best figure beside each `[CCP p377-380; ECP p160]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -675,7 +675,7 @@ CHAPTERS = [
                     ["**Effect on sulfur gas**", "43% lower (0.2%)", "About 80% lower for 3 hours"],
                     ["**Special merit**", "High substantivity", "Nontoxic, noncumulative, no discoloration"],
                     ["**Together**", "Synergistic in Halita", "Synergistic in Halita"],
-                    ["**Source**", "CCP p378-p379", "CCP p379; ECP p160"]
+                    ["**Source**", "CCP p378-379", "CCP p379; ECP p160"]
                 ]
             }
         ],

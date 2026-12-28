@@ -29,7 +29,7 @@ CHAPTERS = [
             "Former smokers respond to therapy like nonsmokers (CCP p643).",
             "Quality of plaque matters more than quantity for periodontitis (CCP p643; ECP p318)."
         ],
-        "clinical_pearl": "Smoking is the risk factor worth chasing first. It harms the response to therapy, yet a former smoker responds much as a nonsmoker does, so quitting pays back (CCP p642-p643).",
+        "clinical_pearl": "Smoking is the risk factor worth chasing first. It harms the response to therapy, yet a former smoker responds much as a nonsmoker does, so quitting pays back (CCP p642-643).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -89,7 +89,7 @@ CHAPTERS = [
 | **Risk indicators** | HIV/AIDS, osteoporosis, infrequent dental visits |
 | **Risk markers** | Previous history of periodontal disease, bleeding on probing |
 
-- **ECP Table 31.1** gives the same scheme but prints tobacco **chewing** where its text and CCP say smoking, and leaves out infrequent dental visits, which its text includes `[ECP p318-p319]`.
+- **ECP Table 31.1** gives the same scheme but prints tobacco **chewing** where its text and CCP say smoking, and leaves out infrequent dental visits, which its text includes `[ECP p318-319]`.
 
 **Lamster's grouping (2006), Flowchart 31.1** `[ECP p318]`
 
@@ -116,7 +116,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Tobacco Smoking and Diabetes",
-                "content": """**Smoking** `[CCP p642-p643; ECP p318]`
+                "content": """**Smoking** `[CCP p642-643; ECP p318]`
 
 - Well-established risk factor; a **direct relationship** with prevalence, **independent** of oral hygiene and age.
 - **Negative impact** on response to therapy; **former smokers** respond similarly to nonsmokers, so intervention works.
@@ -159,7 +159,7 @@ CHAPTERS = [
                     ["**Studies**", "Longitudinal", "Cross-sectional only"],
                     ["**Status**", "Established", "Probable or putative"],
                     ["**Examples**", "Smoking, diabetes", "HIV/AIDS, osteoporosis"],
-                    ["**Source**", "CCP p642-p643", "CCP p642-p643; ECP p319"]
+                    ["**Source**", "CCP p642-643", "CCP p642-643; ECP p319"]
                 ]
             },
             {
@@ -168,7 +168,7 @@ CHAPTERS = [
                 "rows": [
                     ["**Meaning**", "Cannot be modified", "Predicts, does not cause"],
                     ["**Examples**", "Age, gender, genetics", "Previous disease, bleeding on probing"],
-                    ["**Source**", "CCP p642-p643; ECP p317", "CCP p642-p643; ECP p319"]
+                    ["**Source**", "CCP p642-643; ECP p317", "CCP p642-643; ECP p319"]
                 ]
             }
         ],
@@ -206,7 +206,7 @@ CHAPTERS = [
             "The evidence for HIV as a risk factor is not conclusive (CCP p645; ECP p319).",
             "Osteoporosis does not initiate periodontitis but may aggravate it (CCP p645; ECP p319).",
             "Bleeding with increasing pocket depth is an excellent predictor of loss; absence of bleeding indicates health (CCP p645).",
-            "After a negative response to therapy, reassess the risk elements (CCP p646-p647)."
+            "After a negative response to therapy, reassess the risk elements (CCP p646-647)."
         ],
         "clinical_pearl": "Periodontitis in a young patient is more worrying than the same loss in an older one: more years of exposure lie ahead, and an unchangeable genetic factor is often behind it (CCP p644).",
         "sections": [
@@ -235,7 +235,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Genetic Factors",
-                "content": """`[CCP p643-p644; ECP p318-p319]`
+                "content": """`[CCP p643-644; ECP p318-319]`
 
 - **Twin studies:** genes influence gingivitis measures, probing depth, attachment loss and interproximal bone height. **Familial aggregation** in aggressive periodontitis.
 - **Kornman:** altered **IL-1 alpha and IL-1 beta** genes with severe chronic periodontitis in **nonsmokers**. Other studies found limited association, so its use in the general population may be limited.
@@ -258,7 +258,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Stress",
-                "content": """`[CCP p644-p645; ECP p319]`
+                "content": """`[CCP p644-645; ECP p319]`
 
 - **Necrotizing ulcerative gingivitis** increases during stress.
 - **Mechanism:** interferes with immune function; raises circulating hormones.
@@ -282,7 +282,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Clinical Risk Assessment",
-                "content": """**Box 38-2** `[CCP p646; ECP p319-p320]`
+                "content": """**Box 38-2** `[CCP p646; ECP p319-320]`
 
 | Source | Elements |
 |---|---|
@@ -291,7 +291,7 @@ CHAPTERS = [
 | **Dental history** | Family history of early tooth loss (genetic predisposition to aggressive disease); previous periodontal disease; frequency of care |
 | **Clinical examination** | Plaque (microbial sampling), calculus, bleeding on probing, extent of attachment loss (aggressive forms), tooth: plaque-retentive areas, anatomic and restorative factors |
 
-**From risk to treatment, Figure 38-1** `[CCP p646-p647]`
+**From risk to treatment, Figure 38-1** `[CCP p646-647]`
 
 1. **History and examination.**
 2. **Identify** risk factors and determinants, and act on each.
@@ -359,8 +359,8 @@ CHAPTERS = [
             "Is HIV a proven risk factor? (Answer: No, the evidence is not conclusive [CCP p645; ECP p319].)",
             "Who is at greatest risk of future attachment loss? (Answer: Patients with the most severe existing loss [CCP p645].)",
             "When does bleeding predict attachment loss? (Answer: When coupled with increasing pocket depth [CCP p645; ECP p319].)",
-            "What does a family history of early tooth loss suggest? (Answer: Genetic predisposition to aggressive periodontitis [CCP p645-p646].)",
-            "What is done after a negative response to therapy? (Answer: Reassess risk factors and determinants [CCP p646-p647].)"
+            "What does a family history of early tooth loss suggest? (Answer: Genetic predisposition to aggressive periodontitis [CCP p645-646].)",
+            "What is done after a negative response to therapy? (Answer: Reassess risk factors and determinants [CCP p646-647].)"
         ]
     }
 ]

@@ -22,7 +22,7 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Periodontitis is multifactorial: genes and environment both act (CCP Reference, p234, p246).",
+            "Periodontitis is multifactorial: genes and environment both act (CCP p234, p246).",
             "In monogenic disease genes are causative; in multifactorial disease they are susceptibility genes, or more correctly susceptibility alleles (CCP p234).",
             "Genotype is the genetic composition; phenotype is the collection of traits (CCP p234).",
             "Segregation analysis finds the best-fitting model of inheritance but cannot separate genes from unmeasured environmental causes (CCP p235).",
@@ -58,13 +58,13 @@ CHAPTERS = [
                 "content": """- Periodontitis was thought to be strictly environmental, but environment explains only **part** of the variability `[CCP p233]`.
 - In the natural history study of **Loe**, with poor hygiene and no dental care, some people developed disease rapidly and others little or none `[CCP p233]`.
 - The specific role of genes in susceptibility remains **largely unknown** `[CCP p233]`.
-- Critics may say every disease has some genetic variation. So two further questions count: (1) **which alleles** have a measurable effect, (2) whether prevention, diagnosis or treatment can be **improved** by knowing them `[CCP p234-p235]`.
+- Critics may say every disease has some genetic variation. So two further questions count: (1) **which alleles** have a measurable effect, (2) whether prevention, diagnosis or treatment can be **improved** by knowing them `[CCP p234-235]`.
 
 **Names** `[CCP p233]`: since the **1999** scheme, localized and generalized **juvenile** periodontitis are localized and generalized **aggressive** periodontitis. **Chronic** periodontitis is slow or moderately progressing disease; "adult periodontitis" meant patients **35 years or older**. Most studies here used the older age limits."""
             },
             {
                 "title": "3. Genetic Terms",
-                "content": """`[CCP p233-p235]`
+                "content": """`[CCP p233-235]`
 
 | Term | Meaning |
 |---|---|
@@ -128,13 +128,13 @@ CHAPTERS = [
             {
                 "title": "7. Viva Pearls & Rapid Review",
                 "content": """- **MZ 100%, DZ 50%** shared genes `[CCP p235]`.
-- **Families** for linkage, **cases and controls** for association `[CCP p235-p236]`.
+- **Families** for linkage, **cases and controls** for association `[CCP p235-236]`.
 - **LOD** = logarithm of the odds `[CCP p235]`.
 - Susceptibility allele plus environment gives disease `[CCP p234]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Four Genetic Study Designs",
-                "content": "Draw four boxes: a pedigree for segregation, MZ and DZ twin pairs, a chromosome with a marker close to the disease allele for linkage, and case and control groups with allele frequencies for association `[CCP p235-p236]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw four boxes: a pedigree for segregation, MZ and DZ twin pairs, a chromosome with a marker close to the disease allele for linkage, and case and control groups with allele frequencies for association `[CCP p235-236]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -146,7 +146,7 @@ CHAPTERS = [
                     ["**Compares**", "Marker and disease passing together", "Allele frequencies"],
                     ["**Statistic or idea**", "LOD score", "Linkage disequilibrium"],
                     ["**Range or limit**", "Within 20-30 centimorgans", "Chance, race and environment can mislead"],
-                    ["**Source**", "CCP p235", "CCP p235-p236"]
+                    ["**Source**", "CCP p235", "CCP p235-236"]
                 ]
             },
             {
@@ -187,7 +187,7 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "12 min read",
         "key_points": [
-            "Several inherited disorders carry aggressive periodontitis; they affect phagocytes, epithelia, connective tissue or teeth (CCP Reference, p237).",
+            "Several inherited disorders carry aggressive periodontitis; they affect phagocytes, epithelia, connective tissue or teeth (CCP p237).",
             "Papillon-Lefevre syndrome is autosomal recessive, from cathepsin C mutations on chromosome 11, with palmoplantar hyperkeratosis (CCP p237).",
             "Leukocyte adhesion deficiency type I is a defect of CD18; type II of CD15 (CCP p237).",
             "Hypophosphatasia: alkaline phosphatase gene mutation, cementum hypoplasia and premature loss of primary teeth (CCP p237).",
@@ -196,7 +196,7 @@ CHAPTERS = [
             "Linkage has been reported to 4q11-13 and 1q25 (CCP p240).",
             "Even in Papillon-Lefevre syndrome destruction can be arrested by eliminating A. actinomycetemcomitans (CCP p237)."
         ],
-        "clinical_pearl": "Young child, pockets and loose primary teeth: look at the palms and soles. Hyperkeratosis points to Papillon-Lefevre syndrome (CCP p237-p238).",
+        "clinical_pearl": "Young child, pockets and loose primary teeth: look at the palms and soles. Hyperkeratosis points to Papillon-Lefevre syndrome (CCP p237-238).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -249,7 +249,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Three Disorders in Detail",
-                "content": """**Papillon-Lefevre syndrome (PLS)** `[CCP p237-p238]`
+                "content": """**Papillon-Lefevre syndrome (PLS)** `[CCP p237-238]`
 
 - Rare, **autosomal recessive**. **Palmoplantar hyperkeratosis** and aggressive periodontitis of **primary and secondary** dentitions shortly after eruption. Elbows and knees may be affected.
 - Gene: cathepsin C at **11q14-q21**. Cathepsin C is a **cysteine protease** of epithelium and neutrophils that degrades proteins and activates **proenzymes**.
@@ -257,7 +257,7 @@ CHAPTERS = [
 - Destruction stops when ***A. actinomycetemcomitans*** is eliminated: it is a **specific infection in a highly susceptible host**.
 - A **Jordanian family** with nonsyndromic prepubertal periodontitis was homozygous for a cathepsin C mutation. Others see prepubertal periodontitis as heterogeneous, in some families a **partially penetrant** PLS.
 
-**Leukocyte adhesion deficiency (LAD)** `[CCP p237-p239]`
+**Leukocyte adhesion deficiency (LAD)** `[CCP p237-239]`
 
 - Leukocytes must **adhere** to and cross the vessel wall. Three adhesion molecules share a **beta subunit, CD18**, each with its own alpha subunit (**CD11a, b or c**).
 - **Homozygotes:** marked loss of molecules, recurrent infections (middle ear, tongue, perirectal) and prepubertal periodontitis.
@@ -286,7 +286,7 @@ CHAPTERS = [
 | African American, Caucasian | 100 (631) | **Autosomal dominant** | Allele more frequent in blacks than whites |
 
 - **X-linked** inheritance (Melnick) is now attributed to **ascertainment bias**: women seek care and join studies more often. **Father-to-son** transmission, later reported, argues against it `[CCP p239]`.
-- All support a **major gene**; polygenic models alone do not explain the patterns. Errors come from diagnosing older people and the **narrow age range** `[CCP p239-p240]`.
+- All support a **major gene**; polygenic models alone do not explain the patterns. Errors come from diagnosing older people and the **narrow age range** `[CCP p239-240]`.
 - **Schenkein's model** `[CCP p240]`: the disease allele (**dominant**) and the **IgG2** response to lipopolysaccharide (**codominant**) segregate independently. Two high-response alleles: **localized** disease. One: **more widespread** disease."""
             },
             {
@@ -318,7 +318,7 @@ CHAPTERS = [
                     ["**Molecule**", "CD18, beta-2 integrin chain", "CD15, ligand for E and P selectins"],
                     ["**Basic fault**", "Integrin of the LFA molecule", "Inborn error in fucose metabolism"],
                     ["**Result**", "Leukocytes cannot adhere to endothelium", "Leukocytes cannot adhere to endothelium"],
-                    ["**Source**", "CCP p237-p239", "CCP p237"]
+                    ["**Source**", "CCP p237-239", "CCP p237"]
                 ]
             },
             {
@@ -329,7 +329,7 @@ CHAPTERS = [
                     ["**Inheritance**", "Autosomal recessive", "Autosomal dominant and recessive forms"],
                     ["**Outside the mouth**", "Palmoplantar hyperkeratosis", "Skeletal anomalies"],
                     ["**Teeth**", "Aggressive periodontitis, both dentitions", "Cementum hypoplasia, early loss of primary teeth"],
-                    ["**Source**", "CCP p237-p238", "CCP p237"]
+                    ["**Source**", "CCP p237-238", "CCP p237"]
                 ]
             }
         ],
@@ -349,7 +349,7 @@ CHAPTERS = [
             "Does family clustering prove a genetic cause? (Answer: No, families also share environment [CCP p238].)",
             "Which mode of inheritance was favored in Finland? (Answer: Autosomal recessive [CCP p239].)",
             "Which mode was favored in the largest United States study? (Answer: Autosomal dominant [CCP p239].)",
-            "Why was X-linked inheritance proposed and then doubted? (Answer: More affected females, later explained by ascertainment bias and father-to-son transmission [CCP p238-p239].)",
+            "Why was X-linked inheritance proposed and then doubted? (Answer: More affected females, later explained by ascertainment bias and father-to-son transmission [CCP p238-239].)",
             "Name two chromosomal regions linked with aggressive periodontitis. (Answer: 4q11-13 and 1q25 [CCP p240].)"
         ]
     },
@@ -360,7 +360,7 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "11 min read",
         "key_points": [
-            "HLA genes lie on chromosome 6; more than 150 antigens are defined serologically (CCP Reference, p240).",
+            "HLA genes lie on chromosome 6; more than 150 antigens are defined serologically (CCP p240).",
             "HLA-A9 and B15 are consistently associated with aggressive periodontitis: risk about 1.5 to 3.5 times (CCP p240).",
             "HLA-A2 appears less prevalent in aggressive periodontitis and may be protective (CCP p240).",
             "HLA-DR4 is associated with type 1 diabetes and diabetes-related complications including periodontitis (CCP p240).",
@@ -404,7 +404,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Summary of HLA Studies (Table 11-3)",
-                "content": """AP = aggressive, CP = chronic, RPP = rapidly progressive periodontitis. "Up" and "down" replace the printed arrows. `[CCP p241-p242]`
+                "content": """AP = aggressive, CP = chronic, RPP = rapidly progressive periodontitis. "Up" and "down" replace the printed arrows. `[CCP p241-242]`
 
 | Disease; group | Cases | Association | Comment |
 |---|---|---|---|
@@ -512,11 +512,11 @@ CHAPTERS = [
         "category": "Etiology of Periodontal Diseases",
         "reading_time": "10 min read",
         "key_points": [
-            "Twin studies in Minnesota: 38-82% of variance for gingivitis, probing depth and attachment loss was genetic (CCP Reference, p243).",
+            "Twin studies in Minnesota: 38-82% of variance for gingivitis, probing depth and attachment loss was genetic (CCP p243).",
             "Reared-apart identical twins were as similar as reared-together twins (CCP p243).",
             "Concordance for periodontitis was 23% in MZ and 8% in DZ twins (CCP p243).",
             "Heritability of extent and severity is about 50% and is not explained by smoking, dental care or hygiene habits (CCP p243).",
-            "Host genes influence the oral flora in adolescents but not the subgingival flora of adults (CCP p243-p244).",
+            "Host genes influence the oral flora in adolescents but not the subgingival flora of adults (CCP p243-244).",
             "A positive IL-1 genotype raised tooth loss 2.7 times in maintenance patients; with heavy smoking nearly eightfold (CCP p246).",
             "Smoking appears to override any genetic susceptibility or resistance (CCP p246).",
             "Few polymorphisms have been consistently associated with periodontal disease (CCP p246)."
@@ -550,7 +550,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Twin Studies",
-                "content": """`[CCP p243-p244]`
+                "content": """`[CCP p243-244]`
 
 | Study | Finding |
 |---|---|
@@ -566,7 +566,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Genes and Smoking",
-                "content": """**The studies conflict** `[CCP p245-p246]`
+                "content": """**The studies conflict** `[CCP p245-246]`
 
 | Study | IL-1 genotype and disease |
 |---|---|
@@ -578,7 +578,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Clinical Implications",
-                "content": """`[CCP p245-p246]`
+                "content": """`[CCP p245-246]`
 
 1. **Genetic tests** may find patients likely to develop disease, recurrent disease or tooth loss; useful in only a **subset** of patients or populations.
 2. **Counseling:** explain what a test can do, act on the result, advise and support before and after.
@@ -618,7 +618,7 @@ CHAPTERS = [
                     ["**Likely model**", "A major gene; mode disputed", "Heritability about 50%"],
                     ["**Markers**", "HLA-A9, B15; 1q25", "Composite IL-1 genotype"],
                     ["**Resistance marker**", "HLA-A2 perhaps", "HLA-B5 in one study"],
-                    ["**Source**", "CCP p237-p243", "CCP p243-p246"]
+                    ["**Source**", "CCP p237-243", "CCP p243-246"]
                 ]
             }
         ],

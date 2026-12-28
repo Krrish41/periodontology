@@ -20,12 +20,12 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "Phase I therapy is the first step in the chronologic sequence of procedures that constitute periodontal treatment (CCP Reference, p762).",
+            "Phase I therapy is the first step in the chronologic sequence of procedures that constitute periodontal treatment (CCP p762).",
             "Objective: to alter or eliminate the microbial etiology and contributing factors for gingival and periodontal diseases (CCP p762).",
             "Synonyms: initial therapy, nonsurgical periodontal therapy, cause-related therapy, etiotropic phase of therapy (CCP p762).",
             "The specific aim for every patient is effective plaque control (CCP p762).",
             "Four means: complete calculus removal, correction of defective restorations, treatment of carious lesions, comprehensive daily plaque control (CCP p762).",
-            "Seven steps: limited plaque control instruction, supragingival calculus removal, recontouring defective restorations and crowns, obturation of carious lesions, comprehensive plaque control instruction, subgingival root treatment, tissue reevaluation (CCP p764-p765).",
+            "Seven steps: limited plaque control instruction, supragingival calculus removal, recontouring defective restorations and crowns, obturation of carious lesions, comprehensive plaque control instruction, subgingival root treatment, tissue reevaluation (CCP p764-765).",
             "Floss waits until calculus and overhanging restorations have been removed (CCP p764).",
             "Surgery is attempted only if plaque control is effective and the gingiva is free of overt inflammation (CCP p765)."
         ],
@@ -102,7 +102,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Control or Elimination of Contributing Local Factors",
-                "content": """**Therapies included, as required** `[CCP p762-p763]`
+                "content": """**Therapies included, as required** `[CCP p762-763]`
 
 1. Complete **removal of calculus**.
 2. Correction or replacement of **poorly fitting restorations and prosthetic devices**.
@@ -112,7 +112,7 @@ CHAPTERS = [
 6. Treatment of **occlusal trauma**.
 7. **Extraction** of hopeless teeth.
 
-- Mechanical control of inflammation and pocket reduction may need to be complemented by **antimicrobial agents and devices**, including necessary **plaque sampling and antibiotic-sensitivity testing** `[CCP p763-p764]`.
+- Mechanical control of inflammation and pocket reduction may need to be complemented by **antimicrobial agents and devices**, including necessary **plaque sampling and antibiotic-sensitivity testing** `[CCP p763-764]`.
 - ECP: chemical methods are very effective **during Phase I therapy**, as an adjunct to mechanical plaque control `[ECP p370]`.
 
 **What the steps achieve (Figure 49-3)** `[CCP p764]`
@@ -151,7 +151,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Sequence of Procedures (Seven Steps)",
-                "content": """`[CCP p764-p765]`
+                "content": """`[CCP p764-765]`
 
 | Step | Procedure | Details |
 |---|---|---|
@@ -181,13 +181,13 @@ CHAPTERS = [
                 "content": """- Phase I = **etiotropic** = **cause-related** = **initial** = **nonsurgical** therapy `[CCP p762]`.
 - It ends **with** reevaluation, not before it `[CCP p762]`.
 - Brush first, floss **after** calculus and overhangs are gone `[CCP p764]`.
-- Supragingival calculus is step **2**; subgingival root treatment is step **6** `[CCP p764-p765]`.
+- Supragingival calculus is step **2**; subgingival root treatment is step **6** `[CCP p764-765]`.
 - Caries is an **infection** and its control is part of Phase I `[CCP p765]`.
 - Key outcome: **elimination of inflammation** `[CCP p767]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Sequence of Phase I Therapy",
-                "content": "Draw a seven-step flowchart from limited plaque control instruction to tissue reevaluation, ending in two arrows: maintenance if healthy, surgical phase if pockets persist `[CCP p764-p765]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a seven-step flowchart from limited plaque control instruction to tissue reevaluation, ending in two arrows: maintenance if healthy, surgical phase if pockets persist `[CCP p764-765]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -211,12 +211,12 @@ CHAPTERS = [
             "Where does Phase I end? (Answer: It includes tissue reevaluation [CCP p762].)",
             "Specific aim for every patient? (Answer: Effective plaque control [CCP p762].)",
             "What does long-term success depend on? (Answer: Predominantly on maintaining the results of Phase I therapy [CCP p762].)",
-            "List the seven steps. (Answer: Limited plaque control instruction, supragingival calculus removal, recontouring restorations and crowns, obturation of caries, comprehensive plaque control instruction, subgingival root treatment, tissue reevaluation [CCP p764-p765].)",
+            "List the seven steps. (Answer: Limited plaque control instruction, supragingival calculus removal, recontouring restorations and crowns, obturation of caries, comprehensive plaque control instruction, subgingival root treatment, tissue reevaluation [CCP p764-765].)",
             "Why is floss not taught first? (Answer: It should await removal of calculus and overhanging restorations [CCP p764].)",
             "How is a subgingival overhang reached? (Answer: Reflection of a miniflap may be needed [CCP p765].)",
             "Why treat caries in Phase I? (Answer: Caries is an infection; cavities are bacterial reservoirs that shelter plaque and repopulate periodontal plaque [CCP p765].)",
             "When is a temporary restoration especially indicated? (Answer: When the prognosis of the tooth depends on the result of periodontal therapy [CCP p765].)",
-            "Name contributing local factors dealt with in Phase I. (Answer: Calculus, poor restorations and prostheses, caries, tooth position, food impaction, occlusal trauma, hopeless teeth [CCP p762-p763].)",
+            "Name contributing local factors dealt with in Phase I. (Answer: Calculus, poor restorations and prostheses, caries, tooth position, food impaction, occlusal trauma, hopeless teeth [CCP p762-763].)",
             "What is disinfection treatment? (Answer: Root planing in one long appointment or two on consecutive days with an antimicrobial regimen [CCP p764].)",
             "What is its purpose? (Answer: To control reinfection of treated teeth [CCP p767].)",
             "What must be present before pocket surgery? (Answer: Successful Phase I therapy, effective plaque control and gingiva free of overt inflammation [CCP p765].)",
@@ -230,12 +230,12 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "8 min read",
         "key_points": [
-            "Scaling and root planing studies of 1 month to 2 years: up to 80% reduction in bleeding on probing (CCP Reference, p765).",
+            "Scaling and root planing studies of 1 month to 2 years: up to 80% reduction in bleeding on probing (CCP p765).",
             "Mean probing depth reduction is 2 to 3 mm (CCP p765).",
             "Pockets of 4 mm or greater were reduced in number by 52% to 80% (CCP p765).",
             "Healing is by a long junctional epithelium, not new connective tissue attachment (CCP p765).",
             "The attachment epithelium reappears in 1 to 2 weeks; inflammation is substantially reduced within 3 to 4 weeks (CCP p765).",
-            "Reevaluate about 4 weeks after scaling and root planing (CCP p765); ECP: not earlier than 2 weeks (ECP Reference, p358).",
+            "Reevaluate about 4 weeks after scaling and root planing (CCP p765); ECP: not earlier than 2 weeks (ECP p358).",
             "Warn the patient about transient root hypersensitivity and gingival recession (CCP p765).",
             "The 5-mm standard: attachment loss of 5 mm or greater at reevaluation, consider referral (CCP p766)."
         ],
@@ -279,7 +279,7 @@ CHAPTERS = [
 | Number of pockets 4 mm or deeper | Reduced by **52% to 80%** |
 
 - Caries control and correction of poor restorations **augment** the healing gained by plaque control and scaling and root planing.
-- **Maximal healing is not possible** when local conditions retain plaque and provide reservoirs for repopulation by periodontal pathogens, as with an overhanging amalgam margin: gentle probing produces extreme bleeding (Figure 49-4) `[CCP p765-p766]`.
+- **Maximal healing is not possible** when local conditions retain plaque and provide reservoirs for repopulation by periodontal pathogens, as with an overhanging amalgam margin: gentle probing produces extreme bleeding (Figure 49-4) `[CCP p765-766]`.
 
 **Illustrated cases** `[CCP p763]`
 
@@ -321,7 +321,7 @@ CHAPTERS = [
                 "title": "4. Decision to Refer for Specialist Treatment",
                 "content": """- Treatment of most periodontal problems is in the hands of the **general dentist**; advanced or complicated cases need specialized treatment `[CCP p765]`.
 - Some patients have disease so severe or unusual that referral is obvious; many heal well after Phase I therapy and need only maintenance.
-- Any patient who does not clearly fall into either category is a **"candidate for referral"** `[CCP p765-p766]`.
+- Any patient who does not clearly fall into either category is a **"candidate for referral"** `[CCP p765-766]`.
 
 **The 5-mm standard** `[CCP p766]`
 
@@ -329,7 +329,7 @@ CHAPTERS = [
 - Basis: typical root length about **13 mm**; alveolar crest about **2 mm** apical to the bottom of the pocket; at 5 mm of loss only **about half the root support remains**.
 - Specialist care could help preserve the tooth by **eliminating deep pockets and regenerating support**.
 
-**Other factors in the decision** `[CCP p766-p767]`
+**Other factors in the decision** `[CCP p766-767]`
 
 | Factor | Significance |
 |---|---|
@@ -380,7 +380,7 @@ CHAPTERS = [
                     ["**Roots**", "Long, firm", "Short, hypermobile"],
                     ["**Access**", "No deep pockets or furcations", "Deep pockets, furcations"],
                     ["**Age**", "Loss in keeping with age", "Young patient with extensive loss"],
-                    ["**Source**", "CCP p765-p767", "CCP p766-p767"]
+                    ["**Source**", "CCP p765-767", "CCP p766-767"]
                 ]
             }
         ],

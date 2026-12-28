@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 2, The Normal Periodontium
-Chapter 6 Aging and the Periodontium (CCP Reference, PDF pages 133-137; references p137-p138)
+Chapter 6 Aging and the Periodontium (CCP Reference, PDF pages 133-137; references p137-138)
 merged with Chapter 3 Periodontal Structures in Aging Humans (ECP Reference, PDF pages 63-65)
 
 Essay topics:
@@ -20,16 +20,16 @@ CHAPTERS = [
         "category": "Normal Periodontium",
         "reading_time": "10 min read",
         "key_points": [
-            "Common to all periodontal tissues: narrowing of vessel lumen, decreased vascularity, decreased metabolic rate and healing capacity, decreased elasticity with increasing fibrosis (ECP Reference, p64).",
-            "Gingival epithelium: thinning, decreased keratinization, flattening of rete pegs, altered cell density; other studies found no age-related differences (CCP Reference, p133-p134).",
+            "Common to all periodontal tissues: narrowing of vessel lumen, decreased vascularity, decreased metabolic rate and healing capacity, decreased elasticity with increasing fibrosis (ECP p64).",
+            "Gingival epithelium: thinning, decreased keratinization, flattening of rete pegs, altered cell density; other studies found no age-related differences (CCP p133-134).",
             "Gingival connective tissue becomes coarser and denser (CCP p135; ECP p64).",
-            "Gingival recession is not an inevitable physiologic process of aging; it reflects cumulative inflammation or trauma (CCP p134-p135).",
+            "Gingival recession is not an inevitable physiologic process of aging; it reflects cumulative inflammation or trauma (CCP p134-135).",
             "Width of attached gingiva increases with age (CCP p134; ECP p64).",
             "Periodontal ligament: fewer fibroblasts, more irregular structure, more elastic fibers; width may increase or decrease with function (CCP p135; ECP p64).",
             "Cementum width may increase 5 to 10 times with age, more apically and lingually (CCP p136).",
             "Bone healing in extraction sockets appears unaffected by age (CCP p136), whereas ECP lists reduced healing capacity (ECP p64)."
         ],
-        "clinical_pearl": "'Long in the tooth' is not normal aging. Recession in an older patient is the sum of past plaque-associated disease, toothbrush trauma and iatrogenic damage; a 32-year-old with thin tissue and brushing trauma can show more recession than a 72-year-old with none (CCP p135-p136, Figure 6-2).",
+        "clinical_pearl": "'Long in the tooth' is not normal aging. Recession in an older patient is the sum of past plaque-associated disease, toothbrush trauma and iatrogenic damage; a 32-year-old with thin tissue and brushing trauma can show more recession than a 72-year-old with none (CCP p135-136, Figure 6-2).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -86,12 +86,12 @@ The chapter covers biologic and microbiologic changes only. Reduction in **cogni
             },
             {
                 "title": "4. Gingiva and Oral Mucosa",
-                "content": """**Gingival epithelium** `[CCP p133-p134; ECP p64]`
+                "content": """**Gingival epithelium** `[CCP p133-134; ECP p64]`
 
 - **Thinning and decreased keratinization** `[CCP p133]`; decreased keratinization `[ECP p64]`. Significance: may increase **permeability to bacterial antigens**, decrease **resistance to functional trauma**, or both.
-- **Flattening of rete pegs** and altered cell density `[CCP p133-p134]`.
+- **Flattening of rete pegs** and altered cell density `[CCP p133-134]`.
 - Stippling **reduced or unchanged** `[ECP p64]`.
-- Other studies found **no age-related differences** in humans or dogs; data on surgical regeneration times are conflicting because of problems in methodology `[CCP p133-p134]`.
+- Other studies found **no age-related differences** in humans or dogs; data on surgical regeneration times are conflicting because of problems in methodology `[CCP p133-134]`.
 
 **Gingival connective tissue**
 
@@ -105,7 +105,7 @@ The chapter covers biologic and microbiologic changes only. Reduction in **cogni
                 "content": """- Some reports show **apical migration of the junctional epithelium** from enamel to root surface with recession; in other animal studies there was none `[CCP p134]`.
 - With recession the attached gingiva would be expected to narrow, but **the opposite appears to be true: its width increases with age** `[CCP p134; ECP p64]`.
 - Alternative explanation: the tooth **erupts through the gingiva** to maintain occlusal contact as tooth surface is lost by attrition (**passive eruption**, the term used in CCP) `[CCP p134]`.
-- **Consensus:** recession is **not an inevitable physiologic process of aging** but is explained by **cumulative effects of inflammation or trauma** `[CCP p134-p135]`.
+- **Consensus:** recession is **not an inevitable physiologic process of aging** but is explained by **cumulative effects of inflammation or trauma** `[CCP p134-135]`.
 
 **Four relationships of the gingival margin (Figure 6-1)** `[CCP p134]`
 
@@ -158,7 +158,7 @@ The distance from the **mucogingival junction to the gingival margin** approxima
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- Keratinization **decreases**; attached gingiva **widens** `[CCP p133-p134; ECP p64]`.
+                "content": """- Keratinization **decreases**; attached gingiva **widens** `[CCP p133-134; ECP p64]`.
 - PDL: fibroblasts **down**, elastic fibers **up** `[CCP p135; ECP p64]`.
 - Cementum: **5 to 10 times** wider `[CCP p136]`.
 - Scalloping of cementum and bone surface is a feature of aging `[ECP p65 MCQ 3]`.
@@ -175,7 +175,7 @@ The distance from the **mucogingival junction to the gingival margin** approxima
                 "title": "Age Changes: CCP vs ECP",
                 "headers": ["Tissue", "CCP Reference", "ECP Reference"],
                 "rows": [
-                    ["**Epithelium**", "Thinning, decreased keratinization, flat rete pegs; some studies show no change (p133-p134)", "Decreased keratinization; stippling reduced or unchanged (p64)"],
+                    ["**Epithelium**", "Thinning, decreased keratinization, flat rete pegs; some studies show no change (p133-134)", "Decreased keratinization; stippling reduced or unchanged (p64)"],
                     ["**Connective tissue**", "Coarser, denser; more stable collagen; greater content, lower synthesis (p135)", "Coarser, denser; less cellular; atrophy, loss of elasticity; more mast cells (p64)"],
                     ["**PDL fibers**", "Irregular structure; more elastic fiber (p135)", "Collagen decreased; elastic fibers increased (p64)"],
                     ["**PDL width**", "Depends on function: less if unopposed, more if overloaded (p135)", "Increased with fewer teeth; decreased with weak muscles and deposition (p64)"],
@@ -188,11 +188,11 @@ The distance from the **mucogingival junction to the gingival margin** approxima
         "viva_questions": [
             "What happens to gingival keratinization with age? (Answer: It decreases [CCP p133; ECP p64].)",
             "Significance of a thinner, less keratinized epithelium? (Answer: Greater permeability to bacterial antigens, less resistance to functional trauma, or both [CCP p133].)",
-            "What happens to rete pegs? (Answer: They flatten [CCP p133-p134].)",
+            "What happens to rete pegs? (Answer: They flatten [CCP p133-134].)",
             "Describe the gingival connective tissue in old age. (Answer: Coarser and denser [CCP p135; ECP p64].)",
             "How does gingival collagen change? (Answer: More insoluble, stronger, with a higher denaturing temperature; content rises although synthesis falls [CCP p135].)",
             "Does the attached gingiva widen or narrow with age? (Answer: It widens [CCP p134; ECP p64].)",
-            "Is recession a normal part of aging? (Answer: No, it reflects cumulative inflammation or trauma [CCP p134-p135].)",
+            "Is recession a normal part of aging? (Answer: No, it reflects cumulative inflammation or trauma [CCP p134-135].)",
             "How do PDL fibroblasts and elastic fibers change? (Answer: Fibroblasts decrease and elastic fibers increase [CCP p135; ECP p64].)",
             "When does PDL width decrease? (Answer: When the tooth is unopposed [CCP p135]; with weak musculature and deposition of cementum and bone [ECP p64].)",
             "How much wider can cementum become? (Answer: 5 to 10 times, mainly apically and lingually [CCP p136].)",
@@ -213,7 +213,7 @@ The distance from the **mucogingival junction to the gingival margin** approxima
         "category": "Normal Periodontium",
         "reading_time": "8 min read",
         "key_points": [
-            "Plaque accumulation has been suggested to increase with age; recession exposes more hard tissue, but other studies show no difference (CCP Reference, p136; ECP Reference, p64).",
+            "Plaque accumulation has been suggested to increase with age; recession exposes more hard tissue, but other studies show no difference (CCP p136; ECP p64).",
             "Speculated shift: increased role of Porphyromonas gingivalis, decreased role of Actinobacillus actinomycetemcomitans (CCP p136; ECP p64).",
             "Immunosenescence: differences for T and B cells, cytokines and natural killer cells, but not for polymorphonuclear cells and macrophage activity (CCP p136).",
             "Experimental gingivitis: older subjects (65 to 80 years) show a greater inflammatory response (CCP p136).",
@@ -283,7 +283,7 @@ Other studies found no difference, perhaps because the age gap between groups wa
             },
             {
                 "title": "5. Effect on Progression of Periodontal Disease",
-                "content": """- "Getting long in the tooth" may reflect **cumulative exposure** to destructive processes: plaque-associated periodontitis, chronic mechanical trauma from **toothbrushing**, and **iatrogenic damage** from unfavorable restorations or repeated scaling and root planing. These act in **one direction only** `[CCP p136-p137]`.
+                "content": """- "Getting long in the tooth" may reflect **cumulative exposure** to destructive processes: plaque-associated periodontitis, chronic mechanical trauma from **toothbrushing**, and **iatrogenic damage** from unfavorable restorations or repeated scaling and root planing. These act in **one direction only** `[CCP p136-137]`.
 - When confounders are removed, conclusions are strikingly consistent: the effect of age is **nonexistent, or a small and clinically insignificant increase in risk** of loss of support `[CCP p137; ECP p64]`.
 
 | Factor | Odds ratio for periodontitis (CCP p137) |
@@ -329,7 +329,7 @@ Thorough clinical and radiographic screening is mandatory, and meticulous home p
             },
             {
                 "title": "8. Must-Draw Diagram: Age versus True Risk Factors",
-                "content": "Draw a flowchart: aging leads to tissue changes, plaque retention on exposed roots and altered lymphocyte function, each joined to 'clinically insignificant effect'; beside it plaque, smoking and susceptibility lead to attachment loss `[CCP p136-p137; ECP p64]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a flowchart: aging leads to tissue changes, plaque retention on exposed roots and altered lymphocyte function, each joined to 'clinically insignificant effect'; beside it plaque, smoking and susceptibility lead to attachment loss `[CCP p136-137; ECP p64]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -358,7 +358,7 @@ Thorough clinical and radiographic screening is mandatory, and meticulous home p
             "What is immunosenescence? (Answer: The effect of aging on the immune response [CCP p136].)",
             "Which defense cells are not altered by age? (Answer: Polymorphonuclear cells and macrophages [CCP p136].)",
             "What does experimental gingivitis show in older subjects? (Answer: Larger infiltrate, more crevicular fluid and a higher gingival index [CCP p136].)",
-            "What does 'long in the tooth' really reflect? (Answer: Cumulative exposure to periodontitis, toothbrush trauma and iatrogenic damage [CCP p136-p137].)",
+            "What does 'long in the tooth' really reflect? (Answer: Cumulative exposure to periodontitis, toothbrush trauma and iatrogenic damage [CCP p136-137].)",
             "What did the Japanese study of those aged 70 or more find? (Answer: 75% had a site with 3 mm or more loss in 2 years, linked to smoking and baseline attachment level of 6 mm or more [CCP p137].)",
             "Does age change the response to periodontal treatment? (Answer: No difference for nonsurgical or surgical treatment [CCP p137; ECP p65].)",
             "What happens if plaque control is not ideal? (Answer: Continued loss of attachment is inevitable [CCP p137].)",

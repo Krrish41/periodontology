@@ -20,7 +20,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "The mandibular canal is nearest the apices at the third molar and moves away as it goes forward (CCP Reference, p942).",
+            "The mandibular canal is nearest the apices at the third molar and moves away as it goes forward (CCP p942).",
             "The mental foramen lies below the premolar apices, sometimes closer to the second, and faces upward and distally (CCP p942).",
             "Injury to the mental nerve causes lip paresthesia that recovers slowly (CCP p943).",
             "The lingual nerve is close to the mucosal surface in the third molar area (CCP p943).",
@@ -68,7 +68,7 @@ CHAPTERS = [
 | **Mental nerve** | Three branches: one forward and down to the **skin of the chin**; two forward and up to the skin and mucosa of the **lower lip** and the **labial alveolar mucosa** | Consider in implant and mucogingival surgery |
 | **Lingual nerve** | With the inferior alveolar nerve, a branch of the **posterior division of the mandibular nerve**; descends medial to and in front of it. **Close to the mucosa in the third molar area**, deeper as it goes forward | Injured by injections and third molar extraction; less often by a **partial-thickness flap** or **releasing incisions** in the third molar region |
 
-`[CCP p942-p943]`"""
+`[CCP p942-943]`"""
             },
             {
                 "title": "4. Mandible: Ridges and the Retromolar Area",
@@ -79,7 +79,7 @@ CHAPTERS = [
 | **Retromolar triangle** | Distal to the third molar, bounded by the ridge; **glandular and adipose tissue** under unattached, nonkeratinized mucosa | A **distal wedge** is possible only if there is room for a band of **attached gingiva** |
 | **Mylohyoid ridge** | Crosses the inner side of the body obliquely; close to the alveolar margin at the third molar, farther away anteriorly | Attachment of the **mylohyoid muscle**, which separates the **sublingual** space (anterior, superior) from the **submandibular** space (posterior, inferior) |
 
-`[CCP p943-p944]`"""
+`[CCP p943-944]`"""
             },
             {
                 "title": "5. Maxilla: Processes, Palate and Tuberosity",
@@ -97,7 +97,7 @@ CHAPTERS = [
 | **Palatal mucosa** | Firmly attached to bone. Posterior to the first molars the submucosa holds **palatal glands** | Glands protect the vessels and nerve |
 | **Maxillary tuberosity** | Area distal to the last molar: posteroinferior angle of the infratemporal surface; joins the pyramidal process of the palatine bone medially. Fibrous tissue with middle and posterior palatine nerve endings | **Distal wedge** surgery may reach the **tensor palati** medially |
 
-`[CCP p944-p945]`
+`[CCP p944-945]`
 
 - **Tensor palati:** from the greater wing of the sphenoid; its tendon forms the **palatine aponeurosis**, attached to the posterior border of the hard palate `[CCP p945]`."""
             },
@@ -116,7 +116,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Exostoses, Tori and Muscles",
-                "content": """**Tori and exostoses** `[CCP p945-p946]`: within the normal range of variation. Remove them if they hinder plaque removal and so affect the prognosis of neighboring teeth.
+                "content": """**Tori and exostoses** `[CCP p945-946]`: within the normal range of variation. Remove them if they hinder plaque removal and so affect the prognosis of neighboring teeth.
 
 | Torus | Usual site |
 |---|---|
@@ -136,7 +136,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: Danger Zones of the Jaws",
-                "content": "Draw the lateral mandible with the canal, its two divisions and the mental foramen, and the palate with the greater palatine and incisive foramina `[CCP p942-p945]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the lateral mandible with the canal, its two divisions and the mental foramen, and the palate with the greater palatine and incisive foramina `[CCP p942-945]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -156,7 +156,7 @@ CHAPTERS = [
                 "rows": [
                     ["**Danger area**", "Premolars, buccal", "Third molar, lingual"],
                     ["**Injured by**", "Implants and mucogingival surgery", "Injections, extractions, partial-thickness flaps, releasing incisions"],
-                    ["**Source**", "CCP p942-p943, p948", "CCP p943"]
+                    ["**Source**", "CCP p942-943, p948", "CCP p943"]
                 ]
             }
         ],
@@ -189,8 +189,8 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "6 min read",
         "key_points": [
-            "Anatomic spaces contain loose connective tissue and are easily distended by inflammatory fluid and infection (CCP Reference, p946).",
-            "Seven spaces are described: canine fossa, buccal, mental, masticator, sublingual, submental and submandibular (CCP p946-p948).",
+            "Anatomic spaces contain loose connective tissue and are easily distended by inflammatory fluid and infection (CCP p946).",
+            "Seven spaces are described: canine fossa, buccal, mental, masticator, sublingual, submental and submandibular (CCP p946-948).",
             "Canine fossa infection obliterates the nasolabial fold and closes the eye (CCP p946).",
             "Masticator space infection gives severe trismus and pain; deep abscesses may show little swelling (CCP p946).",
             "Sublingual infection raises the floor of the mouth with little facial swelling (CCP p947).",
@@ -198,7 +198,7 @@ CHAPTERS = [
             "Submandibular infection arises from molars or premolars and obliterates the submandibular line (CCP p948).",
             "Ludwig's angina may cause asphyxiation from edema of the neck and glottis (CCP p948)."
         ],
-        "clinical_pearl": "Little swelling does not mean little danger. A deep masticator abscess and a sublingual infection both show almost nothing on the face; ask about trismus, tongue movement and swallowing (CCP p946-p947).",
+        "clinical_pearl": "Little swelling does not mean little danger. A deep masticator abscess and a sublingual infection both show almost nothing on the face; ask about trismus, tongue movement and swallowing (CCP p946-947).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -236,7 +236,7 @@ CHAPTERS = [
 | **Masticator** | Around the ramus and posterior body of the mandible | Masseter, pterygoids, temporalis tendon, ramus and posterior body | `[CCP p946]` |
 | **Sublingual** | Below the mucosa of the anterior floor of the mouth. Medial: **geniohyoid and genioglossus**. Lateral and anterior: lingual surface of the mandible; below: **mylohyoid** | Sublingual gland and duct, **Wharton's duct**; crossed by lingual nerve and vessels and hypoglossal nerve | `[CCP p947]` |
 | **Submental** | Superior: **mylohyoid**. Inferior: **platysma**. Lateral: mandible. Posterior: **hyoid bone** | Crossed by the **anterior belly of the digastric** | `[CCP p947]` |
-| **Submandibular** | External to the sublingual space, below the **mylohyoid and hyoglossus** | Submandibular gland (partly above the mylohyoid) and numerous **lymph nodes** | `[CCP p947-p948]` |"""
+| **Submandibular** | External to the sublingual space, below the **mylohyoid and hyoglossus** | Submandibular gland (partly above the mylohyoid) and numerous **lymph nodes** | `[CCP p947-948]` |"""
             },
             {
                 "title": "4. Clinical Features of Infection",
@@ -250,20 +250,20 @@ CHAPTERS = [
 | **Submental** | Swelling of the submental region | From **mandibular anterior teeth**; more dangerous as it passes **posteriorly** |
 | **Submandibular** | Obliterates the **submandibular line**; pain on swallowing | From **molars or premolars** |
 
-`[CCP p946-p948]`"""
+`[CCP p946-948]`"""
             },
             {
                 "title": "5. Ludwig's Angina",
                 "content": """> "Ludwig's angina is a severe form of infection of the submandibular space that may extend to the sublingual and submental spaces; it results in hardening of the floor of the mouth and may lead to asphyxiation from edema of the neck and glottis." `[CCP p948]`
 
 - **Bacteriology:** not completely determined; presumed **mixed**, with an important **anaerobic** component `[CCP p948]`.
-- **Why it spreads:** the submandibular gland extends partly **above** the mylohyoid, so the submandibular and sublingual spaces communicate `[CCP p947-p948]`."""
+- **Why it spreads:** the submandibular gland extends partly **above** the mylohyoid, so the submandibular and sublingual spaces communicate `[CCP p947-948]`."""
             },
             {
                 "title": "6. Viva Pearls & Rapid Review",
                 "content": """- **Eye closed:** canine fossa. **Jaw closed:** masticator space `[CCP p946]`.
 - **Tongue up:** sublingual `[CCP p947]`.
-- **Mylohyoid** is the dividing line: sublingual above, submandibular and submental below `[CCP p947-p948]`."""
+- **Mylohyoid** is the dividing line: sublingual above, submandibular and submental below `[CCP p947-948]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Frontal Section at the First Molar",
@@ -278,7 +278,7 @@ CHAPTERS = [
                     ["**Relation to mylohyoid**", "Above", "Below"],
                     ["**Main contents**", "Sublingual gland, Wharton's duct, lingual and hypoglossal nerves", "Submandibular gland, lymph nodes"],
                     ["**Infection**", "Raised floor of mouth, little facial swelling", "Submandibular line obliterated"],
-                    ["**Source**", "CCP p947", "CCP p947-p948"]
+                    ["**Source**", "CCP p947", "CCP p947-948"]
                 ]
             },
             {

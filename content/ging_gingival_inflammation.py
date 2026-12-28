@@ -17,11 +17,11 @@ CHAPTERS = [
         "category": "Gingival Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "AAP: gingivitis is \"an inflammation confined to the tissues of the marginal gingiva\"; pristine gingiva is free of significant inflammatory cells (ECP Reference, p198).",
-            "Stage I initial lesion, 2-4 days: vascular dilation, vasculitis, PMNs, perivascular collagen loss, GCF flow; clinically not apparent (subclinical gingivitis) (CCP Reference, p395-p396; ECP p199).",
+            "AAP: gingivitis is \"an inflammation confined to the tissues of the marginal gingiva\"; pristine gingiva is free of significant inflammatory cells (ECP p198).",
+            "Stage I initial lesion, 2-4 days: vascular dilation, vasculitis, PMNs, perivascular collagen loss, GCF flow; clinically not apparent (subclinical gingivitis) (CCP p395-396; ECP p199).",
             "Stage II early lesion, 4-7 days: vascular proliferation, lymphocytes (75%, mostly T cells), erythema, bleeding on probing; 70% of collagen destroyed around the infiltrate; circular and dentogingival fibers mainly affected (CCP p395, p398).",
             "GCF flow and transmigrating leukocytes peak between 6 and 12 days after onset of clinical gingivitis (CCP p398).",
-            "Stage III established lesion, 14-21 days: blood stasis, plasma cells predominate (B cells mainly IgG1 and IgG3), bluish hue from anoxemia; the classic established lesion may take more than 6 months (CCP p395, p399-p400).",
+            "Stage III established lesion, 14-21 days: blood stasis, plasma cells predominate (B cells mainly IgG1 and IgG3), bluish hue from anoxemia; the classic established lesion may take more than 6 months (CCP p395, p399-400).",
             "Two types of established lesion: stable for months or years, or progressively destructive; established lesions are reversible with therapy (CCP p400).",
             "Stage IV advanced lesion = extension into alveolar bone = phase of periodontal breakdown; plasma cells dominate connective tissue, neutrophils dominate JE and crevice (CCP p400).",
             "Gingivitis progresses to periodontitis only in susceptible individuals (CCP p400)."
@@ -109,7 +109,7 @@ Source: `[CCP p395 Table 21-1]`.
                 "title": "5. Stage I: The Initial Lesion",
                 "content": """**Clinical:** not apparent (**subclinical gingivitis**) `[CCP p396; ECP p199]`.
 
-**Microscopic** `[CCP p396-p398; ECP p199]`
+**Microscopic** `[CCP p396-398; ECP p199]`
 
 - First manifestations are **vascular**: dilated capillaries and increased blood flow, from microbial activation of resident leukocytes and stimulation of endothelial cells.
 - Classic features of acute inflammation in the connective tissue beneath JE: widening of small capillaries or venules; **adherence of neutrophils to vessel walls (margination)** within 1 week, sometimes as early as **2 days**.
@@ -130,7 +130,7 @@ Source: `[CCP p395 Table 21-1]`.
 - **Clinical:** erythema, mainly from **proliferation of capillaries** and increased **capillary loops between rete pegs**; **bleeding on probing** may be evident `[CCP p398; ECP p199]`.
 - **GCF flow and transmigrating leukocytes reach their maximum between 6 and 12 days** after onset of clinical gingivitis `[CCP p398]`.
 
-**Microscopic** `[CCP p398-p399; ECP p199-p200]`
+**Microscopic** `[CCP p398-399; ECP p199-200]`
 
 - Leukocyte infiltration beneath JE, mainly **lymphocytes (75%, majority T cells)**, plus migrating neutrophils, macrophages, plasma cells and mast cells.
 - All initial-lesion changes intensify; JE and sulcus densely infiltrated with neutrophils; JE may begin to develop **rete pegs or ridges**.
@@ -152,7 +152,7 @@ Source: `[CCP p395 Table 21-1]`.
 - Extravasated erythrocytes and hemoglobin breakdown pigments deepen the color.
 - **Moderately to severely inflamed** gingiva.
 
-**Microscopic** `[CCP p399-p400; ECP p200]`
+**Microscopic** `[CCP p399-400; ECP p200]`
 
 - Intense chronic inflammation; the key differentiating feature is the **increased number of plasma cells**, which become preponderant, invading connective tissue below JE, deep around vessels and between collagen bundles.
 - JE: widened intercellular spaces with granular debris and **lysosomes** from disrupted neutrophils, lymphocytes and monocytes (acid hydrolases destroy tissue); **rete pegs** protrude into connective tissue; **basal lamina destroyed** in some areas.
@@ -220,7 +220,7 @@ Source: `[ECP p200 Flowchart 17.1]` (the flowchart does not show the established
                     ["**Predominant cell**", "PMNs", "Lymphocytes (75%, mostly T)", "Plasma cells (B cells IgG1, IgG3)"],
                     ["**Collagen**", "Perivascular loss", "70% destroyed around infiltrate", "Continued loss"],
                     ["**Clinical**", "Subclinical; GCF flow", "Erythema; bleeding on probing", "Color, size, texture changes; bluish hue"],
-                    ["**Source**", "CCP p395-p396", "CCP p395, p398", "CCP p395, p399"]
+                    ["**Source**", "CCP p395-396", "CCP p395, p398", "CCP p395, p399"]
                 ]
             },
             {
@@ -237,7 +237,7 @@ Source: `[ECP p200 Flowchart 17.1]` (the flowchart does not show the established
         "viva_questions": [
             "How does the AAP define gingivitis? (Answer: An inflammation confined to the tissues of the marginal gingiva [ECP p198].)",
             "What is pristine gingiva? (Answer: A state of super health, free from significant accumulation of inflammatory cells [ECP p198].)",
-            "Which stage is subclinical gingivitis? (Answer: Stage I, the initial lesion [CCP p396; ECP p199-p200].)",
+            "Which stage is subclinical gingivitis? (Answer: Stage I, the initial lesion [CCP p396; ECP p199-200].)",
             "Duration of the initial, early and established lesions? (Answer: 2-4, 4-7 and 14-21 days [CCP p395].)",
             "Earliest change in gingivitis? (Answer: Vascular: dilated capillaries and increased blood flow [CCP p396].)",
             "What is margination? (Answer: Adherence of neutrophils to vessel walls, within 1 week and sometimes as early as 2 days [CCP p396].)",

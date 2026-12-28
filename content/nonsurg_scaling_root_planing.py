@@ -16,8 +16,8 @@ Essay topics:
 7. Instrument Sharpening
 """
 
-_NO_PAPERS_35 = """No past question papers were available for this topic. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-p350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
-_NO_PAPERS_36 = """No past question papers were available for this topic. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-p362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS_35 = """No past question papers were available for this topic. **ECP Reference** prints eight short essays and 21 MCQs for its instrument chapter (p348-350); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
+_NO_PAPERS_36 = """No past question papers were available for this topic. **ECP Reference** prints one long essay, six short essays and 20 MCQs for its instrumentation chapter (p360-362); the asterisks show how many times a question was repeated in examinations. The remainder are predicted."""
 
 CHAPTERS = [
     {
@@ -27,16 +27,16 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Every instrument has three parts: handle, shank and working end (CCP Reference, p790; ECP Reference, p340).",
+            "Every instrument has three parts: handle, shank and working end (CCP p790; ECP p340).",
             "CCP classifies by purpose into probes, explorers, scaling/root-planing/curettage instruments, the endoscope, and cleansing and polishing instruments (CCP p789).",
             "ECP divides instruments into nonsurgical and surgical (ECP p341).",
-            "Probes locate, measure and mark pockets; explorers locate calculus and caries and check root smoothness (CCP p789-p790).",
+            "Probes locate, measure and mark pockets; explorers locate calculus and caries and check root smoothness (CCP p789-790).",
             "Williams markings: 1, 2, 3, 5, 7, 8, 9 and 10 mm; 4 and 6 are missing (CCP p790; ECP p341).",
             "UNC-15 is 15 mm long, marked at every millimeter, colored at 5, 10 and 15 mm (CCP p790; ECP p341).",
             "WHO probe: 0.5 mm ball tip, marks at 3.5, 8.5 and 11.5 mm, colored from 3.5 to 5.5 mm (CCP p790; ECP p341).",
             "Nabers probe is curved and blunt, for furcations; the #2 is marked at 3, 6, 9 and 12 mm (CCP p790)."
         ],
-        "clinical_pearl": "A pigtail explorer cannot reach the base of a deep pocket, and the #3 explorer also has limits. A periodontal probe can itself be used to detect subgingival deposits (CCP p790-p791).",
+        "clinical_pearl": "A pigtail explorer cannot reach the base of a deep pocket, and the #3 explorer also has limits. A periodontal probe can itself be used to detect subgingival deposits (CCP p790-791).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -90,7 +90,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Classification by Purpose (CCP)",
-                "content": """`[CCP p789-p790]`
+                "content": """`[CCP p789-790]`
 
 1. **Periodontal probes** are used to locate, measure and mark pockets, and to determine their course on individual tooth surfaces.
 2. **Explorers** are used to locate calculus deposits and caries.
@@ -157,7 +157,7 @@ CHAPTERS = [
 2. Align the shank with the **long axis of the tooth surface** to be probed.
 3. Take **several measurements** to determine the level of attachment along the surface.
 
-**Limitations of conventional probes: NIDCR criteria** `[ECP p341-p343 Table 35.1]`
+**Limitations of conventional probes: NIDCR criteria** `[ECP p341-343 Table 35.1]`
 
 | Limitation | Conventional probe | NIDCR criteria |
 |---|---|---|
@@ -184,7 +184,7 @@ CHAPTERS = [
 | **CCP Reference** `[p791]` | #17; #23; EXD 11-12; #3; #3CH pigtail |
 | **ECP Reference** `[p342]` | Shepherd's hook; straight; curved; pigtail or cowhorn |
 
-- The **pigtail** explorer is limited in a **deep pocket**; the #3 explorer has its own limitations; the probe can also detect deposits `[CCP p790-p791]`.
+- The **pigtail** explorer is limited in a **deep pocket**; the #3 explorer has its own limitations; the probe can also detect deposits `[CCP p790-791]`.
 
 **Recent advances** `[ECP p343]`
 
@@ -219,7 +219,7 @@ CHAPTERS = [
                     ["**Tip**", "Blunt, calibrated", "Sharp, fine"],
                     ["**Main use**", "Locate, measure and mark pockets", "Locate calculus and caries; check root smoothness"],
                     ["**Adaptation**", "Simple: tip and side flush with the tooth", "More difficult; the sharp tip can lacerate"],
-                    ["**Source**", "CCP p789-p790, p808", "CCP p789-p790, p808"]
+                    ["**Source**", "CCP p789-790, p808", "CCP p789-790, p808"]
                 ]
             }
         ],
@@ -229,7 +229,7 @@ CHAPTERS = [
             "Classify periodontal instruments by purpose. (Answer: Probes, explorers, scaling/root-planing/curettage instruments, periodontal endoscope, cleansing and polishing instruments [CCP p789].)",
             "How does ECP classify them? (Answer: Nonsurgical and surgical instruments [ECP p341].)",
             "What are probes used for? (Answer: To locate, measure and mark pockets and determine their course on individual tooth surfaces [CCP p789].)",
-            "What are explorers used for? (Answer: To locate calculus and caries and to check root smoothness after root planing [CCP p789-p790].)",
+            "What are explorers used for? (Answer: To locate calculus and caries and to check root smoothness after root planing [CCP p789-790].)",
             "Which marks are missing on the Williams pattern? (Answer: 4 and 6 mm [ECP p341].)",
             "Describe the UNC-15 probe. (Answer: 15 mm long, marked at each millimeter, color coded at 5, 10 and 15 mm [CCP p790; ECP p341].)",
             "Describe the WHO probe. (Answer: 0.5-mm ball at the tip, markings at 3.5, 8.5 and 11.5 mm, color coded from 3.5 to 5.5 mm [CCP p790; ECP p341].)",
@@ -251,14 +251,14 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "18 min read",
         "key_points": [
-            "Five basic scaling instruments: curette, sickle, file, chisel and hoe (CCP Reference, p791).",
-            "Sickle: triangular in section, two cutting edges, pointed tip, pull stroke, mainly supragingival (CCP p790-p791; ECP Reference, p343).",
+            "Five basic scaling instruments: curette, sickle, file, chisel and hoe (CCP p791).",
+            "Sickle: triangular in section, two cutting edges, pointed tip, pull stroke, mainly supragingival (CCP p790-791; ECP p343).",
             "The curette is the instrument of choice for deep subgingival calculus, root planing and removing the pocket lining (CCP p791; ECP p343).",
             "Universal curette blade is at 90 degrees to the lower shank; the Gracey is offset 60 to 70 degrees (CCP p792, p794; ECP p344).",
             "Gracey: area specific, one cutting edge, curved in two planes, offset blade (CCP p811).",
             "Gracey areas: 1-2 and 3-4 anterior; 5-6 anterior and premolar; 7-8 and 9-10 posterior facial and lingual; 11-12 posterior mesial; 13-14 posterior distal (CCP p794; ECP p344).",
-            "After Five: terminal shank 3 mm longer. Mini Five: also half the blade length (CCP p795-p796; ECP p345).",
-            "Hoe: blade bent at 99 degrees, edge beveled at 45 degrees, two-point contact, pull stroke; chisel: push motion (CCP p798-p799; ECP p345)."
+            "After Five: terminal shank 3 mm longer. Mini Five: also half the blade length (CCP p795-796; ECP p345).",
+            "Hoe: blade bent at 99 degrees, edge beveled at 45 degrees, two-point contact, pull stroke; chisel: push motion (CCP p798-799; ECP p345)."
         ],
         "clinical_pearl": "To find the working edge of a Gracey curette, hold the blade face up and parallel to the floor: use the larger, outer curve. When it is correctly adapted you see only the back of the blade; if you see the flat, shiny face, you have the wrong edge (CCP p812).",
         "sections": [
@@ -291,7 +291,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Sickle Scalers (Supragingival Scalers)",
-                "content": """**Design** `[CCP p790-p791; ECP p343]`
+                "content": """**Design** `[CCP p790-791; ECP p343]`
 
 - A **flat surface** and **two cutting edges** that converge in a **sharply pointed tip**; **triangular** in cross section.
 - The shape makes the tip strong, so it does not break off during use.
@@ -315,7 +315,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Curettes: General Features",
-                "content": """`[CCP p791-p792; ECP p343-p344]`
+                "content": """`[CCP p791-792; ECP p343-344]`
 
 - The curette is the **instrument of choice** for removing deep subgingival calculus, root planing altered cementum, and removing the soft tissue lining the pocket.
 - **Cutting edges on both sides** of the blade and a **rounded toe**; spoon-shaped.
@@ -327,7 +327,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Universal Curettes",
-                "content": """`[CCP p792, p811; ECP p344, p357-p358]`
+                "content": """`[CCP p792, p811; ECP p344, p357-358]`
 
 - Can be inserted in **most areas of the dentition** by altering the finger rest, fulcrum and hand position.
 - Blade size and shank angle and length vary, but the **face is always at 90 degrees to the lower shank** in cross section from the tip.
@@ -355,7 +355,7 @@ CHAPTERS = [
                 "content": """- Designed by Clayton H. Gracey of Michigan in the **mid-1930s** `[CCP p811]`.
 - They and their modifications are probably the **best instruments for subgingival scaling and root planing**, because they adapt best to complex root anatomy `[CCP p794; ECP p344]`.
 
-**Four unique design features** `[CCP p811-p812]`
+**Four unique design features** `[CCP p811-812]`
 
 1. **Area specific.**
 2. **Only one cutting edge used:** the larger, outer curve ("inferior cutting edge", farther from the handle).
@@ -374,7 +374,7 @@ CHAPTERS = [
 
 - Seven double-ended pairs; as single-ended instruments a set comprises **14** `[CCP p794, p811]`.
 - An experienced operator can use each in other areas by changing hand and patient position `[CCP p794, p812]`.
-- **Offset figure:** 60 to 70 degrees in the text of both books; **60 degrees** in the comparison table of both books `[CCP p794-p795; ECP p344-p345]`; the face is "offset at a 70-degree angle" in the CCP sharpening section `[CCP p829]` and 70 degrees is the ECP MCQ key `[ECP p349]`.
+- **Offset figure:** 60 to 70 degrees in the text of both books; **60 degrees** in the comparison table of both books `[CCP p794-795; ECP p344-345]`; the face is "offset at a 70-degree angle" in the CCP sharpening section `[CCP p829]` and 70 degrees is the ECP MCQ key `[ECP p349]`.
 
 **Rigid and finishing shanks** `[CCP p795]`
 
@@ -389,7 +389,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Principles of Use of Gracey Curettes",
-                "content": """`[CCP p812-p813; ECP p358]`
+                "content": """`[CCP p812-813; ECP p358]`
 
 1. **Determine the correct cutting edge** by inspecting the blade; confirm by lightly adapting it to the tooth with the lower shank parallel to the surface. With the toe pointed in the direction to be scaled, only the **back** of the blade is seen.
 2. **Keep the lower shank parallel to the surface.** The lower shank lies between the blade and the first bend. The handle or upper shank is not an acceptable guide.
@@ -404,14 +404,14 @@ CHAPTERS = [
             },
             {
                 "title": "7. Modified Curettes",
-                "content": """**Extended-shank (After Five)** `[CCP p795-p796, p813-p814; ECP p345]`
+                "content": """**Extended-shank (After Five)** `[CCP p795-796, p813-814; ECP p345]`
 
 - Terminal shank **3 mm longer**, for pockets of **5 mm or more**.
 - Thinned blade (smoother insertion, less tissue distention); large-diameter, tapered shank.
 - All standard Gracey numbers except **#9-10**. Finishing or rigid: rigid for heavy calculus, finishing for light scaling or deplaquing in maintenance.
 - Most useful on posterior teeth; an extraoral fulcrum gives better access to maxillary posterior teeth.
 
-**Mini-bladed (Mini Five)** `[CCP p795-p796, p814; ECP p345]`
+**Mini-bladed (Mini Five)** `[CCP p795-796, p814; ECP p345]`
 
 - Modification of the After Five with a blade **half the length**.
 - For deep, narrow pockets; furcations; developmental grooves; line angles; deep, tight facial, lingual or palatal pockets.
@@ -455,7 +455,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Hoes, Files, Chisels and Special Instruments",
-                "content": """**Hoe scalers** `[CCP p798-p799; ECP p345]`
+                "content": """**Hoe scalers** `[CCP p798-799; ECP p345]`
 
 - For **ledges or rings** of calculus.
 - Blade bent at **99 degrees**; cutting edge (junction of the flattened terminal surface with the inner aspect of the blade) beveled at **45 degrees**.
@@ -475,13 +475,13 @@ CHAPTERS = [
 - Double-ended: one curved shank, one straight. Blades slightly curved, straight cutting edge beveled at **45 degrees**.
 - Inserted from the **facial**, activated with a **push motion** while the side of the blade is held firmly against the root.
 
-**Diamond-coated files** `[CCP p799-p800]`
+**Diamond-coated files** `[CCP p799-800]`
 
 - No cutting edges; coated with **very-fine-grit diamond**, for **final finishing** of roots. The buccal-lingual files are the most useful, especially in furcations.
 - Used like an emery board with light, even pressure, ideally with the dental endoscope. Give a smooth, polished root.
 - Excess force, poor adaptation or too long in one place causes **overinstrumentation**.
 
-**Schwartz Periotrievers** `[CCP p797-p798; ECP p345]`
+**Schwartz Periotrievers** `[CCP p797-798; ECP p345]`
 
 - Two double-ended, **highly magnetized** instruments to retrieve broken instrument tips. The **long blade** is for general use in pockets, the **contra-angled tip** for furcations.
 
@@ -491,7 +491,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. What to Draw",
-                "content": "Draw the cross sections side by side: sickle (triangle, pointed tip), universal curette (blade face at 90 degrees to the lower shank) and Gracey curette (face offset 60 to 70 degrees, one working edge); add the hoe with its 99-degree bend and two-point contact `[CCP p791-p794, p798-p799; ECP p343-p345]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the cross sections side by side: sickle (triangle, pointed tip), universal curette (blade face at 90 degrees to the lower shank) and Gracey curette (face offset 60 to 70 degrees, one working edge); add the hoe with its 99-degree bend and two-point contact `[CCP p791-794, p798-799; ECP p343-345]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -515,7 +515,7 @@ CHAPTERS = [
                     ["**Build**", "Heavy", "Fine"],
                     ["**Main use**", "Supragingival calculus", "Subgingival scaling, root planing, curettage"],
                     ["**Soft tissue**", "Can lacerate", "Minimal trauma"],
-                    ["**Source**", "CCP p789-p792; ECP p343", "CCP p789-p792; ECP p343-p344"]
+                    ["**Source**", "CCP p789-792; ECP p343", "CCP p789-792; ECP p343-344"]
                 ]
             },
             {
@@ -525,7 +525,7 @@ CHAPTERS = [
                     ["**Blade**", "99-degree bend, 45-degree bevel", "Slightly curved, 45-degree bevel", "Series of blades on a base"],
                     ["**Stroke**", "Pull", "Push", "Fractures or crushes"],
                     ["**Use**", "Ledges or rings of calculus", "Closely spaced anterior proximal surfaces", "Large tenacious or burnished calculus"],
-                    ["**Source**", "CCP p798-p799; ECP p345", "CCP p799; ECP p345", "CCP p799; ECP p345"]
+                    ["**Source**", "CCP p798-799; ECP p345", "CCP p799; ECP p345", "CCP p799; ECP p345"]
                 ]
             },
             {
@@ -535,7 +535,7 @@ CHAPTERS = [
                     ["**Terminal shank**", "Standard", "3 mm longer", "3 mm longer"],
                     ["**Blade**", "Standard", "Thinned", "Half the length"],
                     ["**Best for**", "Routine subgingival work", "Pockets of 5 mm or more", "Furcations, line angles, deep narrow pockets"],
-                    ["**Source**", "CCP p794", "CCP p795; ECP p345", "CCP p795-p796, p814; ECP p345"]
+                    ["**Source**", "CCP p794", "CCP p795; ECP p345", "CCP p795-796, p814; ECP p345"]
                 ]
             }
         ],
@@ -544,24 +544,24 @@ CHAPTERS = [
             "Name the five basic scaling instruments. (Answer: Curette, sickle, file, chisel and hoe [CCP p791].)",
             "Cross section of a sickle scaler? (Answer: Triangular [CCP p791; ECP p343].)",
             "Cross section of a curette? (Answer: Semicircular with a convex base [CCP p792; ECP p344].)",
-            "Why is a curette safer subgingivally? (Answer: It has a rounded toe, curved blade and no sharp points or corners other than the cutting edges [CCP p791-p792].)",
+            "Why is a curette safer subgingivally? (Answer: It has a rounded toe, curved blade and no sharp points or corners other than the cutting edges [CCP p791-792].)",
             "Angle between blade face and lower shank in a universal curette? (Answer: 90 degrees [CCP p792; ECP p344].)",
             "And in a Gracey curette? (Answer: 60 to 70 degrees [CCP p794; ECP p344]; the table in both books gives 60 degrees [CCP p795; ECP p345].)",
             "Four features of Gracey curettes? (Answer: Area specific, one cutting edge used, curved in two planes, offset blade [CCP p811].)",
-            "Which Gracey is for the distal of molars? (Answer: #13-14; the modification is #17-18 [CCP p794-p795; ECP p344].)",
-            "Which Gracey is for the mesial of molars? (Answer: #11-12; the modification is #15-16 [CCP p794-p795; ECP p344].)",
+            "Which Gracey is for the distal of molars? (Answer: #13-14; the modification is #17-18 [CCP p794-795; ECP p344].)",
+            "Which Gracey is for the mesial of molars? (Answer: #11-12; the modification is #15-16 [CCP p794-795; ECP p344].)",
             "What is the #15-16 made of? (Answer: A #11-12 blade on a #13-14 shank [CCP p795].)",
             "How much longer is the After Five shank? (Answer: 3 mm [CCP p795; ECP p345].)",
-            "Which Gracey number is not made in After Five or Mini Five? (Answer: #9-10 [CCP p795-p796; ECP p345].)",
+            "Which Gracey number is not made in After Five or Mini Five? (Answer: #9-10 [CCP p795-796; ECP p345].)",
             "What is a Langer curette? (Answer: A Gracey shank with a universal blade honed at 90 degrees [CCP p797; ECP p345].)",
             "Risk with Gracey Curvettes? (Answer: Gouging or grooving of posterior proximal root surfaces [CCP p797].)",
             "Angle of the hoe blade? (Answer: 99 degrees, with a 45-degree bevel [CCP p798; ECP p345].)",
             "Why is two-point contact important? (Answer: It stabilizes the hoe and prevents nicking of the root [CCP p798; ECP p345].)",
             "Why are files not used for root planing? (Answer: They gouge and roughen the root [CCP p799; ECP p345].)",
             "What are Quetin curettes? (Answer: Hoes with a half-moon radius that fit the roof or floor of the furcation [CCP p799; ECP p345].)",
-            "How do you retrieve a broken curette tip? (Answer: With the magnetized Schwartz Periotrievers [CCP p797-p798; ECP p345].)",
+            "How do you retrieve a broken curette tip? (Answer: With the magnetized Schwartz Periotrievers [CCP p797-798; ECP p345].)",
             "Why plastic instruments on implants? (Answer: To avoid scarring and permanent damage [CCP p798; ECP p345].)",
-            "How does a scaler differ from a curette? (Printed case question, ECP Ch 55.) (Answer: Scaler: triangular section, pointed tip, for supragingival calculus. Curette: semicircular section, rounded back and toe, safe below the gingiva [ECP p567-p568].)",
+            "How does a scaler differ from a curette? (Printed case question, ECP Ch 55.) (Answer: Scaler: triangular section, pointed tip, for supragingival calculus. Curette: semicircular section, rounded back and toe, safe below the gingiva [ECP p567-568].)",
             "Give three differences between Gracey and universal curettes. (Printed case question, ECP Ch 55.) (Answer: Gracey: specific areas, one cutting edge, blade offset at 60 degrees. Universal: all areas, both edges, blade at 90 degrees [ECP p568].)",
             "Name supragingival and subgingival scalers. (Printed case question, ECP Ch 55.) (Answer: Supragingival: sickle, surface, cumine, Morse. Subgingival: chisel, hoe, file, islet [ECP p568].)"
         ]
@@ -573,11 +573,11 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "12 min read",
         "key_points": [
-            "Two ultrasonic types: magnetostrictive (elliptic, all sides of the tip active) and piezoelectric (linear, two sides active) (CCP Reference, p800; ECP Reference, p346).",
+            "Two ultrasonic types: magnetostrictive (elliptic, all sides of the tip active) and piezoelectric (linear, two sides active) (CCP p800; ECP p346).",
             "Ultrasonic frequency: 20,000 to 45,000 cps (CCP p800; ECP p346); 18,000 to 50,000 in the ECP table and next chapter (ECP p346, p359).",
             "Sonic units run on compressed air at 2000 to 6500 cps (CCP p800); ECP gives 2,500 to 6,500 (ECP p346).",
             "Cavitation: tiny vacuum bubbles in the water spray collapse and release energy (CCP p801).",
-            "The dental endoscope is a 0.99-mm reusable fiberoptic under a disposable sterile sheath, magnifying x24 to x46 (CCP p801-p802).",
+            "The dental endoscope is a 0.99-mm reusable fiberoptic under a disposable sterile sheath, magnifying x24 to x46 (CCP p801-802).",
             "EVA system: motor-driven diamond files for overhanging proximal restorations (CCP p802).",
             "Rubber cup with fluoride polishing paste; bristle brush on the crown only (CCP p803).",
             "Prophy-Jet: air-powered slurry of warm water and sodium bicarbonate (CCP p803; ECP p347)."
@@ -619,7 +619,7 @@ CHAPTERS = [
 | **Tip pattern** | **Elliptic** | **Linear**, back and forth | Elliptical or orbital `[ECP p346]` |
 | **Active sides** | **All** | **Two** | -- |
 | **Heat at the tip** | Generates heat; needs water cooling | Does not; water cools frictional heat | Does not; water cools frictional heat |
-| **Source** | `[CCP p800-p801; ECP p346]` | `[CCP p800-p801; ECP p346]` | `[CCP p800-p801; ECP p346]` |
+| **Source** | `[CCP p800-801; ECP p346]` | `[CCP p800-801; ECP p346]` | `[CCP p800-801; ECP p346]` |
 
 **Frequency**
 
@@ -634,7 +634,7 @@ CHAPTERS = [
 
 - Within the droplets of the spray mist are **tiny vacuum bubbles that quickly collapse, releasing energy**. The cavitating spray flushes calculus, plaque and debris from the pocket.
 
-**Tips** `[CCP p800-p801]`
+**Tips** `[CCP p800-801]`
 
 - Shapes for scaling, curetting, root planing and surgical debridement. Formerly large and bulky (supragingival, heavy calculus); now also thin and delicate for subgingival debridement. All work in a **wet field**."""
             },
@@ -659,7 +659,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Dental Endoscope (Perioscopy System)",
-                "content": """`[CCP p801-p802; ECP p346]`
+                "content": """`[CCP p801-802; ECP p346]`
 
 - Introduced for **subgingival use** in the diagnosis and treatment of periodontal disease.
 - **0.99-mm-diameter, reusable fiberoptic endoscope** with a **disposable, sterile sheath** `[CCP p801]`.
@@ -699,14 +699,14 @@ CHAPTERS = [
 
 - With polishing paste, for proximal surfaces other instruments cannot reach. Held at a **right angle to the long axis**, activated with a firm labiolingual motion; then rinse away the paste with warm water.
 
-**Air-powder polishing (Prophy-Jet)** `[CCP p803-p804; ECP p347]`
+**Air-powder polishing (Prophy-Jet)** `[CCP p803-804; ECP p347]`
 
 - Early 1980s; an air-powered slurry of **warm water and sodium bicarbonate**.
 - Very effective for **extrinsic stains and soft deposits**; flow rate can be increased for heavy stain.
 - **Drawbacks:** significant loss of cementum and dentin; transient, clinically insignificant gingival damage; roughens amalgam, composite, cements and other nonmetallic materials. Powders with **aluminum trihydroxide** have been introduced for this reason.
 - Can be used **safely on titanium implant surfaces** `[CCP p803]`.
 
-| Contraindication | CCP Reference `[p803-p804]` | ECP Reference `[p347]` |
+| Contraindication | CCP Reference `[p803-804]` | ECP Reference `[p347]` |
 |---|---|---|
 | Respiratory illness | Yes | Yes |
 | Hemodialysis | Yes | Not listed |
@@ -719,7 +719,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Surgical Instruments",
-                "content": """`[ECP p347-p348]`
+                "content": """`[ECP p347-348]`
 
 | Group | Use | Examples |
 |---|---|---|
@@ -738,7 +738,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. What to Draw",
-                "content": "Draw the tip motion of the three powered scalers: magnetostrictive (ellipse, all sides active), piezoelectric (line, two sides active) and sonic (compressed air), each with its frequency, and the water spray with collapsing bubbles `[CCP p800-p801; ECP p346]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the tip motion of the three powered scalers: magnetostrictive (ellipse, all sides active), piezoelectric (line, two sides active) and sonic (compressed air), each with its frequency, and the water spray with collapsing bubbles `[CCP p800-801; ECP p346]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -750,7 +750,7 @@ CHAPTERS = [
                     ["**Active sides**", "All", "Two", "Not stated"],
                     ["**Heat**", "Generates heat", "No", "No"],
                     ["**Frequency (CCP)**", "20,000-45,000 cps", "20,000-45,000 cps", "2000-6500 cps"],
-                    ["**Source**", "CCP p800-p801; ECP p346", "CCP p800-p801; ECP p346", "CCP p800-p801; ECP p346"]
+                    ["**Source**", "CCP p800-801; ECP p346", "CCP p800-801; ECP p346", "CCP p800-801; ECP p346"]
                 ]
             },
             {
@@ -771,7 +771,7 @@ CHAPTERS = [
                     ["**Agent**", "Fluoride polishing paste", "Warm water and sodium bicarbonate slurry"],
                     ["**Best for**", "Routine cleansing and polishing", "Extrinsic stain and soft deposits"],
                     ["**Main risk**", "Loss of cervical cementum", "Loss of cementum and dentin; roughened restorations; aerosol"],
-                    ["**Source**", "CCP p803", "CCP p803-p804; ECP p347"]
+                    ["**Source**", "CCP p803", "CCP p803-804; ECP p347"]
                 ]
             }
         ],
@@ -803,12 +803,12 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "18 min read",
         "key_points": [
-            "Prerequisites: proper patient and operator position, illumination and retraction, sharp instruments (CCP Reference, p804; ECP Reference, p351).",
+            "Prerequisites: proper patient and operator position, illumination and retraction, sharp instruments (CCP p804; ECP p351).",
             "Two factors give stability: the instrument grasp and the finger rest (CCP p806; ECP p353).",
             "The modified pen grasp is the most effective and stable; it creates a tripod effect (CCP p806).",
             "The fourth (ring) finger is the preferred rest; kept with the middle finger it forms a built-up fulcrum (CCP p807; ECP p354).",
-            "Intraoral rests: conventional, cross-arch, opposite arch, finger on finger; extraoral: palm up and palm down (CCP p807-p808).",
-            "Angulation: insertion near 0 degrees; scaling and root planing 45 to 90 degrees; more than 90 degrees only for gingival curettage (CCP p809-p810).",
+            "Intraoral rests: conventional, cross-arch, opposite arch, finger on finger; extraoral: palm up and palm down (CCP p807-808).",
+            "Angulation: insertion near 0 degrees; scaling and root planing 45 to 90 degrees; more than 90 degrees only for gingival curettage (CCP p809-810).",
             "Only 1 or 2 mm of the working end can be adapted to the tooth at one time (CCP p809).",
             "Strokes: exploratory, scaling and root planing (CCP p810); ECP adds the placement stroke (ECP p356)."
         ],
@@ -875,7 +875,7 @@ CHAPTERS = [
                 "title": "3. Visibility, Illumination and Retraction",
                 "content": """- **Direct vision with direct illumination** is most desirable. Otherwise use **indirect vision** through the mirror and **indirect illumination** by reflecting light; the two are often combined `[CCP p804; ECP p352]`.
 
-**Dental mirror** `[ECP p352-p353]`
+**Dental mirror** `[ECP p352-353]`
 
 > "Dental mirror is a hand instrument, which has a reflecting mirrored surface used to view tooth surfaces that cannot be seen by direct vision."
 
@@ -913,7 +913,7 @@ CHAPTERS = [
 - **Advantages of sharpness** `[ECP p353]`: easier calculus removal, improved stroke control, fewer strokes, more patient comfort, less clinician fatigue.
 - Ideally sharpen after autoclaving, then autoclave again before use `[ECP p353]`.
 
-**Clean field** `[CCP p805-p806; ECP p353]`
+**Clean field** `[CCP p805-806; ECP p353]`
 
 - Saliva, blood and debris obscure the field, and a firm rest cannot be made on wet, slippery teeth. Use a **saliva ejector or aspirator**.
 - Bleeding is unavoidable in subgingival work. In inflamed areas it may show **ulcerated pocket epithelium** rather than poor technique `[CCP p806]`.
@@ -930,7 +930,7 @@ CHAPTERS = [
 | **Standard pen** | The **side** of the middle finger rests on the shank | Less control |
 | **Palm and thumb** | Instrument held in the palm | **Sharpening**, air and water syringes; not for instrumentation, as it inhibits maneuverability and tactile sense |
 
-`[CCP p806-p807; ECP p354]`
+`[CCP p806-807; ECP p354]`
 
 **Why the modified pen grasp?** `[CCP p806]`
 
@@ -955,7 +955,7 @@ CHAPTERS = [
 - The **fourth (ring) finger** is preferred. The third finger restricts the arc of movement and loses control and tactile sense.
 - **Built-up fulcrum:** middle finger between the shank and the fourth finger, the two acting as **one unit**. It is integral to the wrist-forearm action. Separating them loses power and control and forces finger flexing.
 
-**Classification** `[CCP p807-p808]`
+**Classification** `[CCP p807-808]`
 
 | Type | Rest |
 |---|---|
@@ -966,10 +966,10 @@ CHAPTERS = [
 | **Extraoral 1: Palm up** | **Backs** of the middle and fourth fingers on the skin over the lateral mandible, **right** side of the face |
 | **Extraoral 2: Palm down** | **Front** surfaces of the same fingers over the lateral mandible, **left** side of the face |
 
-- Extraoral fulcrums are essential for some maxillary posterior areas. They are not finger rests in the literal sense: as much of the finger surface as possible is placed on the face `[CCP p807-p808]`.
+- Extraoral fulcrums are essential for some maxillary posterior areas. They are not finger rests in the literal sense: as much of the finger surface as possible is placed on the face `[CCP p807-808]`.
 - **Reinforced rests:** index finger or thumb of the nonoperating hand on the handle or shank adds control and pressure, usually with opposite-arch or extraoral fulcrums `[CCP p808]`.
 
-**Advantages and disadvantages** `[ECP p354-p355]`
+**Advantages and disadvantages** `[ECP p354-355]`
 
 | Fulcrum | Advantages | Disadvantages |
 |---|---|---|
@@ -1022,7 +1022,7 @@ CHAPTERS = [
                 "content": """- CCP: **three** basic strokes, exploratory, scaling and root planing, activated by pull or push, in vertical, oblique or horizontal directions `[CCP p810]`.
 - ECP: **four**, adding the **placement stroke**, which positions the working end apical to a deposit or at the base of the sulcus or pocket `[ECP p356]`.
 
-| Stroke | Character `[CCP p810-p811]` |
+| Stroke | Character `[CCP p810-811]` |
 |---|---|
 | **Exploratory** | Light, "feeling" stroke with probes and explorers, light grasp; evaluates the pocket and detects calculus and irregularities |
 | **Scaling** | **Short, powerful pull stroke** with bladed instruments; the edge engages the **apical border** of calculus and moves it coronally |
@@ -1047,7 +1047,7 @@ CHAPTERS = [
 - ECP: vertical for facial, lingual and proximal surfaces of anterior teeth and mesial and distal of posterior teeth; oblique for facial and lingual surfaces; horizontal (circumferential) for line angles of posterior teeth and furcation areas `[ECP p356]`.
 - Four factors decide direction, length, pressure and number: gingival position and tone; pocket depth and shape; tooth contour; amount and nature of calculus or roughness `[CCP p810]`.
 
-**Source of the motion** `[CCP p810-p811]`
+**Source of the motion** `[CCP p810-811]`
 
 - Scaling is initiated in the **forearm**, transmitted from the wrist to the hand with slight finger flexing. **Wrist-forearm** motion pivoting on the finger rest is more powerful and preferred for scaling.
 - **Finger flexing** gives precise control at line angles and for horizontal strokes on narrow-rooted teeth. Both are needed.
@@ -1055,7 +1055,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. What to Draw",
-                "content": "Draw a tooth in a pocket with four blade angulations: 0 degrees for insertion, 45 to 90 degrees for scaling, less than 45 degrees (burnishes) and more than 90 degrees (gingival curettage) `[CCP p809-p810; ECP p356]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a tooth in a pocket with four blade angulations: 0 degrees for insertion, 45 to 90 degrees for scaling, less than 45 degrees (burnishes) and more than 90 degrees (gingival curettage) `[CCP p809-810; ECP p356]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1066,7 +1066,7 @@ CHAPTERS = [
                     ["**Middle finger**", "Pad on the shank", "Side on the shank", "Not described"],
                     ["**Control**", "Greatest; tripod effect", "Less", "Poor maneuverability"],
                     ["**Use**", "All periodontal instruments", "Not preferred", "Sharpening; air and water syringes"],
-                    ["**Source**", "CCP p806; ECP p354", "CCP p806", "CCP p806-p807; ECP p354"]
+                    ["**Source**", "CCP p806; ECP p354", "CCP p806", "CCP p806-807; ECP p354"]
                 ]
             },
             {
@@ -1093,7 +1093,7 @@ CHAPTERS = [
         ],
         "must_draw": "Blade angulations against a root: 0 degrees, 45 to 90 degrees, less than 45 degrees and more than 90 degrees.",
         "viva_questions": [
-            "List the general principles of instrumentation. (Answer: Accessibility; visibility, illumination and retraction; condition and sharpness; clean field; stabilization; activation [CCP p804-p808].)",
+            "List the general principles of instrumentation. (Answer: Accessibility; visibility, illumination and retraction; condition and sharpness; clean field; stabilization; activation [CCP p804-808].)",
             "How should the clinician sit? (Answer: Feet flat, thighs parallel to the floor, back straight and head erect [CCP p804; ECP p351].)",
             "Where is the patient's mouth relative to the clinician? (Answer: Close to the resting elbow [CCP p804; ECP p352].)",
             "Best vision and illumination? (Answer: Direct vision with direct illumination [CCP p804; ECP p352].)",
@@ -1101,7 +1101,7 @@ CHAPTERS = [
             "Two factors in stabilization? (Answer: Instrument grasp and finger rest [CCP p806; ECP p353].)",
             "Best grasp? (Answer: Modified pen grasp [CCP p806; ECP p354].)",
             "How does it differ from the standard pen grasp? (Answer: The pad, not the side, of the middle finger rests on the shank [CCP p806].)",
-            "When is the palm and thumb grasp used? (Answer: Sharpening and manipulating air and water syringes [CCP p806-p807; ECP p354].)",
+            "When is the palm and thumb grasp used? (Answer: Sharpening and manipulating air and water syringes [CCP p806-807; ECP p354].)",
             "Which finger makes the rest? (Answer: The fourth, ring finger [CCP p807; ECP p354].)",
             "What is a built-up fulcrum? (Answer: The middle finger kept between the shank and the fourth finger so both act as one unit [CCP p807; ECP p354].)",
             "Name the intraoral finger rests. (Answer: Conventional, cross-arch, opposite arch, finger on finger [CCP p807].)",
@@ -1115,7 +1115,7 @@ CHAPTERS = [
             "Why avoid the push stroke? (Answer: It may force calculus into the supporting tissues [CCP p811].)",
             "List the principles of instrumentation. (Printed case question, ECP Ch 55.) (Answer: Accessibility; visibility, illumination and retraction; condition of instruments; clean field; stabilization; activation [ECP p568].)",
             "Name the intraoral and extraoral finger rests. (Printed case question, ECP Ch 55.) (Answer: Intraoral: conventional, cross-arch, opposite arch, finger on finger. Extraoral: palm up and palm down [ECP p569].)",
-            "Give the blade angulation for insertion, scaling and curettage. (Printed case question, ECP Ch 55.) (Answer: Insertion: close to 0 degrees. Scaling and root planing: 45 to 90 degrees. Gingival curettage: over 90 degrees [ECP p570-p571].)"
+            "Give the blade angulation for insertion, scaling and curettage. (Printed case question, ECP Ch 55.) (Answer: Insertion: close to 0 degrees. Scaling and root planing: 45 to 90 degrees. Gingival curettage: over 90 degrees [ECP p570-571].)"
         ]
     },
     {
@@ -1125,7 +1125,7 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "18 min read",
         "key_points": [
-            "Scaling removes plaque and calculus from supragingival and subgingival surfaces; root planing removes residual embedded calculus and portions of cementum to give a smooth, hard, clean surface (CCP Reference, p814; ECP Reference, p357).",
+            "Scaling removes plaque and calculus from supragingival and subgingival surfaces; root planing removes residual embedded calculus and portions of cementum to give a smooth, hard, clean surface (CCP p814; ECP p357).",
             "Primary objective: restore gingival health by removing the elements that provoke inflammation (CCP p814; ECP p357).",
             "Scaling and root planing are not separate procedures; the difference is only a matter of degree (CCP p816).",
             "Scaling alone is enough on enamel; on roots calculus is embedded in cemental irregularities, so some root surface must be removed (CCP p816).",
@@ -1210,7 +1210,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Detection Skills",
-                "content": """`[CCP p816-p817]`
+                "content": """`[CCP p816-817]`
 
 **Visual**
 
@@ -1263,7 +1263,7 @@ CHAPTERS = [
 - Hoes, files and standard large ultrasonic tips are more hazardous to root and soft tissue. Hoes and files cannot give as smooth a surface as curettes.
 - **Thin ultrasonic tips** must be used on **low power** and are likely to burnish heavy calculus; follow with an explorer and curettes.
 
-**Step by step** `[CCP p817-p818; ECP p358]`
+**Step by step** `[CCP p817-818; ECP p358]`
 
 1. Modified pen grasp and stable finger rest.
 2. Adapt the correct cutting edge slightly, with the **lower shank parallel** to the tooth surface.
@@ -1275,7 +1275,7 @@ CHAPTERS = [
 8. Roll the handle to follow line angles and depressions.
 9. Confine strokes to the **instrumentation zone**, where calculus or altered cementum is found. Sweeping over the crown wastes time, dulls the instrument and loses control.
 
-**Removing a deposit** `[CCP p818-p819]`
+**Removing a deposit** `[CCP p818-819]`
 
 - Concentrate force on the **lower third** of the blade, slightly apical to the **lateral edge** of the deposit, and split it off with a short vertical or oblique stroke.
 - Without withdrawing, advance laterally and engage the next portion, overlapping the last stroke (**channels** of instrumentation).
@@ -1296,7 +1296,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Positions for Each Sextant",
-                "content": """These are the examples given for a right-handed set-up; other approaches are acceptable if equally efficient and comfortable `[CCP p819-p824]`. D direct, I indirect.
+                "content": """These are the examples given for a right-handed set-up; other approaches are acceptable if equally efficient and comfortable `[CCP p819-824]`. D direct, I indirect.
 
 **Maxillary arch**
 
@@ -1307,11 +1307,11 @@ CHAPTERS = [
 | **Right posterior, lingual (1)** `[p820]` | Side or front | D and I | D or I | None | Extraoral, palm up |
 | **Right posterior, lingual (2)** `[p820]` | Front | D | D | None | Intraoral, palm up, finger on finger; nonoperating index on the maxillary right occlusal surfaces |
 | **Anterior, facial, away from operator** `[p820]` | Back | D | D | Index finger | Intraoral, palm up, adjacent maxillary teeth |
-| **Anterior, facial, toward operator** `[p820-p821]` | Front | D | D | Index finger | Intraoral, palm down, adjacent maxillary teeth |
+| **Anterior, facial, toward operator** `[p820-821]` | Front | D | D | Index finger | Intraoral, palm down, adjacent maxillary teeth |
 | **Anterior, lingual, away from operator** `[p821]` | Back (surfaces toward the operator from the front) | I | I | None | Intraoral, palm up, adjacent maxillary teeth |
 | **Left posterior, facial (1)** `[p821]` | Side or back | D or I | D or I | Mirror | Extraoral, palm down |
 | **Left posterior, facial (2)** `[p821]` | Back or side | D or I | D or I | Mirror | Intraoral, palm up, adjacent maxillary teeth |
-| **Left posterior, lingual (1)** `[p821-p822]` | Front | D | D | None | Intraoral, palm down, **opposite arch, reinforced**; mandibular anterior or premolar teeth |
+| **Left posterior, lingual (1)** `[p821-822]` | Front | D | D | None | Intraoral, palm down, **opposite arch, reinforced**; mandibular anterior or premolar teeth |
 | **Left posterior, lingual (2)** `[p822]` | Front | D and I | D and I | None | Extraoral, palm down; the other hand holds the mirror |
 | **Left posterior, lingual (3)** `[p822]` | Side or front | D | D | None | Intraoral, palm up, adjacent maxillary occlusal surfaces |
 
@@ -1325,7 +1325,7 @@ CHAPTERS = [
 | **Anterior, facial, away from operator** `[p823]` | Back | D | D | Index finger or thumb |
 | **Anterior, lingual, away from operator** `[p823]` | Back | D and I | D and I | Mirror retracts tongue |
 | **Anterior, lingual, toward operator** `[p823]` | Front | D and I | D and I | Mirror retracts tongue |
-| **Right posterior, facial** `[p823-p824]` | Side or front | D | D | Mirror or index finger |
+| **Right posterior, facial** `[p823-824]` | Side or front | D | D | Mirror or index finger |
 | **Right posterior, lingual** `[p824]` | Front | D and I | D and I | Mirror retracts tongue |"""
             },
             {
@@ -1394,7 +1394,7 @@ CHAPTERS = [
             "Most common proximal error? (Answer: Failing to reach the midproximal region apical to the contact [CCP p819].)",
             "Correct shank position on a proximal surface? (Answer: Lower shank parallel with the long axis of the tooth [CCP p819].)",
             "Finger rest for the maxillary right posterior facial aspect? (Answer: Extraoral, palm up [CCP p819].)",
-            "Finger rest for all mandibular areas? (Answer: Intraoral, palm down, on adjacent mandibular teeth [CCP p822-p824].)",
+            "Finger rest for all mandibular areas? (Answer: Intraoral, palm down, on adjacent mandibular teeth [CCP p822-824].)",
             "When do you evaluate the tissue response? (Answer: Not earlier than 2 weeks [CCP p826; ECP p358].)",
             "Why wait? (Answer: Reepithelialization takes 1 to 2 weeks and bleeding is expected until then [CCP p826; ECP p358].)",
             "Ultimate criterion of success? (Answer: Tissue response, not smoothness [CCP p826; ECP p358].)",
@@ -1409,16 +1409,16 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "Ultrasonic devices convert electrical current into high-frequency vibration of a water-cooled tip (ECP Reference, p359).",
+            "Ultrasonic devices convert electrical current into high-frequency vibration of a water-cooled tip (ECP p359).",
             "Water lavage gives three benefits: flushing, cavitation and acoustic streaming (ECP p359).",
-            "Hand and ultrasonic instrumentation both give satisfactory clinical results (CCP Reference, p824).",
-            "Technique: light touch, tip parallel to the tooth or at no more than 15 degrees, constantly moving (CCP p825-p826).",
+            "Hand and ultrasonic instrumentation both give satisfactory clinical results (CCP p824).",
+            "Technique: light touch, tip parallel to the tooth or at no more than 15 degrees, constantly moving (CCP p825-826).",
             "Start on low power; flush the waterlines for 2 minutes (CCP p826).",
             "Rinse for 1 minute with 0.12% chlorhexidine: fewer bacteria in the aerosol for about 1 hour (CCP p825).",
             "Aerosol always contains blood and lingers for 30 minutes or longer (CCP p825).",
             "Avoid in older pacemakers, communicable or respiratory disease, and with metal tips on titanium implants, porcelain or bonded restorations (CCP p825; ECP p360)."
         ],
-        "clinical_pearl": "Vibration dislodges calculus only where the working end touches it, but the point of the tip held against the root gouges it. Use the side of the tip, keep it moving, and check often with an explorer (CCP p825-p826; ECP p360).",
+        "clinical_pearl": "Vibration dislodges calculus only where the working end touches it, but the point of the tip held against the root gouges it. Use the side of the tip, keep it moving, and check often with an explorer (CCP p825-826; ECP p360).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -1436,9 +1436,9 @@ CHAPTERS = [
 
 ### Brief Answers (2-3 marks)
 
-1. Which calculus does the ultrasonic scaler dislodge? `[ECP p348-p349 MCQ 6, key (c) that in direct contact with the tip]`
+1. Which calculus does the ultrasonic scaler dislodge? `[ECP p348-349 MCQ 6, key (c) that in direct contact with the tip]`
 2. Which instrument creates aerosols with many microorganisms? `[ECP p361 MCQ 8, key (b) ultrasonic scaler]`
-3. Functioning of a pacemaker can be affected by which scaler? `[ECP p361-p362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
+3. Functioning of a pacemaker can be affected by which scaler? `[ECP p361-362 MCQ 13, key (d) piezoelectric, magnetostrictive and sonic]`
 4. In whom is the electronic device contraindicated? `[ECP p362 MCQ 14, key (a) pacemakers]`
 5. Optimal flow rate of coolant for subgingival scaling? `[ECP p362 MCQ 17, key (b) 14-23 mL/min]`
 6. What is acoustic streaming? (Predicted)"""
@@ -1508,7 +1508,7 @@ CHAPTERS = [
 | **Demineralized enamel, dentinal hypersensitivity** | Not listed | Yes |
 | **Children** | Not listed | Vibration may damage growing tissue; large pulp chambers of newly erupted and primary teeth are susceptible to heat |
 
-- The ECP MCQ key says piezoelectric, magnetostrictive and sonic scalers **all** affect a pacemaker `[ECP p361-p362 MCQ 13]`; the CCP limits the report to older pacemakers `[CCP p825]`."""
+- The ECP MCQ key says piezoelectric, magnetostrictive and sonic scalers **all** affect a pacemaker `[ECP p361-362 MCQ 13]`; the CCP limits the report to older pacemakers `[CCP p825]`."""
             },
             {
                 "title": "6. Aerosol: Hazard and Control",
@@ -1524,12 +1524,12 @@ CHAPTERS = [
 
 | Measure | Source |
 |---|---|
-| Preprocedural rinse, 0.12% chlorhexidine for 1 minute | `[CCP p825-p826]` |
+| Preprocedural rinse, 0.12% chlorhexidine for 1 minute | `[CCP p825-826]` |
 | High-speed or high-volume evacuation | `[CCP p825; ECP p359]` |
-| Flush handpiece and waterlines, or a self-contained sterile water source | `[CCP p825-p826]` |
+| Flush handpiece and waterlines, or a self-contained sterile water source | `[CCP p825-826]` |
 | Disinfect surfaces; use barriers | `[CCP p826; ECP p359]` |
 | Ventilation with **HEPA** filters | `[CCP p826]` |
-| **Laminar airflow** system | `[ECP p359-p360]` |
+| **Laminar airflow** system | `[ECP p359-360]` |
 | Patient supine with the head turned; cupping of cheeks or lips to contain water | `[ECP p359]` |
 
 **Personal protection**
@@ -1557,7 +1557,7 @@ CHAPTERS = [
 - Lower power and slight pressure reduce the depth and volume of tooth structure removed.
 - A blunt vibrating tip impairs tactile sense, and the spray hampers vision.
 
-**Equipment checklist** `[ECP p359-p360]`
+**Equipment checklist** `[ECP p359-360]`
 
 | Item | Advice |
 |---|---|
@@ -1575,7 +1575,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. What to Draw",
-                "content": "Draw an ultrasonic tip on a root: side of the tip parallel to the surface (correct), at most 15 degrees, and the point held against the root (wrong), with the water halo and arrows for overlapping strokes `[CCP p825-p826; ECP p360]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw an ultrasonic tip on a root: side of the tip parallel to the surface (correct), at most 15 degrees, and the point held against the root (wrong), with the water halo and arrows for overlapping strokes `[CCP p825-826; ECP p360]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1617,7 +1617,7 @@ CHAPTERS = [
             "Angle of the tip to the tooth? (Answer: Parallel, or no more than 15 degrees [CCP p826].)",
             "Power setting? (Answer: Start low and go no higher than necessary [CCP p826]; lowest setting [ECP p359].)",
             "Danger of too little water? (Answer: Trauma to the pulp [ECP p360].)",
-            "How is completeness checked? (Answer: Frequent examination with an explorer [CCP p825-p826].)"
+            "How is completeness checked? (Answer: Frequent examination with an explorer [CCP p825-826].)"
         ]
     },
     {
@@ -1627,14 +1627,14 @@ CHAPTERS = [
         "category": "Nonsurgical Therapy",
         "reading_time": "13 min read",
         "key_points": [
-            "The cutting edge is the angular junction of two surfaces of the blade; when sharp it is a fine line, when dull it is rounded (CCP Reference, p827).",
+            "The cutting edge is the angular junction of two surfaces of the blade; when sharp it is a fine line, when dull it is rounded (CCP p827).",
             "Tests: a dull edge reflects a bright line of light; a sharp edge bites into an acrylic sharpening test stick (CCP p827).",
             "Internal angle between face and lateral surface: 70 to 80 degrees for curettes and sickles (CCP p828, p831).",
             "Stone to blade face: 100 to 110 degrees (CCP p828).",
             "Oil for natural stones, water for synthetic stones (CCP p828).",
-            "Finish with a down stroke toward the cutting edge to avoid a wire edge (CCP p828-p829).",
+            "Finish with a down stroke toward the cutting edge to avoid a wire edge (CCP p828-829).",
             "Gracey: sharpen only the outer edge, turning the stone to keep the curve (CCP p830).",
-            "Chisel bevel 45 degrees, push stroke; hoe and back-action chisel, pull stroke (CCP p831-p832)."
+            "Chisel bevel 45 degrees, push stroke; hoe and back-action chisel, pull stroke (CCP p831-832)."
         ],
         "clinical_pearl": "Sharpen at the first sign of dullness. A grossly dull instrument needs so much metal removed that its working life is shortened (CCP p828).",
         "sections": [
@@ -1733,7 +1733,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Universal Curettes",
-                "content": """**Angles** `[CCP p828-p829]`
+                "content": """**Angles** `[CCP p828-829]`
 
 | Angle between face and lateral surface | Result |
 |---|---|
@@ -1743,7 +1743,7 @@ CHAPTERS = [
 
 - A stone at **100 to 110 degrees** to the face automatically keeps the 70 to 80-degree angle.
 
-**Sharpening the lateral surface (recommended)** `[CCP p828-p829]`
+**Sharpening the lateral surface (recommended)** `[CCP p828-829]`
 
 1. **Palm grasp**, upper arm braced against the body, blade face **parallel with the floor**. Apply the stone to the lateral surface at 100 to 110 degrees to the face.
 2. Start at the **shank end** and work toward the toe with **short, up-and-down strokes**, light consistent pressure, stone always in contact.
@@ -1761,7 +1761,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Gracey and Modified Curettes",
-                "content": """- Same **70 to 80-degree** internal angle, but the blade is **offset 70 degrees** to the shank and the edges **curve** `[CCP p829-p830]`.
+                "content": """- Same **70 to 80-degree** internal angle, but the blade is **offset 70 degrees** to the shank and the edges **curve** `[CCP p829-830]`.
 
 **Steps** `[CCP p830]`
 
@@ -1778,7 +1778,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Sickles, Chisels, Hoes and Knives",
-                "content": """**Sickle scalers** `[CCP p830-p831]`
+                "content": """**Sickle scalers** `[CCP p830-831]`
 
 - **Straight** sickle: face flat from shank to tip. **Curved** sickle: face forms a gentle curve. Both have a **70 to 80-degree** internal angle; stone at 100 to 110 degrees.
 - As for the curette, but the **pointed tip must not be rounded**.
@@ -1789,11 +1789,11 @@ CHAPTERS = [
 - Single, straight edge perpendicular to the shank; end beveled at **45 degrees**.
 - Flat stone on a flat surface; modified pen grasp; third and fourth fingers rest against the edge of the stone. Whole bevel in contact with the stone. **Push** with moderate, steady pressure, release, draw back. Finish with a **push stroke**.
 
-**Hoes and back-action chisels** `[CCP p831-p832]`
+**Hoes and back-action chisels** `[CCP p831-832]`
 
 - Same technique, with a **pull stroke**.
 
-**Periodontal knives** `[CCP p832-p833]`
+**Periodontal knives** `[CCP p832-833]`
 
 | Knife | Edge | Sharpen |
 |---|---|---|
@@ -1806,7 +1806,7 @@ CHAPTERS = [
             },
             {
                 "title": "10. What to Draw",
-                "content": "Draw a curette blade in cross section with its face horizontal, the internal angle of 70 to 80 degrees and the stone against the lateral surface at 100 to 110 degrees; beside it a sharp edge as a point and a dull edge as a rounded corner reflecting light `[CCP p827-p828]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw a curette blade in cross section with its face horizontal, the internal angle of 70 to 80 degrees and the stone against the lateral surface at 100 to 110 degrees; beside it a sharp edge as a point and a dull edge as a rounded corner reflecting light `[CCP p827-828]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -1818,7 +1818,7 @@ CHAPTERS = [
                     ["**Shank when the face is level**", "Perpendicular to the floor", "Not perpendicular"],
                     ["**Edge shape**", "Straight", "Curved; turn the stone"],
                     ["**Stone to face**", "100-110 degrees", "100-110 degrees"],
-                    ["**Source**", "CCP p828-p829", "CCP p829-p830"]
+                    ["**Source**", "CCP p828-829", "CCP p829-830"]
                 ]
             },
             {
@@ -1827,7 +1827,7 @@ CHAPTERS = [
                 "rows": [
                     ["**Examples**", "India, Arkansas (CCP listing)", "Carborundum, ruby, ceramic"],
                     ["**Lubricant**", "Oil", "Water"],
-                    ["**Source**", "CCP p827-p828", "CCP p827-p828"]
+                    ["**Source**", "CCP p827-828", "CCP p827-828"]
                 ]
             },
             {

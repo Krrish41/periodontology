@@ -23,8 +23,8 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "10 min read",
         "key_points": [
-            "Flaps for pockets do three things: access, pocket reduction by resecting the wall, and exposure for regeneration (CCP Reference, p977).",
-            "Three techniques in current use: modified Widman, undisplaced and apically displaced flap (CCP p977; ECP Reference, p405).",
+            "Flaps for pockets do three things: access, pocket reduction by resecting the wall, and exposure for regeneration (CCP p977).",
+            "Three techniques in current use: modified Widman, undisplaced and apically displaced flap (CCP p977; ECP p405).",
             "Choice rests on two landmarks: pocket depth and the mucogingival junction (CCP p977).",
             "The modified Widman flap gives access and removes the lining; it is not meant to reduce pocket depth except by shrinkage (CCP p977; ECP p408).",
             "Presented in 1974 by Ramfjord and Nissle (CCP p978; ECP p405).",
@@ -76,7 +76,7 @@ CHAPTERS = [
 | **First incision** | **0.5-1 mm** in the steps `[CCP p978]`, `[ECP p405]`; no more than **1-2 mm** in the overview `[CCP p978]`, `[ECP p408]` | Just **coronal to the projection of the pocket bottom** on the outer gingiva | As close to the tooth as possible, **0.5-1 mm** |
 | **Need to mark the pocket base** | Not stated | **Yes** | **No** |
 | **Nature** | Access flap | Excisional; **"internal bevel gingivectomy"** | Repositioning |
-| **Source** | `[CCP p977-p978]`, `[ECP p408]` | `[CCP p977-p980]`, `[ECP p405, p408]` | `[CCP p977-p978]`, `[ECP p408]` |
+| **Source** | `[CCP p977-978]`, `[ECP p408]` | `[CCP p977-980]`, `[ECP p405, p408]` | `[CCP p977-978]`, `[ECP p408]` |
 
 - All three use the same incisions: **internal bevel, crevicular, interdental**, performed differently `[CCP p978]`.
 - If **osseous surgery** is planned, place the first incision to allow for the bone to be removed, so the flap ends at the **tooth-bone junction** `[CCP p978]`."""
@@ -97,7 +97,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Technique, Step by Step",
-                "content": """`[CCP p978-p980]`, `[ECP p405]`
+                "content": """`[CCP p978-980]`, `[ECP p405]`
 
 1. **Internal bevel incision** to the alveolar crest, starting **0.5 to 1 mm** from the gingival margin. Follow the margin's scallop. Keep the papilla about as thick as the rest of the facial flap. Vertical incisions are usually not needed; ECP notes this differs from the **Widman flap** `[ECP p405]`.
 2. **Reflect** the gingiva with a periosteal elevator.
@@ -151,7 +151,7 @@ CHAPTERS = [
                     ["**Pocket depth**", "Shrinkage only", "Reduced or eliminated", "Eliminated"],
                     ["**Attached gingiva**", "Not a goal", "Needs enough beforehand", "Widened"],
                     ["**Vertical incisions**", "Usually not needed", "Usually not needed", "Needed, past the mucogingival junction"],
-                    ["**Source**", "`[CCP p977-p980; ECP p405-p408]`", "`[CCP p977-p982; ECP p405-p408]`", "`[CCP p977-p983; ECP p408, p413]`"]
+                    ["**Source**", "`[CCP p977-980; ECP p405-408]`", "`[CCP p977-982; ECP p405-408]`", "`[CCP p977-983; ECP p408, p413]`"]
                 ]
             }
         ],
@@ -181,10 +181,10 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "9 min read",
         "key_points": [
-            "The undisplaced flap may be the most frequently performed type of periodontal surgery (CCP Reference, p980).",
-            "It removes the pocket wall with the first incision, so it may be called an internal bevel gingivectomy (CCP p980; ECP Reference, p405).",
+            "The undisplaced flap may be the most frequently performed type of periodontal surgery (CCP p980).",
+            "It removes the pocket wall with the first incision, so it may be called an internal bevel gingivectomy (CCP p980; ECP p405).",
             "Enough attached gingiva must remain after the wall is removed (CCP p980; ECP p405).",
-            "Mark the pocket base with bleeding points; follow their scallop (CCP p980; ECP p405-p408).",
+            "Mark the pocket base with bleeding points; follow their scallop (CCP p980; ECP p405-408).",
             "The first incision decides the final position of the flap (CCP p978; ECP p408).",
             "The flap edge must rest on the root-bone junction; suture with a continuous sling (CCP p982; ECP p412).",
             "Palatal tissue is all attached and keratinized, without elasticity: no apical displacement, no split-thickness flap (CCP p982; ECP p412).",
@@ -229,7 +229,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Undisplaced Flap: Steps",
-                "content": """`[CCP p980-p982]`, `[ECP p405-p412]`
+                "content": """`[CCP p980-982]`, `[ECP p405-412]`
 
 1. **Measure** pockets with a probe. Produce a **bleeding point** on the outer gingiva to mark the pocket bottom.
 2. **Internal bevel incision** following the scallop of the bleeding marks, usually to a point **apical to the alveolar crest**. The **thicker the tissue, the more apical** the end point. **Thin the flap now**: it is easier than thinning a loose flap.
@@ -264,7 +264,7 @@ CHAPTERS = [
 
 **Scallop:** apical part **narrower** than at the line angles, because the **palatal root tapers** `[CCP p982]`, `[ECP p413]`.
 
-**Thinning** `[CCP p982-p983]`
+**Thinning** `[CCP p982-983]`
 
 1. Flaps should be **thin**, with a knifelike margin. Thick palatal flaps separate from the tooth and delay healing.
 2. Thin **before complete reflection**; a free flap is hard to hold.
@@ -296,7 +296,7 @@ CHAPTERS = [
                     ["**Access to bone**", "None; bone stays covered", "Flap raised, bone seen"],
                     ["**Healing**", "Secondary intention, open wound", "Primary closure"],
                     ["**Attached gingiva**", "Must be adequate", "Must be adequate"],
-                    ["**Source**", "`[CCP p953-p954; ECP p394]`", "`[CCP p980-p982; ECP p405-p412]`"]
+                    ["**Source**", "`[CCP p953-954; ECP p394]`", "`[CCP p980-982; ECP p405-412]`"]
                 ]
             }
         ],
@@ -305,7 +305,7 @@ CHAPTERS = [
             "What is the undisplaced flap also called? (Answer: Internal bevel gingivectomy [CCP p980; ECP p405].)",
             "Which two procedures surgically remove the pocket wall? (Answer: The undisplaced flap and gingivectomy [CCP p980].)",
             "What must be checked before an undisplaced flap? (Answer: That enough attached gingiva will remain [CCP p980; ECP p405].)",
-            "How is the pocket bottom marked? (Answer: By a bleeding point on the outer gingiva [CCP p980; ECP p405-p408].)",
+            "How is the pocket bottom marked? (Answer: By a bleeding point on the outer gingiva [CCP p980; ECP p405-408].)",
             "How does tissue thickness affect the incision? (Answer: The thicker the tissue, the more apical its end point [CCP p980; ECP p408].)",
             "What happens if the first incision is too close to the tooth? (Answer: The pocket wall is not eliminated and a pocket may re-form [CCP p978].)",
             "Where should the flap edge rest? (Answer: On the root-bone junction [CCP p982; ECP p412].)",
@@ -325,7 +325,7 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "7 min read",
         "key_points": [
-            "Two uses: pocket eradication and widening the zone of attached gingiva (CCP Reference, p983; ECP Reference, p413).",
+            "Two uses: pocket eradication and widening the zone of attached gingiva (CCP p983; ECP p413).",
             "It keeps the pocket wall and turns it into attached gingiva (CCP p977; ECP p408).",
             "First incision: about 1 mm from the gingival crest, directed to the bone crest (CCP p983; ECP p413).",
             "There is no need to mark the pocket bottom (CCP p983).",
@@ -447,11 +447,11 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "6 min read",
         "key_points": [
-            "Aim: keep the most gingiva and papilla to cover the graft or membrane (CCP Reference, p985).",
+            "Aim: keep the most gingiva and papilla to cover the graft or membrane (CCP p985).",
             "Papilla preservation flap is the design of choice (CCP p985).",
             "It needs adequate interdental space (CCP p985).",
             "If the space is very narrow, use a conventional flap with only crevicular incisions (CCP p985).",
-            "The semilunar palatal or lingual incision is at least 5 mm from the crest of the papilla (CCP p985; ECP Reference, p405).",
+            "The semilunar palatal or lingual incision is at least 5 mm from the crest of the papilla (CCP p985; ECP p405).",
             "An Orban knife severs half to two-thirds of the papilla base (CCP p985).",
             "Do not thin a reconstructive flap (CCP p985)."
         ],
@@ -486,7 +486,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Papilla Preservation Flap: Steps",
-                "content": """`[CCP p985]`, `[ECP p404-p405]`
+                "content": """`[CCP p985]`, `[ECP p404-405]`
 
 1. **Crevicular incision** around each tooth, with **no incision across the interdental papilla**.
 2. Include the papilla in one flap, most often the **facial**. The lingual or palatal side then gets a **semilunar incision** across the papilla, dipping apically from the line angles, at least **5 mm** from the crest of the papilla.
@@ -523,7 +523,7 @@ CHAPTERS = [
                     ["**First incision**", "Internal bevel", "Crevicular only"],
                     ["**Papilla**", "Split and scalloped", "Kept whole if space allows"],
                     ["**Aim**", "Flap edge at the root-bone junction", "Cover the graft or membrane"],
-                    ["**Source**", "`[CCP p978-p982]`", "`[CCP p985]`"]
+                    ["**Source**", "`[CCP p978-982]`", "`[CCP p985]`"]
                 ]
             }
         ],
@@ -550,13 +550,13 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "7 min read",
         "key_points": [
-            "Distal pockets are complicated by bulbous tuberosity tissue or a prominent retromolar pad (CCP Reference, p985).",
+            "Distal pockets are complicated by bulbous tuberosity tissue or a prominent retromolar pad (CCP p985).",
             "Gingivectomy is the most direct approach only with adequate attached gingiva and no osseous lesion (CCP p985).",
             "A flap closes primarily, keeps attached gingiva and gives access to bone (CCP p985).",
-            "Two parallel incisions run from the distal of the tooth to the mucogingival junction (CCP p985-p986; ECP Reference, p414).",
+            "Two parallel incisions run from the distal of the tooth to the mucogingival junction (CCP p985-986; ECP p414).",
             "The deeper the pocket, the wider apart the incisions (CCP p986; ECP p414).",
             "Keep the parallel incisions in attached gingiva (CCP p988).",
-            "Mandibular incisions follow the greatest attached gingiva, distolingually or distofacially (CCP p988-p989; ECP p414)."
+            "Mandibular incisions follow the greatest attached gingiva, distolingually or distofacially (CCP p988-989; ECP p414)."
         ],
         "clinical_pearl": "If the depth is hard to judge, leave the flaps a little long. Overlap can be trimmed; short flaps expose bone (CCP p986).",
         "sections": [
@@ -599,7 +599,7 @@ CHAPTERS = [
                 "title": "3. Maxillary Molars",
                 "content": """**Usually simpler than the mandible** `[CCP p985]`: the tuberosity has more **fibrous attached gingiva**, and its anatomy adapts better to pocket elimination. A **narrow band of attached gingiva** or an **abruptly ascending tuberosity** complicates it.
 
-**Technique** `[CCP p985-p988]`, `[ECP p414]`
+**Technique** `[CCP p985-988]`, `[ECP p414]`
 
 1. **Two parallel incisions** from the distal of the tooth to the **mucogingival junction** distal to the tuberosity or pad. The **deeper the pocket**, and the more fibrous tissue, the **greater the distance** between them.
 2. A **transversal incision** at their distal end frees a long **rectangular** piece of tissue.
@@ -620,7 +620,7 @@ CHAPTERS = [
 - The **retromolar pad** has less fibrous attached gingiva. Keratinized gingiva may lie **distolingual or distofacial**, not over the bony crest.
 - The **ascending ramus** may leave only a short horizontal area. The **shorter** it is, the **harder** a deep distal lesion is to treat.
 
-**Technique** `[CCP p988-p989]`, `[ECP p414]`
+**Technique** `[CCP p988-989]`, `[ECP p414]`
 
 1. Two incisions follow the area with the **most attached gingiva**, over underlying bone, directed distolingually or distofacially.
 2. **Thin the flap with a #15 blade** before it is completely reflected.
@@ -633,12 +633,12 @@ CHAPTERS = [
                 "title": "5. Viva Pearls & Rapid Review",
                 "content": """- **Maxilla:** midline of the tuberosity. **Mandible:** follow the attached gingiva `[CCP p988]`.
 - **Deeper pocket, wider wedge** `[CCP p986]`, `[ECP p414]`.
-- Ideal case: long tuberosity or retromolar area with **abundant attached gingiva** `[CCP p987-p988]`.
+- Ideal case: long tuberosity or retromolar area with **abundant attached gingiva** `[CCP p987-988]`.
 - An impacted third molar close to the second molar often ends as a **vertical defect** `[CCP p987]`."""
             },
             {
                 "title": "6. Must-Draw Diagram: Distal Wedge Incisions",
-                "content": "Draw an occlusal view of the terminal molar in each jaw, with parallel incisions on the tuberosity midline and angled incisions on the retromolar pad `[CCP p986-p989]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw an occlusal view of the terminal molar in each jaw, with parallel incisions on the tuberosity midline and angled incisions on the retromolar pad `[CCP p986-989]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -651,7 +651,7 @@ CHAPTERS = [
                     ["**Limiting anatomy**", "Abruptly ascending tuberosity", "Ascending ramus"],
                     ["**Direction of incisions**", "Midline of the tuberosity", "Toward the greatest attached gingiva"],
                     ["**Difficulty**", "Usually simpler", "Harder"],
-                    ["**Source**", "`[CCP p985-p988; ECP p414]`", "`[CCP p988-p989; ECP p414]`"]
+                    ["**Source**", "`[CCP p985-988; ECP p414]`", "`[CCP p988-989; ECP p414]`"]
                 ]
             }
         ],
@@ -667,7 +667,7 @@ CHAPTERS = [
             "Where are tuberosity incisions usually made? (Answer: At the midline of the tuberosity [CCP p988].)",
             "Which blade is used on the tuberosity? (Answer: #12B in CCP, No. 12 in ECP [CCP p988; ECP p414].)",
             "Why stay in attached gingiva? (Answer: Bleeding and flap management are problems in alveolar mucosa [CCP p988].)",
-            "How are mandibular incisions directed? (Answer: Toward the greatest attached gingiva, distolingually or distofacially [CCP p988-p989; ECP p414].)",
+            "How are mandibular incisions directed? (Answer: Toward the greatest attached gingiva, distolingually or distofacially [CCP p988-989; ECP p414].)",
             "What limits distal surgery in the mandible? (Answer: The ascending ramus [CCP p988].)",
             "Where is flap surgery most difficult? (Answer: Distal to the second molars [ECP p416].)"
         ]

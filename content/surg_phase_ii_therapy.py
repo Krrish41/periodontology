@@ -21,14 +21,14 @@ CHAPTERS = [
         "category": "Surgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "Phase II is the surgical phase: techniques that intentionally sever or incise gingival tissue. Scaling and root planing are not included (CCP Reference, p921).",
+            "Phase II is the surgical phase: techniques that intentionally sever or incise gingival tissue. Scaling and root planing are not included (CCP p921).",
             "Two main objectives: improve the prognosis of teeth and their replacements, and improve esthetics (CCP p921).",
-            "Periodontal surgery is either pocket reduction (resective or regenerative) or correction of anatomic and morphologic defects (CCP p922; ECP Reference, p377).",
+            "Periodontal surgery is either pocket reduction (resective or regenerative) or correction of anatomic and morphologic defects (CCP p922; ECP p377).",
             "Correction of morphologic defects does not treat disease; it is done on noninflamed tissue without pockets (CCP p922).",
             "Absence of deep pockets after treatment is an excellent predictor of stability; individual probing depths are poor predictors of future loss (CCP p923).",
             "The level of attachment, measured from the cementoenamel junction, is the most important variable for progression (CCP p924).",
             "Critical probing depths (Lindhe et al.): 2.9 mm for root planing and 4.2 mm for the modified Widman flap (CCP p924).",
-            "Residual shallow or moderate pockets can be maintained by visits every 3 months or less (CCP p923-p924)."
+            "Residual shallow or moderate pockets can be maintained by visits every 3 months or less (CCP p923-924)."
         ],
         "clinical_pearl": "Surgery uncovers recession, it does not cause it. When a pocket becomes a healthy sulcus at the level of the old pocket base, the root that appears is the part the disease had already stripped (CCP p923).",
         "sections": [
@@ -77,7 +77,7 @@ CHAPTERS = [
 
 **Purpose of surgical pocket therapy** `[CCP p921]`: eliminate the pathologic changes in the pocket walls; create a stable, easily maintainable state; if possible, promote periodontal regeneration.
 
-**How surgery achieves this** `[CCP p921-p922]`
+**How surgery achieves this** `[CCP p921-922]`
 
 1. Increases **accessibility** to the root surface, so all irritants can be removed.
 2. Reduces or eliminates **pocket depth**, so the patient can keep the root free of plaque.
@@ -125,7 +125,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
 - Furcation involvement sometimes creates insurmountable problems.
 - Resecting or displacing the soft tissue wall improves visibility and accessibility. The **flap** and the **gingivectomy** both do this.
 
-**The vicious cycle (Figure 59-1)** `[CCP p922-p923]`: plaque accumulation leads to gingival inflammation, then pocket deepening, which increases the area of plaque accumulation. The patient cannot keep a pocket clean.
+**The vicious cycle (Figure 59-1)** `[CCP p922-923]`: plaque accumulation leads to gingival inflammation, then pocket deepening, which increases the area of plaque accumulation. The patient cannot keep a pocket clean.
 
 **Science Transfer** `[CCP p922]`
 
@@ -138,7 +138,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
                 "content": """| State | What it means | Source |
 |---|---|---|
 | **Active pocket** | Underlying bone is being lost. Often diagnosed by bleeding, spontaneous or on probing | `[CCP p922]` |
-| **Inactive pocket** | After Phase I, inflammatory changes subside and depth falls. Reduction depends on the original depth and on how much of it was edema and inflammation | `[CCP p922-p923]` |
+| **Inactive pocket** | After Phase I, inflammatory changes subside and depth falls. Reduction depends on the original depth and on how much of it was edema and inflammation | `[CCP p922-923]` |
 | **Long junctional epithelium** | An inactive pocket may heal this way. May be unstable: the epithelial union to the tooth is weak and the pocket can re-form | `[CCP p923]` |
 | **Healthy sulcus, no gain of attachment** | Bottom of the sulcus lies where the pocket bottom was. Root is exposed: earlier recession is uncovered, not caused | `[CCP p923]` |
 | **Healthy sulcus, gain of attachment** | Bottom lies coronal to the old pocket bottom. **Restored periodontium**, with re-formed bone height, periodontal ligament fibers and cementum: the ideal result | `[CCP p923]` |
@@ -152,7 +152,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
                 "content": """- **Traditional view:** elimination (depth reduced to sulcus level) was vital for access by therapist and patient `[CCP p923]`.
 - **Present view:** deep pockets after therapy carry a greater risk of progression, but **individual probing depths are not good predictors** of future attachment loss. The **absence** of deep pockets is an excellent predictor of stability `[CCP p923]`.
 - Longitudinal studies over 30 years conflict, probably because of the **split-mouth** design `[CCP p923]`.
-- After surgery, pockets that rebound to shallow or moderate depth can be kept healthy by scaling, root planing and oral hygiene reinforcement at regular intervals of **3 months or less**. A thin probe then gives **no pain, exudate or bleeding**, suggesting no plaque on the subgingival root `[CCP p923-p924]`.
+- After surgery, pockets that rebound to shallow or moderate depth can be kept healthy by scaling, root planing and oral hygiene reinforcement at regular intervals of **3 months or less**. A thin probe then gives **no pain, exudate or bleeding**, suggesting no plaque on the subgingival root `[CCP p923-924]`.
 - This does **not** alter the indications for surgery, because those results followed surgical exposure of the roots `[CCP p924]`.
 
 **What to monitor** `[CCP p924]`
@@ -203,7 +203,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
                     ["**Bleeding**", "Spontaneous or on probing", "Inflammatory changes subsided"],
                     ["**When seen**", "Before therapy", "After Phase I therapy"],
                     ["**Outlook**", "Progression", "May recur; may heal with long junctional epithelium"],
-                    ["**Source**", "CCP p922", "CCP p922-p923"]
+                    ["**Source**", "CCP p922", "CCP p922-923"]
                 ]
             },
             {
@@ -236,7 +236,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
             "Critical probing depth for root planing? (Answer: 2.9 mm; shallower pockets lose attachment [CCP p924].)",
             "Critical probing depth for the modified Widman flap? (Answer: 4.2 mm [CCP p924].)",
             "Why is the attachment gain called false? (Answer: It reflects reduced penetrability of the connective tissue apical to the pocket [CCP p924].)",
-            "Maintenance interval after surgery? (Answer: Regular intervals of 3 months or less [CCP p923-p924].)"
+            "Maintenance interval after surgery? (Answer: Regular intervals of 3 months or less [CCP p923-924].)"
         ]
     },
     {
@@ -246,8 +246,8 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
         "category": "Surgical Therapy",
         "reading_time": "11 min read",
         "key_points": [
-            "All patients start with scaling and root planing; the decision to operate comes after reevaluation (CCP Reference, p924; ECP Reference, p377).",
-            "Reevaluation is no less than 1 to 3 months, sometimes 9 months, after Phase I (CCP p924); ECP MCQ key: 4 weeks (ECP p387-p388).",
+            "All patients start with scaling and root planing; the decision to operate comes after reevaluation (CCP p924; ECP p377).",
+            "Reevaluation is no less than 1 to 3 months, sometimes 9 months, after Phase I (CCP p924); ECP MCQ key: 4 weeks (ECP p387-388).",
             "Four critical zones: soft tissue wall, tooth surface, underlying bone and attached gingiva (CCP p924).",
             "Three methods: new attachment, removal of the pocket wall, removal of the tooth side of the pocket (CCP p925).",
             "Edematous pocket wall shrinks with scaling; a fibrotic wall needs surgery (CCP p925).",
@@ -282,7 +282,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
             {
                 "title": "2. Reevaluation After Phase I Therapy",
                 "content": """- **All patients** are treated first with scaling and root planing. The final decision on surgery is made only after thorough evaluation of Phase I `[CCP p924]`, `[ECP p377]`.
-- **Timing:** no less than **1 to 3 months**, sometimes as much as **9 months**, after Phase I `[CCP p924]`. The ECP key gives **4 weeks** `[ECP p387-p388]`.
+- **Timing:** no less than **1 to 3 months**, sometimes as much as **9 months**, after Phase I `[CCP p924]`. The ECP key gives **4 weeks** `[ECP p387-388]`.
 - **Contents** `[CCP p924]`: reprobe the **entire mouth**; recheck for calculus, root caries, defective restorations and all signs of persistent inflammation.
 - Persistence of the findings that first suggested surgery **confirms** the indication `[ECP p377]`."""
             },
@@ -299,7 +299,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
             },
             {
                 "title": "4. Indications and Contraindications",
-                "content": """**Indications** `[CCP p924-p925]`, `[ECP p376]`
+                "content": """**Indications** `[CCP p924-925]`, `[ECP p376]`
 
 1. Areas with **irregular bony contours, deep craters** and other defects.
 2. Pockets where complete removal of root irritants is not clinically possible, frequently **molars and premolars**.
@@ -353,10 +353,10 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
 | **Gingival pocket, edematous wall** | Shrinks once local factors go: **scaling and root planing** | `[CCP p925]` |
 | **Gingival pocket, fibrotic wall** | Not appreciably reduced by scaling: **surgery**. Gingivectomy works, but marked enlargement (severe phenytoin) leaves a large, painful, slow-healing wound; a **modified flap** has fewer problems | `[CCP p925]` |
 | **Slight (incipient) periodontitis** | Conservative therapy and oral hygiene. If it recurs in treated sites: analyze the cause, occasionally operate | `[CCP p925]` |
-| **Moderate to severe, anterior** | **Scaling and root planing** first; surgery for access or regeneration | `[CCP p925-p926]` |
+| **Moderate to severe, anterior** | **Scaling and root planing** first; surgery for access or regeneration | `[CCP p925-926]` |
 | **Moderate to severe, posterior** | Surgery **frequently** indicated: difficult access, more bone defects, furcations, no esthetic problem | `[CCP p926]` |
 
-**Anterior teeth: why conservative works** `[CCP p925-p926]`: they are all **single rooted** and easily accessible, and patient compliance and plaque control are easier. The final decision may compromise between health and esthetics.
+**Anterior teeth: why conservative works** `[CCP p925-926]`: they are all **single rooted** and easily accessible, and patient compliance and plaque control are easier. The final decision may compromise between health and esthetics.
 
 **Order of choice in the anterior sector** `[CCP p926]`
 
@@ -381,7 +381,7 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
             },
             {
                 "title": "9. Must-Draw Diagram: Choosing the Technique",
-                "content": "Draw the decision flowchart from reevaluation through the anterior and posterior routes `[CCP p925-p926]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw the decision flowchart from reevaluation through the anterior and posterior routes `[CCP p925-926]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -404,14 +404,14 @@ Source: Box 59-1 `[CCP p922]`; Table 38.1 `[ECP p377]`.
                     ["**First therapy**", "Scaling and root planing", "Surgery frequently indicated"],
                     ["**If reconstruction is possible**", "Papilla preservation flap", "Papilla preservation flap"],
                     ["**Bone contouring**", "Infrequent: apically displaced flap", "Common for craters"],
-                    ["**Source**", "CCP p925-p926", "CCP p926"]
+                    ["**Source**", "CCP p925-926", "CCP p926"]
                 ]
             }
         ],
         "must_draw": "Flowchart from Phase I and reevaluation to the choice of flap in anterior and posterior teeth.",
         "viva_questions": [
             "When is the need for surgery decided? (Answer: After evaluating the effects of Phase I therapy [CCP p924; ECP p377].)",
-            "How long after Phase I is reevaluation done? (Answer: No less than 1 to 3 months, sometimes 9 months; the ECP key gives 4 weeks [CCP p924; ECP p387-p388].)",
+            "How long after Phase I is reevaluation done? (Answer: No less than 1 to 3 months, sometimes 9 months; the ECP key gives 4 weeks [CCP p924; ECP p387-388].)",
             "Name the critical zones in pocket surgery. (Answer: Soft tissue pocket wall, tooth surface, underlying bone and attached gingiva [CCP p924].)",
             "Three causes of inadequate attached gingiva? (Answer: High frenum attachment, marked recession and a deep pocket reaching the mucogingival junction [CCP p924].)",
             "Which furcation grades indicate surgery? (Answer: Grades II and III [CCP p925; ECP p376].)",

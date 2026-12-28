@@ -19,7 +19,7 @@ CHAPTERS = [
         "category": "Gingival Diseases",
         "reading_time": "16 min read",
         "key_points": [
-            "First reported in 1894; the term chronic desquamative gingivitis was coined by Prinz in 1932 for intense erythema, desquamation and ulceration of free and attached gingiva (CCP Reference, p451; ECP Reference, p249).",
+            "First reported in 1894; the term chronic desquamative gingivitis was coined by Prinz in 1932 for intense erythema, desquamation and ulceration of free and attached gingiva (CCP p451; ECP p249).",
             "McCarthy et al. (1960): not a specific disease but a gingival response to a variety of conditions (CCP p451).",
             "About 50% are localized to the gingiva; about 75% have a dermatologic genesis, and cicatricial pemphigoid plus lichen planus are over 95% of those; cause not found in up to one third (CCP p451).",
             "Diagnosis: history, examination (distribution, Nikolsky's sign), perilesional incisional biopsy avoiding ulcers, bisected: 10% buffered formalin for H&E and Michel's buffer (pH 7.0) for immunofluorescence (CCP p452).",
@@ -69,7 +69,7 @@ CHAPTERS = [
 
 **Nikolsky's sign** `[ECP p250]`: a positive sign, where the surface epithelium "floats away" when lateral pressure is applied to the mucosa, may indicate vesiculobullous disorders.
 
-ECP MCQs: earlier name = **gingivosis**; term coined by **Prinz** `[ECP p253-p254]`."""
+ECP MCQs: earlier name = **gingivosis**; term coined by **Prinz** `[ECP p253-254]`."""
             },
             {
                 "title": "3. Epidemiology & Etiology",
@@ -90,7 +90,7 @@ ECP MCQs: earlier name = **gingivosis**; term coined by **Prinz** `[ECP p253-p25
             },
             {
                 "title": "4. Clinical Features",
-                "content": """`[CCP p451; ECP p249-p250]`
+                "content": """`[CCP p451; ECP p249-250]`
 - Intense erythema, desquamation and ulceration of **free and attached gingiva**; ECP: peels the attached gingiva, often in a **band-like** fashion, not only the margin.
 - **Females** more often; **buccal aspect of anterior gingiva** most commonly affected (ECP).
 - Gingiva **fiery red, friable**, desquamates easily; soreness with spicy or acidic food; bleeding and discomfort on brushing; aggravated by plaque.
@@ -100,7 +100,7 @@ ECP MCQs: earlier name = **gingivosis**; term coined by **Prinz** `[ECP p253-p25
             },
             {
                 "title": "5. Systematic Diagnosis (CCP Figure 26-2)",
-                "content": """`[CCP p452-p454]`
+                "content": """`[CCP p452-454]`
 1. **Clinical history:** symptoms, onset, progression, exacerbating habits, previous therapy.
 2. **Clinical examination:** distribution (focal or multifocal; confined to gingiva or not); **Nikolsky's sign** for vesiculobullous disease.
 3. **Biopsy:** **incisional, perilesional**, avoiding ulcerated areas (necrosis and denudation hamper diagnosis); bisect the specimen.
@@ -130,7 +130,7 @@ ECP states "the following approach helps us to elucidate the disease" `[ECP p253
 | Chronic cutaneous lupus | Same as systemic | IgG or IgM, with or without C3, at junction | Negative | Usually negative |
 | Subacute lupus | Less infiltrate, similar features | IgG or IgM, with or without C3, at junction in 60%; granular IgG in basal cytoplasm in 30% | Same | ANA 60%-90%, Ro (SSA) 80%, RF 30%, anti-RNP 10% |
 
-Source: `[CCP p453-p454 Table 26-1]`."""
+Source: `[CCP p453-454 Table 26-1]`."""
             },
             {
                 "title": "7. Management",
@@ -142,7 +142,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 2. **Dentist with another provider:** e.g. cicatricial pemphigoid, dentist with **ophthalmologist** (conjunctiva).
 3. **Immediate referral to a dermatologist:** e.g. **pemphigus vulgaris**; also when chronic systemic drugs bring diabetes, osteoporosis or methemoglobinemia (refer to dermatologist or internist).
 
-**Follow-up** `[CCP p454-p455]`: review **2 to 4 weeks** after starting; continue until free of discomfort; then every **3 to 6 months**, adjusting doses. A serious, life-threatening disease may first appear as desquamative gingivitis.
+**Follow-up** `[CCP p454-455]`: review **2 to 4 weeks** after starting; continue until free of discomfort; then every **3 to 6 months**, adjusting doses. A serious, life-threatening disease may first appear as desquamative gingivitis.
 
 **CCP Table 26-2: Contemporary therapy** `[CCP p456]`
 
@@ -167,7 +167,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "8. Drug Eruptions & Conditions Mimicking Desquamative Gingivitis",
-                "content": """**Drug eruptions** `[CCP p468-p469]`
+                "content": """**Drug eruptions** `[CCP p468-469]`
 - More frequent since sulfonamides, barbiturates and antibiotics; the drug acts as an allergen.
 - **Stomatitis medicamentosa:** oral eruptions from drugs taken by mouth or parenterally.
 - **Stomatitis venenata (contact stomatitis):** local reaction to a medicament used in the mouth, e.g. aspirin burn, topical penicillin stomatitis.
@@ -175,7 +175,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 - **Mercury in dental amalgam:** documented contact allergy; biopsy and patch test before replacing restorations.
 - **Tartar control toothpaste:** **pyrophosphates and flavoring agents**; **cinnamon** compounds (cinnamon oil, cinnamic acid, cinnamic aldehyde) give intense erythema of attached gingiva like **plasma cell gingivitis**; resolves within **a week** of stopping; recurs on challenge.
 
-**Miscellaneous mimics** `[CCP p469-p470]`
+**Miscellaneous mimics** `[CCP p469-470]`
 
 - **Factitious lesions:** intentional injuries (guilt, sympathy, compensation); diagnosed after costly tests fail.
 - **Candidiasis** limited to the gingiva (rare).
@@ -197,7 +197,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "10. Must-Draw Diagram: Diagnostic Approach",
-                "content": "Draw the flow: history, oral examination with Nikolsky's sign, perilesional biopsy split for H&E (formalin) and DIF (Michel's buffer), then the outcome branches `[CCP p452-p453 Figure 26-2]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw the flow: history, oral examination with Nikolsky's sign, perilesional biopsy split for H&E (formalin) and DIF (Michel's buffer), then the outcome branches `[CCP p452-453 Figure 26-2]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -208,7 +208,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
                     ["**Tissue**", "Patient's unfixed frozen biopsy", "Animal (monkey) oral or esophageal mucosa"],
                     ["**Reagent**", "Fluorescein-labeled antihuman IgG, IgA, IgM, fibrin, C3", "Patient's serum, then fluorescein-labeled antihuman serum"],
                     ["**Detects**", "Bound immunoreactants in tissue", "Circulating antibodies"],
-                    ["**Source**", "CCP p452", "CCP p452-p454"]
+                    ["**Source**", "CCP p452", "CCP p452-454"]
                 ]
             },
             {
@@ -234,7 +234,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             "Biopsy rule for desquamative gingivitis? (Answer: Perilesional incisional biopsy avoiding ulcerated areas, bisected [CCP p452].)",
             "Fixative and transport media? (Answer: 10% buffered formalin for H&E; Michel's ammonium sulfate buffer pH 7.0 for immunofluorescence [CCP p452].)",
             "Which conditions need lesional tissue for positive DIF? (Answer: Lichen planus and subacute lupus erythematosus [CCP p452].)",
-            "Substrate for indirect immunofluorescence? (Answer: Oral or esophageal mucosa of an animal such as a monkey [CCP p452-p454].)",
+            "Substrate for indirect immunofluorescence? (Answer: Oral or esophageal mucosa of an animal such as a monkey [CCP p452-454].)",
             "Three management scenarios? (Answer: Dentist alone (erosive LP), dentist with ophthalmologist (cicatricial pemphigoid), immediate dermatologist referral (pemphigus vulgaris) [CCP p454].)",
             "Recall schedule? (Answer: 2-4 weeks after starting, then every 3-6 months [CCP p455].)",
             "Topical agents in Table 26-2? (Answer: Lidex 0.05% fluocinonide, Temovate 0.05% clobetasol, Protopic 0.1% tacrolimus, nystatin pastilles 100,000 IU [CCP p456].)",
@@ -253,14 +253,14 @@ Source: `[CCP p453-p454 Table 26-1]`."""
         "category": "Gingival Diseases",
         "reading_time": "17 min read",
         "key_points": [
-            "Oral lichen planus: 0.1% to 4% of the population; middle-aged and older women, 2:1; cutaneous LP in about one third of dental patients with oral LP (CCP Reference, p456).",
-            "Up to 10% of oral LP is confined to the gingiva (CCP p457); ECP: 8-10% (ECP Reference, p251); four gingival patterns: keratotic, erosive or ulcerative, vesicular or bullous, atrophic (CCP p457).",
-            "LP histology: hyperkeratosis or parakeratosis, hydropic basal degeneration, bandlike T-cell infiltrate, sawtooth rete ridges, Civatte (colloid) bodies; DIF: shaggy fibrillar fibrin at BMZ; IIF negative (CCP p457-p458).",
+            "Oral lichen planus: 0.1% to 4% of the population; middle-aged and older women, 2:1; cutaneous LP in about one third of dental patients with oral LP (CCP p456).",
+            "Up to 10% of oral LP is confined to the gingiva (CCP p457); ECP: 8-10% (ECP p251); four gingival patterns: keratotic, erosive or ulcerative, vesicular or bullous, atrophic (CCP p457).",
+            "LP histology: hyperkeratosis or parakeratosis, hydropic basal degeneration, bandlike T-cell infiltrate, sawtooth rete ridges, Civatte (colloid) bodies; DIF: shaggy fibrillar fibrin at BMZ; IIF negative (CCP p457-458).",
             "Malignant change in oral LP estimated at 0.4% to 5.6%, though disputed (CCP p458).",
             "Bullous pemphigoid antigens BP1 (230 kD) and BP2 (180 kD); DIF positive 90-100%, IIF 40-70% (CCP p459).",
-            "Mucous membrane (cicatricial) pemphigoid: women in the fifth decade; eyes affected in about 25% presenting to the dentist, 66% to the dermatologist, 100% in ophthalmic studies; symblepharon (CCP p459-p460).",
+            "Mucous membrane (cicatricial) pemphigoid: women in the fifth decade; eyes affected in about 25% presenting to the dentist, 66% to the dermatologist, 100% in ophthalmic studies; symblepharon (CCP p459-460).",
             "Pemphigus vulgaris: 10% mortality; 0.1-0.5 per 100,000 per year; DSG3 (oral) and DSG1 (skin); oral lesions are the first sign in about 60%; soft palate 80% (CCP p462).",
-            "Pemphigus: suprabasal acantholysis, tombstone basal cells, Tzanck cells; DIF intercellular IgG (CCP p462-p463)."
+            "Pemphigus: suprabasal acantholysis, tombstone basal cells, Tzanck cells; DIF intercellular IgG (CCP p462-463)."
         ],
         "clinical_pearl": "White radiating striae at the border of an erosive gingival lesion point to lichen planus; without striae, think first of cicatricial pemphigoid and pemphigus vulgaris, and let H&E plus direct immunofluorescence decide (CCP p458).",
         "sections": [
@@ -289,7 +289,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "2. Definitions",
-                "content": """**Lichen planus** `[CCP p455-p456]`
+                "content": """**Lichen planus** `[CCP p455-456]`
 > "Lichen planus is an inflammatory mucocutaneous disorder that may involve mucosal surfaces, (e.g., oral cavity, genital tract, other mucosae), and the skin (including the scalp and the nails). The current evidence suggests that lichen planus is an immunologically mediated mucocutaneous disorder in which host T lymphocytes play a central role."
 
 **Pemphigoid** `[CCP p459]`
@@ -311,7 +311,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
                 "title": "3. Lichen Planus",
                 "content": """**Epidemiology** `[CCP p456]`: oral LP in **0.1% to 4%**; mostly middle-aged and older **females (2:1)**; children rarely; cutaneous LP in about **one third** of dental patients with oral LP; **two thirds** of dermatology patients have oral LP.
 
-**Oral lesions** `[CCP p456-p457]`
+**Oral lesions** `[CCP p456-457]`
 
 - Forms: **reticular, patch, atrophic, erosive, bullous**; most common **reticular** and **erosive**.
 - Reticular: asymptomatic, bilateral **interlacing white lines** on posterior buccal mucosa; also tongue, palate, ridge, gingiva; erythematous background suggests coexisting **candidiasis**; chronic course with quiescence and flare-ups.
@@ -324,7 +324,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 3. **Vesicular or bullous:** uncommon, short lived, rupture to ulcers.
 4. **Atrophic:** thinning gives erythema confined to the gingiva.
 
-**Histopathology** `[CCP p457-p458]`
+**Histopathology** `[CCP p457-458]`
 
 - Three main features: **(1) hyperkeratosis or parakeratosis, (2) hydropic degeneration of the basal layer, (3) dense bandlike infiltrate mainly of T lymphocytes** in the lamina propria.
 - **Sawtooth** rete ridges; extensive basal degeneration can thin the epithelium or detach it (subepithelial vesicle or ulcer); **colloid (Civatte) bodies** at the interface.
@@ -337,7 +337,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 
 **Differential diagnosis** `[CCP p458]`: lichenoid mucositis; with erosion, lupus and chronic ulcerative stomatitis; gingival erosive LP is supported by **white radiating striations**; without them, cicatricial pemphigoid and pemphigus vulgaris, then linear IgA disease and chronic ulcerative stomatitis.
 
-**Therapy** `[CCP p458-p459]`
+**Therapy** `[CCP p458-459]`
 
 - Keratotic lesions: no treatment after diagnosis; follow up every **6-12 months**.
 - Erosive, bullous or ulcerative: high-potency topical steroid **0.05% fluocinonide (Lidex) three times daily**, or mixed 1:1 with **Orabase**; tray delivery of **0.05% clobetasol propionate with 100,000 IU/ml nystatin in Orabase, three 5-minute applications daily**.
@@ -362,7 +362,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "5. Mucous Membrane (Cicatricial) Pemphigoid",
-                "content": """**Clinical** `[CCP p459-p460]`
+                "content": """**Clinical** `[CCP p459-460]`
 - **Women, fifth decade**; rare in young children.
 - Oral cavity, conjunctiva, nose, vagina, rectum, esophagus, urethra; skin in about **20%**.
 - Pathogenesis: antigen-antibody complexes at BMZ, complement activation, leukocyte recruitment, proteolytic cleavage usually at the **lamina lucida**.
@@ -377,7 +377,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 
 **Immunofluorescence** `[CCP p460]`: DIF: **IgG and C3** confined to the basement membrane; IIF rarely positive (**under 25%**), perhaps from earlier diagnosis; circulating antibodies do not seem pathogenic.
 
-**Differential diagnosis** `[CCP p460-p461]`: bullous pemphigoid, bullous LP, dermatitis herpetiformis, linear IgA disease, erythema multiforme, herpes gestationis, epidermolysis bullosa acquisita; pemphigus (acantholysis on biopsy); erythema multiforme (acute onset, severe lips, gingiva usually spared, upper spinous degeneration). **Salt-split test:** immunodeposits on the **epidermal side** in pemphigoid, **dermal side** in epidermolysis bullosa acquisita.
+**Differential diagnosis** `[CCP p460-461]`: bullous pemphigoid, bullous LP, dermatitis herpetiformis, linear IgA disease, erythema multiforme, herpes gestationis, epidermolysis bullosa acquisita; pemphigus (acantholysis on biopsy); erythema multiforme (acute onset, severe lips, gingiva usually spared, upper spinous degeneration). **Salt-split test:** immunodeposits on the **epidermal side** in pemphigoid, **dermal side** in epidermolysis bullosa acquisita.
 
 **Therapy** `[CCP p461]`
 
@@ -391,7 +391,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "6. Pemphigus Vulgaris",
-                "content": """**Clinical** `[CCP p461-p462]`
+                "content": """**Clinical** `[CCP p461-462]`
 - Pemphigus group: vulgaris (most common), foliaceus, vegetans, erythematosus.
 - Potentially lethal, chronic; **10% mortality**; incidence **0.1-0.5 per 100,000 per year**; women after the fourth decade; also young children and newborns.
 - Autoantibodies to **desmogleins** (cadherin family in desmosomes): **DSG3** levels correlate with **oral** severity; **DSG1** with **cutaneous** severity; DSG3 gene on **chromosome 18**.
@@ -408,7 +408,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 
 **Immunofluorescence** `[CCP p463]`: DIF of perilesional tissue with anti-IgG: **intercellular** signal; IIF on monkey mucosa: intercellular; IIF is less sensitive (may be negative early or in localized forms) but **titers monitor activity** and have prognostic value. ECP: IgG, IgA, IgM, complement in intercellular spaces; **Nikolsky positive**; bullae on a noninflamed base `[ECP p251]`.
 
-**Differential diagnosis** `[CCP p463-p464]`: erythema multiforme (short recurrent episodes, severe lips, superficial microvesicles with necrotic keratinocytes, negative IF); pemphigoid ("lifting off" of epithelium, no acantholysis); bullous lichen planus (reticular lesions with bullae, sawtooth pegs, band infiltrate, fibrin at BMZ); if confined to gingiva, rule out erosive LP, pemphigoid, linear IgA disease, chronic ulcerative stomatitis.
+**Differential diagnosis** `[CCP p463-464]`: erythema multiforme (short recurrent episodes, severe lips, superficial microvesicles with necrotic keratinocytes, negative IF); pemphigoid ("lifting off" of epithelium, no acantholysis); bullous lichen planus (reticular lesions with bullae, sawtooth pegs, band infiltrate, fibrin at BMZ); if confined to gingiva, rule out erosive LP, pemphigoid, linear IgA disease, chronic ulcerative stomatitis.
 
 **Therapy** `[CCP p464]`
 
@@ -421,7 +421,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- LP: 0.1-4%; F:M 2:1; gingiva-only up to 10% `[CCP p456-p457]`.
+                "content": """- LP: 0.1-4%; F:M 2:1; gingiva-only up to 10% `[CCP p456-457]`.
 - LP triad: keratosis, basal hydropic change, T-cell band `[CCP p457]`.
 - LP DIF: shaggy fibrin; IIF negative `[CCP p458]`.
 - BP1 230 kD, BP2 180 kD `[CCP p459]`.
@@ -431,7 +431,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "8. Must-Draw Diagram: Level of Split",
-                "content": "Draw three epithelium-connective tissue sketches: lichen planus (basal hydropic degeneration with a T-cell band), pemphigoid (subepithelial split with intact basal layer on the epithelium), pemphigus (suprabasal split with tombstone basal cells and acantholytic cells) `[CCP p457-p462]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw three epithelium-connective tissue sketches: lichen planus (basal hydropic degeneration with a T-cell band), pemphigoid (subepithelial split with intact basal layer on the epithelium), pemphigus (suprabasal split with tombstone basal cells and acantholytic cells) `[CCP p457-462]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -445,7 +445,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
                     ["**IIF**", "Positive in at least 90%; titers track activity", "Rare (under 25%)"],
                     ["**Mortality / eyes**", "10% mortality", "Eyes: symblepharon, blindness"],
                     ["**Management**", "Immediate dermatologist referral", "Dentist with ophthalmologist"],
-                    ["**Source**", "CCP p453, p461-p464", "CCP p453, p459-p461"]
+                    ["**Source**", "CCP p453, p461-464", "CCP p453, p459-461"]
                 ]
             },
             {
@@ -455,7 +455,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
                     ["**Symptoms**", "Asymptomatic", "Painful"],
                     ["**Look**", "Bilateral interlacing white lines", "Atrophic, red, ulcerated areas bordered by white striae"],
                     ["**Treatment**", "None; follow up 6-12 months", "High-potency topical steroids, tacrolimus"],
-                    ["**Source**", "CCP p456, p458", "CCP p457-p458"]
+                    ["**Source**", "CCP p456, p458", "CCP p457-458"]
                 ]
             }
         ],
@@ -494,11 +494,11 @@ Source: `[CCP p453-p454 Table 26-1]`."""
         "category": "Gingival Diseases",
         "reading_time": "13 min read",
         "key_points": [
-            "Chronic ulcerative stomatitis (first reported 1990): women in the fourth decade; DIF shows stratified epithelium-specific ANA (speckled nuclear IgG in basal cells); hydroxychloroquine 200-400 mg/day (CCP Reference, p464-p465).",
+            "Chronic ulcerative stomatitis (first reported 1990): women in the fourth decade; DIF shows stratified epithelium-specific ANA (speckled nuclear IgG in basal cells); hydroxychloroquine 200-400 mg/day (CCP p464-465).",
             "Linear IgA disease: women; ACE inhibitors may trigger it; oral involvement 50-100%; linear IgA at BMZ; sulfones and dapsone, prednisone 10-30 mg/day, or tetracycline 2 g with nicotinamide 1.5 g/day (CCP p465).",
-            "Dermatitis herpetiformis: young adults 20-30, slight male predilection; skin sign of celiac disease (about 25% of celiac patients); IgA at dermal papillae; gluten-free diet and dapsone (CCP p465-p466).",
+            "Dermatitis herpetiformis: young adults 20-30, slight male predilection; skin sign of celiac disease (about 25% of celiac patients); IgA at dermal papillae; gluten-free diet and dapsone (CCP p465-466).",
             "SLE: women 10:1; malar butterfly rash; oral ulcers 36%; lichen planus-like plaques 4%; ANA over 95% (CCP p466).",
-            "Chronic cutaneous lupus (DLE) scars; subacute cutaneous lupus does not; Ro (SSA) in about 80% of SCLE (CCP p466-p467).",
+            "Chronic cutaneous lupus (DLE) scars; subacute cutaneous lupus does not; Ro (SSA) in about 80% of SCLE (CCP p466-467).",
             "Erythema multiforme: immune complex vasculitis; target (iris) lesions; minor about 4 weeks; Stevens-Johnson major; causes HSV, mycoplasma, drugs; oral lesions in over 70% with skin involvement; IF negative (CCP p468)."
         ],
         "clinical_pearl": "Biopsy from the right place matters: in dermatitis herpetiformis lesional biopsies may give false-negative immunofluorescence, so take perilesional or normal tissue, whereas lichen planus and subacute lupus need lesional tissue (CCP p452, p466).",
@@ -524,7 +524,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "2. Chronic Ulcerative Stomatitis",
-                "content": """`[CCP p464-p465]`
+                "content": """`[CCP p464-465]`
 - **First reported in 1990**; chronic oral ulcers; women in the **fourth decade**; few cutaneous cases.
 - **Oral:** painful solitary small blisters and erosions with erythema, mainly **gingiva and lateral tongue**, also hard palate; gingival lesions suggest desquamative gingivitis.
 - **Histology:** like erosive LP: hyperkeratosis, acanthosis, basal liquefaction, subepithelial clefts, bandlike lymphohistiocytic infiltrate.
@@ -546,7 +546,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
             },
             {
                 "title": "4. Dermatitis Herpetiformis",
-                "content": """`[CCP p465-p466; ECP p252]`
+                "content": """`[CCP p465-466; ECP p252]`
 - Chronic; **young adults (20-30 years)**; slight **male** predilection.
 - Cutaneous manifestation of **celiac disease**; about **25%** of celiac patients have it; **tissue transglutaminase** is the main autoantigen; gluten enteropathy severe in about two thirds, mild or subclinical in one third (dysphagia, weakness, diarrhea, weight loss).
 - **Skin:** bilateral, symmetric **pruritic papules or vesicles** on **extensor surfaces**, sacrum, buttocks, sometimes face and mouth; "herpetic" from clustered vesicles; heal with transient hyperpigmentation.
@@ -566,7 +566,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 - Oral lesions ulcerative or LP-like: **oral ulcers in 36%**; **hyperkeratotic LP-like plaques in about 4%** on buccal mucosa and palate; very rarely oral without skin lesions.
 - DIF of perilesional and normal tissue: immunoglobulins and C3 at the junction; **ANA over 95%**; DNA and ENA antibodies **over 50%**.
 
-**Chronic cutaneous lupus (CCLE)** `[CCP p466-p467]`
+**Chronic cutaneous lupus (CCLE)** `[CCP p466-467]`
 
 - Usually no systemic signs; skin lesions = **discoid lupus erythematosus (DLE)**: a specific scarring, atrophy-producing lesion, not a subset of SLE; heals with hyper- or hypopigmentation.
 - Oral: about **9%** have LP-like plaques on palate and buccal mucosa; borders with radially arranged dilated vessels and white pinhead papules; early center depressed, eroded, bluish red with scarring; older lesions with whitish thickened border and radial white lines; tongue: smooth red depapillated areas or leukoplakia-like patches.
@@ -583,7 +583,7 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 
 **Differential diagnosis** `[CCP p467]`: rests on accompanying skin lesions; oral-only DLE difficult; erosive LP, erythema multiforme and pemphigus vulgaris mimic it; H&E and DIF help.
 
-**Treatment** `[CCP p467-p468]`
+**Treatment** `[CCP p467-468]`
 
 - SLE: skin rashes: topical steroids, sunscreens, hydroxychloroquine; arthritis and mild pleuritis: NSAID or hydroxychloroquine; severe organ disease: moderate to high prednisone; severe or steroid side effects: cyclophosphamide, azathioprine, plasmapheresis.
 - CCLE: topical steroids; resistant: systemic antimalarials.
@@ -615,20 +615,20 @@ Source: `[CCP p453-p454 Table 26-1]`."""
 | Epidermolysis bullosa acquisita | Antibodies to type VII collagen (anchoring fibrils) | C3, IgG at BMZ, thick linear | Steroids; immunosuppressives |
 | Dermatitis herpetiformis | Gluten-sensitive enteropathy | (papillary neutrophils, microabscesses on HP) | Dapsone, sulfapyridine, gluten-free diet |
 
-Source: `[ECP p251-p252 Table 22.1]`. ECP general histology: thin atrophic epithelium with little keratin; acantholysis in bullous lesions; DIF usually needed `[ECP p251]`."""
+Source: `[ECP p251-252 Table 22.1]`. ECP general histology: thin atrophic epithelium with little keratin; acantholysis in bullous lesions; DIF usually needed `[ECP p251]`."""
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
-                "content": """- CUS: SES-ANA; hydroxychloroquine 200-400 mg `[CCP p464-p465]`.
+                "content": """- CUS: SES-ANA; hydroxychloroquine 200-400 mg `[CCP p464-465]`.
 - Linear IgA vs DH: linear vs granular IgA `[CCP p465]`.
 - DH: celiac; dapsone; gluten-free `[CCP p466]`.
 - SLE: 10:1; ANA over 95% `[CCP p466]`.
-- DLE scars; SCLE does not; Ro 80% `[CCP p466-p467]`.
+- DLE scars; SCLE does not; Ro 80% `[CCP p466-467]`.
 - EM: target lesions; HSV, mycoplasma, drugs `[CCP p468]`."""
             },
             {
                 "title": "9. Must-Draw Diagram: Immunofluorescence Patterns",
-                "content": "Draw small epithelium sketches showing intercellular (pemphigus), linear BMZ (pemphigoid, linear IgA), shaggy fibrin at BMZ (lichen planus), granular IgA in dermal papillae (dermatitis herpetiformis), nuclear basal IgG (chronic ulcerative stomatitis) `[CCP p453-p454 Table 26-1]`. View the vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw small epithelium sketches showing intercellular (pemphigus), linear BMZ (pemphigoid, linear IgA), shaggy fibrin at BMZ (lichen planus), granular IgA in dermal papillae (dermatitis herpetiformis), nuclear basal IgG (chronic ulcerative stomatitis) `[CCP p453-454 Table 26-1]`. View the vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -640,7 +640,7 @@ Source: `[ECP p251-p252 Table 22.1]`. ECP general histology: thin atrophic epith
                     ["**IgA pattern**", "Linear at BMZ", "Granular, dermal papillae"],
                     ["**Association**", "ACE inhibitors (drug-induced)", "Celiac disease"],
                     ["**Treatment**", "Sulfones, dapsone, prednisone 10-30 mg", "Gluten-free diet, dapsone"],
-                    ["**Source**", "CCP p465", "CCP p465-p466"]
+                    ["**Source**", "CCP p465", "CCP p465-466"]
                 ]
             },
             {
@@ -650,7 +650,7 @@ Source: `[ECP p251-p252 Table 22.1]`. ECP general histology: thin atrophic epith
                     ["**Scarring, atrophy**", "Yes", "No"],
                     ["**Systemic features**", "Usually none", "Arthralgia, fever, malaise in up to 50%"],
                     ["**Serology**", "IIF usually negative (Table 26-1)", "Ro 80%, ANA 60-90%, RF 30%, anti-RNP 10%"],
-                    ["**Source**", "CCP p466-p467", "CCP p467"]
+                    ["**Source**", "CCP p466-467", "CCP p467"]
                 ]
             }
         ],
@@ -670,7 +670,7 @@ Source: `[ECP p251-p252 Table 22.1]`. ECP general histology: thin atrophic epith
             "Sex ratio in SLE? (Answer: Women 10:1 [CCP p466].)",
             "Frequency of oral ulcers in SLE? (Answer: 36%; LP-like plaques in about 4% [CCP p466].)",
             "Is DLE a subset of SLE? (Answer: No; it names a specific scarring skin lesion [CCP p466].)",
-            "Which lupus form lacks scarring? (Answer: Subacute cutaneous lupus erythematosus [CCP p466-p467].)",
+            "Which lupus form lacks scarring? (Answer: Subacute cutaneous lupus erythematosus [CCP p466-467].)",
             "Ro (SSA) frequency in SCLE? (Answer: About 80% [CCP p467].)",
             "Hallmark skin lesion of erythema multiforme? (Answer: Target or iris lesion with central clearing [CCP p468].)",
             "Three main causes of erythema multiforme? (Answer: Herpes simplex, mycoplasma, drug reactions [CCP p468].)",

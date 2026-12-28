@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Periodontology: Part 1, Evidence-Based Decision Making
-Chapter 1 Introduction to Evidence-Based Decision Making (CCP Reference, PDF pages 51-60; references p60-p61)
+Chapter 1 Introduction to Evidence-Based Decision Making (CCP Reference, PDF pages 51-60; references p60-61)
 ECP Reference has no matching chapter.
 
 Essay topics:
@@ -20,7 +20,7 @@ CHAPTERS = [
         "category": "Classification and Epidemiology",
         "reading_time": "10 min read",
         "key_points": [
-            "Use of evidence from the medical literature to guide practice was pioneered at McMaster University, Ontario, Canada, in the 1980s (CCP Reference, p52).",
+            "Use of evidence from the medical literature to guide practice was pioneered at McMaster University, Ontario, Canada, in the 1980s (CCP p52).",
             "EBM is the integration of the best research evidence with clinical expertise and patient values (CCP p52).",
             "Evidence-based decision making (EBDM) is the formalized process and structure for learning these skills so that the best scientific evidence is considered in patient care decisions (CCP p53).",
             "Four inputs: scientific evidence, experience and judgment, patient preferences or values, and clinical patient circumstances (CCP p53, Figure 1-1).",
@@ -69,7 +69,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Background: What Is New in Evidence-Based Practice",
-                "content": """`[CCP p52-p53]`
+                "content": """`[CCP p52-53]`
 
 - Using evidence from the medical literature to answer questions, direct clinical action and guide practice was **pioneered at McMaster University, Ontario, Canada, in the 1980s**.
 - It replaced the traditional problem-solving model based on **individual experience** or **consulting authorities** (colleagues or textbooks). The new methodology was termed **evidence-based medicine (EBM)**.
@@ -110,7 +110,7 @@ CHAPTERS = [
                 "title": "5. Need for Evidence-Based Decision Making",
                 "content": """It arose from the need to **improve the quality of health care** and to **demonstrate the best use of limited resources** `[CCP p53]`. Two forces drive this:
 
-**(1) Variations in practice patterns** `[CCP p53-p54]`
+**(1) Variations in practice patterns** `[CCP p53-54]`
 
 - A wide range of variability exists between **what is known and what is practiced**, often because of a **gap in time** between research knowledge becoming available and its application. Useful procedures are adopted late, and ineffective or harmful ones are discontinued late.
 - Integration is slow because of reliance on **"authority"**, and clinicians tend to practice as they were taught: **the longer out of school, the greater the gap** in knowledge of up-to-date care.
@@ -187,7 +187,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 
 - **Question:** "For a patient at risk for infective endocarditis and a penicillin allergy, does clindamycin as compared to erythromycin provide more effective antibiotic prophylaxis in terms of safety, better absorption, and more sustained serum levels?" `[CCP p55]`
 - **Key terms:** infective or bacterial endocarditis (the **MeSH** term, medical subject heading), penicillin allergy, clindamycin, erythromycin, antibiotic prophylaxis `[CCP p55]`.
-- **Search** with the Boolean operators **OR** and **AND**, then **Limits** `[CCP p56-p58]`:
+- **Search** with the Boolean operators **OR** and **AND**, then **Limits** `[CCP p56-58]`:
 
 | Search (Figure 1-3) [CCP p57] | Result |
 |---|---|
@@ -216,7 +216,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
             },
             {
                 "title": "9. Must-Draw Diagram: Components and Steps of EBDM",
-                "content": "Draw EBDM in the centre with its four inputs around it (scientific evidence, experience and judgment, patient preferences or values, clinical patient circumstances), and below it the five steps from asking the PICO question to evaluating the outcome `[CCP p53-p54]`. View the original schematic in the **Diagrams & Spotters** tab."
+                "content": "Draw EBDM in the centre with its four inputs around it (scientific evidence, experience and judgment, patient preferences or values, clinical patient circumstances), and below it the five steps from asking the PICO question to evaluating the outcome `[CCP p53-54]`. View the original schematic in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -228,7 +228,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
                     ["**Rules**", "Formal set of rules for interpreting clinical research", "None; individual experience or consulting authorities"],
                     ["**Authority and custom**", "Lower value", "Relied upon"],
                     ["**Patient preferences**", "Required to be considered", "Not a stated component"],
-                    ["**Source**", "CCP p53, p55", "CCP p52-p53"]
+                    ["**Source**", "CCP p53, p55", "CCP p52-53"]
                 ]
             }
         ],
@@ -262,16 +262,16 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
         "category": "Classification and Epidemiology",
         "reading_time": "10 min read",
         "key_points": [
-            "The gold standard is the systematic review and meta-analysis using two or more randomized controlled trials of human subjects (CCP Reference, p56).",
+            "The gold standard is the systematic review and meta-analysis using two or more randomized controlled trials of human subjects (CCP p56).",
             "Order below it: individual RCTs, cohort studies, case-control studies, then studies not involving human subjects; expert consensus is used when scientific evidence is absent (CCP p56).",
             "The hierarchy rests on the concept of causation and the need to control bias (CCP p56).",
-            "The best study design depends on the type of question: therapy, diagnosis, etiology or prognosis (CCP p56-p57, Table 1-1).",
+            "The best study design depends on the type of question: therapy, diagnosis, etiology or prognosis (CCP p56-57, Table 1-1).",
             "Primary sources are original unfiltered research; secondary sources are synthesized publications (CCP p56).",
             "MEDLINE: more than 4800 journals, 12 million citations since 1966, more than 520,000 added each year (CCP p56).",
             "Cochrane reviews are updated every 2 to 4 years (CCP p58).",
             "Appraisal guides: CONSORT for RCTs, QUOROM for systematic reviews, CASP for several study types (CCP p59, Table 1-3)."
         ],
-        "clinical_pearl": "Going up the evidence pyramid, the number of studies falls while their relevance to clinical questions rises. If only one study exists, be cautious: another may contradict it, and it may test only efficacy and not effectiveness (CCP p55-p56).",
+        "clinical_pearl": "Going up the evidence pyramid, the number of studies falls while their relevance to clinical questions rises. If only one study exists, be cautious: another may contradict it, and it may test only efficacy and not effectiveness (CCP p55-56).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -388,7 +388,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
             },
             {
                 "title": "7. Appraising the Evidence and Evaluating Outcomes",
-                "content": """Every SR or original study must be reviewed to determine whether its **methods were conducted rigorously and appropriately**. Appraisal forms and checklists use structured **YES/NO questions** to determine validity `[CCP p58-p59]`.
+                "content": """Every SR or original study must be reviewed to determine whether its **methods were conducted rigorously and appropriately**. Appraisal forms and checklists use structured **YES/NO questions** to determine validity `[CCP p58-59]`.
 
 **Critical analysis guides (Table 1-3)** `[CCP p59]`
 
@@ -407,7 +407,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
 | **ARR, RRR** | Absolute and relative risk reduction |
 | **NNT** | Number needed to treat |
 
-**Evaluating the outcomes** `[CCP p59-p60]`
+**Evaluating the outcomes** `[CCP p59-60]`
 
 1. Effectiveness of the intervention: "Did the selected intervention or treatment achieve the desired result?"
 2. How effectively the EBDM process was applied: for example, how well the PICO question was formulated so that key terms were easily identified.
@@ -417,7 +417,7 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
             {
                 "title": "8. Viva Pearls & Rapid Review",
                 "content": """- Gold standard: **SR and meta-analysis of two or more RCTs** `[CCP p56]`.
-- Therapy question: **SR of RCTs**; prognosis question: **SR of inception cohort studies** `[CCP p56-p57]`.
+- Therapy question: **SR of RCTs**; prognosis question: **SR of inception cohort studies** `[CCP p56-57]`.
 - MEDLINE goes back to **1966** `[CCP p56]`.
 - Cochrane: **2 to 4 years** between updates `[CCP p58]`.
 - SR has a **narrow** focus and a **multidisciplinary team**; a literature review has a **broad** focus and an **individual** author `[CCP p59]`.
@@ -452,8 +452,8 @@ EBDM so supports **continuous quality improvement** through measuring outcomes o
             "What happens to the number of studies going up the pyramid? (Answer: It decreases, while clinical relevance increases [CCP p56].)",
             "What is meta-analysis? (Answer: A statistical process that combines the analyses of several individual studies into one analysis [CCP p56].)",
             "Why pool data? (Answer: Sample size and power usually increase, giving more precise estimates [CCP p56].)",
-            "Best evidence for a therapy question? (Answer: Systematic review of RCTs [CCP p56-p57].)",
-            "Best evidence for a prognosis question? (Answer: Systematic review of inception cohort studies [CCP p56-p57].)",
+            "Best evidence for a therapy question? (Answer: Systematic review of RCTs [CCP p56-57].)",
+            "Best evidence for a prognosis question? (Answer: Systematic review of inception cohort studies [CCP p56-57].)",
             "What is an inception cohort? (Answer: All have the disease but are free of the outcome of interest [CCP p57].)",
             "Primary versus secondary sources? (Answer: Original unfiltered research versus synthesized publications of the primary literature [CCP p56].)",
             "How large is MEDLINE? (Answer: More than 4800 journals and 12 million citations since 1966 [CCP p56].)",

@@ -103,7 +103,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Clinical Changes",
-                "content": """Compensatory changes follow aging or disease `[CCP p716-p717]`
+                "content": """Compensatory changes follow aging or disease `[CCP p716-717]`
 
 - **Gingival recession** and **reduced bone height** are common.
 - **Attrition** is compensatory: it stabilizes the tooth between loss of bony support and excessive leverage from occlusal forces.
@@ -170,16 +170,16 @@ CHAPTERS = [
         "category": "Special Patients and Emergencies",
         "reading_time": "13 min read",
         "key_points": [
-            "A geriatric patient is an older adult who is frail, dependent, or both, and needs health and social support services (CCP p717-p718).",
+            "A geriatric patient is an older adult who is frail, dependent, or both, and needs health and social support services (CCP p717-718).",
             "Functional categories: functionally independent, frail, functionally dependent (CCP p718).",
             "The index of activities of daily oral hygiene (ADOH) measures the ability to perform oral self-care (CCP p718).",
             "The real nutritional risk is an unbalanced diet, not malnutrition (CCP p719).",
             "Depression affects 15% of adults over 65 and may present as cognitive impairment (CCP p721).",
-            "Severe periodontal disease is not part of normal aging and is not the major cause of tooth loss (CCP p721-p722).",
+            "Severe periodontal disease is not part of normal aging and is not the major cause of tooth loss (CCP p721-722).",
             "Prevalence rises with age from cumulative progression over time, not from susceptibility (CCP p722).",
             "Root caries forms an apple-core collar along the cementoenamel junction (CCP p722)."
         ],
-        "clinical_pearl": "Classic model: everyone eventually gets severe periodontitis. Current model: a small, high-risk group carries most of the disease, in episodes (CCP p721-p722).",
+        "clinical_pearl": "Classic model: everyone eventually gets severe periodontitis. Current model: a small, high-risk group carries most of the disease, in episodes (CCP p721-722).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -234,7 +234,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Functional Status",
-                "content": """> **Geriatric patient:** "A 'geriatric patient' is an older adult who is frail, dependent, or both and who requires health and social support services to attain an optimal level of physical, psychologic, and social functioning." `[CCP p717-p718]`
+                "content": """> **Geriatric patient:** "A 'geriatric patient' is an older adult who is frail, dependent, or both and who requires health and social support services to attain an optimal level of physical, psychologic, and social functioning." `[CCP p717-718]`
 
 **Table 45-2: functional categories** `[CCP p718]`
 
@@ -253,7 +253,7 @@ CHAPTERS = [
 
 - An **interdisciplinary team** may include the dentist; nurses and dieticians have oral care in their training, and oral health is part of **medical nutrition therapy (MNT)** `[CCP p718]`.
 - Coordinating many providers in the community remains the "last frontier": shared decisions and patient education are needed `[CCP p718]`.
-- Sensory impairment and arthritis hinder communication and self-care. **Edentulism and denture wearing** may point to poor quality of life, undiagnosed oral disease and other comorbidities `[CCP p718-p719]`.
+- Sensory impairment and arthritis hinder communication and self-care. **Edentulism and denture wearing** may point to poor quality of life, undiagnosed oral disease and other comorbidities `[CCP p718-719]`.
 - Dental geriatricians are few, so they are used to train general dentists `[CCP p719]`."""
             },
             {
@@ -284,7 +284,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Psychosocial Factors",
-                "content": """- Older adults use fewer dental services: medical costs compete, dental care is seen as discretionary, health is poorer and insurance is lacking `[CCP p719-p720]`.
+                "content": """- Older adults use fewer dental services: medical costs compete, dental care is seen as discretionary, health is poorer and insurance is lacking `[CCP p719-720]`.
 - **Positive attitude** predicts use and follows **education**: the better educated were 3 to 4 times more likely to have seen a dentist in the past year. High school completion 64% (1995), 76% expected by 2015; bachelor's degree 13% and 20% `[CCP p720]`.
 - Barriers: low income and no regular source of care. Among those aged 50 and older, blacks had more periodontal disease than whites and Mexican Americans, even at higher income (Borrell) `[CCP p720]`.
 - Oral conditions affect three aspects of life: **systemic health, quality of life, economic productivity** `[CCP p720]`.
@@ -321,7 +321,7 @@ CHAPTERS = [
             },
             {
                 "title": "8. Periodontal Status",
-                "content": """**Two models** `[CCP p721-p722]`
+                "content": """**Two models** `[CCP p721-722]`
 
 | Classic model | Current model |
 |---|---|
@@ -340,7 +340,7 @@ CHAPTERS = [
 - **Risk factors:** age, smoking, diabetes mellitus, subgingival **P. gingivalis** and **Tannerella forsythia** `[CCP p722]`.
 - Prevalence rises with age by **cumulative progression over time, not susceptibility**. In a 30-year home care study, healthy sites improved by 75% in the 51 to 65 age group `[CCP p722]`.
 
-**NHANES III, phase I (1988 to 1991)** `[CCP p722-p723]`
+**NHANES III, phase I (1988 to 1991)** `[CCP p722-723]`
 
 | Finding | Figures |
 |---|---|
@@ -351,7 +351,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Root Caries and Dental Visits",
-                "content": """**Root caries** `[CCP p722-p723]`
+                "content": """**Root caries** `[CCP p722-723]`
 
 - Exposed roots, poor health and many medicines raise the risk; so do immune dysfunction and poor self-care. The majority of older adults are still at **low risk**.
 - Decayed or filled roots: **47%** at 65 to 74, **55.9%** at 75 and older.
@@ -383,7 +383,7 @@ CHAPTERS = [
                     ["**Course**", "Slow, continuous", "Episodic, infrequent"],
                     ["**Gingivitis**", "Slowly becomes periodontitis", "Few sites progress"],
                     ["**Effect of age**", "Susceptibility rises", "Disease accumulates over time"],
-                    ["**Source**", "CCP p721", "CCP p721-p722"]
+                    ["**Source**", "CCP p721", "CCP p721-722"]
                 ]
             },
             {
@@ -399,7 +399,7 @@ CHAPTERS = [
         ],
         "must_draw": "Staircase of functional categories with the caries collar at the cementoenamel junction.",
         "viva_questions": [
-            "Define a geriatric patient. (Answer: A frail or dependent older adult who requires health and social support services for optimal functioning [CCP p717-p718].)",
+            "Define a geriatric patient. (Answer: A frail or dependent older adult who requires health and social support services for optimal functioning [CCP p717-718].)",
             "Name the three functional categories. (Answer: Functionally independent, frail, functionally dependent [CCP p718].)",
             "What does the ADOH index measure? (Answer: Functional ability to use oral hygiene aids [CCP p718].)",
             "Name the commonest chronic condition in older adults. (Answer: Arthritis, 50% [CCP p717].)",
@@ -409,7 +409,7 @@ CHAPTERS = [
             "What share of adults over 65 have depression? (Answer: 15% [CCP p721].)",
             "How may depression mislead in the elderly? (Answer: It may appear as memory deficit and be mistaken for dementia [CCP p721].)",
             "How is alcohol related to periodontal disease? (Answer: It correlates directly with clinical attachment loss [CCP p721].)",
-            "Is severe periodontal disease part of normal aging? (Answer: No [CCP p721-p722].)",
+            "Is severe periodontal disease part of normal aging? (Answer: No [CCP p721-722].)",
             "Why does periodontal prevalence rise with age? (Answer: Cumulative progression over time, not susceptibility [CCP p722].)",
             "Name the current risk factors. (Answer: Age, smoking, diabetes, subgingival P. gingivalis and T. forsythia [CCP p722].)",
             "What is apple coring? (Answer: A collar of root caries around the cementoenamel junction [CCP p722].)",
@@ -433,7 +433,7 @@ CHAPTERS = [
             "A sore that does not heal in 1 to 2 weeks may be oral cancer, and it may be painless (CCP p725).",
             "Under certain conditions the most appropriate care is to do nothing (CCP p728)."
         ],
-        "clinical_pearl": "The tongue blade test needs no equipment. Hold the blade in the sublingual area for about 5 seconds: if only its tip is wet, suspect xerostomia (CCP p726-p727).",
+        "clinical_pearl": "The tongue blade test needs no equipment. Hold the blade in the sublingual area for about 5 seconds: if only its tip is wet, suspect xerostomia (CCP p726-727).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
@@ -457,7 +457,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Xerostomia: Causes and Effects",
-                "content": """`[CCP p723-p724]`
+                "content": """`[CCP p723-724]`
 
 - Acinar cells are lost with aging, and many older adults take drugs that dry the mouth. They are hit harder than the young: the **secretory reserve hypothesis** of salivary function.
 - **More than 500** prescription and over-the-counter medicines are associated.
@@ -544,7 +544,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Testing Saliva",
-                "content": """**Sialometry (Table 45-6)** `[CCP p725-p727]`
+                "content": """**Sialometry (Table 45-6)** `[CCP p725-727]`
 
 | Sample | Normal | Abnormal |
 |---|---|---|
@@ -553,7 +553,7 @@ CHAPTERS = [
 
 - Collection takes **5 to 15 minutes**, depending on the gland. **Modified Carlson-Crittenden collectors** suction the parotid at Stensen's duct; other equipment is used for the submandibular (Wharton's ducts) and minor glands.
 
-**Tongue blade screen (Figure 45-8)** `[CCP p726-p727]`
+**Tongue blade screen (Figure 45-8)** `[CCP p726-727]`
 
 1. Place the blade in the **sublingual area** at the mandibular anterior region (or the buccal vestibule).
 2. Wet it for about **5 seconds**.
@@ -563,7 +563,7 @@ CHAPTERS = [
                 "title": "7. Risk, Quality of Life and the Decision to Treat",
                 "content": """- **Risk factors for periodontal therapy:** smoking, genetic susceptibility, compliance, diabetes `[CCP p727]`.
 - **IL-1 gene cluster polymorphism:** odds ratio **18.9** for severe periodontitis in nonsmoking adults `[CCP p727]`.
-- **Quality of life:** address fears, expectations, esthetics and social esteem first; adjusting to dentures can be very hard `[CCP p727-p728]`.
+- **Quality of life:** address fears, expectations, esthetics and social esteem first; adjusting to dentures can be very hard `[CCP p727-728]`.
 - **Limits:** some need premedication; heart disease or arthritis may prevent reclining `[CCP p728]`.
 - **Iatrogenic problems** arise from treatment or its side effects, from drug interactions to medical emergencies `[CCP p728]`.
 - **Sometimes the best care is to do nothing.** In severely compromised patients treat only if sepsis is suspected. A cracked tooth may be domed and its root left to keep bone for a prosthesis. Decide on **risk against benefit** `[CCP p728]`.
@@ -598,7 +598,7 @@ CHAPTERS = [
                     ["**Nature**", "Quantitative", "Less quantitative"],
                     ["**Time**", "5 to 15 minutes", "About 5 seconds"],
                     ["**Abnormal**", "0.0-0.2 ml/min unstimulated", "Only the tip is wet"],
-                    ["**Source**", "CCP p725-p727", "CCP p726-p727"]
+                    ["**Source**", "CCP p725-727", "CCP p726-727"]
                 ]
             }
         ],
@@ -606,7 +606,7 @@ CHAPTERS = [
         "viva_questions": [
             "How many medicines are linked with dry mouth? (Answer: More than 500 [CCP p724].)",
             "Name four drug groups causing xerostomia. (Answer: Tricyclic antidepressants, antihistamines, antihypertensives, diuretics [CCP p724].)",
-            "What is the secretory reserve hypothesis? (Answer: Older adults are more affected by drying drugs because their salivary reserve is lower [CCP p723-p724].)",
+            "What is the secretory reserve hypothesis? (Answer: Older adults are more affected by drying drugs because their salivary reserve is lower [CCP p723-724].)",
             "What causes candidiasis? (Answer: Overproliferation of Candida albicans [CCP p724].)",
             "How is pseudomembranous candidiasis recognized? (Answer: White lesions wipe off leaving erythema [CCP p724].)",
             "Where is chronic atrophic candidiasis usual? (Answer: Under a maxillary denture [CCP p724].)",
@@ -714,7 +714,7 @@ CHAPTERS = [
                 "content": """| Agent | Facts | Cautions |
 |---|---|---|
 | **Chlorhexidine** | Cationic bisbiguanide, antiseptic since the 1950s; 0.2% used in Europe; bacteriostatic or bactericidal by dose; ADA approved for supragingival plaque and gingivitis. Useful with phenytoin, calcium channel blockers or cyclosporines | More **calculus, altered taste, staining** (called permanent). Short-term use, under 6 months. Not studied in older adults `[CCP p729]` |
-| **Subantimicrobial tetracycline (Periostat)** | **Doxycycline hyclate**, with scaling and root planing, for moderate to severe chronic periodontitis; effective in institutionalized older adults | **Tetracycline allergy** `[CCP p729-p730]` |
+| **Subantimicrobial tetracycline (Periostat)** | **Doxycycline hyclate**, with scaling and root planing, for moderate to severe chronic periodontitis; effective in institutionalized older adults | **Tetracycline allergy** `[CCP p729-730]` |
 | **Listerine** and generics | Methyl salicylate with **eucalyptol, thymol, menthol**; ADA approved; over the counter, cheaper, no stain | Alcohol **21.6% to 26.9%**: may worsen xerostomia; contraindicated with **Antabuse (disulfiram)** `[CCP p730]` |
 
 - Extra (not in the chapter): chlorhexidine stain is extrinsic and can be polished off, although the text says "permanent staining"."""
@@ -756,7 +756,7 @@ CHAPTERS = [
 - **Nicotine patch or gum (polacrilex)** for strongly addicted patients: a few weeks (**6 to 12**), not more than **6 months**, with behavioral support.
 - **Probably not for** those who have never tried to quit, use little or occasional tobacco, had no significant physical withdrawal, or get no behavioral support.
 
-**Alcohol** `[CCP p730-p731]`
+**Alcohol** `[CCP p730-731]`
 
 - **CAGE:** have you ever felt the need to **C**ut down; felt **A**nnoyed by criticism; had **G**uilty feelings; taken a morning **E**ye opener?
 - **Score of 2** in the elderly: suspicion or evidence of abuse. Sensitivity about 50%, specificity over 90%.
@@ -813,7 +813,7 @@ CHAPTERS = [
             "Give three actions of fluoride. (Answer: Lowers enamel solubility, promotes remineralization, kills plaque bacteria [CCP p730].)",
             "How strong is prescription fluoride gel? (Answer: 5000 ppm fluoride ion [CCP p730].)",
             "Name the four steps of tobacco cessation. (Answer: Ask, advise, assist, arrange [CCP p730].)",
-            "What does CAGE stand for? (Answer: Cut down, annoyed, guilty, eye opener [CCP p730-p731].)",
+            "What does CAGE stand for? (Answer: Cut down, annoyed, guilty, eye opener [CCP p730-731].)",
             "How long is nicotine replacement used? (Answer: 6 to 12 weeks, not more than 6 months [CCP p730].)",
             "By how much can oral care cut intensive care mortality and morbidity? (Answer: 42% [CCP p728].)"
         ]

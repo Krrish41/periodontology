@@ -27,7 +27,7 @@ CHAPTERS = [
             "A sleeper is osseointegrated but unused: survives, but counts as a failure (CCP p1223).",
             "Commonest complication of implant bridges: veneer fracture, 13.2% after 5 years (CCP p1223).",
             "Commonest complication of single crowns: screw loosening (CCP p1223).",
-            "Bleeding in the floor of the mouth kills by airway obstruction, not blood loss (CCP p1224-p1225).",
+            "Bleeding in the floor of the mouth kills by airway obstruction, not blood loss (CCP p1224-1225).",
             "Lateral nerve transposition: almost 100% immediate nerve dysfunction (CCP p1225)."
         ],
         "clinical_pearl": "A drill through the lingual cortex of the anterior mandible can cut a vessel you cannot reach. If the floor of the mouth swells and the tongue rises, secure the airway first, then find the bleeder (CCP p1225).",
@@ -82,7 +82,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Hemorrhage and Hematoma",
-                "content": """`[CCP p1224-p1225]`
+                "content": """`[CCP p1224-1225]`
 
 - **Small vessels** constrict or retract. Otherwise apply **pressure** or **suture** the vessel.
 - **Danger sites:** floor of the mouth and posterior maxilla, where the vessel cannot be reached.
@@ -105,7 +105,7 @@ CHAPTERS = [
             {
                 "title": "7. Damage to Adjacent Teeth",
                 "content": """- The drill can injure ligament, root or pulp; the tooth may need **endodontics or extraction** `[CCP p1225]`.
-- **Entirely preventable:** planning, knowledge of anatomy, **intraoperative periapical radiographs** `[CCP p1225-p1226]`."""
+- **Entirely preventable:** planning, knowledge of anatomy, **intraoperative periapical radiographs** `[CCP p1225-1226]`."""
             },
             {
                 "title": "8. Complications by Surgical Stage (ECP)",
@@ -238,7 +238,7 @@ CHAPTERS = [
             },
             {
                 "title": "5. Clinical Features of Peri-implantitis",
-                "content": """- **Signs:** color change, swelling, bleeding on gentle probing, pocket formation, **suppuration**, calculus, bone destruction on the radiograph `[ECP p494; CCP p1227-p1228]`.
+                "content": """- **Signs:** color change, swelling, bleeding on gentle probing, pocket formation, **suppuration**, calculus, bone destruction on the radiograph `[ECP p494; CCP p1227-1228]`.
 - **Defect:** typical **trough** around the implant `[CCP p1228]`.
 - **Course:** begins **coronally** while the apical part stays osseointegrated, so mobility appears only when the whole surface is involved `[ECP p494]`."""
             },
@@ -285,7 +285,7 @@ CHAPTERS = [
   3. Suppuration
   4. Peri-implant pockets
   5. Radiologic bone loss
-- **Home care:** soft, rounded bristles; minimally abrasive paste; chlorhexidine rinse or brushing; gauze strips or superfloss; irrigators as adjuncts `[ECP p495-p496]`."""
+- **Home care:** soft, rounded bristles; minimally abrasive paste; chlorhexidine rinse or brushing; gauze strips or superfloss; irrigators as adjuncts `[ECP p495-496]`."""
             },
             {
                 "title": "9. Viva Pearls & Rapid Review",
@@ -305,7 +305,7 @@ CHAPTERS = [
                     ["**Bone loss**", "None", "Progressive, trough-shaped"],
                     ["**Mobility**", "None", "Only in late stages"],
                     ["**Tooth counterpart (Extra)**", "Gingivitis", "Periodontitis"],
-                    ["**Source**", "ECP p494", "ECP p494, CCP p1227-p1228"]
+                    ["**Source**", "ECP p494", "ECP p494, CCP p1227-1228"]
                 ]
             },
             {
@@ -357,7 +357,7 @@ CHAPTERS = [
             "Esthetic failure comes from poor position and poor site anatomy (CCP p1229).",
             "Phonetic trouble: use an overdenture in the severely atrophied maxilla (CCP p1230)."
         ],
-        "clinical_pearl": "A loose screw is a warning about load. Tightening it without correcting the load invites a fractured screw and then a fractured implant (CCP p1228-p1229).",
+        "clinical_pearl": "A loose screw is a warning about load. Tightening it without correcting the load invites a fractured screw and then a fractured implant (CCP p1228-1229).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions",
@@ -394,7 +394,7 @@ CHAPTERS = [
                 "content": """- **Most at risk:** screw-retained **single crowns** on **external hex** implants of narrow or standard diameter; **6% to 49%** at the first annual check `[CCP p1228]`.
 - **Why less now:** older **titanium** screws clamped poorly; new screws and abutments clamp better without excess torque `[CCP p1228]`.
 - **Treatment:** retighten. Repeated loosening leads to **fatigue** and fracture `[CCP p1228]`.
-- **Trap:** with several implants the patient may not notice one loose screw until the others break. Recheck and change the biomechanical support `[CCP p1228-p1229]`."""
+- **Trap:** with several implants the patient may not notice one loose screw until the others break. Recheck and change the biomechanical support `[CCP p1228-1229]`."""
             },
             {
                 "title": "4. Implant and Material Fracture",
@@ -416,7 +416,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Phonetic Problems",
-                "content": """- **Cause:** unusual **palatal contours** (narrow palatal space) or **spaces** under and around the superstructure `[CCP p1229-p1230]`.
+                "content": """- **Cause:** unusual **palatal contours** (narrow palatal space) or **spaces** under and around the superstructure `[CCP p1229-1230]`.
 - **Typical case:** full-arch **fixed** restoration on a severely atrophied maxilla; an **implant-assisted overdenture** is probably better `[CCP p1230]`."""
             },
             {
@@ -464,7 +464,7 @@ CHAPTERS = [
             "Which habit raises fracture risk? (Answer: Bruxism [CCP p1229].)",
             "Which implant positions ruin esthetics? (Answer: Too apical, buccal or interproximal [CCP p1229].)",
             "Name two high-risk esthetic patients. (Answer: High smile line and thin periodontium [CCP p1229].)",
-            "What causes phonetic problems? (Answer: Narrow palatal contours or spaces around the superstructure [CCP p1229-p1230].)",
+            "What causes phonetic problems? (Answer: Narrow palatal contours or spaces around the superstructure [CCP p1229-1230].)",
             "Which prosthesis suits a severely atrophied maxilla? (Answer: An implant-assisted overdenture [CCP p1230].)"
         ]
     }

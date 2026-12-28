@@ -28,7 +28,7 @@ CHAPTERS = [
             "Small effects need randomized controlled trials for proof (CCP p650).",
             "Most approved periodontal therapies are level 4 (CCP p652)."
         ],
-        "clinical_pearl": "A shallower pocket is a number on your chart, not something the patient feels. Ask whether the treatment saves the tooth or stops the symptoms before you call it significant (CCP p649-p650).",
+        "clinical_pearl": "A shallower pocket is a number on your chart, not something the patient feels. Ask whether the treatment saves the tooth or stops the symptoms before you call it significant (CCP p649-650).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -94,7 +94,7 @@ CHAPTERS = [
 
 | Level | Character | Examples | Remember |
 |---|---|---|---|
-| **1** | "Magical bullets," "miracle cures" | Vitamin C for scurvy; bone marrow transplantation for leukemia; **implants** for quality of life in edentulous patients | Mechanism need not be known `[CCP p650-p651]` |
+| **1** | "Magical bullets," "miracle cures" | Vitamin C for scurvy; bone marrow transplantation for leukemia; **implants** for quality of life in edentulous patients | Mechanism need not be known `[CCP p650-651]` |
 | **2** | Real but small gain; cost and side effects decide | t-PA over streptokinase; penciclovir for herpetic lesions | Large, rigorous RCTs `[CCP p651]` |
 | **3** | Magical bullets of the **surrogate** world | Antiretroviral therapy (HAART) in AIDS; imatinib in chronic myeloid leukemia; chlorhexidine varnish against caries | Uncertain whether it becomes tangible `[CCP p651]` |
 | **4** | Small intangible gain | Small falls in lipids, blood pressure or **pocket depth**; clofibrate | Large leaps of faith `[CCP p652]` |"""
@@ -111,7 +111,7 @@ CHAPTERS = [
 - **t-PA** mortality **6.3%** against **7.3%** with streptokinase: a **1%** gain for **$2000** more (1990s).
 - **Penciclovir 1% cream:** **70%** healed by day 6 against **59%** with placebo.
 
-**Level 3** `[CCP p651-p652]`
+**Level 3** `[CCP p651-652]`
 
 - **HAART** cut AIDS risk by **38%** and mortality by **34%**: level 3 **became level 1**.
 - **40% chlorhexidine varnish:** **99.9%** fall in mutans streptococci in **20** subjects; placebo **32%**. Yet an RCT in **1240** children showed no fall in large cavities (**6.8** against **6.4** D3 lesions).
@@ -140,7 +140,7 @@ CHAPTERS = [
                     ["**Measured by**", "How the patient feels, functions, survives", "Clinician or laboratory"],
                     ["**Periodontal example**", "Tooth retained, abscess pain gone", "Attachment gain, pocket reduction"],
                     ["**Levels**", "1 and 2", "3 and 4"],
-                    ["**Source**", "CCP p649-p650", "CCP p649-p650"]
+                    ["**Source**", "CCP p649-650", "CCP p649-650"]
                 ]
             },
             {
@@ -150,7 +150,7 @@ CHAPTERS = [
                     ["**Benefit**", "Tangible, large", "Intangible, small"],
                     ["**Proof**", "Epidemiologic methods can be enough", "Large randomized trials"],
                     ["**Example**", "Vitamin C for scurvy", "Small pocket depth reduction"],
-                    ["**Source**", "CCP p650-p651", "CCP p650, p652"]
+                    ["**Source**", "CCP p650-651", "CCP p650, p652"]
                 ]
             }
         ],
@@ -162,15 +162,15 @@ CHAPTERS = [
             "Give an intangible periodontal benefit. (Answer: Change in probing attachment level after scaling [CCP p649].)",
             "Which odds ratio marks a large effect? (Answer: 0.25 or smaller [CCP p650].)",
             "What is level 1? (Answer: Tangible benefit with a large effect [CCP p650].)",
-            "What is level 2? (Answer: Tangible benefit with a small effect [CCP p650-p651].)",
-            "What is level 3? (Answer: Intangible benefit with a large effect [CCP p650-p651].)",
+            "What is level 2? (Answer: Tangible benefit with a small effect [CCP p650-651].)",
+            "What is level 3? (Answer: Intangible benefit with a large effect [CCP p650-651].)",
             "What is level 4? (Answer: Intangible benefit with a small effect [CCP p650, p652].)",
             "Give a dental example of level 1. (Answer: Implants that improve quality of life in edentulous patients [CCP p651].)",
-            "Which study design proves small benefits? (Answer: Large randomized controlled trials [CCP p650-p651].)",
+            "Which study design proves small benefits? (Answer: Large randomized controlled trials [CCP p650-651].)",
             "Must the mechanism be known for level 1? (Answer: No, lemon juice prevented scurvy long before vitamin C was isolated [CCP p651].)",
             "Which level are most approved periodontal therapies? (Answer: Level 4 [CCP p652].)",
             "Why is clofibrate quoted? (Answer: It lowered cholesterol but raised mortality by 47% [CCP p652].)",
-            "Did chlorhexidine varnish prevent large cavities? (Answer: No, despite a 99.9% fall in mutans streptococci [CCP p651-p652].)"
+            "Did chlorhexidine varnish prevent large cavities? (Answer: No, despite a 99.9% fall in mutans streptococci [CCP p651-652].)"
         ]
     }
 ]

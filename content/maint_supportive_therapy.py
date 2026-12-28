@@ -70,7 +70,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Rationale: Why Disease Returns",
-                "content": """`[CCP p1234-p1235]`
+                "content": """`[CCP p1234-1235]`
 
 1. **Incomplete subgingival plaque removal.** Regrowth is slow, perhaps months, and may give no visible gingivitis.
 2. **Bacteria inside gingival tissue** can survive scaling and even flap surgery, then recolonize.
@@ -171,7 +171,7 @@ CHAPTERS = [
                     ["**Treatment**", "36 minutes", "35 minutes"],
                     ["**Report and schedule**", "10 minutes", "No time given"],
                     ["**First recall**", "3-month interval", "2-4 weeks, then 3 months after 3 or 4 sessions"],
-                    ["**Source**", "CCP p1236", "ECP p498-p499"]
+                    ["**Source**", "CCP p1236", "ECP p498-499"]
                 ]
             },
             {
@@ -181,7 +181,7 @@ CHAPTERS = [
                     ["**Maintenance begins**", "After Phase III", "After Phase I re-evaluation"],
                     ["**Surgery and restorations**", "Before maintenance", "During maintenance"],
                     ["**Effect**", "Phase I result may be lost", "Phase I result is held"],
-                    ["**Source**", "CCP p1235", "CCP p1234-p1235"]
+                    ["**Source**", "CCP p1235", "CCP p1234-1235"]
                 ]
             }
         ],
@@ -303,7 +303,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Referral to the Periodontist",
-                "content": """`[CCP p1241-p1242]`
+                "content": """`[CCP p1241-1242]`
 
 - Most care belongs to the **general dentist**, because the disease is common and linked with restorative work.
 - **Refer:** surgery distal to second molars, extensive osseous surgery, complex regeneration, systemic problems, implants, complex prostheses.
@@ -340,7 +340,7 @@ CHAPTERS = [
                     ["**Teeth under 50% bone**", "None", "Some", "Many"],
                     ["**Recall**", "6 months to 1 year", "3-4 months", "1-3 months"],
                     ["**Maintained by**", "General dentist", "Alternate", "Specialist"],
-                    ["**Source**", "CCP p1242-p1243", "CCP p1242-p1243", "CCP p1242-p1243"]
+                    ["**Source**", "CCP p1242-1243", "CCP p1242-1243", "CCP p1242-1243"]
                 ]
             },
             {
@@ -413,7 +413,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Three Differences from Tooth Maintenance",
-                "content": """`[CCP p1242-p1243]`
+                "content": """`[CCP p1242-1243]`
 
 1. **Instruments that do not scratch:** plastic, or specially designed gold-plated curettes. No metal, ultrasonic or sonic tips.
 2. **No acidic fluoride** prophylactic agents.
@@ -439,7 +439,7 @@ CHAPTERS = [
             },
             {
                 "title": "6. Special Recall Patients",
-                "content": """`[ECP p499-p500]`
+                "content": """`[ECP p499-500]`
 
 | Patient | Management |
 |---|---|
@@ -465,7 +465,7 @@ CHAPTERS = [
                     ["**Calculus removal**", "Metal and ultrasonic tips allowed (Extra)", "Plastic or gold-plated only"],
                     ["**Fluoride**", "Allowed (Extra)", "Acidic type avoided"],
                     ["**Paste**", "Usual prophylaxis paste (Extra)", "Nonabrasive"],
-                    ["**Source**", "Extra", "CCP p1242-p1243"]
+                    ["**Source**", "Extra", "CCP p1242-1243"]
                 ]
             }
         ],

@@ -61,7 +61,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Rationale: Six Reasons to Treat the Periodontium First",
-                "content": """`[CCP p1079-p1080]`
+                "content": """`[CCP p1079-1080]`
 
 1. **Stable gingival margins** before tooth preparation. Healthy tissue is less likely to change (for example shrink) after subgingival restorations or later periodontal care. Tissue that does not bleed gives a more predictable restorative and esthetic result.
 2. **Adequate tooth length** for retention, access for preparation, impression making and finishing of margins. Leaving this until later adds complexity and risk of failure.
@@ -95,7 +95,7 @@ CHAPTERS = [
                 "title": "5. Control of Active Disease, Step by Step",
                 "content": """Besides root surface accretions (primary etiologic agents), treat **secondary local factors**: plaque-retentive overhanging margins and untreated caries `[CCP p1080]`.
 
-| Step | What is done | Points to state (CCP p1081-p1082) |
+| Step | What is done | Points to state (CCP p1081-1082) |
 |---|---|---|
 | **1. Emergency** | Relieve symptoms, stabilize acute infection | Endodontic as well as periodontal conditions |
 | **2. Extraction of hopeless teeth** | Then provisionalize with fixed or removable prostheses | Keeping them untreated may cause **bone loss on adjacent teeth**. Margins are refined and provisionals refitted **after** active therapy |
@@ -117,7 +117,7 @@ CHAPTERS = [
             },
             {
                 "title": "7. Viva Pearls & Rapid Review",
-                "content": """- Conclusion of the chapter: comfort, function, esthetics, predictability, longevity and easy maintenance need an **interdisciplinary approach**, with accurate diagnosis and comprehensive planning as cornerstones `[CCP p1087-p1088]`.
+                "content": """- Conclusion of the chapter: comfort, function, esthetics, predictability, longevity and easy maintenance need an **interdisciplinary approach**, with accurate diagnosis and comprehensive planning as cornerstones `[CCP p1087-1088]`.
 - 4 weeks is the reevaluation time; 5 mm is the depth at which nonsurgical care often falls short `[CCP p1081]`."""
             },
             {
@@ -134,7 +134,7 @@ CHAPTERS = [
                     ["**Order**", "First", "Second"],
                     ["**Includes**", "Emergency care to orthodontics, 7 steps", "Mucogingival, ridge preservation, crown lengthening, ridge reconstruction"],
                     ["**Decision point**", "Reevaluation at 4 weeks", "Healing, for example 2 months after soft tissue grafts"],
-                    ["**Source**", "CCP p1080-p1082", "CCP p1080, p1083"]
+                    ["**Source**", "CCP p1080-1082", "CCP p1080, p1083"]
                 ]
             },
             {
@@ -145,7 +145,7 @@ CHAPTERS = [
                     ["**Bleeding**", "Disturbs procedures", "Absent, more predictable result"],
                     ["**Tooth position**", "May shift as inflammation resolves", "Settled"],
                     ["**Tooth length**", "May be inadequate", "Can be corrected first"],
-                    ["**Source**", "CCP p1079-p1080", "CCP p1079-p1080"]
+                    ["**Source**", "CCP p1079-1080", "CCP p1079-1080"]
                 ]
             }
         ],
@@ -206,7 +206,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Management of Mucogingival Problems",
-                "content": """`[CCP p1082-p1083]`
+                "content": """`[CCP p1082-1083]`
 
 - Most common techniques: those that **increase gingival dimensions** and achieve **root coverage**.
 - Indicated **before restoration, for prosthetic reasons and with orthodontic tooth movement**; root coverage also for **comfort and esthetics**.
@@ -246,14 +246,14 @@ Case steps (Figure 71-5):
                 "title": "5. Biologic Width: the Governing Dimension",
                 "content": """> **Biologic width:** "The biologic width is defined as the physiologic dimension of the junctional epithelium and connective tissue attachment." `[CCP p1084]`
 
-| Part | Value (CCP p1084-p1085, Figures 71-7 and 71-9) | Significance |
+| Part | Value (CCP p1084-1085, Figures 71-7 and 71-9) | Significance |
 |---|---|---|
 | **Gingival sulcus** | 0.69 mm | Only space in which a margin may lie |
 | **Junctional epithelium** | 0.97 mm | Upper part of the attachment |
 | **Connective tissue attachment** | 1.07 mm | Lower part, just above bone |
 | **Biologic width** | 2.04 mm (about 2 mm, plus or minus 30%) | Must be preserved |
 
-- **Infringement** may result in gingival inflammation, pocket formation and alveolar bone loss `[CCP p1084-p1085]`.
+- **Infringement** may result in gingival inflammation, pocket formation and alveolar bone loss `[CCP p1084-1085]`.
 - So keep **at least 3.0 mm between gingival margin and bone crest**: this leaves adequate biologic width when the margin is **0.5 mm within the sulcus** `[CCP p1085]`.
 - Inflammation around crowns has several causes; infringement must be considered `[CCP p1085]`."""
             },
@@ -294,7 +294,7 @@ Case steps (Figure 71-5):
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
-                "content": """- Numbers: **0.69, 0.97, 1.07, 2.04 mm**; 0.5 mm into the sulcus; 3 mm rule; 4 mm for caries or fracture `[CCP p1084-p1085]`.
+                "content": """- Numbers: **0.69, 0.97, 1.07, 2.04 mm**; 0.5 mm into the sulcus; 3 mm rule; 4 mm for caries or fracture `[CCP p1084-1085]`.
 - 2 months after soft tissue grafts, 8 weeks in the socket case, 8 months in the ridge graft case `[CCP p1083, p1087]`."""
             },
             {
@@ -322,7 +322,7 @@ Case steps (Figure 71-5):
                     ["**Aim**", "Prevent collapse", "Rebuild lost dimension"],
                     ["**Methods**", "Socket graft, ovate pontic 2 mm into socket", "Soft tissue pouch graft, or bone graft with membrane"],
                     ["**Healing in the cases shown**", "8 weeks", "8 months for the bone graft"],
-                    ["**Source**", "CCP p1083", "CCP p1086-p1087"]
+                    ["**Source**", "CCP p1083", "CCP p1086-1087"]
                 ]
             }
         ],
@@ -333,7 +333,7 @@ Case steps (Figure 71-5):
             "Define biologic width. (Answer: The physiologic dimension of the junctional epithelium and connective tissue attachment [CCP p1084].)",
             "What is its approximate size? (Answer: About 2 mm, plus or minus 30% [CCP p1084].)",
             "What is the average healthy sulcus depth? (Answer: 0.69 mm [CCP p1084].)",
-            "What follows infringement of the biologic width? (Answer: Gingival inflammation, pocket formation and bone loss [CCP p1084-p1085].)",
+            "What follows infringement of the biologic width? (Answer: Gingival inflammation, pocket formation and bone loss [CCP p1084-1085].)",
             "Minimum distance from gingival margin to bone crest? (Answer: 3.0 mm [CCP p1085].)",
             "How far into the sulcus may the margin go? (Answer: 0.5 mm [CCP p1085].)",
             "When is gingivectomy enough for crown lengthening? (Answer: More than 3 mm of tissue above bone with adequate attached gingiva [CCP p1085].)",

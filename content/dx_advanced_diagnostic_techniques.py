@@ -53,7 +53,7 @@ CHAPTERS = [
 1. Periotemp probe. (Predicted)
 2. Limitations of conventional probes. (Predicted)
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 4:** Mobility of the tooth is measured using a **periodontometer** (key a).
 - **MCQ 5:** PERIOTEST detects **tooth mobility** (key b).
@@ -63,7 +63,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Limits of Conventional Diagnosis",
-                "content": """`[CCP p619-p620]`
+                "content": """`[CCP p619-620]`
 
 - **Gingivitis:** inflammation without tissue destruction. **Periodontitis:** both; loss of connective tissue attachment starting at or just apical to the cementoenamel junction. Measured as **clinical attachment loss** or **radiographic bone loss**.
 - A single evaluation **cannot** reliably identify sites with ongoing destruction, nor the **cause**, the patient's **susceptibility**, whether disease is progressing or in remission, or whether therapy will succeed.
@@ -84,7 +84,7 @@ CHAPTERS = [
                 "title": "4. Gingival Temperature",
                 "content": """- **PerioTemp probe (Abiodent):** calculates the temperature **difference**, sensitivity **0.1 C**, between pocket and subgingival temperature; allows for core temperature. Hotter pockets light a **red diode** `[CCP p621; ECP p321, p330]`.
 - Diseased sites are **warmer**. Natural gradient: **posterior** warmer than anterior, **mandibular** warmer than maxillary `[CCP p621]`.
-- Rises with probing depth, perhaps from greater cellular activity. **Haffajee:** related to attachment loss in **shallow** pockets and to higher proportions of P. intermedia, P. micros, P. gingivalis, T. forsythia and A. actinomycetemcomitans. Cause or effect is unclear `[CCP p621-p622]`.
+- Rises with probing depth, perhaps from greater cellular activity. **Haffajee:** related to attachment loss in **shallow** pockets and to higher proportions of P. intermedia, P. micros, P. gingivalis, T. forsythia and A. actinomycetemcomitans. Cause or effect is unclear `[CCP p621-622]`.
 - Consider **smoking and probing depth** when using it `[CCP p622]`.
 
 **Other clinical aids** `[ECP p321, p330]`: filter paper or **Periotron** (gingival fluid); **olfactometer** (odor); **mobilometer/periodontometer**, **Periotest** (tooth or implant mobility); PSR (see Ch 35)."""
@@ -96,7 +96,7 @@ CHAPTERS = [
 - **Error sources:** technique, force, probe size, angle, calibration precision; calculus and overhangs. Standard deviation **0.5 to 1.3 mm** `[CCP p622]`. ECP adds intraexaminer and interexaminer reliability, discomfort, tooth contour `[ECP p322]`.
 - **Remedies:** pressure-sensitive probes; tips **under 1 mm**; **registration stents** (time-consuming, impractical) `[CCP p622]`.
 
-**Uses of probes** `[ECP p321-p322]`: pocket depth; plaque and inflammation; mucogingival relationship; recession; calculus; tooth irregularities; tissue characteristics; bleeding tendency; bone support in furcations; subgingival temperature.
+**Uses of probes** `[ECP p321-322]`: pocket depth; plaque and inflammation; mucogingival relationship; recession; calculus; tooth irregularities; tissue characteristics; bleeding tendency; bone support in furcations; subgingival temperature.
 
 **Table 37-1: conventional probing against NIDCR criteria** `[CCP p623]`
 
@@ -152,10 +152,10 @@ CHAPTERS = [
 - **Relative attachment level:** from occlusal surface (**disk probe**) or stent (**stent probe**); no information at a single visit; the reference may change `[CCP p625]`.
 - **Florida PASHA probe:** sleeve with a **0.125 mm edge** that catches the cementoenamel junction; long-term studies lacking `[CCP p625]`.
 
-**Others** `[CCP p623-p624]`: **Interprobe, Periprobe**: constant force, only slightly more reproducible. **Foster-Miller:** couples depth with **detection of the cementoenamel junction**. **Toronto Automated:** occlusal reference, **0.5 mm nickel-titanium wire** under air pressure, mercury-tilt sensor within **30 degrees**; needs reproducible head position, poor for second and third molars. ECP prints that both Foster-Miller and Toronto probes detect the cementoenamel junction `[ECP p322]`; CCP gives this only to Foster-Miller. ECP also lists the **Birek** probe and Florida disk probe, using the occlusal surface or incisal edge `[ECP p322]`.
+**Others** `[CCP p623-624]`: **Interprobe, Periprobe**: constant force, only slightly more reproducible. **Foster-Miller:** couples depth with **detection of the cementoenamel junction**. **Toronto Automated:** occlusal reference, **0.5 mm nickel-titanium wire** under air pressure, mercury-tilt sensor within **30 degrees**; needs reproducible head position, poor for second and third molars. ECP prints that both Foster-Miller and Toronto probes detect the cementoenamel junction `[ECP p322]`; CCP gives this only to Foster-Miller. ECP also lists the **Birek** probe and Florida disk probe, using the occlusal surface or incisal edge `[ECP p322]`.
 
 - **Implants:** plastic or titanium tips; Florida with titanium tip, Interprobe with disposable plastic tips `[ECP p323]`.
-- **Threshold of attachment loss** `[CCP p624]`: regression analysis, running medians, **tolerance method**, endpoint analysis, cumulative sum. Reported disease activity depends on the threshold chosen. The text states no commercially available automated probe measures the true clinical attachment level `[CCP p624-p625]`."""
+- **Threshold of attachment loss** `[CCP p624]`: regression analysis, running medians, **tolerance method**, endpoint analysis, cumulative sum. Reported disease activity depends on the threshold chosen. The text states no commercially available automated probe measures the true clinical attachment level `[CCP p624-625]`."""
             },
             {
                 "title": "8. Viva Pearls & Rapid Review",
@@ -187,7 +187,7 @@ CHAPTERS = [
                     ["**Tool**", "Probe or wooden cleaner", "PerioTemp"],
                     ["**Main value**", "Absence means stability", "Early inflammatory change"],
                     ["**Confounder**", "Smoking, force over 0.25 N", "Smoking, depth, arch position"],
-                    ["**Source**", "CCP p621", "CCP p621-p622"]
+                    ["**Source**", "CCP p621", "CCP p621-622"]
                 ]
             }
         ],
@@ -206,10 +206,10 @@ CHAPTERS = [
             "What is the diameter of the Florida Probe tip? (Answer: 0.4 mm [CCP p623].)",
             "What gives constant force in the Florida Probe? (Answer: Coil springs inside the handpiece [CCP p623].)",
             "What is the drawback of the Florida Probe in deep pockets? (Answer: It underestimates the depth [CCP p623].)",
-            "Which automated probe detects the cementoenamel junction? (Answer: Foster-Miller [CCP p624; ECP p331-p332].)",
+            "Which automated probe detects the cementoenamel junction? (Answer: Foster-Miller [CCP p624; ECP p331-332].)",
             "What force is needed to diagnose osseous defects? (Answer: Up to 50 g [CCP p622; ECP p322].)",
             "Describe the WHO probe. (Answer: 0.5 mm ball tip, marks at 3.5, 8.5 and 11.5 mm, color band 3.5 to 5.5 mm [ECP p322].)",
-            "What does the Periotest measure? (Answer: Mobility of teeth or implants [ECP p330-p331].)",
+            "What does the Periotest measure? (Answer: Mobility of teeth or implants [ECP p330-331].)",
             "What precision does NIDCR require? (Answer: 0.1 mm [CCP p623].)",
             "Which probe measures dentinal hypersensitivity? (Answer: Yeaple probe [ECP p322].)",
             "Name the five generations of probes. (Printed case question, ECP Ch 55.) (Answer: Conventional, pressure sensitive, computer aided, sequential position recording, and ultrasound [ECP p571].)"
@@ -250,7 +250,7 @@ CHAPTERS = [
 1. CADIA. (Predicted)
 2. Nuclear medicine bone scan. (Predicted)
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 12:** Three-dimensional view of alveolar bone defects: **spiral computed tomography** (key d).
 - **MCQ 14:** CADIA is used to assess **periodontal disease progression** (key d)."""
@@ -275,7 +275,7 @@ CHAPTERS = [
                 "title": "3. Digital and Subtraction Radiography",
                 "content": """**Digital** `[CCP p625]`: images stored, manipulated, corrected for exposure; nearly equal to film; dose reduced by **one-third to half**; helps patient education.
 
-**Subtraction** `[CCP p625-p626; ECP p325]`
+**Subtraction** `[CCP p625-626; ECP p325]`
 
 1. Take **serial** films with a **paralleling** technique.
 2. Convert them to **digital** images and **superimpose** them.
@@ -284,7 +284,7 @@ CHAPTERS = [
 - The legend of Figure 37-11 says new bone is the **dark** area `[CCP p629]`, against the text; follow the text, which ECP repeats.
 - **Evidence:** high correlation with attachment change. **Grondahl:** near-perfect accuracy at **0.49 mm** of compact bone. **Hausmann:** crestal height difference of **0.87 mm**. **Jeffcoat:** strong relation to attachment loss by automated probe.
 - **Disadvantage:** needs almost **identical projection alignment**.
-- **Diagnostic subtraction radiography (DSR):** positioning device plus software that corrects **angular** discrepancy on an ordinary computer. More accurate than conventional film, **no different** from subtraction `[CCP p626-p627]`. In ECP, DSR means **digital subtraction radiography** `[ECP p325]`."""
+- **Diagnostic subtraction radiography (DSR):** positioning device plus software that corrects **angular** discrepancy on an ordinary computer. More accurate than conventional film, **no different** from subtraction `[CCP p626-627]`. In ECP, DSR means **digital subtraction radiography** `[ECP p325]`."""
             },
             {
                 "title": "4. CADIA",
@@ -308,7 +308,7 @@ CHAPTERS = [
             {
                 "title": "6. Viva Pearls & Rapid Review",
                 "content": """- Light gain, dark loss `[CCP p625; ECP p325]`.
-- **0.49 mm** (Grondahl), **0.87 mm** (Hausmann), **38%** (Deas) `[CCP p626-p627]`."""
+- **0.49 mm** (Grondahl), **0.87 mm** (Hausmann), **38%** (Deas) `[CCP p626-627]`."""
             },
             {
                 "title": "7. Must-Draw Diagram: Subtraction Radiography",
@@ -324,7 +324,7 @@ CHAPTERS = [
                     ["**Output**", "Light for gain, dark for loss", "Numerical density change"],
                     ["**Sensitivity**", "High", "Higher than digital subtraction"],
                     ["**Alignment**", "Must be almost identical", "Parallelization errors can be corrected"],
-                    ["**Source**", "CCP p625-p626", "CCP p627; ECP p325"]
+                    ["**Source**", "CCP p625-626", "CCP p627; ECP p325"]
                 ]
             },
             {
@@ -348,12 +348,12 @@ CHAPTERS = [
             "What is the main drawback of subtraction? (Answer: The need for almost identical projection alignment [CCP p626].)",
             "Expand CADIA. (Answer: Computer-assisted densitometric image analysis [CCP p627; ECP p325].)",
             "What does CADIA measure? (Answer: Light transmitted through a radiograph, converted to gray levels [CCP p627].)",
-            "What is CADIA used for? (Answer: Periodontal disease progression [ECP p331-p332].)",
+            "What is CADIA used for? (Answer: Periodontal disease progression [ECP p331-332].)",
             "What is iodine-125 absorptiometry? (Answer: Measurement of bone mass by absorption of a low-energy gamma beam [ECP p325].)",
             "Which site is difficult for iodine-125 absorptiometry? (Answer: Posterior teeth [ECP p325].)",
             "Which scale is used in photodensitometry? (Answer: An aluminum scale [ECP p325].)",
             "Which agent is used in the bone scan? (Answer: A diphosphonate radiopharmaceutical [ECP p325].)",
-            "Which method gives a three-dimensional view? (Answer: Computed tomography [ECP p325, p331-p332].)"
+            "Which method gives a three-dimensional view? (Answer: Computed tomography [ECP p325, p331-332].)"
         ]
     },
     {
@@ -398,7 +398,7 @@ CHAPTERS = [
 - **Strong evidence** (Socransky's criteria, world workshop **1996**): **A. actinomycetemcomitans, P. gingivalis, T. forsythia** (formerly Bacteroides forsythus). **Moderately strong:** C. rectus, E. nodatum, F. nucleatum, P. micros, P. intermedia, P. nigrescens, S. intermedius, spirochetes such as T. denticola `[CCP p627]`.
 - **Possible uses:** support diagnosis, indicate initiation and progression, find sites at higher risk, monitor therapy `[CCP p628]`. ECP: tests rest on **bacterial specificity**; the **predictive treatment model** combines clinical and microbiologic findings to recommend therapy `[ECP p325]`.
 
-**How useful are they?** `[CCP p628-p629]`
+**How useful are they?** `[CCP p628-629]`
 
 - **Mombelli** review: presence or absence **cannot** separate aggressive from chronic periodontitis.
 - **Treatment planning:** one controlled study: microbial data led to **more systemic antibiotics, less surgery**; long-term outcome not reported.
@@ -406,7 +406,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Sampling",
-                "content": """`[CCP p629-p630]`
+                "content": """`[CCP p629-630]`
 
 1. Dry the tooth and remove **supragingival plaque**.
 2. Place **three sterile endodontic paper points** to the base of the pocket.
@@ -419,7 +419,7 @@ CHAPTERS = [
                 "title": "4. Culture",
                 "content": """**Advantages** `[CCP p629]`: reference method (**gold standard**); relative and absolute **counts**; only in vitro method for **antibiotic susceptibility**.
 
-**Shortcomings** `[CCP p629-p630]`: grows only **live** bacteria, so strict sampling and transport; Treponema and T. forsythia are **fastidious**; low sensitivity, limit **1,000 to 10,000** bacteria; equipment, expertise, time, cost.
+**Shortcomings** `[CCP p629-630]`: grows only **live** bacteria, so strict sampling and transport; Treponema and T. forsythia are **fastidious**; low sensitivity, limit **1,000 to 10,000** bacteria; equipment, expertise, time, cost.
 
 **Media** `[ECP p327]`
 
@@ -430,7 +430,7 @@ CHAPTERS = [
 | **Nonselective** | Most oral microorganisms, no inhibitors |
 | **Selective** | Dyes, antibiotics inhibit all but the one sought |
 
-**Anaerobic techniques** `[ECP p327]`: **jar** (80%-90% nitrogen, 5%-10% hydrogen, 5%-10% carbon dioxide); **PRAS** roll tubes (medium boiled, flushed with oxygen-free gas); **anaerobic chamber**; **enzyme reduction**. **Speciation:** **gas-liquid chromatography** (metabolic products as markers), DNA homology `[ECP p326-p327]`."""
+**Anaerobic techniques** `[ECP p327]`: **jar** (80%-90% nitrogen, 5%-10% hydrogen, 5%-10% carbon dioxide); **PRAS** roll tubes (medium boiled, flushed with oxygen-free gas); **anaerobic chamber**; **enzyme reduction**. **Speciation:** **gas-liquid chromatography** (metabolic products as markers), DNA homology `[ECP p326-327]`."""
             },
             {
                 "title": "5. Direct Microscopy",
@@ -451,7 +451,7 @@ CHAPTERS = [
 |---|---|---|
 | **Direct immunofluorescence** | Fluorescein-labeled antibody binds the antigen on a smear | Organism glows; absent, field dark `[ECP p327]` |
 | **Indirect immunofluorescence** | Second labeled antibody binds the first | Two steps; also quantifies `[CCP p631; ECP p328]` |
-| **Flow cytometry** | Labeled cells pass singly by **laminar flow** through a **laser** | Rapid; sophisticated, costly `[CCP p631; ECP p328-p329]` |
+| **Flow cytometry** | Labeled cells pass singly by **laminar flow** through a **laser** | Rapid; sophisticated, costly `[CCP p631; ECP p328-329]` |
 | **ELISA** | Enzyme **color** reaction instead of radioisotope; alkaline phosphatase or horseradish peroxidase with a chromogen | Mainly **serum antibodies** `[CCP p631; ECP p328]` |
 | **Membrane assay (Evalusite)** | Membrane-bound antibody, colorimetric | Chairside; A. actinomycetemcomitans, P. gingivalis, P. intermedia; limit **100,000** for the first, **1,000,000** for P. gingivalis `[CCP p631]` |
 | **Latex agglutination** | Antibody-coated beads **clump** | **2 to 5 minutes**; research only `[CCP p631; ECP p328]` |
@@ -476,7 +476,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: BANA and Immunofluorescence",
-                "content": """Draw the BANA reaction ending in orange red, and direct against indirect immunofluorescence `[CCP p631-p632; ECP p327-p329]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw the BANA reaction ending in orange red, and direct against indirect immunofluorescence `[CCP p631-632; ECP p327-329]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [
@@ -488,7 +488,7 @@ CHAPTERS = [
                     ["**Antibiotic sensitivity**", "Yes, only method", "No", "No"],
                     ["**Speed**", "Slow", "Minutes for latex", "Chairside kit"],
                     ["**Detects**", "Any cultivable species", "Species with an available antibody", "Trypsinlike enzyme group"],
-                    ["**Source**", "CCP p629-p630", "CCP p631", "CCP p631-p632"]
+                    ["**Source**", "CCP p629-630", "CCP p631", "CCP p631-632"]
                 ]
             },
             {
@@ -529,7 +529,7 @@ CHAPTERS = [
             "What color shows a positive BANA test? (Answer: Orange red after fast garnet [CCP p631; ECP p329].)",
             "How often are deep pockets BANA positive? (Answer: 80% to 90% [CCP p631].)",
             "What is the drawback of a negative BANA test? (Answer: Other important pathogens may be present [CCP p632].)",
-            "How does flow cytometry separate cells? (Answer: By laminar flow through a narrow tube past a laser beam [CCP p631; ECP p328-p329].)"
+            "How does flow cytometry separate cells? (Answer: By laminar flow through a narrow tube past a laser beam [CCP p631; ECP p328-329].)"
         ]
     },
     {
@@ -564,7 +564,7 @@ CHAPTERS = [
 1. Checkerboard hybridization. (Predicted)
 2. Taq polymerase. (Predicted)
 
-### Printed Multiple Choice Questions (ECP p331-p332)
+### Printed Multiple Choice Questions (ECP p331-332)
 
 - **MCQ 3:** DNA probes **identify a particular microorganism** (key b).
 - **MCQ 15:** Recently advanced diagnosis of periodontal organisms: **nucleic acid probes** (key b)."""
@@ -587,13 +587,13 @@ CHAPTERS = [
 3. Incubate with the **labeled probe**, allow hybridization, wash.
 4. Read the **label**.
 
-| Probe | Features `[CCP p632-p633]` |
+| Probe | Features `[CCP p632-633]` |
 |---|---|
 | **Whole genomic** | A. actinomycetemcomitans, P. gingivalis, P. intermedia, T. denticola (DMDx, Omnigene). Cross-reacts with homologous sequences |
 | **Oligonucleotide** | 20 to 30 nucleotides; most used now |
 | **16S rRNA gene** | Uses variable regions special to a species or genus |
 
-- **Van Steenberghe** (pure isolates): sensitivity **96%**, specificity **86%** for A. actinomycetemcomitans; **60%** and **82%** for P. gingivalis; both fell in clinical samples `[CCP p632-p633]`.
+- **Van Steenberghe** (pure isolates): sensitivity **96%**, specificity **86%** for A. actinomycetemcomitans; **60%** and **82%** for P. gingivalis; both fell in clinical samples `[CCP p632-633]`.
 - **Savitt:** **100%** for A. actinomycetemcomitans and P. intermedia, **91%** for P. gingivalis, at 1,000 cells. A. actinomycetemcomitans found in **70%** of localized aggressive samples by probe, **10%** by culture `[CCP p633]`.
 - Against immunofluorescence for P. gingivalis and T. forsythia, **immunofluorescence** detected more `[CCP p633]`."""
             },
@@ -620,7 +620,7 @@ CHAPTERS = [
 
 - **Taq polymerase** (1988), from **Thermus aquaticus**, is thermostable and allowed automation in **thermocyclers**.
 
-| Type | Gives | Limitation `[CCP p634-p635]` |
+| Type | Gives | Limitation `[CCP p634-635]` |
 |---|---|---|
 | **Standard** | Presence or absence; limit **25 to 100 cells**, against 10,000 to 100,000 for culture | **Qualitative** only |
 | **Endpoint quantitative** | Product at the saturated phase | Weak correlation with initial DNA |
@@ -648,7 +648,7 @@ CHAPTERS = [
                     ["**Action**", "Binds the target sequence", "Copies the target sequence"],
                     ["**Detection limit**", "1,000 to 10,000 cells in the studies quoted", "25 to 100 cells"],
                     ["**Quantity**", "Counts in checkerboard", "Only with real-time PCR"],
-                    ["**Source**", "CCP p632-p633", "CCP p634-p635"]
+                    ["**Source**", "CCP p632-633", "CCP p634-635"]
                 ]
             },
             {
@@ -658,7 +658,7 @@ CHAPTERS = [
                     ["**Result**", "Qualitative", "Quantitative"],
                     ["**Reading**", "Gel electrophoresis", "Fluorescent signal"],
                     ["**Cost**", "Lower", "Very expensive equipment"],
-                    ["**Source**", "CCP p634-p635", "CCP p635"]
+                    ["**Source**", "CCP p634-635", "CCP p635"]
                 ]
             }
         ],
@@ -690,14 +690,14 @@ CHAPTERS = [
         "key_points": [
             "More than 40 GCF components fall into three groups: host enzymes, tissue breakdown products, inflammatory mediators (CCP p636).",
             "Paper strips are the commonest collection method; the Periotron reads change in capacitance (CCP p636).",
-            "Cytokines IL-1, IL-6, IL-8 and TNF-alpha correlate with severity, not with progression (CCP p636-p637).",
+            "Cytokines IL-1, IL-6, IL-8 and TNF-alpha correlate with severity, not with progression (CCP p636-637).",
             "PGE2 rises in active phases of untreated periodontitis (CCP p637); fivefold in active sites (ECP p329).",
             "AST: Periogard kit, color with fast red after 10 minutes; cannot tell inflammation from attachment loss (CCP p637).",
             "Elastase and neutral proteases: Periocheck (CCP p637; ECP p326, p330).",
             "MMP-8 falls after successful treatment and a chairside stick can separate gingivitis from periodontitis (CCP p638).",
             "No proven test yet predicts disease progression simply, safely and cost-effectively (CCP p638)."
         ],
-        "clinical_pearl": "Most GCF markers tell you a site is inflamed, which the probe already told you. The unanswered question is whether that site will lose attachment, and no test yet has a gold standard to prove it (CCP p637-p638).",
+        "clinical_pearl": "Most GCF markers tell you a site is inflamed, which the probe already told you. The unanswered question is whether that site will lose attachment, and no test yet has a gold standard to prove it (CCP p637-638).",
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Printed and Predicted)",
@@ -723,7 +723,7 @@ CHAPTERS = [
 - **Mediators** are specific (antibody to a pathogen) or less specific (inflammatory mediators, host enzymes, breakdown products) `[CCP p635]`.
 - **Sources** `[CCP p635]`: saliva, **gingival crevicular fluid (GCF)**, crevicular cells, serum, blood cells, urine. **Urine** matters only in **hypophosphatasia** of young children: **phosphoethanolamine** is diagnostic.
 
-**GCF** `[CCP p635-p636]`
+**GCF** `[CCP p635-636]`
 
 - Flow rises with clinical and histologic gingivitis. Over **40** components: **host-derived enzymes, tissue breakdown products, inflammatory mediators**.
 - **Collection:** paper strips (commonest), microcapillary tubes, micropipettes, microsyringes, plastic strips.
@@ -733,7 +733,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Inflammatory Mediators",
-                "content": """- **Cytokines:** TNF-alpha, IL-1 alpha, IL-1 beta, IL-6, IL-8. They stimulate metalloproteinases and bone resorption; correlate with **status and severity, not progression** `[CCP p636-p637]`.
+                "content": """- **Cytokines:** TNF-alpha, IL-1 alpha, IL-1 beta, IL-6, IL-8. They stimulate metalloproteinases and bone resorption; correlate with **status and severity, not progression** `[CCP p636-637]`.
 - **PGE2:** cyclooxygenase product of arachidonic acid; resorbs bone; raised in **active** phases `[CCP p637]`. ECP: separates gingivitis from periodontitis, higher in aggressive than chronic, **fivefold** in active sites; measured by **radioisotope assay** `[ECP p329]`.
 - Complement fragments (**C3, C4**) in GCF are also studied `[ECP p329]`."""
             },
@@ -741,7 +741,7 @@ CHAPTERS = [
                 "title": "4. Host-Derived Enzymes",
                 "content": """Collagen is broken down by an **intracellular** route (phagocytosis; normal turnover) or **extracellular** (metalloproteinases) `[CCP p637]`.
 
-| Enzyme | Origin | Diagnostic value `[CCP p637-p638]` |
+| Enzyme | Origin | Diagnostic value `[CCP p637-638]` |
 |---|---|---|
 | **Aspartate aminotransferase (AST)** | Dead cells; also raised after myocardial infarction and in hepatitis | High with severe inflammation or recent loss; **cannot** separate the two |
 | **Alkaline phosphatase** | Osteoblasts, fibroblasts, neutrophils | Higher at diseased sites; one longitudinal study, not reproduced |
@@ -813,7 +813,7 @@ CHAPTERS = [
             },
             {
                 "title": "9. Must-Draw Diagram: GCF Sampling and Its Markers",
-                "content": """Draw a paper strip in the sulcus, the Periotron, and three groups of markers with an example kit for each `[CCP p636-p638; ECP p330]`. View the original schematic in the **Diagrams & Spotters** tab."""
+                "content": """Draw a paper strip in the sulcus, the Periotron, and three groups of markers with an example kit for each `[CCP p636-638; ECP p330]`. View the original schematic in the **Diagrams & Spotters** tab."""
             }
         ],
         "comparisons": [

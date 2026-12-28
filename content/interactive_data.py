@@ -69,7 +69,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "AAC",
                 "badge": "1-15 micrometres",
                 "hemodynamics": "Acellular afibrillar | coronal, on enamel",
-                "summary": "Acellular afibrillar cementum is found on enamel near the CEJ (CCP p115-p116; ECP p56-p57)."
+                "summary": "Acellular afibrillar cementum is found on enamel near the CEJ (CCP p115-116; ECP p56-57)."
             },
             {
                 "name": "AEFC",
@@ -87,7 +87,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "CIFC and intermediate",
                 "badge": "Fills lacunae / about 10 micrometres",
                 "hemodynamics": "CIFC repairs resorption | intermediate near HERS",
-                "summary": "Cellular intrinsic fiber cementum fills resorption lacunae; intermediate (Hopewell-Smith) cementum is about 10 micrometres with enamel-like proteins (CCP p116; ECP p56-p57)."
+                "summary": "Cellular intrinsic fiber cementum fills resorption lacunae; intermediate (Hopewell-Smith) cementum is about 10 micrometres with enamel-like proteins (CCP p116; ECP p56-57)."
             }
         ]
     },
@@ -197,13 +197,13 @@ CLASSIFICATION_PRESETS = {
                             "name": "Stage I Injury",
                             "badge": "Resorption up",
                             "hemodynamics": "Pressure and tension zones; stasis at 30 minutes",
-                            "summary": "Compression, hyalinization, necrosis, undermining resorption; bone resorption increases and formation falls (CCP p509-p511)."
+                            "summary": "Compression, hyalinization, necrosis, undermining resorption; bone resorption increases and formation falls (CCP p509-511)."
                     },
                     {
                             "name": "Stage II Repair",
                             "badge": "Formation up",
                             "hemodynamics": "New cells, fibers, bone and cementum",
-                            "summary": "Buttressing bone, central and peripheral (lipping); resorption falls and formation rises (CCP p510-p511)."
+                            "summary": "Buttressing bone, central and peripheral (lipping); resorption falls and formation rises (CCP p510-511)."
                     },
                     {
                             "name": "Stage III Adaptive remodeling",
@@ -226,7 +226,7 @@ CLASSIFICATION_PRESETS = {
                             "name": "Closed lock",
                             "badge": "No reduction",
                             "hemodynamics": "Disc stays anterior; retrodiscal tissue loaded",
-                            "summary": "Disc displacement without reduction; limited opening and pain; history of sounds (CCP p524-p525)."
+                            "summary": "Disc displacement without reduction; limited opening and pain; history of sounds (CCP p524-525)."
                     },
                     {
                             "name": "Adherence",
@@ -342,7 +342,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Localized aggressive periodontitis",
                 "badge": "Formerly LJP",
                 "hemodynamics": "Onset about puberty",
-                "summary": "First molars and incisors; no more than two other teeth (CCP p546-p547)."
+                "summary": "First molars and incisors; no more than two other teeth (CCP p546-547)."
             },
             {
                 "name": "Generalized aggressive periodontitis",
@@ -423,7 +423,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Erythematous",
                 "badge": "Red patches",
                 "hemodynamics": "May mimic desquamative gingivitis",
-                "summary": "Buccal or palatal mucosa, depapillated tongue (CCP p556-p557)."
+                "summary": "Buccal or palatal mucosa, depapillated tongue (CCP p556-557)."
             },
             {
                 "name": "Hyperplastic",
@@ -504,7 +504,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Randomized controlled trial",
                 "badge": "Level 1",
                 "hemodynamics": "Random assignment to exposure",
-                "summary": "Monitored longitudinally for the endpoint; the gold standard design (CCP p63-p64)."
+                "summary": "Monitored longitudinally for the endpoint; the gold standard design (CCP p63-64)."
             },
             {
                 "name": "Cohort study",
@@ -562,7 +562,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Gingival epithelium",
                 "badge": "Tissue 1",
                 "hemodynamics": "Thinner, less keratinized",
-                "summary": "Flattened rete pegs and altered cell density; some studies show no change (CCP p133-p134; ECP p64)."
+                "summary": "Flattened rete pegs and altered cell density; some studies show no change (CCP p133-134; ECP p64)."
             },
             {
                 "name": "Gingival connective tissue",
@@ -639,7 +639,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Developmental or acquired deformities and conditions",
                 "badge": "Group 8",
                 "hemodynamics": "Tooth-related; mucogingival; occlusal trauma",
-                "summary": "Four subdivisions (CCP p148; ECP p72-p73)."
+                "summary": "Four subdivisions (CCP p148; ECP p72-73)."
             }
         ]
     },
@@ -650,7 +650,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Associated with plaque only",
                 "badge": "Group I",
                 "hemodynamics": "With or without local factors",
-                "summary": "Interaction of plaque biofilm and host (CCP p141-p142)."
+                "summary": "Interaction of plaque biofilm and host (CCP p141-142)."
             },
             {
                 "name": "Modified by systemic factors",
@@ -662,7 +662,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Modified by medications",
                 "badge": "Group III",
                 "hemodynamics": "Enlargement; gingivitis",
-                "summary": "Phenytoin, cyclosporine, calcium channel blockers, oral contraceptives (CCP p142-p143)."
+                "summary": "Phenytoin, cyclosporine, calcium channel blockers, oral contraceptives (CCP p142-143)."
             },
             {
                 "name": "Modified by malnutrition",
@@ -849,7 +849,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Restorative work, age",
                 "badge": "Factors 5 and 6",
                 "hemodynamics": "Young: more aggressive",
-                "summary": "Prognosis matters before extensive restorations (CCP p766-p767)."
+                "summary": "Prognosis matters before extensive restorations (CCP p766-767)."
             },
             {
                 "name": "No resolution",
@@ -884,7 +884,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "First generation powered",
                 "badge": "Broxodent",
                 "hemodynamics": "Electric or battery",
-                "summary": "Introduced from 1939 (ECP p367-p368)."
+                "summary": "Introduced from 1939 (ECP p367-368)."
             },
             {
                 "name": "Second generation powered",
@@ -896,7 +896,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Third generation powered",
                 "badge": "Sonicare",
                 "hemodynamics": "Sonic",
-                "summary": "Acoustic energy adds fluid shear (CCP p771-p772; ECP p368)."
+                "summary": "Acoustic energy adds fluid shear (CCP p771-772; ECP p368)."
             }
         ]
     },
@@ -1018,7 +1018,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "First generation",
                 "badge": "Plaque down 20-50%",
                 "hemodynamics": "4-6 times daily",
-                "summary": "Antibiotics, quaternary ammonium compounds, phenols, sanguinarine (ECP p370-p371)."
+                "summary": "Antibiotics, quaternary ammonium compounds, phenols, sanguinarine (ECP p370-371)."
             },
             {
                 "name": "Second generation",
@@ -1059,7 +1059,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Bleeding points index",
                 "badge": "Probe 1 mm",
                 "hemodynamics": "Goal 10%, 0 ideal",
-                "summary": "Read after 30 seconds, four surfaces per tooth (CCP p783-p784)."
+                "summary": "Read after 30 seconds, four surfaces per tooth (CCP p783-784)."
             },
             {
                 "name": "Plaque index",
@@ -1129,7 +1129,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Gracey 7-8, 9-10",
                 "badge": "Posterior facial and lingual",
                 "hemodynamics": "One edge, offset blade",
-                "summary": "No 9-10 in After Five or Mini Five sets (CCP p794-p796)."
+                "summary": "No 9-10 in After Five or Mini Five sets (CCP p794-796)."
             },
             {
                 "name": "Gracey 11-12",
@@ -1147,13 +1147,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Sickle",
                 "badge": "Supragingival calculus",
                 "hemodynamics": "Pull stroke",
-                "summary": "Triangular section, pointed tip (CCP p790-p791)."
+                "summary": "Triangular section, pointed tip (CCP p790-791)."
             },
             {
                 "name": "Hoe",
                 "badge": "Ledges or rings",
                 "hemodynamics": "Pull stroke",
-                "summary": "Two-point contact, 99-degree bend (CCP p798-p799)."
+                "summary": "Two-point contact, 99-degree bend (CCP p798-799)."
             },
             {
                 "name": "Chisel",
@@ -1170,13 +1170,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Magnetostrictive",
                 "badge": "20,000-45,000 cps",
                 "hemodynamics": "Elliptic, all sides",
-                "summary": "Generates heat and needs water cooling (CCP p800-p801)."
+                "summary": "Generates heat and needs water cooling (CCP p800-801)."
             },
             {
                 "name": "Piezoelectric",
                 "badge": "20,000-45,000 cps",
                 "hemodynamics": "Linear, two sides",
-                "summary": "Water cools frictional heat (CCP p800-p801)."
+                "summary": "Water cools frictional heat (CCP p800-801)."
             },
             {
                 "name": "Sonic",
@@ -1188,13 +1188,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Dental endoscope",
                 "badge": "0.99 mm",
                 "hemodynamics": "x24 to x46",
-                "summary": "Sheath flushes the pocket (CCP p801-p802)."
+                "summary": "Sheath flushes the pocket (CCP p801-802)."
             },
             {
                 "name": "EVA system",
                 "badge": "Diamond file",
                 "hemodynamics": "Reciprocating",
-                "summary": "Corrects overhanging proximal restorations (CCP p802-p803)."
+                "summary": "Corrects overhanging proximal restorations (CCP p802-803)."
             },
             {
                 "name": "Prophy-Jet",
@@ -1310,7 +1310,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Curette, internal angle",
                 "badge": "70-80 degrees",
                 "hemodynamics": "Stone at 100-110 degrees",
-                "summary": "Finish with a down stroke (CCP p828-p829)."
+                "summary": "Finish with a down stroke (CCP p828-829)."
             },
             {
                 "name": "Gracey",
@@ -1334,7 +1334,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Hoe, back-action chisel",
                 "badge": "45 degrees",
                 "hemodynamics": "Pull stroke",
-                "summary": "Otherwise as for the chisel (CCP p798, p831-p832)."
+                "summary": "Otherwise as for the chisel (CCP p798, p831-832)."
             },
             {
                 "name": "Gingivectomy knife",
@@ -1392,13 +1392,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Tetracyclines",
                 "badge": "Bacteriostatic",
                 "hemodynamics": "2-10 times serum level",
-                "summary": "Localized aggressive periodontitis; anticollagenase (CCP p842-p843)."
+                "summary": "Localized aggressive periodontitis; anticollagenase (CCP p842-843)."
             },
             {
                 "name": "Metronidazole",
                 "badge": "Bactericidal",
                 "hemodynamics": "Anaerobes",
-                "summary": "NUG and refractory disease; avoid alcohol and warfarin (CCP p843-p844)."
+                "summary": "NUG and refractory disease; avoid alcohol and warfarin (CCP p843-844)."
             },
             {
                 "name": "Amoxicillin, Augmentin",
@@ -1509,7 +1509,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Arachidonic acid metabolites",
                 "badge": "Prevents destruction",
                 "hemodynamics": "NSAIDs",
-                "summary": "Rebound effect; not indicated (CCP p854-p855)."
+                "summary": "Rebound effect; not indicated (CCP p854-855)."
             },
             {
                 "name": "Bone metabolism",
@@ -1550,7 +1550,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "9 months",
                 "badge": "Five-center trial",
                 "hemodynamics": "Gains kept 3 months",
-                "summary": "Prevented disease progression (CCP p858-p860)."
+                "summary": "Prevented disease progression (CCP p858-860)."
             },
             {
                 "name": "Genotype-positive patients",
@@ -1684,7 +1684,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Professional irrigation",
                 "badge": "70-95% of depth",
                 "hemodynamics": "Blunt cannula 1-3 mm",
-                "summary": "Little added benefit over root planing (CCP p876-p877)."
+                "summary": "Little added benefit over root planing (CCP p876-877)."
             },
             {
                 "name": "Supragingival home",
@@ -1778,7 +1778,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Joint sounds",
                 "badge": "Click or crepitus",
                 "hemodynamics": "TMD screening 3",
-                "summary": "Record position in the cycle and pain (CCP p887-p888)."
+                "summary": "Record position in the cycle and pain (CCP p887-888)."
             },
             {
                 "name": "Joint tenderness",
@@ -1983,7 +1983,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Iatrogenic",
                 "badge": "Perforation",
                 "hemodynamics": "Root planing",
-                "summary": "Also root fracture from endodontic treatment (ECP p476-p477)."
+                "summary": "Also root fracture from endodontic treatment (ECP p476-477)."
             },
             {
                 "name": "Pulp to periodontium",
@@ -2141,7 +2141,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Oral benzodiazepine",
                 "badge": "Mild to moderate",
                 "hemodynamics": "Oral",
-                "summary": "Diazepam 2-10 mg; level cannot be controlled (CCP p928-p929)."
+                "summary": "Diazepam 2-10 mg; level cannot be controlled (CCP p928-929)."
             },
             {
                 "name": "Intravenous benzodiazepine",
@@ -2247,7 +2247,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Root hypersensitivity",
                 "badge": "Hydrodynamic",
                 "hemodynamics": "Weeks",
-                "summary": "Plaque control and tubule-blocking agents (CCP p935-p936)."
+                "summary": "Plaque control and tubule-blocking agents (CCP p935-936)."
             }
         ]
     },
@@ -2305,7 +2305,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Mental foramen",
                 "badge": "Premolar apices",
                 "hemodynamics": "Opens up and distally",
-                "summary": "Injury gives lip paresthesia (CCP p942-p943)."
+                "summary": "Injury gives lip paresthesia (CCP p942-943)."
             },
             {
                 "name": "Lingual nerve",
@@ -2534,7 +2534,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Maintenance",
                 "badge": "3 to 6 months",
                 "hemodynamics": "Recurrence risk",
-                "summary": "Hygiene, chlorhexidine, recalls, night bite guard (CCP p961-p962)."
+                "summary": "Hygiene, chlorhexidine, recalls, night bite guard (CCP p961-962)."
             }
         ]
     },
@@ -2557,7 +2557,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Leukemic",
                 "badge": "Acute or subacute",
                 "hemodynamics": "Bleeding risk",
-                "summary": "Hematologist, staged scaling, antibiotic cover (CCP p963-p964)."
+                "summary": "Hematologist, staged scaling, antibiotic cover (CCP p963-964)."
             },
             {
                 "name": "Pregnancy",
@@ -2715,7 +2715,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "1 to 3 days",
                 "badge": "Migration",
                 "hemodynamics": "Bone necrosis",
-                "summary": "Epithelium crosses the flap border (CCP p975-p976)."
+                "summary": "Epithelium crosses the flap border (CCP p975-976)."
             },
             {
                 "name": "4 to 6 days",
@@ -2750,7 +2750,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Modified Widman",
                 "badge": "Lining removed",
                 "hemodynamics": "0.5-1 mm",
-                "summary": "Access without planned pocket reduction (CCP p977-p978)."
+                "summary": "Access without planned pocket reduction (CCP p977-978)."
             },
             {
                 "name": "Undisplaced",
@@ -2944,7 +2944,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Mandible",
                 "badge": "Follow attached gingiva",
                 "hemodynamics": "Retromolar pad",
-                "summary": "Distolingual or distofacial (CCP p988-p989)."
+                "summary": "Distolingual or distofacial (CCP p988-989)."
             }
         ]
     },
@@ -2973,7 +2973,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Negative architecture",
                 "badge": "Reversed",
                 "hemodynamics": "Interdental lower",
-                "summary": "Leaves widow's peaks; pockets can recur (CCP p992-p993)."
+                "summary": "Leaves widow's peaks; pockets can recur (CCP p992-993)."
             },
             {
                 "name": "Definitive reshaping",
@@ -3002,7 +3002,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Shallow crater",
                 "badge": "Resect",
                 "hemodynamics": "1-3 mm",
-                "summary": "Most common bony defect in periodontitis (CCP p993-p994)."
+                "summary": "Most common bony defect in periodontitis (CCP p993-994)."
             },
             {
                 "name": "Two-wall angular",
@@ -3067,7 +3067,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Orthodontic extrusion",
                 "badge": "Special",
                 "hemodynamics": "One severe tooth",
-                "summary": "Spares bone on neighboring teeth (CCP p1002-p1003)."
+                "summary": "Spares bone on neighboring teeth (CCP p1002-1003)."
             }
         ]
     },
@@ -3119,13 +3119,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "First generation",
                 "badge": "Nonresorbable",
                 "hemodynamics": "ePTFE, Millipore",
-                "summary": "Needs removal at about 5 weeks (ECP p423-p425; CCP p1013)."
+                "summary": "Needs removal at about 5 weeks (ECP p423-425; CCP p1013)."
             },
             {
                 "name": "Second generation",
                 "badge": "Resorbable",
                 "hemodynamics": "Collagen, polylactide",
-                "summary": "No second surgery (ECP p423-p424)."
+                "summary": "No second surgery (ECP p423-424)."
             },
             {
                 "name": "Third generation",
@@ -3190,7 +3190,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Emdogain",
                 "badge": "Enamel matrix",
                 "hemodynamics": "90% amelogenin",
-                "summary": "Induces acellular cementum (CCP p1014-p1015; ECP p426)."
+                "summary": "Induces acellular cementum (CCP p1014-1015; ECP p426)."
             }
         ]
     },
@@ -3201,7 +3201,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Osseous coagulum",
                 "badge": "Bone dust and blood",
                 "hemodynamics": "Bur #6 or #8",
-                "summary": "Robinson; easy but low predictability (CCP p1016-p1017; ECP p428)."
+                "summary": "Robinson; easy but low predictability (CCP p1016-1017; ECP p428)."
             },
             {
                 "name": "Bone blend",
@@ -3225,7 +3225,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Iliac autograft",
                 "badge": "Extraoral",
                 "hemodynamics": "Abandoned",
-                "summary": "Root resorption and morbidity (CCP p1017-p1018; ECP p429)."
+                "summary": "Root resorption and morbidity (CCP p1017-1018; ECP p429)."
             }
         ]
     },
@@ -3389,7 +3389,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Extraction",
                 "badge": "Last option",
                 "hemodynamics": "Implant",
-                "summary": "Advanced loss with poor plaque control (CCP p1039-p1041)."
+                "summary": "Advanced loss with poor plaque control (CCP p1039-1041)."
             }
         ]
     },
@@ -3430,7 +3430,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Surgical phase",
                 "badge": "Third",
                 "hemodynamics": "Flap, cut, elevate",
-                "summary": "Then odontoplasty and sutures (CCP p1037-p1039; ECP p470)."
+                "summary": "Then odontoplasty and sutures (CCP p1037-1039; ECP p470)."
             }
         ]
     },
@@ -3476,7 +3476,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Free gingival autograft",
                 "badge": "Bjorn, 1963",
                 "hemodynamics": "1.0-1.5 mm",
-                "summary": "Predictable for width (CCP p1048-p1049; ECP p434)."
+                "summary": "Predictable for width (CCP p1048-1049; ECP p434)."
             },
             {
                 "name": "Accordion",
@@ -3494,13 +3494,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Free connective tissue graft",
                 "badge": "Edel",
                 "hemodynamics": "Primary closure",
-                "summary": "Better color match (CCP p1052-p1053; ECP p438)."
+                "summary": "Better color match (CCP p1052-1053; ECP p438)."
             },
             {
                 "name": "Apically displaced flap",
                 "badge": "Pocket and width",
                 "hemodynamics": "2 mm short of crest",
-                "summary": "Needs vestibular depth (CCP p1053-p1054; ECP p440)."
+                "summary": "Needs vestibular depth (CCP p1053-1054; ECP p440)."
             },
             {
                 "name": "Fenestration",
@@ -3547,13 +3547,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Lateral flap",
                 "badge": "Grupe and Warren",
                 "hemodynamics": "1956",
-                "summary": "Isolated denuded root (CCP p1056; ECP p442-p445)."
+                "summary": "Isolated denuded root (CCP p1056; ECP p442-445)."
             },
             {
                 "name": "Coronal flap",
                 "badge": "Multiple teeth",
                 "hemodynamics": "Vertical incisions",
-                "summary": "Graft first if gingiva is narrow (CCP p1058-p1059; ECP p449)."
+                "summary": "Graft first if gingiva is narrow (CCP p1058-1059; ECP p449)."
             },
             {
                 "name": "Semilunar flap",
@@ -3576,7 +3576,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Subepithelial graft",
                 "badge": "Langer and Langer",
                 "hemodynamics": "1985",
-                "summary": "Half to two-thirds covered by the flap (CCP p1059-p1060)."
+                "summary": "Half to two-thirds covered by the flap (CCP p1059-1060)."
             },
             {
                 "name": "Subpedicle graft",
@@ -3623,7 +3623,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Clark's vestibuloplasty",
                 "badge": "Canine to canine",
                 "hemodynamics": "Supraperiosteal",
-                "summary": "Mucosa sutured at the depth (ECP p459-p460)."
+                "summary": "Mucosa sutured at the depth (ECP p459-460)."
             },
             {
                 "name": "Crown lengthening",
@@ -3681,37 +3681,37 @@ CLASSIFICATION_PRESETS = {
                 "name": "CO2",
                 "badge": "10,600 nm",
                 "hemodynamics": "Gas",
-                "summary": "Soft tissue surgery (CCP p1075-p1076)."
+                "summary": "Soft tissue surgery (CCP p1075-1076)."
             },
             {
                 "name": "Nd:YAG",
                 "badge": "1064 nm",
                 "hemodynamics": "Solid state",
-                "summary": "Soft tissue, sulcular debridement (CCP p1075-p1076)."
+                "summary": "Soft tissue, sulcular debridement (CCP p1075-1076)."
             },
             {
                 "name": "Diode",
                 "badge": "655-980 nm",
                 "hemodynamics": "Semiconductor",
-                "summary": "Soft tissue; InGaAsP detects caries and calculus (CCP p1075-p1076)."
+                "summary": "Soft tissue; InGaAsP detects caries and calculus (CCP p1075-1076)."
             },
             {
                 "name": "Er:YAG",
                 "badge": "2940 nm",
                 "hemodynamics": "Solid state",
-                "summary": "Soft and hard tissue (CCP p1075-p1076)."
+                "summary": "Soft and hard tissue (CCP p1075-1076)."
             },
             {
                 "name": "Er,Cr:YSGG",
                 "badge": "2780 nm",
                 "hemodynamics": "Solid state",
-                "summary": "High absorption in water (CCP p1075-p1076)."
+                "summary": "High absorption in water (CCP p1075-1076)."
             },
             {
                 "name": "Argon",
                 "badge": "438-515 nm",
                 "hemodynamics": "Gas",
-                "summary": "Composite curing, whitening, soft tissue (CCP p1075-p1076)."
+                "summary": "Composite curing, whitening, soft tissue (CCP p1075-1076)."
             }
         ]
     },
@@ -3728,7 +3728,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Scaffolds",
                 "badge": "Requirement",
                 "hemodynamics": "Space",
-                "summary": "Support colonization and growth (ECP p532-p533)."
+                "summary": "Support colonization and growth (ECP p532-533)."
             },
             {
                 "name": "Signaling molecules",
@@ -3775,7 +3775,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "PRF membrane",
                 "badge": "From PRF",
                 "hemodynamics": "Squeezed clot",
-                "summary": "Firm structure (ECP p538-p539)."
+                "summary": "Firm structure (ECP p538-539)."
             },
             {
                 "name": "Platelet-poor plasma",
@@ -3792,7 +3792,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Toluidine blue O",
                 "badge": "Antimicrobial",
                 "hemodynamics": "Blue-violet",
-                "summary": "Gram-positive and gram-negative bacteria (ECP p536-p537)."
+                "summary": "Gram-positive and gram-negative bacteria (ECP p536-537)."
             },
             {
                 "name": "Methylene blue",
@@ -3951,7 +3951,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Quorum sensing",
                 "badge": "Communication",
                 "hemodynamics": "Signal threshold",
-                "summary": "Switches genes on (CCP p190-p191)."
+                "summary": "Switches genes on (CCP p190-191)."
             }
         ]
     },
@@ -4003,7 +4003,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Health",
                 "badge": "75% gram-positive",
                 "hemodynamics": "S. sanguis, Actinomyces",
-                "summary": "Facultative cocci and rods (CCP p195-p196)."
+                "summary": "Facultative cocci and rods (CCP p195-196)."
             },
             {
                 "name": "Chronic gingivitis",
@@ -4039,7 +4039,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Periimplantitis",
                 "badge": "Complex",
                 "hemodynamics": "Pathogens plus staphylococci",
-                "summary": "Also Pseudomonas, Candida (CCP p199-p200)."
+                "summary": "Also Pseudomonas, Candida (CCP p199-200)."
             }
         ]
     },
@@ -4197,7 +4197,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Subgingival margin",
                 "badge": "20-40 micrometer gap",
                 "hemodynamics": "More plaque",
-                "summary": "Even with high quality work (CCP p217-p218)."
+                "summary": "Even with high quality work (CCP p217-218)."
             },
             {
                 "name": "Supragingival margin",
@@ -4315,7 +4315,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Head and neck radiation",
                 "badge": "5000-8000 cGy",
                 "hemodynamics": "Endarteritis",
-                "summary": "Saliva lost at 6000 cGy or more (CCP p226-p227)."
+                "summary": "Saliva lost at 6000 cGy or more (CCP p226-227)."
             }
         ]
     },
@@ -4414,7 +4414,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "LAD type I",
                 "badge": "Leukocyte adhesion",
                 "hemodynamics": "CD18",
-                "summary": "Recurrent infections (CCP p237-p239)."
+                "summary": "Recurrent infections (CCP p237-239)."
             },
             {
                 "name": "LAD type II",
@@ -4526,7 +4526,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Adolescent flora",
                 "badge": "Twins alike",
                 "hemodynamics": "Initial colonization",
-                "summary": "Effect lost in adults (CCP p243-p244)."
+                "summary": "Effect lost in adults (CCP p243-244)."
             },
             {
                 "name": "IL-1 genotype",
@@ -4602,7 +4602,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Mast cell",
                 "badge": "Immediate",
                 "hemodynamics": "Histamine, heparin",
-                "summary": "C3a, C5a, IgE receptors (CCP p252-p253)."
+                "summary": "C3a, C5a, IgE receptors (CCP p252-253)."
             },
             {
                 "name": "Langerhans cell",
@@ -4673,7 +4673,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "C2a",
                 "badge": "Kinin-like",
                 "hemodynamics": "Pain, permeability",
-                "summary": "From the classical pathway (CCP p254-p255)."
+                "summary": "From the classical pathway (CCP p254-255)."
             },
             {
                 "name": "Factor H",
@@ -4720,7 +4720,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Oxidative killing",
                 "badge": "NADPH oxidase",
                 "hemodynamics": "Hypochlorous acid",
-                "summary": "Needs oxygen (CCP p258-p259)."
+                "summary": "Needs oxygen (CCP p258-259)."
             },
             {
                 "name": "Nonoxidative killing",
@@ -4831,7 +4831,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Fimbriae",
                 "badge": "A. viscosus",
                 "hemodynamics": "Proline-rich protein",
-                "summary": "Attachment to the saliva-coated tooth (CCP p269-p270)."
+                "summary": "Attachment to the saliva-coated tooth (CCP p269-270)."
             },
             {
                 "name": "Fimbriae",
@@ -4872,7 +4872,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Leukotoxin",
                 "badge": "Exotoxin",
                 "hemodynamics": "Kills neutrophils",
-                "summary": "A. actinomycetemcomitans (ECP p163-p164)."
+                "summary": "A. actinomycetemcomitans (ECP p163-164)."
             },
             {
                 "name": "Endotoxin",
@@ -4913,7 +4913,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Neutropenia",
                 "badge": "Low count",
                 "hemodynamics": "Severe disease",
-                "summary": "Cyclic form: below 1500/mm3 (CCP p276-p277)."
+                "summary": "Cyclic form: below 1500/mm3 (CCP p276-277)."
             },
             {
                 "name": "Chediak-Higashi",
@@ -5036,7 +5036,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Health",
                 "badge": "Gram-positive",
                 "hemodynamics": "Lymphocytes few",
-                "summary": "Low serum antibody (CCP p280-p281)."
+                "summary": "Low serum antibody (CCP p280-281)."
             },
             {
                 "name": "Gingivitis",
@@ -5071,13 +5071,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Localized aggressive",
                 "badge": "A. actinomycetemcomitans",
                 "hemodynamics": "IgG2, MMP-1",
-                "summary": "First molars and incisors (CCP p283-p284)."
+                "summary": "First molars and incisors (CCP p283-284)."
             },
             {
                 "name": "Generalized aggressive",
                 "badge": "P. gingivalis and others",
                 "hemodynamics": "Weak antibody",
-                "summary": "Neutrophil or monocyte defects (CCP p283-p285)."
+                "summary": "Neutrophil or monocyte defects (CCP p283-285)."
             },
             {
                 "name": "NUG",
@@ -5159,7 +5159,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Blood vessels",
                 "badge": "Physiology",
                 "hemodynamics": "Less flow and bleeding",
-                "summary": "Signs are masked (CCP p294-p295)."
+                "summary": "Signs are masked (CCP p294-295)."
             },
             {
                 "name": "Repair",
@@ -5182,7 +5182,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "GTR",
                 "badge": "Regeneration",
                 "hemodynamics": "2.1 against 5.2 mm",
-                "summary": "Membrane exposed in all smokers (CCP p295-p296)."
+                "summary": "Membrane exposed in all smokers (CCP p295-296)."
             },
             {
                 "name": "Open flap",
@@ -5223,7 +5223,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "TLR-4",
                 "badge": "Gram-negative PAMPs",
                 "hemodynamics": "LPS, heat-shock proteins",
-                "summary": "Works with MD-2 (CCP p300-p302)."
+                "summary": "Works with MD-2 (CCP p300-302)."
             },
             {
                 "name": "TLR-5",
@@ -5457,7 +5457,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Contraceptive effect",
                 "badge": "Over 1.5 years",
                 "hemodynamics": "More destruction",
-                "summary": "Not related to brand content (CCP p329-p330)."
+                "summary": "Not related to brand content (CCP p329-330)."
             },
             {
                 "name": "Menopausal gingivostomatitis",
@@ -5580,7 +5580,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Self-injury",
                 "badge": "Habit",
                 "hemodynamics": "Fingers, objects",
-                "summary": "Recession (CCP p341-p342)."
+                "summary": "Recession (CCP p341-342)."
             }
         ]
     },
@@ -5789,7 +5789,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "COPD",
                 "badge": "Insufficient evidence",
                 "hemodynamics": "Smoking as modifier",
-                "summary": "Shared neutrophil damage (CCP p364-p365)."
+                "summary": "Shared neutrophil damage (CCP p364-365)."
             },
             {
                 "name": "Community pneumonia",
@@ -5900,7 +5900,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "BANA",
                 "badge": "Trypsin-like enzyme",
                 "hemodynamics": "Color change",
-                "summary": "Three anaerobes (ECP p158-p159)."
+                "summary": "Three anaerobes (ECP p158-159)."
             },
             {
                 "name": "Chemiluminescence",
@@ -6093,7 +6093,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Code 2",
                 "badge": "Band visible",
                 "hemodynamics": "Calculus or defective margin",
-                "summary": "Remove and correct (CCP p598-p599)."
+                "summary": "Remove and correct (CCP p598-599)."
             },
             {
                 "name": "Code 3",
@@ -6157,7 +6157,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Stage 2",
                 "badge": "Wedge",
                 "hemodynamics": "Apex toward the root",
-                "summary": "Widened ligament (CCP p607-p608)."
+                "summary": "Widened ligament (CCP p607-608)."
             },
             {
                 "name": "Stage 3",
@@ -6285,7 +6285,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Subtraction",
                 "badge": "Two digital films",
                 "hemodynamics": "Light gain, dark loss",
-                "summary": "Needs identical alignment (CCP p625-p626)."
+                "summary": "Needs identical alignment (CCP p625-626)."
             },
             {
                 "name": "CADIA",
@@ -6373,7 +6373,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Oligonucleotide probe",
                 "badge": "20 to 30 bases",
                 "hemodynamics": "16S rRNA gene",
-                "summary": "More specific (CCP p632-p633)."
+                "summary": "More specific (CCP p632-633)."
             },
             {
                 "name": "Checkerboard",
@@ -6443,25 +6443,25 @@ CLASSIFICATION_PRESETS = {
                 "name": "Risk factor",
                 "badge": "Longitudinal",
                 "hemodynamics": "Modifiable",
-                "summary": "Smoking, diabetes (CCP p642-p643)."
+                "summary": "Smoking, diabetes (CCP p642-643)."
             },
             {
                 "name": "Risk determinant",
                 "badge": "Background",
                 "hemodynamics": "Not modifiable",
-                "summary": "Age, gender, genetics (CCP p642-p643)."
+                "summary": "Age, gender, genetics (CCP p642-643)."
             },
             {
                 "name": "Risk indicator",
                 "badge": "Cross-sectional",
                 "hemodynamics": "Putative",
-                "summary": "HIV, osteoporosis (CCP p642-p643)."
+                "summary": "HIV, osteoporosis (CCP p642-643)."
             },
             {
                 "name": "Risk marker",
                 "badge": "Predictor",
                 "hemodynamics": "Not a cause",
-                "summary": "Bleeding, past disease (CCP p642-p643)."
+                "summary": "Bleeding, past disease (CCP p642-643)."
             }
         ]
     },
@@ -6513,7 +6513,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Level 1",
                 "badge": "Tangible",
                 "hemodynamics": "Large",
-                "summary": "Vitamin C for scurvy (CCP p650-p651)."
+                "summary": "Vitamin C for scurvy (CCP p650-651)."
             },
             {
                 "name": "Level 2",
@@ -6560,7 +6560,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Poor",
                 "badge": "Moderate to advanced loss",
                 "hemodynamics": "Grade I and II",
-                "summary": "Doubtful cooperation (CCP p654-p655)."
+                "summary": "Doubtful cooperation (CCP p654-655)."
             },
             {
                 "name": "Questionable",
@@ -6659,7 +6659,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Retain",
                 "badge": "Minimal doubt",
                 "hemodynamics": "Wide safety margin",
-                "summary": "Basis of the plan (CCP p666-p667)."
+                "summary": "Basis of the plan (CCP p666-667)."
             },
             {
                 "name": "Retain temporarily",
@@ -6688,7 +6688,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Phase I",
                 "badge": "Etiotropic",
                 "hemodynamics": "Scaling, plaque control",
-                "summary": "Stops progression (CCP p667-p668)."
+                "summary": "Stops progression (CCP p667-668)."
             },
             {
                 "name": "Phase IV",
@@ -6700,13 +6700,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Phase II",
                 "badge": "Surgical",
                 "hemodynamics": "Flaps, implants",
-                "summary": "From maintenance (CCP p667-p668)."
+                "summary": "From maintenance (CCP p667-668)."
             },
             {
                 "name": "Phase III",
                 "badge": "Restorative",
                 "hemodynamics": "Final prosthesis",
-                "summary": "After surgery (CCP p667-p668)."
+                "summary": "After surgery (CCP p667-668)."
             }
         ]
     },
@@ -6781,19 +6781,19 @@ CLASSIFICATION_PRESETS = {
                 "name": "Puberty",
                 "badge": "Ages 11 to 14",
                 "hemodynamics": "P. intermedia, Capnocytophaga",
-                "summary": "Hyperplastic gingivitis without more plaque (CCP p676-p677)."
+                "summary": "Hyperplastic gingivitis without more plaque (CCP p676-677)."
             },
             {
                 "name": "Follicular phase",
                 "badge": "Estradiol rises",
                 "hemodynamics": "Peak 2 days before ovulation",
-                "summary": "Indices higher at ovulation (CCP p677-p678)."
+                "summary": "Indices higher at ovulation (CCP p677-678)."
             },
             {
                 "name": "Luteal phase",
                 "badge": "Progesterone 10 ng/ml",
                 "hemodynamics": "Permeable vessels",
-                "summary": "Aphthae, herpes, candida, reflux (CCP p677-p678)."
+                "summary": "Aphthae, herpes, candida, reflux (CCP p677-678)."
             },
             {
                 "name": "Premenstrual syndrome",
@@ -6851,7 +6851,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Postpartum",
                 "badge": "After delivery",
                 "hemodynamics": "Major surgery",
-                "summary": "Drugs just after nursing (CCP p682-p683)."
+                "summary": "Drugs just after nursing (CCP p682-683)."
             }
         ]
     },
@@ -6862,7 +6862,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Oral contraceptives",
                 "badge": "Chronic inflammation",
                 "hemodynamics": "Bacteroides 16-fold",
-                "summary": "Ask, inform, control plaque (CCP p683-p684)."
+                "summary": "Ask, inform, control plaque (CCP p683-684)."
             },
             {
                 "name": "Perimenopause",
@@ -6891,13 +6891,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Hypertension",
                 "badge": "Limit 180/110",
                 "hemodynamics": "Epinephrine 1:100,000 or weaker",
-                "summary": "Afternoon, low stress (CCP p691-p692)."
+                "summary": "Afternoon, low stress (CCP p691-692)."
             },
             {
                 "name": "Angina",
                 "badge": "Nitroglycerin 0.3 to 0.6 mg",
                 "hemodynamics": "Unstable: emergencies only",
-                "summary": "Three tablets, then hospital (CCP p693-p694)."
+                "summary": "Three tablets, then hospital (CCP p693-694)."
             },
             {
                 "name": "Myocardial infarction",
@@ -6915,7 +6915,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Stroke",
                 "badge": "6 months",
                 "hemodynamics": "Anticoagulants",
-                "summary": "Treat infection aggressively (CCP p696-p697)."
+                "summary": "Treat infection aggressively (CCP p696-697)."
             }
         ]
     },
@@ -6990,13 +6990,13 @@ CLASSIFICATION_PRESETS = {
                 "name": "Adrenal crisis",
                 "badge": "Hydrocortisone 100 mg",
                 "hemodynamics": "Supine, oxygen",
-                "summary": "Rare but serious (CCP p700-p701)."
+                "summary": "Rare but serious (CCP p700-701)."
             },
             {
                 "name": "Hemodialysis",
                 "badge": "Day after",
                 "hemodynamics": "Heparin gone",
-                "summary": "Protect the shunt (CCP p701-p702)."
+                "summary": "Protect the shunt (CCP p701-702)."
             },
             {
                 "name": "Liver disease",
@@ -7031,7 +7031,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "After radiation",
                 "badge": "No flaps or extraction",
                 "hemodynamics": "ORN lifelong",
-                "summary": "3-month recall (CCP p703-p704)."
+                "summary": "3-month recall (CCP p703-704)."
             },
             {
                 "name": "Chemotherapy",
@@ -7054,25 +7054,25 @@ CLASSIFICATION_PRESETS = {
                 "name": "Scaling",
                 "badge": "INR under 3.0",
                 "hemodynamics": "Platelets over 60,000",
-                "summary": "Infiltration allowed (CCP p707-p708)."
+                "summary": "Infiltration allowed (CCP p707-708)."
             },
             {
                 "name": "Minor surgery",
                 "badge": "INR under 2.0 to 2.5",
                 "hemodynamics": "Platelets over 80,000",
-                "summary": "Block, simple extraction (CCP p707-p708)."
+                "summary": "Block, simple extraction (CCP p707-708)."
             },
             {
                 "name": "Complex surgery",
                 "badge": "INR under 1.5 to 2.0",
                 "hemodynamics": "Platelets over 80,000",
-                "summary": "Physician first (CCP p707-p708)."
+                "summary": "Physician first (CCP p707-708)."
             },
             {
                 "name": "Hemophilia A",
                 "badge": "Factor VIII 30%",
                 "hemodynamics": "PTT prolonged",
-                "summary": "DDAVP or concentrate (CCP p705-p707)."
+                "summary": "DDAVP or concentrate (CCP p705-707)."
             }
         ]
     },
@@ -7083,25 +7083,25 @@ CLASSIFICATION_PRESETS = {
                 "name": "A and E",
                 "badge": "Fecal-oral",
                 "hemodynamics": "Never chronic",
-                "summary": "Recovered: routine care (CCP p709-p711)."
+                "summary": "Recovered: routine care (CCP p709-711)."
             },
             {
                 "name": "B",
                 "badge": "50 to 160 days",
                 "hemodynamics": "Adults 5% to 10% chronic",
-                "summary": "Vaccine, immune globulin (CCP p709-p711)."
+                "summary": "Vaccine, immune globulin (CCP p709-711)."
             },
             {
                 "name": "C",
                 "badge": "85% chronic",
                 "hemodynamics": "No vaccine",
-                "summary": "Cirrhosis, carcinoma (CCP p709-p710)."
+                "summary": "Cirrhosis, carcinoma (CCP p709-710)."
             },
             {
                 "name": "D",
                 "badge": "Needs B",
                 "hemodynamics": "Over 70% chronic in carriers",
-                "summary": "HBV vaccine protects (CCP p709-p710)."
+                "summary": "HBV vaccine protects (CCP p709-710)."
             }
         ]
     },
@@ -7170,7 +7170,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Xerostomia",
                 "badge": "0.0-0.2 ml/min",
                 "hemodynamics": "Drugs, radiation",
-                "summary": "Caries, candidiasis, dysphagia (CCP p724-p727)."
+                "summary": "Caries, candidiasis, dysphagia (CCP p724-727)."
             },
             {
                 "name": "Pseudomembranous",
@@ -7257,7 +7257,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "A. actinomycetemcomitans",
                 "badge": "Metronidazole-amoxicillin",
                 "hemodynamics": "Tetracycline",
-                "summary": "Combination if resistant (CCP p738-p739)."
+                "summary": "Combination if resistant (CCP p738-739)."
             },
             {
                 "name": "Pseudomonads, enteric rods",
@@ -7408,7 +7408,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Settled",
                 "badge": "Retain or extract",
                 "hemodynamics": "Eruption outlook",
-                "summary": "Excise flap with distal tissue (CCP p750-p751)."
+                "summary": "Excise flap with distal tissue (CCP p750-751)."
             }
         ]
     },
@@ -7495,7 +7495,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Fistula, odd findings",
                 "badge": "Fracture or perforation",
                 "hemodynamics": "Probe and flap",
-                "summary": "Look for a crack (CCP p756-p757)."
+                "summary": "Look for a crack (CCP p756-757)."
             }
         ]
     },
@@ -7518,7 +7518,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Large, not draining",
                 "badge": "Antibiotic first",
                 "hemodynamics": "Delay debridement",
-                "summary": "Short term, high dose (CCP p758-p759)."
+                "summary": "Short term, high dose (CCP p758-759)."
             },
             {
                 "name": "Fever or nodes",
@@ -7541,7 +7541,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Chronic, deep vertical",
                 "badge": "Flap surgery",
                 "hemodynamics": "Full thickness",
-                "summary": "Smooth restorations too (CCP p759-p760)."
+                "summary": "Smooth restorations too (CCP p759-760)."
             },
             {
                 "name": "Gingival",
@@ -7651,7 +7651,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "1.0 to 1.5 mm",
                 "badge": "Rule 1",
                 "hemodynamics": "0.5 mm below crest",
-                "summary": "Two cords (CCP p1094-p1095)."
+                "summary": "Two cords (CCP p1094-1095)."
             },
             {
                 "name": "Over 1.5 mm",
@@ -7692,7 +7692,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Rough margin",
                 "badge": "Plaque retention",
                 "hemodynamics": "Any material",
-                "summary": "Polish; smoothness is essential (CCP p1098-p1099)."
+                "summary": "Polish; smoothness is essential (CCP p1098-1099)."
             },
             {
                 "name": "Nickel alloy",
@@ -7721,7 +7721,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "7 mm",
                 "badge": "37% fill",
                 "hemodynamics": "Black triangle likely",
-                "summary": "Move the contact apically (CCP p1099-p1100)."
+                "summary": "Move the contact apically (CCP p1099-1100)."
             },
             {
                 "name": "Narrow embrasure",
@@ -7744,7 +7744,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Full ridge-lap",
                 "badge": "Saddle",
                 "hemodynamics": "Uncleanable",
-                "summary": "Outdated (CCP p1102-p1103)."
+                "summary": "Outdated (CCP p1102-1103)."
             },
             {
                 "name": "Modified ridge-lap",
@@ -7756,7 +7756,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Ovate",
                 "badge": "Receptor site",
                 "hemodynamics": "Ideal",
-                "summary": "2 mm of tissue over bone (CCP p1101-p1102)."
+                "summary": "2 mm of tissue over bone (CCP p1101-1102)."
             }
         ]
     },
@@ -7860,7 +7860,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Etched or blasted",
                 "badge": "Subtractive",
                 "hemodynamics": "Micro-rough",
-                "summary": "Faster bone apposition (CCP p1117-p1118)."
+                "summary": "Faster bone apposition (CCP p1117-1118)."
             },
             {
                 "name": "Thick oxide, fluoride",
@@ -7918,7 +7918,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Fibers parallel",
                 "badge": "Implant",
                 "hemodynamics": "Never embedded",
-                "summary": "Weak barrier to a probe (CCP p1123-p1124)."
+                "summary": "Weak barrier to a probe (CCP p1123-1124)."
             },
             {
                 "name": "Epithelium",
@@ -7953,7 +7953,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Several teeth missing",
                 "badge": "Freestanding bridge",
                 "hemodynamics": "Enough implants",
-                "summary": "Not two for many units (CCP p1129-p1130)."
+                "summary": "Not two for many units (CCP p1129-1130)."
             },
             {
                 "name": "One tooth missing",
@@ -7976,7 +7976,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "7 mm",
                 "badge": "One standard implant",
                 "hemodynamics": "4.0 to 4.1 mm",
-                "summary": "Between teeth (CCP p1134-p1135)."
+                "summary": "Between teeth (CCP p1134-1135)."
             },
             {
                 "name": "8 to 9 mm",
@@ -7988,7 +7988,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "14 mm",
                 "badge": "Two standard implants",
                 "hemodynamics": "2 mm apart",
-                "summary": "Less: use one (CCP p1134-p1135)."
+                "summary": "Less: use one (CCP p1134-1135)."
             }
         ]
     },
@@ -8017,7 +8017,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Unrealistic or uncooperative",
                 "badge": "Absolute",
                 "hemodynamics": "Not biologic",
-                "summary": "Do not start (CCP p1138-p1139)."
+                "summary": "Do not start (CCP p1138-1139)."
             }
         ]
     },
@@ -8034,7 +8034,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Red, bleeding",
                 "badge": "Inflamed",
                 "hemodynamics": "Probe goes deeper",
-                "summary": "Plaque control (CCP p1140-p1141)."
+                "summary": "Plaque control (CCP p1140-1141)."
             },
             {
                 "name": "Radiolucency",
@@ -8173,7 +8173,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Dense bone",
                 "badge": "Tap, small drill steps",
                 "hemodynamics": "3.0, 3.3, 4.2, 5.0 mm",
-                "summary": "Avoid binding (CCP p1167-p1168)."
+                "summary": "Avoid binding (CCP p1167-1168)."
             },
             {
                 "name": "Soft bone",
@@ -8463,7 +8463,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Good bone, no infection",
                 "badge": "Immediate possible",
                 "hemodynamics": "At extraction",
-                "summary": "Shortest treatment (CCP p1184-p1185)."
+                "summary": "Shortest treatment (CCP p1184-1185)."
             },
             {
                 "name": "Subacute infection",
@@ -8591,7 +8591,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Software finds the match",
                 "badge": "Registration",
                 "hemodynamics": "Three nonaligned points",
-                "summary": "Step 3 (CCP p1202-p1203)."
+                "summary": "Step 3 (CCP p1202-1203)."
             },
             {
                 "name": "Drill stops by itself",
@@ -9114,8 +9114,8 @@ COMPARISON_PAIRS = [
             ],
             [
                 "**Gingival fiber classification**",
-                "**3 groups** + Page et al. (2) `[p97–p98]`",
-                "**5 principal** + \"6 sets\" secondary (**8 listed**) `[p43–p44]`",
+                "**3 groups** + Page et al. (2) `[p97-98]`",
+                "**5 principal** + \"6 sets\" secondary (**8 listed**) `[p43-44]`",
                 "**Use both:** 3 groups for the main answer, then the secondary fibers"
             ],
             [
@@ -9168,7 +9168,7 @@ COMPARISON_PAIRS = [
             ],
             [
                 "**Missing cancellous septum rule**",
-                "Study % (15% mand, 20.8% max) `[p122–p123]`",
+                "Study % (15% mand, 20.8% max) `[p122-123]`",
                 "Interdental space **<5 mm** (\"kissing roots\") `[p53]`",
                 "Complementary"
             ],
@@ -9186,7 +9186,7 @@ COMPARISON_PAIRS = [
             ],
             [
                 "**Bone resorption acids/enzymes**",
-                "Proton pump; **acid phosphatase, cathepsin** `[p121–p122]`",
+                "Proton pump; **acid phosphatase, cathepsin** `[p121-122]`",
                 "Adds **citric/lactic acids**, **collagenase, cathepsin B** `[p55]`",
                 "Complementary"
             ]
@@ -9234,8 +9234,8 @@ COMPARISON_PAIRS = [
             ],
             [
                 "**Source**",
-                "CCP p395-p398",
-                "CCP p395, p399-p400"
+                "CCP p395-398",
+                "CCP p395, p399-400"
             ]
         ]
     },
@@ -9588,7 +9588,7 @@ COMPARISON_PAIRS = [
             [
                 "**Source**",
                 "CCP p502",
-                "CCP p500-p502",
+                "CCP p500-502",
                 "CCP p502; ECP p274"
             ]
         ]
@@ -14279,8 +14279,8 @@ COMPARISON_PAIRS = [
             ],
             [
                 "**Reference page**",
-                "ECP p117-p118",
-                "ECP p117-p119"
+                "ECP p117-118",
+                "ECP p117-119"
             ]
         ]
     },
@@ -22016,7 +22016,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Window in the Facial Bone",
         "clue": "Isolated oval root exposure covered by periosteum and gingiva with intact crestal bone.",
         "diagnosis": "Fenestration (a V-shaped loss through the crest would be a dehiscence).",
-        "viva_pearl": "About 20% of teeth, facial, anterior and often bilateral (CCP p124-p125)."
+        "viva_pearl": "About 20% of teeth, facial, anterior and often bilateral (CCP p124-125)."
     },
     {
         "id": "spot_perio_periotron",
@@ -22051,14 +22051,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Mulberry-Shaped Pale Pink Gingiva in an Epileptic",
         "clue": "Firm, minutely lobulated, non-bleeding enlargement projecting from beneath the margin with a linear groove, absent in edentulous spaces.",
         "diagnosis": "Phenytoin-induced gingival enlargement.",
-        "viva_pearl": "About 50% of patients (3-84.5%); recurs after surgery while the drug continues (CCP p416-p417)."
+        "viva_pearl": "About 50% of patients (3-84.5%); recurs after surgery while the drug continues (CCP p416-417)."
     },
     {
         "id": "spot_perio_pregnancy_tumor",
         "title": "Mushroomlike Magenta Interdental Mass in the Fifth Month of Pregnancy",
         "clue": "Flattened spherical mass with deep-red pinpoint markings, painless, sessile or pedunculated.",
         "diagnosis": "Pregnancy tumor (angiogranuloma).",
-        "viva_pearl": "Not a neoplasm; 1.8-5%; excise postpartum if possible (CCP p420-p421; ECP p220)."
+        "viva_pearl": "Not a neoplasm; 1.8-5%; excise postpartum if possible (CCP p420-421; ECP p220)."
     },
     {
         "id": "spot_perio_leukemic_enlargement",
@@ -22079,7 +22079,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Febrile Child with Diffuse Red Gingiva and Gray Vesicles",
         "clue": "Four-year-old refusing food, vesicles on gingiva, tongue and lips rupturing into haloed ulcers.",
         "diagnosis": "Primary herpetic gingivostomatitis (HSV-1).",
-        "viva_pearl": "Course 7-10 days without scarring; contagious; Tzanck smear (CCP p438-p440)."
+        "viva_pearl": "Course 7-10 days without scarring; contagious; Tzanck smear (CCP p438-440)."
     },
     {
         "id": "spot_perio_pericoronitis",
@@ -22114,14 +22114,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Eyelid Adherent to the Eyeball with Desquamative Gingivitis",
         "clue": "Older woman with gingival erosions, thick-roofed oral bullae and conjunctival scarring.",
         "diagnosis": "Mucous membrane (cicatricial) pemphigoid.",
-        "viva_pearl": "Refer to an ophthalmologist; systemic steroids when eyes are involved (CCP p460-p461)."
+        "viva_pearl": "Refer to an ophthalmologist; systemic steroids when eyes are involved (CCP p460-461)."
     },
     {
         "id": "spot_perio_pocket_bone_probe",
         "title": "Hard Resistance on Lateral Probing in a Deep Interproximal Site",
         "clue": "Probe passes beyond the CEJ and meets hard tissue when pressed laterally; radiograph shows an angular defect.",
         "diagnosis": "Intrabony (infrabony) pocket.",
-        "viva_pearl": "Base apical to the crest; vertical loss; oblique transseptal fibers; only infrabony pockets respond to regenerative procedures (CCP p486-p488; ECP p262)."
+        "viva_pearl": "Base apical to the crest; vertical loss; oblique transseptal fibers; only infrabony pockets respond to regenerative procedures (CCP p486-488; ECP p262)."
     },
     {
         "id": "spot_perio_fibrotic_wall_ulcer",
@@ -22142,7 +22142,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Tender Swelling Along a Root After Incomplete Calculus Removal",
         "clue": "Pocket orifice has shrunk shut after scaling; localized pus and a sinus through bone.",
         "diagnosis": "Periodontal (lateral or parietal) abscess.",
-        "viva_pearl": "Incomplete calculus removal seals the orifice; drains through a fistula to become chronic (CCP p488-p489)."
+        "viva_pearl": "Incomplete calculus removal seals the orifice; drains through a fistula to become chronic (CCP p488-489)."
     },
     {
         "id": "spot_perio_silk_ligature",
@@ -22156,7 +22156,7 @@ SPOTTER_HOTSPOTS = [
         "title": "One-Wall Vertical Defect Seen at Flap Surgery",
         "clue": "Trough beside the root with a single remaining osseous wall.",
         "diagnosis": "Hemiseptum (one-wall defect).",
-        "viva_pearl": "Surgical exposure is the only sure way to see defect form; walls predict repair (CCP p500; ECP p276-p277)."
+        "viva_pearl": "Surgical exposure is the only sure way to see defect form; walls predict repair (CCP p500; ECP p276-277)."
     },
     {
         "id": "spot_perio_crater",
@@ -22198,14 +22198,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Angular Defect with Infrabony Pocket at a Traumatized Tooth",
         "clue": "Inflammation passes from the gingiva directly into the PDL below the transseptal fibers.",
         "diagnosis": "Zone of co-destruction (Glickman); Waerhaug disputed the role of trauma.",
-        "viva_pearl": "Zone of irritation: gingiva only; co-destruction: PDL, cementum, bone (ECP p139-p140)."
+        "viva_pearl": "Zone of irritation: gingiva only; co-destruction: PDL, cementum, bone (ECP p139-140)."
     },
     {
         "id": "spot_perio_lost_first_molar",
         "title": "Flared, Extruded Upper Incisors with Spaces After an Unreplaced Lower First Molar",
         "clue": "Tilted second and third molars, distal premolars, lingual lower incisors, deep overbite, diastemata.",
         "diagnosis": "Pathologic migration after failure to replace the first molar.",
-        "viva_pearl": "Contact disturbance leads to food impaction, pockets, bone loss and mobility (CCP p516-p517)."
+        "viva_pearl": "Contact disturbance leads to food impaction, pockets, bone loss and mobility (CCP p516-517)."
     },
     {
         "id": "spot_perio_tmj_click",
@@ -22289,7 +22289,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Purple Macules on the Palate",
         "clue": "Painless brown, blue or purple macules or nodules on palate and gingiva.",
         "diagnosis": "Kaposi's sarcoma.",
-        "viva_pearl": "Exclude bacillary angiomatosis by biopsy (CCP p563-p564)."
+        "viva_pearl": "Exclude bacillary angiomatosis by biopsy (CCP p563-564)."
     },
     {
         "id": "spot_evidence_pyramid",
@@ -22359,7 +22359,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Overhanging Amalgam With Profuse Bleeding",
         "clue": "Rough, overcontoured proximal amalgam on a maxillary first molar; gentle probing gives extreme bleeding.",
         "diagnosis": "Plaque-retentive overhang with severe local inflammation.",
-        "viva_pearl": "Correct it in step 3 of Phase I therapy; maximal healing is impossible while it remains (CCP p765-p766)."
+        "viva_pearl": "Correct it in step 3 of Phase I therapy; maximal healing is impossible while it remains (CCP p765-766)."
     },
     {
         "id": "spot_five_mm_standard",
@@ -22373,21 +22373,21 @@ SPOTTER_HOTSPOTS = [
         "title": "Teeth Stained Deep Violet and Pale Violet",
         "clue": "Two-tone disclosing dye on the cervical and proximal surfaces.",
         "diagnosis": "Deep violet is old plaque, pale violet is new plaque.",
-        "viva_pearl": "Erythrosine FDC No. 3 is the common single dye (ECP p372-p373)."
+        "viva_pearl": "Erythrosine FDC No. 3 is the common single dye (ECP p372-373)."
     },
     {
         "id": "spot_cervical_abrasion_brushing",
         "title": "Wedge-Shaped Cervical Defects With Recession",
         "clue": "Defects on maxillary teeth, worse on the left side.",
         "diagnosis": "Toothbrush abrasion from vigorous horizontal brushing with an abrasive dentifrice.",
-        "viva_pearl": "Cementum wears 35 times and dentin 25 times faster than enamel (CCP p771-p772)."
+        "viva_pearl": "Cementum wears 35 times and dentin 25 times faster than enamel (CCP p771-772)."
     },
     {
         "id": "spot_interdental_brush",
         "title": "Small Conical Brush on a Handle",
         "clue": "Bristles slightly wider than an open embrasure with exposed concave roots.",
         "diagnosis": "Interdental brush for a type 2 embrasure.",
-        "viva_pearl": "More effective than floss on concave roots (CCP p777-p778)."
+        "viva_pearl": "More effective than floss on concave roots (CCP p777-778)."
     },
     {
         "id": "spot_chlorhexidine_stain",
@@ -22415,7 +22415,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Blade Bent at 99 Degrees Touching the Root at Two Points",
         "clue": "Bowed blade with a 45-degree bevel.",
         "diagnosis": "Hoe scaler.",
-        "viva_pearl": "Pull stroke; two-point contact prevents nicking (CCP p798-p799; ECP p345)."
+        "viva_pearl": "Pull stroke; two-point contact prevents nicking (CCP p798-799; ECP p345)."
     },
     {
         "id": "spot_dull_curette",
@@ -22429,7 +22429,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Broken Tip Held by a Magnetized Instrument",
         "clue": "Metal fragment lifted from a deep pocket.",
         "diagnosis": "Schwartz Periotriever.",
-        "viva_pearl": "Long blade for pockets, contra-angled tip for furcations (CCP p797-p798)."
+        "viva_pearl": "Long blade for pockets, contra-angled tip for furcations (CCP p797-798)."
     },
     {
         "id": "spot_paper_point_sampling",
@@ -22471,14 +22471,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Bone Loss Accelerates After a Tablet Is Stopped",
         "clue": "Patient on a long-term daily antiinflammatory drug stops it; bone loss resumes or speeds up.",
         "diagnosis": "Rebound effect of NSAIDs.",
-        "viva_pearl": "One reason NSAIDs are not indicated as host modulators (CCP p854-p855)."
+        "viva_pearl": "One reason NSAIDs are not indicated as host modulators (CCP p854-855)."
     },
     {
         "id": "spot_bisphosphonate_necrosis",
         "title": "Exposed Necrotic Bone at an Extraction Site",
         "clue": "Patient treated for bone disease has a nonhealing socket.",
         "diagnosis": "Avascular necrosis of the jaw after bisphosphonate therapy.",
-        "viva_pearl": "Long-term use is questioned for this reason (CCP p855-p856)."
+        "viva_pearl": "Long-term use is questioned for this reason (CCP p855-856)."
     },
     {
         "id": "spot_metal_stack_insert",
@@ -22492,7 +22492,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Paired Slender Curved Ultrasonic Tips",
         "clue": "Right and left thin inserts beside a straight one.",
         "diagnosis": "Site-specific microultrasonic inserts.",
-        "viva_pearl": "Low power; may be used even for exploration (CCP p871-p872)."
+        "viva_pearl": "Low power; may be used even for exploration (CCP p871-872)."
     },
     {
         "id": "spot_three_knob_unit",
@@ -22520,7 +22520,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Water Jet Striking the Tooth at the Margin",
         "clue": "Spray at the contact point with fluid entering the sulcus.",
         "diagnosis": "Impact and flushing zones of a standard jet tip.",
-        "viva_pearl": "1200 pulsations per minute; about 50% penetration (CCP p878-p879)."
+        "viva_pearl": "1200 pulsations per minute; about 50% penetration (CCP p878-879)."
     },
     {
         "id": "spot_mylar_strip_contact",
@@ -22534,28 +22534,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Clear Hard Acrylic Covering the Maxillary Teeth and Palate",
         "clue": "Even marks on all posterior teeth, flat anterior guidance.",
         "diagnosis": "Maxillary interocclusal stabilization appliance.",
-        "viva_pearl": "Reversible; palatal contact helps mobile teeth tighten (CCP p891-p892)."
+        "viva_pearl": "Reversible; palatal contact helps mobile teeth tighten (CCP p891-892)."
     },
     {
         "id": "spot_wear_facets",
         "title": "Flat Shiny Facets on Several Teeth",
         "clue": "Accelerated wear with muscle tenderness.",
         "diagnosis": "Attrition from bruxism.",
-        "viva_pearl": "Managed with a stabilization appliance, not by grinding (CCP p887-p888, p893)."
+        "viva_pearl": "Managed with a stabilization appliance, not by grinding (CCP p887-888, p893)."
     },
     {
         "id": "spot_tipped_molar_hemiseptal",
         "title": "Molar Tipped Mesially Into an Edentulous Space",
         "clue": "Angular bone loss on the mesial side of the molar.",
         "diagnosis": "Hemiseptal osseous defect.",
-        "viva_pearl": "Upright and erupt the tooth; avoid prior bone surgery (CCP p898-p899)."
+        "viva_pearl": "Upright and erupt the tooth; avoid prior bone surgery (CCP p898-899)."
     },
     {
         "id": "spot_open_gingival_embrasure",
         "title": "Dark Triangle Between the Central Incisors",
         "clue": "Papilla does not fill the space after alignment.",
         "diagnosis": "Open gingival embrasure.",
-        "viva_pearl": "Radiograph first: divergent roots or triangular crowns (CCP p908-p910; ECP p506)."
+        "viva_pearl": "Radiograph first: divergent roots or triangular crowns (CCP p908-910; ECP p506)."
     },
     {
         "id": "spot_hemisected_molar_coil_spring",
@@ -22576,7 +22576,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Thin Halo-Like Radiolucency Around a Post-Restored Root",
         "clue": "Pain on chewing and an isolated deep defect.",
         "diagnosis": "Vertical root fracture.",
-        "viva_pearl": "Generally hopeless for that root (CCP p918-p919)."
+        "viva_pearl": "Generally hopeless for that root (CCP p918-919)."
     },
     {
         "id": "spot_combined_lesion_molar",
@@ -22597,7 +22597,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Circle of Plaque, Inflammation and Deepening",
         "clue": "Three linked stages feeding each other.",
         "diagnosis": "Vicious cycle of the periodontal pocket.",
-        "viva_pearl": "Broken by reducing depth so the patient can clean (CCP p922-p923)."
+        "viva_pearl": "Broken by reducing depth so the patient can clean (CCP p922-923)."
     },
     {
         "id": "spot_coe_pak_tubes",
@@ -22632,14 +22632,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Opening Below the Premolar Apices",
         "clue": "Buccal foramen facing upward and distally.",
         "diagnosis": "Mental foramen.",
-        "viva_pearl": "Injury to its nerve causes slow-recovering lip paresthesia (CCP p942-p943)."
+        "viva_pearl": "Injury to its nerve causes slow-recovering lip paresthesia (CCP p942-943)."
     },
     {
         "id": "spot_palatal_torus",
         "title": "Bony Swelling in the Midline of the Palate",
         "clue": "Hard, symptomless, midline.",
         "diagnosis": "Palatal torus.",
-        "viva_pearl": "A normal variation; remove only if it hinders plaque control (CCP p945-p946)."
+        "viva_pearl": "A normal variation; remove only if it hinders plaque control (CCP p945-946)."
     },
     {
         "id": "spot_ludwigs_angina",
@@ -22758,14 +22758,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Bone Dust Mixed with Blood in a Dappen Dish",
         "clue": "Collected with a #6 or #8 carbide bur from an exostosis.",
         "diagnosis": "Osseous coagulum (autograft).",
-        "viva_pearl": "Described by Robinson; aspiration cannot be used while collecting (CCP p1016-p1017; ECP p428)."
+        "viva_pearl": "Described by Robinson; aspiration cannot be used while collecting (CCP p1016-1017; ECP p428)."
     },
     {
         "id": "spot_emdogain_syringe",
         "title": "Viscous Gel Placed on a Root by Syringe",
         "clue": "Applied after EDTA conditioning and a saline rinse.",
         "diagnosis": "Enamel matrix derivative (Emdogain).",
-        "viva_pearl": "90% amelogenin; induces acellular cementum (CCP p1014-p1015; ECP p426)."
+        "viva_pearl": "90% amelogenin; induces acellular cementum (CCP p1014-1015; ECP p426)."
     },
     {
         "id": "spot_nabers_probe",
@@ -22856,14 +22856,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Black Colonies on Blood Agar",
         "clue": "Strongly proteolytic anaerobe.",
         "diagnosis": "Porphyromonas gingivalis.",
-        "viva_pearl": "The pigment comes from hemin; Prevotella is also dark (CCP p201-p202)."
+        "viva_pearl": "The pigment comes from hemin; Prevotella is also dark (CCP p201-202)."
     },
     {
         "id": "spot_plaque_strip",
         "title": "Plastic Strip, Half Rough and Half Smooth, on an Incisor",
         "clue": "The rough half carries thicker plaque after 3 days.",
         "diagnosis": "Effect of surface roughness on plaque.",
-        "viva_pearl": "Threshold average roughness is about 0.2 micrometers (CCP p185-p186)."
+        "viva_pearl": "Threshold average roughness is about 0.2 micrometers (CCP p185-186)."
     },
     {
         "id": "spot_interproximal_spur",
@@ -22877,7 +22877,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Deep Pockets on Two Central Incisors After a Diastema Was Closed",
         "clue": "Inflamed gingiva; an elastic is found under the flap.",
         "diagnosis": "Apically migrated elastic ligature.",
-        "viva_pearl": "Severe attachment loss with possible tooth loss (CCP p221-p222)."
+        "viva_pearl": "Severe attachment loss with possible tooth loss (CCP p221-222)."
     },
     {
         "id": "spot_cobblestone_palate",
@@ -22898,14 +22898,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Thick Scaly Palms and Soles With Loose Primary Teeth",
         "clue": "A child with bone loss soon after eruption.",
         "diagnosis": "Papillon-Lefevre syndrome.",
-        "viva_pearl": "Cathepsin C mutation, autosomal recessive (CCP p237-p238)."
+        "viva_pearl": "Cathepsin C mutation, autosomal recessive (CCP p237-238)."
     },
     {
         "id": "spot_lad_child",
         "title": "Young Child With Severe Periodontitis and Ear Infections",
         "clue": "CD18 is absent on leukocytes.",
         "diagnosis": "Leukocyte adhesion deficiency type I.",
-        "viva_pearl": "Leukocytes cannot adhere to the vessel wall (CCP p237-p239)."
+        "viva_pearl": "Leukocytes cannot adhere to the vessel wall (CCP p237-239)."
     },
     {
         "id": "spot_ideogram",
@@ -23045,7 +23045,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Bluish Red Tense Papillae Covering Part of the Crowns",
         "clue": "There are flat papules on the cheek.",
         "diagnosis": "Acute leukemia with gingival infiltration and leukemia cutis.",
-        "viva_pearl": "Commonest in monocytic leukemia (CCP p332-p334)."
+        "viva_pearl": "Commonest in monocytic leukemia (CCP p332-334)."
     },
     {
         "id": "spot_smooth_tongue",
@@ -23101,7 +23101,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Amniotic Culture Growing Fusobacterium nucleatum",
         "clue": "The woman is in preterm labor without genital infection.",
         "diagnosis": "Probable blood-borne spread from the mouth.",
-        "viva_pearl": "Strains match subgingival plaque (CCP p362-p363)."
+        "viva_pearl": "Strains match subgingival plaque (CCP p362-363)."
     },
     {
         "id": "spot_ventilator_plaque",
@@ -23129,7 +23129,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Saliva on a Test Compound That Changes Color",
         "clue": "It looks for an enzyme, not a gas.",
         "diagnosis": "Positive BANA test.",
-        "viva_pearl": "P. gingivalis, T. denticola, B. forsythus (ECP p158-p159)."
+        "viva_pearl": "P. gingivalis, T. denticola, B. forsythus (ECP p158-159)."
     },
     {
         "id": "spot_wrist_lick",
@@ -23185,7 +23185,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Small Dark Wedge at the Interdental Crest",
         "clue": "Its point is directed toward the root.",
         "diagnosis": "Second radiographic stage of periodontitis.",
-        "viva_pearl": "Lateral septal resorption with a wide ligament space (CCP p607-p608)."
+        "viva_pearl": "Lateral septal resorption with a wide ligament space (CCP p607-608)."
     },
     {
         "id": "spot_horizontal_line_root",
@@ -23262,7 +23262,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Young Patient Whose Parent Lost Teeth Early",
         "clue": "Family history is the clue.",
         "diagnosis": "Genetic predisposition to aggressive periodontitis.",
-        "viva_pearl": "A determinant cannot be modified (CCP p642, p645-p646)."
+        "viva_pearl": "A determinant cannot be modified (CCP p642, p645-646)."
     },
     {
         "id": "spot_risk_bleeding_deepening",
@@ -23283,7 +23283,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Groove on the Palatal Side of an Upper Lateral Incisor",
         "clue": "A narrow deep pocket follows it.",
         "diagnosis": "Palatogingival groove.",
-        "viva_pearl": "Seen in 5.6% of maxillary laterals; worsens prognosis (CCP p660-p661)."
+        "viva_pearl": "Seen in 5.6% of maxillary laterals; worsens prognosis (CCP p660-661)."
     },
     {
         "id": "spot_enamel_pearl_furcation",
@@ -23297,14 +23297,14 @@ SPOTTER_HOTSPOTS = [
         "title": "Large Crown on a Short Tapered Root",
         "clue": "The bone may still be moderate.",
         "diagnosis": "Poor crown-to-root ratio.",
-        "viva_pearl": "Prognosis is poor (CCP p659-p660)."
+        "viva_pearl": "Prognosis is poor (CCP p659-660)."
     },
     {
         "id": "spot_two_way_arrows_maintenance",
         "title": "Flowchart with Two-Way Arrows at the Center",
         "clue": "Surgical and restorative phases both return to it.",
         "diagnosis": "Maintenance phase, Phase IV.",
-        "viva_pearl": "It starts right after Phase I (CCP p667-p668)."
+        "viva_pearl": "It starts right after Phase I (CCP p667-668)."
     },
     {
         "id": "spot_long_junctional_epithelium_healing",
@@ -23339,28 +23339,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Small Bottle of Sublingual Tablets on the Dental Tray",
         "clue": "The patient has chest pain on stress.",
         "diagnosis": "Nitroglycerin for angina pectoris.",
-        "viva_pearl": "0.3 to 0.6 mg; three tablets, then hospital (CCP p693-p694)."
+        "viva_pearl": "0.3 to 0.6 mg; three tablets, then hospital (CCP p693-694)."
     },
     {
         "id": "spot_glucometer_ch44",
         "title": "Finger-Stick Meter Reading 55",
         "clue": "The patient is sweating, shaky and confused.",
         "diagnosis": "Hypoglycemia.",
-        "viva_pearl": "15 g oral sugar, or 50% dextrose IV, or 1 mg glucagon (CCP p698-p699)."
+        "viva_pearl": "15 g oral sugar, or 50% dextrose IV, or 1 mg glucagon (CCP p698-699)."
     },
     {
         "id": "spot_radiation_caries",
         "title": "Radiograph with Caries at the Necks, Incisal Edges and Cusp Tips",
         "clue": "Head and neck radiation within the past year.",
         "diagnosis": "Radiation caries.",
-        "viva_pearl": "Daily topical fluoride and 3-month recall (CCP p703-p704)."
+        "viva_pearl": "Daily topical fluoride and 3-month recall (CCP p703-704)."
     },
     {
         "id": "spot_av_shunt",
         "title": "Forearm with a Bulging Arteriovenous Fistula",
         "clue": "The patient attends three times a week.",
         "diagnosis": "Hemodialysis patient.",
-        "viva_pearl": "Treat the day after dialysis; no cuff on that arm (CCP p701-p702)."
+        "viva_pearl": "Treat the day after dialysis; no cuff on that arm (CCP p701-702)."
     },
     {
         "id": "spot_root_caries_collar",
@@ -23374,28 +23374,28 @@ SPOTTER_HOTSPOTS = [
         "title": "Tongue Blade Wet Only at the Tip",
         "clue": "Held in the sublingual area for about 5 seconds.",
         "diagnosis": "Xerostomia.",
-        "viva_pearl": "Confirm by sialometry; normal whole saliva is 0.5 to 1.2 ml/min (CCP p726-p727)."
+        "viva_pearl": "Confirm by sialometry; normal whole saliva is 0.5 to 1.2 ml/min (CCP p726-727)."
     },
     {
         "id": "spot_vertical_defect_lateral_incisor",
         "title": "Circumferential Bone Loss round One Lower Lateral Incisor",
         "clue": "A healthy 19-year-old with loss confined to one incisor.",
         "diagnosis": "Localized aggressive periodontitis.",
-        "viva_pearl": "Splint, open debridement and tetracycline-mixed allograft gave about 80% bone fill (CCP p735-p736)."
+        "viva_pearl": "Splint, open debridement and tetracycline-mixed allograft gave about 80% bone fill (CCP p735-736)."
     },
     {
         "id": "spot_persistent_pocket_refractory",
         "title": "Attachment Loss Continuing after Good Therapy",
         "clue": "Good hygiene, no residual calculus, vital pulps.",
         "diagnosis": "Periodontitis refractory to treatment.",
-        "viva_pearl": "Culture, change the antibiotic, consult the physician (CCP p741-p742)."
+        "viva_pearl": "Culture, change the antibiotic, consult the physician (CCP p741-742)."
     },
     {
         "id": "spot_nug_third_visit",
         "title": "Shiny Red Margins without Pseudomembrane after NUG Treatment",
         "clue": "Pain has gone; a few days after swabbing.",
         "diagnosis": "Healing NUG, stage of re-epithelialization.",
-        "viva_pearl": "Start plaque control and treat the chronic disease now (CCP p747-p748)."
+        "viva_pearl": "Start plaque control and treat the chronic disease now (CCP p747-748)."
     },
     {
         "id": "spot_partial_operculectomy",
@@ -23416,7 +23416,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Fistula on the Attached Gingiva of a Single Tooth",
         "clue": "A narrow deep defect in one place.",
         "diagnosis": "Root fracture or failed endodontics.",
-        "viva_pearl": "Trace with a probe; raise a flap to confirm (CCP p756-p757)."
+        "viva_pearl": "Trace with a probe; raise a flap to confirm (CCP p756-757)."
     },
     {
         "id": "spot_biologic_width_crown_inflammation",
@@ -23458,7 +23458,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Flat Metal Plate in Bone with a Surrounding Radiolucency",
         "clue": "Post through the mucosa, mobile.",
         "diagnosis": "Blade implant with fibrous encapsulation.",
-        "viva_pearl": "High-speed drilling, scar, marsupialization (CCP p1113-p1114)."
+        "viva_pearl": "High-speed drilling, scar, marsupialization (CCP p1113-1114)."
     },
     {
         "id": "spot_periotest_implant",
@@ -23493,7 +23493,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Thickened Lining on the Sinus Floor on CBCT",
         "clue": "Implant planned in the posterior maxilla.",
         "diagnosis": "Chronic maxillary sinusitis.",
-        "viva_pearl": "Treat before implants or sinus augmentation (CCP p1154-p1155)."
+        "viva_pearl": "Treat before implants or sinus augmentation (CCP p1154-1155)."
     },
     {
         "id": "spot_implant_cover_screw_submerged",
@@ -23626,7 +23626,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Graph with a Steep Line to 13 mm and a Lower Line to 7 mm",
         "clue": "Attachment loss at 35 and 45 years, untreated men.",
         "diagnosis": "Natural history of periodontitis: rapid and moderate progression.",
-        "viva_pearl": "Loe et al., Sri Lanka; 11% did not progress (CCP p1247-p1248)."
+        "viva_pearl": "Loe et al., Sri Lanka; 11% did not progress (CCP p1247-1248)."
     }
 ]
 
